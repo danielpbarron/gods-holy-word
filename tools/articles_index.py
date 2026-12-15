@@ -67,8 +67,8 @@ def build():
     blog_key = lambda p: (0 if p.startswith('blog') else 1, int(re.sub(r'\D', '', p) or 0))
     toc = ' · '.join(f'<a href="#{slug(c)}">{html.escape(c)}</a>' for c in order if c in groups)
     parts = [f'<p>Articles by Darwin Fish from <a href="https://www.atruechurch.info">atruechurch.info</a>, mirrored here on December 15, 2026, '
-             f'grouped as Darwin groups them on his site. Start with <a href="whatmustido.html">What Must I Do To Be Saved?</a>, '
-             f'<a href="heisholygods.html">He Is Holy Gods</a> or <a href="home.html">the A True Church home page</a>.</p>',
+             f'grouped as Darwin groups them on his site. Start with <a href="savednot.html">You Think You\'re Saved, But You\'re Not!</a>, '
+             f'<a href="whatmustido.html">What Must I Do To Be Saved?</a> or <a href="heisholygods.html">He Is Holy Gods</a>.</p>',
              f'<p class="toc">{toc}</p>']
     for c in order:
         if c not in groups: continue
@@ -80,6 +80,18 @@ def build():
     body = soup.select_one('div.body'); body.clear()
     body.append(BeautifulSoup(''.join(parts), 'html.parser'))
     open(f, 'w', encoding='utf-8').write(str(soup))
+    # atruechurch.info's home page repeats "You Think You're Saved, But You're Not!" with its picture menu;
+    # in the mirror the article list is the home page, so send links and the old pages there
+    for g in glob.glob(f'{OUT}/*.html'):
+        p = os.path.basename(g)
+        if p in ('home.html', 'index.html'): continue
+        t = open(g, encoding='utf-8').read()
+        n = re.sub(r'href="(?:home|index)\.html"', 'href="articles.html"', t)
+        if n != t: open(g, 'w', encoding='utf-8').write(n)
+    for p in ('home.html', 'index.html'):
+        open(f'{OUT}/{p}', 'w', encoding='utf-8').write('<!DOCTYPE html><meta charset="utf-8"><title>Articles</title>'
+            '<meta http-equiv="refresh" content="0; url=articles.html"><link rel="canonical" href="articles.html">'
+            '<p><a href="articles.html">Articles by Darwin Fish</a></p>')
     return {c: len(v) for c, v in groups.items()}
 
 def slug(c): return re.sub(r'[^a-z]+', '-', c.lower()).strip('-')
