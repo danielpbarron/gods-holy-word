@@ -73,6 +73,8 @@ def footnotes(body, soup):
     seen = set()
     for s in sups:
         n = int(s.get_text())
+        if n not in found:
+            continue  # quoted material whose notes aren't on the page: keep the original number
         s.clear(); s['class'] = ['fn']
         if n in found:
             a = soup.new_tag('a', attrs={'href': f'#n-{n}'})
