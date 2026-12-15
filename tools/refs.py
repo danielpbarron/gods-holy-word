@@ -31,10 +31,25 @@ UPPER = {k.upper(): v for k, v in list(ALIAS.items()) + list(ABB.items())}
 def book_of(name):
     name = re.sub(r'\s+', ' ', name.replace('\u00a0', ' ')).rstrip('.')
     return ALIAS.get(name) or ABB.get(name) or UPPER[name]
-BA = '|'.join(sorted([re.escape(a) + r'\.?' for a in ABB] + [re.escape(b) for b in ALIAS]
-                     + [re.escape(a.upper()) + r'\.?' for a in ABB] + [re.escape(b.upper()) for b in ALIAS], key=len, reverse=True))
+def trie_re(words):
+    """Regex alternation as a trie, so matching stays fast with hundreds of book names."""
+    t = {}
+    for w in words:
+        d = t
+        for ch in w: d = d.setdefault(ch, {})
+        d[''] = True
+    def build(d):
+        end = '' in d
+        alts = [re.escape(ch) + build(sub) for ch, sub in sorted(d.items()) if ch != '']
+        if not alts: return ''
+        body = alts[0] if len(alts) == 1 else '(?:' + '|'.join(alts) + ')'
+        return '(?:' + body + ')?' if end else body
+    return build(t)
+_names = set(ALIAS) | set(ABB) | {k.upper() for k in ALIAS} | {k.upper() for k in ABB}
+_abbr = set(ABB) | {k.upper() for k in ABB}
+BA = '(?:' + trie_re(_names) + ')' + '\\.?'
 B = '|'.join(sorted(map(re.escape, ALIAS), key=len, reverse=True))
-NBSP = r'(?:(?:[ \u00a0]|\n\s*)+)'
+NBSP = r'(?:[ \u00a0\n\t\r]+)'
 PAT = re.compile(r'(?P<full>(?:(?P<book>(?<![\w])(?:' + BA + r'))' + NBSP + r')?(?<![A-Za-z\d])(?P<c>\d+):' + NBSP + r'?(?P<v>\d+)(?:[a-c])?(?:[-–](?P<e>\d+(?::\d+)?))?(?![\d:]))'
                  r'|(?P<onech>(?<![\w])(?:Obadiah|Philemon|2 John|3 John|Jude)' + NBSP + r')(?P<ov>\d+)(?![\d:])'
                  r'|(?P<chonly>(?<![\w])(?:' + B + r')' + NBSP + r')(?P<cc>\d+)(?![\d:])'

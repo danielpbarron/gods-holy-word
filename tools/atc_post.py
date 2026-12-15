@@ -38,10 +38,11 @@ def structure(body, soup, found):
     sec = soup.new_tag('section', attrs={'class': 'notes', 'aria-label': 'Footnotes'})
     h = soup.new_tag('h3'); h.string = 'Footnotes'; sec.append(h)
     ol = soup.new_tag('ol'); sec.append(ol)
-    ps[0].insert_before(sec)
+    first = next(x for x in body.find_all(['p', 'li']) if id(x) in ids)
+    first.insert_before(sec)
     for n, p in sorted(found.items()):
         nodes = [p]; x = p.next_sibling
-        while x is not None and id(x) not in ids and not (getattr(x, 'name', None) and STOP.search(x.get_text())):
+        while x is not None and x is not sec and id(x) not in ids and not (getattr(x, 'name', None) and STOP.search(x.get_text())):
             nodes.append(x); x = x.next_sibling
         li = soup.new_tag('li', attrs={'id': f'n-{n}'})
         lab = p.find('a', class_='n')
@@ -59,14 +60,78 @@ def structure(body, soup, found):
 
 LABEL = re.compile(r'^\s*(\d{1,3})\s*\.\s*')
 
+def openoffice(body, soup):
+    """Pages saved from OpenOffice pair markers and notes by id (sdfootnoteKanc / sdfootnoteKsym); their visible
+    numbers are sometimes out of step, so number them afresh in the order the markers appear."""
+    syms = [a for a in body.select('a[href]') if re.fullmatch(r'#sdfootnote\d+anc', a['href'])]
+    if not syms: return None
+    key = lambda a: re.search(r'\d+', a['href']).group()
+    order = {}
+    ancs = [a for a in body.select('a[href]') if re.fullmatch(r'#sdfootnote\d+sym', a['href'])]
+    for a in ancs: order.setdefault(key(a), len(order) + 1)
+    for a in syms: order.setdefault(key(a), len(order) + 1)
+    found = {}
+    for a in syms:
+        i = order[key(a)]
+        holder = a.find_parent(['p', 'li', 'div'])
+        if holder is not None and holder.name == 'div' and holder.find('p') is None:
+            p = soup.new_tag('p')
+            for c in list(holder.contents): p.append(c.extract())
+            holder.append(p)
+        lab = soup.new_tag('a', attrs={'class': 'n', 'href': f'#r-{i}'}); lab.string = roman(i) + '.'
+        a.replace_with(lab); lab.insert_after(NavigableString(' '))
+        p = lab.find_parent(['p', 'li'])
+        p['class'] = (p.get('class') or []) + ['endnote']; p['id'] = f'n-{i}'
+        found[i] = p
+    for a in ancs:
+        i = order[key(a)]
+        par = a.parent
+        sup = soup.new_tag('sup', attrs={'class': 'fn'})
+        if i in found:
+            m = soup.new_tag('a', attrs={'href': f'#n-{i}'}); m.string = roman(i); sup.append(m)
+        else:
+            sup.string = roman(i)  # the original page has no note for this marker
+        if par.name == 'sup' and par.get_text().strip() == a.get_text().strip(): par.replace_with(sup)
+        else: a.replace_with(sup)
+    return found
+
+PLAIN = r'(?:(?<=[A-Za-z\]\)"”’\'])|(?<=[A-Za-z\]\)][.,;]))%d(?![\d:])'
+def plain_markers(body, soup, found, nums):
+    """Notes whose markers are plain digits typed after a word, e.g. "[cobras]1": make them superscripts."""
+    for n, p in found.items():
+        if n in nums: continue
+        pat = re.compile(PLAIN % n)
+        for t in reversed(list(p.find_all_previous(string=pat))):
+            if t.find_parent('a') or t.find_parent(class_='notes'): continue
+            m = list(pat.finditer(t))[-1]
+            sup = soup.new_tag('sup', attrs={'class': 'fn'})
+            a = soup.new_tag('a', attrs={'href': f'#n-{n}'}); a.string = roman(n); sup.append(a)
+            before, after = NavigableString(t[:m.start()]), NavigableString(t[m.end():])
+            t.replace_with(before); before.insert_after(sup); sup.insert_after(after)
+            break
+
 def footnotes(body, soup):
+    oo = openoffice(body, soup)
+    if oo is not None:
+        seen = set()
+        for a in body.select('sup.fn a[href^="#n-"]'):
+            n = a['href'][3:]
+            if n not in seen: a['id'] = f'r-{n}'; seen.add(n)
+        structure(body, soup, oo)
+        return len(oo), len(seen)
     sups = [s for s in body.find_all('sup') if re.fullmatch(r'\s*\d{1,3}\s*', s.get_text()) and not s.find_parent('a')]
     xrefs = [t for t in body.find_all(string=XREF) if not t.find_parent('a')]
     xnums = {int(n) for t in xrefs for m in XREF.finditer(t) for n in re.findall(r'\d+', m.group(2))}
-    if not sups and not xnums: return 0, 0
+    heads = [h for h in body.find_all(['p', 'div', 'h2', 'h3']) if re.fullmatch(r'\s*(end|foot)\s*notes?\s*:?\s*', h.get_text(), re.I)]
+    if not sups and not xnums and not heads: return 0, 0
     nums = {int(s.get_text()) for s in sups} | xnums
-    if not sups: sups_last = xrefs[-1]
+    if not sups and not xnums:
+        nums = set(range(1, 200)); sups_last = heads[-1]
+    elif not sups: sups_last = xrefs[-1]
     else: sups_last = sups[-1]
+    if heads:
+        # notes follow an "Endnotes" heading: every numbered paragraph after it is a note
+        sups_last = heads[-1]; nums = nums | set(range(1, 200))
     # endnote paragraphs: after the last marker, numbered 1, 2, 3... in order
     last = sups_last
     found = {}
@@ -77,7 +142,7 @@ def footnotes(body, soup):
         if m and int(m.group(1)) == expect:
             found[expect] = p; expect += 1
     # fall back: notes may sit before the last marker (e.g. a marker inside a note); try from the first marker
-    if len(found) < max(nums) and len(found) < len(nums):
+    if len(found) < max(nums) and len(found) < len(nums) and not heads:
         found2 = {}; expect = 1
         start = None
         for p in body.find_all(['p', 'li']):
@@ -93,6 +158,7 @@ def footnotes(body, soup):
                 if m and int(m.group(1)) == expect:
                     found2[expect] = p; expect += 1
         if len(found2) > len(found): found = found2
+    plain_markers(body, soup, found, {int(x.get_text()) for x in sups} | xnums)
     # rewrite labels
     for n, p in found.items():
         p['class'] = (p.get('class') or []) + ['endnote']
@@ -211,7 +277,7 @@ def main():
         for t in body.find_all(string=lambda x: x and '<!DOCTYPE' in x): t.extract()
         dedupe_title(soup, body)
         got, mx = footnotes(body, soup)
-        if mx: report.append((name, got, mx))
+        if mx: report.append((name, got, min(mx, len([x for x in soup.select('sup.fn a[href^="#n-"]')]))))
         new = BeautifulSoup(verses(body), 'html.parser')
         # no links inside links
         for a in new.select('a a.ref'): a.unwrap()
