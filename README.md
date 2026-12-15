@@ -1,0 +1,31 @@
+# God's Holy Word
+
+A reading website for **God's Holy Word, A Translation with Footnotes**, by Darwin Fish
+(Genesis through 2 Kings, Matthew through Romans), completed with Claude's renderings of
+the remaining books written in his style. Claude's renderings are marked on every page and
+are not Darwin Fish's translation.
+
+Darwin Fish · P. O. Box 130, Moodys, OK 74444, USA · 1-800-HOW-TRUE ·
+www.atruechurch.info · www.800howtrue.com
+
+## The site
+
+Everything served is in `docs/` (a static site, no build step needed to host it):
+
+- `index.html`, `style.css`, `app.js`: the reader. Pages are addressed by hash, e.g. `#genesis-1`, `#john-3-16`.
+- `data/books.json`: the list of books; `data/<book>.json`: each book's chapters and footnotes.
+- `sprites/<book>.webp`: Hebrew words from a few of Darwin's footnotes, cropped from the printed
+  volumes because the PDF's text layer loses their vowel points.
+
+To publish with GitHub Pages: Settings → Pages → Source "Deploy from a branch" → `main` / `/docs`.
+
+## How the data was made (`tools/`)
+
+- `extract_runs.py`: dumps every character (font, size, position) from the two PDF volumes.
+- `conv.py`: converts Darwin's legacy fonts (HebraicaII Hebrew, OLBGRK/GraecaII Greek) to Unicode.
+- `hebfrag.py`, `renderfrag.py`, `sprites.py`: crop the Unicode-font Hebrew fragments as images.
+- `darwin.py`, `build_darwin_json.py`, `post_darwin.py`: rebuild verses, paragraphs and footnotes.
+- `build_claude_json.py`: converts Claude's rendered books (HTML) into the same format.
+- `refs.py`: links every Scripture reference in the footnotes to its chapter and verse on the site.
+
+The scripts were run with working files under `/tmp/site`; adjust the paths to rebuild.

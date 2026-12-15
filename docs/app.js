@@ -1,0 +1,206 @@
+{
+const app = document.getElementById('app');
+let BOOKS = [], BY = {};
+const cache = {};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ABBR = {gen:'genesis',ge:'genesis',gn:'genesis',ex:'exodus',exo:'exodus',exod:'exodus',lev:'leviticus',le:'leviticus',lv:'leviticus',num:'numbers',nu:'numbers',nm:'numbers',deut:'deuteronomy',dt:'deuteronomy',de:'deuteronomy',deu:'deuteronomy',josh:'joshua',jos:'joshua',judg:'judges',jdg:'judges',jg:'judges',ru:'ruth',rut:'ruth',
+ '1sam':'1-samuel','1sa':'1-samuel','2sam':'2-samuel','2sa':'2-samuel','1kgs':'1-kings','1ki':'1-kings','1kin':'1-kings','2kgs':'2-kings','2ki':'2-kings','2kin':'2-kings','1chr':'1-chronicles','1ch':'1-chronicles','2chr':'2-chronicles','2ch':'2-chronicles',ezr:'ezra',neh:'nehemiah',ne:'nehemiah',esth:'esther',est:'esther',jb:'job',
+ ps:'psalms',psa:'psalms',psalm:'psalms',pss:'psalms',prov:'proverbs',pr:'proverbs',pro:'proverbs',eccl:'ecclesiastes',ecc:'ecclesiastes',ec:'ecclesiastes',qoh:'ecclesiastes',song:'song-of-songs',sos:'song-of-songs',ss:'song-of-songs',songofsolomon:'song-of-songs',canticles:'song-of-songs',
+ isa:'isaiah',is:'isaiah',jer:'jeremiah',je:'jeremiah',lam:'lamentations',la:'lamentations',ezek:'ezekiel',eze:'ezekiel',ezk:'ezekiel',dan:'daniel',da:'daniel',dn:'daniel',hos:'hosea',ho:'hosea',joe:'joel',jl:'joel',am:'amos',amo:'amos',obad:'obadiah',ob:'obadiah',oba:'obadiah',jon:'jonah',jnh:'jonah',mic:'micah',mi:'micah',nah:'nahum',na:'nahum',hab:'habakkuk',zeph:'zephaniah',zep:'zephaniah',hag:'haggai',zech:'zechariah',zec:'zechariah',mal:'malachi',
+ matt:'matthew',mt:'matthew',mat:'matthew',mk:'mark',mar:'mark',mrk:'mark',lk:'luke',luk:'luke',jn:'john',joh:'john',jhn:'john',ac:'acts',act:'acts',rom:'romans',ro:'romans',rm:'romans',
+ '1cor':'1-corinthians','1co':'1-corinthians','2cor':'2-corinthians','2co':'2-corinthians',gal:'galatians',ga:'galatians',eph:'ephesians',phil:'philippians',php:'philippians',col:'colossians','1thess':'1-thessalonians','1th':'1-thessalonians','2thess':'2-thessalonians','2th':'2-thessalonians','1tim':'1-timothy','1ti':'1-timothy','2tim':'2-timothy','2ti':'2-timothy',tit:'titus',philem:'philemon',phm:'philemon',heb:'hebrews',jas:'james',jam:'james',
+ '1pet':'1-peter','1pe':'1-peter','2pet':'2-peter','2pe':'2-peter','1jn':'1-john','1jo':'1-john','1john':'1-john','2jn':'2-john','2jo':'2-john','2john':'2-john','3jn':'3-john','3jo':'3-john','3john':'3-john',jud:'jude',jude:'jude',rev:'revelation',re:'revelation',revelations:'revelation'};
+
+function parseRoute(h) {
+  h = (h || '').replace(/^#/, '');
+  if (!h || h === 'home') return {view: 'home'};
+  if (h === 'books' || h === 'about') return {view: h};
+  let best = null;
+  for (const b of BOOKS) if ((h === b.s || h.startsWith(b.s + '-')) && (!best || b.s.length > best.s.length)) best = b;
+  if (!best) return {view: 'home'};
+  const rest = h.slice(best.s.length + 1).split('-').filter(Boolean).map(Number);
+  return {view: rest.length ? 'chapter' : 'book', b: best, c: rest[0], v: rest[1]};
+}
+function parseRef(q) {
+  q = q.trim().toLowerCase().replace(/\s+/g, ' ');
+  const m = q.match(/^([1-3]?\s?[a-z][a-z .]*?)\.?\s*(\d+)?(?:\s*[:.]\s*(\d+))?\s*$/);
+  if (!m) return null;
+  const key = m[1].replace(/[ .]/g, '');
+  let b = BOOKS.find(x => x.s.replace(/-/g, '') === key || x.n.toLowerCase().replace(/ /g, '') === key);
+  if (!b && ABBR[key]) b = BY[ABBR[key]];
+  if (!b) b = BOOKS.find(x => x.s.replace(/-/g, '').startsWith(key) && key.length >= 3);
+  if (!b) return null;
+  let c = m[2] ? +m[2] : null, v = m[3] ? +m[3] : null;
+  if (c && !v && b.c === 1) { v = c; c = 1; }
+  return '#' + b.s + (c ? '-' + c : '') + (v ? '-' + v : '');
+}
+async function load(slug) {
+  if (!cache[slug]) cache[slug] = fetch('data/' + slug + '.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  return cache[slug];
+}
+function bookCard(b) {
+  return `<a class="bk ${b.d ? 'd' : 'c'}" href="#${b.s}">${esc(b.n)}<small>${b.d ? 'Darwin Fish' : 'Claude, in his style'} · ${b.c} ch.</small></a>`;
+}
+function booksGrid() {
+  const ot = BOOKS.filter(b => b.t === 'ot'), nt = BOOKS.filter(b => b.t === 'nt');
+  return `<h2 class="t" id="ot">Old Testament</h2><div class="grid">${ot.map(bookCard).join('')}</div>
+  <h2 class="t" id="nt">New Testament</h2><div class="grid">${nt.map(bookCard).join('')}</div>`;
+}
+function home() {
+  document.title = "God's Holy Word";
+  app.innerHTML = `<section class="hero"><div>
+    <h1>God's Holy Word</h1>
+    <p class="by">A translation with footnotes, by Darwin Fish</p>
+    <p>Darwin Fish translated Genesis through 2 Kings from the Hebrew and Matthew through Romans from the Greek Majority Text, with footnotes on the original words, names and passages. His translation is given here in full, with every footnote.</p>
+    <p>The remaining books are Claude's renderings, made from the Hebrew and Greek to follow Darwin's conventions as closely as possible. They are marked on every page and are not Darwin Fish's translation.</p>
+    <p class="legend"><span><span class="dot d"></span>Darwin Fish's translation</span><span><span class="dot c"></span>Claude's rendering in his style</span></p>
+    <p><a class="btn" href="#genesis-1" style="display:inline-flex;align-items:center">Begin at Genesis 1</a> &nbsp; <a href="#matthew-1">Matthew 1</a></p>
+  </div>
+  <a class="scroll" href="#genesis-1-1" style="color:inherit;text-decoration:none">
+    <span class="he" lang="he" dir="rtl">בְּרֵאשִׁית בָּרָא אֱלֹהִים</span>
+    <q>In the beginning Gods, he created the heavens and the earth.</q>
+    <cite>Genesis 1:1</cite>
+    <span class="gk" lang="grc" style="margin-top:18px">Ἐν ἀρχῇ ἦν ὁ λόγος</span>
+    <q>In the beginning was the word, and the word was with the God, and the word was God.</q>
+    <cite>John 1:1</cite>
+  </a></section>${booksGrid()}`;
+  fixJohn();
+}
+async function fixJohn() {
+  try { const j = await load('john'); const p = j.chapters[0].paras[0]; const h = typeof p === 'string' ? p : p.h; const tmp = document.createElement('div'); tmp.innerHTML = h;
+    tmp.querySelectorAll('sup').forEach(s => s.remove()); const t = tmp.textContent; const m = t.match(/^\s*1\s*(.*?)\s2\s/);
+    const qs = app.querySelectorAll('.scroll q'); if (m && qs[1]) qs[1].textContent = m[1]; } catch (e) {}
+}
+function about() {
+  document.title = "About · God's Holy Word";
+  app.innerHTML = `<div class="read about"><p class="crumbs"><a href="#home">Home</a></p><h1 class="book">About this site</h1>
+  <p><b>God's Holy Word, A Translation with Footnotes</b>, by Darwin Fish (Copyright © 2024 by Darwin Fish). Volume 1 contains Genesis through 2 Kings; Volume 2 contains Matthew through Romans. This site follows the October 28, 2026 editions of both volumes. "This book or parts thereof may be reproduced in any form so long as it is faithful to the text, and author and his contact information are included." Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA · 1-800-HOW-TRUE · <a href="https://www.atruechurch.info">www.atruechurch.info</a> · <a href="https://www.800howtrue.com">www.800howtrue.com</a></p>
+  <h2 class="t">Preface</h2>
+  <p>The following is a translation combination of the Biblia Hebraica Stuttgartensia (BHS), Leningrad (WTT), and Ginsburg edition of the Bomberg/Ben Chayyim Masoretic Hebrew text with consideration of the Greek Septuagint (LXX) of the Old Testament in the footnotes (e.g. <a href="#genesis-11-12">Genesis 11:12</a>). Books translated are Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 and 2 Samuel and 1 and 2 Kings. In Volume 2 in the New Testament, Matthew, Mark, Luke, John, Acts, and Romans are translated from <i>The Greek New Testament According to The Majority Text</i>, by Hodges and Farstad (2nd Edition) and the Robinson-Pierpont Majority Text (1995) with footnotes of other readings. Although not in these editions, <a href="#luke-17-36">Luke 17:36</a> (Scrivener, TR) is included.</p>
+  <h2 class="t">Translation notes</h2>
+  <dl><dt>AF</dt><dd>years After the Flood</dd><dt>A&amp;G</dt><dd><i>A Greek-English Lexicon of the New Testament</i>, Arndt &amp; Gingrich</dd><dt>BCL</dt><dd>years Before Christ, that is, Lunar years. The dates given are mathematically figured. Because there are no specifics in the text regarding what time of year is indicated, these numbers may not be accurate. Also, Scriptural years are lunar years which are 5 days shorter (6 on leap years) than the 365 days of the solar calendar.</dd><dt>BDB</dt><dd><i>Brown, Driver, and Briggs Hebrew-English Lexicon of the Old Testament</i></dd><dt>BSB</dt><dd>Berean Study Bible</dd><dt>BLB</dt><dd>Berean Literal Bible</dd><dt>CT</dt><dd>Critical Text</dd><dt>DRB</dt><dd>Douay-Rheims Bible</dd><dt>ESV</dt><dd>English Standard Version</dd><dt>HCSB</dt><dd>Holman Christian Standard Bible</dd><dt>JB2000</dt><dd>Jubilee Bible 2000</dd><dt>Louw-Nida</dt><dd><i>Greek-English Lexicon of the New Testament Based on Semantic Domains</i>, Nida &amp; Louw</dd><dt>LXX</dt><dd>Septuagint, Greek translation of the Old Testament</dd><dt>MT</dt><dd>Majority Text</dd><dt>SC</dt><dd>Since Creation</dd><dt>TR or RT</dt><dd>Textus Receptus or Received Text</dd><dt>YLT</dt><dd>Young's Literal Translation</dd><dt>H</dt><dd>Hebrew. Sometimes the chapter and verses are not the same in the Hebrew text as they are in the English text. Thus, H is used to indicate the coinciding Hebrew verse.</dd><dt>TT</dt><dd>This translation</dd></dl>
+  <p>Most names are spelled as they have been handed down through the English Bibles. The first time a name appears, a footnote is given with the original language, a phonetic transliteration, and often where that name can be found elsewhere.</p>
+  <p>The name of the Savior, Joshua, is used rather than "Jesus," since this is, or should be, His name in English; since the "Joshua" of the OT is the same exact name. For details, see footnote on <a href="#matthew-1-1">Matthew 1:1</a>. Likewise, the betrayer of Christ, "Judas," is "Judah." For details, see footnote for <a href="#matthew-1-2">Matthew 1:2</a>.</p>
+  <p>The tetragrammaton, God's personal name, <span class="he" lang="he" dir="rtl">יְהוָה</span> Yehvah (according to modern Hebrew pronunciation), or as some assert, Yahweh (what is supposed to be ancient pronunciation), or Jehovah (as the KJV translates in a few passages), is transliterated "Yehvah." See footnote for <a href="#genesis-2-4">Genesis 2:4</a>.</p>
+  <p>The New Testament translates <span class="he" lang="he" dir="rtl">יְהוָה</span> Yehvah as "the Lord," <span class="gr" lang="grc">ὁ κύριος</span> (ha kurios). For example, compare <a href="#psalms-110-1">Psalm 110:1</a>, which has Yehvah (<span class="he" lang="he" dir="rtl">יְהוָה</span>) and "my Lord" (<span class="he" lang="he" dir="rtl">אֲדֹנִי</span>, adoniy), with <a href="#matthew-22-44">Matthew 22:44</a>; <a href="#mark-12-36">Mark 12:36</a>; <a href="#luke-20-42">Luke 20:42</a>; &amp; <a href="#acts-2-34">Acts 2:34</a>. Some modern translations use all capitals "LORD" to distinguish Yehvah (<span class="he" lang="he" dir="rtl">יְהוָה</span>) from the Hebrew word "Lord" (<span class="he" lang="he" dir="rtl">אָדוֹן</span>, adon) as is found, for example, in <a href="#joshua-3-11">Joshua 3:11, 13</a> &amp; <a href="#psalms-114-7">Psalm 114:7</a>. See also, for example, <a href="#psalms-97-5">Psalm 97:5</a> where both <span class="he" lang="he" dir="rtl">יְהוָה</span> (yehvah) and <span class="he" lang="he" dir="rtl">אָדוֹן</span> (adon) are used.</p>
+  <p>The plural noun <span class="he" lang="he" dir="rtl">אֱלֹהִים</span> ('elohiym), although most often used in a singular context (e.g. singular verb, singular pronoun), is translated "Gods" (e.g. <a href="#genesis-1-1">Genesis 1:1</a>) to distinguish it from the singular nouns <span class="he" lang="he" dir="rtl">אֱלוֹהַּ</span> ('eloah) "God" (e.g. <a href="#deuteronomy-32-15">Deuteronomy 32:15, 17</a>) and <span class="he" lang="he" dir="rtl">אֵל</span> ('êl) "God" (e.g. <a href="#genesis-14-18">Genesis 14:18-20</a>). See also in the appendix "<a href="https://www.atruechurch.info/heisholygods.html">He is Holy Gods</a>" for the Bible's teaching of monopolytheism (Gods in one God).</p>
+  <p>Pronouns referring to God are <i>not</i> capitalized in an effort to bring across how it is in the original language, since in neither Hebrew, Aramaic, nor Greek is there any such distinction.</p>
+  <p>In the footnotes, sometimes italics are used to indicate how a word is used, but to distinguish it from the translation of that particular word. For example, in the footnote for <a href="#genesis-6-9">Genesis 6:9</a> a list of Scriptures are given for the passages in which the Hebrew word "perfect" [<span class="he" lang="he" dir="rtl">תָּמִים</span> (tâmiym)] is used. It gives "Leviticus 3:9 (whole <i>fat tail</i>)." The word "whole" is the translation of the Hebrew word <span class="he" lang="he" dir="rtl">תָּמִים</span> (tâmiym), and the "<i>fat tail</i>" describes to which the "whole" is referring.</p>
+  <p>Original language words are not always translated with the identical (same) English word. Context often weighs heavily on a proper translation for any particular word.</p>
+  <h2 class="t">Appendix</h2>
+  <p>Volume 1 closes with the appendix "He is Holy Gods." Darwin Fish publishes it at <a href="https://www.atruechurch.info/heisholygods.html">atruechurch.info/heisholygods.html</a>.</p>
+  <h2 class="t">Claude's renderings</h2>
+  <div class="note-box">The books Darwin has not yet translated (1 Chronicles through Malachi, and 1 Corinthians through Revelation) are Claude's renderings, written to follow the conventions of his translation as closely as possible: the Hebrew and Greek word order, "Gods" for אֱלֹהִים, "Yehvah," "Joshua," lowercase pronouns for God, and footnotes on the original words in his manner. Each book opens with a note on how it was made. They are not Darwin Fish's translation and should not be quoted as his work.</div>
+  <p>Hebrew words in a few of Darwin's footnotes are shown as small images taken from the printed volumes, so that their vowel points appear exactly as printed.</p></div>`;
+}
+function chapterGrid(b) {
+  return `<nav class="chs" aria-label="Chapters">${Array.from({length: b.c}, (_, i) => `<a href="#${b.s}-${i + 1}">${i + 1}</a>`).join('')}</nav>`;
+}
+function label(b) {
+  return b.d ? '' : `<div class="claude-label">Claude's rendering in the style of Darwin Fish's <i>God's Holy Word</i>. This is not Darwin Fish's translation.</div>`;
+}
+async function book(r) {
+  const b = r.b;
+  document.title = `${b.n} · God's Holy Word`;
+  app.innerHTML = `<div class="read"><p class="crumbs"><a href="#home">Home</a> / <a href="#books">Books</a></p><h1 class="book">${esc(b.n)}</h1>${b.sub ? `<p class="sub">${esc(b.sub)}</p>` : ''}${label(b)}${chapterGrid(b)}<div class="intro" id="intro"></div></div>`;
+  if (!b.d) {
+    try { const d = await load(b.s); const el = document.getElementById('intro'); if (el) el.innerHTML = d.intro || ''; } catch (e) {}
+  }
+}
+function sprite(d, html) { return html;
+  return d.sprite ? html.replace(/class="hx"/g, `class="hx" style-bg="1"`).replace(/style-bg="1" role="img" aria-label="Hebrew" style="/g, `role="img" aria-label="Hebrew" style="background-image:url(${d.sprite});`) : html;
+}
+async function chapter(r) {
+  const b = r.b;
+  app.innerHTML = '<p class="loading">Loading…</p>';
+  let d;
+  try { d = await load(b.s); } catch (e) { app.innerHTML = '<p class="loading">Could not load this book.</p>'; return; }
+  const ch = d.chapters.find(c => c.n === r.c);
+  if (!ch) { location.hash = '#' + b.s; return; }
+  document.title = `${b.n} ${ch.n} · God's Holy Word`;
+  const i = BOOKS.indexOf(b);
+  const prev = ch.n > 1 ? [b, ch.n - 1] : i > 0 ? [BOOKS[i - 1], BOOKS[i - 1].c] : null;
+  const next = ch.n < b.c ? [b, ch.n + 1] : i < BOOKS.length - 1 ? [BOOKS[i + 1], 1] : null;
+  const fnsup = refs => refs.map(n => `<sup class="fn"><a data-n="${n}">${n}</a></sup>`).join('');
+  let head = '';
+  if (ch.n === 1) head = `<h1 class="book">${esc(b.n)}${fnsup(d.title_refs || [])}</h1>${d.sub ? `<p class="sub">${esc(d.sub[0])}${fnsup(d.sub[1] || [])}</p>` : ''}`;
+  else head = `<h1 class="book">${esc(b.n)} ${ch.n}</h1>`;
+  let first = true;
+  const body = ch.paras.map(p => {
+    if (typeof p === 'string') p = {t: 'p', h: p};
+    let h;
+    if (p.t === 'poem') h = `<div class="poem">${p.l.map(l => `<div>${l}</div>`).join('')}</div>`;
+    else if (p.t === 'h') return `<p class="h">${p.h}</p>`;
+    else h = `<p>${p.h}</p>`;
+    if (first) { first = false; if (p.t === 'p') h = `<span class="chnum" aria-hidden="true">${ch.n}</span>` + h; }
+    return h;
+  }).join('');
+  const notes = ch.notes.length ? `<section class="notes" aria-label="Footnotes"><h3>Footnotes to ${esc(b.n)} ${ch.n}${b.d ? '' : ' (Claude\'s notes)'}</h3><ol>${ch.notes.map(([n, h]) => `<li id="fn-${n}"><a class="n" data-back="${n}">${n}</a><div>${h}</div></li>`).join('')}</ol></section>` : '';
+  const nav = `<nav class="pn">${prev ? `<a href="#${prev[0].s}-${prev[1]}">← ${esc(prev[0].n)} ${prev[1]}</a>` : '<span></span>'}<a href="#${b.s}">All chapters</a>${next ? `<a href="#${next[0].s}-${next[1]}">${esc(next[0].n)} ${next[1]} →</a>` : '<span></span>'}</nav>`;
+  app.innerHTML = sprite(d, `<div class="read"><p class="crumbs"><a href="#home">Home</a> / <a href="#${b.s}">${esc(b.n)}</a></p>${head}${label(b)}<article class="chapter">${body}</article>${notes}${nav}</div>`);
+  if (r.v) {
+    const v = app.querySelector(`.chapter #v${r.v}`);
+    if (v) { v.classList.add('on'); v.scrollIntoView({block: 'center'}); }
+  } else window.scrollTo(0, 0);
+}
+let pop = null;
+function closePop() { if (pop) { pop.remove(); pop = null; } }
+app.addEventListener('click', e => {
+  const a = e.target.closest('sup.fn a');
+  if (a) {
+    e.preventDefault();
+    const n = a.dataset.n; const li = document.getElementById('fn-' + n);
+    if (!li) return;
+    closePop();
+    pop = document.createElement('div'); pop.className = 'pop';
+    pop.innerHTML = `<span class="n">${esc(n)}</span>${li.querySelector('div').innerHTML} <a href="#" class="go" data-n="${esc(n)}">Show in notes</a>`;
+    document.body.appendChild(pop);
+    const r = a.getBoundingClientRect();
+    const w = pop.offsetWidth;
+    pop.style.left = Math.max(8, Math.min(window.scrollX + r.left - w / 2, window.scrollX + document.documentElement.clientWidth - w - 8)) + 'px';
+    pop.style.top = (window.scrollY + r.bottom + 8) + 'px';
+    a.id = 'ref-' + n;
+    return;
+  }
+  const back = e.target.closest('a.n[data-back]');
+  if (back) {
+    const s = app.querySelector(`sup.fn a[data-n="${back.dataset.back}"]`);
+    if (s) s.scrollIntoView({block: 'center'});
+  }
+});
+document.addEventListener('click', e => {
+  if (!pop) return;
+  const go = e.target.closest('.pop a.go');
+  if (go) { e.preventDefault(); const li = document.getElementById('fn-' + go.dataset.n); closePop(); if (li) { document.querySelectorAll('.notes li.on').forEach(x => x.classList.remove('on')); li.classList.add('on'); li.scrollIntoView({block: 'center'}); } return; }
+  if (!e.target.closest('.pop') && !e.target.closest('sup.fn')) closePop();
+  if (e.target.closest('.pop a.ref')) closePop();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closePop();
+  if (e.target.closest('input')) return;
+  const pn = app.querySelectorAll('.pn a');
+  if (e.key === 'ArrowLeft' && pn.length && pn[0].textContent.startsWith('←')) location.hash = pn[0].getAttribute('href');
+  if (e.key === 'ArrowRight' && pn.length) { const l = pn[pn.length - 1]; if (l.textContent.endsWith('→')) location.hash = l.getAttribute('href'); }
+});
+document.getElementById('go').addEventListener('submit', e => {
+  e.preventDefault();
+  const h = parseRef(document.getElementById('q').value);
+  if (h) { location.hash = h; document.getElementById('q').value = ''; }
+  else document.getElementById('q').setCustomValidity('Try a reference like "John 3:16"'), document.getElementById('q').reportValidity(), setTimeout(() => document.getElementById('q').setCustomValidity(''), 2000);
+});
+function route() {
+  closePop();
+  const r = parseRoute(location.hash);
+  if (r.view === 'home') home();
+  else if (r.view === 'books') { document.title = "Books · God's Holy Word"; app.innerHTML = `<div class="read"><p class="crumbs"><a href="#home">Home</a></p><h1 class="book">Books</h1><p class="legend"><span><span class="dot d"></span>Darwin Fish's translation</span><span><span class="dot c"></span>Claude's rendering in his style</span></p></div>${booksGrid()}`; window.scrollTo(0, 0); }
+  else if (r.view === 'about') { about(); window.scrollTo(0, 0); }
+  else if (r.view === 'book') { book(r); window.scrollTo(0, 0); }
+  else chapter(r);
+  try { localStorage.setItem('ghw-last', location.hash); } catch (e) {}
+}
+fetch('data/books.json').then(r => r.json()).then(bs => {
+  BOOKS = bs; bs.forEach(b => BY[b.s] = b);
+  window.addEventListener('hashchange', route);
+  route();
+}).catch(() => { app.innerHTML = '<p class="loading">Could not load the book list.</p>'; });
+}
