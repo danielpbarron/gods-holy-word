@@ -6,7 +6,7 @@ ALIAS = {b: b for b in CANON}
 ALIAS.update({"Psalm": "Psalms", "Song of Solomon": "Song of Songs", "Revelations": "Revelation", "Canticles": "Song of Songs"})
 ONECH = {"Obadiah", "Philemon", "2 John", "3 John", "Jude"}
 B = '|'.join(sorted(map(re.escape, ALIAS), key=len, reverse=True))
-NBSP = r'[  ]'
+NBSP = r'(?:(?:[ \u00a0]|\n\s*)+)'
 PAT = re.compile(r'(?P<full>(?:(?P<book>(?<![\w])(?:' + B + r'))' + NBSP + r')?(?<![A-Za-z\d])(?P<c>\d+):' + NBSP + r'?(?P<v>\d+)(?:[a-c])?(?:[-–](?P<e>\d+(?::\d+)?))?(?![\d:]))'
                  r'|(?P<onech>(?<![\w])(?:Obadiah|Philemon|2 John|3 John|Jude)' + NBSP + r')(?P<ov>\d+)(?![\d:])'
                  r'|(?P<chonly>(?<![\w])(?:' + B + r')' + NBSP + r')(?P<cc>\d+)(?![\d:])'
