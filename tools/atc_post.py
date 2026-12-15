@@ -14,14 +14,19 @@ def roman(n):
         while n >= v: out += s; n -= v
     return out
 
+XREF = re.compile(r'(\bsee (?:also )?(?:the )?(?:end|foot)notes? )(#?\d{1,3}(?:(?:\s*(?:,|&|and)\s*)#?\d{1,3})*)', re.I)
 LABEL = re.compile(r'^\s*(\d{1,3})\s*\.\s*')
 
 def footnotes(body, soup):
     sups = [s for s in body.find_all('sup') if re.fullmatch(r'\s*\d{1,3}\s*', s.get_text()) and not s.find_parent('a')]
-    if not sups: return 0, 0
-    nums = {int(s.get_text()) for s in sups}
+    xrefs = [t for t in body.find_all(string=XREF) if not t.find_parent('a')]
+    xnums = {int(n) for t in xrefs for m in XREF.finditer(t) for n in re.findall(r'\d+', m.group(2))}
+    if not sups and not xnums: return 0, 0
+    nums = {int(s.get_text()) for s in sups} | xnums
+    if not sups: sups_last = xrefs[-1]
+    else: sups_last = sups[-1]
     # endnote paragraphs: after the last marker, numbered 1, 2, 3... in order
-    last = sups[-1]
+    last = sups_last
     found = {}
     expect = 1
     for p in last.find_all_next(['p', 'li']):
@@ -37,7 +42,7 @@ def footnotes(body, soup):
             m = LABEL.match(p.get_text())
             if m and int(m.group(1)) == 1 and expect == 1:
                 # candidate start: paragraph 1 must come after marker 1
-                mk = [s for s in sups if int(s.get_text()) == 1]
+                mk = [s for s in sups if int(s.get_text()) == 1] or xrefs
                 if mk and p in mk[0].find_all_next(['p', 'li']):
                     start = p; break
         if start is not None:
@@ -82,6 +87,25 @@ def footnotes(body, soup):
             a.string = roman(n); s.append(a)
         else:
             s.string = roman(n)
+    # "see endnote 28" / "see footnote #1 above": roman numeral linked to the note
+    for t in xrefs:
+        if t.find_parent(class_='endnote') is None and not any(int(n) in found for m in XREF.finditer(t) for n in re.findall(r'\d+', m.group(2))):
+            continue
+        parts = []; pos = 0; txt = str(t)
+        for m in XREF.finditer(txt):
+            ns = re.findall(r'\d+', m.group(2))
+            if not all(int(n) in found for n in ns): continue
+            parts.append(NavigableString(txt[pos:m.start(2)]))
+            for piece in re.split(r'(#?\d+)', m.group(2)):
+                mm = re.fullmatch(r'#?(\d+)', piece)
+                if mm:
+                    a = soup.new_tag('a', attrs={'class': 'xn', 'href': f'#n-{int(mm.group(1))}'}); a.string = roman(int(mm.group(1))); parts.append(a)
+                elif piece: parts.append(NavigableString(piece))
+            pos = m.end(2)
+        if not parts: continue
+        parts.append(NavigableString(txt[pos:]))
+        first = parts[0]; t.replace_with(first)
+        for p in parts[1:]: first.insert_after(p); first = p
     return len(found), max(nums)
 
 def verses(body):
