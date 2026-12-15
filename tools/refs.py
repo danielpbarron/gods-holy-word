@@ -34,7 +34,9 @@ def link(t, cur_book, cur_ch):
             if m.group('book'): bk = ALIAS[m.group('book')]
             elif gap_ok and ctx_book: bk = ctx_book
             else:
-                # bare c:v with no book: current book
+                # bare c:v with no book: current book (none given: leave unlinked)
+                if cur_book is None:
+                    last_end = None; ctx_book = None; continue
                 bk = cur_book
             ch, v = m.group('c'), m.group('v')
             ctx_book, ctx_ch = bk, ch

@@ -115,7 +115,10 @@ TEMPLATE = '''<!DOCTYPE html>
 </body>
 </html>
 '''
-CSS = '''.art .body{font-size:17px;line-height:1.7}
+CSS = '''.art .body a.n{font-family:system-ui,sans-serif;font-size:14px;font-weight:600;color:var(--acc2);margin-right:4px;text-decoration:none}
+.art .body p.endnote:target,.art .body sup.fn a:target{background:var(--hi);border-radius:4px}
+.art .body sup.fn a{text-decoration:none}\n.art .body p.endnote,.art .body sup.fn a{scroll-margin-top:80px}
+.art .body{font-size:17px;line-height:1.7}
 .art .body p{margin:0 0 14px}
 .art .body .c{text-align:center}
 .art .body .big{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;line-height:1.15;font-weight:700;margin:24px 0 8px}
@@ -158,5 +161,7 @@ def main():
             f'or <a href="heisholygods.html">He Is Holy Gods</a>.</p><ul class="list">{li}</ul>')
     open(f'{OUT}/articles.html', 'w').write(TEMPLATE.format(title='Articles', body=body, orig=ORIG, origshort='atruechurch.info'))
     json.dump(titles, open('/tmp/atc/titles_clean.json', 'w'), indent=0)
+    import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import atc_post; atc_post.main()
     print(len(titles), 'pages')
 main()
