@@ -229,7 +229,8 @@ def footnotes(body, soup):
 def norm(t): return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
 
 DEDUPED = []
-def dedupe_title(soup, body):
+KEEP_TITLE = {'lordisaman.html'}  # the heading under the title is a subtitle, not a longer title
+def dedupe_title(soup, body, name=''):
     """Drop the article's own heading when it repeats the page title shown above it."""
     h1 = soup.select_one('h1.book')
     if h1 is None: return
@@ -240,7 +241,7 @@ def dedupe_title(soup, body):
             if el.find('img'): return
             continue
         nt = norm(txt)
-        if nt != title and nt.startswith(title) and len(txt.strip()) < 160 and el.name in ('p', 'h1', 'h2', 'h3', 'span', 'b', 'strong') and (el.select_one('.big') or el.name in ('h1', 'h2', 'h3') or 'big' in (el.get('class') or [])):
+        if name not in KEEP_TITLE and nt != title and nt.startswith(title) and len(txt.strip()) < 160 and el.name in ('p', 'h1', 'h2', 'h3', 'span', 'b', 'strong') and (el.select_one('.big') or el.name in ('h1', 'h2', 'h3') or 'big' in (el.get('class') or [])):
             # the page title is a shortened form of the article's heading: show the full heading (its large
             # type only, not a "See also" line or date under it) as the title
             bigs = el.select('.big') or ([el] if 'big' in (el.get('class') or []) else [])
@@ -305,7 +306,7 @@ def main():
         body = soup.select_one('div.body')
         if body is None: continue
         for t in body.find_all(string=lambda x: x and '<!DOCTYPE' in x): t.extract()
-        dedupe_title(soup, body)
+        dedupe_title(soup, body, name)
         got, mx = footnotes(body, soup)
         if mx: report.append((name, got, min(mx, len([x for x in soup.select('sup.fn a[href^="#n-"]')]))))
         new = BeautifulSoup(verses(body), 'html.parser')

@@ -1,0 +1,88 @@
+# Build docs/atc/articles.html grouped the way Darwin groups his articles on atruechurch.info
+# (God, Controversy, Various, Family, Salvation on his "misc" page; false teachers, false churches and
+# ministries, and false books on his false teachers page), plus the blog and other pages.
+import re, glob, os, html, urllib.parse
+from bs4 import BeautifulSoup
+
+RAW = '/tmp/atc/raw'; OUT = '/home/user/gods-holy-word/docs/atc'
+
+def sections(f):
+    """Ordered (heading image, [pages]) from one of Darwin's index pages."""
+    s = open(f'{RAW}/{f}', encoding='latin-1').read()
+    cur = None; out = {}
+    for m in re.finditer(r'<img[^>]*src="([^"]*)"[^>]*>|<a[^>]*href="([^"#]*)"[^>]*>', s, re.I):
+        if m.group(1): cur = m.group(1); out.setdefault(cur, []); continue
+        h = re.sub(r'^https?://(www\.)?atruechurch\.info/', '', m.group(2))
+        if cur and '/' not in h and h.endswith('.html') and h not in out[cur]: out[cur].append(h)
+    return out
+
+def build():
+    misc = sections('mischome.html'); ft = sections('falseteachershome.html')
+    cats = [
+        ('Salvation', misc['salvationtitle.png'][:6]),
+        ('God', misc['godtitle.png']),
+        ('Controversy', misc['controversytitle.png']),
+        ('Various', misc['varioustitle.png']),
+        ('Family', misc['familytitle.png']),
+        ('False Churches', ft['falseministriesnew.png']),
+        ('False Teachers', ft['falseteachersnew.png']),
+        ('False Books, Films & Doctrines', ft['falsenew.png'][:10]),
+    ]
+    titles = {}
+    for f in glob.glob(f'{OUT}/*.html'):
+        p = os.path.basename(f)
+        if p in ('articles.html', 'index.html'): continue
+        h1 = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser').select_one('h1.book')
+        titles[p] = ' '.join(h1.get_text().split()) if h1 else p
+    skip = {'home.html', 'mischome.html', 'falseteachershome.html', 'falseteachers.html'}
+    placed = {}; groups = {}
+    for name, pages in cats:
+        for p in pages:
+            if p in titles and p not in placed and p not in skip:
+                placed[p] = name; groups.setdefault(name, []).append(p)
+    # pages not on Darwin's index pages, placed with the articles they belong to
+    extra = {
+        'False Churches': ['newwine.html'],
+        'False Teachers': ['macsonship.html', 'macshypocrisy.html', 'macarthuronsuicide.html', 'praiseshayford.html', 'macstudybible.html',
+                           'macletter1.html', 'macresponse.html', 'hunt2.html', 'saulssuicide.html', 'wolveswhoteachgoddoesnotsendpeopletohell.html',
+                           'annegrahamlotz.html', 'AndersonCorrectingtheKJVB.html'],
+        'God': ['wordsforthefearofgod.html'],
+        'Various': ['wolf.html', 'stand2.html', 'stand3.html'],
+        'Controversy': ['falsewine1.html', 'falsewine3.html'],
+        'False Books, Films & Doctrines': ['athanasian.creed.html'],
+        'About A True Church': ['darwin.html', 'statement.html', 'faq.html', 'contactus.html', 'member.html', 'ourside.html', 'rejecttapes.html', 'passport.html'],
+    }
+    for name, pages in extra.items():
+        for p in pages:
+            if p in titles and p not in placed:
+                placed[p] = name; groups.setdefault(name, []).append(p)
+    rest = [p for p in titles if p not in placed and p not in skip]
+    media = re.compile(r'video|slideshow|song|audio|pics|photos|movie|trailer|crusade|tract|idiot|tragedy|interview|fairytales|conglomeration|realtruth', re.I)
+    for p in rest:
+        name = ('Blog' if re.match(r'(archived)?blog', p) else
+                'Videos, Audio & Photos' if media.search(p + ' ' + titles[p]) else 'Letters & Other Pages')
+        groups.setdefault(name, []).append(p)
+    order = [c for c, _ in cats] + ['About A True Church', 'Blog', 'Videos, Audio & Photos', 'Letters & Other Pages']
+    key = lambda p: re.sub(r'^(the|a)\s+', '', titles[p].lower().lstrip('"\'“'))
+    blog_key = lambda p: (0 if p.startswith('blog') else 1, int(re.sub(r'\D', '', p) or 0))
+    toc = ' · '.join(f'<a href="#{slug(c)}">{html.escape(c)}</a>' for c in order if c in groups)
+    parts = [f'<p>Articles by Darwin Fish from <a href="https://www.atruechurch.info">atruechurch.info</a>, mirrored here on December 15, 2026, '
+             f'grouped as Darwin groups them on his site. Start with <a href="whatmustido.html">What Must I Do To Be Saved?</a>, '
+             f'<a href="heisholygods.html">He Is Holy Gods</a> or <a href="home.html">the A True Church home page</a>.</p>',
+             f'<p class="toc">{toc}</p>']
+    for c in order:
+        if c not in groups: continue
+        ps = sorted(groups[c], key=blog_key if c == 'Blog' else key)
+        li = ''.join(f'<li><a href="{urllib.parse.quote(p)}">{html.escape(titles[p])}</a></li>' for p in ps)
+        parts.append(f'<h2 id="{slug(c)}">{html.escape(c)}</h2><ul class="list">{li}</ul>')
+    f = f'{OUT}/articles.html'
+    soup = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser')
+    body = soup.select_one('div.body'); body.clear()
+    body.append(BeautifulSoup(''.join(parts), 'html.parser'))
+    open(f, 'w', encoding='utf-8').write(str(soup))
+    return {c: len(v) for c, v in groups.items()}
+
+def slug(c): return re.sub(r'[^a-z]+', '-', c.lower()).strip('-')
+
+if __name__ == '__main__':
+    print(build())
