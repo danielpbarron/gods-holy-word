@@ -5,9 +5,35 @@ def slug(name): return name.lower().replace(' ', '-')
 ALIAS = {b: b for b in CANON}
 ALIAS.update({"Psalm": "Psalms", "Song of Solomon": "Song of Songs", "Revelations": "Revelation", "Canticles": "Song of Songs"})
 ONECH = {"Obadiah", "Philemon", "2 John", "3 John", "Jude"}
+ABBR = {
+ "Genesis": "Gen Gn Ge", "Exodus": "Ex Exo Exod", "Leviticus": "Lev Lv Le", "Numbers": "Num Nu Nm Nb",
+ "Deuteronomy": "Deut Dt Deu", "Joshua": "Josh Jos Jsh", "Judges": "Judg Jdg Jg Jdgs", "Ruth": "Ru Rth",
+ "1 Samuel": "1Sa 1Sam 1Sm", "2 Samuel": "2Sa 2Sam 2Sm", "1 Kings": "1Ki 1Kgs 1Kin", "2 Kings": "2Ki 2Kgs 2Kin",
+ "1 Chronicles": "1Ch 1Chr 1Chron", "2 Chronicles": "2Ch 2Chr 2Chron", "Ezra": "Ezr", "Nehemiah": "Neh Ne",
+ "Esther": "Est Esth", "Job": "Jb", "Psalms": "Ps Psa Pss Psm", "Proverbs": "Prov Prv Pro Pr",
+ "Ecclesiastes": "Eccl Eccles Ecc Ec Qoh", "Song of Songs": "Song SoS Sg Cant", "Isaiah": "Isa Is", "Jeremiah": "Jer Jr",
+ "Lamentations": "Lam", "Ezekiel": "Ezek Eze Ezk", "Daniel": "Dan Dn", "Hosea": "Hos", "Joel": "Jl",
+ "Amos": "Amo", "Obadiah": "Obad", "Jonah": "Jon Jnh", "Micah": "Mic", "Nahum": "Nah", "Habakkuk": "Hab Hb",
+ "Zephaniah": "Zeph Zep Zp", "Haggai": "Hag Hg", "Zechariah": "Zech Zec Zc", "Malachi": "Mal Ml",
+ "Matthew": "Matt Mt Mat", "Mark": "Mk Mrk Mr", "Luke": "Lk Luk", "John": "Jn Jhn Joh", "Acts": "Act",
+ "Romans": "Rom Rm", "1 Corinthians": "1Co 1Cor", "2 Corinthians": "2Co 2Cor", "Galatians": "Gal Ga",
+ "Ephesians": "Eph Ephes", "Philippians": "Phil Php", "Colossians": "Col", "1 Thessalonians": "1Th 1Thess 1Thes",
+ "2 Thessalonians": "2Th 2Thess 2Thes", "1 Timothy": "1Ti 1Tim", "2 Timothy": "2Ti 2Tim", "Titus": "Tit",
+ "Philemon": "Phlm Philem Phm", "Hebrews": "Heb", "James": "Jas Jm", "1 Peter": "1Pe 1Pet 1Pt", "2 Peter": "2Pe 2Pet 2Pt",
+ "1 John": "1Jn 1Jo 1Joh", "2 John": "2Jn 2Jo", "3 John": "3Jn 3Jo", "Jude": "Jud Jd", "Revelation": "Rev Rv",
+}
+ABB = {}
+for full, ab in ABBR.items():
+    for a in ab.split():
+        ABB[a] = full
+        if a[0].isdigit(): ABB[a[0] + ' ' + a[1:]] = full
+def book_of(name):
+    name = re.sub(r'\s+', ' ', name.replace('\u00a0', ' ')).rstrip('.')
+    return ALIAS.get(name) or ABB[name]
+BA = '|'.join(sorted([re.escape(a) + r'\.?' for a in ABB] + [re.escape(b) for b in ALIAS], key=len, reverse=True))
 B = '|'.join(sorted(map(re.escape, ALIAS), key=len, reverse=True))
 NBSP = r'(?:(?:[ \u00a0]|\n\s*)+)'
-PAT = re.compile(r'(?P<full>(?:(?P<book>(?<![\w])(?:' + B + r'))' + NBSP + r')?(?<![A-Za-z\d])(?P<c>\d+):' + NBSP + r'?(?P<v>\d+)(?:[a-c])?(?:[-–](?P<e>\d+(?::\d+)?))?(?![\d:]))'
+PAT = re.compile(r'(?P<full>(?:(?P<book>(?<![\w])(?:' + BA + r'))' + NBSP + r')?(?<![A-Za-z\d])(?P<c>\d+):' + NBSP + r'?(?P<v>\d+)(?:[a-c])?(?:[-–](?P<e>\d+(?::\d+)?))?(?![\d:]))'
                  r'|(?P<onech>(?<![\w])(?:Obadiah|Philemon|2 John|3 John|Jude)' + NBSP + r')(?P<ov>\d+)(?![\d:])'
                  r'|(?P<chonly>(?<![\w])(?:' + B + r')' + NBSP + r')(?P<cc>\d+)(?![\d:])'
                  r'|(?<![\w.:\-–/])(?P<n>\d+)(?:[-–](?P<ne>\d+))?(?![\w:])')
@@ -31,7 +57,7 @@ def link(t, cur_book, cur_ch):
     for m in PAT.finditer(m_t):
         gap_ok = last_end is not None and SEP.match(re.sub(r'\x00+', '', m_t[last_end:m.start()]))
         if m.group('full'):
-            if m.group('book'): bk = ALIAS[m.group('book')]
+            if m.group('book'): bk = book_of(m.group('book'))
             elif gap_ok and ctx_book: bk = ctx_book
             else:
                 # bare c:v with no book: current book (none given: leave unlinked)
