@@ -135,6 +135,7 @@ CSS = '''.art .body p.endnote a.n{font-family:system-ui,sans-serif;font-size:14p
 .art .body hr{border:0;border-top:1px solid var(--rule);margin:24px 0}
 .art .body sup{font-size:12px;line-height:0}
 .toc{font-size:15px;line-height:1.9}
+.art .body [id]{scroll-margin-top:80px}
 .list{columns:2 300px;column-gap:32px;padding:0;list-style:none}
 .list li{break-inside:avoid;margin:0 0 6px}
 .list small{color:var(--mute)}
@@ -166,6 +167,7 @@ def main():
     json.dump(titles, open('/tmp/atc/titles_clean.json', 'w'), indent=0)
     import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import atc_post; atc_post.main()
+    import sections; sections.link_all()
     import articles_index; articles_index.build()
     print(len(titles), 'pages')
 main()
