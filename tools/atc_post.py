@@ -160,6 +160,39 @@ def footnotes(body, soup):
     structure(body, soup, found)
     return len(found), max(nums)
 
+def norm(t): return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
+
+DEDUPED = []
+def dedupe_title(soup, body):
+    """Drop the article's own heading when it repeats the page title shown above it."""
+    h1 = soup.select_one('h1.book')
+    if h1 is None: return
+    title = norm(h1.get_text())
+    for el in body.find_all(True):
+        txt = el.get_text()
+        if not txt.strip():
+            if el.find('img'): return
+            continue
+        nt = norm(txt)
+        if nt != title and nt.startswith(title) and len(txt.strip()) < 160 and el.name in ('p', 'h1', 'h2', 'h3', 'span', 'b', 'strong') and (el.select_one('.big') or el.name in ('h1', 'h2', 'h3') or 'big' in (el.get('class') or [])):
+            # the page title is a shortened form of the article's heading: show the full heading as the title
+            h1.string = ' '.join(txt.split())
+            title = nt
+        if nt and nt != title and title.startswith(nt + ' ') and el.select_one('.big'):
+            # title split over several heading lines
+            group = [el]; acc = nt; x = el.find_next_sibling()
+            while x is not None and acc != title and title.startswith(acc) and norm(x.get_text()):
+                group.append(x); acc = norm(acc + ' ' + x.get_text()); x = x.find_next_sibling()
+            if acc == title:
+                for g in group: g.decompose()
+                DEDUPED.append(title); return
+        if nt == title:
+            # remove the outermost element that holds only this text
+            while el.parent is not body and norm(el.parent.get_text()) == title: el = el.parent
+            el.decompose(); DEDUPED.append(title); return
+        if el.name in ('p', 'h1', 'h2', 'h3', 'div', 'blockquote', 'table') and norm(txt) != title and len(txt.strip()) > 0:
+            if title not in norm(txt)[:len(title) + 5]: return
+
 def verses(body):
     html = body.decode_contents()
     linked = refs.link(html, None, None)
@@ -176,6 +209,7 @@ def main():
         body = soup.select_one('div.body')
         if body is None: continue
         for t in body.find_all(string=lambda x: x and '<!DOCTYPE' in x): t.extract()
+        dedupe_title(soup, body)
         got, mx = footnotes(body, soup)
         if mx: report.append((name, got, mx))
         new = BeautifulSoup(verses(body), 'html.parser')
@@ -185,6 +219,7 @@ def main():
         for c in list(new.contents): body.append(c)
         open(f, 'w', encoding='utf-8').write(str(soup))
     for r in report: print(*r)
+    print('titles deduped:', len(DEDUPED))
 
 if __name__ == '__main__':
     main()
