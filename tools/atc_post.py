@@ -241,9 +241,39 @@ def dedupe_title(soup, body):
             continue
         nt = norm(txt)
         if nt != title and nt.startswith(title) and len(txt.strip()) < 160 and el.name in ('p', 'h1', 'h2', 'h3', 'span', 'b', 'strong') and (el.select_one('.big') or el.name in ('h1', 'h2', 'h3') or 'big' in (el.get('class') or [])):
-            # the page title is a shortened form of the article's heading: show the full heading as the title
-            h1.string = ' '.join(txt.split())
-            title = nt
+            # the page title is a shortened form of the article's heading: show the full heading (its large
+            # type only, not a "See also" line or date under it) as the title
+            bigs = el.select('.big') or ([el] if 'big' in (el.get('class') or []) else [])
+            if el.name in ('h1', 'h2', 'h3') and not bigs: bigs = [el]
+            bt = ' '.join(''.join(b.get_text() for b in bigs).split())
+            if bigs and norm(bt).startswith(title):
+                h1.string = bt
+                if bigs == [el]:
+                    cut = re.search(r'\s*(\[|\(?See also\b)', bt)
+                    if cut:
+                        # a heading like "Athanasian Creed [Back to He is Holy Gods]": keep the bracketed link below the title
+                        h1.string = bt[:cut.start()]
+                        for t in el.find_all(string=True):
+                            if t.strip():
+                                i = t.find('['); j = t.find('See also')
+                                k = min(x for x in (i, j) if x >= 0) if max(i, j) >= 0 else len(t)
+                                t.replace_with(t[k:]); break
+                        el.name = 'p'; el['class'] = ['c']
+                    else:
+                        el.decompose()
+                    DEDUPED.append(title); return
+                for b in bigs:
+                    nx = b.find_next_sibling()
+                    if nx is not None and nx.name == 'br': nx.decompose()
+                    b.decompose()
+                while el is not body and not el.get_text().strip() and not el.find('img'):
+                    par = el.parent; el.decompose(); el = par
+                for x in list(el.find_all(['b', 'strong', 'span', 'i', 'em'])):
+                    if not x.get_text().strip() and not x.find(['img', 'br']): x.decompose()
+                for br in list(el.find_all('br')):
+                    prev = [x for x in br.find_all_previous(string=True) if x.strip() and el in x.parents]
+                    if not prev: br.decompose()
+                DEDUPED.append(title); return
         if nt and nt != title and title.startswith(nt + ' ') and el.select_one('.big'):
             # title split over several heading lines
             group = [el]; acc = nt; x = el.find_next_sibling()
