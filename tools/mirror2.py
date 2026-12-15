@@ -111,13 +111,14 @@ TEMPLATE = '''<!DOCTYPE html>
 <h1 class="book">{title}</h1>
 <div class="body">{body}</div>
 </div></main>
+<script src="atc.js"></script>
 <footer class="site">Darwin Fish, A True Church · P. O. Box 130, Moodys, OK 74444, USA · 1-800-HOW-TRUE · <a href="https://www.atruechurch.info">atruechurch.info</a> · <a href="https://www.800howtrue.com">800howtrue.com</a><br>Mirrored from <a href="{orig}">{origshort}</a>. All graphics and images are copyright of A True Church.</footer>
 </body>
 </html>
 '''
-CSS = '''.art .body a.n{font-family:system-ui,sans-serif;font-size:14px;font-weight:600;color:var(--acc2);margin-right:4px;text-decoration:none}
-.art .body p.endnote:target,.art .body sup.fn a:target{background:var(--hi);border-radius:4px}
-.art .body sup.fn a{text-decoration:none}\n.art .body p.endnote,.art .body sup.fn a{scroll-margin-top:80px}
+CSS = '''.art .body p.endnote a.n{font-family:system-ui,sans-serif;font-size:14px;font-weight:600;color:var(--acc2);margin-right:4px;text-decoration:none}
+.art .notes li:target,.art .body p.endnote:target,.art .body sup.fn a:target{background:var(--hi);border-radius:4px}
+.art .body sup.fn a{text-decoration:none}\n.art .body p.endnote,.art .notes li,.art .body sup.fn a{scroll-margin-top:80px}\n.art .notes li>div>:first-child{margin-top:0}.art .notes li>div>:last-child{margin-bottom:0}.art .notes{font-size:15px;text-align:left}.art .body .notes .c,.art .body .notes p,.pop .c{text-align:left}.art .body .notes ol{padding:0;margin:0}.pop p{margin:0 0 8px}.pop p:last-child{margin:0}.pop blockquote{margin:0 0 8px 12px}.art .notes li>div p{margin:0 0 8px}\n.art .notes li>a.n{text-decoration:none}
 .art .body{font-size:17px;line-height:1.7}
 .art .body p{margin:0 0 14px}
 .art .body .c{text-align:center}
@@ -142,6 +143,7 @@ def main():
     if os.path.isdir(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
     open(f'{OUT}/article.css', 'w').write(CSS)
+    shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'atc.js'), f'{OUT}/atc.js')
     titles = {}
     for p in sorted(pages):
         h = dec(open(f'{RAW}/{p}', 'rb').read())

@@ -15,6 +15,48 @@ def roman(n):
     return out
 
 XREF = re.compile(r'(\bsee (?:also )?(?:the )?(?:end|foot)notes? )(#?\d{1,3}(?:(?:\s*(?:,|&|and)\s*)#?\d{1,3})*)', re.I)
+XPH = re.compile(r'(?P<pre>\s*[;,]?\s*)(?P<open>\()?(?:see (?:also )?(?:the )?(?:end|foot)notes? )(?P<nums>#?\d{1,3}(?:\s*(?:,|&|and)\s*#?\d{1,3})*)(?:\s+(?:above|below))?(?P<close>\s*\))?(?P<dot>\.)?', re.I)
+STOP = re.compile(r'Moodys, OK|HOW-TRUE|^\s*For more on ', re.I)
+
+def structure(body, soup, found):
+    """Gather endnotes into a footnote list styled like the Bible chapters."""
+    if not found: return
+    ps = [found[n] for n in sorted(found)]
+    if len({id(p.parent) for p in ps}) != 1:
+        # labels sit at different depths (e.g. inside a quote's wrapper): split the wrappers so they become siblings
+        anc = [list(p.parents) for p in ps]
+        common = next(a for a in anc[0] if all(any(a is b for b in l) for l in anc[1:]))
+        for p in ps:
+            while p.parent is not common:
+                par = p.parent; moving = [p] + list(p.next_siblings)
+                after = par
+                for m in moving:
+                    after.insert_after(m.extract()); after = m
+    ids = {id(p) for p in ps}
+    prev = ps[0].find_previous_sibling()
+    if prev is not None and re.fullmatch(r'\s*(end|foot)\s*notes?\s*:?\s*', prev.get_text(), re.I): prev.decompose()
+    sec = soup.new_tag('section', attrs={'class': 'notes', 'aria-label': 'Footnotes'})
+    h = soup.new_tag('h3'); h.string = 'Footnotes'; sec.append(h)
+    ol = soup.new_tag('ol'); sec.append(ol)
+    ps[0].insert_before(sec)
+    for n, p in sorted(found.items()):
+        nodes = [p]; x = p.next_sibling
+        while x is not None and id(x) not in ids and not (getattr(x, 'name', None) and STOP.search(x.get_text())):
+            nodes.append(x); x = x.next_sibling
+        li = soup.new_tag('li', attrs={'id': f'n-{n}'})
+        lab = p.find('a', class_='n')
+        if lab is None:
+            lab = soup.new_tag('a', attrs={'class': 'n'})
+            for t in p.find_all(string=True):
+                if t.strip():
+                    t.replace_with(LABEL.sub('', t, count=1)); break
+        lab.extract(); lab.string = roman(n); lab['href'] = f'#r-{n}'
+        li.append(lab); div = soup.new_tag('div'); li.append(div)
+        del p['id']; p['class'] = [c for c in p.get('class', []) if c != 'endnote'] or None
+        if p.get('class') is None: del p['class']
+        for nd in nodes: div.append(nd.extract())
+        ol.append(li)
+
 LABEL = re.compile(r'^\s*(\d{1,3})\s*\.\s*')
 
 def footnotes(body, soup):
@@ -83,29 +125,39 @@ def footnotes(body, soup):
         s.clear(); s['class'] = ['fn']
         if n in found:
             a = soup.new_tag('a', attrs={'href': f'#n-{n}'})
-            if n not in seen: a['id'] = f'r-{n}'; seen.add(n)
             a.string = roman(n); s.append(a)
         else:
             s.string = roman(n)
-    # "see endnote 28" / "see footnote #1 above": roman numeral linked to the note
+    # "(see footnote #1)", "; see endnote 28)", "See footnote 1 above." -> superscript markers like the rest of the site
     for t in xrefs:
-        if t.find_parent(class_='endnote') is None and not any(int(n) in found for m in XREF.finditer(t) for n in re.findall(r'\d+', m.group(2))):
-            continue
-        parts = []; pos = 0; txt = str(t)
-        for m in XREF.finditer(txt):
-            ns = re.findall(r'\d+', m.group(2))
-            if not all(int(n) in found for n in ns): continue
-            parts.append(NavigableString(txt[pos:m.start(2)]))
-            for piece in re.split(r'(#?\d+)', m.group(2)):
-                mm = re.fullmatch(r'#?(\d+)', piece)
-                if mm:
-                    a = soup.new_tag('a', attrs={'class': 'xn', 'href': f'#n-{int(mm.group(1))}'}); a.string = roman(int(mm.group(1))); parts.append(a)
-                elif piece: parts.append(NavigableString(piece))
-            pos = m.end(2)
+        txt = str(t); parts = []; pos = 0
+        for m in XPH.finditer(txt):
+            ns = [int(n) for n in re.findall(r'\d+', m.group('nums'))]
+            if not all(n in found for n in ns): continue
+            sups_ = []
+            for n in ns:
+                sp = soup.new_tag('sup', attrs={'class': 'fn'})
+                a = soup.new_tag('a', attrs={'href': f'#n-{n}'}); a.string = roman(n); sp.append(a); sups_.append(sp)
+            if m.group('open') and m.group('close'):
+                parts.append(NavigableString(txt[pos:m.start()])); parts += sups_
+            elif m.group('close'):
+                parts.append(NavigableString(txt[pos:m.start()] + ')')); parts += sups_
+            else:
+                parts.append(NavigableString(txt[pos:m.start()]))
+                if m.group('dot') or m.start() == 0: parts += sups_
+                else: parts += sups_
+            pos = m.end()
         if not parts: continue
         parts.append(NavigableString(txt[pos:]))
         first = parts[0]; t.replace_with(first)
         for p in parts[1:]: first.insert_after(p); first = p
+    # first marker for each note gets the back-link target
+    seen = set()
+    for a in body.select('sup.fn a[href^="#n-"]'):
+        n = a['href'][3:]
+        if n not in seen: a['id'] = f'r-{n}'; seen.add(n)
+        elif a.get('id'): del a['id']
+    structure(body, soup, found)
     return len(found), max(nums)
 
 def verses(body):

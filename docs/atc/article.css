@@ -1,7 +1,9 @@
-.art .body a.n{font-family:system-ui,sans-serif;font-size:14px;font-weight:600;color:var(--acc2);margin-right:4px;text-decoration:none}
-.art .body p.endnote:target,.art .body sup.fn a:target{background:var(--hi);border-radius:4px}
+.art .body p.endnote a.n{font-family:system-ui,sans-serif;font-size:14px;font-weight:600;color:var(--acc2);margin-right:4px;text-decoration:none}
+.art .notes li:target,.art .body p.endnote:target,.art .body sup.fn a:target{background:var(--hi);border-radius:4px}
 .art .body sup.fn a{text-decoration:none}
-.art .body p.endnote,.art .body sup.fn a{scroll-margin-top:80px}
+.art .body p.endnote,.art .notes li,.art .body sup.fn a{scroll-margin-top:80px}
+.art .notes li>div>:first-child{margin-top:0}.art .notes li>div>:last-child{margin-bottom:0}.art .notes{font-size:15px;text-align:left}.art .body .notes .c,.art .body .notes p,.pop .c{text-align:left}.art .body .notes ol{padding:0;margin:0}.pop p{margin:0 0 8px}.pop p:last-child{margin:0}.pop blockquote{margin:0 0 8px 12px}.art .notes li>div p{margin:0 0 8px}
+.art .notes li>a.n{text-decoration:none}
 .art .body{font-size:17px;line-height:1.7}
 .art .body p{margin:0 0 14px}
 .art .body .c{text-align:center}
