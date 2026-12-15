@@ -1,0 +1,452 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD><meta charset="utf-8">
+   
+   <META NAME="Generator" CONTENT="Corel WordPerfect 8">
+   <META NAME="GENERATOR" CONTENT="Mozilla/4.5b2 [en] (WinNT; I) [Netscape]">
+   <TITLE>Wine_Sermon</TITLE>
+</HEAD>
+<BODY TEXT="#000000" BGCOLOR="#C0C0C0" LINK="#0000FF" VLINK="#551A8B" ALINK="#FF0000" BACKGROUND="https://web.archive.org/web/20050213021201im_/https://www.jax-inter.net/~dajohn/Weave.gif"><div style="font:14px/1.4 Georgia,serif;background:#fbf8f2;color:#1d1a16;border-bottom:1px solid #e4ddd0;padding:8px 12px;text-align:center">Mirror of <a href="https://www.atruechurch.info/falsewine1.html" style="color:#7a1f1f">atruechurch.info/falsewine1.html</a> by Darwin Fish · <a href="home.html" style="color:#7a1f1f">A True Church home</a> · <a href="../index.html#home" style="color:#7a1f1f">God's Holy Word</a></div>
+<!-- BEGIN WAYBACK TOOLBAR INSERT -->
+
+<script type="text/javascript" src="https://staticweb.archive.org/js/disclaim-element.js" ></script>
+<script type="text/javascript" src="https://staticweb.archive.org/js/graph-calc.js" ></script>
+<script type="text/javascript" src="https://staticweb.archive.org/jflot/jquery.min.js" ></script>
+<script type="text/javascript">
+//<![CDATA[
+var firstDate = 820454400000;
+var lastDate = 1325375999999;
+var wbPrefix = "http://web.archive.org/web/";
+var wbCurrentUrl = "http:\/\/www.jax-inter.net\/~dajohn\/Wine.html";
+
+var curYear = -1;
+var curMonth = -1;
+var yearCount = 16;
+var firstYear = 1996;
+var imgWidth=400;
+var yearImgWidth = 25;
+var monthImgWidth = 2;
+var trackerVal = "none";
+var displayDay = "13";
+var displayMonth = "Feb";
+var displayYear = "2005";
+var prettyMonths = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
+function showTrackers(val) {
+	if(val == trackerVal) {
+		return;
+	}
+	if(val == "inline") {
+		document.getElementById("displayYearEl").style.color = "#ec008c";
+		document.getElementById("displayMonthEl").style.color = "#ec008c";
+		document.getElementById("displayDayEl").style.color = "#ec008c";		
+	} else {
+		document.getElementById("displayYearEl").innerHTML = displayYear;
+		document.getElementById("displayYearEl").style.color = "#ff0";
+		document.getElementById("displayMonthEl").innerHTML = displayMonth;
+		document.getElementById("displayMonthEl").style.color = "#ff0";
+		document.getElementById("displayDayEl").innerHTML = displayDay;
+		document.getElementById("displayDayEl").style.color = "#ff0";
+	}
+   document.getElementById("wbMouseTrackYearImg").style.display = val;
+   document.getElementById("wbMouseTrackMonthImg").style.display = val;
+   trackerVal = val;
+}
+function getElementX2(obj) {
+	var thing = jQuery(obj);
+	if((thing == undefined) 
+			|| (typeof thing == "undefined") 
+			|| (typeof thing.offset == "undefined")) {
+		return getElementX(obj);
+	}
+	return Math.round(thing.offset().left);
+}
+function trackMouseMove(event,element) {
+
+   var eventX = getEventX(event);
+   var elementX = getElementX2(element);
+   var xOff = eventX - elementX;
+	if(xOff < 0) {
+		xOff = 0;
+	} else if(xOff > imgWidth) {
+		xOff = imgWidth;
+	}
+   var monthOff = xOff % yearImgWidth;
+
+   var year = Math.floor(xOff / yearImgWidth);
+	var yearStart = year * yearImgWidth;
+   var monthOfYear = Math.floor(monthOff / monthImgWidth);
+   if(monthOfYear > 11) {
+       monthOfYear = 11;
+   }
+   // 1 extra border pixel at the left edge of the year:
+   var month = (year * 12) + monthOfYear;
+   var day = 1;
+	if(monthOff % 2 == 1) {
+		day = 15;
+	}
+	var dateString = 
+		zeroPad(year + firstYear) + 
+		zeroPad(monthOfYear+1,2) +
+		zeroPad(day,2) + "000000";
+
+	var monthString = prettyMonths[monthOfYear];
+	document.getElementById("displayYearEl").innerHTML = year + 1996;
+	document.getElementById("displayMonthEl").innerHTML = monthString;
+	// looks too jarring when it changes..
+	//document.getElementById("displayDayEl").innerHTML = zeroPad(day,2);
+
+	var url = wbPrefix + dateString + '/' +  wbCurrentUrl;
+	document.getElementById('wm-graph-anchor').href = url;
+
+   //document.getElementById("wmtbURL").value="evX("+eventX+") elX("+elementX+") xO("+xOff+") y("+year+") m("+month+") monthOff("+monthOff+") DS("+dateString+") Moy("+monthOfYear+") ms("+monthString+")";
+   if(curYear != year) {
+       var yrOff = year * yearImgWidth;
+       document.getElementById("wbMouseTrackYearImg").style.left = yrOff + "px";
+       curYear = year;
+   }
+   if(curMonth != month) {
+       var mtOff = year + (month * monthImgWidth) + 1;
+       document.getElementById("wbMouseTrackMonthImg").style.left = mtOff + "px";
+       curMonth = month;
+   }
+}
+//]]>
+</script>
+
+<style type="text/css">body{margin-top:0!important;padding-top:0!important;min-width:800px!important;}#wm-ipp a:hover{text-decoration:underline!important;}</style>
+<div id="wm-ipp" style="display:none; position:relative;padding:0 5px;min-height:70px;min-width:800px; z-index:9000;">
+<div id="wm-ipp-inside" style="position:fixed;padding:0!important;margin:0!important;width:97%;min-width:780px;border:5px solid #000;border-top:none;background-image:url(https://staticweb.archive.org/images/toolbar/wm_tb_bk_trns.png);text-align:center;-moz-box-shadow:1px 1px 3px #333;-webkit-box-shadow:1px 1px 3px #333;box-shadow:1px 1px 3px #333;font-size:11px!important;font-family:'Lucida Grande','Arial',sans-serif!important;">
+   <table style="border-collapse:collapse;margin:0;padding:0;width:100%;"><tbody><tr>
+   <td style="padding:10px;vertical-align:top;min-width:110px;">
+   <a href="https://wayback.archive.org/web/" title="Wayback Machine home page" style="background-color:transparent;border:none;"><img src="https://staticweb.archive.org/images/toolbar/wayback-toolbar-logo.png" alt="Wayback Machine" width="110" height="39" border="0"/></a>
+   </td>
+   <td style="padding:0!important;text-align:center;vertical-align:top;width:100%;">
+
+       <table style="border-collapse:collapse;margin:0 auto;padding:0;width:570px;"><tbody><tr>
+       <td style="padding:3px 0;" colspan="2">
+       <form target="_top" method="get" action="https://wayback.archive.org/web/form-submit.jsp" name="wmtb" id="wmtb" style="margin:0!important;padding:0!important;"><input type="text" name="url" id="wmtbURL" value="http://www.jax-inter.net/~dajohn/Wine.html" style="width:400px;font-size:11px;font-family:'Lucida Grande','Arial',sans-serif;" onFocus="javascript:this.focus();this.select();" /><input type="hidden" name="type" value="replay" /><input type="hidden" name="date" value="20050213021201" /><input type="submit" value="Go" style="font-size:11px;font-family:'Lucida Grande','Arial',sans-serif;margin-left:5px;" /><span id="wm_tb_options" style="display:block;"></span></form>
+       </td>
+       <td style="vertical-align:bottom;padding:5px 0 0 0!important;" rowspan="2">
+           <table style="border-collapse:collapse;width:110px;color:#99a;font-family:'Helvetica','Lucida Grande','Arial',sans-serif;"><tbody>
+			
+           <!-- NEXT/PREV MONTH NAV AND MONTH INDICATOR -->
+           <tr style="width:110px;height:16px;font-size:10px!important;">
+           	<td style="padding-right:9px;font-size:11px!important;font-weight:bold;text-transform:uppercase;text-align:right;white-space:nowrap;overflow:visible;" nowrap="nowrap">
+               
+		                <a href="http://web.archive.org/web/20041212110829/http://www.jax-inter.net/%7edajohn/Wine.html" style="text-decoration:none;color:#33f;font-weight:bold;background-color:transparent;border:none;" title="12 Dec 2004"><strong>DEC</strong></a>
+		                
+               </td>
+               <td id="displayMonthEl" style="background:#000;color:#ff0;font-size:11px!important;font-weight:bold;text-transform:uppercase;width:34px;height:15px;padding-top:1px;text-align:center;" title="You are here: 2:12:01 Feb 13, 2005">FEB</td>
+				<td style="padding-left:9px;font-size:11px!important;font-weight:bold;text-transform:uppercase;white-space:nowrap;overflow:visible;" nowrap="nowrap">
+               
+		                <a href="http://web.archive.org/web/20050404221045/http://www.jax-inter.net/%7edajohn/Wine.html" style="text-decoration:none;color:#33f;font-weight:bold;background-color:transparent;border:none;" title="4 Apr 2005"><strong>APR</strong></a>
+		                
+               </td>
+           </tr>
+
+           <!-- NEXT/PREV CAPTURE NAV AND DAY OF MONTH INDICATOR -->
+           <tr>
+               <td style="padding-right:9px;white-space:nowrap;overflow:visible;text-align:right!important;vertical-align:middle!important;" nowrap="nowrap">
+               
+		                <a href="http://web.archive.org/web/20041212110829/http://www.jax-inter.net/%7edajohn/Wine.html" title="11:08:29 Dec 12, 2004" style="background-color:transparent;border:none;"><img src="https://staticweb.archive.org/images/toolbar/wm_tb_prv_on.png" alt="Previous capture" width="14" height="16" border="0" /></a>
+		                
+               </td>
+               <td id="displayDayEl" style="background:#000;color:#ff0;width:34px;height:24px;padding:2px 0 0 0;text-align:center;font-size:24px;font-weight: bold;" title="You are here: 2:12:01 Feb 13, 2005">13</td>
+				<td style="padding-left:9px;white-space:nowrap;overflow:visible;text-align:left!important;vertical-align:middle!important;" nowrap="nowrap">
+               
+		                <a href="http://web.archive.org/web/20050224041111/http://www.jax-inter.net/~dajohn/Wine.html" title="4:11:11 Feb 24, 2005" style="background-color:transparent;border:none;"><img src="https://staticweb.archive.org/images/toolbar/wm_tb_nxt_on.png" alt="Next capture" width="14" height="16" border="0"/></a>
+		                
+			    </td>
+           </tr>
+
+           <!-- NEXT/PREV YEAR NAV AND YEAR INDICATOR -->
+           <tr style="width:110px;height:13px;font-size:9px!important;">
+				<td style="padding-right:9px;font-size:11px!important;font-weight: bold;text-align:right;white-space:nowrap;overflow:visible;" nowrap="nowrap">
+               
+		                <a href="http://web.archive.org/web/20040109131927/http://www.jax-inter.net/~dajohn/Wine.html" style="text-decoration:none;color:#33f;font-weight:bold;background-color:transparent;border:none;" title="9 Jan 2004"><strong>2004</strong></a>
+		                
+               </td>
+               <td id="displayYearEl" style="background:#000;color:#ff0;font-size:11px!important;font-weight: bold;padding-top:1px;width:34px;height:13px;text-align:center;" title="You are here: 2:12:01 Feb 13, 2005">2005</td>
+				<td style="padding-left:9px;font-size:11px!important;font-weight: bold;white-space:nowrap;overflow:visible;" nowrap="nowrap">
+               
+                       2006
+                       
+				</td>
+           </tr>
+           </tbody></table>
+       </td>
+
+       </tr>
+       <tr>
+       <td style="vertical-align:middle;padding:0!important;">
+           <a href="https://wayback.archive.org/web/20050213021201*/http://www.jax-inter.net/~dajohn/Wine.html" style="color:#33f;font-size:11px;font-weight:bold;background-color:transparent;border:none;" title="See a list of every capture for this URL"><strong>16 captures</strong></a>
+           <div style="margin:0!important;padding:0!important;color:#666;font-size:9px;padding-top:2px!important;white-space:nowrap;" title="Timespan for captures of this URL">3 Aug 02 - 2 Aug 05</div>
+       </td>
+       <td style="padding:0!important;">
+       <a style="position:relative; white-space:nowrap; width:400px;height:27px;" href="falsewine1.html" id="wm-graph-anchor">
+       <div id="wm-ipp-sparkline" style="position:relative; white-space:nowrap; width:400px;height:27px;background-color:#fff;cursor:pointer;border-right:1px solid #ccc;" title="Explore captures for this URL">
+			<img id="sparklineImgId" style="position:absolute; z-index:9012; top:0px; left:0px;"
+				onmouseover="showTrackers('inline');" 
+				onmouseout="showTrackers('none');"
+				onmousemove="trackMouseMove(event,this)"
+				alt="sparklines"
+				width="400"
+				height="27"
+				border="0"
+				src="https://wayback.archive.org/jsp/graph.jsp?graphdata=400_27_1996:-1:000000000000_1997:-1:000000000000_1998:-1:000000000000_1999:-1:000000000000_2000:-1:000000000000_2001:-1:000000000000_2002:-1:000000010000_2003:-1:000101010100_2004:-1:110100100101_2005:1:021100010000_2006:-1:000000000000_2007:-1:000000000000_2008:-1:000000000000_2009:-1:000000000000_2010:-1:000000000000_2011:-1:000000000000"></img>
+			<img id="wbMouseTrackYearImg" 
+				style="display:none; position:absolute; z-index:9010;"
+				width="25" 
+				height="27"
+				border="0"
+				src="https://staticweb.archive.org/images/toolbar/transp-yellow-pixel.png"></img>
+			<img id="wbMouseTrackMonthImg"
+				style="display:none; position:absolute; z-index:9011; " 
+				width="2"
+				height="27" 
+				border="0"
+				src="https://staticweb.archive.org/images/toolbar/transp-red-pixel.png"></img>
+       </div>
+		</a>
+
+       </td>
+       </tr></tbody></table>
+   </td>
+   <td style="text-align:right;padding:5px;width:65px;font-size:11px!important;">
+       <a href="javascript:;" onClick="document.getElementById('wm-ipp').style.display='none';" style="display:block;padding-right:18px;background:url(https://staticweb.archive.org/images/toolbar/wm_tb_close.png) no-repeat 100% 0;color:#33f;font-family:'Lucida Grande','Arial',sans-serif;margin-bottom:23px;background-color:transparent;border:none;" title="Close the toolbar">Close</a>
+       <a href="http://faq.web.archive.org/" style="display:block;padding-right:18px;background:url(https://staticweb.archive.org/images/toolbar/wm_tb_help.png) no-repeat 100% 0;color:#33f;font-family:'Lucida Grande','Arial',sans-serif;background-color:transparent;border:none;" title="Get some help using the Wayback Machine">Help</a>
+   </td>
+   </tr></tbody></table>
+
+</div>
+</div>
+<script type="text/javascript">
+ var wmDisclaimBanner = document.getElementById("wm-ipp");
+ if(wmDisclaimBanner != null) {
+   disclaimElement(wmDisclaimBanner);
+ }
+</script>
+<!-- END WAYBACK TOOLBAR INSERT -->
+
+
+<CENTER>
+  <p><strong><a href="https://www.atruechurch.info/atruechurch website/alcohol.html">Back To A True Church Alcohol Article</a></strong></p>
+  <p>The following was written by false teacher Andy Pietrylo.</p>
+  <p><B><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="18"><FONT COLOR="#3333FF">Wine
+    and Alcohol</FONT></FONT></FONT></B>
+    <BR>
+    <I><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="8"><FONT COLOR="#CC33CC">by
+    Dr. Andy Pietrylo - Pastor</FONT></FONT></FONT></I>
+  </p>
+  <P><B><FONT POINT-SIZE="9">BIBLE BAPTIST CHURCH OF MANDARIN</FONT></B>
+  <BR><B><FONT POINT-SIZE="9">4211 Julington Creek Road</FONT></B>
+<BR><B><FONT POINT-SIZE="9">Jacksonville, Florida 32223-2001</FONT></B></CENTER>
+
+<P><BR>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Drinking alcohol is
+a very controversial issue today. Some contend that drinking is not a sin
+because Jesus drank wine. Others say that drinking is definitely a sin.
+Still some say that drinking is acceptable if did in moderation.</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">The National Institute
+on Alcohol Abuse and Alcoholism estimates there are 10 million alcoholics
+in America. This is a major problem facing our nation. Television and the
+media have shown drinking as glamorous. Yet<B> Proverbs 20:1</B> reminds
+us, <I>"Wine is a mocker, strong drink is raging: and whosoever is deceived
+thereby is not wise."</I></FONT></FONT>
+<BR>&nbsp;
+<BR>&nbsp;
+<TABLE BORDER WIDTH="40%" >
+<TR VALIGN=TOP>
+<TD><B>1. IS WINE TODAY THE SAME AS IN BIBLICAL TIMES<FONT SIZE=+1>?</FONT></B></TD>
+</TR>
+</TABLE>
+
+<P><B><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="12"><FONT COLOR="#CC0000">THEN:</FONT></FONT></FONT></B>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">The problem we now
+face is our mentality that wine is always intoxicating and fermented. This
+stems from our culture today in which this seems to be the rule. Yet we
+must consider and examine the biblical culture to be honest with our assumption.</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">When the word<I> "wine"</I>
+appears in Scripture is it the same wine we think of today? Let us examine
+the various words in Scripture for wine.</FONT></FONT>
+<P><B><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="14">Hebrew Words</FONT></FONT></B>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B><FONT COLOR="#3333FF">YAYIN</FONT></B>
+"Intoxicating, fermented wine (Genesis 9:21)."</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B><FONT COLOR="#3333FF">TIROSH</FONT></B>
+"Fresh grape juice (Proverbs 3:10)."</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B><FONT COLOR="#3333FF">SHAKAR</FONT></B>
+"Intoxicating, intensely alcoholic, strong drink (eventually referred to
+other intoxicants than wine) (Numbers 28:7)."</FONT></FONT>
+<P><B><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="14">Greek Words</FONT></FONT></B>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B><FONT COLOR="#3333FF">OINOS</FONT></B>
+"Wine (generic) - Matthew 9:17 -- unfermented, Ephesians 5:18 -- fermented."</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B><FONT COLOR="#3333FF">GLEUKOS</FONT></B>
+"Sweet wine, fresh juice (Acts 2:13)."</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">The determination
+of whether the wine spoken of is intoxicating or nonalcoholic must be made
+by the particular word as well as the context of the passage.</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Wine was drunk frequently
+in biblical times. In many places fresh water was often scarce. The climate
+of Palestine is very hot (more than 75 degrees often 100 to 110 degrees)
+and because of lack of refrigeration things would spoil quickly, especially
+juice or wine. The wine was stored by boiling the juice until the water
+was evaporated. What was left was a thick, nonintoxicating syrup or paste.</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B>Aristotle,</B>
+a Greek philosopher, spoke of wine so thick it was necessary to scrape
+it from the skins it was stored in and mix the scrapings with water.</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B>The Donovan Bible
+Commentary</B> states - <I>"In order to preserve their wines . . . the
+Romans concentrated the must or grape juice, of which they were made by
+evaporation, either spontaneous in the air or over a fire, as to render
+them thick and syrupy."</I></FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B>Smith's Bible Dictionary</B>
+tells us - <I>"It is likely that new wine was preserved in a state of must
+by placing it in jars or bottles . . . "</I></FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Unfermented wine was
+the most common wine in biblical times. It was not what we know today.
+You cannot defend wine drinking today on the basis of biblical times because
+the two are totally different.</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">There was also fermented
+wine. This would be kept as a liquid in large jugs. When served it would
+be poured into a larger bowl and mixed with water. The mixture was anywhere
+from a 20:1 ratio to a 1:1 ratio. Drinking unmixed wine was looked upon
+by Greek culture as barbaric.</FONT></FONT>
+<P><B><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="12"><FONT COLOR="#CC0000">TODAY:</FONT></FONT></FONT></B>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">In our society wine
+is associated with being always alcoholic. Notice the alcoholic content
+of popular beverages:</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Beer = 4%</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Wine = 9-11%</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Brandy = 15-20%</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Hard Liquor = 40=50%
+(80-100 proof)</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">A drink must exceed
+3.2% to be considered an alcoholic beverage. Unmixed wine in biblical days
+had a 9 - 11% content. Mixed wine at a 3:1 ratio would equal 2.25 - 2.75%.</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Considering these
+facts, is drinking wine today the same as in biblical times? NO!</FONT></FONT>
+<BR>&nbsp;
+<BR>&nbsp;
+<TABLE BORDER WIDTH="40%" >
+<TR VALIGN=TOP>
+<TD><B>2. DOES THE BIBLE PROHIBIT DRINKING OF WINE?</B></TD>
+</TR>
+</TABLE>
+
+<UL>
+<LI>
+<B><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="12"><FONT COLOR="#CC0000">YES</FONT></FONT></FONT></B></LI>
+</UL>
+<FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">There are many warnings
+and commands by God that instruct us not to drink wine. In <B>Proverbs
+23:29-35</B> we are told not even to look at alcohol.</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B>Proverbs 20:1</B>
+describe wine's deceptive effects.<I> "Wine is a mocker, strong drink is
+raging: and whosoever is deceived thereby is not wise."</I></FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B>Isaiah 5:11</B>
+says,<I> "Woe unto them that rise up early in the morning that they may
+follow strong drink; that continue until night, till wine inflame them!"</I></FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">God had forbidden
+people holding certain positions such as <B>priests</B> (Leviticus 10:9),
+<B>Nazarites</B>
+(Numbers 6:3) and <B>kings</B> (Proverbs 31:4) from drinking alcoholic
+wine. The Christian is commanded to be sober (<B>1 Peter 1:13</B>). Any
+point to which you yield yourself to the influence of alcohol you are lacking
+sobriety.</FONT></FONT>
+<UL>
+<LI>
+<B><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="12"><FONT COLOR="#CC0000">NO</FONT></FONT></FONT></B></LI>
+</UL>
+<FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">There are also many references
+which God permitted the use of wine</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Wine was used as an
+<B>offering
+to God</B> (Nehemiah 10:39; Numbers 18:12).</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Wine is spoken of
+as<B> a blessing from God</B> (Genesis 27:28).</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Wine was used in the
+<B>Lord's
+Supper</B> (John 13:36).</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">It was also used for
+<B>medical
+purposes</B> (1 Timothy 5:23, Luke 10:34 &amp; Proverbs 31:6-7).</FONT></FONT>
+<BR>&nbsp;
+<BR>&nbsp;
+<TABLE BORDER WIDTH="35%" >
+<TR VALIGN=TOP>
+<TD><B>3. WHAT POSITION SHOULD CHRISTIANS TAKE?</B></TD>
+</TR>
+</TABLE>
+
+<P><B><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="12"><FONT COLOR="#CC0000">THE
+STANDARD</FONT></FONT></FONT></B>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">We have seen that
+God strictly condemns and forbids social drinking of alcoholic wine which
+leads to drunkenness. God has always called His people to the highest moral
+standards.</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Priests, kings and
+Nazarites all abstained from alcohol. They were called to the highest standard
+because of their position. Pastors and deacons are called to this same
+standard (1 Timothy 3). God also elevates all Christians to live by a high
+standard in Christ Jesus (1 Peter 2:9).</FONT></FONT>
+<P><B><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="12"><FONT COLOR="#CC0000">THE
+DESTRUCTIVENESS</FONT></FONT></FONT></B>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Alcohol is potentially
+destructive and addictive. It is a depressant drug that actually attacks
+the brain cells and destroys them. Twenty percent of all patients admitted
+into mental hospitals have a problem with alcohol. Alcohol has caused numerous
+health and social problems. In addition to this a majority of traffic fatalities
+and accidents can be directly attributive to alcohol. Drunkenness destroys
+lives and relationships. It is not just a disease. It is a sin.</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Notice the damage
+alcohol did in the lives of these Bible characters:</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B>Noah</B> - It brought
+shame (Genesis. 9:21).</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B>Lot</B> - His daughters
+committed incest (Genesis 19:30-36).</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B>Nabal</B> - God
+killed him (1 Samuel 25:36-37).</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B>Elah</B> - Was
+murdered by Zimri (1 Kings 16:9-10).</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B>Belshazzar </B>-
+The Assyrians take his kingdom (Daniel 5)</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9"><B>The Corinthians</B>
+- During the Lord's Super God kills some (1 Corinthians 11).</FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">Some people seek their
+happiness, comfort and peace in a bottle. The Lord will always be the Christian's
+source of joy. Jesus said in <B>John 15:11</B>, <I>"These things have I
+spoken unto you that my joy might remain in you, and that your joy might
+be full." </I><B>1 John 1:4 </B>reminds us, <I>"And these things write
+we unto you, that your joy may be full."</I></FONT></FONT>
+<P><FONT FACE="Arial,Helvetica"><FONT POINT-SIZE="9">God has given us His
+Word to provide comfort and to maintain joy in our lives. The Christian's
+happiness does not come in a bottle. It comes in a book -- the Bible! Consider
+that others are watching our example. What example are we setting? <B>1
+Thessalonians 5:22</B> warns us,<I> "Abstain from all appearance of evil."</I></FONT></FONT>
+<CENTER>
+<P><A HREF="http://web.archive.org/web/20050213021201/http://users.leading.net/~dajohn/answers.html"><IMG SRC="https://web.archive.org/web/20050213021201im_/https://www.jax-inter.net/~dajohn/back_blue_arrow.gif" BORDER=0 HEIGHT=29 WIDTH=110></A>
+<BR>&nbsp;<I><FONT COLOR="#FF0000"><A HREF="http://web.archive.org/web/20050213021201/http://users.leading.net/~dajohn/bbc_m.htm">Go
+To Home Page</A></FONT></I></CENTER>
+
+<BR>&nbsp;
+<P><BR>
+<BR>
+<BR>
+<BR>
+<BR>
+</BODY>
+</HTML>
+
+
+
+
+
+<!--
+     FILE ARCHIVED ON 2:12:01 Feb 13, 2005 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 13:54:41 Nov 23, 2011.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->

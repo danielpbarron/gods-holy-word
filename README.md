@@ -29,3 +29,12 @@ To publish with GitHub Pages: Settings → Pages → Source "Deploy from a branc
 - `refs.py`: links every Scripture reference in the footnotes to its chapter and verse on the site.
 
 The scripts were run with working files under `/tmp/site`; adjust the paths to rebuild.
+
+## Mirror of atruechurch.info (`docs/atc/`)
+
+Darwin Fish's articles from www.atruechurch.info, mirrored with their images, CSS and PDFs
+(crawled December 15, 2026). Each page has a bar at the top linking to the original.
+Links to pages that could not be fetched still point at the original site.
+Footnotes that name an article (for example "He Is Holy Gods" or "The Lord Is A Man") or link to
+atruechurch.info now link to the mirrored copy. Scripts: `tools/crawl.py`, `tools/mirror.py`,
+`tools/link_articles.py`.

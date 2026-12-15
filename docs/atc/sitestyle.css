@@ -1,0 +1,120 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	background: #a6d396;
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:16px;
+}
+
+#container {
+	width:1100px;
+	margin: 0px auto;
+	margin-left: 20px auto;
+	margin-right: 20px auto;
+	padding:0px;
+}
+
+#left_sidebox {
+	width:175px;
+	float:left;
+	margin-left:6px;
+	margin-top:20px;
+}
+
+#right_sidebox {
+	width:175px;
+	float:right;
+	margin-left:6px;
+	margin-top:20px;
+}
+
+#middle_box {
+	width:800px;
+	float: left;
+	margin-left: 40px;
+	margin-top:10px;
+	padding-bottom:30px;
+}
+
+#middle_boxF {
+	width:680px;
+	float: left;
+	margin-left: 20px;
+	margin-right: 20px;
+	margin-top:10px;
+	padding-bottom:30px;
+}
+
+#longbox {
+	width:1000px;
+	margin-left:40px;
+	margin-right:30px;
+}
+
+#longboxmain {
+	width:1000px;
+	margin-left:40px;
+	margin-right:30px;
+}
+
+a:link {
+	color:#06114b;
+	border:0px;
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:16px;
+}
+
+a:visited {
+	color:#482e2d;
+}
+
+a:hover {
+	color:#482e2d;
+}
+
+h1 {
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:14px;
+	color: #06114b;
+	font-weight: normal;
+}
+
+h1 a, a:link, a:visited {
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:14px;
+	color: #06114b;
+	font-weight: normal;
+}
+
+h1 a:hover {
+	color:#482e2d;
+}
+
+
+
+h2 {
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:24px;
+}
+
+
+h3 {
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:36px;
+	color: #06114b;
+}
+
+h4 {
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:16px;
+	color:#000;
+	font-weight:bold;
+}
+
+h5 {
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:24px;
+	color: #06114b;
+	font-weight:bold;
+}
