@@ -33,8 +33,9 @@ The scripts were run with working files under `/tmp/site`; adjust the paths to r
 ## Mirror of atruechurch.info (`docs/atc/`)
 
 Darwin Fish's articles from www.atruechurch.info, mirrored with their images, CSS and PDFs
-(crawled December 15, 2026). Each page has a bar at the top linking to the original.
+(crawled December 15, 2026). Each page's text is restyled to match the site (site header, fonts,
+light and dark mode) with a link to the original; `docs/atc/articles.html` lists every page.
 Links to pages that could not be fetched still point at the original site.
 Footnotes that name an article (for example "He Is Holy Gods" or "The Lord Is A Man") or link to
-atruechurch.info now link to the mirrored copy. Scripts: `tools/crawl.py`, `tools/mirror.py`,
+atruechurch.info now link to the mirrored copy. Scripts: `tools/crawl.py`, `tools/mirror2.py` (restyle; `tools/mirror.py` was the first version),
 `tools/link_articles.py`.

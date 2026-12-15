@@ -1,0 +1,162 @@
+# Rebuild the atruechurch.info mirror in the God's Holy Word site style
+import os, re, json, html, urllib.parse, shutil
+from bs4 import BeautifulSoup, NavigableString, Comment
+RAW = '/tmp/atc/raw'; AS = '/tmp/atc/assets'; OUT = '/home/user/gods-holy-word/docs/atc'
+ORIG = 'https://www.atruechurch.info/'
+pages = set(os.listdir(RAW)); assets = {f.replace('__', '/') for f in os.listdir(AS)}
+HEADER_IMGS = {'greenbluenew.png', 'images/New/atcbannerbackhome.jpg', 'images/smallatcbanner.gif'}
+
+def dec(b):
+    try: return b.decode('utf-8')
+    except UnicodeDecodeError: return b.decode('cp1252', errors='replace')
+
+def fix_url(u, page):
+    u0 = (u or '').strip()
+    if re.match(r'^(mailto:|javascript:|#|data:|tel:)', u0, re.I): return u0
+    full = urllib.parse.urljoin(ORIG + page, u0)
+    pu = urllib.parse.urlparse(full)
+    if pu.netloc.lower() not in ('www.atruechurch.info', 'atruechurch.info'): return u0
+    path = urllib.parse.unquote(pu.path.lstrip('/'))
+    frag = ('#' + pu.fragment) if pu.fragment else ''
+    if path in ('', 'index.html'): return 'articles.html'
+    if path in pages or path in assets: return urllib.parse.quote(path) + frag
+    return full
+
+def clean_title(t):
+    t = html.unescape(re.sub(r'\s+', ' ', t or '')).strip()
+    t = re.sub(r'^A True Church\s*-\s*', '', t)
+    return t or 'A True Church'
+
+HEB = re.compile(r'([֐-׿יִ-ﭏ][֐-׿יִ-ﭏ\s־־.,]*[֐-׿יִ-ﭏ]|[א-ת])')
+GRK = re.compile(r'([Ͱ-Ͽἀ-῿][Ͱ-Ͽἀ-῿\s]*[Ͱ-Ͽἀ-῿])')
+
+def restyle(p, h, titles):
+    soup = BeautifulSoup(h, 'lxml')
+    title = clean_title(soup.title.get_text() if soup.title else p)
+    body = soup.body or soup
+    for c in body.find_all(string=lambda s: isinstance(s, Comment)): c.extract()
+    for t in body.find_all(['script', 'style', 'map', 'noscript', 'iframe', 'object', 'embed']):
+        if t.name in ('iframe', 'object', 'embed'):
+            src = t.get('src') or t.get('data') or ''
+            if 'youtube' in src or 'vimeo' in src:
+                a = soup.new_tag('a', href=src.replace('/embed/', '/watch?v=') if 'youtube.com/embed/' in src else src); a.string = 'Watch the video'
+                pp = soup.new_tag('p'); pp.append(a); t.replace_with(pp); continue
+        t.decompose()
+    for img in body.find_all('img'):
+        src = img.get('src', '')
+        if src in HEADER_IMGS or 'archive.org' in src:
+            par = img.parent; img.decompose()
+            if par and par.name in ('p', 'a', 'div') and not par.get_text(strip=True) and not par.find('img'): par.decompose()
+    for t in body.find_all(string=re.compile(r'All graphics and images are copyright of A True Church')):
+        par = t.find_parent('p')
+        (par or t).extract()
+    for f in body.find_all('font'):
+        size = (f.get('size') or '').strip()
+        if size in ('+2', '+3', '+4', '5', '6', '7'):
+            f.name = 'span'; f.attrs = {'class': 'big'}
+        elif size in ('+1', '4'):
+            f.name = 'span'; f.attrs = {'class': 'mid'}
+        else:
+            f.unwrap()
+    for t in body.find_all(True):
+        keep = {}
+        a = t.attrs
+        if t.name == 'a':
+            if a.get('href'): keep['href'] = fix_url(a['href'], p)
+            if a.get('name'): keep['id'] = a['name']
+            if a.get('id'): keep['id'] = a['id']
+        elif t.name == 'img':
+            keep['src'] = fix_url(a.get('src', ''), p); keep['alt'] = a.get('alt', '')
+            keep['loading'] = 'lazy'
+        elif t.name in ('td', 'th') and a.get('colspan'): keep['colspan'] = a['colspan']
+        elif t.name == 'span' and a.get('class'): keep['class'] = a['class']
+        if a.get('id') and 'id' not in keep: keep['id'] = a['id']
+        if (a.get('align') or '').lower() == 'center' or 'text-align: center' in (a.get('style') or '').replace('text-align:center', 'text-align: center'):
+            keep['class'] = (keep.get('class') or []) + ['c'] if isinstance(keep.get('class'), list) else ['c']
+        t.attrs = keep
+    # drop now-empty wrappers at the very top
+    inner = ''.join(str(x) for x in body.contents)
+    # wrap Hebrew/Greek runs in text (not inside tags)
+    parts = re.split(r'(<[^>]+>)', inner)
+    for i, s in enumerate(parts):
+        if s.startswith('<'): continue
+        s = HEB.sub(r'<span class="he" lang="he" dir="rtl">\1</span>', s)
+        s = GRK.sub(r'<span class="gr" lang="grc">\1</span>', s)
+        parts[i] = s
+    inner = ''.join(parts)
+    inner = re.sub(r'(<p[^>]*>\s*(&nbsp;|\xa0|\s)*</p>\s*)+', '', inner)
+    inner = re.sub(r'<h2[^>]*>\s*(&nbsp;|\xa0)?\s*</h2>', '', inner)
+    return title, inner
+
+TEMPLATE = '''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} · A True Church · God's Holy Word</title>
+<link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Noto+Serif+Hebrew:wght@400&family=Noto+Serif:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="article.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+  <a class="brand" href="../index.html#home">God's Holy Word</a>
+  <a href="../index.html#books">Books</a>
+  <a href="../index.html#about">About</a>
+  <a href="articles.html">Articles</a>
+</div></header>
+<main><div class="read art">
+<p class="crumbs"><a href="articles.html">Articles</a> · by Darwin Fish, A True Church · <a href="{orig}">original at atruechurch.info</a></p>
+<h1 class="book">{title}</h1>
+<div class="body">{body}</div>
+</div></main>
+<footer class="site">Darwin Fish, A True Church · P. O. Box 130, Moodys, OK 74444, USA · 1-800-HOW-TRUE · <a href="https://www.atruechurch.info">atruechurch.info</a> · <a href="https://www.800howtrue.com">800howtrue.com</a><br>Mirrored from <a href="{orig}">{origshort}</a>. All graphics and images are copyright of A True Church.</footer>
+</body>
+</html>
+'''
+CSS = '''.art .body{font-size:17px;line-height:1.7}
+.art .body p{margin:0 0 14px}
+.art .body .c{text-align:center}
+.art .body .big{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;line-height:1.15;font-weight:700;margin:24px 0 8px}
+.art .body .big .he,.art .body .he.big{font-family:'Noto Serif Hebrew',serif;font-weight:400}
+.art .body .mid{font-size:19px;font-weight:600}
+.art .body h1,.art .body h2,.art .body h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.15;margin:28px 0 10px}
+.art .body h1{font-size:34px}.art .body h2{font-size:28px}.art .body h3{font-size:23px}
+.art .body blockquote{margin:12px 0 16px;padding:4px 0 4px 18px;border-left:3px solid var(--acc)}
+.art .body img{max-width:100%;height:auto;border-radius:4px}
+.art .body table{border-collapse:collapse;max-width:100%;display:block;overflow-x:auto;margin:12px 0}
+.art .body td,.art .body th{padding:6px 8px;border:1px solid var(--rule);vertical-align:top}
+.art .body ul,.art .body ol{padding-left:1.4em}
+.art .body hr{border:0;border-top:1px solid var(--rule);margin:24px 0}
+.art .body sup{font-size:12px;line-height:0}
+.list{columns:2 300px;column-gap:32px;padding:0;list-style:none}
+.list li{break-inside:avoid;margin:0 0 6px}
+.list small{color:var(--mute)}
+'''
+
+def main():
+    if os.path.isdir(OUT): shutil.rmtree(OUT)
+    os.makedirs(OUT)
+    open(f'{OUT}/article.css', 'w').write(CSS)
+    titles = {}
+    for p in sorted(pages):
+        h = dec(open(f'{RAW}/{p}', 'rb').read())
+        title, body = restyle(p, h, titles)
+        titles[p] = title
+        orig = ORIG + urllib.parse.quote(p)
+        out = TEMPLATE.format(title=html.escape(title), body=body, orig=orig, origshort='atruechurch.info/' + html.escape(p))
+        open(f'{OUT}/{p}', 'w', encoding='utf-8').write(out)
+    for a in assets:
+        dst = f'{OUT}/{a}'; os.makedirs(os.path.dirname(dst), exist_ok=True)
+        shutil.copy(f'{AS}/{a.replace("/", "__")}', dst)
+    # article list
+    items = sorted(((t, p) for p, t in titles.items() if p != 'index.html'), key=lambda x: x[0].lower().lstrip('"\''))
+    li = ''.join(f'<li><a href="{urllib.parse.quote(p)}">{html.escape(t)}</a></li>' for t, p in items)
+    body = (f'<p>Articles by Darwin Fish from <a href="https://www.atruechurch.info">atruechurch.info</a>, mirrored here on December 15, 2026. '
+            f'Start with <a href="home.html">the A True Church home page</a>, <a href="whatmustido.html">What Must I Do To Be Saved?</a> '
+            f'or <a href="heisholygods.html">He Is Holy Gods</a>.</p><ul class="list">{li}</ul>')
+    open(f'{OUT}/articles.html', 'w').write(TEMPLATE.format(title='Articles', body=body, orig=ORIG, origshort='atruechurch.info'))
+    json.dump(titles, open('/tmp/atc/titles_clean.json', 'w'), indent=0)
+    print(len(titles), 'pages')
+main()

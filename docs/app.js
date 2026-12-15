@@ -92,7 +92,7 @@ function about() {
   <p>Volume 1 closes with the appendix "He is Holy Gods." Darwin Fish publishes it on his site; read the <a href="atc/heisholygods.html">mirrored copy here</a> or the original at <a href="https://www.atruechurch.info/heisholygods.html">atruechurch.info/heisholygods.html</a>.</p>
   <h2 class="t">Claude's renderings</h2>
   <div class="note-box">The books Darwin has not yet translated (1 Chronicles through Malachi, and 1 Corinthians through Revelation) are Claude's renderings, written to follow the conventions of his translation as closely as possible: the Hebrew and Greek word order, "Gods" for אֱלֹהִים, "Yehvah," "Joshua," lowercase pronouns for God, and footnotes on the original words in his manner. Each book opens with a note on how it was made. They are not Darwin Fish's translation and should not be quoted as his work.</div>
-  <p>The <a href="atc/home.html">articles from atruechurch.info</a> are mirrored on this site, and footnotes that name an article link to the mirrored copy.</p>
+  <p>The <a href="atc/articles.html">articles from atruechurch.info</a> are mirrored on this site, and footnotes that name an article link to the mirrored copy.</p>
   <p>Hebrew words in a few of Darwin's footnotes are shown as small images taken from the printed volumes, so that their vowel points appear exactly as printed.</p></div>`;
 }
 function chapterGrid(b) {
