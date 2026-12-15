@@ -2,6 +2,7 @@
 const app = document.getElementById('app');
 let BOOKS = [], BY = {};
 const cache = {};
+const roman = n => { n = +n; let r = ''; for (const [v, t] of [[1000,'m'],[900,'cm'],[500,'d'],[400,'cd'],[100,'c'],[90,'xc'],[50,'l'],[40,'xl'],[10,'x'],[9,'ix'],[5,'v'],[4,'iv'],[1,'i']]) while (n >= v) { r += t; n -= v; } return r; };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ABBR = {gen:'genesis',ge:'genesis',gn:'genesis',ex:'exodus',exo:'exodus',exod:'exodus',lev:'leviticus',le:'leviticus',lv:'leviticus',num:'numbers',nu:'numbers',nm:'numbers',deut:'deuteronomy',dt:'deuteronomy',de:'deuteronomy',deu:'deuteronomy',josh:'joshua',jos:'joshua',judg:'judges',jdg:'judges',jg:'judges',ru:'ruth',rut:'ruth',
  '1sam':'1-samuel','1sa':'1-samuel','2sam':'2-samuel','2sa':'2-samuel','1kgs':'1-kings','1ki':'1-kings','1kin':'1-kings','2kgs':'2-kings','2ki':'2-kings','2kin':'2-kings','1chr':'1-chronicles','1ch':'1-chronicles','2chr':'2-chronicles','2ch':'2-chronicles',ezr:'ezra',neh:'nehemiah',ne:'nehemiah',esth:'esther',est:'esther',jb:'job',
@@ -121,7 +122,7 @@ async function chapter(r) {
   const i = BOOKS.indexOf(b);
   const prev = ch.n > 1 ? [b, ch.n - 1] : i > 0 ? [BOOKS[i - 1], BOOKS[i - 1].c] : null;
   const next = ch.n < b.c ? [b, ch.n + 1] : i < BOOKS.length - 1 ? [BOOKS[i + 1], 1] : null;
-  const fnsup = refs => refs.map(n => `<sup class="fn"><a data-n="${n}">${n}</a></sup>`).join('');
+  const fnsup = refs => refs.map(n => `<sup class="fn"><a data-n="${n}">${roman(n)}</a></sup>`).join('');
   let head = '';
   if (ch.n === 1) head = `<h1 class="book">${esc(b.n)}${fnsup(d.title_refs || [])}</h1>${d.sub ? `<p class="sub">${esc(d.sub[0])}${fnsup(d.sub[1] || [])}</p>` : ''}`;
   else head = `<h1 class="book">${esc(b.n)} ${ch.n}</h1>`;
@@ -135,9 +136,10 @@ async function chapter(r) {
     if (first) { first = false; if (p.t === 'p') h = `<span class="chnum" aria-hidden="true">${ch.n}</span>` + h; }
     return h;
   }).join('');
-  const notes = ch.notes.length ? `<section class="notes" aria-label="Footnotes"><h3>Footnotes to ${esc(b.n)} ${ch.n}${b.d ? '' : ' (Claude\'s notes)'}</h3><ol>${ch.notes.map(([n, h]) => `<li id="fn-${n}"><a class="n" data-back="${n}">${n}</a><div>${h}</div></li>`).join('')}</ol></section>` : '';
+  const notes = ch.notes.length ? `<section class="notes" aria-label="Footnotes"><h3>Footnotes to ${esc(b.n)} ${ch.n}${b.d ? '' : ' (Claude\'s notes)'}</h3><ol>${ch.notes.map(([n, h]) => `<li id="fn-${n}"><a class="n" data-back="${n}">${roman(n)}</a><div>${h}</div></li>`).join('')}</ol></section>` : '';
   const nav = `<nav class="pn">${prev ? `<a href="#${prev[0].s}-${prev[1]}">← ${esc(prev[0].n)} ${prev[1]}</a>` : '<span></span>'}<a href="#${b.s}">All chapters</a>${next ? `<a href="#${next[0].s}-${next[1]}">${esc(next[0].n)} ${next[1]} →</a>` : '<span></span>'}</nav>`;
   app.innerHTML = sprite(d, `<div class="read"><p class="crumbs"><a href="#home">Home</a> / <a href="#${b.s}">${esc(b.n)}</a></p>${head}${label(b)}<article class="chapter">${body}</article>${notes}${nav}</div>`);
+  app.querySelectorAll('.chapter sup.fn a[data-n]').forEach(a => { a.textContent = roman(a.dataset.n); });
   if (r.v) {
     const v = app.querySelector(`.chapter #v${r.v}`);
     if (v) { v.classList.add('on'); v.scrollIntoView({block: 'center'}); }
@@ -153,7 +155,7 @@ app.addEventListener('click', e => {
     if (!li) return;
     closePop();
     pop = document.createElement('div'); pop.className = 'pop';
-    pop.innerHTML = `<span class="n">${esc(n)}</span>${li.querySelector('div').innerHTML} <a href="#" class="go" data-n="${esc(n)}">Show in notes</a>`;
+    pop.innerHTML = `<span class="n">${roman(n)}</span>${li.querySelector('div').innerHTML} <a href="#" class="go" data-n="${esc(n)}">Show in notes</a>`;
     document.body.appendChild(pop);
     const r = a.getBoundingClientRect();
     const w = pop.offsetWidth;

@@ -60,7 +60,7 @@ sup.fn a{color:var(--acc2);cursor:pointer;padding:0 1px}
 .notes{border-top:1px solid var(--rule);margin-top:28px;padding-top:12px;font-size:15px;line-height:1.6}
 .notes h3{font-size:14px;color:var(--mute);font-weight:600;margin:0 0 8px;font-family:system-ui,sans-serif;text-transform:none}
 .notes ol{list-style:none;padding:0;margin:0}
-.notes li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:4px;padding:4px 6px;border-radius:6px;overflow-wrap:anywhere}
+.notes li{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:4px;padding:4px 6px;border-radius:6px;overflow-wrap:anywhere}
 .notes li>a.n{font-family:system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--acc2);cursor:pointer;text-align:right;padding-right:6px}
 .notes li.on{background:var(--hi)}
 .pn{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;flex-wrap:wrap}
