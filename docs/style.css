@@ -63,7 +63,7 @@ sup.fn a{color:var(--acc2);cursor:pointer;padding:0 1px}
 .notes li{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:4px;padding:4px 6px;border-radius:6px;overflow-wrap:anywhere}
 .notes li>a.n{font-family:system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--acc2);cursor:pointer;text-align:right;padding-right:6px}
 .notes li.on{background:var(--hi)}
-.pn{display:flex;justify-content:space-between;gap:12px;margin:36px 0 0;flex-wrap:wrap}
+.pn{display:flex;justify-content:space-between;gap:12px;margin:28px 0 0;flex-wrap:wrap}
 .pn a{padding:10px 16px;border:1px solid var(--rule);border-radius:8px;background:var(--paper)}
 .he{font-family:'Noto Serif Hebrew','SBL Hebrew',serif;font-size:1.15em}
 .gr{font-family:'Noto Serif','Gentium Plus',serif}
