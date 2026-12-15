@@ -27,10 +27,12 @@ for full, ab in ABBR.items():
     for a in ab.split():
         ABB[a] = full
         if a[0].isdigit(): ABB[a[0] + ' ' + a[1:]] = full
+UPPER = {k.upper(): v for k, v in list(ALIAS.items()) + list(ABB.items())}
 def book_of(name):
     name = re.sub(r'\s+', ' ', name.replace('\u00a0', ' ')).rstrip('.')
-    return ALIAS.get(name) or ABB[name]
-BA = '|'.join(sorted([re.escape(a) + r'\.?' for a in ABB] + [re.escape(b) for b in ALIAS], key=len, reverse=True))
+    return ALIAS.get(name) or ABB.get(name) or UPPER[name]
+BA = '|'.join(sorted([re.escape(a) + r'\.?' for a in ABB] + [re.escape(b) for b in ALIAS]
+                     + [re.escape(a.upper()) + r'\.?' for a in ABB] + [re.escape(b.upper()) for b in ALIAS], key=len, reverse=True))
 B = '|'.join(sorted(map(re.escape, ALIAS), key=len, reverse=True))
 NBSP = r'(?:(?:[ \u00a0]|\n\s*)+)'
 PAT = re.compile(r'(?P<full>(?:(?P<book>(?<![\w])(?:' + BA + r'))' + NBSP + r')?(?<![A-Za-z\d])(?P<c>\d+):' + NBSP + r'?(?P<v>\d+)(?:[a-c])?(?:[-–](?P<e>\d+(?::\d+)?))?(?![\d:]))'
