@@ -34,23 +34,22 @@ def site_links(el):
     return el
 
 NOTE_ID = [0]
+ALL_NOTES = []
 def darwin(book, ch, v1, v2=None, ref=None, fix=None):
-    """A quote from Darwin's translation, with its footnotes under it."""
+    """A quote from Darwin's translation, its footnotes go in the list at the end."""
     soup, ns = ed.passage(book, ch, v1, v2)
     html = str(soup).strip()
     if fix:
         for a, b in fix: html = html.replace(a, b)
-    notes = []
-    for k, n in enumerate(ns, 1):
-        NOTE_ID[0] += 1; nid = NOTE_ID[0]
+    for n in ns:
+        NOTE_ID[0] += 1; nid = k = NOTE_ID[0]
         html = re.sub(rf'<sup class="fn"><a href="#fn{n}" id="r{n}">{n}</a></sup>',
                       f'</b><sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(k)}</a></sup><b>', html, count=1)
         li = ed.note(book, n); site_links(li)
         body = li.decode_contents().strip()
-        notes.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(k)}</a><div><p>{body}</p></div></li>')
+        ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(k)}</a><div><p>{body}</p></div></li>')
     ref = ref or f'{book} {ch}:{v1}' + (f'-{v2}' if v2 and v2 != v1 else '')
     q = f'<blockquote><p><b>{html}</b> (<a class="ref" href="{site(book, ch, v1)}">{ref}</a>)</p>'
-    if notes: q += f'<ol class="qnotes">{"".join(notes)}</ol>'
     q = q.replace('<b></b>', '').replace('<b> </b>', ' ')
     return q + '</blockquote>'
 
@@ -176,6 +175,7 @@ page = f'''<!DOCTYPE html>
 <h1 class="book">Techno-Puritanism Is A False Religion</h1>
 <div class="body">
 {body}
+<section aria-label="Footnotes" class="notes"><h3>Footnotes</h3><ol>{"".join(ALL_NOTES)}</ol></section>
 </div>
 </div></main>
 <script src="../../atc/atc.js"></script>
