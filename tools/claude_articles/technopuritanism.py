@@ -149,7 +149,7 @@ page = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Techno-Puritanism Is A False Religion · God's Holy Word</title>
+<title>Deus Ex Machina: Techno-Puritanism Is A False Religion · God's Holy Word</title>
 <link href="data:," rel="icon"/>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&amp;family=Noto+Serif+Hebrew:wght@400&amp;family=Noto+Serif:wght@400&amp;display=swap" rel="stylesheet"/>
 <link href="../../style.css" rel="stylesheet"/>
@@ -172,7 +172,8 @@ page = f'''<!DOCTYPE html>
 </div></header>
 <main><div class="read art">
 <p class="crumbs"><a href="../../atc/articles/">Articles</a> · by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish</p>
-<h1 class="book">Techno-Puritanism Is A False Religion</h1>
+<h1 class="book">Deus Ex Machina</h1>
+<p class="sub">Techno-Puritanism Is A False Religion</p>
 <div class="body">
 {body}
 <section aria-label="Footnotes" class="notes"><h3>Footnotes</h3><ol>{"".join(ALL_NOTES)}</ol></section>
