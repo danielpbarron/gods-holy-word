@@ -237,6 +237,7 @@ TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel:
 HEADING_TITLE = {'horses.html', 'rockwood.html'}  # Daniel: the large heading is the real title (page title is the short name)
 KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
 SPLIT = []
+JOINED = []
 EPI = []
 MERGED = []
 def dedupe_title(soup, body, name=''):
@@ -550,6 +551,28 @@ def wrap_epigraphs(body, name=''):
     if n: EPI.append((name, n))
     return n
 
+def join_split_bigs(body):
+    """Large type applied letter by letter ("<b>A</b><span class=big>cquire</span>") breaks a word across lines,
+    because large type is set as its own line: let the whole heading be large instead."""
+    n = 0
+    for big in list(body.select('.big')):
+        if big.parent is None: continue
+        t = big.get_text()
+        if not t or not re.match(r'\w', t): continue
+        prev = big.find_previous(string=True)
+        if prev is None or not re.search(r'\w$', str(prev)): continue
+        block = big.find_parent(['p', 'h1', 'h2', 'h3', 'h4', 'div', 'td'])
+        if block is None or block.name == 'div' and len(block.get_text()) > 300: continue
+        for b in block.select('.big'): b.unwrap()
+        cls = block.get('class') or []
+        if block.name not in ('h1', 'h2', 'h3', 'h4') and 'big' not in cls: block['class'] = cls + ['bigblock']
+        # a date line after the heading stays small
+        for t2 in block.find_all(string=re.compile(r'^\s*Last edited', re.I)):
+            sm = body.new_tag('span', attrs={'class': 'small'}); t2.wrap(sm)
+            sm.insert_before(body.new_tag('br'))
+        n += 1
+    return n
+
 def main():
     report = []
     for f in sorted(glob.glob(f'{OUT}/*.html')):
@@ -568,6 +591,7 @@ def main():
         unwrap_layout_quotes(body)
         MERGED.append(merge_links(body))
         lift_see_also(body)
+        JOINED.append((name, join_split_bigs(body)))
         dedupe_title(soup, body, name)
         got, mx = footnotes(body, soup)
         if name != 'contactus.html': drop_contact(body)
@@ -649,6 +673,7 @@ def main():
     for r in report: print(*r)
     print('quotes split:', sum(x[1] for x in SPLIT), 'in', sum(1 for x in SPLIT if x[1]), 'pages')
     print('epigraphs:', EPI)
+    print('bigs joined:', [x for x in JOINED if x[1]])
     print('links merged:', sum(MERGED))
     print('titles deduped:', len(DEDUPED))
     for x in FUZZY: print('  fuzzy:', *x)
