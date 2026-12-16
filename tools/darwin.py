@@ -2,7 +2,7 @@
 import json, re, sys, html as H
 sys.path.insert(0, '/tmp/site/scripts')
 from lines import page_lines
-from conv import heb, grk, HEB_MARK
+from conv import heb, grk, graeca, HEB_MARK
 
 BOOKS1 = ['Genesis','Exodus','Leviticus','Numbers','Deuteronomy','Joshua','Judges','Ruth','1 Samuel','2 Samuel','1 Kings','2 Kings']
 BOOKS2 = ['Matthew','Mark','Luke','John','Acts','Romans']
@@ -65,7 +65,7 @@ def run_html(r):
         s = ('' if not r.get('lead') else ' ') + f'<span class="he" lang="he" dir="rtl">{esc(core)}</span>' + (' ' if r.get('trail') else '')
         return s
     if f in GRKFONTS:
-        return f'<span class="gr" lang="grc">{esc(grk(t))}</span>'
+        return f'<span class="gr" lang="grc">{esc(graeca(t) if f == "GraecaII" else grk(t))}</span>'
     if f == 'HEBIMG':
         return re.sub(r'\u27e6(\w+)\u27e7', lambda m: f' <img class="hx" data-f="{m.group(1)}" alt="Hebrew"> ', t)
     if f == 'SUP':

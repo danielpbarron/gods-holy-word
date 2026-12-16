@@ -44,14 +44,16 @@ def heb(s):
     # holem before vav with no vowel -> holem-vav
     return unicodedata.normalize('NFC', t)
 
-GRK = {'a':'α','b':'β','g':'γ','d':'δ','e':'ε','z':'ζ','h':'η','q':'θ','i':'ι','k':'κ','l':'λ','m':'μ','n':'ν',
- 'x':'ξ','o':'ο','p':'π','r':'ρ','s':'σ','v':'ς','j':'ς','t':'τ','u':'υ','f':'φ','c':'χ','y':'ψ','w':'ω'}
-def grk(s):
+# OLBGRK (Online Bible Greek): y = θ, q = ψ (Darwin's notes write θεός as "yeov", παρθένος as "paryenov")
+GRK = {'a':'α','b':'β','g':'γ','d':'δ','e':'ε','z':'ζ','h':'η','y':'θ','i':'ι','k':'κ','l':'λ','m':'μ','n':'ν',
+ 'x':'ξ','o':'ο','p':'π','r':'ρ','s':'σ','v':'ς','j':'ς','t':'τ','u':'υ','f':'φ','c':'χ','q':'ψ','w':'ω'}
+def grk(s, table=None):
+    table = table or GRK
     out = []
     for i, ch in enumerate(s):
         lo = ch.lower()
-        if lo in GRK:
-            g = GRK[lo]
+        if lo in table:
+            g = table[lo]
             if ch.isupper(): g = g.upper() if g != 'ς' else 'Σ'
             out.append(g)
         else:
@@ -62,7 +64,8 @@ def grk(s):
     return t
 GRAECA = dict(GRK); GRAECA.update({'q':'θ','c':'χ','x':'ξ','y':'ψ','w':'ω','h':'η','u':'υ'})
 def graeca(s):
-    return grk(s)
+    # GraecaII really does use q = θ and y = ψ
+    return grk(s, GRAECA)
 
 HEB_RE = re.compile(r'[֐-׿יִ-ﭏ]')
 def visual_heb_unicode(s):
