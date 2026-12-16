@@ -40,7 +40,7 @@ def trie_re(words):
         d[''] = True
     def build(d):
         end = '' in d
-        alts = [re.escape(ch) + build(sub) for ch, sub in sorted(d.items()) if ch != '']
+        alts = [(r'[ \u00a0\t\n\r]+' if ch == ' ' else re.escape(ch)) + build(sub) for ch, sub in sorted(d.items()) if ch != '']
         if not alts: return ''
         body = alts[0] if len(alts) == 1 else '(?:' + '|'.join(alts) + ')'
         return '(?:' + body + ')?' if end else body
@@ -48,7 +48,7 @@ def trie_re(words):
 _names = set(ALIAS) | set(ABB) | {k.upper() for k in ALIAS} | {k.upper() for k in ABB}
 _abbr = set(ABB) | {k.upper() for k in ABB}
 BA = '(?:' + trie_re(_names) + ')' + '\\.?'
-B = '|'.join(sorted(map(re.escape, ALIAS), key=len, reverse=True))
+B = '|'.join(sorted(map(re.escape, ALIAS), key=len, reverse=True)).replace('\\ ', r'[ \u00a0\t\n\r]+')
 NBSP = r'(?:[ \u00a0\n\t\r]+)'
 PAT = re.compile(r'(?P<full>(?:(?P<book>(?<![\w])(?:' + BA + r'))' + NBSP + r')?(?<![A-Za-z\d])(?P<c>\d+):' + NBSP + r'?(?P<v>\d+)(?:[a-c])?(?:[-–](?P<e>\d+(?::\d+)?))?(?![\d:]))'
                  r'|(?P<onech>(?<![\w])(?:Obadiah|Philemon|2 John|3 John|Jude)' + NBSP + r')(?P<ov>\d+)(?![\d:])'
@@ -84,9 +84,9 @@ def link(t, cur_book, cur_ch):
             ch, v = m.group('c'), m.group('v')
             ctx_book, ctx_ch = bk, ch
         elif m.group('onech'):
-            bk = ALIAS[m.group('onech').strip()]; ch = '1'; v = m.group('ov'); ctx_book, ctx_ch = bk, ch
+            bk = book_of(m.group('onech').strip()); ch = '1'; v = m.group('ov'); ctx_book, ctx_ch = bk, ch
         elif m.group('chonly'):
-            bk = ALIAS[m.group('chonly').strip()]; ch = m.group('cc'); v = None
+            bk = book_of(m.group('chonly').strip()); ch = m.group('cc'); v = None
             if bk in ONECH: ch, v = '1', m.group('cc')
             ctx_book, ctx_ch = bk, None
             if not ctx_ch: ctx_book = bk

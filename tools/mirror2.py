@@ -141,6 +141,7 @@ CSS = '''.art .body p.endnote a.n{font-family:system-ui,sans-serif;font-size:14p
 .art h1.book a.ref{white-space:nowrap}
 .art .body blockquote{margin:12px 0 16px;padding:4px 0 4px 18px;border-left:3px solid var(--acc)}
 .art .body .c blockquote,.art .body blockquote.c{border-left:0;padding-left:0;margin-left:24px;margin-right:24px}
+.art .body .c blockquote.v{border-left:3px solid var(--acc);padding-left:18px;margin-left:0;margin-right:0;text-align:left}
 .art .body blockquote blockquote{border-left:0;padding-left:0}
 .art .body img{max-width:100%;height:auto;border-radius:4px}
 .art .body table{border-collapse:collapse;max-width:100%;display:block;overflow-x:auto;margin:12px 0}

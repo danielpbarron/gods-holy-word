@@ -366,7 +366,7 @@ def verses(body):
 def _cites(p):
     """A paragraph that is a bold Scripture quote ending with its reference, e.g. "**text** (Psalm 5:5)"."""
     if p.name != 'p': return False
-    t = ' '.join(p.get_text().split())
+    t = ' '.join(''.join(x for x in p.find_all(string=True) if not x.find_parent('sup')).split())
     if not re.search(r'\)\s*[.;:]?$', t): return False
     i = t.rfind('(')
     if i < 0 or not any(' '.join(a.get_text().split()) in t[i:] for a in p.select('a.ref')): return False
@@ -386,12 +386,36 @@ def split_quotes(body):
             if len(kids) == 1 and kids[0].name == 'div': box = kids[0]; chain.append(box)
             else: break
         if not kids or any(getattr(k, 'name', None) is None for k in kids): continue
+        # one paragraph holding several quotes split by <br>: "**text** (1 John 4:8)<br>**text** (1 John 4:16)"
+        for k in list(kids):
+            if k.name != 'p' or not k.find('br', recursive=False): continue
+            segs = [[]]
+            for c in list(k.contents):
+                if getattr(c, 'name', None) == 'br': segs[-1].append(c); segs.append([])
+                else: segs[-1].append(c)
+            parts = []
+            for sg in segs:
+                t = body.new_tag('p')
+                for c in sg: t.append(c.extract())
+                if parts and not _cites(parts[-1]):
+                    for c in list(t.contents): parts[-1].append(c)
+                else: parts.append(t)
+            parts = [x for x in parts if x.get_text().strip()]
+            if len(parts) < 2: 
+                for c in [c for x in parts for c in list(x.contents)]: k.append(c)
+                continue
+            for x in parts:
+                while x.contents and getattr(x.contents[-1], 'name', None) == 'br' or (x.contents and not str(x.contents[-1]).strip() and getattr(x.contents[-1], 'name', None) is None): x.contents[-1].extract()
+                if k.attrs: x.attrs = dict(k.attrs)
+            k.insert_before(*parts); k.decompose()
+        kids = [c for c in box.children if getattr(c, 'name', None) or str(c).strip()]
         groups = [[]]
         for k in kids:
             groups[-1].append(k)
             if _cites(k): groups.append([])
         groups = [g for g in groups if g]
-        if len(groups) < 2: continue
+        tops = [q]
+        if len(groups) < 2: groups = groups[:1]
         prev = q
         for g in groups[1:]:
             top = None; inner = None
@@ -401,9 +425,20 @@ def split_quotes(body):
                 else: inner.append(c)
                 inner = c
             for k in g: inner.append(k.extract())
-            prev.insert_after(top); prev.insert_after('\n'); prev = top
+            prev.insert_after(top); prev.insert_after('\n'); prev = top; tops.append(top)
         n += len(groups) - 1
     return n
+
+def mark_verse_quotes(body):
+    """Centered quotes have no bar (some are notes, not quotes), but centered Scripture quotes, which Darwin
+    sets in bold, are shown like every other quote: bar, left-aligned."""
+    for t in body.find_all('blockquote'):
+        if t.find_parent('blockquote') or not t.find_parent(class_='c') or t.find(['table', 'img', 'blockquote']): continue
+        tl = len(''.join(t.get_text().split()))
+        bl = sum(len(''.join(b.get_text().split())) for b in t.find_all(['b', 'strong']) if not b.find_parent(['b', 'strong']))
+        ps = [k for k in t.find_all('p') if k.get_text().strip()]
+        if tl and (bl >= 0.6 * tl or (ps and _cites(ps[-1]))):
+            if 'v' not in (t.get('class') or []): t['class'] = (t.get('class') or []) + ['v']
 
 def main():
     report = []
@@ -429,6 +464,7 @@ def main():
         body.clear()
         for c in list(new.contents): body.append(c)
         SPLIT.append((name, split_quotes(body)))
+        mark_verse_quotes(body)
         h1 = soup.select_one('h1.book')
         if h1 is not None and not h1.select_one('a.ref'):
             # Scripture references in the title link too ("... Answer Man (2 Peter 2:1)")
