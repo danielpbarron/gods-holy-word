@@ -182,3 +182,18 @@ write('basedcamp', "One Blood: Based Camp's Pre-Adamite \"NPCs\" Deny The Word O
       "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish",
       'One Blood', f'''Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists (with his footnotes), otherwise Claude's rendering. Quotations of the episode from its <a href="{EP}">transcript</a>.''',
       sub='Based Camp\'s Pre-Adamite "NPCs" Deny The Word Of God')
+
+# The page lives one level deeper (claude/basedcamp/pre-adamites/, one article per episode; Daniel 2026-12-16),
+# and claude/basedcamp/ forwards to it for the address first published.
+_old = f'{ROOT}/claude/basedcamp/index.html'
+_new = f'{ROOT}/claude/basedcamp/pre-adamites/index.html'
+_page = open(_old, encoding='utf-8').read().replace('"../../', '"../../../').replace('"../technopuritanism/', '"../../technopuritanism/')
+os.makedirs(os.path.dirname(_new), exist_ok=True)
+open(_new, 'w', encoding='utf-8').write(_page)
+open(_old, 'w', encoding='utf-8').write('''<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><title>One Blood · God's Holy Word</title>
+<meta http-equiv="refresh" content="0; url=pre-adamites/"/><link rel="canonical" href="pre-adamites/"/>
+<script>location.replace('pre-adamites/' + location.hash)</script></head>
+<body><p>This article has moved to <a href="pre-adamites/">One Blood</a>.</p></body></html>
+''')
+print('moved to', _new)
