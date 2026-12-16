@@ -46,7 +46,36 @@ Q(rendering('', '2 Peter', 2, 1))
 P('If Christ bought those who end in destruction, then His death was for them, and the "limited" atonement is a lie. '
   'See ' + A('calvinarmin', 'Calvinism & Arminianism, Neither Are In The Truth', '#iii-limited-atonement-or-unlimited-atonement-iii') + '.')
 
-H('III', 'Calling A False Teacher "Biblical"')
+H('III', 'Can A True Believer Fall Away?')
+P('Piper teaches the Calvinist "perseverance of the saints." He writes,')
+Q(piper('There is a falling away of some believers, but if it persists, it shows that their faith was not genuine and they were not born of God.',
+        frag(FIVE, 'There is a falling away of some believers'), 'What We Believe About the Five Points of Calvinism, 1985'))
+P('It is true that God\'s elect will certainly be saved (' + r('Romans', 8, 30) + '). But Piper says that anyone who falls away '
+  'was never truly saved, and the Scripture says otherwise. Paul wrote to those who had been "called in the grace of Christ" '
+  '(' + r('Galatians', 1, 6) + '):')
+Q(rendering('', 'Galatians', 5, 4))
+P('No one can fall from where he never stood. As Darwin Fish writes, "These are those who were in the grace of God, but then were '
+  'estranged from Christ" (' + A('calvinarmin', 'Calvinism & Arminianism', '#v-perseverance-of-the-saints-or-conditional-security-see-als') + '). '
+  'This is why the Scripture warns believers:')
+Q(rendering('', '1 Corinthians', 10, 12))
+P('See ' + A('security', 'Eternal Security? Yes and No.') + '.')
+
+H('IV', 'Christian Hedonism')
+P('Piper is best known for what he calls "Christian Hedonism." He writes,')
+Q(piper('And the shortest description of Christian Hedonism is <i>God is most glorified in us when we are most satisfied in him.</i>',
+        frag('https://desiringgod.org/articles/what-is-christian-hedonism', 'the shortest description of Christian Hedonism'), 'What Is Christian Hedonism?'))
+P('Hedonism is the pursuit of pleasure, and the Scripture names those who make pleasure their aim:')
+Q(rendering('', '2 Timothy', 3, 4))
+P('The Scripture never says God is "most glorified" in man\'s satisfaction. It says the whole of man is to fear God and keep His commandments:')
+Q(rendering('', 'Ecclesiastes', 12, 13))
+P('And God is glorified not only in those who delight in Him, but also in those He destroys:')
+Q(darwin('Exodus', 14, 4))
+Q(darwin('Romans', 9, 22, 23))
+P('Pharaoh was not "satisfied" in God, yet God was glorified in him. Piper\'s slogan puts man\'s feelings at the center of God\'s glory. '
+  'The Scripture puts the fear of God there. See ' + A('fearofgod', 'The True Fear of God') + ' and '
+  + A('howcanagodoflovesendpeopletohell', 'How Can A God Of Love Send People To Hell?') + '.')
+
+H('V', 'Calling A False Teacher "Biblical"')
 P('In 2010 Piper invited Rick Warren to speak at his Desiring God national conference. Asked about it later, Piper said of Warren,')
 Q(piper('No, I don\'t think he exactly exemplifies what I\'m after. But he is biblical.', CT, 'Christianity Today, October 2010'))
 P('and, "I think he\'s been slandered." But Rick Warren\'s gospel is not the gospel of Christ (see '
@@ -54,9 +83,9 @@ P('and, "I think he\'s been slandered." But Rick Warren\'s gospel is not the gos
 Q(rendering('', '2 John', 1, 10, '2 John 10-11'))
 Q(rendering('', 'Ephesians', 5, 11))
 
-H('IV', 'Conclusion')
-P('Piper teaches that a believer can murder himself and go to heaven, he limits the death of Christ where the Scripture '
-  'does not, and he calls false teachers "biblical." Like the piper of the old tale, he plays a sweet tune, and many follow '
+H('VI', 'Conclusion')
+P('Piper teaches that a believer can murder himself and go to heaven. He limits the death of Christ where the Scripture '
+  'does not, denies that a true believer can fall from grace, puts man\'s satisfaction where the Scripture puts the fear of God, and calls false teachers "biblical." Like the piper of the old tale, he plays a sweet tune, and many follow '
   'him. But the Lord says to test every spirit (' + r('1 John', 4, 1) + '), and not to follow a voice that is not His:')
 Q(darwin('John', 10, 4, 5))
 P('See also ' + A('calvinarmin', 'Calvinism & Arminianism, Neither Are In The Truth') + ' and '
