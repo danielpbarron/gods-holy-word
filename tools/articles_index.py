@@ -16,6 +16,8 @@ def sections(f):
         if cur and '/' not in h and h.endswith('.html') and h not in out[cur]: out[cur].append(h)
     return out
 
+LIST_TITLE = {'faq.html': 'FAQ'}  # shorter name on the list (Daniel)
+
 def build():
     misc = sections('mischome.html'); ft = sections('falseteachershome.html')
     cats = [
@@ -33,7 +35,7 @@ def build():
         p = os.path.basename(f)
         if p in ('articles.html', 'index.html'): continue
         h1 = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser').select_one('h1.book')
-        titles[p] = ' '.join(h1.get_text().split()) if h1 else p
+        titles[p] = LIST_TITLE.get(p) or (' '.join(h1.get_text().split()) if h1 else p)
     skip = {'home.html', 'mischome.html', 'falseteachershome.html', 'falseteachers.html', 'passport.html', 'member.html'}  # last two: not listed (Daniel)
     placed = {}; groups = {}
     for name, pages in cats:

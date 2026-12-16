@@ -229,6 +229,7 @@ def footnotes(body, soup):
 def norm(t): return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
 
 DEDUPED = []
+TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions'}  # Daniel
 KEEP_TITLE = {'lordisaman.html'}  # the heading under the title is a subtitle, not a longer title
 def dedupe_title(soup, body, name=''):
     """Drop the article's own heading when it repeats the page title shown above it."""
@@ -340,6 +341,9 @@ def main():
         body = soup.select_one('div.body')
         if body is None: continue
         for t in body.find_all(string=lambda x: x and '<!DOCTYPE' in x): t.extract()
+        if name in TITLE_OVERRIDE and soup.select_one('h1.book'):
+            soup.select_one('h1.book').string = TITLE_OVERRIDE[name]
+            if soup.title: soup.title.string = TITLE_OVERRIDE[name] + " · A True Church · God's Holy Word"
         dedupe_title(soup, body, name)
         got, mx = footnotes(body, soup)
         if name != 'contactus.html': drop_contact(body)
