@@ -21,7 +21,7 @@ P('But this is what God said:')
 Q(darwin('Genesis', 22, 1, 2))
 Q(darwin('Genesis', 22, 11, 12))
 Q(darwin('Genesis', 22, 15, 18))
-P('"The Lord tests the righteous" (see the footnote on "tested"). God did not say Abraham gave the worst answer. He said "because you did this thing," "surely, blessing I will bless you," and "because you took heed to my voice." '
+P('"The Lord tests the righteous" (see <a href="#n-3">the footnote on "tested"</a>). God did not say Abraham gave the worst answer. He said "because you did this thing," "surely, blessing I will bless you," and "because you took heed to my voice." '
   'And to fear God is not a low thing. It is "the beginning of wisdom" (' + r('Proverbs', 9, 10) + '), and it is "the whole of man" (' + r('Ecclesiastes', 12, 13) + '; see ' + A('fearofgod', 'The True Fear of God') + ').')
 P('The episode also says,')
 Q(bc('God’s like, I’m done with you. Like, he he never talks directly to Abraham again. He always uses an intermediary', words='God’s like, I’m done with you. Like, he he never talks directly to Abraham again'))
