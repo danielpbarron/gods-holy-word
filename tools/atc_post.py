@@ -288,7 +288,7 @@ def dedupe_title(soup, body, name=''):
             while el.parent is not body and norm(el.parent.get_text()) == title: el = el.parent
             el.decompose(); DEDUPED.append(title); return
         if el.name in ('p', 'h1', 'h2', 'h3', 'div', 'blockquote', 'table') and norm(txt) != title and len(txt.strip()) > 0:
-            if title not in norm(txt)[:len(title) + 5]: return
+            if title not in norm(txt)[:len(title) + 5] and len(txt.strip()) >= 40 and title not in norm(txt)[:len(title) + 40]: return
 
 def verses(body):
     html = body.decode_contents()
