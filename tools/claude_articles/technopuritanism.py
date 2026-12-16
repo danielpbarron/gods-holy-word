@@ -29,6 +29,8 @@ def site_links(el):
             q = urllib.parse.parse_qs(urllib.parse.urlparse(h).query).get('search', [''])[0]
             m = re.match(r'^(.*?)\s+(\d+)(?::(\d+))?', q)
             if m: a['href'] = site(m.group(1), m.group(2), m.group(3)); a['class'] = 'ref'
+        elif h.startswith('https://atruechurch.info/'):
+            a['href'] = '../../atc/' + h.split('/')[-1].replace('.html', '/')
         elif h.startswith('#'):
             a.unwrap()
     return el
