@@ -388,6 +388,20 @@ def _cites_work(p):
     m = re.search(r'\(([^()]*(?:\([^()]*\)[^()]*)*)\)\s*[.;:]?$', t)
     return bool(m and len(m.group(1)) < 250 and WORK.search(m.group(1)) and len(t[:m.start()].strip()) > 0)
 
+VERSION = r'(?:\s*,?\s*(?:KJV|NKJV|NASB|NIV|ESV|ASV|YLT|ER|Majority Text|\d{4}|literal|margin|footnote|underlining added|emphasis added|italics added|bold added|[,;&]|\s)*)'
+def _cites_bare(p):
+    """A paragraph ending with nothing but a Scripture reference: "... unto the days of David (Acts 7:45 KJV)." """
+    if p.name != 'p' or not p.select('a.ref'): return False
+    t = ' '.join(''.join(x for x in p.find_all(string=True) if not x.find_parent('sup')).split())
+    m = re.search(r'\(([^()]*)\)\s*[.;:]?$', t)
+    if not m or not t[:m.start()].strip(): return False
+    rest = m.group(1)
+    for a in p.select('a.ref'): rest = rest.replace(' '.join(a.get_text().split()), ' ')
+    if not re.fullmatch(VERSION, rest, re.I): return False
+    # a verse quoted plainly: it names its version, or the verse text is in bold
+    bold = sum(len(''.join(b.get_text().split())) for b in p.find_all(['b', 'strong']) if not b.find_parent(['b', 'strong']))
+    return bool(re.search(r'\b(?:KJV|NKJV|NASB|NIV|ESV|ASV|YLT|ER)\b', rest)) or bold >= 0.6 * len(''.join(t[:m.start()].split()))
+
 def split_quotes(body):
     """Darwin often stacks several separate verse quotes in one <blockquote>; give each its own,
     breaking after every paragraph that ends with its reference."""
@@ -426,7 +440,7 @@ def split_quotes(body):
         groups = [[]]
         for k in kids:
             groups[-1].append(k)
-            if _cites(k) or _cites_work(k): groups.append([])
+            if _cites(k) or _cites_work(k) or _cites_bare(k): groups.append([])
         groups = [g for g in groups if g]
         tops = [q]
         if len(groups) < 2: groups = groups[:1]
