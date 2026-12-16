@@ -110,7 +110,7 @@ P('The Collinses say the story of Adam and Eve "does not say what you remember."
   'And in the same chapter God promised the Seed of the woman who would crush the serpent\'s head:')
 Q(darwin('Genesis', 3, 15))
 Q(darwin('Romans', 5, 18, 19))
-P('Man will not become God. God became a man, and "through the obedience of the one the many will be made righteous." See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
+P('Man will not become God. God is already a Man: "Yehvah is a man of war" (Exodus 15:3). The Son was a Man before He came (1 Corinthians 15:47), and He "became flesh" (John 1:14) as the Seed of the woman, born of a virgin, so that "through the obedience of the one the many will be made righteous." See <a href="../../atc/lordisaman/#ii-two-men">The Lord Is A Man of War</a>, sections II and <a href="../../atc/lordisaman/#viii-the-word-became-flesh-john-1-14">VIII</a>, and ' + A('whatmustido', 'What Must I Do To Be Saved?') + '.')
 
 finish('adam-eve', 'What The Garden Says: Based Camp on Adam and Eve', 'What The Garden Says',
        'Based Camp Says Genesis 3 Is Not About Sin')
