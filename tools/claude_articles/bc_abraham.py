@@ -34,7 +34,7 @@ Q(bc('I think that a lot of what the Bible is outside of what Jesus says is peop
 P('Here is what those two "not necessarily completely infallible" writers say:')
 Q(rendering('', 'Hebrews', 11, 17, ref='Hebrews 11:17-19'))
 Q(rendering('', 'James', 2, 21, ref='James 2:21-23'))
-P('Abraham offered Isaac "by faith," was "justified out of works," and "was called friend of God." Darwin\'s footnote on Genesis 22:18 says the same: "Abraham was justified by works (James 2:21-24)." '
+P('Abraham offered Isaac "by faith," was "justified out of works," and "was called friend of God." Darwin\'s footnote on ' + r('Genesis', 22, 18) + ' says the same: "Abraham was justified by works (' + r('James', 2, 21, 'James 2:21-24') + ')." '
   'To call these words the guesses of fallible men is to deny that they are the word of God:')
 Q(rendering('', '2 Timothy', 3, 16, ref='2 Timothy 3:16-17'))
 Q(darwin('John', 10, 35))
