@@ -55,6 +55,8 @@ def _ref_sub(m):
 
 _TAIL = _re_mod.compile(r'(\s*(?:[;,]|,?\s+and)\s+)(\d+):(\d+)((?:[-–]\d+)?)(?![\w:])')
 
+_CTAIL = _re_mod.compile(r'(\s*(?:,|,?\s+and)\s+)(\d{1,3})(?![\w:])')
+
 def _tails(text, sl):
     """After a reference to book `sl`, link following chapter:verse references ("; 2:1, and 38:7")."""
     out, pos = [], 0
@@ -75,8 +77,13 @@ def _linktext(text, sl):
         out.append(text[pos:m.start()]); out.append(_ref_sub(m)); pos = m.end()
         b = 'Psalms' if m.group(1) == 'Psalm' else m.group(1)
         if m.group(3) and b not in _ONE_CH:
-            t, pos = _tails(text, common.slug(b)) if False else _tails_from(text, pos, common.slug(b))
+            t, pos = _tails_from(text, pos, common.slug(b))
             out.append(t)
+        elif not m.group(3) and not m.group(5) and b not in _ONE_CH:   # Genesis 2 and 3
+            while True:
+                c = _CTAIL.match(text, pos)
+                if not c or int(c.group(2)) > 150: break
+                out.append(c.group(1) + f'<a class="ref" href="../../#{common.slug(b)}-{c.group(2)}">{c.group(2)}</a>'); pos = c.end()
     out.append(text[pos:])
     return ''.join(out)
 
