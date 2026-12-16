@@ -1,7 +1,7 @@
 # Post-process the restyled atruechurch.info mirror (docs/atc):
 #  - footnote markers and endnote labels shown as lowercase roman numerals, linked both ways
 #  - Scripture references linked to the site's chapters (../index.html#book-ch-v)
-import re, sys, glob, os
+import re, sys, glob, os, difflib
 sys.path.insert(0, '/home/user/gods-holy-word/tools')
 import refs
 from bs4 import BeautifulSoup, NavigableString
@@ -229,8 +229,9 @@ def footnotes(body, soup):
 def norm(t): return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
 
 DEDUPED = []
+FUZZY = []
 TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions'}  # Daniel
-KEEP_TITLE = {'lordisaman.html'}  # the heading under the title is a subtitle, not a longer title
+KEEP_TITLE = {'lordisaman.html', 'darp.html'}  # the heading under the title is a subtitle, not a longer title
 def dedupe_title(soup, body, name=''):
     """Drop the article's own heading when it repeats the page title shown above it."""
     h1 = soup.select_one('h1.book')
@@ -276,6 +277,12 @@ def dedupe_title(soup, body, name=''):
                     prev = [x for x in br.find_all_previous(string=True) if x.strip() and el in x.parents]
                     if not prev: br.decompose()
                 DEDUPED.append(title); return
+        if (name not in KEEP_TITLE and el.name in ('p', 'h1', 'h2', 'h3') and el.select_one('.big') and len(txt.strip()) < 160
+                and nt != title and difflib.SequenceMatcher(None, nt, title).ratio() >= 0.85):
+            # a near-identical heading ("Wolves Who Have Taught..." under the page title "Wolves Who Teach..."):
+            # the article's own heading wins
+            h1.string = ' '.join(txt.split())
+            el.decompose(); FUZZY.append((name, title, nt)); DEDUPED.append(title); return
         if nt and nt != title and title.startswith(nt + ' ') and el.select_one('.big'):
             # title split over several heading lines
             group = [el]; acc = nt; x = el.find_next_sibling()
@@ -289,7 +296,7 @@ def dedupe_title(soup, body, name=''):
             while el.parent is not body and norm(el.parent.get_text()) == title: el = el.parent
             el.decompose(); DEDUPED.append(title); return
         if el.name in ('p', 'h1', 'h2', 'h3', 'div', 'blockquote', 'table') and norm(txt) != title and len(txt.strip()) > 0:
-            if title not in norm(txt)[:len(title) + 5] and len(txt.strip()) >= 40 and title not in norm(txt)[:len(title) + 40]: return
+            if title not in norm(txt)[:len(title) + 5] and len(txt.strip()) >= 40 and title not in norm(txt)[:len(title) + 40] and difflib.SequenceMatcher(None, norm(txt)[:len(title) + 10], title).ratio() < 0.8: return
 
 ADDR = r'a true church,?\s*Po?\.?\s*O[.,]?\s*Box 130,?\s*Moodys,?\s*OK,?\s*74444\.?'
 WEB = r'(?:1-800-HOW-TRUE(?:\s*\(1-800-469-8783\))?|(?:www\.)?atruechu?r?ch\.info|(?:www\.)?800howtrue\.com)'
@@ -366,6 +373,7 @@ def main():
         open(f, 'w', encoding='utf-8').write(str(soup))
     for r in report: print(*r)
     print('titles deduped:', len(DEDUPED))
+    for x in FUZZY: print('  fuzzy:', *x)
 
 if __name__ == '__main__':
     main()
