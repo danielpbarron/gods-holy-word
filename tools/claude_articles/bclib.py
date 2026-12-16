@@ -38,16 +38,51 @@ def _ref_sub(m):
                 f'<a class="ref" href="{common.site(book, m.group(5))}">{m.group(5)}</a>')
     return f'<a class="ref" href="{common.site(book, ch, v)}">{m.group(0)}</a>'
 
+_TAIL = _re_mod.compile(r'(\s*(?:[;,]|,?\s+and)\s+)(\d+):(\d+)((?:[-–]\d+)?)(?![\w:])')
+
+def _tails(text, sl):
+    """After a reference to book `sl`, link following chapter:verse references ("; 2:1, and 38:7")."""
+    out, pos = [], 0
+    while sl:
+        m = _TAIL.match(text, pos)
+        if not m: break
+        ch, v = m.group(2), m.group(3)
+        out.append(m.group(1) + f'<a class="ref" href="../../#{sl}-{ch}-{v}">{ch}:{v}{m.group(4)}</a>')
+        pos = m.end()
+    return ''.join(out), pos
+
+def _linktext(text, sl):
+    """Link references in a run of text; sl = book slug of a reference just before it, if any."""
+    out, pos = [], 0
+    head, pos = _tails(text, sl)
+    out.append(head)
+    for m in _REF.finditer(text, pos):
+        out.append(text[pos:m.start()]); out.append(_ref_sub(m)); pos = m.end()
+        b = 'Psalms' if m.group(1) == 'Psalm' else m.group(1)
+        if m.group(3) and b not in _ONE_CH:
+            t, pos = _tails(text, common.slug(b)) if False else _tails_from(text, pos, common.slug(b))
+            out.append(t)
+    out.append(text[pos:])
+    return ''.join(out)
+
+def _tails_from(text, pos, sl):
+    t, p = _tails(text[pos:], sl)
+    return t, pos + p
+
 def linkify(html):
     """Link plain Scripture references in the article's own prose (not inside links, quotes, headings or notes)."""
-    out, skip = [], 0
+    out, skip, sl = [], 0, None
     for tok in _re_mod.split(r'(<[^>]+>)', html):
         if tok.startswith('<'):
             m = _re_mod.match(r'<(/?)(a|blockquote|h1|h2|h3|section|script|style|title|head)\b', tok)
             if m: skip += -1 if m.group(1) else 1
+            r = _re_mod.match(r'<a class="ref" href="[^"]*#([a-z0-9-]+?)-\d+-\d+"', tok)
+            if r: sl = r.group(1)
+            elif not (m and m.group(1) and m.group(2) == 'a'): sl = None
             out.append(tok)
         else:
-            out.append(tok if skip else _REF.sub(_ref_sub, tok))
+            out.append(tok if skip else _linktext(tok, sl))
+            if not skip: sl = None
     return ''.join(out)
 
 def finish(name, title, short, sub):
