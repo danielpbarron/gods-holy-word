@@ -55,7 +55,7 @@ def link_all():
                 prev = t.find_previous(string=True)
                 pg = target_page(t, name)
                 h = pages.get(pg, {}).get(m.group(1))
-                if prev is not None and re.search(r'["“]\s*$', str(prev)) and h and norm(s) and h[1].startswith(norm(s)[:20]):
+                if prev is not None and re.search(r'(["“]|\bunder)\s*$', str(prev)) and h and norm(s) and h[1].startswith(norm(s)[:20]):
                     a = soup.new_tag('a', attrs={'href': (f'#{h[0]}' if pg == name else f'{pg}#{h[0]}')})
                     t.replace_with(a); a.append(NavigableString(s)); count += 1
                     continue

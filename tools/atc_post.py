@@ -283,6 +283,11 @@ def dedupe_title(soup, body, name=''):
             # the article's own heading wins
             h1.string = ' '.join(txt.split())
             el.decompose(); FUZZY.append((name, title, nt)); DEDUPED.append(title); return
+        if (name not in KEEP_TITLE and el.name in ('p', 'h1', 'h2', 'h3') and el.select_one('.big') and len(txt.strip()) < 160
+                and nt != title and nt.endswith(' ' + title)):
+            # "MacArthur on Justification & Sanctification" under the page title "Justification & Sanctification"
+            h1.string = ' '.join(''.join(b.get_text() for b in el.select('.big')).split()) or ' '.join(txt.split())
+            el.decompose(); FUZZY.append((name, title, nt)); DEDUPED.append(title); return
         if nt and nt != title and title.startswith(nt + ' ') and el.select_one('.big'):
             # title split over several heading lines
             group = [el]; acc = nt; x = el.find_next_sibling()
