@@ -503,13 +503,15 @@ def wrap_epigraphs(body, name=''):
     normal size."""
     n = 0
     for p in list(body.find_all('p')):
-        if p.find_parent('blockquote') or not p.find_parent(class_='c') or p.find(['img', 'table']): continue
+        if p.find_parent('blockquote') or not (p.find_parent(class_='c') or 'c' in (p.get('class') or [])) or p.find(['img', 'table']): continue
         if p.get('id') or not _cites(p): continue
         t = ' '.join(p.get_text().split())
         pre = t[:t.rfind('(')].strip()
         # a heading with its reference ("I. Earthly Minded (Colossians 3:1-7, 9)") is not a quote
         if re.match(r'^[IVXLC]+\.\s', t) or not re.search(r'[.!?,;:"\'\u201d\u2019\u2026]$', pre): continue
-        for b in p.select('.big'): b.unwrap()
+        for b in p.select('.big, .mid'): b.unwrap()
+        if 'c' in (p.get('class') or []): p['class'] = [c for c in p['class'] if c != 'c'] or None
+        if p.get('class') is None: del p['class']
         q = body.new_tag('blockquote', attrs={'class': 'v'})
         p.wrap(q); n += 1
     if n: EPI.append((name, n))
