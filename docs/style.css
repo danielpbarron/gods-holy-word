@@ -80,3 +80,11 @@ footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;c
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
 .chapter>p:first-of-type{text-indent:0}
+
+.toggles{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 14px;font-family:system-ui,sans-serif}
+.toggles .tg{font:inherit;font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--rule);background:transparent;color:var(--mute);cursor:pointer}
+.toggles .tg[aria-pressed="true"]{background:var(--hi);color:var(--ink,inherit);border-color:var(--acc2)}
+.toggles .tg::before{content:"✓ ";opacity:0}.toggles .tg[aria-pressed="true"]::before{opacity:1}
+.hide-v .chapter span.v{display:none}
+.hide-fn .chapter sup.fn,.hide-fn h1.book sup.fn,.hide-fn p.sub sup.fn{display:none}
+span.v.vb{vertical-align:baseline;font-size:13px}

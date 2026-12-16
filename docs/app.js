@@ -112,6 +112,20 @@ async function book(r) {
 function sprite(d, html) { return html;
   return d.sprite ? html.replace(/class="hx"/g, `class="hx" style-bg="1"`).replace(/style-bg="1" role="img" aria-label="Hebrew" style="/g, `role="img" aria-label="Hebrew" style="background-image:url(${d.sprite});`) : html;
 }
+// Reader settings: show or hide verse numbers and footnote markers in chapters (remembered on this device)
+const PREFS = [['v', 'Verse numbers'], ['fn', 'Footnote markers']];
+function prefHidden(k) { try { return localStorage.getItem('ghw-hide-' + k) === '1'; } catch (e) { return false; } }
+function applyPrefs() { PREFS.forEach(([k]) => document.documentElement.classList.toggle('hide-' + k, prefHidden(k))); }
+function toggles() {
+  return `<div class="toggles" role="group" aria-label="Show in text">${PREFS.map(([k, t]) => `<button type="button" class="tg" data-pref="${k}" aria-pressed="${!prefHidden(k)}">${t}</button>`).join('')}</div>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button.tg[data-pref]'); if (!b) return;
+  const k = b.dataset.pref, hide = !prefHidden(k);
+  try { localStorage.setItem('ghw-hide-' + k, hide ? '1' : '0'); } catch (e) {}
+  b.setAttribute('aria-pressed', String(!hide)); applyPrefs();
+});
+applyPrefs();
 async function chapter(r) {
   const b = r.b;
   app.innerHTML = '<p class="loading">Loading…</p>';
@@ -130,8 +144,11 @@ async function chapter(r) {
   if (ch.n === 1) head = `<h1 class="book">${esc(b.n)}${fnsup(d.title_refs || [])}</h1>${d.sub ? `<p class="sub">${esc(d.sub[0])}${fnsup(d.sub[1] || [])}</p>` : ''}`;
   else head = `<h1 class="book">${esc(b.n)} ${ch.n}</h1>`;
   let first = true;
+  // Darwin marks verses whose Hebrew numbering differs as "[1,H21:37]": treat them as verse numbers too
+  const vb = h => h.replace(/\[(\d+),H[\d:]+\]/g, (m, v) => `<span class="v vb" id="v${v}">${m}</span>`);
   const body = ch.paras.map(p => {
     if (typeof p === 'string') p = {t: 'p', h: p};
+    p = p.t === 'poem' ? {...p, l: p.l.map(vb)} : {...p, h: vb(p.h)};
     let h;
     if (p.t === 'poem') h = `<div class="poem">${p.l.map(l => `<div>${l}</div>`).join('')}</div>`;
     else if (p.t === 'h') return `<p class="h">${p.h}</p>`;
@@ -141,7 +158,7 @@ async function chapter(r) {
   }).join('');
   const notes = ch.notes.length ? `<section class="notes" aria-label="Footnotes"><h3>Footnotes to ${esc(b.n)} ${ch.n}${b.d ? '' : ' (Claude\'s notes)'}</h3><ol>${ch.notes.map(([n, h]) => `<li id="fn-${n}"><a class="n" data-back="${n}">${rn(n)}</a><div>${h}</div></li>`).join('')}</ol></section>` : '';
   const nav = `<nav class="pn">${prev ? `<a href="#${prev[0].s}-${prev[1]}">← ${esc(prev[0].n)} ${prev[1]}</a>` : '<span></span>'}<a href="#${b.s}">All chapters</a>${next ? `<a href="#${next[0].s}-${next[1]}">${esc(next[0].n)} ${next[1]} →</a>` : '<span></span>'}</nav>`;
-  app.innerHTML = sprite(d, `<div class="read"><p class="crumbs"><a href="#home">Home</a> / <a href="#${b.s}">${esc(b.n)}</a></p>${head}${label(b)}<article class="chapter">${body}</article>${nav}${notes}</div>`);
+  app.innerHTML = sprite(d, `<div class="read"><p class="crumbs"><a href="#home">Home</a> / <a href="#${b.s}">${esc(b.n)}</a></p>${head}${label(b)}${toggles()}<article class="chapter">${body}</article>${nav}${notes}</div>`);
   app.querySelectorAll('.chapter sup.fn a[data-n]').forEach(a => { a.textContent = rn(a.dataset.n); });
   if (r.v) {
     const v = app.querySelector(`.chapter #v${r.v}`);
