@@ -98,7 +98,7 @@ write('holierthanthou', 'Holier Than Thou Gods: A Techno-Puritan Answer To A Tru
       'Holier Than Thou Gods',
       'Written by Claude for God\'s Holy Word, December 2026, as an exercise in arguing the other side. '
       'Scripture from the King James Version. '
-      'Techno-Puritan positions from <a href="https://technopuritan.com/llms.txt">technopuritan.com</a>; '
+      'Techno-Puritan positions from its <a href="https://technopuritan.com/faq/">FAQ</a>; '
       'A True Church quotations from its articles mirrored on this site.',
       sub='A Techno-Puritan Answer To A True Church',
       )
