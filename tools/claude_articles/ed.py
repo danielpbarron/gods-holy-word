@@ -1,7 +1,7 @@
 import re, json
 from bs4 import BeautifulSoup, NavigableString
 E='/mnt/project-files/darwin-editions/html'
-SLUG={'Genesis':'genesis','Exodus':'exodus','Matthew':'matthew','Mark':'mark','Luke':'luke','John':'john','Acts':'acts','Romans':'romans'}
+SLUG={'Genesis':'genesis','Exodus':'exodus','Matthew':'matthew','Mark':'mark','Luke':'luke','John':'john','Acts':'acts','Romans':'romans','Leviticus':'leviticus','Deuteronomy':'deuteronomy','1 Samuel':'1-samuel'}
 _c={}
 def doc(slug):
     if slug not in _c: _c[slug]=open(f'{E}/{slug}.html',encoding='utf-8').read()
