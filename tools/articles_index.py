@@ -16,7 +16,7 @@ def sections(f):
         if cur and '/' not in h and h.endswith('.html') and h not in out[cur]: out[cur].append(h)
     return out
 
-LIST_TITLE = {'faq.html': 'FAQ', 'justification.html': 'Justification & Sanctification'}  # shorter name on the list (Daniel)
+LIST_TITLE = {'faq.html': 'FAQ', 'justification.html': 'Justification & Sanctification', 'lordisaman.html': 'The Lord Is A Man'}  # shorter name on the list (Daniel)
 
 def build():
     misc = sections('mischome.html'); ft = sections('falseteachershome.html')

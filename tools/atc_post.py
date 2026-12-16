@@ -231,7 +231,7 @@ def norm(t): return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
 DEDUPED = []
 FUZZY = []
 TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions'}  # Daniel
-KEEP_TITLE = {'lordisaman.html', 'darp.html'}  # the heading under the title is a subtitle, not a longer title
+KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
 SPLIT = []
 def dedupe_title(soup, body, name=''):
     """Drop the article's own heading when it repeats the page title shown above it."""
