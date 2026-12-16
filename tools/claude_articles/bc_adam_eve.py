@@ -106,7 +106,7 @@ Q(rendering('', 'Mark', 10, 6))
 P('Adam named every beast the day he was made (' + r('Genesis', 2, 19, 'Genesis 2:19-20') + '). He was not "before he was sentient." And Genesis does not leave room for ten thousand years (see ' + BC('genesis-numbers', 'The Flood Was Real') + ', ' + BC('pre-adamites', 'One Blood') + ', and ' + A('kenham', 'Ken Ham is Full of Hog') + ').')
 
 H('IX', 'Conclusion')
-P('The Collinses say the story of Adam and Eve "does not say what you remember." But it says just what the church has always read in it: God gave one command, Adam broke it, and death and the curse came on all his children. '
+P('The Collinses say the story of Adam and Eve "does not say what you remember." But it says just what its words say, and what the rest of Scripture says it means: God gave one command, Adam broke it, and death and the curse came on all his children. '
   'And in the same chapter God promised the Seed of the woman who would crush the serpent\'s head:')
 Q(darwin('Genesis', 3, 15))
 Q(darwin('Romans', 5, 18, 19))

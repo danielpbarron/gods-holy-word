@@ -35,7 +35,7 @@ P('To deny the Son is to be without the Father:')
 Q(rendering('', '1 John', 2, 22, ref='1 John 2:22-23'))
 
 H('II', 'The Virgin Birth Is Not Zeus')
-P('The cartoon says two of the church\'s beliefs came from the pagans:')
+P('The cartoon says two teachings of the Bible came from the pagans:')
 Q(bc('Other ideas came the same way: Hell, a fiery underworld where the dead are punished, like the Greeks’ Hades;'))
 Q(bc('and God having a child with a human woman, as Zeus did again and again.'))
 P('and that ' + bq('Neither is found in what the Old Testament says about God') + '. But the virgin birth is in the Old Testament, and Matthew says it was "spoken by the Lord through the prophet":')
