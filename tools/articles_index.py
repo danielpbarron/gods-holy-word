@@ -54,7 +54,7 @@ def build():
     }
     for name, pages in extra.items():
         for p in pages:
-            if p in titles and p not in placed:
+            if p in titles and p not in placed and p not in skip:
                 placed[p] = name; groups.setdefault(name, []).append(p)
     rest = [p for p in titles if p not in placed and p not in skip]
     media = re.compile(r'video|slideshow|song|audio|pics|photos|movie|trailer|crusade|tract|idiot|tragedy|interview|fairytales|conglomeration|realtruth', re.I)
