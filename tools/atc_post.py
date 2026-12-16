@@ -325,6 +325,15 @@ def drop_contact(body):
         n += 1
     return n
 
+def unwrap_layout_quotes(body):
+    """Some pages indent the whole article with one <blockquote>; that's layout, not a quotation."""
+    tot = len(body.get_text())
+    for q in body.find_all('blockquote'):
+        if q.find_parent('blockquote'): continue
+        L = len(q.get_text())
+        if tot and L / tot > 0.9 and (q.find(['h2', 'h3', 'blockquote']) or q.select_one('.big')):
+            q.name = 'div'
+
 def verses(body):
     html = body.decode_contents()
     linked = refs.link(html, None, None)
@@ -344,6 +353,7 @@ def main():
         if name in TITLE_OVERRIDE and soup.select_one('h1.book'):
             soup.select_one('h1.book').string = TITLE_OVERRIDE[name]
             if soup.title: soup.title.string = TITLE_OVERRIDE[name] + " · A True Church · God's Holy Word"
+        unwrap_layout_quotes(body)
         dedupe_title(soup, body, name)
         got, mx = footnotes(body, soup)
         if name != 'contactus.html': drop_contact(body)
