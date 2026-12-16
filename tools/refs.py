@@ -72,7 +72,7 @@ def link(t, cur_book, cur_ch):
     m_t = mask(t); res = []; pos = 0
     ctx_book = None; ctx_ch = None; last_end = None
     for m in PAT.finditer(m_t):
-        gap_ok = last_end is not None and SEP.match(re.sub(r'\x00+', '', m_t[last_end:m.start()]))
+        gap_ok = last_end is not None and SEP.match(re.sub(r'&(?:amp|nbsp|#160);', ' ', re.sub(r'\x00+', '', m_t[last_end:m.start()])))
         if m.group('full'):
             if m.group('book'): bk = book_of(m.group('book'))
             elif gap_ok and ctx_book: bk = ctx_book
