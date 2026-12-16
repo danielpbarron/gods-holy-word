@@ -7,6 +7,7 @@
 .art .body{font-size:17px;line-height:1.7}
 .art .body p{margin:0 0 14px}
 .art .body .c{text-align:center}
+.art .body .l{text-align:left}
 .art .body .big{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;line-height:1.15;font-weight:700;margin:24px 0 8px}
 .art .body .big .he,.art .body .he.big{font-family:'Noto Serif Hebrew',serif;font-weight:400}
 .art .body .mid{font-size:19px;font-weight:600}

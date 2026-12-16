@@ -73,6 +73,9 @@ def restyle(p, h, titles):
         if a.get('id') and 'id' not in keep: keep['id'] = a['id']
         if (a.get('align') or '').lower() == 'center' or 'text-align: center' in (a.get('style') or '').replace('text-align:center', 'text-align: center'):
             keep['class'] = (keep.get('class') or []) + ['c'] if isinstance(keep.get('class'), list) else ['c']
+        elif (a.get('align') or '').lower() in ('left', 'justify') or re.search(r'text-align:\s*(left|justify)', a.get('style') or ''):
+            # a left-aligned block inside a centered one (the original pages do this a lot)
+            keep['class'] = (keep.get('class') or []) + ['l'] if isinstance(keep.get('class'), list) else ['l']
         t.attrs = keep
     # drop now-empty wrappers at the very top
     inner = ''.join(str(x) for x in body.contents)
@@ -122,6 +125,7 @@ CSS = '''.art .body p.endnote a.n{font-family:system-ui,sans-serif;font-size:14p
 .art .body{font-size:17px;line-height:1.7}
 .art .body p{margin:0 0 14px}
 .art .body .c{text-align:center}
+.art .body .l{text-align:left}
 .art .body .big{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;line-height:1.15;font-weight:700;margin:24px 0 8px}
 .art .body .big .he,.art .body .he.big{font-family:'Noto Serif Hebrew',serif;font-weight:400}
 .art .body .mid{font-size:19px;font-weight:600}
