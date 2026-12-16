@@ -36,9 +36,11 @@ P('If God hated every person with no love at all, the command "love your enemies
   'not like him. Yet the Messiah says loving enemies is how we become "sons of your Father." The same God says through '
   'Ezekiel:')
 Q(rendering('', 'Ezekiel', 18, 23))
-P('A God who takes no pleasure in the death of the wicked is not described by the sentence "God hates everyone." '
-  'Psalm 5 tells us God opposes evil. It does not tell us He has no love for the people He made in His image '
-  '(' + r('Genesis', 1, 27) + ').')
+P('To be fair, A True Church does not deny this. In ' + A('godislove', 'God Is Love') + ' it says God "desires all men to be saved" and '
+  '"takes no pleasure in the death of the wicked," and elsewhere it says God loves all mankind and also hates. '
+  'But then the title "God Hates Everyone" says less than the truth, and says it loudly. A literal reader should put '
+  'first what Scripture puts first: "God is love" (' + r('1 John', 4, 8) + '). Psalm 5 tells us God opposes evil. It does '
+  'not tell us He has no love for the people He made in His image (' + r('Genesis', 1, 27) + ').')
 
 H('III', 'Eternal Torture For One Short Life')
 P('A True Church teaches that hell is "continual never-ending torture" (' + A('hell', 'Hell') + '), and that')
