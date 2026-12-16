@@ -16,7 +16,7 @@ def sections(f):
         if cur and '/' not in h and h.endswith('.html') and h not in out[cur]: out[cur].append(h)
     return out
 
-LIST_TITLE = {'faq.html': 'FAQ', 'justification.html': 'Justification & Sanctification', 'lordisaman.html': 'The Lord Is A Man', 'horses.html': 'These Horses Are God!', 'deception.html': 'Yehvah Is The Cause of Deception', 'christmas.html': 'Christmas', 'rockwood.html': 'Rockwood Is A False Teacher', 'darp.html': 'Drug & Alcohol Recovery Programs', 'hermeneutics.html': 'Our Hermeneutics'}  # shorter name on the list (Daniel)
+LIST_TITLE = {'faq.html': 'FAQ', 'justification.html': 'Justification & Sanctification', 'lordisaman.html': 'The Lord Is A Man', 'horses.html': 'These Horses Are God!', 'deception.html': 'Yehvah Is The Cause of Deception', 'christmas.html': 'Christmas', 'rockwood.html': 'Rockwood Is A False Teacher', 'darp.html': 'Drug & Alcohol Recovery Programs', 'hermeneutics.html': 'Our Hermeneutics', 'pilgrimsprogress.html': "Pilgrim's Progress"}  # shorter name on the list (Daniel)
 
 def build():
     misc = sections('mischome.html'); ft = sections('falseteachershome.html')
@@ -38,6 +38,9 @@ def build():
         titles[p] = LIST_TITLE.get(p) or (' '.join(h1.get_text().split()) if h1 else p)
     skip = {'home.html', 'mischome.html', 'falseteachershome.html', 'falseteachers.html', 'passport.html', 'member.html', 'wordsforthefearofgod.html', 'falsewine1.html'}  # last four: not listed (Daniel)
     placed = {}; groups = {}
+    force = {'pilgrimsprogress.html': 'False Books, Films & Doctrines'}  # Daniel
+    for p, name in force.items():
+        if p in titles: placed[p] = name; groups.setdefault(name, []).append(p)
     for name, pages in cats:
         for p in pages:
             if p in titles and p not in placed and p not in skip:

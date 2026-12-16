@@ -508,9 +508,25 @@ def lift_see_also(body):
                 kids = [c for c in box.children if getattr(c, 'name', None) or str(c).strip()]
                 if kids and kids[0].name == 'div' and len(kids) == 1: box = kids[0]
                 else: break
-            if not kids or getattr(kids[0], 'name', None) != 'p' or len(kids) < 2: break
+            if not kids or getattr(kids[0], 'name', None) != 'p': break
             if not re.match(r'\s*\[?\s*See also\b', kids[0].get_text(), re.I): break
+            if len(kids) == 1:
+                # the box holds nothing but the note: no box
+                q.unwrap(); n += 1; break
             q.insert_before(kids[0].extract()); q.insert_before('\n'); n += 1
+    # a note nested deeper ("<blockquote><blockquote><blockquote><p>See also"), first in its outermost box
+    for p in list(body.find_all('p')):
+        if p.parent is None or not re.match(r'\s*\[?\s*See also\b', p.get_text(), re.I): continue
+        top = None
+        for a in p.parents:
+            if a is body: break
+            if a.name == 'blockquote': top = a
+        if top is None: continue
+        first = next((t for t in top.find_all(string=True) if t.strip()), None)
+        if first is None or p not in first.parents: continue
+        top.insert_before(p.extract()); top.insert_before('\n'); n += 1
+        for q in list(top.find_all('blockquote'))[::-1] + [top]:
+            if not q.get_text().strip() and not q.find('img'): q.decompose()
     return n
 
 def wrap_epigraphs(body, name=''):
