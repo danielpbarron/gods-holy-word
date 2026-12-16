@@ -234,7 +234,7 @@ TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions', 'churchofchrist.html
 FIRST = object()  # the article's first paragraph is the subtitle
 SUBTITLE = {'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.'), 'cleanshrimp.html': (None, 'Are Shrimp, Lobster, and Crawdad Clean?'), 'Yeshupg2180.html': (None, FIRST), 'centralchristian.html': ('Central Christian Church', 'Is Antichrist'), 'stand1.html': ('Where Do We Stand?', 'Part One'), 'stand2.html': ('Where Do We Stand?', 'Part Two'), 'stand3.html': ('Where Do We Stand?', 'Part Three')}  # Daniel: title and subtitle
 TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel: the title is drawn in the opening image
-HEADING_TITLE = {'horses.html', 'rockwood.html', 'crimoney.html'}  # Daniel: the large heading is the real title (page title is the short name)
+HEADING_TITLE = {'horses.html', 'rockwood.html', 'crimoney.html', 'cogic.html'}  # Daniel: the large heading is the real title (page title is the short name)
 KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
 SPLIT = []
 JOINED = []
@@ -635,7 +635,7 @@ def main():
                     x.decompose()
         if name in HEADING_TITLE and soup.select_one('h1.book'):
             big = body.select_one('.big')
-            par = big.find_parent('p') if big else None
+            par = big.find_parent(['p', 'address', 'h2', 'h3']) if big else None
             if par is not None:
                 h1 = soup.select_one('h1.book'); h1.clear()
                 for k, bg in enumerate(par.select('.big')):
@@ -647,6 +647,7 @@ def main():
                 for t in h1.find_all(string=True):
                     t.replace_with(re.sub(r'\s+', ' ', str(t)))
                 if h1.contents and isinstance(h1.contents[0], NavigableString): h1.contents[0].replace_with(str(h1.contents[0]).lstrip())
+                if h1.contents and isinstance(h1.contents[-1], NavigableString): h1.contents[-1].replace_with(str(h1.contents[-1]).rstrip())
                 for x in h1.find_all(['b', 'strong', 'span', 'font']): x.unwrap()
                 h1.smooth()
                 for t in h1.find_all(string=True): t.replace_with(re.sub(r'\s+', ' ', str(t)))
