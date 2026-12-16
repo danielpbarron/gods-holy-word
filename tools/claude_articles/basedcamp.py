@@ -7,10 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
 
 EP = 'https://basedcamppodcast.substack.com/p/does-genesis-argue-npcs-are-real'
-def at(words):
-    # a (start, end) pair links a passage whose middle has a stutter left out of the quotation
-    if isinstance(words, tuple): return EP + '#:~:text=' + ','.join(urllib.parse.quote(w, safe='') for w in words)
-    return EP + '#:~:text=' + urllib.parse.quote(words, safe='')
+def at(words): return EP + '#:~:text=' + urllib.parse.quote(words, safe='')
 def bc(text, time, words=None):
     """A block quotation of the episode, linked to the place in its transcript."""
     return f'<blockquote class="tp"><p>{text} (<a href="{at(words or text)}">Based Camp, {time}</a>)</p></blockquote>'
@@ -132,12 +129,12 @@ Q(darwin('Genesis', 15, 16))
 Q(darwin('Deuteronomy', 9, 5))
 P('And when God sent Saul against Amalek, He named them for what they were:')
 Q(darwin('1 Samuel', 15, 18))
-P('"The sinners, Amalek." Malcolm Collins says the story of Saul shows ' + bq('how God wants us to relate to uncivilized people', ('how God wants us to relate to uncivilized', 'people')) + '. '
+P('"The sinners, Amalek." Malcolm Collins says the story of Saul shows ' + bq('how God wants us to relate to uncivilized s- people', 'this is an understanding of how God wants us to relate to uncivilized s- people') + '. '
   'But God did not destroy Amalek because they were "uncivilized." He destroyed them because they sinned, as He said: "I will visit Amalek for what he did to Israel" (' + r('1 Samuel', 15, 2) + ').')
 
 H('IX', 'Every Man Is Accountable To God')
 P('The Collinses teach that men who do not examine their own "moral framework" are not accountable to God. Malcolm Collins says,')
-Q(bc('a human who is an NPC, who lives an unexamined life, who doesn’t think through their own moral framework, their life may have no more value than the life of an animal.', '0:13:48', ('a human who is an NPC', 'than the life of an animal')))
+Q(bc('a human who is an NPC, who lives an unexamined life, who doesn’t think through their own moral framework, th- their life may have no more value than the life of an animal.', '0:13:48'))
 P('But God has made all the world accountable to Him, Jew and Gentile, with or without the law:')
 Q(darwin('Romans', 3, 19))
 Q(darwin('Romans', 2, 12))
@@ -163,7 +160,7 @@ H('XI', 'Exalting Themselves And Despising Others')
 P('At the end of the episode Malcolm Collins says of the people who commit such evils, ' + bq('I would remove the category of human from the types of people who would do that', 'I would remove the category of human from the types of people who would do that') + '. '
   'He calls the falling birth rate a judgment on people who do not have children, and says, ' + bq('maybe this is the last period of time where God is wiping out, like the second Noah’s flood', 'maybe this is the last period of time where God is wiping out, like the second Noah’s flood') + '. '
   'Simone Collins says,')
-Q(bc('There are people who should not be there in the future. There 100% people should not be there in the future.', '1:30:53', ('there are people who should not be there in the future', '100% people should not be there in the future')))
+Q(bc('There, there are people who should not be there in the future. There 100% people should not be there in the future.', '1:30:53'))
 P('These are the words of people who think they are the righteous ones, the "civilized" ones, the real men. The Lord Jesus told a parable about such people:')
 Q(darwin('Luke', 18, 9))
 Q(darwin('Luke', 18, 14))
