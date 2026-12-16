@@ -1,3 +1,4 @@
+import re as _re_mod
 # Shared helpers for Claude's articles answering Based Camp episodes (docs/claude/basedcamp/<name>/).
 # Each episode quote is copied from the episode's Substack transcript and links to the place it is found there
 # (a text-fragment link). Pages sit one folder deeper than other Claude articles, so links get one more ../.
@@ -21,11 +22,34 @@ def A(page, name): return f'<a href="../../atc/{page}/">{name}</a>'
 def C(page, name): return f'<a href="@@C/{page}/">{name}</a>'   # another Claude article
 def BC(name, title): return f'<a href="@@BC/{name}/">{title}</a>'  # another Based Camp article
 
+
+_BOOKS = "Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|1 Samuel|2 Samuel|1 Kings|2 Kings|1 Chronicles|2 Chronicles|Ezra|Nehemiah|Esther|Job|Psalms?|Proverbs|Ecclesiastes|Song of Songs|Isaiah|Jeremiah|Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|1 Corinthians|2 Corinthians|Galatians|Ephesians|Philippians|Colossians|1 Thessalonians|2 Thessalonians|1 Timothy|2 Timothy|Titus|Philemon|Hebrews|James|1 Peter|2 Peter|1 John|2 John|3 John|Jude|Revelation"
+_REF = _re_mod.compile(r'(?<![\w-])(' + _BOOKS + r')\s+(\d+)(?::(\d+)(?:[-\u2013]\d+)?)?(?![\w:])')
+_ONE_CH = {'Obadiah', 'Philemon', 'Jude', '2 John', '3 John'}
+
+def _ref_sub(m):
+    book, ch, v = m.group(1), m.group(2), m.group(3)
+    if book == 'Psalm': book = 'Psalms'
+    if book in _ONE_CH and not v: ch, v = '1', ch
+    return f'<a class="ref" href="{common.site(book, ch, v)}">{m.group(0)}</a>'
+
+def linkify(html):
+    """Link plain Scripture references in the article's own prose (not inside links, quotes, headings or notes)."""
+    out, skip = [], 0
+    for tok in _re_mod.split(r'(<[^>]+>)', html):
+        if tok.startswith('<'):
+            m = _re_mod.match(r'<(/?)(a|blockquote|h1|h2|h3|section|script|style|title|head)\b', tok)
+            if m: skip += -1 if m.group(1) else 1
+            out.append(tok)
+        else:
+            out.append(tok if skip else _REF.sub(_ref_sub, tok))
+    return ''.join(out)
+
 def finish(name, title, short, sub):
     common.write('basedcamp/' + name, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish",
                  short, f'''Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists (with his footnotes), otherwise Claude's rendering. Quotations of the episode from its <a href="{EP[0]}">transcript</a>.''', sub=sub)
     p = f'{common.ROOT}/claude/basedcamp/{name}/index.html'
-    s = open(p, encoding='utf-8').read().replace('"../../', '"../../../').replace('"@@C/', '"../../').replace('"@@BC/', '"../')
+    s = linkify(open(p, encoding='utf-8').read()).replace('"../../', '"../../../').replace('"@@C/', '"../../').replace('"@@BC/', '"../')
     open(p, 'w', encoding='utf-8').write(s)
 
 def darwin_text(book, ch, v, start, end, ref):
