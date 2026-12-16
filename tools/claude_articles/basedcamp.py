@@ -187,7 +187,8 @@ write('basedcamp', "One Blood: Based Camp's Pre-Adamite \"NPCs\" Deny The Word O
 # and claude/basedcamp/ forwards to it for the address first published.
 _old = f'{ROOT}/claude/basedcamp/index.html'
 _new = f'{ROOT}/claude/basedcamp/pre-adamites/index.html'
-_page = open(_old, encoding='utf-8').read().replace('"../../', '"../../../').replace('"../technopuritanism/', '"../../technopuritanism/')
+import bclib
+_page = bclib.linkify(open(_old, encoding='utf-8').read()).replace('"../../', '"../../../').replace('"../technopuritanism/', '"../../technopuritanism/')
 os.makedirs(os.path.dirname(_new), exist_ok=True)
 open(_new, 'w', encoding='utf-8').write(_page)
 open(_old, 'w', encoding='utf-8').write('''<!DOCTYPE html>
