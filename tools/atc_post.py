@@ -231,7 +231,7 @@ def norm(t): return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
 DEDUPED = []
 FUZZY = []
 TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions', 'deception.html': 'Yehvah [<span class="he" dir="rtl" lang="he">יְהוָה</span>] Is The Cause of Deception'}  # Daniel
-SUBTITLE = {'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.')}  # Daniel: title and subtitle
+SUBTITLE = {'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.'), 'cleanshrimp.html': (None, 'Are Shrimp, Lobster, and Crawdad Clean?')}  # Daniel: title and subtitle
 TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel: the title is drawn in the opening image
 HEADING_TITLE = {'horses.html', 'rockwood.html'}  # Daniel: the large heading is the real title (page title is the short name)
 KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
@@ -547,8 +547,9 @@ def main():
         mark_verse_quotes(body)
         if name in SUBTITLE and soup.select_one('h1.book'):
             t, sub = SUBTITLE[name]
-            h1 = soup.select_one('h1.book'); h1.string = t
-            words = norm(t + ' ' + BeautifulSoup(sub, 'html.parser').get_text(' '))
+            h1 = soup.select_one('h1.book')
+            if t: h1.string = t
+            words = norm((t or '') + ' ' + BeautifulSoup(sub, 'html.parser').get_text(' '))
             # drop the heading lines in the body that the title and subtitle now show
             for x in body.find_all('p'):
                 nt = norm(x.get_text())
