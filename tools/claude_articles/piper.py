@@ -46,7 +46,17 @@ Q(rendering('', '2 Peter', 2, 1))
 P('If Christ bought those who end in destruction, then His death was for them, and the "limited" atonement is a lie. '
   'See ' + A('calvinarmin', 'Calvinism & Arminianism, Neither Are In The Truth', '#iii-limited-atonement-or-unlimited-atonement-iii') + '.')
 
-H('III', 'Calling A False Teacher "Biblical"')
+H('III', 'Faith "Not Genuine"?')
+P('Piper writes of those who fall away,')
+Q(piper('There is a falling away of some believers, but if it persists, it shows that their faith was not genuine and they were not born of God.',
+        frag(FIVE, 'There is a falling away of some believers'), 'What We Believe About the Five Points of Calvinism, 1985'))
+P('Piper is right that those who fall away were never born of God, for the one born of God does not sin (' + r('1 John', 3, 9) + '; ' + r('1 John', 5, 18) + '). '
+  'But he is wrong to say their faith was not genuine. The Lord Himself says some believe for a time and then fall away:')
+Q(darwin('Luke', 8, 13))
+P('The Lord does not say they pretended to believe. He says they "believe for a time." Their faith was real, but it did not endure, and '
+  '"he who endures to the end, this one shall be saved" (' + r('Matthew', 10, 22) + '). See ' + A('security', 'Eternal Security? Yes and No') + '.')
+
+H('IV', 'Calling A False Teacher "Biblical"')
 P('In 2010 Piper invited Rick Warren to speak at his Desiring God national conference. Asked about it later, Piper said of Warren,')
 Q(piper('No, I don\'t think he exactly exemplifies what I\'m after. But he is biblical.', CT, 'Christianity Today, October 2010'))
 P('and, "I think he\'s been slandered." But Rick Warren\'s gospel is not the gospel of Christ (see '
@@ -54,9 +64,9 @@ P('and, "I think he\'s been slandered." But Rick Warren\'s gospel is not the gos
 Q(rendering('', '2 John', 1, 10, '2 John 10-11'))
 Q(rendering('', 'Ephesians', 5, 11))
 
-H('IV', 'Conclusion')
+H('V', 'Conclusion')
 P('Piper teaches that a believer can murder himself and go to heaven, he limits the death of Christ where the Scripture '
-  'does not, and he calls false teachers "biblical." Like the piper of the old tale, he plays a sweet tune, and many follow '
+  'does not, he says the faith of those who fall away was never genuine, and he calls false teachers "biblical." Like the piper of the old tale, he plays a sweet tune, and many follow '
   'him. But the Lord says to test every spirit (' + r('1 John', 4, 1) + '), and not to follow a voice that is not His:')
 Q(darwin('John', 10, 4, 5))
 P('See also ' + A('calvinarmin', 'Calvinism & Arminianism, Neither Are In The Truth') + ' and '
