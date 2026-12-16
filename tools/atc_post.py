@@ -466,6 +466,10 @@ def main():
         SPLIT.append((name, split_quotes(body)))
         mark_verse_quotes(body)
         h1 = soup.select_one('h1.book')
+        if h1 is not None and soup.title is not None:
+            # the browser tab shows the same title as the page
+            soup.title.string = ' '.join(h1.get_text().split()) + " · A True Church · God's Holy Word"
+        h1 = soup.select_one('h1.book')
         if h1 is not None and not h1.select_one('a.ref'):
             # Scripture references in the title link too ("... Answer Man (2 Peter 2:1)")
             nh = BeautifulSoup(verses(h1), 'html.parser')
