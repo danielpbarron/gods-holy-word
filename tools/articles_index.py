@@ -16,7 +16,7 @@ def sections(f):
         if cur and '/' not in h and h.endswith('.html') and h not in out[cur]: out[cur].append(h)
     return out
 
-LIST_TITLE = {'faq.html': 'FAQ', 'justification.html': 'Justification & Sanctification', 'lordisaman.html': 'The Lord Is A Man', 'horses.html': 'These Horses Are God!', 'deception.html': 'Yehvah Is The Cause of Deception', 'christmas.html': 'Christmas', 'rockwood.html': 'Rockwood Is A False Teacher', 'darp.html': 'Drug & Alcohol Recovery Programs', 'hermeneutics.html': 'Our Hermeneutics', 'pilgrimsprogress.html': "Pilgrim's Progress"}  # shorter name on the list (Daniel)
+LIST_TITLE = {'faq.html': 'FAQ', 'justification.html': 'Justification & Sanctification', 'lordisaman.html': 'The Lord Is A Man', 'horses.html': 'These Horses Are God!', 'deception.html': 'Yehvah Is The Cause of Deception', 'christmas.html': 'Christmas', 'rockwood.html': 'Rockwood Is A False Teacher', 'darp.html': 'Drug & Alcohol Recovery Programs', 'hermeneutics.html': 'Our Hermeneutics', 'pilgrimsprogress.html': "Pilgrim's Progress", 'stand1.html': 'Where Do We Stand?'}  # shorter name on the list (Daniel)
 
 def build():
     misc = sections('mischome.html'); ft = sections('falseteachershome.html')
@@ -36,7 +36,7 @@ def build():
         if p in ('articles.html', 'index.html'): continue
         h1 = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser').select_one('h1.book')
         titles[p] = LIST_TITLE.get(p) or (' '.join(h1.get_text().split()) if h1 else p)
-    skip = {'home.html', 'mischome.html', 'falseteachershome.html', 'falseteachers.html', 'passport.html', 'member.html', 'wordsforthefearofgod.html', 'falsewine1.html'}  # last four: not listed (Daniel)
+    skip = {'home.html', 'mischome.html', 'falseteachershome.html', 'falseteachers.html', 'passport.html', 'member.html', 'wordsforthefearofgod.html', 'falsewine1.html', 'stand2.html', 'stand3.html'}  # from passport on: not listed (Daniel)
     placed = {}; groups = {}
     force = {'pilgrimsprogress.html': 'False Books, Films & Doctrines'}  # Daniel
     for p, name in force.items():

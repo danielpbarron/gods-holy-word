@@ -232,7 +232,7 @@ DEDUPED = []
 FUZZY = []
 TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions', 'deception.html': 'Yehvah [<span class="he" dir="rtl" lang="he">יְהוָה</span>] Is The Cause of Deception'}  # Daniel
 FIRST = object()  # the article's first paragraph is the subtitle
-SUBTITLE = {'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.'), 'cleanshrimp.html': (None, 'Are Shrimp, Lobster, and Crawdad Clean?'), 'Yeshupg2180.html': (None, FIRST)}  # Daniel: title and subtitle
+SUBTITLE = {'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.'), 'cleanshrimp.html': (None, 'Are Shrimp, Lobster, and Crawdad Clean?'), 'Yeshupg2180.html': (None, FIRST), 'stand1.html': ('Where Do We Stand?', 'Part One'), 'stand2.html': ('Where Do We Stand?', 'Part Two'), 'stand3.html': ('Where Do We Stand?', 'Part Three')}  # Daniel: title and subtitle
 TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel: the title is drawn in the opening image
 HEADING_TITLE = {'horses.html', 'rockwood.html'}  # Daniel: the large heading is the real title (page title is the short name)
 KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
@@ -636,6 +636,8 @@ def main():
         if h1 is not None and soup.title is not None:
             # the browser tab shows the same title as the page
             tt = ' '.join(''.join(x for x in h1.find_all(string=True) if not x.find_parent('sup')).split()) or TITLE_IMAGE.get(name, '')
+            sp = soup.select_one('p.sub')
+            if name.startswith('stand') and sp is not None: tt += ', ' + ' '.join(sp.get_text().split())
             soup.title.string = tt + " · A True Church · God's Holy Word"
         h1 = soup.select_one('h1.book')
         if h1 is not None and not h1.select_one('a.ref'):
