@@ -231,7 +231,8 @@ def norm(t): return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
 DEDUPED = []
 FUZZY = []
 TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions', 'deception.html': 'Yehvah [<span class="he" dir="rtl" lang="he">יְהוָה</span>] Is The Cause of Deception'}  # Daniel
-SUBTITLE = {'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.'), 'cleanshrimp.html': (None, 'Are Shrimp, Lobster, and Crawdad Clean?')}  # Daniel: title and subtitle
+FIRST = object()  # the article's first paragraph is the subtitle
+SUBTITLE = {'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.'), 'cleanshrimp.html': (None, 'Are Shrimp, Lobster, and Crawdad Clean?'), 'Yeshupg2180.html': (None, FIRST)}  # Daniel: title and subtitle
 TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel: the title is drawn in the opening image
 HEADING_TITLE = {'horses.html', 'rockwood.html'}  # Daniel: the large heading is the real title (page title is the short name)
 KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
@@ -551,6 +552,9 @@ def main():
         mark_verse_quotes(body)
         if name in SUBTITLE and soup.select_one('h1.book'):
             t, sub = SUBTITLE[name]
+            if sub is FIRST:
+                fp = next(x for x in body.find_all('p') if x.get_text().strip())
+                sub = fp.decode_contents().strip(); fp.decompose()
             h1 = soup.select_one('h1.book')
             if t: h1.string = t
             words = norm((t or '') + ' ' + BeautifulSoup(sub, 'html.parser').get_text(' '))
