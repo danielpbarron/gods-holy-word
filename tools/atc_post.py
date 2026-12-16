@@ -231,6 +231,7 @@ def norm(t): return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
 DEDUPED = []
 FUZZY = []
 TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions'}  # Daniel
+HEADING_TITLE = {'horses.html'}  # Daniel: the large heading is the real title (page title is the short name)
 KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
 SPLIT = []
 def dedupe_title(soup, body, name=''):
@@ -473,10 +474,19 @@ def main():
         for c in list(new.contents): body.append(c)
         SPLIT.append((name, split_quotes(body)))
         mark_verse_quotes(body)
+        if name in HEADING_TITLE and soup.select_one('h1.book'):
+            big = body.select_one('.big')
+            par = big.find_parent('p') if big else None
+            if par is not None:
+                h1 = soup.select_one('h1.book'); h1.clear()
+                for x in list(big.contents): h1.append(x.extract())
+                for x in par.select('sup.fn'): h1.append(x.extract())
+                box = par.parent; par.decompose()
+                if box is not body and not box.get_text().strip() and not box.find('img'): box.decompose()
         h1 = soup.select_one('h1.book')
         if h1 is not None and soup.title is not None:
             # the browser tab shows the same title as the page
-            soup.title.string = ' '.join(h1.get_text().split()) + " · A True Church · God's Holy Word"
+            soup.title.string = ' '.join(''.join(x for x in h1.find_all(string=True) if not x.find_parent('sup')).split()) + " · A True Church · God's Holy Word"
         h1 = soup.select_one('h1.book')
         if h1 is not None and not h1.select_one('a.ref'):
             # Scripture references in the title link too ("... Answer Man (2 Peter 2:1)")
