@@ -34,7 +34,7 @@ def build():
         if p in ('articles.html', 'index.html'): continue
         h1 = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser').select_one('h1.book')
         titles[p] = ' '.join(h1.get_text().split()) if h1 else p
-    skip = {'home.html', 'mischome.html', 'falseteachershome.html', 'falseteachers.html'}
+    skip = {'home.html', 'mischome.html', 'falseteachershome.html', 'falseteachers.html', 'passport.html', 'member.html'}  # last two: not listed (Daniel)
     placed = {}; groups = {}
     for name, pages in cats:
         for p in pages:
