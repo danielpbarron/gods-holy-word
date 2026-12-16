@@ -232,7 +232,7 @@ DEDUPED = []
 FUZZY = []
 TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions', 'deception.html': 'Yehvah [<span class="he" dir="rtl" lang="he">יְהוָה</span>] Is The Cause of Deception'}  # Daniel
 TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel: the title is drawn in the opening image
-HEADING_TITLE = {'horses.html'}  # Daniel: the large heading is the real title (page title is the short name)
+HEADING_TITLE = {'horses.html', 'rockwood.html'}  # Daniel: the large heading is the real title (page title is the short name)
 KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
 SPLIT = []
 MERGED = []
@@ -540,9 +540,23 @@ def main():
             par = big.find_parent('p') if big else None
             if par is not None:
                 h1 = soup.select_one('h1.book'); h1.clear()
-                for x in list(big.contents): h1.append(x.extract())
+                for k, bg in enumerate(par.select('.big')):
+                    if k and bg.get_text().strip(): h1.append(' ')
+                    for x in list(bg.contents): h1.append(x.extract())
+                    bg.decompose()
                 for x in par.select('sup.fn'): h1.append(x.extract())
-                box = par.parent; par.decompose()
+                for x in h1.find_all('br'): x.decompose()
+                for t in h1.find_all(string=True):
+                    t.replace_with(re.sub(r'\s+', ' ', str(t)))
+                if h1.contents and isinstance(h1.contents[0], NavigableString): h1.contents[0].replace_with(str(h1.contents[0]).lstrip())
+                for x in h1.find_all(['b', 'strong', 'span', 'font']): x.unwrap()
+                h1.smooth()
+                for t in h1.find_all(string=True): t.replace_with(re.sub(r'\s+', ' ', str(t)))
+                # what's left under the heading (a date line) stays
+                while par.contents and (getattr(par.contents[0], 'name', None) == 'br' or (getattr(par.contents[0], 'name', None) is None and not str(par.contents[0]).strip())):
+                    par.contents[0].extract()
+                box = par.parent
+                if not par.get_text().strip(): par.decompose()
                 if box is not body and not box.get_text().strip() and not box.find('img'): box.decompose()
         h1 = soup.select_one('h1.book')
         if h1 is not None and soup.title is not None:
