@@ -290,6 +290,40 @@ def dedupe_title(soup, body, name=''):
         if el.name in ('p', 'h1', 'h2', 'h3', 'div', 'blockquote', 'table') and norm(txt) != title and len(txt.strip()) > 0:
             if title not in norm(txt)[:len(title) + 5] and len(txt.strip()) >= 40 and title not in norm(txt)[:len(title) + 40]: return
 
+ADDR = r'a true church,?\s*Po?\.?\s*O[.,]?\s*Box 130,?\s*Moodys,?\s*OK,?\s*74444\.?'
+WEB = r'(?:1-800-HOW-TRUE(?:\s*\(1-800-469-8783\))?|(?:www\.)?atruechu?r?ch\.info|(?:www\.)?800howtrue\.com)'
+CONTACT = re.compile(r'^\s*(?:' + ADDR + r'|' + WEB + r')(?:[\s;,]*(?:' + ADDR + r'|' + WEB + r'))*[\s;,.]*$', re.I)
+PART = re.compile(r'^[\s;,.]*(?:' + ADDR + r'|' + WEB + r')?(?:[\s;,]*(?:' + ADDR + r'|' + WEB + r'))*[\s;,.]*$', re.I)
+INLINE = {'b', 'strong', 'span', 'font', 'i', 'em', 'a', 'u'}
+def drop_contact(body):
+    """The site footer carries Darwin's contact details, so drop the copy in each article."""
+    n = 0
+    # whole blocks holding only contact lines
+    for el in list(body.find_all(['p', 'div', 'td', 'h2', 'h3'])):
+        if el.decomposed or el.find(['p', 'div', 'blockquote', 'table']): continue
+        if el.get_text().strip() and CONTACT.match(' '.join(el.get_text().split())):
+            par = el.parent; el.decompose(); n += 1
+            while par is not None and par is not body and par.name in ('div', 'blockquote', 'td', 'tr', 'table', 'center') and not par.get_text().strip() and not par.find('img'):
+                nxt = par.parent; par.decompose(); par = nxt
+    # contact lines run into a larger block (pages with unclosed tags)
+    for t in list(body.find_all(string=re.compile(ADDR, re.I))):
+        if t.parent is None: continue
+        x = t
+        while x.parent is not None and x.parent.name in INLINE and x.parent is not body: x = x.parent
+        if not CONTACT.match(' '.join(x.get_text().split()) if hasattr(x, 'get_text') else str(x)): continue
+        group = [x]; y = x.next_sibling
+        while y is not None:
+            txt = y.get_text() if hasattr(y, 'get_text') else str(y)
+            if getattr(y, 'name', None) == 'br' or (getattr(y, 'name', None) in INLINE | {None}) and PART.match(' '.join(txt.split())):
+                group.append(y); y = y.next_sibling
+            else: break
+        prev = x.previous_sibling
+        while prev is not None and (getattr(prev, 'name', None) == 'br' or (getattr(prev, 'name', None) is None and not str(prev).strip())):
+            group.insert(0, prev); prev = prev.previous_sibling
+        for g in group: g.extract()
+        n += 1
+    return n
+
 def verses(body):
     html = body.decode_contents()
     linked = refs.link(html, None, None)
@@ -308,6 +342,7 @@ def main():
         for t in body.find_all(string=lambda x: x and '<!DOCTYPE' in x): t.extract()
         dedupe_title(soup, body, name)
         got, mx = footnotes(body, soup)
+        if name != 'contactus.html': drop_contact(body)
         if mx: report.append((name, got, min(mx, len([x for x in soup.select('sup.fn a[href^="#n-"]')]))))
         new = BeautifulSoup(verses(body), 'html.parser')
         # no links inside links
