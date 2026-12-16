@@ -429,6 +429,12 @@ def main():
         body.clear()
         for c in list(new.contents): body.append(c)
         SPLIT.append((name, split_quotes(body)))
+        h1 = soup.select_one('h1.book')
+        if h1 is not None and not h1.select_one('a.ref'):
+            # Scripture references in the title link too ("... Answer Man (2 Peter 2:1)")
+            nh = BeautifulSoup(verses(h1), 'html.parser')
+            h1.clear()
+            for c in list(nh.contents): h1.append(c)
         open(f, 'w', encoding='utf-8').write(str(soup))
     for r in report: print(*r)
     print('quotes split:', sum(x[1] for x in SPLIT), 'in', sum(1 for x in SPLIT if x[1]), 'pages')
