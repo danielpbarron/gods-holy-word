@@ -647,10 +647,11 @@ def main():
                 for t in h1.find_all(string=True):
                     t.replace_with(re.sub(r'\s+', ' ', str(t)))
                 if h1.contents and isinstance(h1.contents[0], NavigableString): h1.contents[0].replace_with(str(h1.contents[0]).lstrip())
-                if h1.contents and isinstance(h1.contents[-1], NavigableString): h1.contents[-1].replace_with(str(h1.contents[-1]).rstrip())
                 for x in h1.find_all(['b', 'strong', 'span', 'font']): x.unwrap()
                 h1.smooth()
                 for t in h1.find_all(string=True): t.replace_with(re.sub(r'\s+', ' ', str(t)))
+                h1.smooth()
+                if h1.contents and isinstance(h1.contents[-1], NavigableString): h1.contents[-1].replace_with(str(h1.contents[-1]).rstrip())
                 # what's left under the heading (a date line) stays
                 while par.contents and (getattr(par.contents[0], 'name', None) == 'br' or (getattr(par.contents[0], 'name', None) is None and not str(par.contents[0]).strip())):
                     par.contents[0].extract()
