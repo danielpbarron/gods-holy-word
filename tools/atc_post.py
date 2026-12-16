@@ -230,7 +230,7 @@ def norm(t): return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
 
 DEDUPED = []
 FUZZY = []
-TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions'}  # Daniel
+TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions', 'deception.html': 'Yehvah [<span class="he" dir="rtl" lang="he">יְהוָה</span>] Is The Cause of Deception'}  # Daniel
 HEADING_TITLE = {'horses.html'}  # Daniel: the large heading is the real title (page title is the short name)
 KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
 SPLIT = []
@@ -460,8 +460,8 @@ def main():
         if body is None: continue
         for t in body.find_all(string=lambda x: x and '<!DOCTYPE' in x): t.extract()
         if name in TITLE_OVERRIDE and soup.select_one('h1.book'):
-            soup.select_one('h1.book').string = TITLE_OVERRIDE[name]
-            if soup.title: soup.title.string = TITLE_OVERRIDE[name] + " · A True Church · God's Holy Word"
+            h1 = soup.select_one('h1.book'); h1.clear()
+            for c in list(BeautifulSoup(TITLE_OVERRIDE[name], 'html.parser').contents): h1.append(c)
         unwrap_layout_quotes(body)
         dedupe_title(soup, body, name)
         got, mx = footnotes(body, soup)
