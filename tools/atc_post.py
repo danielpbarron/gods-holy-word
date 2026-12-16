@@ -236,6 +236,7 @@ TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel:
 HEADING_TITLE = {'horses.html', 'rockwood.html'}  # Daniel: the large heading is the real title (page title is the short name)
 KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
 SPLIT = []
+EPI = []
 MERGED = []
 def dedupe_title(soup, body, name=''):
     """Drop the article's own heading when it repeats the page title shown above it."""
@@ -497,6 +498,23 @@ def lift_see_also(body):
             q.insert_before(kids[0].extract()); q.insert_before('\n'); n += 1
     return n
 
+def wrap_epigraphs(body, name=''):
+    """Centered verse lines (bold Scripture with its reference) not set in a quote box: show them as quotes, at
+    normal size."""
+    n = 0
+    for p in list(body.find_all('p')):
+        if p.find_parent('blockquote') or not p.find_parent(class_='c') or p.find(['img', 'table']): continue
+        if p.get('id') or not _cites(p): continue
+        t = ' '.join(p.get_text().split())
+        pre = t[:t.rfind('(')].strip()
+        # a heading with its reference ("I. Earthly Minded (Colossians 3:1-7, 9)") is not a quote
+        if re.match(r'^[IVXLC]+\.\s', t) or not re.search(r'[.!?,;:"\'\u201d\u2019\u2026]$', pre): continue
+        for b in p.select('.big'): b.unwrap()
+        q = body.new_tag('blockquote', attrs={'class': 'v'})
+        p.wrap(q); n += 1
+    if n: EPI.append((name, n))
+    return n
+
 def main():
     report = []
     for f in sorted(glob.glob(f'{OUT}/*.html')):
@@ -507,6 +525,8 @@ def main():
         body = soup.select_one('div.body')
         if body is None: continue
         for t in body.find_all(string=lambda x: x and '<!DOCTYPE' in x): t.extract()
+        from bs4 import Doctype, Declaration, Comment
+        for t in body.find_all(string=lambda x: isinstance(x, (Doctype, Declaration, Comment))): t.extract()
         if name in TITLE_OVERRIDE and soup.select_one('h1.book'):
             h1 = soup.select_one('h1.book'); h1.clear()
             for c in list(BeautifulSoup(TITLE_OVERRIDE[name], 'html.parser').contents): h1.append(c)
@@ -523,6 +543,7 @@ def main():
         body.clear()
         for c in list(new.contents): body.append(c)
         SPLIT.append((name, split_quotes(body)))
+        wrap_epigraphs(body, name)
         mark_verse_quotes(body)
         if name in SUBTITLE and soup.select_one('h1.book'):
             t, sub = SUBTITLE[name]
@@ -586,6 +607,7 @@ def main():
         open(f, 'w', encoding='utf-8').write(str(soup))
     for r in report: print(*r)
     print('quotes split:', sum(x[1] for x in SPLIT), 'in', sum(1 for x in SPLIT if x[1]), 'pages')
+    print('epigraphs:', EPI)
     print('links merged:', sum(MERGED))
     print('titles deduped:', len(DEDUPED))
     for x in FUZZY: print('  fuzzy:', *x)
