@@ -478,8 +478,10 @@ def main():
         if name in TITLE_IMAGE and soup.select_one('h1.book'):
             img = body.find('img')
             if img is not None:
-                soup.select_one('h1.book').string = TITLE_IMAGE[name]
-                par = img.parent; img.decompose()
+                # the image is the title: show it in place of the text heading (its words stay as alt text)
+                h1 = soup.select_one('h1.book'); h1.clear(); h1['class'] = ['book', 'img']
+                img['alt'] = TITLE_IMAGE[name]; img.attrs.pop('loading', None)
+                par = img.parent; h1.append(img.extract())
                 while par is not body and not par.get_text().strip() and not par.find('img'):
                     nx = par.parent; par.decompose(); par = nx
                 for x in body.find_all('p'):
@@ -497,7 +499,8 @@ def main():
         h1 = soup.select_one('h1.book')
         if h1 is not None and soup.title is not None:
             # the browser tab shows the same title as the page
-            soup.title.string = ' '.join(''.join(x for x in h1.find_all(string=True) if not x.find_parent('sup')).split()) + " · A True Church · God's Holy Word"
+            tt = ' '.join(''.join(x for x in h1.find_all(string=True) if not x.find_parent('sup')).split()) or TITLE_IMAGE.get(name, '')
+            soup.title.string = tt + " · A True Church · God's Holy Word"
         h1 = soup.select_one('h1.book')
         if h1 is not None and not h1.select_one('a.ref'):
             # Scripture references in the title link too ("... Answer Man (2 Peter 2:1)")
