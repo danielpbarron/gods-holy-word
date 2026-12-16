@@ -235,6 +235,7 @@ TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel:
 HEADING_TITLE = {'horses.html'}  # Daniel: the large heading is the real title (page title is the short name)
 KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
 SPLIT = []
+MERGED = []
 def dedupe_title(soup, body, name=''):
     """Drop the article's own heading when it repeats the page title shown above it."""
     h1 = soup.select_one('h1.book')
@@ -450,6 +451,51 @@ def mark_verse_quotes(body):
         if tl and (bl >= 0.6 * tl or (ps and _cites(ps[-1]))):
             if 'v' not in (t.get('class') or []): t['class'] = (t.get('class') or []) + ['v']
 
+FMT = {'strong', 'b', 'em', 'i', 'u', 'span', 'font'}
+def merge_links(body):
+    """One link split in pieces ("<strong><a>Drug & Alcohol Recovery Programs </a></strong><a><strong>Are Satanic.</strong></a>")
+    becomes one link."""
+    n = 0
+    for _ in range(3):  # merging can free a link to move out of its formatting, and the reverse
+        for a in body.find_all('a', href=True):
+            # put the link outside formatting that holds nothing else
+            while a.parent is not None and a.parent.name in FMT and [c for c in a.parent.contents if c is a or (getattr(c, 'name', None) or str(c).strip())] == [a]:
+                f = a.parent; par = f.parent; i = par.index(f)
+                f.extract(); a.extract()
+                for c in list(a.contents): f.append(c.extract())
+                a.append(f); par.insert(i, a)
+        for a in body.find_all('a', href=True):
+            if a.parent is None: continue
+            while True:
+                gap = []; nx = a.next_sibling
+                while nx is not None and getattr(nx, 'name', None) is None and not str(nx).strip(): gap.append(nx); nx = nx.next_sibling
+                if nx is None or getattr(nx, 'name', None) != 'a' or nx.get('href') != a.get('href') or 'ref' in (a.get('class') or []): break
+                for g in gap: a.append(g.extract())
+                for c in list(nx.contents): a.append(c.extract())
+                nx.decompose(); n += 1
+                # a word cut across the pieces ("<strong>Are Satani</strong>c"): keep it in one style
+                cs = [c for c in a.contents if getattr(c, 'name', None) or str(c).strip()]
+                if len(cs) >= 2 and getattr(cs[-1], 'name', None) is None and re.match(r'^\w{1,3}$', str(cs[-1])) and getattr(cs[-2], 'name', None) in FMT and re.search(r'\w$', cs[-2].get_text()):
+                    t = cs[-1].extract(); inner = cs[-2]
+                    while inner.contents and getattr(inner.contents[-1], 'name', None) in FMT: inner = inner.contents[-1]
+                    inner.append(t)
+    return n
+
+def lift_see_also(body):
+    """A "See also ..." line at the top of a quote box is Darwin's note, not part of the quote: move it above the box."""
+    n = 0
+    for q in list(body.find_all('blockquote')):
+        while True:
+            box = q
+            while True:
+                kids = [c for c in box.children if getattr(c, 'name', None) or str(c).strip()]
+                if kids and kids[0].name == 'div' and len(kids) == 1: box = kids[0]
+                else: break
+            if not kids or getattr(kids[0], 'name', None) != 'p' or len(kids) < 2: break
+            if not re.match(r'\s*\[?\s*See also\b', kids[0].get_text(), re.I): break
+            q.insert_before(kids[0].extract()); q.insert_before('\n'); n += 1
+    return n
+
 def main():
     report = []
     for f in sorted(glob.glob(f'{OUT}/*.html')):
@@ -464,6 +510,8 @@ def main():
             h1 = soup.select_one('h1.book'); h1.clear()
             for c in list(BeautifulSoup(TITLE_OVERRIDE[name], 'html.parser').contents): h1.append(c)
         unwrap_layout_quotes(body)
+        MERGED.append(merge_links(body))
+        lift_see_also(body)
         dedupe_title(soup, body, name)
         got, mx = footnotes(body, soup)
         if name != 'contactus.html': drop_contact(body)
@@ -510,6 +558,7 @@ def main():
         open(f, 'w', encoding='utf-8').write(str(soup))
     for r in report: print(*r)
     print('quotes split:', sum(x[1] for x in SPLIT), 'in', sum(1 for x in SPLIT if x[1]), 'pages')
+    print('links merged:', sum(MERGED))
     print('titles deduped:', len(DEDUPED))
     for x in FUZZY: print('  fuzzy:', *x)
 
