@@ -231,6 +231,7 @@ def norm(t): return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
 DEDUPED = []
 FUZZY = []
 TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions', 'deception.html': 'Yehvah [<span class="he" dir="rtl" lang="he">יְהוָה</span>] Is The Cause of Deception'}  # Daniel
+TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel: the title is drawn in the opening image
 HEADING_TITLE = {'horses.html'}  # Daniel: the large heading is the real title (page title is the short name)
 KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
 SPLIT = []
@@ -474,6 +475,16 @@ def main():
         for c in list(new.contents): body.append(c)
         SPLIT.append((name, split_quotes(body)))
         mark_verse_quotes(body)
+        if name in TITLE_IMAGE and soup.select_one('h1.book'):
+            img = body.find('img')
+            if img is not None:
+                soup.select_one('h1.book').string = TITLE_IMAGE[name]
+                par = img.parent; img.decompose()
+                while par is not body and not par.get_text().strip() and not par.find('img'):
+                    nx = par.parent; par.decompose(); par = nx
+                for x in body.find_all('p'):
+                    if x.get_text().strip() or x.find('img'): break
+                    x.decompose()
         if name in HEADING_TITLE and soup.select_one('h1.book'):
             big = body.select_one('.big')
             par = big.find_parent('p') if big else None
