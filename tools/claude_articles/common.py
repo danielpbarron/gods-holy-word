@@ -97,6 +97,7 @@ def Q(t): sections.append(t)
 def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
     body = '\n'.join(sections) + before_notes
     sub_html = f'<p class="sub">{sub}</p>' if sub else ''
+    notes_html = f'<section aria-label="Footnotes" class="notes"><h3>Footnotes</h3><ol>{"".join(ALL_NOTES)}</ol></section>' if ALL_NOTES else ''
     OUT = f'{ROOT}/claude/{slug}'
     page = f'''<!DOCTYPE html>
 <html lang="en">
@@ -131,7 +132,7 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
 {sub_html}
 <div class="body">
 {body}
-<section aria-label="Footnotes" class="notes"><h3>Footnotes</h3><ol>{"".join(ALL_NOTES)}</ol></section>
+{notes_html}
 </div>
 </div></main>
 <script src="../../atc/atc.js"></script>

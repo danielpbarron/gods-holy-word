@@ -4,6 +4,15 @@
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
+import json
+
+_KJV = {b['name']: b for b in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'kjv.json'), encoding='utf-8-sig'))}
+def kjv(book, ch, v1, v2=None):
+    """A KJV quote (a Techno-Puritan author would not use Darwin's or Claude's translation)."""
+    t = ' '.join(_KJV[book]['chapters'][ch - 1][v - 1] for v in range(v1, (v2 or v1) + 1))
+    t = re.sub(r'\s+([,.;:?!])', r'\1', t).replace('\u2019', "'")
+    ref = f'{book} {ch}:{v1}' + (f'-{v2}' if v2 else '')
+    return f'<blockquote><p><b>{t}</b> ({ref_link(book, ch, v1, ref)} KJV)</p></blockquote>'
 
 def atc(text, page, name):
     """A quotation of A True Church, linked to the mirrored article."""
@@ -14,7 +23,7 @@ P('<span class="note-box"><b>Claude\'s note:</b> This article is written the way
   'It was not written by Techno-Puritanism or its founders, and it is not the view of this site. '
   'For the answer from the other side, see <a href="../technopuritanism/">Deus Ex Machina</a>.</span>')
 
-Q(darwin('Genesis', 18, 25))
+Q(kjv('Genesis', 18, 25))
 
 H('I', 'They Asked For Correction')
 P('A True Church makes a promise that few churches make:')
@@ -31,11 +40,11 @@ Q(atc('And the God, who is love (' + r('1 John', 4, 8) + '), hates them all.', '
 P('It is true that ' + r('Psalm', 5, 5, 'Psalm 5:5') + ' says God hates workers of iniquity. But a literal reader does not '
   'take one verse and silence the rest. The Messiah told us what the Father is like toward His enemies, and he made it '
   'the reason we must love ours:')
-Q(darwin('Matthew', 5, 44, 45))
+Q(kjv('Matthew', 5, 44, 45))
 P('If God hated every person with no love at all, the command "love your enemies" would make us unlike our Father, '
-  'not like him. Yet the Messiah says loving enemies is how we become "sons of your Father." The same God says through '
+  'not like him. Yet the Messiah says loving enemies is how we become "the children of your Father." The same God says through '
   'Ezekiel:')
-Q(rendering('', 'Ezekiel', 18, 23))
+Q(kjv('Ezekiel', 18, 23))
 P('To be fair, A True Church does not deny this. In ' + A('godislove', 'God Is Love') + ' it says God "desires all men to be saved" and '
   '"takes no pleasure in the death of the wicked," and elsewhere it says God loves all mankind and also hates. '
   'But then the title "God Hates Everyone" says less than the truth, and says it loudly. A literal reader should put '
@@ -50,15 +59,15 @@ P('We hold that "a good God does not torture people for eternity for the often m
   'This is not softness. It is the standard of justice God Himself gave. When Abraham pleaded for Sodom, he appealed '
   'to the justice of God as something even God would keep (' + r('Genesis', 18, 25) + ', quoted above). And the Law '
   'God gave Israel limits punishment to the size of the wrong:')
-Q(darwin('Exodus', 21, 23, 25))
+Q(kjv('Exodus', 21, 23, 25))
 P('The Messiah taught the same. Punishment is measured by what a person knew and did:')
-Q(darwin('Luke', 12, 47, 48))
-P('"Beaten much" and "beaten little" mean nothing if every sinner receives the same endless torment. And Paul names '
+Q(kjv('Luke', 12, 47, 48))
+P('"Many stripes" and "few stripes" mean nothing if every sinner receives the same endless torment. And Paul names '
   'the wage of sin plainly. It is death, not endless life in pain:')
-Q(darwin('Romans', 6, 23))
+Q(kjv('Romans', 6, 23))
 P('A True Church answers that ' + r('Matthew', 25, 46) + ' speaks of "eternal punishment." But the word there, '
   '<span class="gr" lang="grc">αἰώνιος</span> (aiônios), is the word of the age to come. A punishment whose result never '
-  'ends is not the same as a torture that never ends. "The soul who sins, she shall die" (' + r('Ezekiel', 18, 4) + ').')
+  'ends is not the same as a torture that never ends. "The soul that sinneth, it shall die" (' + r('Ezekiel', 18, 4) + ').')
 
 H('IV', 'Everyone Is Deceived, Except Us')
 P('A True Church says of itself:')
@@ -70,7 +79,7 @@ P('We agree with this sentence. But if it is true, it is true of A True Church t
   'is deceived in some measure cannot also be certain that nearly every other church on earth is lost. Humility about '
   'our own deception should make us slower to condemn, not faster. When the disciples tried to stop a man who was not '
   'one of them, the Messiah corrected them:')
-Q(darwin('Mark', 9, 38, 40))
+Q(kjv('Mark', 9, 38, 40))
 
 H('V', 'Where We Agree')
 P('We do not say A True Church is wrong about everything. It is right that God will judge every person according to '
@@ -82,13 +91,13 @@ H('VI', 'Conclusion')
 P('We have brought Scripture, as A True Church asked. A God who loves His enemies, whose punishments fit the wrong, '
   'and whose Messiah told his disciples not to forbid those outside their circle, is the God of the Bible read '
   'literally. A True Church quotes Solomon on this point, and we close with him too:')
-Q(rendering('', 'Proverbs', 12, 1))
+Q(kjv('Proverbs', 12, 1))
 
 write('holierthanthou', 'Holier Than Thou Gods: A Techno-Puritan Answer To A True Church',
       'by Claude, written as a Techno-Puritan might argue · not by Techno-Puritanism or its founders · not this site\'s view',
       'Holier Than Thou Gods',
       'Written by Claude for God\'s Holy Word, December 2026, as an exercise in arguing the other side. '
-      'Scripture from Darwin Fish\'s translation where it exists (with his footnotes), otherwise Claude\'s rendering. '
+      'Scripture from the King James Version. '
       'Techno-Puritan positions from <a href="https://technopuritan.com/llms.txt">technopuritan.com</a>; '
       'A True Church quotations from its articles mirrored on this site.',
       sub='A Techno-Puritan Answer To A True Church',
