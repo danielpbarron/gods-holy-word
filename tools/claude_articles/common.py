@@ -1,0 +1,145 @@
+# Shared helpers for Claude's articles (docs/claude/<slug>/). Scripture from Darwin's translation where it
+# exists (with its footnotes), otherwise Claude's rendering; all notes go in one list at the end (i, ii, ...).
+import os, re, sys, urllib.parse
+from bs4 import BeautifulSoup
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ed  # reads Darwin's text and notes from the Unicode editions
+
+ROOT = '/home/user/gods-holy-word/docs'
+SRC = 'https://technopuritan.com/llms.txt'
+
+def roman(n):
+    vals = [(1000, 'm'), (900, 'cm'), (500, 'd'), (400, 'cd'), (100, 'c'), (90, 'xc'), (50, 'l'), (40, 'xl'), (10, 'x'), (9, 'ix'), (5, 'v'), (4, 'iv'), (1, 'i')]
+    s = ''
+    for v, r in vals:
+        while n >= v: s += r; n -= v
+    return s
+
+BOOKSLUG = {'Psalm': 'psalms', 'Psalms': 'psalms', 'Song of Solomon': 'song-of-songs'}
+def slug(book): return BOOKSLUG.get(book) or book.lower().replace(' ', '-')
+def site(book, ch, v=None): return f'../../#{slug(book)}-{ch}' + (f'-{v}' if v else '')
+
+def site_links(el):
+    """Bible Gateway links in Darwin's notes become links into this site."""
+    for a in el.find_all('a', href=True):
+        h = a['href']
+        if 'biblegateway.com' in h:
+            q = urllib.parse.parse_qs(urllib.parse.urlparse(h).query).get('search', [''])[0]
+            m = re.match(r'^(.*?)\s+(\d+)(?::(\d+))?', q)
+            if m: a['href'] = site(m.group(1), m.group(2), m.group(3)); a['class'] = 'ref'
+        elif h.startswith('https://atruechurch.info/'):
+            a['href'] = '../../atc/' + h.split('/')[-1].replace('.html', '/')
+        elif h.startswith('#'):
+            a.unwrap()
+    return el
+
+NOTE_ID = [0]
+ALL_NOTES = []
+def darwin(book, ch, v1, v2=None, ref=None, fix=None):
+    """A quote from Darwin's translation, its footnotes go in the list at the end."""
+    soup, ns = ed.passage(book, ch, v1, v2)
+    html = str(soup).strip()
+    if fix:
+        for a, b in fix: html = html.replace(a, b)
+    for n in ns:
+        NOTE_ID[0] += 1; nid = k = NOTE_ID[0]
+        html = re.sub(rf'<sup class="fn"><a href="#fn{n}" id="r{n}">{n}</a></sup>',
+                      f'</b><sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(k)}</a></sup><b>', html, count=1)
+        li = ed.note(book, n); site_links(li)
+        body = li.decode_contents().strip()
+        ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(k)}</a><div><p>{body}</p></div></li>')
+    ref = ref or f'{book} {ch}:{v1}' + (f'-{v2}' if v2 and v2 != v1 else '')
+    q = f'<blockquote><p><b>{html}</b> (<a class="ref" href="{site(book, ch, v1)}">{ref}</a>)</p>'
+    q = q.replace('<b></b>', '').replace('<b> </b>', ' ')
+    return q + '</blockquote>'
+
+def rendering(_old, book, ch, v1, ref=None, start=None):
+    """A quote from Claude's rendering (docs/data); its footnotes go in the list at the end."""
+    import json
+    v2 = v1
+    if ref and '-' in ref: v2 = int(ref.rsplit('-', 1)[1])
+    d = json.load(open(f'{ROOT}/data/{slug(book)}.json', encoding='utf-8'))
+    c = [c for c in d['chapters'] if c['n'] == ch][0]
+    parts = []
+    for pa in c['paras']:
+        if pa['t'] == 'h': continue
+        if 'l' in pa: parts.append(' '.join(pa['l']))
+        else: parts.append(pa['h'])
+    html = ' '.join(parts)
+    a = html.index(f'<span class="v" id="v{v1}">')
+    e = html.find(f'<span class="v" id="v{v2+1}">')
+    html = html[a: e if e > 0 else len(html)]
+    html = re.sub(r'<span class="v" id="v\d+">\d+</span>\s*', '', html).strip()
+    if start: html = html[html.index(start):]
+    notes = dict((n, h) for n, h in c.get('notes', []))
+    def sub(m):
+        n = int(m.group(1)); NOTE_ID[0] += 1; nid = NOTE_ID[0]
+        body = re.sub(r'\s*<a class="back"[^>]*>.*?</a>', '', notes[n])
+        body = body.replace('href="#', 'href="../../#')
+        ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(nid)}</a><div><p>{body}</p></div></li>')
+        return f'</b><sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(nid)}</a></sup><b>'
+    html = re.sub(r'<sup class="fn"><a data-n="(\d+)">\d+</a></sup>', sub, html)
+    ref = ref or f'{book} {ch}:{v1}'
+    q = f'<blockquote><p><b>{html}</b> ({ref_link(book, ch, v1, ref)})</p></blockquote>'
+    return q.replace('<b></b>', '').replace('<b> </b>', ' ')
+
+def ref_link(book, ch, v, text): return f'<a class="ref" href="{site(book, ch, v)}">{text}</a>'
+def tp(text): return f'<blockquote class="tp"><p>{text} (<a href="{SRC}">technopuritan.com</a>)</p></blockquote>'
+def r(book, ch, v=None, text=None): return ref_link(book, ch, v, text or (f'{book} {ch}' + (f':{v}' if v else '')))
+
+sections = []
+def H(roman_n, title):
+    sid = re.sub(r'[^a-z0-9]+', '-', f'{roman_n} {title}'.lower()).strip('-')
+    sections.append(f'<h2 id="{sid}">{roman_n}. {title}</h2>')
+def P(t): sections.append(f'<p>{t}</p>')
+def Q(t): sections.append(t)
+
+def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
+    body = '\n'.join(sections) + before_notes
+    sub_html = f'<p class="sub">{sub}</p>' if sub else ''
+    OUT = f'{ROOT}/claude/{slug}'
+    page = f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>{tab} · God's Holy Word</title>
+<link href="data:," rel="icon"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&amp;family=Noto+Serif+Hebrew:wght@400&amp;family=Noto+Serif:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="../../style.css" rel="stylesheet"/>
+<link href="../../atc/article.css" rel="stylesheet"/>
+<style>
+.art .body h2{{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;margin:32px 0 8px}}
+.art .body ol.qnotes{{list-style:none;margin:8px 0 0;padding:8px 0 0;border-top:1px solid var(--rule);font-size:14px;font-weight:400;text-align:left}}
+.art .body ol.qnotes li{{display:flex;gap:8px;margin:0 0 6px}}.art .body ol.qnotes li>a.n{{text-decoration:none;min-width:1.6em}}
+.art .body ol.qnotes p{{margin:0}}
+.art .body blockquote.tp p{{font-style:italic}}
+.art .note-box{{display:block;border:1px solid var(--rule);border-radius:6px;padding:10px 14px;font-size:15px;color:var(--mute)}}
+.art .byline{{font-size:14px;color:var(--mute);margin:-4px 0 16px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="bar">
+<a class="brand" href="../../#home">God's Holy Word</a>
+<a href="../../#books">Books</a>
+<a href="../../#about">About</a>
+<a href="../../atc/articles/">Articles</a>
+</div></header>
+<main><div class="read art">
+<p class="crumbs"><a href="../../atc/articles/">Articles</a> · {crumbs}</p>
+<h1 class="book">{title_html}</h1>
+{sub_html}
+<div class="body">
+{body}
+<section aria-label="Footnotes" class="notes"><h3>Footnotes</h3><ol>{"".join(ALL_NOTES)}</ol></section>
+</div>
+</div></main>
+<script src="../../atc/atc.js"></script>
+<script src="../../share.js"></script>
+<footer class="site">{footer}</footer>
+</body>
+</html>
+'''
+    os.makedirs(OUT, exist_ok=True)
+    open(f'{OUT}/index.html', 'w', encoding='utf-8').write(page.replace('See als o', 'See also'))
+    print('wrote', OUT, 'notes:', NOTE_ID[0])
