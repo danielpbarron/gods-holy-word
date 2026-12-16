@@ -231,6 +231,7 @@ def norm(t): return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
 DEDUPED = []
 FUZZY = []
 TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions', 'deception.html': 'Yehvah [<span class="he" dir="rtl" lang="he">יְהוָה</span>] Is The Cause of Deception'}  # Daniel
+SUBTITLE = {'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.')}  # Daniel: title and subtitle
 TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel: the title is drawn in the opening image
 HEADING_TITLE = {'horses.html', 'rockwood.html'}  # Daniel: the large heading is the real title (page title is the short name)
 KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
@@ -523,6 +524,19 @@ def main():
         for c in list(new.contents): body.append(c)
         SPLIT.append((name, split_quotes(body)))
         mark_verse_quotes(body)
+        if name in SUBTITLE and soup.select_one('h1.book'):
+            t, sub = SUBTITLE[name]
+            h1 = soup.select_one('h1.book'); h1.string = t
+            words = norm(t + ' ' + BeautifulSoup(sub, 'html.parser').get_text(' '))
+            # drop the heading lines in the body that the title and subtitle now show
+            for x in body.find_all('p'):
+                nt = norm(x.get_text())
+                if not nt: continue
+                if (' ' + nt + ' ') in (' ' + words + ' '): x.decompose()
+                else: break
+            sp = soup.new_tag('p', attrs={'class': 'sub'})
+            for c in list(BeautifulSoup(sub, 'html.parser').contents): sp.append(c)
+            h1.insert_after(sp)
         if name in TITLE_IMAGE and soup.select_one('h1.book'):
             img = body.find('img')
             if img is not None:

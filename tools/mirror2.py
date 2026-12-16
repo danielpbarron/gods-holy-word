@@ -139,6 +139,7 @@ CSS = '''.art .body p.endnote a.n{font-family:system-ui,sans-serif;font-size:14p
 .art .body h1,.art .body h2,.art .body h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.15;margin:28px 0 10px}
 .art .body h1{font-size:34px}.art .body h2{font-size:28px}.art .body h3{font-size:23px}
 .art h1.book a.ref{white-space:nowrap}
+.art p.sub{text-align:left;font-size:22px;margin:-4px 0 16px;font-style:italic;color:var(--mute)}
 .art h1.book.img{text-align:center;margin-bottom:8px}.art h1.book.img img{max-width:100%;height:auto}
 .art .body blockquote{margin:12px 0 16px;padding:4px 0 4px 18px;border-left:3px solid var(--acc)}
 .art .body .c blockquote,.art .body blockquote.c{border-left:0;padding-left:0;margin-left:24px;margin-right:24px}
