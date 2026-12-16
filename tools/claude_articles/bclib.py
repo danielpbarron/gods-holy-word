@@ -27,3 +27,21 @@ def finish(name, title, short, sub):
     p = f'{common.ROOT}/claude/basedcamp/{name}/index.html'
     s = open(p, encoding='utf-8').read().replace('"../../', '"../../../').replace('"@@C/', '"../../').replace('"@@BC/', '"../')
     open(p, 'w', encoding='utf-8').write(s)
+
+def darwin_text(book, ch, v, start, end, ref):
+    """Darwin's text from `start` up to (not including) `end`, for passages the edition HTML gives no verse ids
+    (e.g. chapters with [1H2] English/Hebrew verse markers). Footnotes go in the end list like darwin()."""
+    import re as _re
+    from bs4 import BeautifulSoup
+    s = ed.doc(ed.SLUG[book]); a = s.index(start); b = s.index(end, a)
+    soup = BeautifulSoup(s[a:b], 'html.parser')
+    html = _re.sub(r'\s*\[\d+H\d+\]\s*', ' ', str(soup)).strip()
+    for sup in soup.find_all('sup'):
+        n = _re.sub(r'\D', '', sup.find('a').get('href', ''))
+        common.NOTE_ID[0] += 1; nid = k = common.NOTE_ID[0]
+        html = _re.sub(rf'<sup class="fn"><a href="#fn{n}" id="r{n}">{n}</a></sup>',
+                       f'</b><sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(k)}</a></sup><b>', html, count=1)
+        li = ed.note(book, n); site_links(li)
+        common.ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(k)}</a><div><p>{li.decode_contents().strip()}</p></div></li>')
+    q = f'<blockquote><p><b>{html}</b> (<a class="ref" href="{site(book, ch, v)}">{ref}</a>)</p>'
+    return q.replace('<b></b>', '').replace('<b> </b>', ' ') + '</blockquote>'
