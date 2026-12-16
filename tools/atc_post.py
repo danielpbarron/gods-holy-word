@@ -232,6 +232,7 @@ DEDUPED = []
 FUZZY = []
 TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions'}  # Daniel
 KEEP_TITLE = {'lordisaman.html', 'darp.html'}  # the heading under the title is a subtitle, not a longer title
+SPLIT = []
 def dedupe_title(soup, body, name=''):
     """Drop the article's own heading when it repeats the page title shown above it."""
     h1 = soup.select_one('h1.book')
@@ -362,6 +363,48 @@ def verses(body):
     linked = linked.replace('<a class="ref" href="#', '<a class="ref" href="../index.html#')
     return linked
 
+def _cites(p):
+    """A paragraph that is a bold Scripture quote ending with its reference, e.g. "**text** (Psalm 5:5)"."""
+    if p.name != 'p': return False
+    t = ' '.join(p.get_text().split())
+    if not re.search(r'\)\s*[.;:]?$', t): return False
+    i = t.rfind('(')
+    if i < 0 or not any(' '.join(a.get_text().split()) in t[i:] for a in p.select('a.ref')): return False
+    pre = t[:i]
+    bold = sum(len(' '.join(b.get_text().split())) for b in p.find_all(['b', 'strong']) if not b.find_parent(['b', 'strong']))
+    return len(pre.strip()) > 0 and bold >= 0.6 * len(pre.strip())
+
+def split_quotes(body):
+    """Darwin often stacks several separate verse quotes in one <blockquote>; give each its own,
+    breaking after every paragraph that ends with its reference."""
+    n = 0
+    for q in list(body.find_all('blockquote')):
+        if q.find_parent('blockquote') or q.find('blockquote'): continue
+        chain = [q]; box = q
+        while True:
+            kids = [c for c in box.children if getattr(c, 'name', None) or str(c).strip()]
+            if len(kids) == 1 and kids[0].name == 'div': box = kids[0]; chain.append(box)
+            else: break
+        if not kids or any(getattr(k, 'name', None) is None for k in kids): continue
+        groups = [[]]
+        for k in kids:
+            groups[-1].append(k)
+            if _cites(k): groups.append([])
+        groups = [g for g in groups if g]
+        if len(groups) < 2: continue
+        prev = q
+        for g in groups[1:]:
+            top = None; inner = None
+            for el in chain:
+                c = body.new_tag(el.name, attrs=dict(el.attrs))
+                if top is None: top = c
+                else: inner.append(c)
+                inner = c
+            for k in g: inner.append(k.extract())
+            prev.insert_after(top); prev.insert_after('\n'); prev = top
+        n += len(groups) - 1
+    return n
+
 def main():
     report = []
     for f in sorted(glob.glob(f'{OUT}/*.html')):
@@ -385,8 +428,10 @@ def main():
         for a in new.select('a a.ref'): a.unwrap()
         body.clear()
         for c in list(new.contents): body.append(c)
+        SPLIT.append((name, split_quotes(body)))
         open(f, 'w', encoding='utf-8').write(str(soup))
     for r in report: print(*r)
+    print('quotes split:', sum(x[1] for x in SPLIT), 'in', sum(1 for x in SPLIT if x[1]), 'pages')
     print('titles deduped:', len(DEDUPED))
     for x in FUZZY: print('  fuzzy:', *x)
 
