@@ -47,7 +47,7 @@ def build():
         'False Churches': ['newwine.html', 'AmericanBaptist.html'],
         'False Teachers': ['macsonship.html', 'macshypocrisy.html', 'macarthuronsuicide.html', 'praiseshayford.html', 'macstudybible.html',
                            'macletter1.html', 'macresponse.html', 'hunt2.html', 'saulssuicide.html', 'wolveswhoteachgoddoesnotsendpeopletohell.html',
-                           'annegrahamlotz.html', 'AndersonCorrectingtheKJVB.html'],
+                           'annegrahamlotz.html', 'AndersonCorrectingtheKJVB.html', "anderson'stwistedeternalsecurity.html"],
         'God': ['wordsforthefearofgod.html'],
         'Various': ['wolf.html', 'stand2.html', 'stand3.html'],
         'Controversy': ['falsewine1.html', 'falsewine3.html'],

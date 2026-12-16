@@ -18,6 +18,13 @@ def fix_url(u, page):
     if pu.netloc.lower() not in ('www.atruechurch.info', 'atruechurch.info'): return u0
     path = urllib.parse.unquote(pu.path.lstrip('/'))
     frag = ('#' + pu.fragment) if pu.fragment else ''
+    # links the original site wrote without "http://" (so they resolve inside atruechurch.info by mistake)
+    m = re.match(r'^(?:atruechurch website/|atruechurch\.info/)(.+)$', path)
+    if m: path = m.group(1)
+    m = re.match(r'^((?:www\d?\.)?[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:com|org|net|info))/(.*)$', path, re.I)
+    if m and not path.endswith('.html') or m and m.group(1).lower() not in ('atruechurch.info', 'www.atruechurch.info'):
+        if m: return 'https://' + m.group(1) + '/' + urllib.parse.quote(m.group(2), safe="/%#?=&;'") + (('?' + pu.query) if pu.query else '') + frag
+    path = {'hermaneutics.html': 'hermeneutics.html', 'blog14': 'blog14.html'}.get(path, path)
     if path in ('', 'index.html'): return 'articles.html'
     if path in pages or path in assets: return urllib.parse.quote(path) + frag
     return full
