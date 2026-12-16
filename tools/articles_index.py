@@ -38,7 +38,7 @@ def build():
         titles[p] = LIST_TITLE.get(p) or (' '.join(h1.get_text().split()) if h1 else p)
     skip = {'home.html', 'mischome.html', 'falseteachershome.html', 'falseteachers.html', 'passport.html', 'member.html', 'wordsforthefearofgod.html', 'falsewine1.html', 'stand2.html', 'stand3.html', 'macarthuronsuicide.html', 'macsonship.html', 'macstudybible.html', 'praiseshayford.html', 'macletter1.html', 'macshypocrisy.html', 'AndersonCorrectingtheKJVB.html', 'macresponse.html', "anderson'stwistedeternalsecurity.html", 'saulssuicide.html', 'hunt2.html'}  # from passport on: not listed (Daniel)
     placed = {}; groups = {}
-    force = {'pilgrimsprogress.html': 'False Books, Films & Doctrines', 'familybiblefilms.html': 'False Books, Films & Doctrines', 'fathersloveletter.html': 'False Books, Films & Doctrines', 'earlychurchfathers.html': 'Controversy', 'wolveswhoteachgoddoesnotsendpeopletohell.html': 'Various'}  # Daniel
+    force = {'pilgrimsprogress.html': 'False Books, Films & Doctrines', 'familybiblefilms.html': 'False Books, Films & Doctrines', 'fathersloveletter.html': 'False Books, Films & Doctrines', 'earlychurchfathers.html': 'Controversy', 'wolveswhoteachgoddoesnotsendpeopletohell.html': 'Various', 'hermeneutics.html': 'About A True Church'}  # Daniel
     for p, name in force.items():
         if p in titles: placed[p] = name; groups.setdefault(name, []).append(p)
     for name, pages in cats:
