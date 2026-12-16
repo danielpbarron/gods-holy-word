@@ -217,13 +217,13 @@ document.getElementById('go').addEventListener('submit', e => {
 });
 function route() {
   closePop();
-  const r = parseRoute(location.hash);
+  const r = parseRoute(location.hash.split("~hl=")[0]);
   if (r.view === 'home') home();
   else if (r.view === 'books') { document.title = "Books · God's Holy Word"; app.innerHTML = `<div class="read"><p class="crumbs"><a href="#home">Home</a></p><h1 class="book">Books</h1><p class="legend"><span><span class="dot d"></span>Darwin Fish's translation</span><span><span class="dot c"></span>Claude's rendering in his style</span></p></div>${booksGrid()}`; window.scrollTo(0, 0); }
   else if (r.view === 'about') { about(); window.scrollTo(0, 0); }
   else if (r.view === 'book') { book(r); window.scrollTo(0, 0); }
   else chapter(r);
-  try { localStorage.setItem('ghw-last', location.hash); } catch (e) {}
+  try { localStorage.setItem('ghw-last', location.hash.split("~hl=")[0]); } catch (e) {}
 }
 fetch('data/books.json').then(r => r.json()).then(bs => {
   BOOKS = bs; bs.forEach(b => BY[b.s] = b);
