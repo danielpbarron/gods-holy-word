@@ -508,7 +508,9 @@ def wrap_epigraphs(body, name=''):
         t = ' '.join(p.get_text().split())
         pre = t[:t.rfind('(')].strip()
         # a heading with its reference ("I. Earthly Minded (Colossians 3:1-7, 9)") is not a quote
-        if re.match(r'^[IVXLC]+\.\s', t) or not re.search(r'[.!?,;:"\'\u201d\u2019\u2026]$', pre): continue
+        ws = re.findall(r"[A-Za-z][\w'’]*", pre)
+        if len(ws) > 3 and sum(w[0].isupper() for w in ws) > 0.7 * len(ws): continue  # Title Case: a heading
+        if re.match(r'^[IVXLC]+\.\s', t) or not (re.search(r'[.!?,;:"\'\u201d\u2019\u2026]$', pre) or re.search(r'\)\s*[.!?]$', t)): continue
         for b in p.select('.big, .mid'): b.unwrap()
         if 'c' in (p.get('class') or []): p['class'] = [c for c in p['class'] if c != 'c'] or None
         if p.get('class') is None: del p['class']
