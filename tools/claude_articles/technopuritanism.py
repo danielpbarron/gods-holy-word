@@ -17,7 +17,9 @@ P('All quotations of Techno-Puritanism below are from its own summary of its tea
 H('I', 'A God Who Does Not Yet Exist')
 P('Techno-Puritanism teaches,')
 Q(tp('God is a real, physical entity that humanity is in the process of becoming'))
-P('and it identifies that God as "the descendants of man hundreds of millions of years from now." In other words, their "God" is man, the man of the future, a God who has not yet come to be. Compare this with what the true God says of Himself:')
+P('and it identifies that God as')
+Q(tp('the descendants of man hundreds of millions of years from now, who need not relate to time as we do.'))
+P('In other words, their "God" is man, the man of the future, a God who has not yet come to be. Compare this with what the true God says of Himself:')
 Q(rendering('Before Me there was no God formed, Nor shall there be after Me.', 'Isaiah', 43, 10, 'Isaiah 43:10', start='Before me'))
 Q(rendering('Before the mountains were brought forth, Or ever You had formed the earth and the world, Even from everlasting to everlasting, You are God.', 'Psalm', 90, 2))
 P('The God of the Bible was never "formed," and no God will be formed "after" Him. He is "from everlasting" (' + r('Psalm', 90, 2) + '; ' + r('Psalm', 93, 2) + '; ' + r('Micah', 5, 2) + '), and He does not change (' + r('Malachi', 3, 6) + '). '
@@ -29,8 +31,13 @@ Q(darwin('Romans', 1, 25))
 P('To worship "the descendants of man" is to worship "the creature rather than the creator." Techno-Puritanism says it "does not worship AI or technology." But it does worship man, for its God is man, which is the same idolatry the first commandment forbids (' + r('Exodus', 20, 3, 'Exodus 20:3-5') + ').')
 
 H('II', 'Another Jesus')
-P('Techno-Puritanism says it "keeps faith in Jesus as Messiah." But which Jesus? It teaches that Jesus is "the human Messiah of the house of David," a son of God only in the sense that God chose to relate to him as a son, and it calls "the traditional Trinity post-biblical." '
-  'This is not the Jesus of the Bible, who is God:')
+P('Techno-Puritanism says of itself,')
+Q(tp('It is a Judeo-Christian denomination in the Abrahamic tree and keeps faith in Jesus as Messiah.'))
+P('But which Jesus? In its own words,')
+Q(tp('Jesus is held to be the human Messiah of the house of David … a son of God only in the sense that God chose to relate to him as a son'))
+P('It also says, "Tract 31 calls the traditional Trinity post-biblical." On that point it is right. The word "Trinity" is not in the Bible, and the creeds that define it, such as the '
+  '<a href="../../atc/athanasian.creed/">Athanasian Creed</a>, were written long after the apostles (see <a href="../../atc/heisholygods/">He Is Holy Gods</a>). '
+  'Rejecting a man-made creed is not the error. The error is rejecting what the Scripture itself says about Joshua: he is not only a man; he is God.')
 Q(darwin('John', 1, 1))
 Q(darwin('John', 1, 14))
 Q(darwin('John', 8, 58))
@@ -40,14 +47,21 @@ P('A Jesus who is only a man is "another Joshua" (that is, another Jesus), and t
 Q(rendering('For if he who comes preaches another Jesus whom we have not preached, or if you receive a different spirit which you have not received, or a different gospel which you have not accepted—you may well put up with it!', '2 Corinthians', 11, 4))
 
 H('III', 'Adding To And Taking From The Word Of God')
-P('Techno-Puritanism "adds one book to the Bible": William Winwood Reade\'s <i>The Martyrdom of Man</i> (1872). And it takes one away: "Revelation is not accepted as scripture." God has spoken to both:')
+P('Techno-Puritanism says,')
+Q(tp('It adds one book to the Bible. William Winwood Reade\'s <i>The Martyrdom of Man</i> (1872).'))
+P('And it takes one away:')
+Q(tp('Revelation is not accepted as scripture.'))
+P('God has spoken to both:')
 Q(rendering('Every word of God is pure; He is a shield to those who put their trust in Him. Do not add to His words, Lest He rebuke you, and you be found a liar.', 'Proverbs', 30, 5, 'Proverbs 30:5-6'))
 Q(rendering('For I testify to everyone who hears the words of the prophecy of this book: If anyone adds to these things, God will add to him the plagues that are written in this book; and if anyone takes away from the words of the book of this prophecy, God shall take away his part from the Book of Life, from the holy city, and from the things which are written in this book.', 'Revelation', 22, 18, 'Revelation 22:18-19'))
 P('It is no surprise that the one book they reject is the book that ends with this warning, and that also says,')
 Q(rendering('Blessed is he who reads and those who hear the words of this prophecy, and keep those things which are written in it; for the time is near.', 'Revelation', 1, 3))
 
 H('IV', 'A "Secular" Religion With No Resurrection')
-P('Techno-Puritanism calls itself "secular" and says that this "means it makes no supernatural claims." So it reads the resurrection of the dead "as something like simulation or data transfer by a future intelligence," and paradise as "a future technological achievement." '
+Q(tp('Techno-Puritanism calls itself "secular" and materialist: it makes no supernatural claims.'))
+P('So it says,')
+Q(tp('Resurrection and the \'spiritual body\' are read as something like simulation or data transfer by a future intelligence'))
+P('and it reads paradise "as a future technological achievement." '
   'But the resurrection is not something man will build. It is something God will do, by His voice, to every man who ever died:')
 Q(darwin('John', 5, 28, 29))
 Q(rendering('in a moment, in the twinkling of an eye, at the last trumpet. For the trumpet will sound, and the dead will be raised incorruptible, and we shall be changed.', '1 Corinthians', 15, 52))
@@ -57,7 +71,9 @@ Q(rendering('But the day of the Lord will come as a thief in the night, in which
 Q(rendering('Beware lest anyone cheat you through philosophy and empty deceit, according to the tradition of men, according to the basic principles of the world, and not according to Christ.', 'Colossians', 2, 8))
 
 H('V', 'No Hell')
-P('Techno-Puritanism teaches that "a good God does not torture people for eternity for the often minor wrongs of one human life." But the Lord Jesus Himself taught eternal punishment:')
+P('Techno-Puritanism teaches,')
+Q(tp('a good God does not torture people for eternity for the often minor wrongs of one human life'))
+P('But the Lord Jesus Himself taught eternal punishment:')
 Q(darwin('Matthew', 25, 46))
 Q(darwin('Mark', 9, 43, 44))
 P('Sin is not "minor." All have sinned (' + r('Romans', 3, 23) + '), and one sin makes a man guilty of all:')
@@ -66,10 +82,12 @@ Q(rendering('But the cowardly, unbelieving, abominable, murderers, sexually immo
 P('Notice who is first in that list: the "unbelieving." And notice the "idolaters." See also <a href="../../atc/hell/">Hell</a> and <a href="../../atc/howcanagodoflovesendpeopletohell/">How Can A God Of Love Send People To Hell?</a>')
 
 H('VI', 'Good Defined By Man')
-P('Techno-Puritanism teaches that "Good is defined by actions that expand the potentiality of man," and that "a meaningful faith always produces works," faith being "allegiance to God." So good is whatever serves man\'s future, and salvation is a matter of what man accomplishes. But God says,')
+P('Techno-Puritanism teaches,')
+Q(tp('Good is defined by actions that expand the potentiality of man (consequentialist: what improves humanity\'s future).'))
+P('So good is whatever man judges will improve his future. But God says,')
 Q(rendering('Woe to those who call evil good, and good evil;', 'Isaiah', 5, 20))
 Q(rendering('The heart is deceitful above all things, And desperately wicked; Who can know it?', 'Jeremiah', 17, 9))
-P('Good is not defined by man\'s "potentiality." It is defined by God, who alone is good (' + r('Mark', 10, 18) + '). And no one is saved by his works:')
+P('Good is not defined by man\'s "potentiality." It is defined by God, who alone is good (' + r('Mark', 10, 18) + '). And no one is saved by what he accomplishes:')
 Q(darwin('Romans', 3, 23, 24))
 Q(rendering('For by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, lest anyone should boast.', 'Ephesians', 2, 8, 'Ephesians 2:8-9'))
 Q(darwin('John', 14, 6))
