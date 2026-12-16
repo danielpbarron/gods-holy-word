@@ -187,7 +187,12 @@ app.addEventListener('click', e => {
   const back = e.target.closest('a.n[data-back]');
   if (back) {
     const s = app.querySelector(`sup.fn a[data-n="${back.dataset.back}"]`);
-    if (s) s.scrollIntoView({block: 'center'});
+    if (s) {
+      // mark the marker (and show it even when footnote markers are hidden)
+      app.querySelectorAll('.chapter sup.fn.on').forEach(x => x.classList.remove('on'));
+      s.closest('sup').classList.add('on');
+      s.scrollIntoView({block: 'center'});
+    }
   }
 });
 document.addEventListener('click', e => {

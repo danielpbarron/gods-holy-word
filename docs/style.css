@@ -86,5 +86,6 @@ footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;c
 .toggles .tg[aria-pressed="true"]{background:var(--hi);color:var(--ink,inherit);border-color:var(--acc2)}
 .toggles .tg::before{content:"✓ ";opacity:0}.toggles .tg[aria-pressed="true"]::before{opacity:1}
 .hide-v .chapter span.v:not(.on){font-size:0;margin:0;padding:0}
-.hide-fn .chapter sup.fn,.hide-fn h1.book sup.fn,.hide-fn p.sub sup.fn{display:none}
+.hide-fn .chapter sup.fn:not(.on),.hide-fn .chapter sup.fn:not(.on) a,.hide-fn h1.book sup.fn,.hide-fn p.sub sup.fn{font-size:0;margin:0;padding:0}
+.chapter sup.fn.on a{background:var(--hi);border-radius:3px;padding:0 2px}
 span.v.vb{vertical-align:baseline;font-size:13px}
