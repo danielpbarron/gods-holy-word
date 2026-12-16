@@ -288,12 +288,22 @@ def dedupe_title(soup, body, name=''):
             # "MacArthur on Justification & Sanctification" under the page title "Justification & Sanctification"
             h1.string = ' '.join(''.join(b.get_text() for b in el.select('.big')).split()) or ' '.join(txt.split())
             el.decompose(); FUZZY.append((name, title, nt)); DEDUPED.append(title); return
-        if nt and nt != title and title.startswith(nt + ' ') and el.select_one('.big'):
-            # title split over several heading lines
-            group = [el]; acc = nt; x = el.find_next_sibling()
-            while x is not None and acc != title and title.startswith(acc) and norm(x.get_text()):
-                group.append(x); acc = norm(acc + ' ' + x.get_text()); x = x.find_next_sibling()
-            if acc == title:
+        if nt and nt != title and title.startswith(nt + ' ') and (el.select_one('.big') or el.name in ('h1', 'h2', 'h3')):
+            # title split over several heading lines; a line may add a reference the page title leaves out,
+            # e.g. "Hank Hanegraaff" / "The Destructive (2 Peter 2:1) Babble Answer Man"
+            bare = lambda t: norm(re.sub(r'\([^)]*\)', ' ', t))
+            group = [el]; acc = txt; x = el.find_next_sibling()
+            while x is not None and bare(acc) != title and title.startswith(bare(acc)) and norm(x.get_text()):
+                group.append(x); acc = acc + ' ' + x.get_text(); x = x.find_next_sibling()
+            if bare(acc) == title:
+                if norm(acc) != title:
+                    # keep the extra reference (and its link) in the title
+                    first = ' '.join(group[0].get_text().split())
+                    sep = ', ' if ' '.join(h1.get_text().split()).startswith(first + ',') else ' '
+                    h1.clear()
+                    for i, g in enumerate(group):
+                        if i: h1.append(NavigableString(sep))
+                        for c in list(g.contents): h1.append(c.extract())
                 for g in group: g.decompose()
                 DEDUPED.append(title); return
         if nt == title:
@@ -301,7 +311,7 @@ def dedupe_title(soup, body, name=''):
             while el.parent is not body and norm(el.parent.get_text()) == title: el = el.parent
             el.decompose(); DEDUPED.append(title); return
         if el.name in ('p', 'h1', 'h2', 'h3', 'div', 'blockquote', 'table') and norm(txt) != title and len(txt.strip()) > 0:
-            if title not in norm(txt)[:len(title) + 5] and len(txt.strip()) >= 40 and title not in norm(txt)[:len(title) + 40] and difflib.SequenceMatcher(None, norm(txt)[:len(title) + 10], title).ratio() < 0.8: return
+            if title not in norm(txt)[:len(title) + 5] and len(txt.strip()) >= 40 and title not in norm(txt)[:len(title) + 40] and title not in norm(re.sub(r'\([^)]*\)', ' ', txt))[:len(title) + 40] and difflib.SequenceMatcher(None, norm(txt)[:len(title) + 10], title).ratio() < 0.8: return
 
 ADDR = r'a true church,?\s*Po?\.?\s*O[.,]?\s*Box 130,?\s*Moodys,?\s*OK,?\s*74444\.?'
 WEB = r'(?:1-800-HOW-TRUE(?:\s*\(1-800-469-8783\))?|(?:www\.)?atruechu?r?ch\.info|(?:www\.)?800howtrue\.com)'
