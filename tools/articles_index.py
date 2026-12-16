@@ -42,7 +42,7 @@ def build():
                 placed[p] = name; groups.setdefault(name, []).append(p)
     # pages not on Darwin's index pages, placed with the articles they belong to
     extra = {
-        'False Churches': ['newwine.html'],
+        'False Churches': ['newwine.html', 'AmericanBaptist.html'],
         'False Teachers': ['macsonship.html', 'macshypocrisy.html', 'macarthuronsuicide.html', 'praiseshayford.html', 'macstudybible.html',
                            'macletter1.html', 'macresponse.html', 'hunt2.html', 'saulssuicide.html', 'wolveswhoteachgoddoesnotsendpeopletohell.html',
                            'annegrahamlotz.html', 'AndersonCorrectingtheKJVB.html'],
@@ -62,7 +62,7 @@ def build():
         name = ('Blog' if re.match(r'(archived)?blog', p) else
                 'Videos, Audio & Photos' if media.search(p + ' ' + titles[p]) else 'Letters & Other Pages')
         groups.setdefault(name, []).append(p)
-    order = [c for c, _ in cats] + ['About A True Church', 'Blog', 'Videos, Audio & Photos', 'Letters & Other Pages']
+    order = [c for c, _ in cats] + ['About A True Church', 'Blog', 'Videos, Audio & Photos']  # letters and other leftovers aren't listed (Daniel)
     key = lambda p: re.sub(r'^(the|a)\s+', '', titles[p].lower().lstrip('"\'“'))
     blog_key = lambda p: (0 if p.startswith('blog') else 1, int(re.sub(r'\D', '', p) or 0))
     toc = ' · '.join(f'<a href="#{slug(c)}">{html.escape(c)}</a>' for c in order if c in groups)
