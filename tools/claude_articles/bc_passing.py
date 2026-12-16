@@ -11,7 +11,7 @@ def ep(slug, title, date):
 
 Q(darwin('John', 10, 35))
 
-P('Besides the episodes of <i>Based Camp</i> answered in their own articles (see the list at the end), many episodes about other subjects say something about the Bible in passing. This article collects the claims among them that are contrary to the Scripture, each with the Scripture that answers it. '
+P('Besides the episodes of <i>Based Camp</i> answered in their own articles (see <a href="#ix-the-other-articles">the list at the end</a>), many episodes about other subjects say something about the Bible in passing. This article collects the claims among them that are contrary to the Scripture, each with the Scripture that answers it. '
   'All quotations below are from the episodes\' own transcripts, and each one links to the place it is found there. '
   '(For the Collinses\' religion, "Techno-Puritanism," see ' + C('technopuritanism', 'Deus Ex Machina') + '.)')
 
