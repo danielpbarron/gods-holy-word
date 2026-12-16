@@ -374,6 +374,14 @@ def _cites(p):
     bold = sum(len(' '.join(b.get_text().split())) for b in p.find_all(['b', 'strong']) if not b.find_parent(['b', 'strong']))
     return len(pre.strip()) > 0 and bold >= 0.6 * len(pre.strip())
 
+WORK = re.compile(r'\b(?:copyright|©|pp?\.|pages?|edition|printing|vol\.|volume|ibid|\d{4}|https?://|www\.|S\.\s?\d+,\s?A\.)', re.I)
+def _cites_work(p):
+    """A paragraph quoting a book or site that ends with its source: "... (Revelation, by Lehman Strauss, p. 134, copyright 1965)"."""
+    if p.name != 'p': return False
+    t = ' '.join(''.join(x for x in p.find_all(string=True) if not x.find_parent('sup')).split())
+    m = re.search(r'\(([^()]*(?:\([^()]*\)[^()]*)*)\)\s*[.;:]?$', t)
+    return bool(m and len(m.group(1)) < 250 and WORK.search(m.group(1)) and len(t[:m.start()].strip()) > 0)
+
 def split_quotes(body):
     """Darwin often stacks several separate verse quotes in one <blockquote>; give each its own,
     breaking after every paragraph that ends with its reference."""
@@ -412,7 +420,7 @@ def split_quotes(body):
         groups = [[]]
         for k in kids:
             groups[-1].append(k)
-            if _cites(k): groups.append([])
+            if _cites(k) or _cites_work(k): groups.append([])
         groups = [g for g in groups if g]
         tops = [q]
         if len(groups) < 2: groups = groups[:1]
