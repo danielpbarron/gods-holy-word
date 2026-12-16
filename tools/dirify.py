@@ -1,7 +1,7 @@
 # Serve each mirrored article from a folder: atc/hank.html becomes atc/hank/index.html, so its address is
 # atc/hank/ (Daniel's ask). atc/hank.html stays as a small page that forwards to atc/hank/ (old links keep working).
 # Run after mirror2.py and data_sections.py; running it again changes nothing.
-import glob, json, os, re, urllib.parse
+import glob, hashlib, json, os, re, urllib.parse
 from bs4 import BeautifulSoup
 
 D = '/home/user/gods-holy-word/docs'
@@ -44,6 +44,14 @@ def to_folder(url):
         return t + rest
     return None
 
+def ver(url, base):
+    """Stylesheets and scripts get ?v=<content hash>, so browsers fetch the new file after a change."""
+    u = url.split('?')[0]
+    if not re.search(r'\.(css|js)$', u) or re.match(r'^[a-z]+:', u): return url
+    f = os.path.normpath(os.path.join(base, u))
+    if not os.path.exists(f): return url
+    return u + '?v=' + hashlib.md5(open(f, 'rb').read()).hexdigest()[:8]
+
 def rewrite(url):
     """A link written for atc/x.html, rewritten for atc/x/index.html (one folder deeper)."""
     if not url or url.startswith(('#', '/', 'mailto:', 'tel:', 'data:', 'javascript:')) or re.match(r'^[a-z][a-z0-9+.-]*:', url, re.I):
@@ -65,6 +73,9 @@ for p in real:
             if el.has_attr(at): el[at] = rewrite(el[at])
     out = f'{A}/{p[:-5]}'
     os.makedirs(out, exist_ok=True)
+    for el in soup.find_all(['link', 'script']):
+        at = 'href' if el.name == 'link' else 'src'
+        if el.has_attr(at): el[at] = ver(el[at], out)
     open(f'{out}/index.html', 'w', encoding='utf-8').write(str(soup))
     open(src, 'w', encoding='utf-8').write(stub(urllib.parse.quote(p[:-5], safe='') + '/'))
     n += 1
@@ -82,4 +93,8 @@ k = 0
 for f in glob.glob(f'{D}/data/*.json') + [f'{D}/app.js', f'{D}/index.html']:
     s = open(f, encoding='utf-8').read(); t = fix_text(s)
     if t != s: open(f, 'w', encoding='utf-8').write(t); k += 1
+# the Bible pages' own stylesheet and scripts
+ix = open(f'{D}/index.html', encoding='utf-8').read()
+ix2 = re.sub(r'(<(?:link|script)[^>]*(?:href|src)=")([^"]+\.(?:css|js))(?:\?v=[0-9a-f]+)?(")', lambda m: m.group(1) + ver(m.group(2), D) + m.group(3), ix)
+if ix2 != ix: open(f'{D}/index.html', 'w', encoding='utf-8').write(ix2)
 print(f'articles moved to folders: {n}; files with links updated: {k}')
