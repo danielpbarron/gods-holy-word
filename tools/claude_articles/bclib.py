@@ -24,13 +24,18 @@ def BC(name, title): return f'<a href="@@BC/{name}/">{title}</a>'  # another Bas
 
 
 _BOOKS = "Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|1 Samuel|2 Samuel|1 Kings|2 Kings|1 Chronicles|2 Chronicles|Ezra|Nehemiah|Esther|Job|Psalms?|Proverbs|Ecclesiastes|Song of Songs|Isaiah|Jeremiah|Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|1 Corinthians|2 Corinthians|Galatians|Ephesians|Philippians|Colossians|1 Thessalonians|2 Thessalonians|1 Timothy|2 Timothy|Titus|Philemon|Hebrews|James|1 Peter|2 Peter|1 John|2 John|3 John|Jude|Revelation"
-_REF = _re_mod.compile(r'(?<![\w-])(' + _BOOKS + r')\s+(\d+)(?::(\d+)(?:[-\u2013]\d+)?)?(?![\w:])')
+_REF = _re_mod.compile(r'(?<![\w-])(' + _BOOKS + r')\s+(\d+)(?::(\d+)(?:[-\u2013]\d+)?|([-\u2013])(\d+))?(?![\w:])')
 _ONE_CH = {'Obadiah', 'Philemon', 'Jude', '2 John', '3 John'}
 
 def _ref_sub(m):
     book, ch, v = m.group(1), m.group(2), m.group(3)
     if book == 'Psalm': book = 'Psalms'
-    if book in _ONE_CH and not v: ch, v = '1', ch
+    if book in _ONE_CH and not v:   # Jude 6, Jude 6-7: verses of the one chapter
+        return f'<a class="ref" href="{common.site(book, 1, ch)}">{m.group(0)}</a>'
+    if m.group(5):   # a chapter range such as Genesis 6-8: link each end
+        first = m.group(0)[:m.start(4) - m.start(0)]
+        return (f'<a class="ref" href="{common.site(book, ch)}">{first}</a>{m.group(4)}'
+                f'<a class="ref" href="{common.site(book, m.group(5))}">{m.group(5)}</a>')
     return f'<a class="ref" href="{common.site(book, ch, v)}">{m.group(0)}</a>'
 
 def linkify(html):

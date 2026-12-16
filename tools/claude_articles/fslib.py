@@ -1,0 +1,91 @@
+# Shared helpers for Claude's articles answering episodes of The Fallen State (Jesse Lee Peterson),
+# at docs/claude/fallenstate/<name>/. The show publishes no transcripts, so quotations come from Claude's own
+# Whisper transcription of each episode's audio (/mnt/project-files/fallenstate/transcripts/<num>.json);
+# each quotation links to that moment in the episode's audio (#t=seconds). Quotes are checked against the transcript.
+import re as _re_mod
+import os, sys, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import *
+import common
+
+TR_DIR = os.environ.get('FS_TRANSCRIPTS', '/mnt/project-files/fallenstate/transcripts/')
+EP = [None, '', [], None]   # audio url, transcript text, [(offset, start seconds)], title
+def episode(num):
+    import json
+    d = json.load(open(f'{TR_DIR}{num}.json'))
+    text, offs = '', []
+    for start, seg in d['segments']:
+        if text: text += ' '
+        offs.append((len(text), start)); text += seg
+    EP[0] = d['url'].replace('http://', 'https://'); EP[1] = text; EP[2] = offs; EP[3] = d['title']
+    return EP[0]
+def at(words):
+    i = EP[1].find(words)
+    if i < 0: raise ValueError('not in transcript: ' + words)
+    t = max(s for o, s in EP[2] if o <= i)
+    return f'{EP[0]}#t={int(t)}'
+def stamp(words):
+    t = int(at(words).rsplit('=', 1)[1]); return f'{t // 3600}:{t % 3600 // 60:02d}:{t % 60:02d}' if t >= 3600 else f'{t // 60}:{t % 60:02d}'
+def fs(text, who=None, words=None):
+    """A block quotation of the episode (who = the speaker, if named), linked to its moment in the audio."""
+    label = f'{who}, The Fallen State' if who else 'The Fallen State'
+    return f'<blockquote class="tp"><p>{text} (<a href="{at(words or text)}">{label}, {stamp(words or text)}</a>)</p></blockquote>'
+def fq(text, words=None):
+    return f'"<a href="{at(words or text)}">{text}</a>"'
+def A(page, name): return f'<a href="../../atc/{page}/">{name}</a>'
+def C(page, name): return f'<a href="@@C/{page}/">{name}</a>'   # another Claude article
+def BC(name, title): return f'<a href="@@C/basedcamp/{name}/">{title}</a>'  # a Based Camp article
+def FS(name, title): return f'<a href="@@FS/{name}/">{title}</a>'  # another Fallen State article
+
+
+_BOOKS = "Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|1 Samuel|2 Samuel|1 Kings|2 Kings|1 Chronicles|2 Chronicles|Ezra|Nehemiah|Esther|Job|Psalms?|Proverbs|Ecclesiastes|Song of Songs|Isaiah|Jeremiah|Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|1 Corinthians|2 Corinthians|Galatians|Ephesians|Philippians|Colossians|1 Thessalonians|2 Thessalonians|1 Timothy|2 Timothy|Titus|Philemon|Hebrews|James|1 Peter|2 Peter|1 John|2 John|3 John|Jude|Revelation"
+_REF = _re_mod.compile(r'(?<![\w-])(' + _BOOKS + r')\s+(\d+)(?::(\d+)(?:[-\u2013]\d+)?|([-\u2013])(\d+))?(?![\w:])')
+_ONE_CH = {'Obadiah', 'Philemon', 'Jude', '2 John', '3 John'}
+
+def _ref_sub(m):
+    book, ch, v = m.group(1), m.group(2), m.group(3)
+    if book == 'Psalm': book = 'Psalms'
+    if book in _ONE_CH and not v:   # Jude 6, Jude 6-7: verses of the one chapter
+        return f'<a class="ref" href="{common.site(book, 1, ch)}">{m.group(0)}</a>'
+    if m.group(5):   # a chapter range such as Genesis 6-8: link each end
+        first = m.group(0)[:m.start(4) - m.start(0)]
+        return (f'<a class="ref" href="{common.site(book, ch)}">{first}</a>{m.group(4)}'
+                f'<a class="ref" href="{common.site(book, m.group(5))}">{m.group(5)}</a>')
+    return f'<a class="ref" href="{common.site(book, ch, v)}">{m.group(0)}</a>'
+
+def linkify(html):
+    """Link plain Scripture references in the article's own prose (not inside links, quotes, headings or notes)."""
+    out, skip = [], 0
+    for tok in _re_mod.split(r'(<[^>]+>)', html):
+        if tok.startswith('<'):
+            m = _re_mod.match(r'<(/?)(a|blockquote|h1|h2|h3|section|script|style|title|head)\b', tok)
+            if m: skip += -1 if m.group(1) else 1
+            out.append(tok)
+        else:
+            out.append(tok if skip else _REF.sub(_ref_sub, tok))
+    return ''.join(out)
+
+def finish(name, title, short, sub):
+    common.write('fallenstate/' + name, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish",
+                 short, f'''Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists (with his footnotes), otherwise Claude's rendering. Quotations of the episode are from Claude\'s own transcription of <a href="{EP[0]}">its audio</a> (the show publishes no transcript), each linked to its moment in the audio.''', sub=sub)
+    p = f'{common.ROOT}/claude/fallenstate/{name}/index.html'
+    s = linkify(open(p, encoding='utf-8').read()).replace('"../../', '"../../../').replace('"@@C/', '"../../').replace('"@@FS/', '"../')
+    open(p, 'w', encoding='utf-8').write(s)
+
+def darwin_text(book, ch, v, start, end, ref):
+    """Darwin's text from `start` up to (not including) `end`, for passages the edition HTML gives no verse ids
+    (e.g. chapters with [1H2] English/Hebrew verse markers). Footnotes go in the end list like darwin()."""
+    import re as _re
+    from bs4 import BeautifulSoup
+    s = ed.doc(ed.SLUG[book]); a = s.index(start); b = s.index(end, a)
+    soup = BeautifulSoup(s[a:b], 'html.parser')
+    html = _re.sub(r'\s*\[\d+H\d+\]\s*', ' ', str(soup)).strip()
+    for sup in soup.find_all('sup'):
+        n = _re.sub(r'\D', '', sup.find('a').get('href', ''))
+        common.NOTE_ID[0] += 1; nid = k = common.NOTE_ID[0]
+        html = _re.sub(rf'<sup class="fn"><a href="#fn{n}" id="r{n}">{n}</a></sup>',
+                       f'</b><sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(k)}</a></sup><b>', html, count=1)
+        li = ed.note(book, n); site_links(li)
+        common.ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(k)}</a><div><p>{li.decode_contents().strip()}</p></div></li>')
+    q = f'<blockquote><p><b>{html}</b> (<a class="ref" href="{site(book, ch, v)}">{ref}</a>)</p>'
+    return q.replace('<b></b>', '').replace('<b> </b>', ' ') + '</blockquote>'
