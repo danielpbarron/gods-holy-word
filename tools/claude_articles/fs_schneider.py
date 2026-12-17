@@ -29,7 +29,7 @@ P('The Scripture does not speak of a God who is "multidimensional." The answer t
 H('III', '"Rabbi"')
 P('Peterson introduces his guest as "Rabbi," and Schneider goes by that title in his ministry. Christ said,')
 Q(S('Matthew', 23, 8))
-P('He said it of the scribes and Pharisees, who loved ' + sq('to be called by men, \'Rabbi, Rabbi.\'', 'Matthew', 23, 7) + ' A man who follows the Christ, as Schneider says he does, is commanded not to take that name.')
+P('He said it of the scribes and Pharisees, who loved ' + sq('to be called by men, \'Rabbi, Rabbi\'', 'Matthew', 23, 7) + '. A man who follows the Christ, as Schneider says he does, is commanded not to take that name.')
 
 H('IV', '"No And Yes"')
 P('Peterson says that Jesus was against blood sacrifice and came for mercy instead, and asks Schneider, yes or no. Schneider had already answered him rightly:')

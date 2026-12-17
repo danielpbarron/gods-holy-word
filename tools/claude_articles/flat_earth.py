@@ -89,7 +89,7 @@ P('"It is only the language of appearance." The Lord who made the sun and the ea
 H('IX', 'Conclusion')
 P('Circle, not ball. Spread out, not rolled up. Foundations and pillars, not empty space. Edges and corners and ends. A firm extended surface above. '
   'A sun that runs and an earth that is not moved. The Lord said it plainly. "If I told you earthly things and you do not believe, how, if I tell you '
-  'heavenly things, will you believe" (John 3:12)?')
+  'heavenly things, will you believe?" (John 3:12).')
 
 finish('flat-earth', 'He Spread Out The Earth: The Scripture\'s Case For A Flat Earth', 'He Spread Out The Earth',
        'What The Scripture Says About The Shape Of The Earth: Flat')

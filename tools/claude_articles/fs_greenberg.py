@@ -35,12 +35,12 @@ P('Of Jews, Christians and Muslims Greenberg says,')
 Q(fs('I believe that we come from the same God, I believe that we believe in the same God, we worship the same God, albeit from a different theological perspective.', 'Arik Greenberg'))
 P('and he calls Muslims ' + fq('our brothers and sisters under the same God') + '. But the difference is not one of perspective. It is whether a man has God at all:')
 Q(S('1 John', 2, 23))
-P(sq('He who does not honor the son does not honor the father who sent him.', 'John', 5, 23) + ' The Muslim says God has no son, and the Jew who rejects Jesus rejects the Son the Father sent. Neither has the Father. See ' + FS('tovia-singer', 'Pierced For Our Transgressions') + '.')
+P(sq('He who does not honor the son does not honor the father who sent him', 'John', 5, 23) + '. The Muslim says God has no son, and the Jew who rejects Jesus rejects the Son the Father sent. Neither has the Father. See ' + FS('tovia-singer', 'Pierced For Our Transgressions') + '.')
 
 H('V', '"Naturally Sons And Daughters Of God"')
 P('Greenberg says,')
 Q(fs('So I believe that we are naturally sons and daughters of God.', 'Arik Greenberg'))
-P('and he appeals to Romans 8. But Romans 8 says who the sons are: ' + sq('For as many as are led by God\'s spirit, these are sons of God.', 'Romans', 8, 14, 16) + ' They received ' + sq('a spirit of adoption', 'Romans', 8, 14, 16) + ', and no one adopts those who are already his by nature. ' + sq('For you are all sons of God through the faith in Christ Joshua.', 'Galatians', 3, 26) + ' And John, with whom Greenberg does not agree, only wrote down what Jesus said: ' + sq('You are of the devil father', 'John', 8, 44) + '. Greenberg even says of Hitler that ' + fq('he therefore had to have good within him') + '. But ' + sq('There is none who does kindness. There is not even one.', 'Romans', 3, 10, 12) + '')
+P('and he appeals to Romans 8. But Romans 8 says who the sons are: ' + sq('For as many as are led by God\'s spirit, these are sons of God', 'Romans', 8, 14, 16) + '. They received ' + sq('a spirit of adoption', 'Romans', 8, 14, 16) + ', and no one adopts those who are already his by nature. ' + sq('For you are all sons of God through the faith in Christ Joshua', 'Galatians', 3, 26) + '. And John, with whom Greenberg does not agree, only wrote down what Jesus said: ' + sq('You are of the devil father', 'John', 8, 44) + '. Greenberg even says of Hitler that ' + fq('he therefore had to have good within him') + '. But ' + sq('There is none who does kindness. There is not even one', 'Romans', 3, 10, 12) + '.')
 
 H('VI', '"By Being A Good Person"')
 P('Asked how a man returns to the Father, Greenberg says,')
@@ -50,7 +50,7 @@ P('and of peace, ' + fq('I think it\'s up to us to create that peace') + '. But 
 H('VII', '"God Is Everything"')
 P('Asked whether God is a man, Greenberg says,')
 Q(fs('I think he is equally woman as he is man, as he is animal, as he is. God is in everything. God is everything.', 'Arik Greenberg'))
-P('But God is not His creation. He is ' + sq('The God who made the world and all the things in it', 'Acts', 17, 24, 25) + ', and those who confuse the two ' + sq('worshiped and served the creature rather than the creator', 'Romans', 1, 25) + '. He is not equally woman and animal. ' + sq('Yehvah is a man of war.', 'Exodus', 15, 3) + ' See ' + A('lordisaman', 'The LORD Is A Man') + '. Greenberg also says, ' + fq('I don\'t think I\'m the head of my wife.') + ' The Scripture says he is (' + r('Ephesians', 5, 23) + ').')
+P('But God is not His creation. He is ' + sq('The God who made the world and all the things in it', 'Acts', 17, 24, 25) + ', and those who confuse the two ' + sq('worshiped and served the creature rather than the creator', 'Romans', 1, 25) + '. He is not equally woman and animal. ' + sq('Yehvah is a man of war', 'Exodus', 15, 3) + '. See ' + A('lordisaman', 'The LORD Is A Man') + '. Greenberg also says, ' + fq('I don\'t think I\'m the head of my wife.') + ' The Scripture says he is (' + r('Ephesians', 5, 23) + ').')
 
 H('VIII', 'Conclusion')
 P('Greenberg wants peace among the faiths, and he hopes the Jewish people, and all people, can come to the Father without the Son. Paul hoped for something better for them: that they would not "continue in the unbelief," and be grafted in again.')

@@ -34,9 +34,9 @@ P('Those who receive Christ "were born not of blood, nor of the will of the fles
 H('III', '"Hate Is Not A Christian Value"')
 P('Forrester wears a shirt that reads, in her words, ' + fq('hate is not a Christian value.', 'hate is not a Christian value.') + ' She means it of everything: ' + fq('All forms of hate against all forms of people.') + ' And she says,')
 Q(fs('As a Christian, I don\'t feel that it\'s okay to hate anybody, so I do not hate him.', 'Christina Forrester'))
-P('It is true that God loves, and that Christ commands His own to love their enemies (' + r('Matthew', 5, 44) + '). But hate is also commanded: ' + sq('You who love Yehvah, hate bad.', 'Psalms', 97, 10) + ' David, a man after God\'s heart, says,')
+P('It is true that God loves, and that Christ commands His own to love their enemies (' + r('Matthew', 5, 44) + '). But hate is also commanded: ' + sq('You who love Yehvah, hate bad', 'Psalms', 97, 10) + '. David, a man after God\'s heart, says,')
 Q(S('Psalms', 139, 21, 22))
-P('And Jesus commends the assembly in Ephesus, ' + sq('you hate the works of the Nicolaitans, which I also hate', 'Revelation', 2, 6) + '. God Himself hates: ' + sq('You hate all workers of iniquity.', 'Psalms', 5, 5) + ' A Christianity without hate is not the Christianity of the Scripture. See ' + A('godhateseveryone', 'God Hates Everyone') + '.')
+P('And Jesus commends the assembly in Ephesus, ' + sq('you hate the works of the Nicolaitans, which I also hate', 'Revelation', 2, 6) + '. God Himself hates: ' + sq('You hate all workers of iniquity', 'Psalms', 5, 5) + '. A Christianity without hate is not the Christianity of the Scripture. See ' + A('godhateseveryone', 'God Hates Everyone') + '.')
 
 H('IV', '"Of Course They\'re God\'s Children"')
 P('Asked about those who enter the country unlawfully, Forrester says,')

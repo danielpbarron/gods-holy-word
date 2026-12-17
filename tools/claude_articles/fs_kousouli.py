@@ -44,7 +44,7 @@ P('He says, ' + fq('I like to see the God in all people as much as I can.') + ' 
 H('V', '"The Law Of Attraction Is Basically The Bible"')
 P('Kousouli says,')
 Q(fs('The law of attraction is basically the Bible, but you water it down.', 'Theo Kousouli'))
-P('The "law of attraction" says a man draws to himself what he thinks on. The Bible says the opposite: ' + sq('The heart of man plans his way, but Yehvah establishes his steps.', 'Proverbs', 16, 9) + ' A man is to say, ' + sq('If the lord wills, we may both live and do this or that.', 'James', 4, 15) + ' Kousouli reasons, ' + fq('If I made an image and likeness of my creator, then he has deemed me a creator.') + ' But the image is not the maker. ' + sq('the way of man is not in himself', 'Jeremiah', 10, 23) + '.')
+P('The "law of attraction" says a man draws to himself what he thinks on. The Bible says the opposite: ' + sq('The heart of man plans his way, but Yehvah establishes his steps', 'Proverbs', 16, 9) + '. A man is to say, ' + sq('If the lord wills, we may both live and do this or that', 'James', 4, 15) + '. Kousouli reasons, ' + fq('If I made an image and likeness of my creator, then he has deemed me a creator.') + ' But the image is not the maker. ' + sq('the way of man is not in himself', 'Jeremiah', 10, 23) + '.')
 
 H('VI', '"I\'m With God. I See Jesus"')
 P('Of his patients under hypnosis Kousouli says,')

@@ -45,7 +45,7 @@ P('The sanctuary was destroyed in AD 70. The Messiah came before it, as Daniel s
 H('V', '"God Is Not Seeking Perfection"')
 P('Erica says,')
 Q(fs('And I don\'t think that God is seeking perfection. God is seeking us to always improve in that way.', 'Erica Gerson'))
-P('and that our task is ' + fq('to be like God and partner with God') + ' in repairing the world: ' + fq('But until the Messiah comes, we have a big job to do, which is to struggle to make the world a better place.') + ' But in her own Bible God said to Abraham, ' + sq('Walk before me and be perfect.', 'Genesis', 17, 1) + ' He does seek it, and no man\'s improving reaches it: ' + sq('all our righteousnesses are like a menstrual garment', 'Isaiah', 64, 6) + '. The world is not waiting on men to repair it so that the Messiah can come. The Messiah came to bear what men could not repair:')
+P('and that our task is ' + fq('to be like God and partner with God') + ' in repairing the world: ' + fq('But until the Messiah comes, we have a big job to do, which is to struggle to make the world a better place.') + ' But in her own Bible God said to Abraham, ' + sq('Walk before me and be perfect', 'Genesis', 17, 1) + '. He does seek it, and no man\'s improving reaches it: ' + sq('all our righteousnesses are like a menstrual garment', 'Isaiah', 64, 6) + '. The world is not waiting on men to repair it so that the Messiah can come. The Messiah came to bear what men could not repair:')
 Q(S('Isaiah', 53, 5, 6))
 
 H('VI', '"We Find Joy In The Struggle"')
