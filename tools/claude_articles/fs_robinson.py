@@ -9,19 +9,19 @@ EPU = episode('418')
 Q(darwin('John', 10, 30, 33))
 
 P('In August 2025 Jesse Lee Peterson had Calvin Robinson, an Anglo-Catholic priest, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 418</a>). '
-  'Most of the hour is about Britain, Islam and politics, but Peterson asks Robinson whether Jesus is God or the Son of God. Robinson answers with the creed of the Trinity and, asked where he learned it, says, "the church has taught this for 2,000 years." Peterson says Jesus never called Himself God. '
+  'Most of the hour is about Britain, Islam and politics. When Peterson says Jesus never called Himself God, Robinson rightly points him to John 1:1 and to "before Abraham was, I am." But he explains it by the creed of three persons in one God, says that in a way Jesus is His own father, rests it all on what "the church has taught" for 2,000 years, and says that baptism makes us God\'s children and that Mary undid what Eve did. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
-H('I', '"Nowhere In The Bible He Called Himself God"')
-P('Peterson says,')
-Q(fs('If he was God, why is there nowhere in the Bible where he says he\'s God?', 'Jesse Lee Peterson'))
-P('Robinson rightly points him to John 1:1, "God was the word," and to "before Abraham was, I am" (' + r('John', 8, 58) + '). The men who heard Jesus say that understood Him well enough: "they picked up stones to throw at him" (' + r('John', 8, 59) + '). And when He said "I and the father are one," they said why they were stoning Him (quoted at the top): "because you, being a man, make yourself God." Jesus did not tell them they had misunderstood. And the father said to the son, "Your throne, the God, is forever and ever" (' + r('Hebrews', 1, 8) + ').')
-P('Peterson also asks why Jesus spoke of His father if He was God. But Jesus is not the father, as Robinson says. The son is God, and He has a God: "I ascend to my father and your father, and my God and your God" (' + r('John', 20, 17) + '). See ' + FS('john-west', 'The Head Of The Woman') + ', section I.')
-
-H('II', '"Three Persons In One God"')
+H('I', '"Three Persons In One God"')
 P('Robinson says Jesus is')
 Q(fs('of the Trinity of the Godhead, the God the Father, God the Son and God the Holy Spirit, the three in one, one God but three persons in one God', 'Calvin Robinson'))
-P('and, ' + fq('The Trinity is like the hardest thing to comprehend, three persons in one God.') + ' The Scripture never says "three persons in one God," and it never says, as the creed does, that "they are not three Gods, but one God." It says, "He is holy Gods" (' + r('Joshua', 24, 19) + '), and it shows God forsaking God on the cross: "My God, my God, why did you forsake me?" (' + r('Matthew', 27, 46) + '). It is hard to understand because it is not what the Scripture says. See <a href="../../atc/heisholygods/#v-an-unholy-creed">He Is Holy Gods, section V, "An Unholy Creed"</a>, and ' + A('athanasian.creed', 'Athanasian Creed') + '.')
+P('and, ' + fq('So even though they are one substance, they are three persons, that\'s that that\'s where it becomes difficult.') + ' and, ' + fq('The Trinity is like the hardest thing to comprehend, three persons in one God.') + ' The Scripture never says "three persons in one God" or "one substance," and it never says, as the creed does, that "they are not three Gods, but one God." It says, "He is holy Gods" (' + r('Joshua', 24, 19) + '), and it shows God forsaking God on the cross: "My God, my God, why did you forsake me?" (' + r('Matthew', 27, 46) + '). It is hard to understand because it is not what the Scripture says. See <a href="../../atc/heisholygods/#v-an-unholy-creed">He Is Holy Gods, section V, "An Unholy Creed"</a>, and ' + A('athanasian.creed', 'Athanasian Creed') + '.')
+
+H('II', '"In A Way, I Suppose He Is"')
+P('Peterson asks, ' + fq('Do you believe that Jesus is his own father?') + ' Robinson answers,')
+Q(fs('I\'ve never heard it put like that, but in a way, I suppose he is. Although I\'d say God the Father is still the Father.', 'Calvin Robinson'))
+P('In no way is He. The men who heard Jesus say "I and the father are one" took up stones "because you, being a man, make yourself God" (quoted at the top), not because He made Himself the father. The son is God, and He has a God, and He says so: "I ascend to my father and your father, and my God and your God" (' + r('John', 20, 17) + '). The creed\'s "one being" is what leads a man to suppose the son could be His own father. See <a href="../../atc/lordisaman/#iii-distinctions-between-the-father-and-the-son">The Lord Is A Man of War, section III</a>.')
 
 H('III', '"The Church Has Taught This For 2,000 Years"')
 P('Asked when he first heard that Jesus was God, Robinson says, ' + fq('I can\'t tell you. I really can\'t tell you.') + ' and')
@@ -35,8 +35,15 @@ P('Robinson says,')
 Q(fs('In our baptism, in our members, becoming members of his church, we become his adopted children.', 'Calvin Robinson'))
 P('But the Scripture says, "For you are all sons of God through the faith in Christ Joshua" (' + r('Galatians', 3, 26) + '), and those who receive Him are "born not of blood, nor of the will of the flesh, nor of the will of man, but of God" (' + r('John', 1, 13) + '). Water and church membership do not make a man a child of God. See ' + A('whatmustido', 'What Must I Do To Be Saved?') + '.')
 
-H('V', 'Conclusion')
-P('Peterson denies what the Scripture says about the son, and Robinson defends it with what the Scripture does not say. Jesus is God, and He has a God. He is not one of "three persons in one God," and He is not God because a church has said so for two thousand years. "Let the God be true and every man a liar" (' + r('Romans', 3, 4) + ').')
+H('V', '"It Did Happen With Mother Mary"')
+P('Peterson says the woman must stop listening to the devil. Robinson answers that it has been done:')
+Q(fs('You know, Jesus\' mother, Mary, did not listen to the devil. And she, in her fiat, she said yes to God and submitted to God and broke that shame.', 'Calvin Robinson'))
+P('This is the old teaching of Mary as a second Eve, whose "yes" undid the first woman\'s sin. Mary did say, ' + sq('May it be done to me according to your word.', 'Luke', 1, 38) + ' But she broke nothing. She called God ' + sq('my Savior', 'Luke', 1, 46, 48, ref='Luke 1:47') + ', as one who needed saving. The one who undid the fall is named:')
+Q(S('Romans', 5, 19))
+P('One man, not a man and his mother. When a woman cried out that Mary was blessed for bearing Him, Jesus said, ' + sq('Yet indeed, blessed are those who hear the word of God and keep it!', 'Luke', 11, 27, 28, ref='Luke 11:28') + ' See ' + FS('jay-dyer', 'Queen Of The Heavens') + '.')
+
+H('VI', 'Conclusion')
+P('Robinson says rightly that Jesus is God, but he defends it with what the Scripture does not say. Jesus is God, and He has a God. He is not one of "three persons in one God," He is not His own father, and He is not God because a church has said so for two thousand years. "Let the God be true and every man a liar" (' + r('Romans', 3, 4) + ').')
 
 finish('calvin-robinson', 'Make Yourself God: Father Calvin Robinson On The Fallen State', 'Make Yourself God',
-       'Peterson And Robinson On Whether Jesus Is God, The Trinity, And The Church')
+       'The False Teaching Of Calvin Robinson')

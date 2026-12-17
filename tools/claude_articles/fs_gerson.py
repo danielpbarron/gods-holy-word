@@ -9,7 +9,8 @@ EPU = episode('409')
 Q(darwin('John', 5, 46, 47))
 
 P('In June 2025 Jesse Lee Peterson had Mark Gerson, author of <i>God Was Right</i>, and his wife, Rabbi Erica Gerson, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 409</a>). '
-  'Mark says that every piece of guidance in the Bible is true. Erica says the Hebrew Bible never tells a wife to obey her husband, and both say the Messiah has not yet come. '
+  'Mark says that every piece of guidance in the Bible is true. But they set the New Testament aside as the book of another faith. Erica says the Hebrew Bible never tells a wife to obey her husband, and Mark says he is blessed to follow her. Both say the Messiah has not yet come, that men are to repair the world until he does, and that God does not seek perfection. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
 H('I', '"Every Single Thing The Bible Says Is True"')
@@ -19,27 +20,43 @@ P('That is right, and it is the reason the rest of this article matters. His boo
 Q(darwin('Deuteronomy', 18, 15))
 P('Peter said that prophet is Jesus (' + r('Acts', 3, 22, 'Acts 3:22-23') + '), and Jesus said Moses "wrote concerning me" (quoted at the top). If every word Moses wrote is true, then the prophet he promised must be heard.')
 
-H('II', '"Nothing In The Hebrew Bible ... Tell The Woman To Obey Her Husband"')
-P('Peterson asks Erica, a rabbi, whether she follows her husband. She answers from Genesis 2, that God made a helper for the man, and says,')
+H('II', '"Part Of A Different Faith Tradition"')
+P('Asked whether they read the New Testament, Erica says,')
+Q(fs('It\'s just, for us, it\'s part of a different faith tradition, so we might look at it for history or comparative religion, but not as our book that we have as a part of our relationship with God and the Jewish people.', 'Erica Gerson'))
+P('But the New Testament is not another tradition\'s book. It is the thing the Hebrew Bible promised to the Jewish people by name:')
+Q(S('Jeremiah', 31, 31, 33))
+P('And of the prophet Moses promised, God said, ' + sq('the man who does not listen to my word that he speaks in my name, I myself will seek it from him', 'Deuteronomy', 18, 18, 19) + '. To leave His words unread is not to keep the Torah. It is to break it.')
+
+H('III', '"Nothing In The Hebrew Bible ... Tell The Woman To Obey Her Husband"')
+P('Mark says of his wife, ' + fq('I mean, she gives me guidance in anything and everything, and I am blessed to be able to follow her.') + ' Peterson asks Erica, a rabbi, whether she follows her husband. She answers from Genesis 2, that God made a helper for the man, and says,')
 Q(fs('But yeah, there\'s nothing in the Hebrew Bible or subsequent Jewish teachings which tell the woman to obey her husband.', 'Erica Gerson'))
 P('But the Hebrew Bible says the woman was made for the man and from the man:')
 Q(darwin('Genesis', 2, 22, 23))
 P('and after the fall God said to her, "your man will be your desire, and he will rule over you" (' + r('Genesis', 3, 16) + '). Sarah called Abraham "my lord" (' + r('Genesis', 18, 12) + '). A husband could cancel his wife\'s vow on the day he heard it (' + r('Numbers', 30, 6, 'Numbers 30:6-8') + '). And when the queen of Persia refused her husband, the decree went out "that every man should be ruling in his house" (' + r('Esther', 1, 22) + ').')
 P('Erica cites God\'s word to Abraham, ' + fq('do what Sarah tells you to do') + ' (' + r('Genesis', 21, 12) + '). That was a word about sending away Hagar and Ishmael, "for in Isaac seed shall be called to you." It does not overturn the order of creation. And Isaiah counted it a mark of a people led astray that "women rule over them" (' + r('Isaiah', 3, 12) + '). See ' + FS('garland-hunt', 'Let A Woman Learn In Quietness') + ' and <a href="../../atc/women/#i-the-curse">Scriptural View Of Women, section I</a>.')
 
-H('III', '"We Think The Messiah Has Not Come Yet"')
+H('IV', '"We Think The Messiah Has Not Come Yet"')
 P('Mark says,')
 Q(fs('And we think the Messiah has not come yet, but we\'re preparing that we view our roles to prepare the world for the Messiah.', 'Mark Gerson'))
 P('But Daniel said when He would come and be cut off, and that it would be before the city and the sanctuary were destroyed:')
 Q(rendering('', 'Daniel', 9, 25, ref='Daniel 9:25-26'))
 P('The sanctuary was destroyed in AD 70. The Messiah came before it, as Daniel said, born in Bethlehem, "whose goings forth are from of old, from the days of eternity" (' + r('Micah', 5, 2) + '). See ' + FS('tovia-singer', 'Pierced For Our Transgressions') + '.')
 
-H('IV', '"We Find Joy In The Struggle"')
+H('V', '"God Is Not Seeking Perfection"')
+P('Erica says,')
+Q(fs('And I don\'t think that God is seeking perfection. God is seeking us to always improve in that way.', 'Erica Gerson'))
+P('and that our task is ' + fq('to be like God and partner with God') + ' in repairing the world: ' + fq('But until the Messiah comes, we have a big job to do, which is to struggle to make the world a better place.') + ' But in her own Bible God said to Abraham, ' + sq('Walk before me and be perfect.', 'Genesis', 17, 1) + ' He does seek it, and no man\'s improving reaches it: ' + sq('all our righteousnesses are like a menstrual garment', 'Isaiah', 64, 6) + '. The world is not waiting on men to repair it so that the Messiah can come. The Messiah came to bear what men could not repair:')
+Q(S('Isaiah', 53, 5, 6))
+
+H('VI', '"We Find Joy In The Struggle"')
 P('Peterson asks how a rabbi can teach about God without perfect peace. Erica says the Jews ' + fq('don\'t expect to ever have perfect peace') + ', and Mark says, ' + fq('we find joy in the struggle') + '. But the prophet said, "The steadfast mind you will keep in peace, peace, because it trusts in you" (' + r('Isaiah', 26, 3) + '). That peace comes through the Messiah they are still waiting for:')
 Q(darwin('Romans', 5, 1))
 
-H('V', 'Conclusion')
-P('Mark Gerson says God was right, and so He was. But the Torah he praises points to the prophet like Moses, and the Hebrew Bible his wife reads puts the wife under her husband. The Messiah they wait for has come. "If you were believing Moses, you would be believing me."')
+H('VII', '"These Are Children Of God"')
+P('Mark hopes that people will say of the Jews, ' + fq('these are children of God and they are no different from you and me') + '. Men are to be defended from those who hate them, Jews as any others. But Jesus said to Jews who claimed God as their father, ' + sq('If God were your father, you would love me', 'John', 8, 42) + '. And Paul, a Jew, wrote, ' + sq('not the children of the flesh, these are children of the God', 'Romans', 9, 6, 8, ref='Romans 9:8') + '. See ' + A('jews', 'Ten Lost Tribes? &amp; Who Are The Jews?') + '.')
+
+H('VIII', 'Conclusion')
+P('Mark Gerson says God was right, and so He was. But the Torah he praises points to the prophet like Moses, the Hebrew Bible his wife reads puts the wife under her husband, and the new covenant they call another faith was promised to the house of Israel. The Messiah they wait for has come. "If you were believing Moses, you would be believing me."')
 
 finish('gerson', 'He Wrote Concerning Me: Mark And Rabbi Erica Gerson On The Fallen State', 'He Wrote Concerning Me',
-       'The Gersons On The Bible, Wives, And The Messiah')
+       'The False Teaching Of Mark And Erica Gerson')
