@@ -1,0 +1,43 @@
+# Builds docs/claude/fallenstate/michael-lee/index.html, answering The Fallen State episode
+# "Pro-Choice Christian Michael Lee Joins Jesse! (#350)" (2024-03-08).
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from fslib import *
+
+EPU = episode('350')
+
+Q(darwin('Exodus', 21, 22, 23))
+
+P('In March 2024 Jesse Lee Peterson had Michael Lee, the author of <i>The Abortion Bible</i>, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 350</a>). '
+  'Lee calls himself a Christian and says he supports abortion when a woman chooses it. Peterson asks him again and again whether God or Satan moves a woman to kill the child in her womb. '
+  'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
+
+H('I', '"There Is No Verse That Says, Thus Sayeth The Lord"')
+P('Asked whether God ever gave a woman the right to kill her baby, Lee says he does not believe that, but adds,')
+Q(fs('I don\'t read that biblically, Because in the Bible, in the Bible, there is no verse that says, thus sayeth the Lord. Boom, this is wrong.', 'Michael Lee'))
+P('and later,')
+Q(fs('But you know Moses did not come down from the Ten Commandments and have 11th commandment. He didn\'t say it.', 'Michael Lee'))
+P('Moses did not need an eleventh. The sixth is enough:')
+Q(darwin('Exodus', 20, 13))
+P('The only question is whether the child in the womb is a man. God answers it in the law Moses brought down. If men fighting strike a pregnant woman "and there is harm, then you shall give soul for soul" (quoted at the top). The child is a soul, and the man who kills him pays with his own. God made man "in the image of Gods" (' + r('Genesis', 9, 6) + '), and He makes him in the womb: "You wove me together in my mother\'s belly" (' + r('Psalms', 139, 13) + '); "Before I formed you in the belly I knew you" (' + r('Jeremiah', 1, 5) + ').')
+
+H('II', '"Jesus Doesn\'t Speak About It"')
+P('Lee says,')
+Q(fs('It\'s fascinating on the abortion question that in the New Testament in the Gospels of Matthew, Mark, Luke and John, Jesus doesn\'t speak about it all one way or the other.', 'Michael Lee'))
+P('and that Paul is ' + fq('pretty much silent') + '. But Jesus said, "out of the heart come evil thoughts, murders" (' + r('Matthew', 15, 19) + '), and Paul wrote, "you shall not murder" (' + r('Romans', 13, 9) + '). Neither of them had to say again that the child in the womb is a man, because Luke wrote it down:')
+Q(darwin('Luke', 1, 41))
+P('The word for the unborn John is the same word the angel used of the born Jesus: "You shall find a baby wrapped in cloths" (' + r('Luke', 2, 12) + '). Before birth and after, he is a baby. Israel once killed its children for its gods, and God called it what it is:')
+Q(rendering('', 'Psalms', 106, 37, ref='Psalms 106:37-38'))
+
+H('III', '"God Gave Women Free Agency"')
+P('Asked why a Christian would favor abortion, Lee says,')
+Q(fs('Because I feel that God gave man free agency and women, And the reality is, is that women are in all different kinds of situations.', 'Michael Lee'))
+P('God lets men do evil, but He never gave anyone the right to it. When He set the choice before Israel, He told them which one to take:')
+Q(darwin('Deuteronomy', 30, 19))
+P('Lee says he would support even his own wife\'s choice to abort, and that ' + fq('Everybody is against abortion.') + ' But no one is against a thing he would let his own child die by. "Behold, sons are an inheritance from Yehvah, the fruit of the womb is a reward" (' + r('Psalms', 127, 3) + ').')
+
+H('IV', 'Conclusion')
+P('Peterson is right that God did not give a woman permission to kill the child He put in her womb. Lee is wrong that the Bible is silent. It says "You shall not kill," and it calls the unborn child a soul and a baby. And "whoever sheds the Adam\'s blood, by the Adam his blood shall be shed" (' + r('Genesis', 9, 6) + ').')
+
+finish('michael-lee', 'Soul For Soul: Michael Lee On The Fallen State', 'Soul For Soul',
+       'A "Pro-Choice Christian" On Abortion And The Bible')
