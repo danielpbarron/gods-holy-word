@@ -9,7 +9,8 @@ EPU = episode('171')
 Q(rendering('', '1 Corinthians', 3, 11))
 
 P('In May 2020 Jesse Lee Peterson had Sister Rose Pacatte, a Catholic nun of the Daughters of St. Paul, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 171</a>). '
-  'She explains Catholic belief: that the church is built on Peter and the popes, that its tradition stands beside the Scripture, that the church can say a man is forgiven, and that the pope cannot err in faith and morals. Peterson asks her about the order of God, and she says she does not believe men are over women and is not sure creation took six days. '
+  'She explains Catholic belief: that the church is built on Peter and the popes, that its tradition stands beside the Scripture, that the church can say a man is forgiven, and that the pope cannot err in faith and morals. She also says that the creeds are what make men Christians, that a woman may preach, that not everything Paul said was right, and that the order of God made sense two thousand years ago but does not anymore. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
 H('I', '"Upon This Rock I Will Build My Church"')
@@ -29,15 +30,36 @@ P('But the scribes were right about this one thing:')
 Q(darwin('Mark', 2, 7))
 P('Jesus answered them by showing that He is God and has that authority (' + r('Mark', 2, 10, 'Mark 2:10-11') + '). No priest shares it. "For there is one God, and one mediator of God and men, a man, Christ Joshua" (' + r('1 Timothy', 2, 5) + ').')
 
-H('IV', '"I Don\'t Believe Men Are Over Women"')
+H('IV', '"It\'s The Creed That Makes Us All Christians"')
+P('Pacatte says,')
+Q(fs('Well, every Christian, every Christian believes in the Apostles\' Creed and in the Nicene Creed, which is a little bit slightly more elaborated version.', 'Rose Pacatte'))
+P('and, ' + fq('So it\'s the creed that makes us all Christians.') + ' But no creed makes a Christian. The creeds were written by men centuries after the apostles, and the Scripture never names them. A man is saved by believing on Christ (' + r('Acts', 16, 31) + '), and those who believe are ' + sq('born not of blood, nor of the will of the flesh, nor of the will of man, but of God', 'John', 1, 13) + '. She adds, ' + fq('Christians believe in the Trinity, God the Father, the Son, and the Holy Spirit. That\'s what makes us Christians.') + ' The father, the son and the holy spirit are God. But the creed\'s own formula is not found in the Scripture. See <a href="../../atc/heisholygods/">He Is Holy Gods, section V, "An Unholy Creed"</a>.')
+
+H('V', '"The Grace Of The Sacraments"')
+P('Asked whether she has perfect peace, Pacatte says she has ' + fq('the grace of the sacraments of the Holy Eucharist and and reconciliation and and and being confirmed in the spirit') + ', and then, ' + fq('It\'s not God\'s job to give me peace.') + ' But grace does not come through rites worked by a priest:')
+Q(S('Ephesians', 2, 8, 9))
+P('And peace is exactly what Christ gives His own: ' + sq('Peace I leave to you. my peace I give to you', 'John', 14, 27) + '.')
+
+H('VI', '"Not Everything He Said Was Right"')
+P('When Peterson brings Paul\'s words about the man and the woman, Pacatte says of the apostle,')
+Q(fs('But not everything he said was right.', 'Rose Pacatte'))
+P('and, ' + fq('I think that our understanding of Christian teaching has grown from those initial words on a page.') + ' She says the Scripture is true and ' + fq('some of it really happened') + ', and she will not say ' + fq('whether or not God took a rib from Adam to make a woman') + '. But Paul wrote, ' + sq('let him acknowledge the things which I write to you, that they are the lord\'s commandments', '1 Corinthians', 14, 37) + '. ' + sq('Every writing is God-breathed', '2 Timothy', 3, 16) + ', and ' + sq('The sum of your word is truth', 'Psalms', 119, 160) + '. The rib is written as plainly as anything:')
+Q(S('Genesis', 2, 21, 22))
+P('And God wrote the days of creation with His own finger:')
+Q(darwin('Exodus', 20, 11))
+P('See ' + BC('genesis-numbers', 'The Flood Was Real') + '.')
+
+H('VII', '"It Doesn\'t Make Sense Anymore"')
 P('Asked about the order of God, she says,')
 Q(fs('I don\'t believe men are over women.', 'Rose Pacatte'))
-P('and of the creation of the woman from the man, ' + fq('I believe that that\'s what the scriptures say') + ', but not whether creation took seven days. But Paul says, "For man is not out of woman, but woman out of man" (' + r('1 Corinthians', 11, 8) + '), and "the head of a woman is the man" (' + r('1 Corinthians', 11, 3) + '). And God wrote the days with His own finger:')
-Q(darwin('Exodus', 20, 11))
-P('See ' + BC('genesis-numbers', 'The Flood Was Real') + ' and ' + FS('john-west', 'The Head Of The Woman') + '.')
+P('She calls herself ' + fq('a Christian feminist') + ', says a woman ' + fq('can preach') + ', and says of the order Paul gives,')
+Q(fs('I think 2000 years ago, as society organized itself and the church organized itself based on secular world, I think that it made sense, but it doesn\'t make sense anymore.', 'Rose Pacatte'))
+P('But Paul did not ground it in the society of his day. He grounded it in creation:')
+Q(S('1 Timothy', 2, 12, 13))
+P('Adam was formed first in every century. ' + sq('head of a woman is the man', '1 Corinthians', 11, 3) + ', and ' + sq('For man is not out of woman, but woman out of man', '1 Corinthians', 11, 8) + '. See ' + FS('john-west', 'The Head Of The Woman') + '.')
 
-H('V', 'Conclusion')
-P('Sister Pacatte is kind and sincere, but her church rests on Peter instead of Christ, on tradition beside the Scripture, and on a pope who "cannot make a mistake." Peterson is right about the order of God, and she sets it aside. "No one is able to lay another foundation besides the one which is laid."')
+H('VIII', 'Conclusion')
+P('Sister Pacatte is kind and sincere, but her church rests on Peter instead of Christ, on tradition beside the Scripture, on creeds and sacraments, and on a pope who "cannot make a mistake," while the apostle Paul, she says, could. "No one is able to lay another foundation besides the one which is laid."')
 
 finish('catholic-nun', 'Another Foundation: Sister Rose Pacatte On The Fallen State', 'Another Foundation',
-       'A Catholic Nun On Peter, Tradition, Forgiveness, And The Order Of God')
+       'The False Teaching Of Sister Rose Pacatte')

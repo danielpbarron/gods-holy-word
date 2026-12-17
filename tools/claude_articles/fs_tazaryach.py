@@ -11,7 +11,8 @@ JEWS2 = '<a href="../../atc/jews/#ii-the-jews">section II, "The Jews?"</a>'
 Q(darwin('Romans', 9, 6, 8))
 
 P('In January 2021 Jesse Lee Peterson had Captain Tazaryach of the Israelite School of Universal Practical Knowledge, a Hebrew Israelite group, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 202</a>). '
-  'Tazaryach teaches that the Jews are only one of the twelve tribes, that the real Israelites today are blacks, Hispanics and Native Americans, that they are the angels who rebelled, and that God hates the white man. '
+  'Tazaryach teaches that the Jews are only one of the twelve tribes, that the real Israelites today are blacks, Hispanics and Native Americans, that they are the angels who rebelled, that God hates the white man and loves only Israel, that believing God is keeping the 613 laws, and that Jesus will return to enslave the white people. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
 H('I', '"Jews Is Just One Tribe"')
@@ -30,8 +31,25 @@ P('Peterson asks whether hating the white man is not hate. Tazaryach answers, ' 
 Q(darwin('Acts', 10, 34, 35))
 P('"And he made from one blood every nation of men" (' + r('Acts', 17, 26) + '). In heaven John saw "a great crowd which no one was able to number, out of every nation and tribes and peoples and tongues" (' + r('Revelation', 7, 9) + '). See ' + BC('pre-adamites', 'One Blood') + '.')
 
-H('IV', 'Conclusion')
-P('Tazaryach gives black men an identity built on bloodline. But God does not count His children by the flesh: "not the children of the flesh, these are children of the God. But, the children of the promise are considered for seed."')
+H('IV', '"God Only Loves The Children Of Israel"')
+P('Asked whether his God loves white people, Tazaryach says,')
+Q(fs('God only loves the children of Israel.', 'Tazaryach'))
+P('and, ' + fq('You would have to show me chapter and verse where God loves anyone but the children of Israel.') + ' Here is one:')
+Q(S('John', 3, 16))
+P('And those whom Christ purchased by His blood are ' + sq('out of every tribe and tongue and people and nation', 'Revelation', 5, 9) + '. Jesus said that many would come from east and west to recline with Abraham, while ' + sq('the sons of the kingdom will be cast out into the outer darkness', 'Matthew', 8, 11, 12) + '. Being an Israelite ' + fq('by birth') + ' saves no one.')
+
+H('V', '"The 613 Laws"')
+P('Asked how he knows he believes in God, Tazaryach says,')
+Q(fs('Because I keep his commandments. And what are his commandments. His commandments are the 613 laws that you\'re following throughout the Bible.', 'Tazaryach'))
+P('He faults Christians because ' + fq('They go to church on Sunday, which is the worship of the son.') + ' and because they eat what the law forbids, and he says, ' + fq('God is not in the Christian.') + ' But no man stands before God by keeping the law:')
+Q(S('Galatians', 2, 16))
+P('The man who rests on the law must keep all of it, and is cursed if he does not (' + r('Galatians', 3, 10) + '). And of foods and days Paul says, ' + sq('let no one judge you in food or in drink, or in respect of a feast or of a new moon or of Sabbaths, which are a shadow of the things about to be', 'Colossians', 2, 16, 17) + '. See ' + A('sabbath', 'The Sabbath') + ' and ' + A('lawofgod', 'The Law of God') + '.')
+
+H('VI', '"The White Man Is The Devil"')
+P('Peterson asks, ' + fq('Is the white man the devil?', 'Is the white man the devil? Yes.') + ' Tazaryach says yes. He says, ' + fq('The white man has never believed in God ever.') + ' He says that Christ ' + fq('is a black man') + ', and to the question whether ' + fq('Jesus will return to Earth and enslave the white people.') + ' he answers, "True." None of this is in the Scripture. The devil is a spirit, ' + sq('the ancient snake, who is called Devil and Satan', 'Revelation', 12, 9) + ', not a race of men. Christ according to the flesh is of the seed of David (' + r('Romans', 1, 3) + '), and the Scripture nowhere gives the color of His skin. When He returns He will judge every man by his works and not by his nation (' + r('Romans', 2, 6, 'Romans 2:6-11') + '). And in Him ' + sq('There is not Jew nor Greek', 'Galatians', 3, 28) + '.')
+
+H('VII', 'Conclusion')
+P('Tazaryach gives black men an identity built on bloodline, a salvation built on law, and a God who loves one race. But God does not count His children by the flesh: "not the children of the flesh, these are children of the God. But, the children of the promise are considered for seed."')
 
 finish('hebrew-israelite', 'Children Of The Promise: Captain Tazaryach On The Fallen State', 'Children Of The Promise',
-       'A Hebrew Israelite On The Twelve Tribes, Fallen Angels, And Race')
+       'The False Teaching Of Captain Tazaryach')

@@ -12,7 +12,8 @@ FULL = '<a href="../../atc/heisholygods/#vi-all-the-fullness">He Is Holy Gods, s
 Q(darwin('Luke', 24, 39))
 
 P('In February 2021 Jesse Lee Peterson had Pastor Gino Jennings, founder of the First Church of Our Lord Jesus Christ in Philadelphia, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 208</a>). '
-  'Jennings agrees with Peterson on the order of God and against women preachers, and he rebukes Peterson for calling Donald Trump\'s life a demonstration of God\'s love. But when Peterson asks him whether Jesus is God, he divides Jesus in two. '
+  'Jennings agrees with Peterson on the order of God and against women preachers, and he rebukes Peterson for calling Donald Trump\'s life a demonstration of God\'s love. But when Peterson asks him whether Jesus is God, he divides Jesus in two, and he makes the new birth a matter of water baptism in a certain form of words. Darwin Fish has an article on him, ' + A('ginojennings', 'Gino Jennings, Deceiver and Antichrist') + '. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
 H('I', '"The Flesh Was Not God"')
@@ -34,8 +35,15 @@ P('He is right that God has no beginning. But the One Mary bore did not begin in
 H('III', '"Meaning The Servant Of God"')
 P('Jennings says "Son of God" means ' + fq('the servant of God or the sacrifice') + '. The men who heard Jesus did not take it that way. They sought to kill Him "because not only was he breaking the Sabbath, but he also was saying God was his own father making himself equal with God" (' + r('John', 5, 18) + '). John gives the test of every spirit: "every spirit which confesses Joshua Christ having come in flesh is of the God" (' + r('1 John', 4, 2) + '). Not a spirit visiting flesh, but Christ come in flesh.')
 
-H('IV', 'Conclusion')
-P('Jennings stands against much that Peterson stands against. But he will not say that the Jesus who was born, bled and rose is God. Thomas said it with his hand in Jesus\' side: "My Lord and My God!"')
+H('IV', '"Born Of The Water"')
+P('Asked how a man is born again, Jennings says,')
+Q(fs('And when one is born of the water, they will obey Acts 2.38, repenting of their sins and being baptized in the water in the name of Jesus Christ. And then they have to, of course, wait on the law to fill them with the Spirit.', 'Gino Jennings'))
+P('So a man must first be immersed with the right words said over him, and then wait for the Spirit. But in the house of Cornelius the Spirit came first, while Peter was still speaking, before any water:')
+Q(S('Acts', 10, 44, 48))
+P('They received the Spirit by hearing and believing, and were immersed afterward. So Paul asks the Galatians, ' + sq('did you receive the spirit out of works of law, or out of hearing of faith?', 'Galatians', 3, 2) + ' And ' + sq('having believed, you were sealed with the holy spirit of the promise', 'Ephesians', 1, 13) + '. Jennings teaches elsewhere that one who is baptized "using the words Father, Son &amp; Holy Ghost" is damned, and that one who never spoke in tongues never received the Spirit (quoted in Darwin\'s article, sections III and IV). But the words he forbids are Christ\'s own (' + r('Matthew', 28, 19) + ').')
+
+H('V', 'Conclusion')
+P('Jennings stands against much that Peterson stands against. But he will not say that the Jesus who was born, bled and rose is God, and he adds his own requirements to the good news. Thomas said it with his hand in Jesus\' side: "My Lord and My God!"')
 
 finish('gino-jennings', 'A Spirit Does Not Have Flesh And Bones: Pastor Gino Jennings On The Fallen State', 'A Spirit Does Not Have Flesh And Bones',
-       'A Philadelphia Pastor On Whether The Flesh Of Jesus Was God')
+       'The False Teaching Of Gino Jennings')

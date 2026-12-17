@@ -102,9 +102,9 @@ P('These episodes are answered in their own articles: '
       ('exorcist', 'With A Word'), ('buddhist-priest', 'No Other Name'), ('catholic-nun', 'Another Foundation'),
       ('dinesh-dsouza', 'All The High Mountains'), ('daniel-brandenburg', 'I Became Dead'), ('michael-lee', 'Soul For Soul'),
       ('theo-kousouli', 'Before Abraham Was, I Am'), ('psychic', 'Appointed Once To Die'), ('gino-jennings', 'A Spirit Does Not Have Flesh And Bones'),
-      ('rizza-islam', 'The Only Begotten Son'), ('aziza', 'Death Is Not Just A Word'), ('ray-comfort', 'Not As A Word Of Men'),
+      ('rizza-islam', 'The Only Begotten Son'), ('aziza', 'Death Is Not Just A Word'), ('ray-comfort', 'One Faith'),
       ('jory-micah', 'Just As Also The Law Says'), ('curt-thomas', 'A Man Of War'), ('arik-greenberg', 'Grafted In Again'),
-      ('hebrew-israelite', 'Children Of The Promise'), ('muslim-lantern', 'Today I Have Begotten You'), ('michael-shermer', 'I Make Peace And Create Evil'),
+      ('hebrew-israelite', 'Children Of The Promise'), ('muslim-lantern', 'Today I Have Begotten You'), ('michael-shermer', 'The Fool Has Said In His Heart'),
       ('damon-garcia', 'You Shall Not Favor The Poor'), ('jay-dyer', 'Queen Of The Heavens')]) + '.')
 P('Whatever the subject, the answer to every error is the same Scripture, and the same gospel. See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
