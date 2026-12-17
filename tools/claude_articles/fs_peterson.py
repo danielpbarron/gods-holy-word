@@ -38,7 +38,7 @@ P('The man is the head of the woman (' + r('1 Corinthians', 11, 3) + '), and wiv
 
 H('II', '"Satan Is The Woman\'s God"')
 P('This is the teaching Peterson repeats most, in 45 of the episodes. In ' + ep('436') + ' he puts it this way:')
-Q(fs('That the God above is the man God and the God below, small g God, Satan is the woman\'s God.', JLP))
+Q(fs('That the God above is the man God and the god below, small g god, Satan is the woman\'s god.', JLP, 'That the God above is the man God and the God below, small g God, Satan is the woman\'s God.'))
 P('and in ' + ep('444') + ', of Adam, ' + fq('And then the woman became the man\'s God and now he suffers.') + ' In ' + ep('463') + ' he says, ' + fq('women have no love until they repent and return to God.') + ' The Scripture does call Satan a god, but not the god of women:')
 Q(rendering('', '2 Corinthians', 4, 4))
 P('He is the god of "the unbelievers," men and women alike. "The whole world lies in the evil one" (' + r('1 John', 5, 19) + '). And the Lord opens the hearts of women as He does of men:')
