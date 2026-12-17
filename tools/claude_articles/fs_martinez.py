@@ -15,7 +15,7 @@ P('In March 2026 Jesse Lee Peterson had Pastor Miguel Martinez of First Baptist 
 
 H('I', '"Side By Side, Toe To Toe"')
 P('Peterson says a wife is to help with the children and the house. Martinez answers,')
-Q(fs('No, but the idea of help made in Scripture actually has to do with a side by side, toe to toe, a person who is the match, the compliment.', 'Miguel Martinez'))
+Q(fs('No, but the idea of help mate in Scripture actually has to do with a side by side, toe to toe, a person who is the match, the compliment.', 'Miguel Martinez', 'No, but the idea of help made in Scripture actually has to do with a side by side, toe to toe, a person who is the match, the compliment.'))
 P('and, ' + fq('In other places in Scripture where that word is used, it\'s the person with the shield that helps the warrior.') + ' and, ' + fq('that word is used to describe Yahweh, God Himself, as the help-meet of man.'))
 P('God said, ' + sq('I will make for him a helper as his opposite', 'Genesis', 2, 18) + '. The word for helper is used of God: ' + sq('He is our help and our shield', 'Psalms', 33, 20) + '. But there God is the help and the shield. The word is not the name of a man who carries a shield beside a warrior, and the Scripture does not use it to put the woman "toe to toe" with the man. It says why she was made and where she stands:')
 Q(S('1 Corinthians', 11, 8, 9))
