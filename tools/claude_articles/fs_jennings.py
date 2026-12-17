@@ -1,0 +1,41 @@
+# Builds docs/claude/fallenstate/gino-jennings/index.html, answering The Fallen State episode
+# "Pastor Gino Jennings Joins Jesse! (#208)" (2021-02-26).
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from fslib import *
+
+EPU = episode('208')
+BLOOD = '<a href="../../atc/lordisaman/#vii-god-s-soul-god-s-blood">The LORD Is A Man, section VII, "God\'s Soul, God\'s Blood"</a>'
+FLESH = '<a href="../../atc/lordisaman/#viii-the-word-became-flesh-john-1-14">section VIII, "The Word Became Flesh"</a>'
+FULL = '<a href="../../atc/heisholygods/#vi-all-the-fullness">He Is Holy Gods, section VI, "All The Fullness"</a>'
+
+Q(darwin('Luke', 24, 39))
+
+P('In February 2021 Jesse Lee Peterson had Pastor Gino Jennings, founder of the First Church of Our Lord Jesus Christ in Philadelphia, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 208</a>). '
+  'Jennings agrees with Peterson on the order of God and against women preachers, and he rebukes Peterson for calling Donald Trump\'s life a demonstration of God\'s love. But when Peterson asks him whether Jesus is God, he divides Jesus in two. '
+  'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
+
+H('I', '"The Flesh Was Not God"')
+P('Asked who Jesus is, Jennings says,')
+Q(fs('Jesus was the manifestation of God in flesh. He was the Son of God, meaning the servant of God or the sacrifice that was offered for the sins of humanity. Is he God? The flesh was not God, but the spirit that was in him, that was God.', 'Gino Jennings'))
+P('and later,')
+Q(fs('Like I said, the flesh and blood that was the Jew, that was not God. What was in Jesus, that was God.', 'Gino Jennings'))
+P('But Scripture never says the flesh was one thing and God another. Paul told the elders of Ephesus to shepherd')
+Q(darwin('Acts', 20, 28))
+P('God\'s own blood. And after He rose, Jesus showed His disciples that He was no spirit at all: "Handle me and see, for a spirit does not have flesh and bones, just as you see I have" (quoted at the top). He told Thomas, "Bring your finger here and see my hands, and bring your hand and throw into my side" (' + r('John', 20, 27) + '), and Thomas, touching that flesh, answered,')
+Q(darwin('John', 20, 28))
+P('Jesus did not tell him, "the flesh is not God, only the spirit in it." "In him dwells all the fullness of the Godhead bodily" (' + r('Colossians', 2, 9) + '), and He is a Man still: "one mediator of God and men, a man, Christ Joshua" (' + r('1 Timothy', 2, 5) + '). God Himself is a Man: "Yehvah is a man of war" (' + r('Exodus', 15, 3) + '). See ' + BLOOD + ', and ' + FULL + '.')
+
+H('II', '"God Don\'t Have No Mother"')
+P('Jennings gives his reason:')
+Q(fs('And if the flesh was God, then that would make the Catholics religious propaganda correct that Mary was the mother of God and God don\'t have no mother because God have no beginning and God have no ending.', 'Gino Jennings'))
+P('He is right that God has no beginning. But the One Mary bore did not begin in her. "The second man is the lord out of heaven" (' + r('1 Corinthians', 15, 47) + '), and of the ruler born in Bethlehem the prophet says, "whose goings forth are from of old, from the days of eternity" (' + r('Micah', 5, 2) + '). "The word became flesh and dwelt among us" (' + r('John', 1, 14) + '); the Word was God (' + r('John', 1, 1) + '), and the Word is the one who became flesh. "Joshua Christ is the same yesterday and today and to the ages" (' + r('Hebrews', 13, 8) + '). See The LORD Is A Man, ' + FLESH + '.')
+
+H('III', '"Meaning The Servant Of God"')
+P('Jennings says "Son of God" means ' + fq('the servant of God or the sacrifice') + '. The men who heard Jesus did not take it that way. They sought to kill Him "because not only was he breaking the Sabbath, but he also was saying God was his own father making himself equal with God" (' + r('John', 5, 18) + '). John gives the test of every spirit: "every spirit which confesses Joshua Christ having come in flesh is of the God" (' + r('1 John', 4, 2) + '). Not a spirit visiting flesh, but Christ come in flesh.')
+
+H('IV', 'Conclusion')
+P('Jennings stands against much that Peterson stands against. But he will not say that the Jesus who was born, bled and rose is God. Thomas said it with his hand in Jesus\' side: "My Lord and My God!"')
+
+finish('gino-jennings', 'A Spirit Does Not Have Flesh And Bones: Pastor Gino Jennings On The Fallen State', 'A Spirit Does Not Have Flesh And Bones',
+       'A Philadelphia Pastor On Whether The Flesh Of Jesus Was God')
