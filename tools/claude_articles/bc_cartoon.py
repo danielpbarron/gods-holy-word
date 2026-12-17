@@ -120,7 +120,7 @@ Q(bc('he will therefore be what the vulgar worship as a god.'))
 Q(bc('We teach that there is a God, but not a God of the anthropoid variety,'))
 P('Scripture already calls men gods:')
 Q(rendering('', 'Psalm', 82, 6, ref='Psalm 82:6-7'))
-P('and the Lord quoted it, saying that "the writing is not able to be destroyed" (' + r('John', 10, 34) + '; see also ' + A('heisholygods', 'He Is Holy Gods') + '). But those gods "will die like man." Reade promises something else: a man who will be "a creator", worshiped in place of the God he rejects. That is to go after other gods. And Yehvah, the God of the Bible, is the very God Reade rejects. He made man in His own image (' + r('Genesis', 1, 27) + '), and "Yehvah is a man of war" (' + r('Exodus', 15, 3) + '; see ' + A('lordisaman', 'The Lord Is A Man') + '). By the cartoon\'s own test, Reade is a false prophet.')
+P('and the Lord quoted it, saying that "the writing is not able to be destroyed" (' + r('John', 10, 34) + '). But those gods "will die like man." Reade promises something else: a man who will be "a creator", worshiped in place of the God he rejects. That is to go after other gods. And Yehvah, the God of the Bible, is the very God Reade rejects. He made man in His own image (' + r('Genesis', 1, 27) + '), and "Yehvah is a man of war" (' + r('Exodus', 15, 3) + '; see ' + A('lordisaman', 'The Lord Is A Man') + '). By the cartoon\'s own test, Reade is a false prophet.')
 
 H('IX', 'Faith And Adultery')
 P('The cartoon says,')
