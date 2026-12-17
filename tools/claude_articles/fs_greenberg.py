@@ -28,14 +28,14 @@ P('Jesus said to the Jews of His own day, "if you do not believe that I am, you 
 H('III', '"I Have Trouble With The Idea Of The Only Son Of God"')
 P('Greenberg says the Synoptic Gospels can be read as calling Jesus "a son of God," and that ' + fq('I have trouble with the idea of the only Son of God which we see in the Gospel of John.') + ' He points to Romans 8, where Jesus is "the firstborn among many brethren" (' + r('Romans', 8, 29) + '). But the Synoptics say what John says. In Mark, the Father says from heaven, "You are my beloved son" (' + r('Mark', 1, 11) + '), and in Jesus\' own parable the owner of the vineyard sends servant after servant, the prophets, and last of all his son:')
 Q(darwin('Mark', 12, 6))
-P('One beloved son, after all the prophets. That is why He is "the firstborn" of the brethren: they "become children of God" by believing in His name (' + r('John', 1, 12) + '), but He is the Son. See ' + FS('rizza-islam', 'The Only Begotten Son') + '.')
+P('One beloved son, after all the prophets. That is why He is "the firstborn" of the brethren: they "become children of God" by believing in His name (' + r('John', 1, 12) + '), but He is the Son.')
 
 H('IV', '"We Worship The Same God"')
 P('Of Jews, Christians and Muslims Greenberg says,')
 Q(fs('I believe that we come from the same God, I believe that we believe in the same God, we worship the same God, albeit from a different theological perspective.', 'Arik Greenberg'))
 P('and he calls Muslims ' + fq('our brothers and sisters under the same God') + '. But the difference is not one of perspective. It is whether a man has God at all:')
 Q(S('1 John', 2, 23))
-P(sq('He who does not honor the son does not honor the father who sent him.', 'John', 5, 23) + ' The Muslim says God has no son, and the Jew who rejects Jesus rejects the Son the Father sent. Neither has the Father. See ' + FS('muslim-lantern', 'Today I Have Begotten You') + ' and ' + FS('tovia-singer', 'Pierced For Our Transgressions') + '.')
+P(sq('He who does not honor the son does not honor the father who sent him.', 'John', 5, 23) + ' The Muslim says God has no son, and the Jew who rejects Jesus rejects the Son the Father sent. Neither has the Father. See ' + FS('tovia-singer', 'Pierced For Our Transgressions') + '.')
 
 H('V', '"Naturally Sons And Daughters Of God"')
 P('Greenberg says,')
