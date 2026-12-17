@@ -74,7 +74,7 @@ P('The cartoon explains why God allows suffering: ' + bq('If He pulled them all 
 Q(rendering('', 'Psalm', 90, 2))
 Q(rendering('', 'Isaiah', 43, 10))
 Q(rendering('', 'Revelation', 1, 8))
-P('As Darwin writes, God is "not created (Psalm 90:2), not a man who progressed and \'achieved his exalted rank\' as Mormons teach" (' + A('lordisaman', 'The Lord Is A Man') + '). '
+P('As Darwin writes, God is "not created (Psalm 90:2), not a man who progressed and \'achieved his exalted rank\' as <a href="../../atc/mormonism/">Mormons teach</a>" (' + A('lordisaman', 'The Lord Is A Man') + '). '
   'The cartoon even says that picturing God as one with white hair came from Zeus. But that is how God showed Himself to Daniel, ' + bq('Daniel 7:9') + ':')
 Q(rendering('', 'Daniel', 7, 9))
 
