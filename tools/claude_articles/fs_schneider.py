@@ -6,53 +6,40 @@ from fslib import *
 
 EPU = episode('478')
 
-Q(darwin('Matthew', 26, 28))
+Q(S('John', 1, 12, 13))
 
 P('In November 2026 Jesse Lee Peterson had the Messianic Jewish pastor Kirt Schneider on <i>The Fallen State</i> (<a href="' + EPU + '">episode 478</a>) to talk about why the Jews reject Jesus. '
-  'In it Peterson says that Jesus was against blood sacrifice, that Paul taught it against Jesus and James, and that Rome may have used Paul to start the Catholic Church. Schneider answers some of this rightly, but he calls God "multidimensional" and says a man becomes a Christian by the choice of his own will. '
+  'Schneider rightly says that God forgives a sinner through the death of an innocent one in his place. But he says a man becomes a Christian by the choice of his own will, he calls God "multidimensional," he goes by the title Rabbi, and when Peterson says Jesus was against blood sacrifice he answers, "No and yes." '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
-H('I', 'Jesus Was Not Against Blood Sacrifice')
-P('Jesse Lee Peterson says,')
-Q(fs('Paul believed in the blood, sacrifice of blood, where Jesus did not. Jesus, he rebuked the sacrifice of blood.', 'Jesse Lee Peterson'))
-P('and,')
-Q(fs('Jesus was against blood sacrifice. And so was James and then and other disciples.', 'Jesse Lee Peterson'))
-P('But Jesus Himself said of the cup, "this is my blood which is the new covenant which is shed for many for forgiveness of sins" (quoted at the top). John the Baptist said of Him, "Behold, the lamb of God who removes the sin of the world!" (' + r('John', 1, 29) + '). And,')
-Q(rendering('', 'Hebrews', 9, 22))
-P('Peterson takes his proof from the words "mercy and not sacrifice": ' + fq('I\'m here for mercy, not sacrifice. So cut out this sacrifice thing and have mercy.') + ' But that is not what Jesus said. He quoted Hosea against the Pharisees, who judged others while they kept the outward ceremonies:')
-Q(darwin('Matthew', 12, 7))
-P('He did not do away with the sacrifice. He was the sacrifice, and He fulfilled every one that went before Him (' + r('Hebrews', 10, 10, 'Hebrews 10:10-14') + '). Here Schneider answered rightly: ' + fq('the way that God is able to forgive a guilty sinner is when an innocent one dies in that guilty sinner\'s place.') + ' '
-  'Yet when Peterson asked him for a yes or no, he said, ' + fq('No and yes.') + ' It is not "no and yes." A man who says Jesus was against the shedding of His own blood does not know Him. See ' + BC('sacrifice', 'The Lamb Of God') + ' and ' + A('whatmustido', 'What Must I Do To Be Saved?') + '.')
-
-H('II', 'Paul And James')
-P('Peterson asks,')
-Q(fs('Why did James have a problem with Paul and Paul had a problem with James, the brother of Jesus?', 'Jesse Lee Peterson'))
-P('and says that Barnabas')
-Q(fs('he too walked away from Paul after James rebuked Paul.', 'Jesse Lee Peterson'))
-P('It was the other way around. Paul rebuked Peter, and it was Barnabas who was carried away by the hypocrisy of those who came from James:')
-Q(rendering('', 'Galatians', 2, 11, ref='Galatians 2:11-13'))
-P('And James did not rebuke Paul. He agreed with him at the council in Jerusalem that the nations are saved without circumcision (' + r('Acts', 15, 13, 'Acts 15:13-21') + '), and he and Peter and John gave Paul "right hands of fellowship" (' + r('Galatians', 2, 9) + '). Schneider was right to say there was no conflict between them.')
-P('Peterson then asks, ' + fq('Is it possible that the Romans leaders used Paul to start the Catholic Church so that they could control the Christians?') + ' and, ' + fq('Why do people believe Paul\'s story when no one saw it, there was no witnesses to it at all.') + ' '
-  'But the men traveling with Paul "stood speechless, hearing indeed the voice and seeing no one" (' + r('Acts', 9, 7) + '). And Peter, who walked with Jesus, calls Paul "our beloved brother" and counts his letters with "the rest of the writings":')
-Q(rendering('', '2 Peter', 3, 15, ref='2 Peter 3:15-16'))
-P('To set Paul against Jesus is to twist the writings "unto their own destruction." Roman Catholicism did not come from Paul. It is the very thing his letters condemn. See ' + A('catholicism', 'Roman Catholicism Leads to Hell') + '.')
-
-H('III', '"Multidimensional"')
-P('Asked how God can have a son, Schneider says,')
-Q(fs('We also kind of understand how there\'s only one God, but multidimensional in nature, father, son, and spirit.', 'Kirt Schneider'))
-P('The Scripture does not speak of a God who is "multidimensional." It says, "He is holy Gods" (' + r('Joshua', 24, 19) + '), and God says, "Let us make man in our image" (' + r('Genesis', 1, 26) + '). The son is God (' + r('John', 1, 1) + '), and He has a God (' + r('John', 20, 17) + '). The answer to the Jew who says God has no son is not a word the Bible never uses, but what the Bible says. See ' + A('heisholygods', 'He Is Holy Gods') + '.')
-
-H('IV', 'Not Of The Will Of Man')
+H('I', '"By The Volition Of Their Will"')
 P('Schneider says,')
 Q(fs('A person becomes a Christian when they choose by the volition of their will to follow the Christ.', 'Kirt Schneider'))
-P('and when Peterson asks why people believe the Bible, ' + fq('Right, because they choose to believe it.') + ' But the Scripture says of those who receive Christ,')
-Q(darwin('John', 1, 12, 13))
-P('And,')
-Q(darwin('Romans', 9, 16))
-P('Faith is given: "to you it was granted on behalf of Christ, not only to believe in him, but also to suffer on behalf of him" (' + r('Philippians', 1, 29) + '). See <a href="../../atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend">Calvinism &amp; Arminianism, Neither Are In The Truth, section I</a>.')
+P('and when Peterson asks why people believe the Bible, ' + fq('Right, because they choose to believe it.') + ' The passage at the top says the opposite. Those who receive Christ were born ' + sq('not of blood, nor of the will of the flesh, nor of the will of man, but of God', 'John', 1, 13) + '. Schneider is right that no one is a Christian by his lineage, "not of blood." But John goes on, "nor of the will of man." And,')
+Q(S('Romans', 9, 16))
+Q(S('John', 6, 65))
+P('Faith itself is given: ' + sq('to you it was granted on behalf of Christ, not only to believe in him, but also to suffer on behalf of him', 'Philippians', 1, 29) + '. See <a href="../../atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend">Calvinism &amp; Arminianism, Neither Are In The Truth, section I</a>.')
+
+H('II', '"Multidimensional"')
+P('Schneider says the Jews count Christians as idol worshipers, because to them God has no son and God is not a man. His answer is,')
+Q(fs('We also kind of understand how there\'s only one God, but multidimensional in nature, father, son, and spirit.', 'Kirt Schneider'))
+P('The Scripture does not speak of a God who is "multidimensional." The answer to the Jew is in his own Scriptures. To "God is not a man," Moses says, ' + sq('Yehvah is a man of war', 'Exodus', 15, 3) + '. To "there is only one," Joshua says, ' + sq('he is holy Gods', 'Joshua', 24, 19) + ', and God says, ' + sq('Let us make man in our image', 'Genesis', 1, 26) + '. The son is God (' + r('John', 1, 1) + '), and He has a God (' + r('John', 20, 17) + '). See ' + A('heisholygods', 'He Is Holy Gods') + ' and ' + A('lordisaman', 'The Lord Is A Man of War') + '.')
+
+H('III', '"Rabbi"')
+P('Peterson introduces his guest as "Rabbi," and Schneider goes by that title in his ministry. Christ said,')
+Q(S('Matthew', 23, 8))
+P('He said it of the scribes and Pharisees, who loved ' + sq('to be called by men, \'Rabbi, Rabbi.\'', 'Matthew', 23, 7) + ' A man who follows the Christ, as Schneider says he does, is commanded not to take that name.')
+
+H('IV', '"No And Yes"')
+P('Peterson says that Jesus was against blood sacrifice and came for mercy instead, and asks Schneider, yes or no. Schneider had already answered him rightly:')
+Q(fs('The point is, the way that God is able to forgive a guilty sinner is when an innocent one dies in that guilty sinner\'s place.', 'Kirt Schneider'))
+P('But to the question he says, ' + fq('No and yes.') + ' and, ' + fq('No, he came to give his blood and yes, he came to release God\'s mercy.') + ' The question was whether Jesus rebuked the sacrifice of blood, and the answer to that is no. Jesus said of the cup,')
+Q(S('Matthew', 26, 28))
+P('and ' + sq('without shedding of blood there is no forgiveness', 'Hebrews', 9, 22) + '. Mercy does not stand against the blood. It comes by the blood. Christ said, ' + sq('let your word be, yes yes, no no', 'Matthew', 5, 37) + '. See ' + BC('sacrifice', 'The Lamb Of God') + '.')
 
 H('V', 'Conclusion')
-P('Peterson set Jesus against His own blood and against Paul, and Schneider, who knew better on the blood, would not tell him plainly that he was wrong. But "without shedding of blood there is no forgiveness," and "the blood of Joshua Christ his son cleanses us from all sin" (' + r('1 John', 1, 7) + ').')
+P('Schneider knows that an innocent one died in the sinner\'s place. But he puts the new birth in the will of man, where John says it is not, he explains God with a word the Scripture never uses, and he wears a title Christ forbade.')
 
-finish('kirt-schneider', 'The Blood Of The Covenant: Rabbi Kirt Schneider On The Fallen State', 'The Blood Of The Covenant',
-       'Jesse Lee Peterson Says Jesus Was Against Blood Sacrifice')
+finish('kirt-schneider', 'Not Of The Will Of Man: Rabbi Kirt Schneider On The Fallen State', 'Not Of The Will Of Man',
+       'The False Teaching Of Kirt Schneider')

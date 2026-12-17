@@ -6,44 +6,39 @@ from fslib import *
 
 EPU = episode('444')
 
-Q(darwin('Romans', 5, 12))
+Q(S('Romans', 1, 3, 4))
 
 P('In March 2026 Jesse Lee Peterson had Pastor Miguel Martinez of First Baptist Church of Norwalk on <i>The Fallen State</i> (<a href="' + EPU + '">episode 444</a>). '
-  'Most of the hour is Peterson pressing his teaching that when Adam listened to his wife she became his god and Satan became hers, that every man who listens to a woman suffers, and that children are born in sin because their mother\'s nature is evil. Martinez pushes back from the Scripture, and on most points he is right. '
+  'Martinez answers Peterson from the Scripture on several points, and on some he is right: sin entered through one man, and Christ is God. But he says the woman is made to stand "toe to toe" with the man, that Christ was conceived in Mary "ex nihilo," and that God is three persons. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
-H('I', '"Every Time You Listen To The Woman"')
-P('Peterson says,')
-Q(fs('And even today, every time the man listen to women, whether it\'s your mother, girlfriend, wife, or even a woman, they suffer.', 'Jesse Lee Peterson'))
-P('and he says God told Adam so. But God did not say "every time." He said "because you have listened," of that one act, and the curse fell on the ground:')
-Q(darwin('Genesis', 3, 17))
-P('Martinez answers that the woman is a "help meet," and that ' + fq('that word is used to describe Yahweh, God Himself, as the help-meet of man.') + ' That is true. The word in Genesis 2:18 ("I will make for him a helper") is the word of Psalm 33:20: "Yehvah. He is our help and our shield." A wife is made to help her husband (' + r('1 Corinthians', 11, 9) + '), and Sarah obeyed Abraham (' + r('1 Peter', 3, 6) + '). But Abraham was also told, "All that Sarah said to you, listen to her voice" (' + r('Genesis', 21, 12) + '). Adam\'s sin was not that he heard his wife. It was that he obeyed her against God\'s command. Martinez says as much: ' + fq('when my wife gives advice that is sound and biblical and in harmony with the revelation of God, which is scripture, the Bible, then I am totally fine with listening to her counsel.') + ' See ' + FS('garland-hunt', 'Let A Woman Learn In Quietness') + ', section III, on Peterson\'s "Satan is the woman\'s god."')
+H('I', '"Side By Side, Toe To Toe"')
+P('Peterson says a wife is to help with the children and the house. Martinez answers,')
+Q(fs('No, but the idea of help made in Scripture actually has to do with a side by side, toe to toe, a person who is the match, the compliment.', 'Miguel Martinez'))
+P('and, ' + fq('In other places in Scripture where that word is used, it\'s the person with the shield that helps the warrior.') + ' and, ' + fq('that word is used to describe Yahweh, God Himself, as the help-meet of man.'))
+P('God said, ' + sq('I will make for him a helper as his opposite', 'Genesis', 2, 18) + '. The word for helper is used of God: ' + sq('He is our help and our shield', 'Psalms', 33, 20) + '. But there God is the help and the shield. The word is not the name of a man who carries a shield beside a warrior, and the Scripture does not use it to put the woman "toe to toe" with the man. It says why she was made and where she stands:')
+Q(S('1 Corinthians', 11, 8, 9))
+P('To the woman God said, ' + sq('he will rule over you', 'Genesis', 3, 16) + ', and the holy women were ' + sq('subject to their own men, as Sarah obeyed Abraham, calling him lord', '1 Peter', 3, 5, 6) + '. When Peterson asks whether he believes in the order of God, Christ, man and woman, Martinez says, ' + fq('I guess there is a sense that\'s true about that.') + ' and, ' + fq('For the sake of conversation, sure.') + ' Scripture is not so unsure: ' + sq('the head of every man is the Christ, and head of a woman is the man, and Christ\'s head is the God', '1 Corinthians', 11, 3) + '.')
+P('Martinez is right that a man may listen to his wife when what she says agrees with God: ' + fq('when my wife gives advice that is sound and biblical and in harmony with the revelation of God, which is scripture, the Bible, then I am totally fine with listening to her counsel.') + ' Abraham was told, ' + sq('All that Sarah said to you, listen to her voice', 'Genesis', 21, 12) + '. But that is a helper under a head, not two standing toe to toe. See <a href="../../atc/women/#iii-submission">Scriptural View Of Women, section III</a>.')
 
-H('II', '"Because The Mother Nature Is Evil"')
-P('Peterson asks,')
-Q(fs('So the baby born through the woman, which her nature is evil, and so the child is born of sin because the mother nature is evil, right?', 'Jesse Lee Peterson'))
-P('Martinez answers, ' + fq('I would say that scripture indicates that that the sinful nature is a paternal thing.') + ' He is right. The Scripture says the sin came in "through one man" (quoted at the top), and "in the Adam all die" (' + r('1 Corinthians', 15, 22) + '). David says, "in sin my mother conceived me" (' + r('Psalms', 51, 5) + '), but that is a confession of his own sinfulness from his beginning, not a teaching that sin comes through the mother alone.')
-P('And if sin came through the mother\'s nature, then Christ would have been born in sin. He was "born of a woman" (' + r('Galatians', 4, 4) + '), "the seed" of the woman (' + r('Genesis', 3, 15) + '), and yet "without sin" (' + r('Hebrews', 4, 15) + '). He was born of a virgin. He had a mother, but He had no fallen father. Darwin Fish writes that Jesus\' flesh was the same as ours "minus the sin factor that we all inherit through Adam," because "He had no fallen father" (<a href="../../atc/lordisaman/#viii-the-word-became-flesh-john-1-14">The Lord Is A Man of War, section VIII</a>).')
-P('Martinez goes too far the other way when he says ' + fq('the child Christ is conceived in her ex nihilo') + ', out of nothing. He was not made out of nothing in Mary. He is the son of God "who is from David\'s seed according to flesh" (' + r('Romans', 1, 3) + '), and that seed came through Mary.')
-P('Peterson also says that when a man forgives his mother, God will ' + fq('take away the mama spirit, the mother nature, and give you back the father spirit') + '. Asked where that is, he says, ' + fq('In the Bible, in Genesis.') + ' It is not in Genesis or anywhere else in the Scripture.')
+H('II', '"Conceived In Her Ex Nihilo"')
+P('Peterson says a child is born in sin because the mother\'s nature is evil. Martinez answers, ' + fq('I would say that scripture indicates that that the sinful nature is a paternal thing.') + ' The Scripture does say the sin came in through a man:')
+Q(S('Romans', 5, 12))
+P('and ' + sq('in the Adam all die', '1 Corinthians', 15, 22) + '. Darwin Fish writes that Jesus\' flesh was the same as ours "minus the sin factor that we all inherit through Adam," because "He had no fallen father" (<a href="../../atc/lordisaman/#viii-the-word-became-flesh-john-1-14">The Lord Is A Man of War, section VIII</a>). But Martinez then says,')
+Q(fs('So, that\'s why Mary has a virgin birth because the child Christ is conceived in her ex nihilo.', 'Miguel Martinez'))
+P('<i>Ex nihilo</i> means out of nothing. Christ\'s flesh was not made out of nothing in Mary. The passage at the top says He is ' + sq('from David\'s seed according to flesh', 'Romans', 1, 3) + '. God swore to David to raise up the Christ ' + sq('out of fruit of his loins, which is according to flesh', 'Acts', 2, 30) + '. Gabriel said to Mary, ' + sq('you shall conceive in your womb', 'Luke', 1, 31) + ', and Elizabeth called Him ' + sq('the fruit of your womb', 'Luke', 1, 42) + '. He was ' + sq('born of a woman', 'Galatians', 4, 4) + ', and')
+Q(S('Hebrews', 2, 16, 17))
+P('If He were made out of nothing, He would not be of Abraham\'s seed or David\'s, and the promises would not be kept in Him.')
 
-H('III', '"Mary Was The Only Virtuous Woman"')
-P('When Martinez speaks of Ruth, Peterson says,')
-Q(fs('Mary was the only virtuous woman.', 'Jesse Lee Peterson'))
-P('But Boaz said to Ruth,')
-Q(rendering('', 'Ruth', 3, 11))
-P('"A virtuous woman, who can find?" (' + r('Proverbs', 31, 10) + ') says she is rare, not that there is only one. "A virtuous woman is the crown of her husband" (' + r('Proverbs', 12, 4) + ').')
+H('III', '"I\'m A Trinitarian"')
+P('Martinez rightly says that Christ is God and that He prayed to the Father. But asked why God would pray to God, he says,')
+Q(fs('Because they\'re two persons. I\'m a Trinitarian again.', 'Miguel Martinez'))
+P('and, ' + fq('So yes, it\'s three persons and they speak to each other.') + ' The Scripture never says "three persons," and it never says, as the creed of the Trinity does, that "they are not three Gods, but one God." It says, ' + sq('he is holy Gods', 'Joshua', 24, 19) + ', and it shows God speaking to God: ' + sq('My God, my God, why did you forsake me?', 'Matthew', 27, 46) + '. Peterson\'s question has an answer in the Scripture\'s own words, and it is not the creed. See <a href="../../atc/heisholygods/#v-an-unholy-creed">He Is Holy Gods, section V, "An Unholy Creed"</a>.')
+P('He also says of Philippians 2, ' + fq('it says He emptied Himself by taking up the nature of a man.') + ' Paul\'s words are that He ' + sq('emptied himself, taking a servant\'s form, coming to be in likeness of men', 'Philippians', 2, 7) + '. It does not say He first became a man then. ' + sq('The second man is the lord out of heaven', '1 Corinthians', 15, 47) + '. See <a href="../../atc/lordisaman/#viii-the-word-became-flesh-john-1-14">The Lord Is A Man of War, section VIII</a>.')
 
-H('IV', '"Shut Up, Woman, Go Sit Down"')
-P('Peterson says that when Mary found the boy Jesus in the temple,')
-Q(fs('And he like, shut up, woman, go sit down.', 'Jesse Lee Peterson'))
-P('That is not what happened:')
-Q(darwin('Luke', 2, 48, 49))
-Q(darwin('Luke', 2, 51))
-P('He answered her with a question, and then He went home with His parents "and was subject to them."')
+H('IV', 'Conclusion')
+P('Martinez knows that sin entered through one man and that Christ is God. But he sets the woman toe to toe with the man where God set the man as her head, he has Christ\'s flesh made out of nothing where God says it is from David\'s seed, and he confesses three persons where Scripture says "he is holy Gods."')
 
-H('V', 'Conclusion')
-P('Peterson builds a doctrine on "because you listened to the woman" that the Scripture does not teach, and he adds sayings to Genesis and to Christ that are not there. Martinez answers him from the text: the woman is made to help, sin entered through one man, and Christ, born of a woman, was without sin because He had no fallen father.')
-
-finish('miguel-martinez', 'Through One Man: Pastor Miguel Martinez On The Fallen State', 'Through One Man',
-       'Peterson And Martinez On The Woman, The Fall, And The Sinful Nature')
+finish('miguel-martinez', 'From David\'s Seed: Pastor Miguel Martinez On The Fallen State', 'From David\'s Seed',
+       'The False Teaching Of Miguel Martinez')
