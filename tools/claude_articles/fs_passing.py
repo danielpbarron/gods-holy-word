@@ -98,7 +98,7 @@ P('These episodes are answered in their own articles: '
       ('tovia-singer', 'Pierced For Our Transgressions'), ('satanist', 'The Fool Has Said'), ('garland-hunt', 'Let A Woman Learn In Quietness'),
       ('male-witch', 'Gods That Are Demons'), ('john-west', 'The Head Of The Woman'), ('miguel-martinez', 'Through One Man'),
       ('krissy-miles', 'The Sin Is The Lawlessness'), ('david-silverman', 'Without Excuse'), ('calvin-robinson', 'Make Yourself God'),
-      ('stephen-gadberry', 'He Has Fixed A Day'), ('gerson', 'He Wrote Concerning Me'), ('gerald-johnson', 'The Straw And The Wheat'),
+      ('stephen-gadberry', 'One Is Your Father'), ('gerson', 'He Wrote Concerning Me'), ('gerald-johnson', 'The Straw And The Wheat'),
       ('exorcist', 'With A Word'), ('buddhist-priest', 'No Other Name'), ('catholic-nun', 'Another Foundation'),
       ('dinesh-dsouza', 'All The High Mountains'), ('daniel-brandenburg', 'I Became Dead'), ('michael-lee', 'Soul For Soul'),
       ('theo-kousouli', 'Before Abraham Was, I Am'), ('psychic', 'Appointed Once To Die'), ('gino-jennings', 'A Spirit Does Not Have Flesh And Bones'),

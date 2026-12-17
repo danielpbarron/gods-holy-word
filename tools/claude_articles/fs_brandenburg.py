@@ -10,18 +10,16 @@ BLOOD = '<a href="../../atc/lordisaman/#vii-god-s-soul-god-s-blood">The LORD Is 
 Q(rendering('', 'Revelation', 1, 18))
 
 P('In November 2025 Jesse Lee Peterson had Father Daniel Brandenburg, a Catholic priest and the author of <i>Leader Like No Other</i>, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 430</a>). '
-  'They talk about his vow never to marry, why priests are called "father," Mary as "the mother of God" and "the new Eve," and whether Christ really died. '
+  'Brandenburg says that Christ died only in His humanity, that the word "father" Jesus forbade is a different word, that Mary is the mother of God and the new Eve who brings us back to God, that priests imitate Christ by not marrying, that heaven is not a place, and he rests his teaching again and again on the fathers of the church and two thousand years of tradition. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
-H('I', '"The Real Christ Is Still Living. He Never Died."')
-P('Peterson says that what died on the cross was only the ego, the false self:')
-Q(fs('And so Christ died from an illusion, not the real Christ. The real Christ is still living. He never died.', 'Jesse Lee Peterson'))
-P('This is the gospel turned upside down. Paul says the gospel by which men are saved is this,')
-Q(rendering('', '1 Corinthians', 15, 3, ref='1 Corinthians 15:3-4'))
-P('Jesus Himself said, "Thus it has been written, and thus it was necessary for the Christ to suffer and arise from the dead on the third day" (' + r('Luke', 24, 46) + '), and after He rose, "I became dead, and behold, I am living unto the ages of the ages" (quoted at the top). "the God demonstrates his own love for us, that while we were yet sinners, Christ died for us" (' + r('Romans', 5, 8) + '). If He never died, no one is saved.')
-P('Brandenburg rightly calls Peterson\'s idea an old heresy, but then he divides Christ: ' + fq('He can\'t die in his divinity, of course, because his divine nature is immortal.') + ' Scripture does not divide Him that way. Paul told the elders of Ephesus to shepherd')
+H('I', '"He Can\'t Die In His Divinity"')
+P('Peterson says that the real Christ never died. Brandenburg rightly calls that an old heresy, but in answering it he divides Christ:')
+Q(fs('But the fathers of the church very clearly spoke out about, no, Jesus really, truly did die in his humanity. He can\'t die in his divinity, of course, because his divine nature is immortal.', 'Daniel Brandenburg'))
+P('The Scripture does not divide Him that way. It does not say a nature died. It says He died: "I became dead, and behold, I am living unto the ages of the ages" (quoted at the top), and the One who says it says in the same breath, "I am the first and the last" (' + r('Revelation', 1, 17) + '). Paul told the elders of Ephesus to shepherd')
 Q(darwin('Acts', 20, 28))
-P('It was God\'s own blood. And the One who says "I became dead" says in the same breath, "I am the first and the last" (' + r('Revelation', 1, 17) + '). See ' + BLOOD + ', "God\'s Soul, God\'s Blood."')
+P('It was God\'s own blood. If only a humanity died, then no more than a man died for sins. See ' + BLOOD + ', "God\'s Soul, God\'s Blood."')
 
 H('II', '"Call No Man Father"')
 P('Peterson asks why priests are called father, ' + fq('when God said call no man father') + '. Brandenburg answers that in the Aramaic and Greek ' + fq('the word is not father') + ', ' + fq('It\'s a different word.') + ' But it is the same word. Jesus said,')
@@ -40,8 +38,23 @@ P('A man may stay unmarried to serve the Lord, and Paul did (' + r('1 Corinthian
 Q(rendering('', '1 Timothy', 4, 1, ref='1 Timothy 4:1-3'))
 P('God\'s rule for an overseer is that he be "a man of one woman" (' + r('1 Timothy', 3, 2) + '). Peter, whom Rome calls its first pope, had a wife (' + r('Matthew', 8, 14) + '; ' + r('1 Corinthians', 9, 5) + '). See ' + A('catholicism', 'Roman Catholicism Leads to Hell') + ', section IV, "Forbidding To Marry."')
 
-H('V', 'Conclusion')
-P('Brandenburg is right that Christ truly died, and Peterson is wrong. But Brandenburg splits the Christ who died, calls men by the title Jesus forbade, gives Mary a place Scripture gives only to Christ, and forbids what God commands for overseers. The answer to both men is the same: "I became dead, and behold, I am living unto the ages of the ages."')
+H('V', '"The Fathers Of The Church"')
+P('Asked where he got it that Jesus is God, Brandenburg says,')
+Q(fs('Well, uh, 2000 years of Christianity, uh, consistently and constantly attesting to the fact that Jesus is God based upon the witness of scripture.', 'Daniel Brandenburg'))
+P('He appeals to ' + fq('the constant witness of the fathers of the church') + ', says ' + fq('all Christians believe in the Trinity') + ', and tells Peterson his view is ' + fq('not coherent with Christian tradition for the last 2,000 years') + ' and ' + fq('contrary to scripture and tradition') + '. Jesus is God, but not because two thousand years of men have said so. The same fathers and the same tradition gave him Mary as the new Eve and a priesthood forbidden to marry. Jesus said of tradition,')
+Q(S('Mark', 7, 8, 9))
+P('The rule is ' + sq('not to think beyond what is written', '1 Corinthians', 4, 6) + '. See ' + A('earlychurchfathers', 'Early Church Fathers') + ' and ' + FS('calvin-robinson', 'Make Yourself God') + '.')
+
+H('VI', '"It\'s Not A Place"')
+P('Asked where heaven is, Brandenburg says,')
+Q(fs('It\'s not a place. It\'s a state.', 'Daniel Brandenburg'))
+P('Jesus said, ' + sq('I go to prepare a place for you.', 'John', 14, 2, 3) + ' He was taken up into it bodily while His disciples watched, and He will come from it ' + sq('in the manner in which you saw him go into the heaven', 'Acts', 1, 11) + '. A risen man with flesh and bones is somewhere.')
+
+H('VII', '"To Lead And Follow"')
+P('Asked whether women were created to lead or to follow, Brandenburg says, ' + fq('The simple answer is both.') + ' and asked whether he would follow a woman, ' + fq('Yes.') + ' He goes to a woman as his spiritual director. But the Scripture says, ' + sq('I do not permit a woman to teach, nor to have authority over a man', '1 Timothy', 2, 12) + ', and gives the reason from creation (' + r('1 Timothy', 2, 13) + ').')
+
+H('VIII', 'Conclusion')
+P('Brandenburg is right that Christ truly died. But he splits the Christ who died, calls men by the title Jesus forbade, gives Mary a place Scripture gives only to Christ, forbids what God commands for overseers, and rests it all on the fathers. The Scripture\'s own word is enough: "I became dead, and behold, I am living unto the ages of the ages."')
 
 finish('daniel-brandenburg', 'I Became Dead: Father Daniel Brandenburg On The Fallen State', 'I Became Dead',
-       'A Catholic Priest On Christ\'s Death, The Title "Father," Mary, And Celibacy')
+       'The False Teaching Of Daniel Brandenburg')

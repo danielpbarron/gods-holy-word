@@ -10,7 +10,8 @@ Q(rendering('', 'Isaiah', 53, 5, ref='Isaiah 53:5-6'))
 
 P('In September 2025 Jesse Lee Peterson had the anti-missionary rabbi Tovia Singer on <i>The Fallen State</i> (<a href="' + EPU + '">episode 421</a>). '
   'Singer, whose work is turning Jews who believe in Jesus back to Judaism, says that the innocent cannot die for the wicked, that Jesus was the son of God no more than any man, that no one needs a mediator, that men are good by nature, and that whoever turns back to God is taken back. '
-  'Peterson, for his part, says that the Bible has no authority at all. '
+  'He says the New Testament is not the word of God, and that the true Messiah has not yet come. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
 H('I', '"The Innocent Cannot Die For The Sins Of The Wicked"')
@@ -44,15 +45,20 @@ Q(fs('Judaism teaches what the Bible says, and that is if you turn back to the L
 P('But "Can the Ethiopian change his skin, or the leopard his spots? Then you also can do good, who are accustomed to do evil" (' + r('Jeremiah', 13, 23) + '). Moses said the turning would be God\'s work:')
 Q(darwin('Deuteronomy', 30, 6))
 
-H('IV', '"It Doesn\'t Have Any Authority At All"')
-P('Jesse Lee Peterson asks Singer how the Bible can have authority, and says it')
-Q(fs('tells you about what happened in those days, what happened with Christ and everything, but it doesn\'t have any authority at all. And then both are constantly being changed, and so you can\'t really know what the truth is until you return to the Father within your heart.', 'Jesse Lee Peterson'))
-P('Here the rabbi is closer to the truth than Peterson. Jesus said "the writing is not able to be destroyed" (' + r('John', 10, 35) + '), and when He was tempted He answered, "It is written" (' + r('Matthew', 4, 4) + '). A man who looks within his own heart for the truth instead of the Scripture will not be persuaded even by one who rises from the dead:')
-Q(darwin('Luke', 16, 31))
-P('See ' + A('hermeneutics', 'Our Hermeneutics are summed up in three passages') + '.')
+H('IV', '"It\'s Not Of God, It\'s Of Men"')
+P('Singer says,')
+Q(fs('I do not believe in the Christian Bible. I don\'t believe it\'s the Word of God', 'Tovia Singer'))
+P('and of the New Testament,')
+Q(fs('I believe the core tenets of the New Testament are opposed by the Hebrew Scriptures, and therefore it\'s not of God, it\'s of men.', 'Tovia Singer'))
+P('He compares it to the Book of Mormon, and says, ' + fq('do we follow what the Bible says, or do we follow what Paul said? And if we\'ve got to choose between the two, we\'re going with Moses, Daniel, and Abraham every time.') + ' But there is no such choice. The Hebrew Scriptures themselves promise more to come: a prophet like Moses, of whom God says, ' + sq('the man who does not listen to my word that he speaks in my name, I myself will seek it from him', 'Deuteronomy', 18, 18, 19) + ', and ' + sq('a new covenant with the house of Israel and with the house of Judah', 'Jeremiah', 31, 31) + '. To go with Moses is to hear that prophet. Jesus said, "if you were believing Moses, you would be believing me, for he wrote concerning me" (' + r('John', 5, 46) + '), and the righteousness Paul preached is ' + sq('witnessed by the law and the prophets', 'Romans', 3, 21) + '. See ' + FS('gerson', 'He Wrote Concerning Me') + '.')
 
-H('V', 'Conclusion')
-P('Singer rejects the New Testament, and so he must also reject the servant whom "Yehvah was pleased to crush," the son whom the nations must kiss, and the God who circumcises the heart. Peterson rejects the authority of the writing altogether. But "if they do not hear Moses and the prophets, neither will they be persuaded if someone rises from the dead."')
+H('V', '"The True Messiah"')
+P('Singer says, ' + fq('I believe in Christ, meaning I believe in the coming of the Messiah.') + ' and he wants Jews who believe in Jesus ' + fq('to believe in the true Messiah that, please God, will come very, very soon') + '. But Daniel, whom he says he follows every time, told when the Messiah would come: before the city and the sanctuary were destroyed.')
+Q(S('Daniel', 9, 26))
+P('The sanctuary was destroyed in AD 70. A Messiah who has not yet come has missed the time Daniel gave. Singer says that if Jesus is not God in the flesh, ' + fq('then it would be idolatry to believe in him') + '. He is right about what is at stake. And the son whom the nations are told to kiss, the child called Mighty God, and the servant crushed for the iniquity of us all are in his own Bible.')
+
+H('VI', 'Conclusion')
+P('Singer rejects the New Testament, and so he must also reject the servant whom "Yehvah was pleased to crush," the son whom the nations must kiss, the prophet like Moses, and the God who circumcises the heart. He turns Jews away from the only one who was "pierced for our transgressions."')
 
 finish('tovia-singer', 'Pierced For Our Transgressions: Rabbi Tovia Singer On The Fallen State', 'Pierced For Our Transgressions',
-       'Tovia Singer Says The Innocent Cannot Die For The Wicked')
+       'The False Teaching Of Tovia Singer')
