@@ -109,9 +109,10 @@ def linkify(html):
 
 def finish(name, title, short, sub):
     common.write('fallenstate/' + name, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish",
-                 short, f'''Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists (with his footnotes), otherwise Claude's rendering. Quotations of the episode are from Claude\'s own transcription of <a href="{EP[0]}">its audio</a> (the show publishes no transcript), each linked to its moment in the audio.''', sub=sub)
+                 short, f'''Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists, otherwise Claude's rendering; a footnote is kept only where it bears on the point. Quotations of the episode are from Claude\'s own transcription of <a href="{EP[0]}">its audio</a> (the show publishes no transcript), each linked to its moment in the audio.''', sub=sub)
     p = f'{common.ROOT}/claude/fallenstate/{name}/index.html'
     s = linkify(open(p, encoding='utf-8').read()).replace('"../../', '"../../../').replace('"@@C/', '"../../').replace('"@@FS/', '"../')
+    s = prune_notes(s)
     open(p, 'w', encoding='utf-8').write(s)
 
 def darwin_text(book, ch, v, start, end, ref):
@@ -150,3 +151,42 @@ def sq(phrase, book, ch, v1, v2=None, ref=None):
     if phrase.replace('...', '').strip() and not all(p.strip() in plain(book, ch, v1, v2) for p in phrase.split('...')):
         raise ValueError(f'not in {book} {ch}:{v1}: {phrase} | ' + plain(book, ch, v1, v2))
     return f'"{phrase}" ({r(book, ch, v1, ref or (f"{book} {ch}:{v1}" + (f"-{v2}" if v2 and v2 != v1 else "")))})'
+
+
+# Daniel 2026-12-17: footnotes on Scripture quotes are left out of these articles unless they bear on the
+# point being made. A note is kept when its text contains one of these phrases.
+KEEP_NOTES = [
+    'πετρα (petra)', 'Πετρος (petros)', 'Does the Old Testament teach that only God forgives',
+    'ανωθεν (anôthen)', 'ελκυση (elkusê)', 'See our article, The Lord Is A Man', 'Yehvah is a man of war. This is illustrated',
+    'Some might take this so far as to think photographs', 'Yet, 1 Corinthians 4:15', 'Mary is and was indeed blessed',
+    'κωλυόντων γαμεῖν', 'καθορᾶται', 'ἀποκτεινάντων', 'ὁ νόμος λέγει', 'ἠπατήθη', 'This is the fate of all the wicked',
+    'Yes indeed, everytime the Lord', 'נָבִ֙יא', '“Messiah” is', '“Cut off” is', 'Verses 31-34 are quoted in Hebrews',
+    'Christ brought the new covenant', 'Τέλος (Telos)', 'Here mentions the blood of God', 'ἐπισκόπους (episkopous)',
+    'He who is slow to anger', 'only place in the gospels where Joshua', 'εικη (eikê)', '“his soul” hates',
+    'Jesus noted Himself as “I am”', 'For the queen of the heavens', 'ἐντυγχάνειν', 'There is no record of any conversation',
+    'ὁ θεὸς τοῦ αἰῶνος τούτου', 'The “word” (λογος', '“God was the word”', 'καθηγητης', '“medium” = one who calls up the dead',
+    '“demons” NKJV, NAS', '“demons,” as Darwin renders', 'δαιμονίοις', 'תִּרְצָח', '“evil,” the common word for evil',
+    'ἐπιλαμβάνεται', 'when is “today”', 'Psalm 2:7, אֲנִי', '2 Samuel 7:14 - TT', 'While He hated us',
+    '“only begotten son” begotten in eternity', '“there are no Gods”', 'φαρμακεία', 'you will be like Gods knowing” - this phrase',
+    'σκιὰ (skia)', '"in the soul" – This is the same word', '“guilt offering,” as Leviticus', '“Son,” the Aramaic word',
+    'Deuteronomy 24:16 (Darwin)', 'Israelites were commanded to do this themselves', "What's the narrow gate", 'Few find it',
+    'Wide and broad makes room', 'σχοινιων', '“your man will be your desire, and he will rule over you”', 'TT Genesis 2:18',
+    'salvation and forgiveness of sins is synonymous',
+]
+def prune_notes(s):
+    lis = _re_mod.findall(r'<li id="n-(\d+)">.*?</li>(?=<li id="n-|</ol>)', s, flags=_re_mod.S)
+    kept = 0
+    for m in list(_re_mod.finditer(r'<li id="n-(\d+)"><a class="n" href="#r-\1">[ivxlcdm]+</a>(.*?)</li>(?=<li id="n-|</ol>)', s, flags=_re_mod.S)):
+        n, body = m.group(1), m.group(2)
+        text = _re_mod.sub(r'<[^>]+>', '', body)
+        sup = _re_mod.search(rf'<sup class="fn"><a href="#n-{n}" id="r-{n}">[ivxlcdm]+</a></sup>', s)
+        if any(k in text for k in KEEP_NOTES):
+            kept += 1; rn = common.roman(kept)
+            s = s.replace(m.group(0), f'<li id="n-{n}"><a class="n" href="#r-{n}">{rn}</a>{body}</li>')
+            if sup: s = s.replace(sup.group(0), f'<sup class="fn"><a href="#n-{n}" id="r-{n}">{rn}</a></sup>')
+        else:
+            s = s.replace(m.group(0), '')
+            if sup: s = s.replace(sup.group(0), '')
+    if not kept:
+        s = _re_mod.sub(r'<section aria-label="Footnotes" class="notes">.*?</section>', '', s, flags=_re_mod.S)
+    return s.replace('<b></b>', '')
