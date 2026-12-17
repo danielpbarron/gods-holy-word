@@ -29,7 +29,7 @@ P('"For to which of the messengers did he ever say, \'You are my son. Today I ha
 H('III', '"Do You Believe Your God Loves Hitler? Yes."')
 P('Peterson asks how Allah can love some and not all, ' + fq('because God, my God, he love all') + '. Ali asks,')
 Q(fs('Okay, do you believe your God loves Hitler? Yes.', 'Muhammed Ali and Jesse Lee Peterson'))
-P('The Bible does not say God loves all men alike. It says, "You hate all workers of iniquity" (' + r('Psalms', 5, 5) + '), and "the wicked and the one who loves violence his soul hates" (' + r('Psalms', 11, 5) + '). That is not Hitler alone. "For all sinned and fall short of the glory of the God" (' + r('Romans', 3, 23) + '). God\'s love is shown in this, that He saves some who deserved His hate: "while we were yet sinners, Christ died for us" (' + r('Romans', 5, 8) + '). See ' + HATE + '.')
+P('That God loves all, even His enemies, is true (' + r('John', 3, 16) + '; ' + r('Matthew', 5, 44) + '). But the Bible does not say God loves all men alike, or that He does not hate. It says, "You hate all workers of iniquity" (' + r('Psalms', 5, 5) + '), and "the wicked and the one who loves violence his soul hates" (' + r('Psalms', 11, 5) + '). That is not Hitler alone. "For all sinned and fall short of the glory of the God" (' + r('Romans', 3, 23) + '). God loves those whom He hates, and His love is shown in this: "while we were yet sinners, Christ died for us" (' + r('Romans', 5, 8) + '). See ' + HATE + '.')
 
 H('IV', '"If My Lie Leads People To Righteousness"')
 P('When Peterson says the Quran allows lying to unbelievers, Ali answers that Paul allows it:')
