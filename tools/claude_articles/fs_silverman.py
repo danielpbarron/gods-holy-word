@@ -9,7 +9,8 @@ EPU = episode('404')
 Q(darwin('Romans', 1, 19, 20))
 
 P('In May 2025 Jesse Lee Peterson had David Silverman, the former president of American Atheists, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 404</a>). '
-  'Silverman says he has never seen any evidence for God, that evolution is proven, that an all-knowing God would leave no free will, and that a good God would not make the sun cause cancer. Peterson rightly presses him on where his breath and his thoughts come from. '
+  'Silverman says he has never seen any evidence for God, that evolution is proven, that an all-knowing God would leave no free will, and that a good God would not make the sun cause cancer. He says the God of the Bible is one of several thousand, and that religion is the greatest lie ever told. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
 H('I', '"Not Yet To See A Single Piece Of Evidence"')
@@ -39,8 +40,18 @@ P('Death and disease are not a sign that there is no God. They are what God said
 Q(darwin('Romans', 8, 20, 21))
 P('The creation groans because man sinned, not because no one made it.')
 
-H('V', 'Conclusion')
+H('V', '"One Of Several Thousand"')
+P('Silverman says,')
+Q(fs('Remember, your God is one of several thousand being celebrated all over the world today.', 'David Silverman'))
+P('and holding up a bottle, ' + fq('This is God. This right here, this thing, this half empty bottle of slim fat shake, this is God.') + ' The Scripture agrees with him about the thousands. ' + sq('For all the gods of the peoples are worthless idols, but Yehvah made the heavens.', 'Psalms', 96, 5) + ' That is the difference between Him and the bottle, and it is a difference Silverman can check by looking up. ' + sq('The gods that did not make the heavens and the earth will perish from the earth and from under these heavens.', 'Jeremiah', 10, 10, 11, ref='Jeremiah 10:11'))
+
+H('VI', '"The Greatest Lie Ever Told"')
+P('Silverman says religion lives ' + fq('On the promise that all religions can\'t keep, which is eternal life and salvation from one way or another.') + ' and,')
+Q(fs('Religion is the greatest lie ever told, and I will fight it.', 'David Silverman'))
+P('Of the religions of men he is right. They cannot keep that promise. But one promise was made by ' + sq('the God who cannot lie', 'Titus', 1, 2) + ', and He has given proof of it to all men by raising a man from the dead (' + r('Acts', 17, 31) + '). ' + sq('But now Christ has been raised from the dead. He became the firstfruits of those who have fallen asleep.', '1 Corinthians', 15, 19, 20, ref='1 Corinthians 15:20'))
+
+H('VII', 'Conclusion')
 P('Silverman admits, ' + fq('I\'m super envious of the fact that believers have this peace of mind that I wish I had, man.') + ' He has put his finger on it. "\'There is no peace,\' says my Gods, \'for the wicked\'" (' + r('Isaiah', 57, 21) + '). He says he lacks evidence, but the Scripture says he is "without excuse." "The fool has said in his heart, \'There is no Gods\'" (' + r('Psalms', 14, 1) + '). See ' + FS('satanist', 'The Fool Has Said') + '.')
 
 finish('david-silverman', 'Without Excuse: Atheist David Silverman On The Fallen State', 'Without Excuse',
-       'Silverman On Evidence, Evolution, Free Will, And Cancer')
+       'The False Teaching Of David Silverman')
