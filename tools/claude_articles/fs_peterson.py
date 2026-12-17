@@ -139,7 +139,19 @@ P('And Peterson teaches that it is wrong to help those who suffer. In ' + ep('47
 Q(fs('But if we try to help them, we get in the way of their suffering and that prevents them from crying out to God, and that\'s not love.', JLP))
 P('In ' + ep('386') + ', ' + fq('God did not give us the right to feel sorry for anyone.') + ' But the Samaritan whom Christ commends "felt compassion" and "took care of him" (' + r('Luke', 10, 33) + '), and Christ said, "Go and you do likewise" (' + r('Luke', 10, 37) + '). "Weep with weeping ones" (' + r('Romans', 12, 15) + '). "He who is gracious to the poor lends to Yehvah" (' + r('Proverbs', 19, 17) + ').')
 
-H('XI', 'Conclusion')
+H('XI', 'His Guests')
+import glob as _glob
+_g = []
+for _f in _glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fs_*.py')):
+    _m = re.search(r"^finish\('([a-z-]+)', '((?:[^'\\]|\\.)*)', '((?:[^'\\]|\\.)*)'", open(_f, encoding='utf-8').read(), re.M)
+    if _m and _m.group(1) != 'jesse-lee-peterson':
+        _who = _m.group(2).replace("\\'", "'").split(': ', 1)[1].replace(' On The Fallen State', '')
+        _g.append((_who, _m.group(1), _m.group(3).replace("\\'", "'")))
+assert len(_g) == 35, len(_g)
+P('The false teaching of Peterson\'s guests is answered in an article for each episode:')
+P('<br>'.join(w + ': ' + FS(n, t) for w, n, t in sorted(_g, key=lambda x: x[0].lower())))
+
+H('XII', 'Conclusion')
 P('Much of what Peterson says against his guests is true. He says the man is the head of the woman, that women are not to be pastors, that homosexuality and abortion are evil, and that men must forgive. But the gospel he preaches is not the gospel of Christ. It has a god who is never angry and never hates, a Jesus who is not God and did not die for sins, a new birth without faith, and a Bible that is not the word of God, and it is held up by sayings God never spoke.')
 Q(rendering('', 'Galatians', 1, 8, ref='Galatians 1:8-9'))
 P('See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
