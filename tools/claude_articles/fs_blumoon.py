@@ -46,7 +46,7 @@ P('God does not divide witchcraft into good and bad uses. The whole of it is on 
 H('V', '"We Like To Welcome Everyone"')
 P('Of his church he says,')
 Q(fs('Not only if you\'re Wiccan, if you\'re Christian, if you\'re Muslim, if you\'re atheist, heathenism, Luciferian. We like to talk to all religions, to all, to everyone to help better our knowledge of those areas and to welcome everyone with open arms.', 'Wicca BluMoon'))
-P('But there are not many paths. ' + sq('what fellowship has light with darkness? And what agreement has Christ with Belial?', '2 Corinthians', 6, 14, 15) + ' Jesus said, "I am the way and the truth and the life. No one comes to the father except through me" (' + r('John', 14, 6) + ').')
+P('But there are not many paths. ' + sq('what fellowship has light with darkness? And what agreement has Christ with Belial?', '2 Corinthians', 6, 14, 15) + '. Jesus said, "I am the way and the truth and the life. No one comes to the father except through me" (' + r('John', 14, 6) + ').')
 
 H('VI', 'Conclusion')
 P('This witch serves gods that the Scripture calls demons. He denies a devil while following a voice in his head, and he hopes for a summerland that the Scripture never mentions. Peterson asks him, ' + fq('Do you love God?') + ' and he answers, ' + fq('I love my gods.') + ' But "to us there is one God, the father, out of whom are all things, and we unto him, and one lord, Joshua Christ, through whom are all things, and we through him" (' + r('1 Corinthians', 8, 6) + ').')

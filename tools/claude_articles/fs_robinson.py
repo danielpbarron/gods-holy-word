@@ -38,9 +38,9 @@ P('But the Scripture says, "For you are all sons of God through the faith in Chr
 H('V', '"It Did Happen With Mother Mary"')
 P('Peterson says the woman must stop listening to the devil. Robinson answers that it has been done:')
 Q(fs('You know, Jesus\' mother, Mary, did not listen to the devil. And she, in her fiat, she said yes to God and submitted to God and broke that shame.', 'Calvin Robinson'))
-P('This is the old teaching of Mary as a second Eve, whose "yes" undid the first woman\'s sin. Mary did say, ' + sq('May it be done to me according to your word.', 'Luke', 1, 38) + ' But she broke nothing. She called God ' + sq('my Savior', 'Luke', 1, 46, 48, ref='Luke 1:47') + ', as one who needed saving. The one who undid the fall is named:')
+P('This is the old teaching of Mary as a second Eve, whose "yes" undid the first woman\'s sin. Mary did say, ' + sq('May it be done to me according to your word', 'Luke', 1, 38) + '. But she broke nothing. She called God ' + sq('my Savior', 'Luke', 1, 46, 48, ref='Luke 1:47') + ', as one who needed saving. The one who undid the fall is named:')
 Q(S('Romans', 5, 19))
-P('One man, not a man and his mother. When a woman cried out that Mary was blessed for bearing Him, Jesus said, ' + sq('Yet indeed, blessed are those who hear the word of God and keep it!', 'Luke', 11, 27, 28, ref='Luke 11:28') + ' See ' + FS('jay-dyer', 'Queen Of The Heavens') + '.')
+P('One man, not a man and his mother. When a woman cried out that Mary was blessed for bearing Him, Jesus said, ' + sq('Yet indeed, blessed are those who hear the word of God and keep it!', 'Luke', 11, 27, 28, ref='Luke 11:28') + '. See ' + FS('jay-dyer', 'Queen Of The Heavens') + '.')
 
 H('VI', 'Conclusion')
 P('Robinson says rightly that Jesus is God, but he defends it with what the Scripture does not say. Jesus is God, and He has a God. He is not one of "three persons in one God," He is not His own father, and He is not God because a church has said so for two thousand years. "Let the God be true and every man a liar" (' + r('Romans', 3, 4) + ').')

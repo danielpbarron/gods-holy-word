@@ -48,7 +48,7 @@ P('The rule is ' + sq('not to think beyond what is written', '1 Corinthians', 4,
 H('VI', '"It\'s Not A Place"')
 P('Asked where heaven is, Brandenburg says,')
 Q(fs('It\'s not a place. It\'s a state.', 'Daniel Brandenburg'))
-P('Jesus said, ' + sq('I go to prepare a place for you.', 'John', 14, 2, 3) + ' He was taken up into it bodily while His disciples watched, and He will come from it ' + sq('in the manner in which you saw him go into the heaven', 'Acts', 1, 11) + '. A risen man with flesh and bones is somewhere.')
+P('Jesus said, ' + sq('I go to prepare a place for you', 'John', 14, 2, 3) + '. He was taken up into it bodily while His disciples watched, and He will come from it ' + sq('in the manner in which you saw him go into the heaven', 'Acts', 1, 11) + '. A risen man with flesh and bones is somewhere.')
 
 H('VII', '"To Lead And Follow"')
 P('Asked whether women were created to lead or to follow, Brandenburg says, ' + fq('The simple answer is both.') + ' and asked whether he would follow a woman, ' + fq('Yes.') + ' He goes to a woman as his spiritual director. But the Scripture says, ' + sq('I do not permit a woman to teach, nor to have authority over a man', '1 Timothy', 2, 12) + ', and gives the reason from creation (' + r('1 Timothy', 2, 13) + ').')

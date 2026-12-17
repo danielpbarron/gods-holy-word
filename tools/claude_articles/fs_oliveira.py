@@ -41,7 +41,7 @@ P('Asked why Jesus is not seen, Oliveira says, ' + fq('Because he\'s a spirit.')
 Q(fs('Okay why is that that you don\'t see God because God is a spirit unless he wants to reveal himself to you', 'Carlos Oliveira'))
 P('But the risen Jesus said the opposite of Himself, that a spirit does not have flesh and bones as He has (quoted above). And God has been seen, and He has feet:')
 Q(S('Exodus', 24, 10, 11))
-P('Jesus said, ' + sq('He who has seen me has seen the father.', 'John', 14, 9) + ' See ' + A('lordisaman', 'The LORD Is A Man') + '.')
+P('Jesus said, ' + sq('He who has seen me has seen the father', 'John', 14, 9) + '. See ' + A('lordisaman', 'The LORD Is A Man') + '.')
 
 H('V', 'Conclusion')
 P('Oliveira has seen real evil, and Peterson rightly asks him about the anger that drove him to beat his wife and children. But the cure the Scripture gives is not a minister who drives out demons through coughing and yawning. It is God, who delivers a man "out of the authority of the darkness" and makes him His temple.')

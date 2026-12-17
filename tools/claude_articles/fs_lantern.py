@@ -25,12 +25,12 @@ P('"For to which of the messengers did he ever say, \'You are my son. Today I ha
 H('II', '"Then How Many Gods Do You Have Now?"')
 P('Ali argues,')
 Q(fs('So the Quran says, you want to say Jesus is God, you have to say Adam is God because he\'s better from the ask. He has no father, he has no mother. Then how many gods do you have now?', 'Muhammed Ali'))
-P('But no one who believes the Scripture says Jesus is God because He had no human father. He is God because of who He was before He was born: ' + sq('In the beginning was the word, and the word was with the God, and God was the word.', 'John', 1, 1) + ' ' + sq('And the word became flesh and dwelt among us', 'John', 1, 14) + '. Adam began when God formed him. The Son speaks of ' + sq('the glory which I was having with you before the world was', 'John', 17, 5) + '. Thomas said to Him, ' + sq('My Lord and My God!', 'John', 20, 28) + ', and the Father says to the Son, ' + sq('Your throne, the God, is forever and ever.', 'Hebrews', 1, 8) + ' See ' + FS('theo-kousouli', 'Before Abraham Was, I Am') + '.')
+P('But no one who believes the Scripture says Jesus is God because He had no human father. He is God because of who He was before He was born: ' + sq('In the beginning was the word, and the word was with the God, and God was the word', 'John', 1, 1) + '. ' + sq('And the word became flesh and dwelt among us', 'John', 1, 14) + '. Adam began when God formed him. The Son speaks of ' + sq('the glory which I was having with you before the world was', 'John', 17, 5) + '. Thomas said to Him, ' + sq('My Lord and My God!', 'John', 20, 28) + ', and the Father says to the Son, ' + sq('Your throne, the God, is forever and ever', 'Hebrews', 1, 8) + '. See ' + FS('theo-kousouli', 'Before Abraham Was, I Am') + '.')
 
 H('III', '"We Don\'t Believe God Is A Man"')
 P('Ali says, ' + fq('We don\'t believe Allah is a human.') + ' and ' + fq('We don\'t believe God is a man.') + ' Of the name Father he says,')
 Q(fs('We don\'t use the term father. We don\'t believe God becomes pregnant or gives birth.', 'Muhammed Ali'))
-P('No one says God gives birth. But the Scripture does say, ' + sq('Yehvah is a man of war.', 'Exodus', 15, 3) + ' And it says God is a father and has a son, and it says what the man is who denies it:')
+P('No one says God gives birth. But the Scripture does say, ' + sq('Yehvah is a man of war', 'Exodus', 15, 3) + '. And it says God is a father and has a son, and it says what the man is who denies it:')
 Q(S('1 John', 2, 22, 23))
 P('Ali says Allah is ' + fq('the God of Jesus') + ' and of Abraham and the prophets. But a god who has no son is not the God of Abraham, and he who does not have the Son does not have the Father. Ali quotes his book: ' + fq('The Quran says, do not say three.') + ' The Scripture does not teach the creed of three persons in one God. But it does say that the father is God, the son is God, and the holy spirit is God. See ' + MAN + ' and <a href="../../atc/heisholygods/">He Is Holy Gods</a>.')
 
@@ -44,7 +44,7 @@ P('And a man is counted righteous another way altogether: ' + sq('to the one who
 H('V', '"Every Child Is Born With That"')
 P('Ali says every man is born with a disposition to know God:')
 Q(fs('We believe every child is born with that natural disposition, called the Fittra, to recognize their Creator. So we believe they\'re initially born to recognize God and to recognize parts of good and bad.', 'Muhammed Ali'))
-P('Men do know that God is, from the things that are made (' + r('Romans', 1, 20) + '). But they are not born disposed toward Him. ' + sq('The wicked are estranged from the womb. They go astray from the belly, speaking lies.', 'Psalms', 58, 3) + ' ' + sq('Behold, I was brought forth in iniquity, and in sin my mother conceived me.', 'Psalms', 51, 5))
+P('Men do know that God is, from the things that are made (' + r('Romans', 1, 20) + '). But they are not born disposed toward Him. ' + sq('The wicked are estranged from the womb. They go astray from the belly, speaking lies', 'Psalms', 58, 3) + '. ' + sq('Behold, I was brought forth in iniquity, and in sin my mother conceived me', 'Psalms', 51, 5) + '.')
 
 H('VI', '"If My Lie Leads People To Righteousness"')
 P('When Peterson says the Quran allows lying to unbelievers, Ali answers that Paul allows it:')

@@ -31,7 +31,7 @@ P('A woman leading was a mark against the men of that day, not a pattern for the
 H('III', '"Patriarchy Is Part Of The Fallen State"')
 P('Micah says,')
 Q(fs('I think patriarchy is part of the fallen state, because we see in Genesis 3.16, we don\'t see patriarchy until Adam and Eve fall.', 'Jory Micah'))
-P('But the man was over the woman before the fall. God made the man first and made the woman for him: ' + sq('I will make for him a helper as his opposite.', 'Genesis', 2, 18) + ' Paul reasons from that, from creation and not from the curse:')
+P('But the man was over the woman before the fall. God made the man first and made the woman for him: ' + sq('I will make for him a helper as his opposite', 'Genesis', 2, 18) + '. Paul reasons from that, from creation and not from the curse:')
 Q(S('1 Corinthians', 11, 8, 9))
 P('What the fall added was toil and pain in it (' + r('Genesis', 3, 16) + '), not the order itself.')
 
@@ -56,7 +56,7 @@ P('She says, ' + fq('Well, let me tell you who some of the strongest Christians 
 H('VII', '"What To Do With Their Bodies"')
 P('Micah says she is pro-life, and yet,')
 Q(fs('I believe very much and that the government should not tell women what to do with their bodies', 'Jory Micah'))
-P('But the child is not the woman\'s body. David says to God, ' + sq('You wove me together in my mother\'s belly.', 'Psalms', 139, 13) + ' And the ruler is God\'s servant to punish the one who does evil (' + r('Romans', 13, 4) + '). God\'s own law set the penalty for harm to a child in the womb: "soul for soul" (' + r('Exodus', 21, 23) + '). She says she supports ' + fq('people having their free will to choose what they want to do with their life') + '. God does not: ' + sq('the God now commands all men everywhere to repent', 'Acts', 17, 30) + '. See ' + FS('michael-lee', 'Soul For Soul') + '.')
+P('But the child is not the woman\'s body. David says to God, ' + sq('You wove me together in my mother\'s belly', 'Psalms', 139, 13) + '. And the ruler is God\'s servant to punish the one who does evil (' + r('Romans', 13, 4) + '). God\'s own law set the penalty for harm to a child in the womb: "soul for soul" (' + r('Exodus', 21, 23) + '). She says she supports ' + fq('people having their free will to choose what they want to do with their life') + '. God does not: ' + sq('the God now commands all men everywhere to repent', 'Acts', 17, 30) + '. See ' + FS('michael-lee', 'Soul For Soul') + '.')
 
 H('VIII', 'Conclusion')
 P('Micah was hurt by churches that took her money and then shut the door, and some of what she says about them may be true. But she answers by setting aside the law where it says what she does not want, and by calling the order of God a heresy. "Let your women be silent in the assemblies ... just as also the law says."')

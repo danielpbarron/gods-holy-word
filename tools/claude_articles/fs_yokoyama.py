@@ -35,14 +35,14 @@ P('Jesus did not say He was one awakened teacher among many. He said, "I am the 
 H('IV', '"Vastness Or Suchness"')
 P('Asked whether there is a God above the Buddha, Yokoyama says the God Christians speak of is ' + fq('more kind of close to Dharma, the truth itself we talk about') + ', and,')
 Q(fs('The way Zen people describe this truth, we sometimes use the word vastness or suchness', 'Gyokei Yokoyama'))
-P('He says we ' + fq('emerge out of, we use the word emptiness') + '. But God is not a vastness, and men did not emerge out of emptiness. ' + sq('In the beginning Gods, he created the heavens and the earth.', 'Genesis', 1, 1) + ' He speaks, He sees, He has a name: ' + sq('Yehvah is a man of war. Yehvah is his name.', 'Exodus', 15, 3) + ' See ' + A('lordisaman', 'The LORD Is A Man') + '.')
+P('He says we ' + fq('emerge out of, we use the word emptiness') + '. But God is not a vastness, and men did not emerge out of emptiness. ' + sq('In the beginning Gods, he created the heavens and the earth', 'Genesis', 1, 1) + '. He speaks, He sees, He has a name: ' + sq('Yehvah is a man of war. Yehvah is his name', 'Exodus', 15, 3) + '. See ' + A('lordisaman', 'The LORD Is A Man') + '.')
 
 H('V', '"Deities Everywhere"')
 P('Yokoyama says, ' + fq('We suggest that we respect the Buddha, Dharma, and Sangha.') + ' and of Japan,')
 Q(fs('Everywhere we have deities in the corner of the street in Japan and there\'s the deities in the shrine in the temple.', 'Gyokei Yokoyama'))
 P('God has spoken of such things:')
 Q(S('Exodus', 20, 4, 5))
-P('And of the images themselves, ' + sq('They have a mouth, but they do not speak. They have eyes, but they do not see.', 'Psalms', 115, 4, 8) + ' ' + sq('Those who make them will be like them, everyone who trusts in them.', 'Psalms', 115, 4, 8, ref='Psalms 115:8'))
+P('And of the images themselves, ' + sq('They have a mouth, but they do not speak. They have eyes, but they do not see', 'Psalms', 115, 4, 8) + '. ' + sq('Those who make them will be like them, everyone who trusts in them', 'Psalms', 115, 4, 8, ref='Psalms 115:8') + '.')
 
 H('VI', '"Ceremonies To Invite Them All"')
 P('Yokoyama tells of commemorating the spirits of men who died in battle hundreds of years ago:')

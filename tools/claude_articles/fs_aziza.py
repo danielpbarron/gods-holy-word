@@ -22,12 +22,12 @@ Q(fs('He sent down Jesus peace be upon him We see him as a prophet to bring peop
 P('But Jesus is not one prophet in a line, to be followed by another. God spoke by the prophets, and then ' + sq('upon the last of these days spoke to us in a son, whom he set heir of all things', 'Hebrews', 1, 1, 2) + '. After the Son there is no one greater to send. The faith was ' + sq('once for all delivered to the saints', 'Jude', 1, 3, ref='Jude 3') + ', and the apostles said ahead of time what to do with any later message, even one brought by a messenger out of heaven (quoted at the top). See ' + FS('rizza-islam', 'The Only Begotten Son') + ' and ' + FS('muslim-lantern', 'Today I Have Begotten You') + '.')
 
 H('II', '"God Said That In The Quran"')
-P('Aziza speaks of the Quran as God\'s own word: ' + fq('The Quran came down at a specific time to the prophet, right?') + ' Asked why she may have one husband and he four wives, she says ' + fq('Because God said so.') + ', and when Peterson asks where, ' + fq('God said that in the Quran.') + ' But God did not say it there. His words are in the writings He breathed (' + r('2 Timothy', 3, 16) + '), which were complete before Muhammad was born. ' + sq('Your word is truth.', 'John', 17, 17) + ' A book that denies the Son is not from the Father (' + r('1 John', 2, 23) + '). God does send strong delusion (' + r('2 Thessalonians', 2, 11) + '), but not as His word. See ' + A('deception', 'Yehvah Is The Cause of Deception') + '.')
+P('Aziza speaks of the Quran as God\'s own word: ' + fq('The Quran came down at a specific time to the prophet, right?') + ' Asked why she may have one husband and he four wives, she says ' + fq('Because God said so.') + ', and when Peterson asks where, ' + fq('God said that in the Quran.') + ' But God did not say it there. His words are in the writings He breathed (' + r('2 Timothy', 3, 16) + '), which were complete before Muhammad was born. ' + sq('Your word is truth', 'John', 17, 17) + '. A book that denies the Son is not from the Father (' + r('1 John', 2, 23) + '). God does send strong delusion (' + r('2 Thessalonians', 2, 11) + '), but not as His word. See ' + A('deception', 'Yehvah Is The Cause of Deception') + '.')
 
 H('III', '"All Of Us Believe In The Same God"')
 P('Aziza says,')
 Q(fs('And I truly believe that all of us believe in the same God, you know, and so I don\'t see you different.', 'Aziza'))
-P('But she has just said that Jesus is a prophet and not the Son. ' + sq('Everyone who denies the son does not have the father either.', '1 John', 2, 22, 23, ref='1 John 2:23') + ' The God of the Bible has a son, and the god of the Quran does not. They are not the same.')
+P('But she has just said that Jesus is a prophet and not the Son. ' + sq('Everyone who denies the son does not have the father either', '1 John', 2, 22, 23, ref='1 John 2:23') + '. The God of the Bible has a son, and the god of the Quran does not. They are not the same.')
 
 H('IV', '"You Can Have Four If You Treat Them Fairly"')
 P('Peterson tells her that God said a man is to have only one wife. Aziza answers,')
@@ -41,7 +41,7 @@ P('Aziza is right on one point: a woman may have only one husband. ' + sq('while
 H('V', '"Kind Of Like Emotions"')
 P('Asked how God speaks to her, Aziza says,')
 Q(fs('God speaks to us, we call it wahi, which is kind of like emotions, right? Like you feel at peace with certain people and some people you look at them and you\'re like, that\'s the devil.', 'Aziza'))
-P('She says she found her way back to Islam the same way: ' + fq('And I found peace in Islam') + '. But a feeling of peace is not the voice of God. ' + sq('He who trusts in his own heart is a fool', 'Proverbs', 28, 26) + ', and ' + sq('There is a way that seems right before a man, but its end is the ways of death.', 'Proverbs', 14, 12))
+P('She says she found her way back to Islam the same way: ' + fq('And I found peace in Islam') + '. But a feeling of peace is not the voice of God. ' + sq('He who trusts in his own heart is a fool', 'Proverbs', 28, 26) + ', and ' + sq('There is a way that seems right before a man, but its end is the ways of death', 'Proverbs', 14, 12) + '.')
 
 H('VI', '"In The Next World"')
 P('Aziza says of her husband,')

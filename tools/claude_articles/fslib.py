@@ -148,7 +148,9 @@ def plain(book, ch, v1, v2=None):
     return _re_mod.sub(r'\s+', ' ', _re_mod.sub(r'<[^>]+>', '', h)).strip()
 def sq(phrase, book, ch, v1, v2=None, ref=None):
     """An inline quotation of Scripture, checked against the text: "phrase" (ref)."""
-    if phrase.replace('...', '').strip() and not all(p.strip() in plain(book, ch, v1, v2) for p in phrase.split('...')):
+    # A sentence-ending period inside a closing quote mark may be left out, since the period follows the citation.
+    txt = plain(book, ch, v1, v2); txt2 = re.sub(r'[.,;:](?=[\u2019\u201d\'"])', '', txt)
+    if phrase.replace('...', '').strip() and not all(p.strip() in txt or p.strip() in txt2 for p in phrase.split('...')):
         raise ValueError(f'not in {book} {ch}:{v1}: {phrase} | ' + plain(book, ch, v1, v2))
     return f'"{phrase}" ({r(book, ch, v1, ref or (f"{book} {ch}:{v1}" + (f"-{v2}" if v2 and v2 != v1 else "")))})'
 

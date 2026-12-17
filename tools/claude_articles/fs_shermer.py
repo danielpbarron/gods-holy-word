@@ -27,17 +27,17 @@ P('"If there is evil in a city, has not Yehvah done it?" (' + r('Amos', 3, 6) + 
 H('II', '"The Arguments For God\'s Existence"')
 P('Shermer says, ' + fq('I think the arguments for God\'s existence are not as good as the counter arguments.') + ' and he does not think God is needed for ' + fq('the creation of the universe or why there\'s something rather than nothing or the origins of morality or consciousness') + '. But God does not offer Himself as the conclusion of an argument. He says that every man already knows:')
 Q(S('Romans', 1, 20))
-P('The Scripture begins, ' + sq('In the beginning Gods, he created the heavens and the earth.', 'Genesis', 1, 1) + ' It does not argue for Him. And ' + sq('he who comes to the God must believe that he is', 'Hebrews', 11, 6) + '.')
+P('The Scripture begins, ' + sq('In the beginning Gods, he created the heavens and the earth', 'Genesis', 1, 1) + '. It does not argue for Him. And ' + sq('he who comes to the God must believe that he is', 'Hebrews', 11, 6) + '.')
 
 H('III', '"Invented Ideas"')
 P('Of God and of government Shermer says,')
 Q(fs('I\'m arguing that these were both invented ideas to get people to be more cooperative, more pro-social, follow the rules, quit being a free rider, a cheater, a bully, a criminal', 'Michael Shermer'))
-P('and he says morals come ' + fq('from our our internal nature that we\'re born with a sense of right and wrong') + '. He is nearer the truth than he knows. Men who have never heard the law ' + sq('show the work of the law written on their hearts, their conscience bearing witness', 'Romans', 2, 14, 15) + '. But a law written on the heart has a writer. And that same heart is no ' + fq('better angel', 'better angel') + ': ' + sq('The heart is more deceitful than all things, and it is incurable.', 'Jeremiah', 17, 9) + ' Shermer puts it down to ' + fq('our evolutionary nature') + ', but the man was formed by God from the dust (' + r('Genesis', 2, 7) + ').')
+P('and he says morals come ' + fq('from our our internal nature that we\'re born with a sense of right and wrong') + '. He is nearer the truth than he knows. Men who have never heard the law ' + sq('show the work of the law written on their hearts, their conscience bearing witness', 'Romans', 2, 14, 15) + '. But a law written on the heart has a writer. And that same heart is no ' + fq('better angel', 'better angel') + ': ' + sq('The heart is more deceitful than all things, and it is incurable', 'Jeremiah', 17, 9) + '. Shermer puts it down to ' + fq('our evolutionary nature') + ', but the man was formed by God from the dust (' + r('Genesis', 2, 7) + ').')
 
 H('IV', '"There\'s No Fallen State"')
 P('Shermer says, ' + fq('No, there\'s no fallen state because you\'re premised that God created us.') + ' and ' + fq('Oh, well, I don\'t believe in Satan.') + ' But the fall explains what he sees in every man, the cheater and the bully he speaks of:')
 Q(S('Romans', 5, 12))
-P('David says, ' + sq('Behold, I was brought forth in iniquity, and in sin my mother conceived me.', 'Psalms', 51, 5) + '')
+P('David says, ' + sq('Behold, I was brought forth in iniquity, and in sin my mother conceived me', 'Psalms', 51, 5) + '.')
 
 H('V', '"There\'s No Soul"')
 P('Shermer says,')
@@ -49,7 +49,7 @@ P('Asked whether he would go to heaven if it exists, Shermer says, ' + fq('I thi
 H('VI', '"Jesus Would Have Been Totally Accepting"')
 P('Of homosexuals Shermer says, ' + fq('Jesus would accept these people.') + ' and ' + fq('In my opinion, Jesus would have been totally accepting.') + ' and,')
 Q(fs('Jesus did not judge people for who they are. He said, he judged people by what they did.', 'Michael Shermer'))
-P('Jesus does judge men by what they do, and this is something men do. He said the world hates Him ' + sq('because I testify about it that its works are evil', 'John', 7, 7) + '. To the woman taken in adultery He said, ' + sq('Go and from now on sin no more.', 'John', 8, 11) + ' And His word to all is, ' + sq('unless you repent, you will all likewise perish', 'Luke', 13, 3) + '. Jesus is God, and it is His law that says a man shall not lie with a male (' + r('Leviticus', 18, 22) + '). See ' + A('homosexuality', 'Homosexuality &amp; Marriage') + '.')
+P('Jesus does judge men by what they do, and this is something men do. He said the world hates Him ' + sq('because I testify about it that its works are evil', 'John', 7, 7) + '. To the woman taken in adultery He said, ' + sq('Go and from now on sin no more', 'John', 8, 11) + '. And His word to all is, ' + sq('unless you repent, you will all likewise perish', 'Luke', 13, 3) + '. Jesus is God, and it is His law that says a man shall not lie with a male (' + r('Leviticus', 18, 22) + '). See ' + A('homosexuality', 'Homosexuality &amp; Marriage') + '.')
 
 H('VII', '"A Religious Barbaric Idea"')
 P('Asked whether he is the head of his wife, Shermer says, ' + fq('No, there\'s no head.') + ' and ' + fq('There\'s no hierarchy.') + ' Of the husband as head he says,')
