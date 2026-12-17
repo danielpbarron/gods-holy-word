@@ -9,8 +9,8 @@ EPU = episode('112')
 Q(darwin('John', 3, 36))
 
 P('In December 2018 Jesse Lee Peterson debated Christina Forrester, the founder of Christian Democrats of America, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 112</a>), asking whether a Christian can be a Democrat. '
-  'Forrester says that God loves everyone as they are, that being born again is a personal choice of our free will, that God created the homosexual, that Jesus never spoke of abortion or homosexuality, and that it is not her right as a Christian to judge. '
-  'Peterson answers some of this rightly, but he says that everyone who has anger is a child of Satan, and that the Scripture nowhere speaks of free will. '
+  'Forrester says that God loves us as we are, that hate is not a Christian value, that every person is a child of God, that being born again is a personal choice of our free will, that God created the homosexual, that Jesus never spoke of abortion or homosexuality, that it is not her right as a Christian to judge, and that the gospel is a social justice gospel. '
+  'This article answers what Forrester taught. Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
 H('I', '"He Loves Us As We Are"')
@@ -29,16 +29,23 @@ Q(darwin('John', 6, 44))
 P('and the Scripture says,')
 Q(darwin('Romans', 9, 16))
 P('Those who receive Christ "were born not of blood, nor of the will of the flesh, nor of the will of man, but of God" (' + r('John', 1, 13) + '). '
-  'Yet Peterson goes too far the other way when he says, ' + fq('There\'s not no way in the scripture that God gave us free will.') + ' The Scripture does speak of the will of man, as in "a freewill offering to Yehvah" (' + r('Exodus', 35, 29) + '). But it is not free of God: "from him and through him and unto him are all things" (' + r('Romans', 11, 36) + '), and it does not bring a man to salvation. See <a href="../../atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend">Calvinism &amp; Arminianism, Neither Are In The Truth, section I</a>.')
+  'Forrester says she ' + fq('received Jesus Christ as my Savior as a child') + ', and so she speaks of salvation as something she did. But faith itself is given: ' + sq('this not out of yourselves; the gift is God\'s', 'Ephesians', 2, 8) + '. See <a href="../../atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend">Calvinism &amp; Arminianism, Neither Are In The Truth, section I</a>.')
 
-H('III', '"Children Of Satan"')
-P('Peterson asks Forrester, ' + fq('But isn\'t anger the nature of Satan?') + ' and then says,')
-Q(fs('all men and women who have anger are children of Satan', 'Jesse Lee Peterson'))
-P('But God is angry. "Gods is a righteous judge, and a God who is indignant every day" (' + r('Psalms', 7, 11) + '). And of Jesus it is written,')
-Q(darwin('Mark', 3, 5))
-P('The Scripture says, "Be angry, and do not sin" (' + r('Ephesians', 4, 26) + '). Anger at evil is not the nature of Satan. It is the nature of God. What makes a man a child of the devil is sin: "By this the children of the God and the children of the devil are manifest: everyone who does not practice righteousness is not of the God" (' + r('1 John', 3, 10) + ').')
+H('III', '"Hate Is Not A Christian Value"')
+P('Forrester wears a shirt that reads, in her words, ' + fq('hate is not a Christian value.', 'hate is not a Christian value.') + ' She means it of everything: ' + fq('All forms of hate against all forms of people.') + ' And she says,')
+Q(fs('As a Christian, I don\'t feel that it\'s okay to hate anybody, so I do not hate him.', 'Christina Forrester'))
+P('It is true that God loves, and that Christ commands His own to love their enemies (' + r('Matthew', 5, 44) + '). But hate is also commanded: ' + sq('You who love Yehvah, hate bad.', 'Psalms', 97, 10) + ' David, a man after God\'s heart, says,')
+Q(S('Psalms', 139, 21, 22))
+P('And Jesus commends the assembly in Ephesus, ' + sq('you hate the works of the Nicolaitans, which I also hate', 'Revelation', 2, 6) + '. God Himself hates: ' + sq('You hate all workers of iniquity.', 'Psalms', 5, 5) + ' A Christianity without hate is not the Christianity of the Scripture. See ' + A('godhateseveryone', 'God Hates Everyone') + '.')
 
-H('IV', '"Jesus Never Talked About Those Issues"')
+H('IV', '"Of Course They\'re God\'s Children"')
+P('Asked about those who enter the country unlawfully, Forrester says,')
+Q(fs('Of course they\'re God\'s children. What made them God\'s children? The refugee in the caravan coming over from Central America is the same before God as I am, or you are, anyone in America who\'s documented.', 'Christina Forrester', 'Of course they\'re God\'s children.'))
+P('It is true that God shows no partiality between nations (' + r('Acts', 10, 34, 'Acts 10:34-35') + '). But no one is a child of God by being a human being. Children of God are made:')
+Q(S('John', 1, 12, 13))
+P('To men who claimed God as their father Jesus said, ' + sq('You are of the devil father', 'John', 8, 44) + '. There are two families: ' + sq('By this the children of the God and the children of the devil are manifest: everyone who does not practice righteousness is not of the God', '1 John', 3, 10) + '.')
+
+H('V', '"Jesus Never Talked About Those Issues"')
 P('Forrester says,')
 Q(fs('Jesus never talked about any of those issues that he talked about taking care of the least of these.', 'Christina Forrester'))
 P('and of abortion, ' + fq('Jesus and Paul never brought it up.') + ' But Jesus is God, and every word of the Scripture is His. He said,')
@@ -49,21 +56,27 @@ P('Forrester says, ' + fq('I think there is such a thing as sexual orientation a
 Q(darwin('Romans', 1, 26, 27))
 P('See ' + A('homosexuality', 'Homosexuality &amp; Marriage') + '.')
 
-H('V', '"Not My Right To Pass Judgment"')
+H('VI', '"Not My Right To Pass Judgment"')
 P('Asked whether it is right for a woman to kill her child in the womb, Forrester says,')
 Q(fs('And as a Christian, it is not my right to pass judgment on someone else\'s situation.', 'Christina Forrester'))
 P('But Jesus commands,')
 Q(darwin('John', 7, 24))
 P('See ' + A('judging', 'Judging Is Believing') + '.')
 
-H('VI', 'Saints And The Least Of These')
-P('Asked whether she is a saint or a sinner, Forrester says, ' + fq('I can\'t call myself a saint because if I did that then that would be prideful and boastful and that\'s sinful') + '. But the Scripture calls every believer a saint: "to those sanctified in Christ Joshua, called saints" (' + r('1 Corinthians', 1, 2) + ').')
-P('Forrester also says, ' + fq('I think that Jesus was a progressive.') + ' and she takes her "social gospel" from the sheep and the goats: ' + fq('who is a sinner who\'s a saint? And that was based on taking care of the least of these.') + ' But the king says,')
+H('VII', '"A Social Justice Gospel"')
+P('Forrester says, ' + fq('I think that Jesus was a progressive.') + ' She says that ' + fq('The values of the Democratic Party, the platform, aligns much more with the values and teachings of Jesus Christ.') + ' And she says,')
+Q(fs('Because the gospel is a social justice gospel.', 'Christina Forrester'))
+P('But the gospel is not a program for society. Paul states it:')
+Q(S('1 Corinthians', 15, 3, 4))
+P('And of any other gospel he says, ' + sq('let him be accursed', 'Galatians', 1, 8) + '. Forrester takes her "social gospel" from the sheep and the goats: ' + fq('who is a sinner who\'s a saint? And that was based on taking care of the least of these.') + ' But the king says,')
 Q(darwin('Matthew', 25, 40))
-P('It is "the least of these my brethren," the brethren of Christ, those who do the will of His father (' + r('Matthew', 12, 50) + '). The sheep are not saved by a political program. They are saved by Christ, and their works show it (' + r('Ephesians', 2, 8, 'Ephesians 2:8-10') + ').')
+P('It is "the least of these my brethren," the brethren of Christ, those who do the will of His father (' + r('Matthew', 12, 50) + '). The sheep are not saved by a political program. They are saved by Christ, and their works show it (' + r('Ephesians', 2, 8, 'Ephesians 2:8-10') + '). And God forbids favoring a man in judgment because he is poor (' + r('Exodus', 23, 3) + '; ' + r('Leviticus', 19, 15) + ').')
 
-H('VII', 'Conclusion')
-P('Forrester preaches a God who only loves, who never hates, and who leaves the choice to them. But "unless someone has been born from above, he is not able to see the kingdom of God," and no one is able to come to Christ unless the father drags him. And Peterson, who rightly asks why we must be born again, calls the anger of God the nature of Satan.')
+H('VIII', '"I Can\'t Call Myself A Saint"')
+P('Asked whether she is a saint or a sinner, Forrester says, ' + fq('I can\'t call myself a saint because if I did that then that would be prideful and boastful and that\'s sinful') + '. But the Scripture calls every believer a saint: ' + sq('to those sanctified in Christ Joshua, called saints', '1 Corinthians', 1, 2) + '. One who cannot say she is a saint is saying she is not one of them.')
+
+H('IX', 'Conclusion')
+P('Forrester preaches a God who never hates, a family of God that includes everyone, a new birth that is a man\'s own choice, and a gospel of social justice. But "unless someone has been born from above, he is not able to see the kingdom of God," no one is able to come to Christ unless the father drags him, and the good news is that Christ died on behalf of our sins and has been raised.')
 
 finish('christian-democrats', 'Born From Above: Christian Democrats Of America On The Fallen State', 'Born From Above',
-       'Christina Forrester Says God Loves Us As We Are')
+       'The False Teaching Of Christina Forrester')

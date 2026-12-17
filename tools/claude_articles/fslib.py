@@ -131,3 +131,22 @@ def darwin_text(book, ch, v, start, end, ref):
         common.ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(k)}</a><div><p>{li.decode_contents().strip()}</p></div></li>')
     q = f'<blockquote><p><b>{html}</b> (<a class="ref" href="{site(book, ch, v)}">{ref}</a>)</p>'
     return q.replace('<b></b>', '').replace('<b> </b>', ' ') + '</blockquote>'
+
+DARWIN = set("Genesis Exodus Leviticus Numbers Deuteronomy Joshua Judges Ruth|1 Samuel|2 Samuel|1 Kings|2 Kings|Matthew Mark Luke John Acts Romans".replace('|', '~').replace(' ', '|').replace('~', '|').split('|')) | {'1 Samuel', '2 Samuel', '1 Kings', '2 Kings'}
+def S(book, ch, v1, v2=None):
+    """A block quotation of Scripture: Darwin's translation where it exists, otherwise Claude's rendering."""
+    if book == 'Psalm': book = 'Psalms'
+    if book in DARWIN: return darwin(book, ch, v1, v2)
+    return rendering('', book, ch, v1, ref=f'{book} {ch}:{v1}' + (f'-{v2}' if v2 and v2 != v1 else ''))
+def plain(book, ch, v1, v2=None):
+    """The plain text of a passage (no notes registered)."""
+    n, k = common.NOTE_ID[0], len(common.ALL_NOTES)
+    h = S(book, ch, v1, v2)
+    common.NOTE_ID[0] = n; del common.ALL_NOTES[k:]
+    h = _re_mod.sub(r'<sup.*?</sup>', '', h); h = h[:h.rindex('(<a class="ref"')]
+    return _re_mod.sub(r'\s+', ' ', _re_mod.sub(r'<[^>]+>', '', h)).strip()
+def sq(phrase, book, ch, v1, v2=None, ref=None):
+    """An inline quotation of Scripture, checked against the text: "phrase" (ref)."""
+    if phrase.replace('...', '').strip() and not all(p.strip() in plain(book, ch, v1, v2) for p in phrase.split('...')):
+        raise ValueError(f'not in {book} {ch}:{v1}: {phrase} | ' + plain(book, ch, v1, v2))
+    return f'"{phrase}" ({r(book, ch, v1, ref or (f"{book} {ch}:{v1}" + (f"-{v2}" if v2 and v2 != v1 else "")))})'
