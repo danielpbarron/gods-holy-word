@@ -106,7 +106,8 @@ def section_links(html):
     def sub(m):
         sid = ids.get(m.group(2).lower())
         return f'<a href="#{sid}">{m.group(1)}</a>' if sid else m.group(1)
-    return re.sub(r'(?<!>)(section ([IVXL]+) (?:below|above))', sub, html)
+    html = re.sub(r'(?<!>)(section ([IVXL]+) (?:below|above))', sub, html)
+    return re.sub(r'(?<=[Ss]ee )(section ([IVXL]+))(?![IVXLa-z<])', sub, html)
 
 def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
     body = section_links(top_quote_links('\n'.join(sections) + before_notes))
