@@ -14,7 +14,7 @@ P('In December 2026 Malcolm and Simone Collins released an episode of <i>Based C
   'Each of these is contrary to the Scripture. All quotations below are from the episode\'s own transcript, and each one links to the place it is found there. '
   '(For the Collinses\' religion, "Techno-Puritanism," see ' + C('technopuritanism', 'Deus Ex Machina') + '.)')
 
-H('I', 'Jesus Is God')
+H('I', '"If Jesus Was Literally God"')
 P('The cartoon says,')
 Q(bc('Many Christians today will tell you that Jesus was more than a man, and so show their true nature.'))
 Q(bc('If Jesus was literally God, that seems like a pretty important thing to mention, yet it’s just not in most of the stories.'))
