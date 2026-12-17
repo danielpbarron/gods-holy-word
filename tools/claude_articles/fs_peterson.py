@@ -134,7 +134,7 @@ P('In ' + ep('327') + ' Peterson says,')
 Q(fs('There is no hate in God.', JLP))
 P('and, ' + fq('God discern things and he reject evil, but he doesn\'t hate it because you become like what you hate.') + ' He often says that God loves all, and that is not wrong. God so loved the world that He gave His only begotten son (' + r('John', 3, 16) + '), and He loves His enemies (' + r('Romans', 5, 8) + '). But the God who loves also hates. The Scripture says to Him, "You hate all workers of iniquity" (' + r('Psalms', 5, 5) + '), and "the wicked and the one who loves violence his soul hates" (' + r('Psalms', 11, 5) + ').')
 Q(darwin('Romans', 9, 13))
-P('He loves those whom He hates. See ' + ATC('godhateseveryone', 'i-god-hates-sinners', 'God Hates Everyone, section I') + ' and ' + A('godislove', 'God Is Love') + '. In ' + ep('173') + ', when an atheist says the God of the Bible sends disasters, Peterson answers, ' + fq('Well, you got it wrong when you say that God is doing it.') + ' But God says, "I make peace and create evil. I, Yehvah, do all these things" (' + r('Isaiah', 45, 7) + '). See ' + FS('michael-shermer', 'Who Are You, O Man') + '.')
+P('He loves those whom He hates. See ' + ATC('godhateseveryone', 'i-god-hates-sinners', 'God Hates Everyone, section I') + ' and ' + A('godislove', 'God Is Love') + '. In ' + ep('173') + ', when an atheist says the God of the Bible sends disasters, Peterson answers, ' + fq('Well, you got it wrong when you say that God is doing it.') + ' But God says, "I make peace and create evil. I, Yehvah, do all these things" (' + r('Isaiah', 45, 7) + ').')
 P('And Peterson teaches that it is wrong to help those who suffer. In ' + ep('472') + ':')
 Q(fs('But if we try to help them, we get in the way of their suffering and that prevents them from crying out to God, and that\'s not love.', JLP))
 P('In ' + ep('386') + ', ' + fq('God did not give us the right to feel sorry for anyone.') + ' But the Samaritan whom Christ commends "felt compassion" and "took care of him" (' + r('Luke', 10, 33) + '), and Christ said, "Go and you do likewise" (' + r('Luke', 10, 37) + '). "Weep with weeping ones" (' + r('Romans', 12, 15) + '). "He who is gracious to the poor lends to Yehvah" (' + r('Proverbs', 19, 17) + ').')
@@ -147,7 +147,7 @@ for _f in _glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'f
     if _m and _m.group(1) != 'jesse-lee-peterson':
         _who = _m.group(2).replace("\\'", "'").split(': ', 1)[1].replace(' On The Fallen State', '')
         _g.append((_who, _m.group(1), _m.group(3).replace("\\'", "'")))
-assert len(_g) == 35, len(_g)
+assert len(_g) == 26, len(_g)
 P('What Peterson\'s guests said is answered in an article for each episode:')
 P('<br>'.join(w + ': ' + FS(n, t) for w, n, t in sorted(_g, key=lambda x: x[0].lower())))
 
