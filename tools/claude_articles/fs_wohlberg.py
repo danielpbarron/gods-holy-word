@@ -6,46 +6,33 @@ from fslib import *
 
 EPU = episode('369')
 
-Q(darwin('John', 20, 28))
+Q(S('Philippians', 1, 23))
 
 P('In August 2024 Jesse Lee Peterson had the Seventh-day Adventist pastor Steve Wohlberg on <i>The Fallen State</i> (<a href="' + EPU + '">episode 369</a>). '
-  'In it Peterson says that nowhere does the Bible say Jesus is God, that God created His son, that Jesus has already returned, and that the devil is already destroyed. Wohlberg rightly answers these from the Scripture, but he says that the dead lie unconscious in their graves until the resurrection, and that he never gets angry. '
+  'Peterson tells him that the Bible nowhere says Jesus is God and that Jesus has already returned, and Wohlberg answers both rightly, from John 1:1 and Titus 2:13. But Wohlberg is a minister of a church that Darwin Fish answers in ' + A('adventists', 'Seventh-Day Adventists') + ', and he brings its teaching with him: that the dead lie in their graves knowing nothing until the resurrection, and that the Sabbath commandment is what marks the true church. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
-H('I', 'Jesus Is God')
-P('Jesse Lee Peterson says,')
-Q(fs('But it never said he was God. It said he\'s the Son, but nowhere in the Bible where it says Jesus is God.', 'Jesse Lee Peterson'))
-P('Wohlberg rightly answers with John 1:1, "the Word was God." And Thomas said to the risen Christ, "My Lord and My God!" (quoted at the top). Paul says the Christ is "over all, God blessed unto the ages" (' + r('Romans', 9, 5) + '), and of the son the father says,')
-Q(rendering('', 'Hebrews', 1, 8))
-P('Peterson also says, ' + fq('when God created his Son') + '. But the son was not created. "All things were made through him, and without him not even one was made that was made" (' + r('John', 1, 3) + '). He said,')
-Q(darwin('John', 8, 58))
-P('"Joshua Christ is the same yesterday and today and to the ages" (' + r('Hebrews', 13, 8) + '). The son is God, and He has a God, His father (' + r('John', 20, 17) + '). He is not the father, as Wohlberg rightly says, and He is not a creature. "He is holy Gods" (' + r('Joshua', 24, 19) + '). See ' + A('heisholygods', 'He Is Holy Gods') + '.')
-
-H('II', '"Jesus Has Already Returned"')
-P('Peterson says,')
-Q(fs('That everything is done and finished and Jesus has already returned.', 'Jesse Lee Peterson'))
-P('and that the book of Revelation is past: ' + fq('But Revelation was speaking to those people who didn\'t have a chance to overcome because no sacrifice had been made for them.') + ' But Revelation was written after the sacrifice, to those who overcome "because of the blood of the lamb" (' + r('Revelation', 12, 11) + '), and it says, "Behold, he is coming with the clouds, and every eye will see him" (' + r('Revelation', 1, 7) + '). When He was taken up the messengers said,')
-Q(darwin('Acts', 1, 11))
-P('Wohlberg is right to answer with Titus 2:13, "waiting for the blessed hope and appearing of the glory of the great God and our Savior Joshua Christ." Peterson says, ' + fq('there\'s only one death and that\'s the death of the ego') + ', and ' + fq('He\'s already destroyed the devil.') + ' But "the last enemy is nullified, the death" (' + r('1 Corinthians', 15, 26) + '), at the resurrection, and the devil is not yet cast into the lake of fire (' + r('Revelation', 20, 10) + '). Until then,')
-Q(rendering('', '1 Peter', 5, 8))
-P('To say that the coming of the Lord and the resurrection are already past is the error Paul warned of:')
-Q(rendering('', '2 Timothy', 2, 17, ref='2 Timothy 2:17-18'))
-
-H('III', 'The Dead Are Not Asleep In The Grave')
-P('But Wohlberg, explaining his video "Billy Graham Is Not In Heaven," says,')
+H('I', '"In Their Graves Waiting For The Resurrection"')
+P('Wohlberg explains his video "Billy Graham Is Not In Heaven":')
 Q(fs('And so I don\'t believe that when people die, their souls leave their bodies and float around and eventually go to heaven. I believe they\'re in their graves waiting for the resurrection', 'Steve Wohlberg'))
-P('This is the Seventh-day Adventist teaching that the dead are unconscious. But Jesus said,')
+P('Asked whether his own father is in heaven or hell, he says, ' + fq('No, I don\'t. I believe he\'s in the grave waiting for the resurrection.') + ' This is the Seventh-day Adventist teaching that the dead are unconscious. But Jesus said,')
 Q(darwin('Luke', 16, 22, 23))
-P('The bodies of both were buried, and both were awake. Paul desired "the departing and being with Christ, by much rather better" (' + r('Philippians', 1, 23) + '), and John saw "the souls of those who had been slaughtered," and they cried out to God (' + r('Revelation', 6, 9, 'Revelation 6:9-10') + '). The body sleeps in the grave until the resurrection (' + r('1 Thessalonians', 4, 16, '1 Thessalonians 4:16-17') + '), but the soul does not (' + r('Matthew', 10, 28) + '). '
+P('The bodies of both were buried, and both were awake. To the thief Jesus said, ' + sq('today with me you shall be in the paradise', 'Luke', 23, 43) + '. Paul desired to depart and be with Christ (quoted at the top), which would not be ' + sq('by much rather better', 'Philippians', 1, 23) + ' if it were to know nothing. To be away from the body is ' + sq('to be at home with the lord', '2 Corinthians', 5, 8) + '. And John saw "the souls of those who had been slaughtered," and they cried out to God (' + r('Revelation', 6, 9, 'Revelation 6:9-10') + '). The body sleeps in the grave until the resurrection (' + r('1 Thessalonians', 4, 16, '1 Thessalonians 4:16-17') + '), but the soul does not (' + r('Matthew', 10, 28) + '). '
   'Billy Graham is not in heaven, but that is because he preached a false gospel, not because the dead are asleep. See <a href="../../atc/adventists/#v-unconscious-dead-lie">Seventh-Day Adventists, section V</a> and ' + A('graham', 'Billy Graham a blind leader and false teacher') + '.')
 
-H('IV', 'Anger')
-P('Asked if he gets angry, Wohlberg says, ' + fq('I never get angry.') + ' and Peterson says,')
-Q(fs('Human being anger is of their father to the devil.', 'Jesse Lee Peterson'))
-P('But "Gods is a righteous judge, and a God who is indignant every day" (' + r('Psalms', 7, 11) + '), and Jesus looked around "with anger" (' + r('Mark', 3, 5) + '). "Be angry, and do not sin" (' + r('Ephesians', 4, 26) + '). See ' + FS('christian-democrats', 'Born From Above') + ', section III.')
+H('II', '"The Seventh Day Is The Sabbath"')
+P('Wohlberg tells how he became an Adventist. He read a book on the Sabbath, and')
+Q(fs('And it made sense to me because the Adventists believe in Jesus and they believe in the Ten Commandments. And the Fourth Commandment says, remember the Sabbath day to keep it holy.', 'Steve Wohlberg'))
+P('So what set that church apart for him, among the Baptist church and the Calvary Chapel he had visited, was a day. But the Scripture forbids making a day the test:')
+Q(S('Colossians', 2, 16, 17))
+P(sq('one judges a day above a day, and one judges every day. Let each in his own mind be fully convinced.', 'Romans', 14, 5) + ' The church he chose by that mark teaches that keeping Sunday will be the mark of the beast, forbids foods God made to be received, and holds the writings of Ellen White as inspired. See <a href="../../atc/adventists/#viii-false-mark">Seventh-Day Adventists, section VIII, "False Mark"</a>, <a href="../../atc/adventists/#vii-false-prophecy">section VII</a>, and ' + A('sabbath', 'The Sabbath') + '.')
 
-H('V', 'Conclusion')
-P('Peterson denies that Jesus is God and that He is coming again, and Wohlberg, who answers him from the Scripture on both, denies that the souls of the dead are awake. But "the souls of those who had been slaughtered" cry out under the altar, and "this Joshua who was taken up from you into the heaven, so shall he come."')
+H('III', '"I Accepted Jesus As My Savior"')
+P('Wohlberg says, ' + fq('I was in the dormitory and that\'s where I accepted Jesus as my savior') + ', and that he got on his knees and said, ' + fq('Lord, if you\'ll have me') + '. The Scripture does not speak of men accepting Christ. It speaks of the Father giving men to Him: ' + sq('All that the father gives me will come to me', 'John', 6, 37) + ', and ' + sq('No one is able to come to me unless the father who sent me drags him', 'John', 6, 44) + '. And the gospel he then went to, in the church he chose, is another gospel. See <a href="../../atc/adventists/#i-false-gospel-galatians-1-8-9">Seventh-Day Adventists, section I, "False Gospel"</a>.')
 
-finish('steve-wohlberg', 'So Shall He Come: Pastor Steve Wohlberg On The Fallen State', 'So Shall He Come',
-       'Jesse Lee Peterson Says Jesus Has Already Returned')
+H('IV', 'Conclusion')
+P('Wohlberg knows that Jesus is God and that He is coming again, and he says so to a man who denies both. But he denies that the souls of the dead are awake, and he chose his church by a day. Paul did not expect to sleep. He expected "the departing and being with Christ."')
+
+finish('steve-wohlberg', 'To Depart And Be With Christ: Pastor Steve Wohlberg On The Fallen State', 'To Depart And Be With Christ',
+       'The False Teaching Of Steve Wohlberg')

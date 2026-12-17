@@ -9,7 +9,8 @@ EPU = episode('212')
 Q(darwin('Deuteronomy', 18, 10, 12))
 
 P('In March 2021 Jesse Lee Peterson had a male witch who calls himself Wicca BluMoon, a minister of the Church of Spiritual Humanism, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 212</a>). '
-  'He says there are many gods and goddesses, that there is no devil, that he has lived on earth three times before, and that the dead go to a "Summerland" in the spirit realm. '
+  'He says there are many gods and goddesses, that there is no devil, that he has lived on earth three times before, that witchcraft is mostly used for good, that all religions are welcome, and that the dead go to a "Summerland" in the spirit realm. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
 H('I', '"I Know That There Are Gods"')
@@ -37,8 +38,18 @@ Q(darwin('Luke', 16, 22, 23))
 Q(darwin('Luke', 16, 26))
 P('The spirits that speak to a man who seeks the dead are not his daughter. Seeking them is the abomination of Deuteronomy 18:11. And of the sorcerers the Scripture says that "their part is in the lake that burns with fire and brimstone, which is the second death" (' + r('Revelation', 21, 8) + '). See ' + A('hell', 'Hell') + '.')
 
-H('IV', 'Conclusion')
+H('IV', '"To Better Themselves"')
+P('He says of his craft,')
+Q(fs('But actually witchcraft doesn\'t hold a lot of negativity unless you mean for it to. But a lot of people use it for healing, use it for the better themselves, not only physically but actually spiritually.', 'Wicca BluMoon'))
+P('God does not divide witchcraft into good and bad uses. The whole of it is on the list at the top, and sorcery stands among the works of the flesh, ' + sq('of which I tell you beforehand, just as I also said before, that those who practice such things will not inherit God\'s kingdom', 'Galatians', 5, 19, 21) + '. ' + sq('Woe to those who call bad good, and good bad, who put darkness for light, and light for darkness', 'Isaiah', 5, 20) + '.')
+
+H('V', '"We Like To Welcome Everyone"')
+P('Of his church he says,')
+Q(fs('Not only if you\'re Wiccan, if you\'re Christian, if you\'re Muslim, if you\'re atheist, heathenism, Luciferian. We like to talk to all religions, to all, to everyone to help better our knowledge of those areas and to welcome everyone with open arms.', 'Wicca BluMoon'))
+P('But there are not many paths. ' + sq('what fellowship has light with darkness? And what agreement has Christ with Belial?', '2 Corinthians', 6, 14, 15) + ' Jesus said, "I am the way and the truth and the life. No one comes to the father except through me" (' + r('John', 14, 6) + ').')
+
+H('VI', 'Conclusion')
 P('This witch serves gods that the Scripture calls demons. He denies a devil while following a voice in his head, and he hopes for a summerland that the Scripture never mentions. Peterson asks him, ' + fq('Do you love God?') + ' and he answers, ' + fq('I love my gods.') + ' But "to us there is one God, the father, out of whom are all things, and we unto him, and one lord, Joshua Christ, through whom are all things, and we through him" (' + r('1 Corinthians', 8, 6) + ').')
 
 finish('male-witch', 'Gods That Are Demons: A Male Witch On The Fallen State', 'Gods That Are Demons',
-       'Wicca BluMoon On Gods, Goddesses, Reincarnation, And The Summerland')
+       'The False Teaching Of Wicca BluMoon')

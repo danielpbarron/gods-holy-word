@@ -7,7 +7,7 @@ from fslib import *
 EPU = episode('173')
 CAUSE = '<a href="../../atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend">Calvinism &amp; Arminianism, section I</a>'
 
-Q(S('Psalms', 14, 1))
+Q(S('Romans', 9, 20))
 
 P('In May 2020 Jesse Lee Peterson had Dr. Michael Shermer, publisher of <i>Skeptic</i> magazine, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 173</a>). '
   'Shermer says he was a Christian for seven years before becoming an atheist. He says there is no God, no Satan, no soul, and no fallen state, that God and religion were invented to make men cooperate, that we are born with a sense of right and wrong, that Jesus would have accepted homosexuals, and that a husband being head of his wife is a barbaric idea. '
@@ -22,7 +22,7 @@ P('The question assumes that there are innocent people and that God owes them a 
 Q(darwin('Luke', 13, 4, 5))
 P('And nothing just happens. God says,')
 Q(S('Isaiah', 45, 7))
-P('"If there is evil in a city, has not Yehvah done it?" (' + r('Amos', 3, 6) + '). The man who demands that God explain Himself is answered: "Yet indeed, O man, who are you who answers back to the God?" (' + r('Romans', 9, 20) + '). See ' + CAUSE + ', where Darwin writes on God as the cause of all things.')
+P('"If there is evil in a city, has not Yehvah done it?" (' + r('Amos', 3, 6) + '). The man who demands that God explain Himself is answered with the words quoted at the top. See ' + CAUSE + ', where Darwin writes on God as the cause of all things.')
 
 H('II', '"The Arguments For God\'s Existence"')
 P('Shermer says, ' + fq('I think the arguments for God\'s existence are not as good as the counter arguments.') + ' and he does not think God is needed for ' + fq('the creation of the universe or why there\'s something rather than nothing or the origins of morality or consciousness') + '. But God does not offer Himself as the conclusion of an argument. He says that every man already knows:')
@@ -57,7 +57,7 @@ Q(fs('That\'s such a religious barbaric idea.', 'Michael Shermer'))
 P('It is God\'s idea: ' + sq('the head of every man is the Christ, and head of a woman is the man, and Christ\'s head is the God', '1 Corinthians', 11, 3) + '. Christ Himself has a head.')
 
 H('VIII', 'Conclusion')
-P('Shermer cannot believe in a God who would let a child die, so he believes that there is no God, no soul, no fall, and no head. But the things that are made leave him without excuse, and the fool who says in his heart that there is no God is not speaking from his reason. "They are corrupt. They have done abominable deeds."')
+P('Shermer cannot believe in a God who would let a child die, so he believes that there is no God, no soul, no fall, and no head. But the things that are made leave him without excuse, and to his question God answers with a question: "Yet indeed, O man, who are you who answers back to the God?"')
 
-finish('michael-shermer', 'The Fool Has Said In His Heart: Michael Shermer On The Fallen State', 'The Fool Has Said In His Heart',
+finish('michael-shermer', 'Who Are You, O Man: Michael Shermer On The Fallen State', 'Who Are You, O Man',
        'The False Teaching Of Michael Shermer')

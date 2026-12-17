@@ -94,7 +94,7 @@ P('In ' + ep('274') + ', the atheist Aron Ra says, ' + fq('So it was impossible 
 H('XII', 'The Other Articles')
 P('These episodes are answered in their own articles: '
   + ', '.join(FS(n, t) for n, t in [
-      ('kirt-schneider', 'The Blood Of The Covenant'), ('christian-democrats', 'Born From Above'), ('steve-wohlberg', 'So Shall He Come'),
+      ('kirt-schneider', 'The Blood Of The Covenant'), ('christian-democrats', 'Born From Above'), ('steve-wohlberg', 'To Depart And Be With Christ'),
       ('tovia-singer', 'Pierced For Our Transgressions'), ('satanist', 'The Fool Has Said'), ('garland-hunt', 'Let A Woman Learn In Quietness'),
       ('male-witch', 'Gods That Are Demons'), ('john-west', 'The Head Of The Woman'), ('miguel-martinez', 'Through One Man'),
       ('krissy-miles', 'The Sin Is The Lawlessness'), ('david-silverman', 'Without Excuse'), ('calvin-robinson', 'Make Yourself God'),
@@ -102,9 +102,9 @@ P('These episodes are answered in their own articles: '
       ('exorcist', 'With A Word'), ('buddhist-priest', 'No Other Name'), ('catholic-nun', 'Another Foundation'),
       ('dinesh-dsouza', 'All The High Mountains'), ('daniel-brandenburg', 'I Became Dead'), ('michael-lee', 'Soul For Soul'),
       ('theo-kousouli', 'Before Abraham Was, I Am'), ('psychic', 'Appointed Once To Die'), ('gino-jennings', 'A Spirit Does Not Have Flesh And Bones'),
-      ('rizza-islam', 'The Only Begotten Son'), ('aziza', 'Death Is Not Just A Word'), ('ray-comfort', 'One Faith'),
+      ('rizza-islam', 'The Only Begotten Son'), ('aziza', 'A Messenger Out Of Heaven'), ('ray-comfort', 'One Faith'),
       ('jory-micah', 'Just As Also The Law Says'), ('curt-thomas', 'A Man Of War'), ('arik-greenberg', 'Grafted In Again'),
-      ('hebrew-israelite', 'Children Of The Promise'), ('muslim-lantern', 'Today I Have Begotten You'), ('michael-shermer', 'The Fool Has Said In His Heart'),
+      ('hebrew-israelite', 'Children Of The Promise'), ('muslim-lantern', 'Today I Have Begotten You'), ('michael-shermer', 'Who Are You, O Man'),
       ('damon-garcia', 'You Shall Not Favor The Poor'), ('jay-dyer', 'Queen Of The Heavens')]) + '.')
 P('Whatever the subject, the answer to every error is the same Scripture, and the same gospel. See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
