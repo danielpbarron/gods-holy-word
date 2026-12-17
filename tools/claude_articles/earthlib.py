@@ -7,10 +7,14 @@ from common import *
 import common, bclib
 
 def H_(t): return f'<span lang="he" dir="rtl">{t}</span>'
-def pair_note(this, other_slug, other):
-    sections.append(f'<p class="note-box">This is one of two companion articles. This one argues from Scripture that the earth is {this}; '
-                    f'<a href="../{other_slug}/">its companion</a> argues that it is {other}. Darwin Fish has written no article on the shape '
-                    'of the earth, and neither article states his view.</p>')
+TRIO = [('flat-earth', 'argues from Scripture that the earth is flat'),
+        ('spheroid-earth', 'argues from Scripture that the earth is a spheroid'),
+        ('earth-shape', 'concedes that the Scripture does not settle the exact shape of the earth')]
+def pair_note(this_slug, *_):
+    others = [f'<a href="../{s}/">another</a> {d}' for s, d in TRIO if s != this_slug]
+    this = dict(TRIO)[this_slug]
+    sections.append(f'<p class="note-box">This is one of three companion articles. This one {this}; ' + ', and '.join(others) +
+                    '. Darwin Fish has written no article on the shape of the earth, and none of the three states his view.</p>')
 
 def finish(slug, title, short, sub):
     common.write(slug, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish", short,
