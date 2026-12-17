@@ -156,14 +156,27 @@ async function chapter(r) {
     if (first) { first = false; if (p.t === 'p') h = `<span class="chnum" aria-hidden="true">${ch.n}</span>` + h; }
     return h;
   }).join('');
-  const notes = ch.notes.length ? `<section class="notes" aria-label="Footnotes"><h3>Footnotes to ${esc(b.n)} ${ch.n}${b.d ? '' : ' (Claude\'s notes)'}</h3><ol>${ch.notes.map(([n, h]) => `<li id="fn-${n}"><a class="n" data-back="${n}">${rn(n)}</a><div>${h}</div></li>`).join('')}</ol></section>` : '';
+  const notes = ch.notes.length ? `<section class="notes" aria-label="Footnotes"><h3>Footnotes to ${esc(b.n)} ${ch.n}${b.d ? '' : ' (Claude\'s notes)'}</h3><ol>${ch.notes.map(([n, h]) => `<li id="fn-${n}"><a class="n" data-back="${n}">${rn(n)}</a><div>${fnlinks(h)}</div></li>`).join('')}</ol></section>` : '';
   const nav = `<nav class="pn">${prev ? `<a href="#${prev[0].s}-${prev[1]}">← ${esc(prev[0].n)} ${prev[1]}</a>` : '<span></span>'}<a href="#${b.s}">All chapters</a>${next ? `<a href="#${next[0].s}-${next[1]}">${esc(next[0].n)} ${next[1]} →</a>` : '<span></span>'}</nav>`;
   app.innerHTML = sprite(d, `<div class="read"><p class="crumbs"><a href="#home">Home</a> / <a href="#${b.s}">${esc(b.n)}</a></p>${head}${label(b)}${toggles()}<article class="chapter">${body}</article>${nav}${notes}</div>`);
   app.querySelectorAll('.chapter sup.fn a[data-n]').forEach(a => { a.textContent = rn(a.dataset.n); });
   if (r.v) {
     const v = app.querySelector(`.chapter #v${r.v}`);
     if (v) { v.classList.add('on'); v.scrollIntoView({block: 'center'}); }
+    // "#book-c-v~fn": go to that verse's footnotes (the markers between this verse number and the next)
+    if (v && r.fn) {
+      let first = null, inV = false;
+      app.querySelectorAll('.chapter span.v, .chapter sup.fn a[data-n]').forEach(el => {
+        if (el.matches('span.v')) inV = el === v;
+        else if (inV) { const li = document.getElementById('fn-' + el.dataset.n); if (li) { li.classList.add('on'); first = first || li; } }
+      });
+      if (first) first.scrollIntoView({block: 'center'});
+    }
   } else window.scrollTo(0, 0);
+}
+// "footnote for <Leviticus 17:7>": the word "footnote" links to that verse's footnotes, the reference to the verse
+function fnlinks(h) {
+  return h.replace(/\b(footnotes?)((?:\s+(?:for|on|in|at|to))?\s+(?:<b>\s*)?(?:(?:[1-3] )?[A-Z][a-z]+ )?<a class="ref" href="#([a-z0-9-]+-\d+-\d+)")/gi, (m, w, rest, t) => `<a class="ref" href="#${t}~fn">${w}</a>${rest}`);
 }
 let pop = null;
 function closePop() { if (pop) { pop.remove(); pop = null; } }
@@ -217,7 +230,9 @@ document.getElementById('go').addEventListener('submit', e => {
 });
 function route() {
   closePop();
-  const r = parseRoute(location.hash.split("~hl=")[0]);
+  const h0 = location.hash.split("~hl=")[0];
+  const r = parseRoute(h0.replace(/~fn$/, ''));
+  r.fn = h0.endsWith('~fn');
   if (r.view === 'home') home();
   else if (r.view === 'books') { document.title = "Books · God's Holy Word"; app.innerHTML = `<div class="read"><p class="crumbs"><a href="#home">Home</a></p><h1 class="book">Books</h1><p class="legend"><span><span class="dot d"></span>Darwin Fish's translation</span><span><span class="dot c"></span>Claude's rendering in his style</span></p></div>${booksGrid()}`; window.scrollTo(0, 0); }
   else if (r.view === 'about') { about(); window.scrollTo(0, 0); }

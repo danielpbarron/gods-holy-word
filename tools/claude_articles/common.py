@@ -76,6 +76,8 @@ def rendering(_old, book, ch, v1, ref=None, start=None):
         n = int(m.group(1)); NOTE_ID[0] += 1; nid = NOTE_ID[0]
         body = re.sub(r'\s*<a class="back"[^>]*>.*?</a>', '', notes[n])
         body = body.replace('href="#', 'href="../../#')
+        # "TT" is the renderings' shorthand for Darwin's translation; a reader of an article has not been told that
+        body = re.sub(r'\bTT footnote', "Darwin's footnote", body); body = re.sub(r'\bTT\b', "Darwin's translation", body)
         ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(nid)}</a><div><p>{body}</p></div></li>')
         return f'</b><sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(nid)}</a></sup><b>'
     html = re.sub(r'<sup class="fn"><a data-n="(\d+)">\d+</a></sup>', sub, html)
@@ -112,6 +114,9 @@ def section_links(html):
 def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
     body = section_links(top_quote_links('\n'.join(sections) + before_notes))
     sub_html = f'<p class="sub">{sub}</p>' if sub else ''
+    # "footnote for <Leviticus 17:7>": the word "footnote" links to that verse's footnotes on the site
+    fnl = lambda t: re.sub(r'\b(footnotes?)((?:\s+(?:for|on|in|at|to))?\s+(?:<b>\s*)?(?:(?:[1-3] )?[A-Z][a-z]+ )?<a class="ref" href="(\.\./\.\./#[a-z0-9-]+-\d+-\d+)")', lambda m: f'<a class="ref" href="{m.group(3)}~fn">{m.group(1)}</a>{m.group(2)}', t, flags=re.I)
+    ALL_NOTES[:] = [fnl(x) for x in ALL_NOTES]
     notes_html = f'<section aria-label="Footnotes" class="notes"><h3>Footnotes</h3><ol>{"".join(ALL_NOTES)}</ol></section>' if ALL_NOTES else ''
     OUT = f'{ROOT}/claude/{slug}'
     page = f'''<!DOCTYPE html>
