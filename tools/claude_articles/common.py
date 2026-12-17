@@ -100,8 +100,16 @@ def top_quote_links(html):
     html = html.replace('<blockquote', '<blockquote id="top-quote"', 1)
     return re.sub(r'(?<!>)quoted at the top', '<a href="#top-quote">quoted at the top</a>', html)
 
+def section_links(html):
+    """Links "section III below/above" to that section's heading (Daniel 2026-12-17)."""
+    ids = dict(re.findall(r'<h2 id="(([ivxl]+)-[^"]*)">', html)[i][::-1] for i in range(len(re.findall(r'<h2 id="(([ivxl]+)-[^"]*)">', html))))
+    def sub(m):
+        sid = ids.get(m.group(2).lower())
+        return f'<a href="#{sid}">{m.group(1)}</a>' if sid else m.group(1)
+    return re.sub(r'(?<!>)(section ([IVXL]+) (?:below|above))', sub, html)
+
 def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
-    body = top_quote_links('\n'.join(sections) + before_notes)
+    body = section_links(top_quote_links('\n'.join(sections) + before_notes))
     sub_html = f'<p class="sub">{sub}</p>' if sub else ''
     notes_html = f'<section aria-label="Footnotes" class="notes"><h3>Footnotes</h3><ol>{"".join(ALL_NOTES)}</ol></section>' if ALL_NOTES else ''
     OUT = f'{ROOT}/claude/{slug}'
