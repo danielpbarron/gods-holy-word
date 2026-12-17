@@ -18,7 +18,7 @@ P('Christina Forrester says,')
 Q(fs('Of course, he loves us as we are.', 'Christina Forrester'))
 P('Peterson rightly asks, ' + fq('So if he loves us as we are, why must we be born again?') + ' Jesus said,')
 Q(darwin('John', 3, 3))
-P('God does not love the wicked as they are. "You hate all workers of iniquity" (' + r('Psalms', 5, 5) + '), and "the wrath of God remains upon him" who disobeys the son (quoted at the top). '
+P('God does love His enemies (' + r('Romans', 5, 8) + '), but He does not leave those He saves as they are, and He also hates the wicked. "You hate all workers of iniquity" (' + r('Psalms', 5, 5) + '), and "the wrath of God remains upon him" who disobeys the son (quoted at the top). '
   'Forrester says God ' + fq('loved the thief on the cross') + ', but the thief was not saved as he was. He feared God and confessed his sin (' + r('Luke', 23, 40, 'Luke 23:40-43') + '). See ' + A('godhateseveryone', 'God Hates Everyone') + ' and ' + A('godislove', 'God Is Love') + '.')
 
 H('II', 'Free Will')
@@ -63,7 +63,7 @@ Q(darwin('Matthew', 25, 40))
 P('It is "the least of these my brethren," the brethren of Christ, those who do the will of His father (' + r('Matthew', 12, 50) + '). The sheep are not saved by a political program. They are saved by Christ, and their works show it (' + r('Ephesians', 2, 8, 'Ephesians 2:8-10') + ').')
 
 H('VII', 'Conclusion')
-P('Forrester preaches a God who loves the wicked as they are and leaves the choice to them. But "unless someone has been born from above, he is not able to see the kingdom of God," and no one is able to come to Christ unless the father drags him. And Peterson, who rightly asks why we must be born again, calls the anger of God the nature of Satan.')
+P('Forrester preaches a God who only loves, who never hates, and who leaves the choice to them. But "unless someone has been born from above, he is not able to see the kingdom of God," and no one is able to come to Christ unless the father drags him. And Peterson, who rightly asks why we must be born again, calls the anger of God the nature of Satan.')
 
 finish('christian-democrats', 'Born From Above: Christian Democrats Of America On The Fallen State', 'Born From Above',
        'Christina Forrester Says God Loves Us As We Are')
