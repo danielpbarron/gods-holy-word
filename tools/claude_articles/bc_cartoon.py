@@ -94,7 +94,7 @@ P('See ' + BC('genesis-numbers', 'The Flood Was Real') + ' and ' + A('kenham', '
 H('VI', 'Angels Are Not Our Descendants')
 P('The cartoon says,')
 Q(bc('We picture the future police, what Technopuritans call angels, like this: busy people in a great big city.'))
-P('and asks the children to imagine an angel telling Abraham ' + bq('that the angel was really his own distant descendant') + '. Angels do appear as men; the two messengers who came to Sodom are called "the men" (' + r('Genesis', 19, 10) + '). But Scripture says the angels came into being because God commanded it:')
+P('and asks the children to imagine an angel telling Abraham ' + bq('that the angel was really his own distant descendant') + '. Angels do appear as men; Daniel calls Gabriel "the man Gabriel" (' + r('Daniel', 9, 21) + '), and Gabriel is the messenger who "stands before God" (' + r('Luke', 1, 19) + '). But Scripture says the angels came into being because God commanded it:')
 Q(rendering('', 'Psalm', 148, 2, ref='Psalm 148:2-5'))
 P('Malcolm could answer that a God who comes to exist in the future made them and sent them back. But the One who commanded them is Yehvah, and He says, "Before me no God was formed, nor will there be after me" (' + r('Isaiah', 43, 10) + '; see section IV above). He is "from everlasting to everlasting" (' + r('Psalm', 90, 2) + '). There is no God formed later in time to make them. And Scripture sets the messengers apart from Abraham\'s seed:')
 Q(rendering('', 'Hebrews', 2, 16))
