@@ -44,7 +44,7 @@ Q(darwin('Matthew', 1, 18))
 Q(darwin('Matthew', 1, 22))
 P('Mary was a virgin when she conceived and remained one until she gave birth (' + r('Matthew', 1, 25) + '). That is nothing like the lusts of Zeus. See ' + A('twovirginbirths', 'Two Virgin Births') + '.')
 
-H('III', 'Hell Is Real')
+H('III', '"He Just Does Not Bring Them Back"')
 P('The cartoon tells children what happens to the wicked:')
 Q(bc('And those who were bad, He blots out of the book of life. That means He just does not bring them back.'))
 P('For this it cites Daniel 12:2, "Many of them that sleep in the dust of the earth shall awake," which it applies only to ' + bq('the good people', 'He brings back the good people') + '. But here is the whole verse:')
@@ -56,7 +56,7 @@ Q(rendering('', 'Revelation', 20, 15))
 Q(rendering('', 'Revelation', 14, 11))
 P('Hell is not a Greek idea. It is the word of the Lord Jesus, who spoke of it more than anyone. See ' + A('hell', 'Hell') + '.')
 
-H('IV', 'God Has Always Been')
+H('IV', '"Something Like God Will One Day Exist"')
 P('The cartoon explains why God allows suffering: ' + bq('If He pulled them all out, the tower would fall, and He would never exist at all.') + ' And it says, ' + bq('And in a world where it does, something like God will one day exist.') + ' '
   'But God is not waiting to come into being at the end of history. He was before it began:')
 Q(rendering('', 'Psalm', 90, 2))
