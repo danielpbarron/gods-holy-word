@@ -6,36 +6,61 @@ from fslib import *
 
 EPU = episode('434')
 
-Q(rendering('', '1 John', 3, 4))
+Q(S('1 Timothy', 2, 12, 14))
 
 P('In December 2025 Jesse Lee Peterson had Krissy Miles, executive pastor of Influence Church, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 434</a>). '
-  'Peterson asks her about obeying her husband, about being born again, and about sin, and then says that God never called drunkenness, homosexuality, lying or stealing sin. Miles says that men and women are equal in Christ, that a man is born again by inviting Jesus to be Lord, and that God never forces anything on us. '
+  'Miles says she was called by God to be a pastor, that the Bible teaches there is no difference between male and female, that Adam is to blame for Eve\'s confusion, that a man is born again by inviting Jesus to be his Lord, that God is "one God, three persons," and that we can do greater works than God. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
-H('I', '"God Never Said That Those Things Are Sin"')
-P('Peterson says,')
-Q(fs('But a lot of people, because they hear the preacher and the parents call those things sin, they think that when they are alcoholics or they think that when they\'re lesbians, homosexuals, or drug addicts, or they\'re lying and stealing and all those things, they feel guilty because they think that they are sinning.', 'Jesse Lee Peterson'))
-P('and ' + fq('But God never said that those things are sin.') + ' But God wrote, "You shall not steal. You shall not answer against your neighbor as a witness of falsehood" (' + r('Exodus', 20, 15, 'Exodus 20:15-16') + '), and "the sin is the lawlessness" (quoted at the top). Of homosexuality He said, "It is an abomination" (' + r('Leviticus', 18, 22) + '). And Paul named the very things Peterson lists:')
-Q(rendering('', '1 Corinthians', 6, 9, ref='1 Corinthians 6:9-10'))
-P('Peterson is right that sin is of the heart. But Christ, who said so, named the deeds that come out of it:')
-Q(darwin('Matthew', 15, 19, 20))
-P('The heart and its deeds are both sin, and the men who did these things were not told they had no reason to feel guilty. They were told, "And these things some of you were. But you were washed" (' + r('1 Corinthians', 6, 11) + '). See ' + A('homosexuality', 'Homosexuality &amp; Marriage') + '.')
+H('I', '"I Was Definitely Called By God"')
+P('Peterson asks whether she went to school to be a pastor or was called by God. Miles answers,')
+Q(fs('I was definitely called by God.', 'Krissy Miles'))
+P('and later, ' + fq('Well, I do because I\'m a pastor') + '. God does not call a woman to what He has forbidden to women. The passage at the top is His word on it, and He says it again:')
+Q(S('1 Corinthians', 14, 34, 35))
+P('Paul says the things he writes are ' + sq("the lord's commandments", '1 Corinthians', 14, 37) + '. An overseer is to be ' + sq('a man of one woman', '1 Timothy', 3, 2) + '. A woman who says God called her to pastor is saying that God called her to break His commandment. See <a href="../../atc/women/#ii-authority">Scriptural View Of Women, section II</a>, and ' + FS('garland-hunt', 'Let A Woman Learn In Quietness') + '.')
 
 H('II', '"No Difference Between Male And Female"')
 P('Asked whether she obeys her husband, Miles says, ' + fq('We are mutually submitted to one another, as Scripture says') + ', and')
 Q(fs('So the Bible teaches that there is no difference between male and female.', 'Krissy Miles'))
-P('Paul did write, "there is not male and female; for you are all one in Christ Joshua" (' + r('Galatians', 3, 28) + '). But that is about who is saved, not about who leads. The same apostle wrote, "I do not permit a woman to teach, nor to have authority over a man" (' + r('1 Timothy', 2, 12) + '), and "Wives, be subject to your own husbands... in everything" (' + r('Ephesians', 5, 22, 'Ephesians 5:22-24') + '). A woman who is "executive pastor" over men is not keeping that order. See ' + FS('garland-hunt', 'Let A Woman Learn In Quietness') + ' and <a href="../../atc/women/#ii-authority">Scriptural View Of Women, section II</a>.')
+P('Paul did write, ' + sq('there is not male and female; for you are all one in Christ Joshua', 'Galatians', 3, 28) + '. That is about who is in Christ. It is not about who is head. The same apostle wrote,')
+Q(S('Ephesians', 5, 22, 24))
+P('Scripture never tells the husband to be subject to his wife. It says ' + sq('head of a woman is the man', '1 Corinthians', 11, 3) + '. The wife is subject "in everything," and that is not a "mutually submissive relationship." See <a href="../../atc/women/#iii-submission">Scriptural View Of Women, section III</a>.')
 
-H('III', '"God Will Never Force Anything On Us"')
-P('Asked how she knows she is born again, Miles says,')
+H('III', '"Blame Adam"')
+P('Speaking of the garden, Miles says,')
+Q(fs('I said, if anybody\'s gonna be at fault, you should blame Adam for not explaining the tree very well to Eve that she was so confused when the snooper came to her.', 'Krissy Miles'))
+P('Scripture does not say Adam explained the tree poorly, and it does not say the woman was confused. She told the serpent what God had said (' + r('Genesis', 3, 2, 'Genesis 3:2-3') + '). Then she said, ' + sq('The serpent deceived me and I ate', 'Genesis', 3, 13) + '. God did hold Adam at fault, but for a different thing:')
+Q(S('Genesis', 3, 17))
+P('Adam\'s fault was that he listened to his wife. And God gives the woman\'s deception as a reason women are not to teach: ' + sq('Adam was not deceived, but the woman, being deceived, came to be in transgression', '1 Timothy', 2, 14) + '. Miles turns the account around to excuse the woman, and she does it as a woman teaching.')
+
+H('IV', '"Inviting Him To Be The Lord Of My Life"')
+P('Miles says of herself, ' + fq('And so when I came to know the Lord and I gave my life to him, it was just like a brand new experience.') + ' Asked how she knows she is born again, she says,')
 Q(fs('We say, I\'m repenting from my past ways and I\'m asking Jesus to not only come in and wash me clean from my past sin, but I\'m also inviting him to be the Lord of my life.', 'Krissy Miles'))
-P('and later, ' + fq('God will never force anything on us.') + ' But the new birth is not something a man does by inviting Jesus in:')
-Q(darwin('John', 1, 12, 13))
-Q(darwin('John', 6, 44))
-P('"So then, it is not of the one who wills, nor of the one who runs, but of God who has mercy" (' + r('Romans', 9, 16) + '). See ' + A('whatmustido', 'What Must I Do To Be Saved?') + ' and <a href="../../atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend">Calvinism &amp; Arminianism, section I</a>.')
+P('and, ' + fq('It\'s one thing to make Jesus our savior. We also have to know how to make him our Lord, which means that we continue to follow him.') + ' No man makes Christ Lord. ' + sq('God has made him both Lord and Christ', 'Acts', 2, 36) + '. And she says,')
+Q(fs('God will never force anything on us. He\'ll never make us do anything that we don\'t wanna do. We have free will.', 'Krissy Miles'))
+P('But the new birth is not by a man\'s will:')
+Q(S('John', 1, 12, 13))
+Q(S('John', 6, 44))
+P(sq('So then, it is not of the one who wills, nor of the one who runs, but of God who has mercy', 'Romans', 9, 16) + '. Those who believed in Antioch were ' + sq('as many as were appointed unto eternal life', 'Acts', 13, 48) + '. See ' + A('whatmustido', 'What Must I Do To Be Saved?') + ' and <a href="../../atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend">Calvinism &amp; Arminianism, section I</a>.')
 
-H('IV', 'Conclusion')
-P('Peterson calls sin only what is in the heart and says the deeds God named are not sin. Miles says a woman may lead men in the church and that a man is born again by his own choice. Both put their own ideas in place of what God wrote. "The sin is the lawlessness," and a man is born "not of the will of man, but of God."')
+H('V', '"One God, Three Persons"')
+P('Peterson asks whether she believes in the order of God in Christ, Christ in man, man over woman. Miles answers with a creed:')
+Q(fs('I believe in the Trinity and I believe that in the Trinity, in the Godhead, there are co-equal, co-eternal persons of the Godhead that are all equal, all God.', 'Krissy Miles'))
+P('Asked where she got the Trinity, she says, ' + fq('This, this, this is a word in a terminology that was, you know, brought forth by church councils, right?') + ' and, ' + fq('You don\'t have to use the word Trinity to know that God is three persons, that God is.') + ' and, ' + fq('This is an Orthodox biblical position.'))
+P('Miles is right, against Peterson, that the holy spirit is God. But "one God, three persons" and "co-equal, co-eternal persons" are the words of councils, as she says herself, and councils are no authority. The Scripture never says "three persons," and it never says, as the creed does, that "they are not three Gods, but one God." It says, ' + sq('he is holy Gods', 'Joshua', 24, 19) + '. And where she was asked about order, Scripture gives one: ' + sq('the head of every man is the Christ, and head of a woman is the man, and Christ\'s head is the God', '1 Corinthians', 11, 3) + '. See <a href="../../atc/heisholygods/#v-an-unholy-creed">He Is Holy Gods, section V, "An Unholy Creed"</a>, and ' + A('athanasian.creed', 'Athanasian Creed') + '.')
 
-finish('krissy-miles', 'The Sin Is The Lawlessness: Pastor Krissy Miles On The Fallen State', 'The Sin Is The Lawlessness',
-       'Peterson And Miles On Sin, Women Pastors, And The New Birth')
+H('VI', '"Greater Works Than God"')
+P('Peterson asks, could we do greater works than God? Miles answers,')
+Q(fs('On this earth, yes, we can. We can do greater works than God. Yes, of course we can. Because we\'re bringing people into salvation through the message of the cross, we\'re doing greater works than he did.', 'Krissy Miles'))
+P('Christ said,')
+Q(S('John', 14, 12))
+P('He did not say "greater than God." Two verses before, He said whose works they are: ' + sq('the father who remains in me, he does the works', 'John', 14, 10) + '. And of those who believe He said, ' + sq('apart from me, you are not able to do anything', 'John', 15, 5) + '. No man brings anyone into salvation. ' + sq('the Lord was adding the ones being saved daily to the assembly', 'Acts', 2, 47) + ', and')
+Q(S('1 Corinthians', 3, 6, 7))
+P('Whatever works a believer does, God does them, and no work of God is greater than God.')
+
+H('VII', 'Conclusion')
+P('Miles says God called her to do what God forbids a woman to do. She makes husband and wife mutually subject, blames Adam where God says the woman was deceived, has a man born again by his own invitation, confesses a creed of councils, and says we can do greater works than God. ' + sq('I do not permit a woman to teach', '1 Timothy', 2, 12) + '.')
+
+finish('krissy-miles', 'Adam Was Not Deceived: Pastor Krissy Miles On The Fallen State', 'Adam Was Not Deceived',
+       'The False Teaching Of Krissy Miles')

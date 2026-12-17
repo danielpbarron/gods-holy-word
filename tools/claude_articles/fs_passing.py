@@ -38,7 +38,7 @@ P('Adam was cursed for listening to his woman against God\'s command, not for li
 P('In ' + ep('403') + ', Peterson says God said ' + fq('that you should not trust an angry person, that an angry person is a murderer') + '. Solomon wrote, "Do not make friends with an owner of anger" (' + r('Proverbs', 22, 24) + '), and John wrote, "Everyone who hates his brother is a murderer" (' + r('1 John', 3, 15) + '). Neither says that anger is murder, and God Himself is angry (section III below).')
 P('In ' + ep('336') + ', after his guest names the sins of Romans 1, Peterson says, ' + fq('God doesn\'t call any of those things sins.') + ' But the law says,')
 Q(darwin('Leviticus', 18, 22))
-P('and Paul, "Do not be deceived. Neither sexually immoral ones, nor idolaters, nor adulterers, nor soft ones, nor men who lie with males ... will inherit God\'s kingdom" (' + r('1 Corinthians', 6, 9, '1 Corinthians 6:9-10') + '). See ' + FS('krissy-miles', 'The Sin Is The Lawlessness') + '.')
+P('and Paul, "Do not be deceived. Neither sexually immoral ones, nor idolaters, nor adulterers, nor soft ones, nor men who lie with males ... will inherit God\'s kingdom" (' + r('1 Corinthians', 6, 9, '1 Corinthians 6:9-10') + '). See ' + FS('krissy-miles', 'Adam Was Not Deceived') + '.')
 
 H('III', 'God Is Angry')
 P('Peterson teaches that all anger is of the devil, and several guests try to meet him halfway. In ' + ep('299') + ', a pastor says of God, ' + fq('I believe he has righteous, righteous indignation, not anger.') + ' In ' + ep('383') + ', a Christian speaker says, ' + fq('And so anger does not come from God if you\'re looking at scripture.') + ' In ' + ep('438') + ', John Fugelsang says of Jesus in the temple, ' + fq('even he had moments of outrage. But he wasn\'t angry.') + ' But the Scripture says plainly,')
@@ -94,10 +94,10 @@ P('In ' + ep('274') + ', the atheist Aron Ra says, ' + fq('So it was impossible 
 H('XII', 'The Other Articles')
 P('These episodes are answered in their own articles: '
   + ', '.join(FS(n, t) for n, t in [
-      ('kirt-schneider', 'The Blood Of The Covenant'), ('christian-democrats', 'Born From Above'), ('steve-wohlberg', 'To Depart And Be With Christ'),
+      ('kirt-schneider', 'Not Of The Will Of Man'), ('christian-democrats', 'Born From Above'), ('steve-wohlberg', 'To Depart And Be With Christ'),
       ('tovia-singer', 'Pierced For Our Transgressions'), ('satanist', 'The Fool Has Said'), ('garland-hunt', 'Let A Woman Learn In Quietness'),
-      ('male-witch', 'Gods That Are Demons'), ('john-west', 'The Head Of The Woman'), ('miguel-martinez', 'Through One Man'),
-      ('krissy-miles', 'The Sin Is The Lawlessness'), ('david-silverman', 'Without Excuse'), ('calvin-robinson', 'Make Yourself God'),
+      ('male-witch', 'Gods That Are Demons'), ('john-west', 'The Head Of The Woman'), ('miguel-martinez', 'From David\'s Seed'),
+      ('krissy-miles', 'Adam Was Not Deceived'), ('david-silverman', 'Without Excuse'), ('calvin-robinson', 'Make Yourself God'),
       ('stephen-gadberry', 'One Is Your Father'), ('gerson', 'He Wrote Concerning Me'), ('gerald-johnson', 'The Straw And The Wheat'),
       ('exorcist', 'With A Word'), ('buddhist-priest', 'No Other Name'), ('catholic-nun', 'Another Foundation'),
       ('dinesh-dsouza', 'All The High Mountains'), ('daniel-brandenburg', 'I Became Dead'), ('michael-lee', 'Soul For Soul'),

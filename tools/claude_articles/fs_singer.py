@@ -23,7 +23,7 @@ P('It does not forbid what God Himself provides. In the Torah God gave the blood
 Q(darwin('Leviticus', 17, 11))
 P('And in the prophets He says of His servant, "Yehvah has laid on him the iniquity of us all" (quoted at the top), and,')
 Q(rendering('', 'Isaiah', 53, 10))
-P('The Hebrew Bible Singer claims to follow says the very thing he calls cruel: "Yehvah was pleased to crush him." See ' + A('whatmustido', 'What Must I Do To Be Saved?') + ' and ' + FS('kirt-schneider', 'The Blood Of The Covenant') + '.')
+P('The Hebrew Bible Singer claims to follow says the very thing he calls cruel: "Yehvah was pleased to crush him." See ' + A('whatmustido', 'What Must I Do To Be Saved?') + ' and ' + FS('kirt-schneider', 'Not Of The Will Of Man') + '.')
 
 H('II', 'The Son And The Mediator')
 P('Singer says Jesus was the son of God')

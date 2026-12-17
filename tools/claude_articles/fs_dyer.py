@@ -11,13 +11,16 @@ IDOL = '<a href="../../atc/catholicism/#viii-idolatry">Roman Catholicism Leads t
 Q(darwin('Mark', 7, 7, 9))
 
 P('In April 2026 Jesse Lee Peterson had Jay Dyer, a writer and YouTuber who was raised Baptist and became Eastern Orthodox, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 449</a>). '
-  'Dyer explains why he believes the Orthodox Church is the true church: its tradition, its bishops, its liturgy, and its prayers to Mary and the saints. '
+  'Dyer says the Orthodox Church is the true church because of its fathers, its bishops and its unwritten tradition, that Mary is the Queen of Heaven and the new Ark of the Covenant and is deified, and that the saints in heaven pray for us. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
 H('I', '"They\'re The Successors To The Apostles"')
 P('Dyer says,')
 Q(fs('So if you read the church fathers after the apostles of the first, second and third century, whether it\'s Irenaeus or Cyprian or Ignatius or Clement, they all teach the same thing that we teach and they\'re the successors to the apostles.', 'Jay Dyer'))
 P('and that Paul ' + fq('established worship services for the church that are not directly written in scripture') + '. But a church cannot be proved true by its age or by a line of bishops. Jesus told the leaders of His own day, who had a far older line than any bishop, "in vain they worship me, teaching teachings, commandments of men" (quoted at the top). Paul warned, "Beware lest there will be anyone who carries you off as spoil through the philosophy and empty deceitfulness, according to the tradition of the men" (' + r('Colossians', 2, 8) + '). Even in the apostles\' own lifetime, wolves were rising up from among the elders (' + r('Acts', 20, 29, 30) + '). What the apostles taught is written, and the Scripture is "God-breathed" (' + r('2 Timothy', 3, 16) + '). Darwin has gone through the fathers Dyer names. See ' + FATHERS + '.')
+
+P('Dyer also says, ' + fq('There were good and bad bishops throughout the first thousand years of Christianity, so many of those Popes are saints in the Orthodox Church.') + ' and of himself, ' + fq('I think that the Orthodox Church, since I believe it\'s the true church, I think that it has the grace and the power that I was looking for in a lot of these other groups to actually change you.') + ' Grace is not kept in a church with an old name. It is at God\'s throne: ' + sq('Let us come near, therefore, with boldness to the throne of the grace, so that we may receive mercy and find grace for help at the right time', 'Hebrews', 4, 16) + '. And the traditions the apostles told men to hold were the ones ' + sq('which you were taught, whether through word or through our letter', '2 Thessalonians', 2, 15) + ', not services and prayers that appear in no writing of theirs.')
 
 H('II', '"Queen Of Heaven"')
 P('Asked where the Bible says Mary prays for us, Dyer answers,')
@@ -27,25 +30,26 @@ Q(rendering('', 'Revelation', 12, 1))
 P('The Scripture uses the words "queen of the heavens" for one thing only, the goddess that Judah burned incense to, the idolatry that brought Jerusalem down. The people answered Jeremiah,')
 Q(rendering('', 'Jeremiah', 44, 17))
 P('Mary herself said, "my spirit rejoices in God my Savior" (' + r('Luke', 1, 47) + '). She needed a Savior. When a woman cried out to Jesus, "Blessed is the womb which bore you," He answered, "Yet indeed, blessed are those who hear the word of God and keep it!" (' + r('Luke', 11, 27, 28) + ').')
-P('As for Revelation 5, the "golden bowls full of incense" are "the prayers of the saints" (' + r('Revelation', 5, 8) + '), offered up to God. Nothing there tells the living to pray to the dead. The law calls "a seeker to the dead ones" an abomination (' + r('Deuteronomy', 18, 11) + '), and "there is one God, and one mediator of God and men, a man, Christ Joshua" (' + r('1 Timothy', 2, 5) + '). See ' + IDOL + ', and ' + FS('catholic-nun', 'Another Foundation') + '.')
+P('Dyer says, ' + fq('So if the book of Revelation presents her in chapter 12 as Queen of Heaven, that\'s also Jesus saying she\'s the Queen of Heaven.') + ' The woman of Revelation 12 flees into the wilderness for ' + sq('a thousand two hundred and sixty days', 'Revelation', 12, 6) + ', and the dragon makes war ' + sq('with the rest of her seed, who keep the commandments of the God and have the testimony of Joshua', 'Revelation', 12, 17) + '. Jesus did not say there what Dyer says. See ' + IDOL + ', and ' + FS('catholic-nun', 'Another Foundation') + '.')
 
-H('III', '"Y\'all Cry Over Jesus"')
-P('Peterson mocks the Orthodox for weeping over the death of Christ every year, since Jesus is alive. Dyer answers that the point is to weep over the sins that put Him there. On this the Scripture is plain. As Jesus was led out to be crucified,')
-Q(darwin('Luke', 23, 27, 28))
-P('Christ, "rising from the dead, dies no more. Death no longer rules over him" (' + r('Romans', 6, 9) + '). Jesus told the women to weep for themselves, not for Him. Dyer\'s answer, that the tears are for sin, is closer to that than a yearly mourning over His death.')
+H('III', '"They Pray For Us"')
+P('Dyer says of Mary and the saints,')
+Q(fs('They are in our lives in a mystical, spiritual way, and so they pray for us.', 'Jay Dyer'))
+P('and, ' + fq('They intercede and they offer the prayers of God, the prayers of the saints to God.') + ' For proof he gives Hebrews 11, Revelation 5 through 8, and Amos: ' + fq('They believed that righteous men could intercede for other righteous men.'))
+P('Amos did pray, ' + sq('Lords Yehvih, forgive, please!', 'Amos', 7, 2) + ', and ' + sq('Yehvah relented concerning this', 'Amos', 7, 3) + '. But Amos was a living man praying to God. No one prayed to Amos. James says the same of the living: ' + sq('pray for one another', 'James', 5, 16) + '. In Revelation the ' + sq('golden bowls full of incense', 'Revelation', 5, 8) + ' are the prayers of the saints, and they go up ' + sq('before the God', 'Revelation', 8, 4) + '. Nothing there tells the living to speak to those who have died. Hebrews 11 says nothing of the dead praying, and Isaiah says, ' + sq('Abraham does not know us, and Israel does not acknowledge us', 'Isaiah', 63, 16) + '.')
+P('The law calls ' + sq('a seeker to the dead ones', 'Deuteronomy', 18, 11) + ' an abomination. And the one who intercedes in heaven is named:')
+Q(S('Hebrews', 7, 25))
+P(sq('there is one God, and one mediator of God and men, a man, Christ Joshua', '1 Timothy', 2, 5) + '.')
 
-H('IV', '"Jesus Said Anyone That Has Anger Is A Murderer"')
-P('Peterson tells Dyer,')
-Q(fs('Jesus said anyone that has anger is a murderer, and you should not trust an angry person.', 'Jesse Lee Peterson'))
-P('Dyer is right to answer, ' + fq('No, that\'s not what Jesus said.') + ' Jesus said,')
-Q(darwin('Matthew', 5, 22))
-P('"Vainly" angry. And it is John, not Jesus, who wrote that "Everyone who hates his brother is a murderer" (' + r('1 John', 3, 15) + '). God Himself is "a God who is indignant every day" (' + r('Psalms', 7, 11) + '), and Jesus was "looking around at them with anger" (' + r('Mark', 3, 5) + '). Peterson also says ' + fq('God did not give you emotions.') + ' But God "is love" (' + r('1 John', 4, 8) + '), God hates (' + r('Psalms', 5, 5) + '), and Jesus wept (' + r('John', 11, 35) + ').')
+H('IV', '"A New Ark Of The Covenant"')
+P('Dyer says,')
+Q(fs('And we believe that when Jesus went down into becoming incarnate in the womb of Mary, he chose her as a new Ark of the Covenant fulfilling the Old Testament Ark of the Covenant.', 'Jay Dyer'))
+P('No Scripture says so. Dyer builds it from likenesses he finds himself, three months in the hill country and a cloud overshadowing. When John sees the ark in heaven, it is not a woman: ' + sq('the ark of the covenant of the Lord was seen in his temple', 'Revelation', 11, 19) + '. And he says,')
+Q(fs('Well, Mary is going on and she\'s deified.', 'Jay Dyer'))
+P('Scripture says nothing of the kind about Mary. She called God her Savior, as quoted above, and Yehvah says, ' + sq('my glory I will not give to another', 'Isaiah', 42, 8) + '.')
 
-H('V', '"Nowhere In The Bible Where He Said, I Am God"')
-P('Peterson presses his usual point, ' + fq('But nowhere in the Bible where he said, I am God.') + ' Dyer answers with the Angel who bore God\'s name (' + r('Exodus', 23, 21) + ') and with Thomas, who said to the risen Jesus, "My Lord and My God!" (' + r('John', 20, 28) + '). Jesus did not correct him. And the Father says to the Son, "Your throne, the God, is forever and ever" (' + r('Hebrews', 1, 8) + '). See ' + FS('theo-kousouli', 'Before Abraham Was, I Am') + '.')
-
-H('VI', 'Conclusion')
-P('Dyer looked for the oldest church and found one that prays to a "Queen of Heaven," a name the Bible gives only to an idol. Peterson sees the problem with Mary but then misquotes Jesus on anger and denies that Jesus is God. The answer to both is the written word: "Well do you leave the commandent of God, so that you might keep your tradition" (' + r('Mark', 7, 9) + ').')
+H('V', 'Conclusion')
+P('Dyer looked for the oldest church and found one that calls Mary "Queen of Heaven," a name the Bible gives only to an idol, that prays to the dead, and that rests on fathers and traditions instead of what is written. ' + sq('Well do you leave the commandent of God, so that you might keep your tradition', 'Mark', 7, 9) + '.')
 
 finish('jay-dyer', 'Queen Of The Heavens: Jay Dyer On The Fallen State', 'Queen Of The Heavens',
-       'An Orthodox Christian On Tradition, Mary And The Saints, And Jesse Lee Peterson')
+       'The False Teaching Of Jay Dyer')
