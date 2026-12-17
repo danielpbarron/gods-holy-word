@@ -52,4 +52,4 @@ H('V', 'Conclusion')
 P('Dyer looked for the oldest church and found one that calls Mary "Queen of Heaven," a name the Bible gives only to an idol, that prays to the dead, and that rests on fathers and traditions instead of what is written. ' + sq('Well do you leave the commandent of God, so that you might keep your tradition', 'Mark', 7, 9) + '.')
 
 finish('jay-dyer', 'Queen Of The Heavens: Jay Dyer On The Fallen State', 'Queen Of The Heavens',
-       'The False Teaching Of Jay Dyer')
+       'The Errors Of Jay Dyer')

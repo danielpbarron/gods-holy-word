@@ -56,4 +56,4 @@ H('VIII', 'Conclusion')
 P('Greenberg wants peace among the faiths, and he hopes the Jewish people, and all people, can come to the Father without the Son. Paul hoped for something better for them: that they would not "continue in the unbelief," and be grafted in again.')
 
 finish('arik-greenberg', 'Grafted In Again: Dr. Arik Greenberg On The Fallen State', 'Grafted In Again',
-       'The False Teaching Of Arik Greenberg')
+       'The Errors Of Arik Greenberg')

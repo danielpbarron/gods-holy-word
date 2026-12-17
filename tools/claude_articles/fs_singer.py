@@ -61,4 +61,4 @@ H('VI', 'Conclusion')
 P('Singer rejects the New Testament, and so he must also reject the servant whom "Yehvah was pleased to crush," the son whom the nations must kiss, the prophet like Moses, and the God who circumcises the heart. He turns Jews away from the only one who was "pierced for our transgressions."')
 
 finish('tovia-singer', 'Pierced For Our Transgressions: Rabbi Tovia Singer On The Fallen State', 'Pierced For Our Transgressions',
-       'The False Teaching Of Tovia Singer')
+       'The Errors Of Tovia Singer')

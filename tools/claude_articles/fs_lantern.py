@@ -67,4 +67,4 @@ H('IX', 'Conclusion')
 P('Ali came to show that Jesus is only a prophet. But the Psalm he quoted answers him: "You are my son. Today I have begotten you." No messenger, no prophet, and no other son was ever called that, and "Everyone who denies the son does not have the father either."')
 
 finish('muslim-lantern', 'Today I Have Begotten You: The Muslim Lantern On The Fallen State', 'Today I Have Begotten You',
-       'The False Teaching Of Muhammed Ali, The Muslim Lantern')
+       'The Errors Of Muhammed Ali, The Muslim Lantern')

@@ -59,4 +59,4 @@ H('VIII', 'Conclusion')
 P('Mark Gerson says God was right, and so He was. But the Torah he praises points to the prophet like Moses, the Hebrew Bible his wife reads puts the wife under her husband, and the new covenant they call another faith was promised to the house of Israel. The Messiah they wait for has come. "If you were believing Moses, you would be believing me."')
 
 finish('gerson', 'He Wrote Concerning Me: Mark And Rabbi Erica Gerson On The Fallen State', 'He Wrote Concerning Me',
-       'The False Teaching Of Mark And Erica Gerson')
+       'The Errors Of Mark And Erica Gerson')

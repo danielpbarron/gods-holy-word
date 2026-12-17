@@ -54,4 +54,4 @@ H('VII', 'Conclusion')
 P('Silverman admits, ' + fq('I\'m super envious of the fact that believers have this peace of mind that I wish I had, man.') + ' He has put his finger on it. "\'There is no peace,\' says my Gods, \'for the wicked\'" (' + r('Isaiah', 57, 21) + '). He says he lacks evidence, but the Scripture says he is "without excuse." "The fool has said in his heart, \'There is no Gods\'" (' + r('Psalms', 14, 1) + '). See ' + FS('satanist', 'The Fool Has Said') + '.')
 
 finish('david-silverman', 'Without Excuse: Atheist David Silverman On The Fallen State', 'Without Excuse',
-       'The False Teaching Of David Silverman')
+       'The Errors Of David Silverman')

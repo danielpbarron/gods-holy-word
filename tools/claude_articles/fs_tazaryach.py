@@ -52,4 +52,4 @@ H('VII', 'Conclusion')
 P('Tazaryach gives black men an identity built on bloodline, a salvation built on law, and a God who loves one race. But God does not count His children by the flesh: "not the children of the flesh, these are children of the God. But, the children of the promise are considered for seed."')
 
 finish('hebrew-israelite', 'Children Of The Promise: Captain Tazaryach On The Fallen State', 'Children Of The Promise',
-       'The False Teaching Of Captain Tazaryach')
+       'The Errors Of Captain Tazaryach')

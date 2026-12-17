@@ -62,4 +62,4 @@ H('VIII', 'Conclusion')
 P('Garcia reads the Bible through the eyes of the poor and finds a God who sides with the poor, loves everyone the same, made men homosexual on purpose, marched with the rioters, and has not said what He approves. The God of the Bible judges without favoring the poor or the great, hates workers of iniquity, gives men over to their lusts as punishment, knows a child in the womb, and has spoken.')
 
 finish('damon-garcia', 'You Shall Not Favor The Poor: Damon Garcia On The Fallen State', 'You Shall Not Favor The Poor',
-       'The False Teaching Of Damon Garcia')
+       'The Errors Of Damon Garcia')

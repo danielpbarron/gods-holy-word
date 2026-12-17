@@ -49,4 +49,4 @@ H('VII', 'Conclusion')
 P('Rizza wants Islam and the Bible to agree, but they cannot agree about who Jesus is. The Bible says He is the only begotten Son of God, and that "the God has sent his only begotten son into the world, so that we might live through him" (' + r('1 John', 4, 9) + '). A prophet who was only "a son" could not do that.')
 
 finish('rizza-islam', 'The Only Begotten Son: Rizza Islam On The Fallen State', 'The Only Begotten Son',
-       'The False Teaching Of Rizza Islam')
+       'The Errors Of Rizza Islam')

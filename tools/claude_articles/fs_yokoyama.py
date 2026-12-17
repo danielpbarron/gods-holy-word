@@ -58,4 +58,4 @@ H('VIII', 'Conclusion')
 P('Yokoyama is gracious, and he admits that the age of the Dharma and the coming Buddha are "more like a myth." But a self that is partly God, a Satan who is only a mood, images on every corner, and a Buddha yet to come cannot save anyone. "The salvation is not in any other."')
 
 finish('buddhist-priest', 'No Other Name: A Buddhist Priest On The Fallen State', 'No Other Name',
-       'The False Teaching Of Gyokei Yokoyama')
+       'The Errors Of Gyokei Yokoyama')
