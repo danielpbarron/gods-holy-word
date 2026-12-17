@@ -9,7 +9,8 @@ EPU = episode('350')
 Q(darwin('Exodus', 21, 22, 23))
 
 P('In March 2024 Jesse Lee Peterson had Michael Lee, the author of <i>The Abortion Bible</i>, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 350</a>). '
-  'Lee calls himself a Christian and says he supports abortion when a woman chooses it. Peterson asks him again and again whether God or Satan moves a woman to kill the child in her womb. '
+  'Lee calls himself a Christian and says he supports abortion when a woman chooses it. He says the Bible is silent on it, that God gave women free agency, that there are many truths, that God\'s word is open to different interpretations, and that marriage is a partnership with no head. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
 H('I', '"There Is No Verse That Says, Thus Sayeth The Lord"')
@@ -36,8 +37,18 @@ P('God lets men do evil, but He never gave anyone the right to it. When He set t
 Q(darwin('Deuteronomy', 30, 19))
 P('Lee says he would support even his own wife\'s choice to abort, and that ' + fq('Everybody is against abortion.') + ' But no one is against a thing he would let his own child die by. "Behold, sons are an inheritance from Yehvah, the fruit of the womb is a reward" (' + r('Psalms', 127, 3) + ').')
 
-H('IV', 'Conclusion')
-P('Peterson is right that God did not give a woman permission to kill the child He put in her womb. Lee is wrong that the Bible is silent. It says "You shall not kill," and it calls the unborn child a soul and a baby. And "whoever sheds the Adam\'s blood, by the Adam his blood shall be shed" (' + r('Genesis', 9, 6) + ').')
+H('IV', '"There Are Many Truths"')
+P('Asked what is important to him, Lee says objective truth, and then,')
+Q(fs('There is your truth, there is my truth, there is objective truth, there is somebody else\'s truth, and so everybody comes at things differently.', 'Michael Lee'))
+P('and of a word of Scripture Peterson brings him, ' + fq('No, I just think it\'s open to different interpretations.') + ' But there is not my truth and your truth. Jesus said to the Father, ' + sq('Your word is truth.', 'John', 17, 17) + ' And the Scripture ' + sq('does not come of one\'s own interpretation', '2 Peter', 1, 20, 21) + '. Those who make it mean what they need it to mean ' + sq('twist, as also the rest of the writings, unto their own destruction', '2 Peter', 3, 16) + '. He says God ' + fq('has given them the right to be able to determine their own path in life') + '. That is the rule of the days of the judges: ' + sq('Each did the right in his eyes.', 'Judges', 21, 25))
+
+H('V', '"I Believe In Partnership"')
+P('Asked again and again whether he believes in the order of God, Christ over man and man over woman, Lee answers each time, ' + fq('I believe in partnership.') + ' and says,')
+Q(fs('Well, I think it\'s equal. I think God made Adam and Eve. He didn\'t make just Eve to be a servant.', 'Michael Lee'))
+P('God made the woman for the man: ' + sq('I will make for him a helper as his opposite.', 'Genesis', 2, 18) + ' And ' + sq('the husband is head of the wife, as also the Christ is head of the assembly', 'Ephesians', 5, 23) + '. A man who will not be the head of his wife will not tell her she may not kill his child. The two errors go together.')
+
+H('VI', 'Conclusion')
+P('Lee is wrong that the Bible is silent. It says "You shall not kill," and it calls the unborn child a soul and a baby. He has many truths because he will not have the one. And "whoever sheds the Adam\'s blood, by the Adam his blood shall be shed" (' + r('Genesis', 9, 6) + ').')
 
 finish('michael-lee', 'Soul For Soul: Michael Lee On The Fallen State', 'Soul For Soul',
-       'A "Pro-Choice Christian" On Abortion And The Bible')
+       'The False Teaching Of Michael Lee')

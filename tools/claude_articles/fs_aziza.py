@@ -9,33 +9,47 @@ POLY = '<a href="../../atc/polygamy/">Polygamy</a>'
 POLY2 = '<a href="../../atc/polygamy/#ii-polygamy-was-governed">Polygamy, section II, "Polygamy Was Governed"</a>'
 HELL = '<a href="../../atc/hell/#i-the-place">Hell, section I, "The Place"</a>'
 
-Q(rendering('', 'Hebrews', 9, 27))
+Q(S('Galatians', 1, 8))
 
 P('In February 2024 Jesse Lee Peterson had Aziza, a Muslim woman in a polygamous marriage and the founder of CollectivelyMarried.com, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 347</a>). '
-  'She explains why Islam lets a man have up to four wives but a woman only one husband. Peterson says God allows a man only one wife, and when Aziza asks about the day of judgment, he answers that there is no such thing as death. '
+  'She says that God sent Judaism, then Jesus as a prophet, then Muhammad, that the Quran came down from God, that Jews, Christians and Muslims all believe in the same God, that God lets a man have four wives, and that her husband will be her husband in the next world. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
-H('I', '"God Said That In The Quran"')
-P('Aziza says she can have only one husband while her husband can have up to four wives ' + fq('Because God said so.') + ', and when Peterson asks where, ' + fq('God said that in the Quran.') + ' In the exchange that follows (the transcription does not mark who is speaking), one says,')
-Q(fs('God doesn\'t say that men should have more than one wife. He said only have one. He says that in the Bible. I know in the Old Testament, He says you can have four if you treat them fairly.', 'Jesse Lee Peterson and Aziza'))
-P('The Bible says neither thing. It never says "only have one," and it never says "four." The number four comes from the Quran. What the Bible does say is that a man had more than one wife without God calling it sin. God\'s law governs it:')
+H('I', '"He Sent Down The Prophet Muhammad"')
+P('Aziza explains why she is a Muslim:')
+Q(fs('He sent down Jesus peace be upon him We see him as a prophet to bring people back to the message of God and that was Christianity And then again, when people kind of lost their way, he sent down the Prophet Muhammad peace be upon him.', 'Aziza'))
+P('But Jesus is not one prophet in a line, to be followed by another. God spoke by the prophets, and then ' + sq('upon the last of these days spoke to us in a son, whom he set heir of all things', 'Hebrews', 1, 1, 2) + '. After the Son there is no one greater to send. The faith was ' + sq('once for all delivered to the saints', 'Jude', 1, 3, ref='Jude 3') + ', and the apostles said ahead of time what to do with any later message, even one brought by a messenger out of heaven (quoted at the top). See ' + FS('rizza-islam', 'The Only Begotten Son') + ' and ' + FS('muslim-lantern', 'Today I Have Begotten You') + '.')
+
+H('II', '"God Said That In The Quran"')
+P('Aziza speaks of the Quran as God\'s own word: ' + fq('The Quran came down at a specific time to the prophet, right?') + ' Asked why she may have one husband and he four wives, she says ' + fq('Because God said so.') + ', and when Peterson asks where, ' + fq('God said that in the Quran.') + ' But God did not say it there. His words are in the writings He breathed (' + r('2 Timothy', 3, 16) + '), which were complete before Muhammad was born. ' + sq('Your word is truth.', 'John', 17, 17) + ' A book that denies the Son is not from the Father (' + r('1 John', 2, 23) + '). God does send strong delusion (' + r('2 Thessalonians', 2, 11) + '), but not as His word. See ' + A('deception', 'Yehvah Is The Cause of Deception') + '.')
+
+H('III', '"All Of Us Believe In The Same God"')
+P('Aziza says,')
+Q(fs('And I truly believe that all of us believe in the same God, you know, and so I don\'t see you different.', 'Aziza'))
+P('But she has just said that Jesus is a prophet and not the Son. ' + sq('Everyone who denies the son does not have the father either.', '1 John', 2, 22, 23, ref='1 John 2:23') + ' The God of the Bible has a son, and the god of the Quran does not. They are not the same.')
+
+H('IV', '"You Can Have Four If You Treat Them Fairly"')
+P('Peterson tells her that God said a man is to have only one wife. Aziza answers,')
+Q(fs('I know in the Old Testament, He says you can have four if you treat them fairly.', 'Aziza'))
+P('The Old Testament does not say that. The number four comes from the Quran. What the Bible does say is that a man had more than one wife without God calling it sin. God\'s law governs it:')
 Q(darwin('Deuteronomy', 21, 15))
 P('and "If he takes another woman for himself, he shall not diminish her meat, her covering, and her cohabitation" (' + r('Exodus', 21, 10) + '). The king was not to "multiply for himself women" (' + r('Deuteronomy', 17, 17) + '), yet David had many wives, and God says of him,')
 Q(darwin('1 Kings', 15, 5))
-P('Aziza is right on one point: a woman may have only one husband. "So then, while the man lives, she will be called an adulteress, if she becomes another man\'s" (' + r('Romans', 7, 3) + '). See ' + POLY + ' and ' + POLY2 + '.')
+P('Aziza is right on one point: a woman may have only one husband. ' + sq('while the man lives, she will be called an adulteress, if she becomes another man\'s', 'Romans', 7, 2, 3, ref='Romans 7:3') + '. But she has the right thing from the wrong book, and with it a number God never gave. See ' + POLY + ' and ' + POLY2 + '.')
 
-H('II', '"There\'s No Such Thing As Death"')
-P('When Aziza asks about the day of judgment, Peterson says,')
-Q(fs('The earth is never gonna end and we\'re never gonna die. What about all the people that have all said that? There\'s only one death and that is the death of the ego, the fossil. But we never die, we leave the body at some point, but we never die. There\'s no such thing as death. Death is just a word.', 'Jesse Lee Peterson'))
-P('and that a man who still has anger will ' + fq('live a life of anger, of hell, right here on earth') + '. But death is not just a word. God said to Adam, "dust you are, and to dust you shall return" (' + r('Genesis', 3, 19) + '), and Paul says,')
-Q(darwin('Romans', 5, 12))
-P('"For the wages of the sin is death, but the gift of the God is eternal life in Christ Joshua our lord" (' + r('Romans', 6, 23) + '). After death comes judgment (quoted at the top), and hell is not "right here on earth." The rich man died and was buried, "And in Hades, lifting up his eyes, being in torment, he sees Abraham from a distance" (' + r('Luke', 16, 23) + '). And the earth will end: "the heavens will pass away with a rushing noise, and elements, burning, will be dissolved, and earth and the works in it will be burned up" (' + r('2 Peter', 3, 10) + '). Jesus said, "The heavens and the earth will pass away, but my words will by no means pass away" (' + r('Matthew', 24, 35) + '). See ' + HELL + ' and ' + FS('psychic', 'Appointed Once To Die') + '.')
+H('V', '"Kind Of Like Emotions"')
+P('Asked how God speaks to her, Aziza says,')
+Q(fs('God speaks to us, we call it wahi, which is kind of like emotions, right? Like you feel at peace with certain people and some people you look at them and you\'re like, that\'s the devil.', 'Aziza'))
+P('She says she found her way back to Islam the same way: ' + fq('And I found peace in Islam') + '. But a feeling of peace is not the voice of God. ' + sq('He who trusts in his own heart is a fool', 'Proverbs', 28, 26) + ', and ' + sq('There is a way that seems right before a man, but its end is the ways of death.', 'Proverbs', 14, 12))
 
-H('III', '"He Sent Down The Prophet Muhammad"')
-P('Aziza says God sent Judaism, then Jesus as a prophet, and then, ' + fq('when people kind of lost their way, he sent down the Prophet Muhammad peace be upon him') + '. But the apostles said ahead of time what to do with any later message: "But even if we, or a messenger out of heaven, should preach a good news to you contrary to what we preached to you, let him be accursed" (' + r('Galatians', 1, 8) + '). Jesus is not one prophet in a line. He is God\'s only begotten Son. See ' + FS('rizza-islam', 'The Only Begotten Son') + '.')
+H('VI', '"In The Next World"')
+P('Aziza says of her husband,')
+Q(fs('Even if he passed away, I wouldn\'t find another husband because I really believe this is my husband on this earth and in the next world, insha\'Allah.', 'Aziza'))
+P('But death ends a marriage (' + r('Romans', 7, 2) + '), and Jesus said, ' + sq('in the resurrection neither do they marry nor are they given in marriage', 'Matthew', 22, 30) + '. What comes after death is not a household. ' + sq('it is appointed to men once to die, and after this judgment', 'Hebrews', 9, 27) + '. See ' + HELL + '.')
 
-H('IV', 'Conclusion')
-P('Peterson calls polygamy something God forbids, and Aziza says God limits it to four; the Bible says neither. But the greater error is Peterson\'s: that "there\'s no such thing as death." "It is appointed to men once to die, and after this judgment."')
+H('VII', 'Conclusion')
+P('Aziza is modest and devoted to her husband, and she honors a book she believes God sent down. But it came six hundred years after the faith was once for all delivered, and it denies the Son. "Even if we, or a messenger out of heaven, should preach a good news to you contrary to what we preached to you, let him be accursed."')
 
-finish('aziza', 'Death Is Not Just A Word: Aziza On The Fallen State', 'Death Is Not Just A Word',
-       'A Muslim Polygamist On Plural Marriage, And Jesse Lee Peterson On Death')
+finish('aziza', 'A Messenger Out Of Heaven: Aziza On The Fallen State', 'A Messenger Out Of Heaven',
+       'The False Teaching Of Aziza')

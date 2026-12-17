@@ -9,7 +9,8 @@ EPU = episode('229')
 Q(darwin('Matthew', 8, 16))
 
 P('In July 2021 Jesse Lee Peterson had Carlos Oliveira, a deliverance minister who calls himself an exorcist, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 229</a>). '
-  'Oliveira says that after he was saved he found he had many demons in him, that demons leave through the mouth, the ears, vomiting or yawning, that he can cast demons out of his son and his wife because they are under his authority, and that the real man is a spirit and not his flesh. '
+  'Oliveira says that after he was saved he found he had many demons in him, that demons leave through the mouth, the ears, vomiting or yawning, that he can cast demons out of his son and his wife because they are under his authority, that God is not seen because He is a spirit, and that the real man is a spirit and not his flesh. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
 H('I', '"I Found Out That I Had A Lot Of Demons In Me"')
@@ -35,8 +36,15 @@ P('But God "formed the man, dust from the ground, and breathed in his nostrils t
 Q(darwin('Luke', 24, 39))
 P('See <a href="../../atc/lordisaman/#vii-god-s-soul-god-s-blood">The Lord Is A Man of War, section VII</a>.')
 
-H('IV', 'Conclusion')
+H('IV', '"Because God Is A Spirit"')
+P('Asked why Jesus is not seen, Oliveira says, ' + fq('Because he\'s a spirit.') + ' and of God,')
+Q(fs('Okay why is that that you don\'t see God because God is a spirit unless he wants to reveal himself to you', 'Carlos Oliveira'))
+P('But the risen Jesus said the opposite of Himself, that a spirit does not have flesh and bones as He has (quoted above). And God has been seen, and He has feet:')
+Q(S('Exodus', 24, 10, 11))
+P('Jesus said, ' + sq('He who has seen me has seen the father.', 'John', 14, 9) + ' See ' + A('lordisaman', 'The LORD Is A Man') + '.')
+
+H('V', 'Conclusion')
 P('Oliveira has seen real evil, and Peterson rightly asks him about the anger that drove him to beat his wife and children. But the cure the Scripture gives is not a minister who drives out demons through coughing and yawning. It is God, who delivers a man "out of the authority of the darkness" and makes him His temple.')
 
 finish('exorcist', 'With A Word: Exorcist Carlos Oliveira On The Fallen State', 'With A Word',
-       'Oliveira On Demons In Christians, Deliverance, And The Spirit')
+       'The False Teaching Of Carlos Oliveira')
