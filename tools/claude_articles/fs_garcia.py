@@ -11,7 +11,8 @@ HOMO = '<a href="../../atc/homosexuality/#ii-homosexuality-is-evil">Homosexualit
 Q(darwin('Exodus', 23, 2, 3))
 
 P('In January 2021 Jesse Lee Peterson had Damon Garcia, a YouTuber who calls himself a Christian socialist, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 204</a>). '
-  'Garcia grew up Pentecostal and once trained to be a pastor. He now follows "liberation theology," and says it saved his faith. He tells Peterson that God made some people homosexual, that the Old Testament says life begins at first breath, and that Jesus Himself rioted. '
+  'Garcia grew up Pentecostal and once trained to be a pastor. He now follows "liberation theology," and says it saved his faith. He tells Peterson that God made some people homosexual, that the Old Testament says life begins at first breath, that he cannot say what is fine with God, and that Jesus Himself rioted. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
 H('I', '"From The Perspective Of The Poor And The Oppressed"')
@@ -20,12 +21,10 @@ Q(fs('theology is simply interpreting the Bible and theology from the perspectiv
 P('and, ' + fq('But when I look at the Bible, the whole thing is written from the perspective of the poor and the oppressed.') + ' But God\'s law forbids exactly that tilt. "You shall not favor the poor in his dispute" (quoted at the top). And again:')
 Q(darwin('Leviticus', 19, 15))
 P('Jesus did say, "Blessed are the poor, because yours is the kingdom of God" (' + r('Luke', 6, 20) + '), and "woe to you who are rich, for you receive your comfort" (' + r('Luke', 6, 24) + '). Garcia reads this as ' + fq('God\'s way of saying that God is on the side of the poor') + '. But the kingdom Jesus offered the poor is not a share of anyone\'s goods. "My kingdom is not out of this world," He told Pilate (' + r('John', 18, 36) + '). A poor man who hates God is not blessed for being poor.')
-P('Garcia also says, ' + fq('I think God loves everyone equally.') + ' Scripture says otherwise: "The Jacob I loved, and the Esau I hated" (' + r('Romans', 9, 13) + '), and to God, "You hate all workers of iniquity" (' + r('Psalms', 5, 5) + '). See ' + HATES + '.')
+P('Garcia also says, ' + fq('I think God loves everyone equally.') + ' God does love the world (' + r('John', 3, 16) + '), but not all equally: "The Jacob I loved, and the Esau I hated" (' + r('Romans', 9, 13) + '), and to God, "You hate all workers of iniquity" (' + r('Psalms', 5, 5) + '). See ' + HATES + '.')
 
-H('II', '"Who Want A Poor And Oppressed God?"')
-P('Peterson pushes back on Garcia\'s claim that Jesus was poor:')
-Q(fs('But God, nor his son are poor and oppressed. Who want a poor and oppressed God?', 'Jesse Lee Peterson'))
-P('Here Garcia has the better of it. Jesus said of Himself, "The foxes have holes and the birds of heaven nests, but the son of the man has no where he may lay his head" (' + r('Matthew', 8, 20) + '). Paul wrote,')
+H('II', '"Not To Privatize Them"')
+P('Garcia says that Jesus was poor, and in that he is right. Jesus said of Himself, "The foxes have holes and the birds of heaven nests, but the son of the man has no where he may lay his head" (' + r('Matthew', 8, 20) + '). Paul wrote,')
 Q(rendering('', '2 Corinthians', 8, 9))
 P('But Paul says why He became poor: "for your sakes," "so that you through his poverty might become rich." That is grace to sinners, not a program for dividing property. Garcia says God put the earth\'s resources here ' + fq('so that people may have them not to Privatize them and hoard resources and keep them from others') + '. Yet God\'s law says, "You shall not steal" (' + r('Exodus', 20, 15) + '), which assumes that what a man owns is his. When Ananias sold his land and lied about the price, Peter did not tell him his land had belonged to everyone. He said, "Was it not remaining to you when it was remaining, and when sold, was it in your authority?" (' + r('Acts', 5, 4) + '). And Paul commanded "that if anyone does not want to work, neither let him eat" (' + r('2 Thessalonians', 3, 10) + ').')
 
@@ -50,8 +49,17 @@ P('The verse usually cited for this is the making of Adam: Yehvah Gods "breathed
 Q(darwin('Luke', 1, 41, 44))
 P('A baby who leaps for joy before he has breathed is alive. And the law says that if men fight and strike a pregnant woman "and if there is harm, then you shall give soul for soul" (' + r('Exodus', 21, 23) + '). See ' + FS('michael-lee', 'Soul For Soul') + '. Garcia also imagines a God who looks at what men fuss over and says ' + fq('I don\'t care') + '. But "Gods is a righteous judge, and a God who is indignant every day" (' + r('Psalms', 7, 11) + ').')
 
-H('VI', 'Conclusion')
-P('Garcia reads the Bible through the eyes of the poor and finds a God who sides with the poor, loves everyone the same, made men homosexual on purpose, and marched with the rioters. The God of the Bible judges without favoring the poor or the great, hates workers of iniquity, gives men over to their lusts as punishment, and knows a child in the womb. Peterson is right to reject Garcia\'s politics, but wrong to say that God\'s Son was never poor. He was poor "for your sakes" (' + r('2 Corinthians', 8, 9) + ').')
+H('VI', '"I Can\'t Say What\'s Fine With God"')
+P('Peterson asks Garcia, who has said he is a preacher, why he cannot say what God approves. Garcia answers,')
+Q(fs('Because I think there\'s a lot that we don\'t know. And I think it\'s irresponsible to tell people that I know exactly all the things God\'s okay with and exactly all the things God\'s not okay with.', 'Damon Garcia'))
+P('But God has said what He is not okay with, and in a list: ' + sq('Do not be deceived. Neither sexually immoral ones, nor idolaters, nor adulterers, nor soft ones, nor men who lie with males, nor covetous ones, nor thieves, nor drunkards, not revilers, not swindlers will inherit God\'s kingdom.', '1 Corinthians', 6, 9, 10) + ' A preacher who does not know is not a preacher. ' + sq('If they do not speak according to this word, it is because there is no dawn for them.', 'Isaiah', 8, 20))
+P('Garcia explains away what has been taught against homosexuality: ' + fq('the church has reflected the values of whatever society that it was in and then theologically justified those secular societal values') + '. That is true of many churches, and it is true of the ones he now praises as ' + fq('fully affirming of LGBTQ people') + ', which reflect the society of this day. But the commandment did not come from a society. It came from God at Sinai, and He gave it to a people who were to be unlike every nation around them (' + r('Leviticus', 18, 3) + '; ' + r('Leviticus', 18, 22) + ').')
+
+H('VII', '"God\'s Children That Are Loved"')
+P('Garcia says of the oppressed that ' + fq('we are actually free and children of God and worthy of love and belonging and worthy of justice') + '. But no one is a child of God for being oppressed, and no one is worthy. Children of God are those who receive Christ, ' + sq('born not of blood, nor of the will of the flesh, nor of the will of man, but of God', 'John', 1, 13) + '. And the man who commits sin is not free: ' + sq('everyone who practices sin is a slave of sin', 'John', 8, 34) + '.')
+
+H('VIII', 'Conclusion')
+P('Garcia reads the Bible through the eyes of the poor and finds a God who sides with the poor, loves everyone the same, made men homosexual on purpose, marched with the rioters, and has not said what He approves. The God of the Bible judges without favoring the poor or the great, hates workers of iniquity, gives men over to their lusts as punishment, knows a child in the womb, and has spoken.')
 
 finish('damon-garcia', 'You Shall Not Favor The Poor: Damon Garcia On The Fallen State', 'You Shall Not Favor The Poor',
-       'A Christian Socialist On Liberation Theology, And Jesse Lee Peterson')
+       'The False Teaching Of Damon Garcia')

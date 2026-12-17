@@ -31,8 +31,8 @@ Q(rendering('', 'Ephesians', 5, 22, ref='Ephesians 5:22-24'))
 P('"In everything." The husband\'s love is his own duty, not a condition on his wife\'s. She is to be subject to him "even if some disobey the word" (' + r('1 Peter', 3, 1) + '). West is right that a wife must not obey her husband against God (' + r('Acts', 5, 29) + '), but Peterson is right that the order is God, Christ, man, woman (quoted at the top). See ' + '<a href="../../atc/women/#iii-submission">Scriptural View Of Women, section III</a>.')
 
 H('III', '"Satan Isn\'t The God Of Women"')
-P('Peterson asks whether ' + fq('Satan is the woman\'s God') + ', and West answers,')
-Q(fs('Satan isn\'t the God of women and the real God, the God of men.', 'John G. West'))
+P('Peterson asks whether ' + fq('Satan is the woman\'s god', 'Satan is the woman\'s God') + ', and West answers,')
+Q(fs('Satan isn\'t the god of women and the real God, the God of men.', 'John G. West', 'Satan isn\'t the God of women and the real God, the God of men.'))
 P('Here West is right. "For just as in the Adam all die, so also in the Christ all will be made alive" (' + r('1 Corinthians', 15, 22) + '). Satan is "the god of this age" for all who do not believe, men and women alike (' + r('2 Corinthians', 4, 4) + '). See ' + FS('garland-hunt', 'Let A Woman Learn In Quietness') + ', section III, where Peterson puts the same question to Bishop Garland Hunt.')
 
 H('IV', 'The "Obsolete Testament"')

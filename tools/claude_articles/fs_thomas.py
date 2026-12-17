@@ -29,8 +29,15 @@ P('Asked plainly, Thomas says, ' + fq('I am a homosexual pastor, yes.') + ' But 
 Q(darwin('Romans', 1, 26, 27))
 P('"Do not be deceived. Neither sexually immoral ones, nor idolaters, nor adulterers, nor soft ones, nor men who lie with males ... will inherit God\'s kingdom" (' + r('1 Corinthians', 6, 9, '1 Corinthians 6:9-10') + '). God does change men from this: "And these things some of you were. But you were washed" (' + r('1 Corinthians', 6, 11) + '). An overseer is to be "a man of one woman" (' + r('1 Timothy', 3, 2) + '). See ' + HOMO + '.')
 
-H('IV', 'Conclusion')
+H('IV', '"On The Level That We Know God"')
+P('Peterson says that those who do not believe in the real God have a god of their own imagination. Thomas answers, ' + fq('I wouldn\'t say that. I would say that we experience God on the level that we know God.') + ' He speaks of a man who has never been told of ' + fq('the ideology of God that is created here in Western culture') + '. But God is not an ideology created in any culture, and the nations that do not know Him are not knowing Him at another level. They ' + sq('changed the glory of the incorruptible God into a likeness of an image of corruptible man and birds and four footed animals and crawling creatures', 'Romans', 1, 21, 23) + ', and ' + sq('the God now commands all men everywhere to repent', 'Acts', 17, 30) + '.')
+
+H('V', '"If We Accept Christ Back Into Our Hearts"')
+P('Asked whether a man can overcome his fallen state, Thomas says, ' + fq('It is possible to overcome that fallen state if we accept Christ back into our hearts.') + ' But Christ was never in the heart of a fallen man to be accepted back, and no man comes by his own accepting:')
+Q(S('John', 6, 44))
+
+H('VI', 'Conclusion')
 P('Thomas needs a God who will not call him to change, so he imagines a God who can be anything. But the God of the Bible is not shaped by what men need. "You thought that I was altogether like you. I will rebuke you and set it in order before your eyes."')
 
 finish('curt-thomas', 'A Man Of War: Pastor Curt D. Thomas On The Fallen State', 'A Man Of War',
-       'A Homosexual Pastor On Whether God Can Be Whatever We Need Him To Be')
+       'The False Teaching Of Curt D. Thomas')
