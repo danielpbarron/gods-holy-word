@@ -51,4 +51,4 @@ H('VI', 'Conclusion')
 P('Lee is wrong that the Bible is silent. It says "You shall not kill," and it calls the unborn child a soul and a baby. He has many truths because he will not have the one. And "whoever sheds the Adam\'s blood, by the Adam his blood shall be shed" (' + r('Genesis', 9, 6) + ').')
 
 finish('michael-lee', 'Soul For Soul: Michael Lee On The Fallen State', 'Soul For Soul',
-       'The False Teaching Of Michael Lee')
+       'The Errors Of Michael Lee')

@@ -60,4 +60,4 @@ H('VIII', 'Conclusion')
 P('Kousouli believes Jesus is God, but he rests it on what his church taught him, and from the same church, his practice, and his patients he has taken much that the Scripture does not say. The answer is in the Scripture, where he would not go: "before Abraham was, I am."')
 
 finish('theo-kousouli', 'Before Abraham Was, I Am: Dr. Theo Kousouli On The Fallen State', 'Before Abraham Was, I Am',
-       'The False Teaching Of Theo Kousouli')
+       'The Errors Of Theo Kousouli')

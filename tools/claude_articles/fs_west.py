@@ -42,4 +42,4 @@ H('V', 'Conclusion')
 P('West is right that Jesus is God, that all sinned in Adam, and that the Old Testament is the word of God. But he holds to a creed the Scripture never states and thanks a council for it, he calls the plain command "Wives, be subject to your own husbands" "only half," and on women preaching he finds two sides where the Scripture has one. That is its own peace with the culture. "Every saying of God is refined. ... Do not add to his words, lest he reprove you, and you be found a liar" (' + r('Proverbs', 30, 6, 'Proverbs 30:5-6') + ').')
 
 finish('john-west', 'The Head Of The Woman: Dr. John G. West On The Fallen State', 'The Head Of The Woman',
-       'The False Teaching Of John G. West')
+       'The Errors Of John G. West')
