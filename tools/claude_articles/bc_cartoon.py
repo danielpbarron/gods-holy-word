@@ -10,7 +10,7 @@ Q(darwin('Deuteronomy', 6, 6, 7))
 
 P('In December 2026 Malcolm and Simone Collins released an episode of <i>Based Camp</i> in which they aired "<a href="' + EPU + '">a feature length cartoon that we made for our kids about our family’s religious and beliefs on history</a>." '
   'Malcolm Collins introduces it as ' + bq('a fun summary of all of our beliefs so that we can get all the heresy maxing out of the way') + '. '
-  'The cartoon tells children that Jesus is not God, that the virgin birth and hell were borrowed from the Greeks, that God does not exist yet, that angels are our descendants, that God sent Islam, and that a nineteenth-century author was a true prophet. '
+  'The cartoon tells children that Jesus is not God, that the virgin birth and hell were borrowed from the Greeks, that God does not exist yet, that angels are our descendants, that God sent Islam as a true religion, and that a nineteenth-century author was a true prophet. '
   'Each of these is contrary to the Scripture. All quotations below are from the episode\'s own transcript, and each one links to the place it is found there. '
   '(For the Collinses\' religion, "Techno-Puritanism," see ' + C('technopuritanism', 'Deus Ex Machina') + '.)')
 
@@ -87,13 +87,18 @@ Q(rendering('', 'Psalm', 148, 2, ref='Psalm 148:2-5'))
 Q(rendering('', 'Hebrews', 1, 14))
 Q(darwin('Luke', 20, 35, 36))
 
-H('VII', 'God Did Not Send Islam')
+H('VII', 'A Working Of Deception')
 P('The cartoon says,')
 Q(bc('To Ishmael’s descendants God sent a prophet, and the religion called Islam.'))
-P('But God told Abraham that His covenant was with Isaac, not Ishmael:')
+P('The cartoon means that God sent Islam as a true word, a blessing to Ishmael\'s line. But God told Abraham that His covenant was with Isaac, not Ishmael:')
 Q(darwin('Genesis', 17, 19, 21))
 P('Islam denies that Jesus is the Son of God, and so it is the very thing John calls "the antichrist, he who denies the father and the son" (see section I). It is "another gospel":')
 Q(rendering('', 'Galatians', 1, 8, ref='Galatians 1:8-9'))
+P('Yet it is not outside God\'s hand. God says, "the prophet, if he is enticed and speaks a word, I Yehvah have enticed that prophet" (' + r('Ezekiel', 14, 9) + '). He sent a spirit of deception to Ahab\'s prophets:')
+Q(darwin('1 Kings', 22, 22, 23))
+P('And of those who refuse the truth Paul wrote,')
+Q(rendering('', '2 Thessalonians', 2, 11, ref='2 Thessalonians 2:11-12'))
+P('So if God sent Islam, He sent it as He sent the lying spirit to Ahab, a deception for those "who did not believe the truth," not as His word. See ' + A('deception', 'Yehvah Is The Cause of Deception') + '.')
 
 H('VIII', 'Winwood Reade Is Not A Prophet')
 P('The cartoon presents Winwood Reade\'s book <i>The Martyrdom of Man</i> (1872) as prophecy, saying of his predictions, ' + bq('Every one of them came true.') + ' It applies the test of Deuteronomy 13 and asks, ' + bq('So did Winwood Reade deny God, or tell us to go after other gods?') + ' Here is the test:')
