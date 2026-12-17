@@ -37,7 +37,7 @@ Q(fs('I believe that we fall away from God, when we\'re born into families that 
 P('and ' + fq('They call, as little children, they call you to fall away from God by making you angry and judgmental.') + ' But a child does not start out with God and then lose Him when his mother makes him angry. "The wicked are estranged from the womb. They go astray from the belly, speaking lies" (' + r('Psalms', 58, 3) + '). Men are fallen because "through one man the sin entered into the world" (' + r('Romans', 5, 12) + '), not because of their parents. See ' + FS('miguel-martinez', 'Through One Man') + '.')
 
 H('V', 'Conclusion')
-P('Yokoyama is gracious, and he admits much of what he teaches is "a myth." But a self that is partly God, a Satan who is only a mood, and a Buddha yet to come cannot save anyone. "The salvation is not in any other."')
+P('Yokoyama is gracious, and he admits that the age of the Dharma and the coming Buddha are "more like a myth." But a self that is partly God, a Satan who is only a mood, and a Buddha yet to come cannot save anyone. "The salvation is not in any other."')
 
 finish('buddhist-priest', 'No Other Name: A Buddhist Priest On The Fallen State', 'No Other Name',
        'Rev. Gyokei Yokoyama On God, Satan, And The Future Buddha')
