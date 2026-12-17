@@ -1,0 +1,36 @@
+# Builds docs/claude/fallenstate/curt-thomas/index.html, answering The Fallen State episode
+# "\"We're Ending This RIGHT NOW!\" Pastor STORMS OFF Interview! (#131)" (2019-06-28).
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from fslib import *
+
+EPU = episode('131')
+MAN = '<a href="../../atc/lordisaman/#i-god-appears-as-a-man">The LORD Is A Man, section I, "God Appears As A Man"</a>'
+NOTMAN = '<a href="../../atc/lordisaman/#iv-but-god-is-not-a-man">section IV, "But God Is Not A Man"</a>'
+HOMO = '<a href="../../atc/homosexuality/#ii-homosexuality-is-evil">Homosexuality &amp; Marriage, section II</a>'
+
+Q(darwin('Exodus', 15, 3))
+
+P('In 2019 Jesse Lee Peterson had Curt D. Thomas, senior pastor of the Renewed Church of Los Angeles, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 131</a>). '
+  'Thomas says he is a homosexual pastor. Asked why God would call him and not change him, he answers that God can be whatever a person needs Him to be, even a woman, and that the Bible says God is neither male nor female. He walks off before the interview ends. '
+  'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
+
+H('I', '"God Can Be Whatever It Is That You Need Him To Be"')
+P('Thomas says,')
+Q(fs('So I don\'t think that God majors where we minor and so I think that what happens is I think that we put limitations on God that God doesn\'t have. For example, we could, if you go to seminary or something like that, you find out that there\'s a thought process that God could possibly be a woman or that God could be this or that God could be that. That God can be whatever it is that you need him to be.', 'Curt D. Thomas'))
+P('He takes the idea from the novel <i>The Shack</i>, where God appears as a black woman cooking in a kitchen. But God does not become what men need Him to be. He says, "For I, Yehvah, do not change" (' + r('Malachi', 3, 6) + '). A god who becomes whatever a man needs is a god made in that man\'s image, and God rebukes exactly that:')
+Q(rendering('', 'Psalms', 50, 21))
+
+H('II', '"The Bible Says That God Is Neither Male Nor Female"')
+P('When Peterson asks whether God could be a homosexual too, Thomas says, ' + fq('the Bible says that God is neither male nor female') + '. There is no such verse. The Bible says, "Yehvah is a man of war" (quoted at the top). When Yehvah appeared to Abraham, "behold, three men were standing by him" (' + r('Genesis', 18, 1, 'Genesis 18:1-2') + '). He is the Father, and His Son is "the second man ... the lord out of heaven" (' + r('1 Corinthians', 15, 47) + '). "God is not a man that he should lie" (' + r('Numbers', 23, 19) + ') means He is not a man like us, who lies and repents, not that He is no man at all. See ' + MAN + ', and ' + NOTMAN + '.')
+
+H('III', '"I Am A Homosexual Pastor"')
+P('Asked plainly, Thomas says, ' + fq('I am a homosexual pastor, yes.') + ' But God has spoken about this:')
+Q(darwin('Romans', 1, 26, 27))
+P('"Do not be deceived. Neither sexually immoral ones, nor idolaters, nor adulterers, nor soft ones, nor men who lie with males ... will inherit God\'s kingdom" (' + r('1 Corinthians', 6, 9, '1 Corinthians 6:9-10') + '). God does change men from this: "And these things some of you were. But you were washed" (' + r('1 Corinthians', 6, 11) + '). An overseer is to be "a man of one woman" (' + r('1 Timothy', 3, 2) + '). See ' + HOMO + '.')
+
+H('IV', 'Conclusion')
+P('Thomas needs a God who will not call him to change, so he imagines a God who can be anything. But the God of the Bible is not shaped by what men need. "You thought that I was altogether like you. I will rebuke you and set it in order before your eyes."')
+
+finish('curt-thomas', 'A Man Of War: Pastor Curt D. Thomas On The Fallen State', 'A Man Of War',
+       'A Homosexual Pastor On Whether God Can Be Whatever We Need Him To Be')
