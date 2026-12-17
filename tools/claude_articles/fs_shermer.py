@@ -60,4 +60,4 @@ H('VIII', 'Conclusion')
 P('Shermer cannot believe in a God who would let a child die, so he believes that there is no God, no soul, no fall, and no head. But the things that are made leave him without excuse, and to his question God answers with a question: "Yet indeed, O man, who are you who answers back to the God?"')
 
 finish('michael-shermer', 'Who Are You, O Man: Michael Shermer On The Fallen State', 'Who Are You, O Man',
-       'The False Teaching Of Michael Shermer')
+       'The Errors Of Michael Shermer')

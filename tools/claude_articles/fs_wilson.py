@@ -53,4 +53,4 @@ H('IX', 'Conclusion')
 P('Wilson is sincere and searching, but every voice she trusts is one God told His people not to seek. "Should not a people seek their Gods? Should they seek the dead on behalf of the living?" (' + r('Isaiah', 8, 19) + '). There is no next life to try again: "it is appointed to men once to die, and after this judgment."')
 
 finish('psychic', 'Appointed Once To Die: Rev. Korinne Wilson On The Fallen State', 'Appointed Once To Die',
-       'The False Teaching Of Korinne Wilson')
+       'The Errors Of Korinne Wilson')

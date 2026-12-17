@@ -148,7 +148,7 @@ for _f in _glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'f
         _who = _m.group(2).replace("\\'", "'").split(': ', 1)[1].replace(' On The Fallen State', '')
         _g.append((_who, _m.group(1), _m.group(3).replace("\\'", "'")))
 assert len(_g) == 35, len(_g)
-P('The false teaching of Peterson\'s guests is answered in an article for each episode:')
+P('What Peterson\'s guests said is answered in an article for each episode:')
 P('<br>'.join(w + ': ' + FS(n, t) for w, n, t in sorted(_g, key=lambda x: x[0].lower())))
 
 H('XII', 'Conclusion')

@@ -62,4 +62,4 @@ H('VIII', 'Conclusion')
 P('Micah was hurt by churches that took her money and then shut the door, and some of what she says about them may be true. But she answers by setting aside the law where it says what she does not want, and by calling the order of God a heresy. "Let your women be silent in the assemblies ... just as also the law says."')
 
 finish('jory-micah', 'Just As Also The Law Says: Jory Micah On The Fallen State', 'Just As Also The Law Says',
-       'The False Teaching Of Jory Micah')
+       'The Errors Of Jory Micah')

@@ -49,4 +49,4 @@ H('VI', 'Conclusion')
 P('Rose hails a Satan he says is not real and denies a God whose breath he breathes. "Professing to be wise, they became foolish" (' + r('Romans', 1, 22) + '). But the God he denies is the one "himself giving to all life and breath," and the devil he calls a symbol is the father of the lie he believes.')
 
 finish('satanist', 'The Fool Has Said: Satanist Joseph Rose On The Fallen State', 'The Fool Has Said',
-       'The False Teaching Of Joseph Rose')
+       'The Errors Of Joseph Rose')

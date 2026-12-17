@@ -62,4 +62,4 @@ H('VIII', 'Conclusion')
 P('Sister Pacatte is kind and sincere, but her church rests on Peter instead of Christ, on tradition beside the Scripture, on creeds and sacraments, and on a pope who "cannot make a mistake," while the apostle Paul, she says, could. "No one is able to lay another foundation besides the one which is laid."')
 
 finish('catholic-nun', 'Another Foundation: Sister Rose Pacatte On The Fallen State', 'Another Foundation',
-       'The False Teaching Of Sister Rose Pacatte')
+       'The Errors Of Sister Rose Pacatte')

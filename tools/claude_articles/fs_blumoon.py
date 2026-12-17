@@ -52,4 +52,4 @@ H('VI', 'Conclusion')
 P('This witch serves gods that the Scripture calls demons. He denies a devil while following a voice in his head, and he hopes for a summerland that the Scripture never mentions. Peterson asks him, ' + fq('Do you love God?') + ' and he answers, ' + fq('I love my gods.') + ' But "to us there is one God, the father, out of whom are all things, and we unto him, and one lord, Joshua Christ, through whom are all things, and we through him" (' + r('1 Corinthians', 8, 6) + ').')
 
 finish('male-witch', 'Gods That Are Demons: A Male Witch On The Fallen State', 'Gods That Are Demons',
-       'The False Teaching Of Wicca BluMoon')
+       'The Errors Of Wicca BluMoon')

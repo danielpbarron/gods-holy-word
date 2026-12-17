@@ -52,4 +52,4 @@ H('VII', 'Conclusion')
 P('Aziza is modest and devoted to her husband, and she honors a book she believes God sent down. But it came six hundred years after the faith was once for all delivered, and it denies the Son. "Even if we, or a messenger out of heaven, should preach a good news to you contrary to what we preached to you, let him be accursed."')
 
 finish('aziza', 'A Messenger Out Of Heaven: Aziza On The Fallen State', 'A Messenger Out Of Heaven',
-       'The False Teaching Of Aziza')
+       'The Errors Of Aziza')
