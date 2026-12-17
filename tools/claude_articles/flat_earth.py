@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from earthlib import *
 
 Q(rendering('', 'Isaiah', 40, 22))
-pair_note('flat', 'spheroid-earth', 'a spheroid')
+pair_note('flat-earth')
 P('Many today say the Scripture says nothing about the shape of the earth, or that it teaches a ball spinning through space. '
   'But the Scripture is not silent. From Genesis to Revelation the Lord describes His earth again and again, and the picture is the same '
   'every time: an earth spread out, set on its foundations, with ends and corners, under heavens stretched over it like a tent. '

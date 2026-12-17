@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from earthlib import *
 
 Q(rendering('', 'Job', 26, 7))
-pair_note('a spheroid', 'flat-earth', 'flat')
+pair_note('spheroid-earth')
 P('Some today say the Scripture teaches a flat earth. But they take the Lord\'s poetry for a builder\'s plan, and they pass over what the Scripture plainly says. '
   'When all of it is read, the earth is a round world hung upon nothing, with day on one side of it while it is night on the other, and the dawn '
   'sweeping over it as it turns.')
