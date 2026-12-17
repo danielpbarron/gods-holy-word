@@ -6,39 +6,45 @@ from fslib import *
 
 EPU = episode('429')
 
-Q(darwin('Acts', 17, 30, 31))
+Q(darwin('Matthew', 23, 9))
 
 P('In November 2025 Jesse Lee Peterson had Stephen Gadberry, a Catholic priest and Air Force veteran, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 429</a>). '
-  'Peterson spends much of the hour on his own teaching: that God cannot forgive a man until he forgives his mother, that God does not judge, and that God told us not to think. Gadberry speaks for the Catholic Church: the pope, baptism, and a God who will not force Himself on anyone. '
+  'Gadberry speaks for the Catholic Church: the pope and the hierarchy, a Spirit given in baptism, sacraments by which priests give spiritual life and so are called fathers, and a priesthood that does not marry. Asked where he learned that Jesus is God, he says it is what he was taught in the church, by those who know more than he does. '
+  'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
-H('I', '"God Cannot Forgive You Until You Forgive Your Mother"')
-P('Peterson tells Gadberry,')
-Q(fs('And so God cannot forgive you until you forgive your mother for recreating you in her image by making you angry and then forgive your father for not protecting you from your mother.', 'Jesse Lee Peterson'))
-P('There is truth in part of this. Jesus said,')
-Q(darwin('Matthew', 6, 14, 15))
-P('But Peterson\'s forgiveness is not what Jesus meant. To Peterson, forgiving means confessing that you were wrong to be angry at your mother: ' + fq('But forgiveness is admitting that you\'re wrong for being angry, for judging, for being resentful.') + ' Forgiving is letting go of what another did against you, "just as the God also in Christ forgave us" (' + r('Ephesians', 4, 32) + '). And a man is not saved by doing it:')
-Q(rendering('', 'Ephesians', 2, 8, ref='Ephesians 2:8-9'))
-P('The man who forgives others does so because God has already forgiven him, not as a technique for getting God to change his heart. See ' + A('whatmustido', 'What Must I Do To Be Saved?') + '.')
+H('I', '"The Pope Is This Figurehead"')
+P('Peterson asks why priests need popes. Gadberry answers,')
+Q(fs('The hierarchy is an actual structure that it reveals and shows the unity of the church. You know, where it\'s many members, many parts, but one body. And that\'s what Christ prayed for, you know, in John 17. That all should be one. And the Pope is this figurehead, the servant of the servants of God.', 'Stephen Gadberry'))
+P('The body does have a head, and the Scripture names him: ' + sq('he is the head of the body, the assembly', 'Colossians', 1, 18) + '. The body grows up ' + sq('into him in all things, who is the head, the Christ', 'Ephesians', 4, 15, 16) + '. Christ prayed for the unity of those the father gave Him (' + r('John', 17, 9, 'John 17:9-11') + '), not for a hierarchy under a bishop in Rome. Peter, whom Rome calls the first pope, called himself ' + sq('the fellow elder', '1 Peter', 5, 1, 3) + ' and told elders not to be ' + sq('lording it over the allotments', '1 Peter', 5, 1, 3) + '. See ' + A('catholicism', 'Roman Catholicism Leads to Hell') + '.')
 
-H('II', '"God Doesn\'t Judge You"')
-P('Peterson says, ' + fq('And God doesn\'t judge you.') + ' and ' + fq('And you believe in an illusion, and there is no you to judge you.') + ' But God "has fixed a day in which he is going to judge the inhabited world in righteousness by a man whom he determined" (quoted at the top). "It is appointed to men once to die, and after this judgment" (' + r('Hebrews', 9, 27) + '). A man is not an illusion, and the judgment is not.')
+H('II', '"We Give People Spiritual Life"')
+P('Peterson asks why priests are called father when Jesus said to call no man father (quoted at the top). Gadberry says, ' + fq('That verse refers in that time to making people your God.') + ' and then,')
+Q(fs('And through the sacraments that we celebrate a baptism of marriage, of Eucharist, of confessions, of anointing of the sick, we generate spiritual life. We give people spiritual life. We give them this spiritual energy. So therefore spiritually we\'re the fathers because we give them that life.', 'Stephen Gadberry'))
+P('That is exactly the fatherhood Jesus forbids men to claim: "for one is your father, who is in the heavens." No priest generates spiritual life. God does, and not through rites: ' + sq('Having willed, he brought us forth by a word of truth', 'James', 1, 18) + '. Men are ' + sq('begotten again, not out of corruptible seed, but incorruptible, through a living word of God', '1 Peter', 1, 23) + '. And He saves ' + sq('not out of works which are in righteousness which we did, but according to his mercy', 'Titus', 3, 5) + '. See ' + FS('daniel-brandenburg', 'I Became Dead') + ', where another priest answers the same question another way.')
 
-H('III', '"God Tell You Not To Think"')
-P('Peterson asks Gadberry, ' + fq('God tell you not to think.') + ' and later,')
-Q(fs('So why don\'t you stop thinking so you can recognize the voice of God and live by that?', 'Jesse Lee Peterson'))
-P('He means Isaiah 55, "For my thoughts are not your thoughts." But read in its place, that verse does not tell a man to stop thinking. It tells the wicked to forsake his own thoughts and return to God:')
-Q(rendering('', 'Isaiah', 55, 7, ref='Isaiah 55:7-9'))
-P('God says, "Come now, and let us reason together" (' + r('Isaiah', 1, 18) + '). The first commandment is to love God "in your whole mind" (' + r('Matthew', 22, 37) + '), and Paul says, "whatever things are true... consider these things" (' + r('Philippians', 4, 8) + '). A man is to think God\'s thoughts after Him, from His word, not to empty his mind and wait for a voice. See ' + FS('christian-democrats', 'Born From Above') + '.')
+H('III', '"If You\'re Baptized In Christ"')
+P('Gadberry says,')
+Q(fs('If you\'re alive as a human being and you\'re baptized in Christ, you have the indwelling of the Holy Spirit.', 'Stephen Gadberry'))
+P('But the Spirit is not given by the act of baptism. In the house of Cornelius the Spirit fell on those who heard the word before any water (' + r('Acts', 10, 44, 'Acts 10:44-48') + '), and Simon the magician was baptized and remained ' + sq('in the gall of bitterness and the bond of unrighteousness', 'Acts', 8, 23) + ' (' + r('Acts', 8, 13) + '). The Spirit is given to those whom God gives a new birth, "not of the will of man, but of God" (' + r('John', 1, 13) + '). ' + sq('The wind blows where it will', 'John', 3, 8) + '. He is not handed out by a priest with water.')
 
-H('IV', 'The Pope, Baptism, And "Father"')
-P('Gadberry says the Catholic hierarchy shows the unity Christ prayed for in John 17, and ' + fq('And the Pope is this figurehead, the servant of the servants of God.') + ' He says that ' + fq('If you\'re alive as a human being and you\'re baptized in Christ, you have the indwelling of the Holy Spirit.') + ' and that God ' + fq('doesn\'t force himself') + '.')
-P('But the Spirit is not given by the act of baptism. He is given to those whom God gives a new birth, "not of the will of man, but of God" (' + r('John', 1, 13) + '), and no one comes to Christ "unless the father who sent me drags him" (' + r('John', 6, 44) + '). Christ prayed for the unity of those the father gave Him (' + r('John', 17, 9, 'John 17:9-11') + '), not for a hierarchy under a pope. And Jesus said,')
-Q(darwin('Matthew', 23, 9))
-P('See ' + A('catholicism', 'Roman Catholicism Leads to Hell') + '.')
+H('IV', '"That\'s What I\'m Taught From In The Church"')
+P('Gadberry says rightly that the father is God, Jesus is God, and the holy spirit is God. But asked where he got it, he says,')
+Q(fs('Well, that\'s what I\'m taught from in the church', 'Stephen Gadberry'))
+P('Peterson asks why he believes it just because someone told him. Gadberry answers, ' + fq('Because they know more than me. And I have faith in that side.') + ' and, ' + fq('Because I have faith in that testimony.') + ' That is faith in men. The Bereans would not take even an apostle that way. They were ' + sq('daily examining the writings, if they have these things so', 'Acts', 17, 11) + '. Jesus is God because the Scripture says so (' + r('John', 1, 1) + '; ' + r('John', 20, 28) + '; ' + r('Hebrews', 1, 8) + '), and a man who believes it only because his church says so will believe the pope, the sacraments, and the rest on the same ground. He speaks of ' + fq('the persons of the Trinity') + '. That too is the church\'s wording and not the Scripture\'s. See <a href="../../atc/heisholygods/#v-an-unholy-creed">He Is Holy Gods, section V, "An Unholy Creed"</a>.')
 
-H('V', 'Conclusion')
-P('Gadberry trusts a church that the Scripture does not describe, and Peterson trusts a method that the Scripture does not teach. God forgives by grace, He commands men to think on what is true, and He will judge the world by the man He raised from the dead.')
+H('V', '"For The Sake Of The Kingdom"')
+P('Of marriage Gadberry says,')
+Q(fs('As a priest, I have foregone that for the sake of the kingdom. In heaven, you\'re not given or taken in marriage, as scripture says.', 'Stephen Gadberry'))
+P('A man may remain unmarried to serve the Lord, as Paul did. But Paul calls it a gift that not all have, and says, ' + sq('if they do not have self-control, let them marry', '1 Corinthians', 7, 7, 9) + '. Gadberry did not simply choose it. His church requires it of every priest, and that is the thing foretold:')
+Q(S('1 Timothy', 4, 1, 3))
+P('God\'s rule for an overseer is that he be ' + sq('a man of one woman', '1 Timothy', 3, 2) + ', and Peter had a wife (' + r('1 Corinthians', 9, 5) + ').')
 
-finish('stephen-gadberry', 'He Has Fixed A Day: Father Stephen Gadberry On The Fallen State', 'He Has Fixed A Day',
-       'Peterson And Gadberry On Forgiveness, Judgment, Thinking, And The Pope')
+H('VI', '"Side By Side"')
+P('Asked whether the man is over the woman, Gadberry says, ' + fq('No, I think the Lord put him side by side.') + ' Asked whether the Scripture says so, he admits, ' + fq('I don\'t know if he says either way.') + ' It does say: ' + sq('head of a woman is the man', '1 Corinthians', 11, 3) + ', and ' + sq('the husband is head of the wife, as also the Christ is head of the assembly', 'Ephesians', 5, 23) + '. A priest of many years does not know it because his authority is not the Scripture.')
+
+H('VII', 'Conclusion')
+P('Gadberry is a likable man who has given his life to a church. But that church has put a pope where Christ is head, priests where God is father, water where the new birth is, and its own testimony where the Scripture is. "And do not call anyone on the earth your father; for one is your father, who is in the heavens."')
+
+finish('stephen-gadberry', 'One Is Your Father: Father Stephen Gadberry On The Fallen State', 'One Is Your Father',
+       'The False Teaching Of Stephen Gadberry')
