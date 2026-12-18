@@ -20,7 +20,7 @@ P('and later,')
 Q(fs('But you know Moses did not come down from the Ten Commandments and have 11th commandment. He didn\'t say it.', 'Michael Lee'))
 P('Moses did not need an eleventh. The sixth is enough:')
 Q(darwin('Exodus', 20, 13))
-P('The only question is whether the child in the womb is a man. God answers it in the law Moses brought down. If men fighting strike a pregnant woman "and there is harm, then you shall give soul for soul" (quoted at the top). The child is a soul, and the man who kills him pays with his own. God made man "in the image of Gods" (' + r('Genesis', 9, 6) + '), and He makes him in the womb' + fn('Job says of the night he was conceived that it said, ' + sq('A man is conceived', 'Job', 3, 3).replace('A man', 'A <u>man</u>', 1) + '. He was a man from his conception.') + ': "You wove me together in my mother\'s belly" (' + r('Psalms', 139, 13) + '); "Before I formed you in the belly I knew you" (' + r('Jeremiah', 1, 5) + ').')
+P('The only question is whether the child in the womb is a man. God answers it in the law Moses brought down. If men fighting strike a pregnant woman "and there is harm, then you shall give soul for soul" (quoted at the top). The child is a soul, and the man who kills him pays with his own. God made man "in the image of Gods" (' + r('Genesis', 9, 6) + '), and He makes him' + fn('Job says of the night he was conceived that it said, ' + sq('A man is conceived', 'Job', 3, 3).replace('A man', 'A <u>man</u>', 1) + '. He was a man from his conception.') + ' in the womb + ': "You wove me together in my mother\'s belly" (' + r('Psalms', 139, 13) + '); "Before I formed you in the belly I knew you" (' + r('Jeremiah', 1, 5) + ').')
 
 H('II', '"Jesus Doesn\'t Speak About It"')
 P('Lee says,')
