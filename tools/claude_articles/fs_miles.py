@@ -30,7 +30,7 @@ P('Scripture never tells the husband to be subject to his wife. It says ' + sq('
 H('III', '"Blame Adam"')
 P('Speaking of the garden, Miles says,')
 Q(fs('I said, if anybody\'s gonna be at fault, you should blame Adam for not explaining the tree very well to Eve that she was so confused when the snooper came to her.', 'Krissy Miles'))
-P('Scripture does not say Adam explained the tree poorly, and it does not say the woman was confused. She told the serpent what God had said (' + r('Genesis', 3, 2, 'Genesis 3:2-3') + '). Then she said, ' + sq('The serpent deceived me and I ate', 'Genesis', 3, 13) + '. God did hold Adam at fault, but for a different thing:')
+P('Scripture does not say Adam explained the tree poorly. The woman knew the command, for she repeated it to the serpent (' + r('Genesis', 3, 2, 'Genesis 3:2-3') + '). What Scripture says is that the serpent deceived her: ' + sq('The serpent deceived me and I ate', 'Genesis', 3, 13) + '. Her deceiver was the serpent, not Adam. God did hold Adam at fault, but for a different thing:')
 Q(S('Genesis', 3, 17))
 P('Adam\'s fault was that he listened to his wife. And God gives the woman\'s deception as a reason women are not to teach: ' + sq('Adam was not deceived, but the woman, being deceived, came to be in transgression', '1 Timothy', 2, 14) + '. Miles turns the account around to excuse the woman, and she does it as a woman teaching.')
 
