@@ -5,11 +5,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fslib import *
 
 EPU = episode('171')
+def preach_note():
+    return fn('Peterson\'s question was about women who "want to be preachers now and pastors and bishops," that is, leaders over an assembly, and that is what Scripture forbids: ' + sq('Let your women be silent in the assemblies', '1 Corinthians', 14, 34) + '. It is not wrong for a woman to preach in the sense of proclaiming the truth outside of an assembly. Of the Samaritan woman it is written, ' + sq('many of the Samaritans believed in him because of the word of the woman who testified', 'John', 4, 39) + '. Anna ' + sq('spoke about him to all who were waiting for redemption in Jerusalem', 'Luke', 2, 38) + ', and ' + sq('Mary the Magdalene comes announcing to the disciples that she saw the Lord', 'John', 20, 18) + '. ' + sq('The women who bring good news are a great host', 'Psalms', 68, 11) + '. As Darwin writes, "Women are not forbidden to speak under all circumstances" (<a href="../../atc/women/#iii-submission">Women, section III</a>).')
+
 
 Q(rendering('', '1 Corinthians', 3, 11))
 
 P('In May 2020 Jesse Lee Peterson had Sister Rose Pacatte, a Catholic nun of the <a href="https://pauline.org/">Daughters of St. Paul</a>,' + site('https://pauline.org/', 'The website is that of the Daughters of St. Paul, a Catholic congregation of sisters. It is the website of her order, not her own.') + ' on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 171</a>). '
-  'She explains Catholic belief: that the church is built on Peter and the popes, that its tradition stands beside the Scripture, that the church can say a man is forgiven, and that the pope cannot err in faith and morals. She also says that the creeds are what make men Christians, that a woman may preach, that not everything Paul said was right, and that the order of God made sense two thousand years ago but does not anymore. '
+  'She explains Catholic belief: that the church is built on Peter and the popes, that its tradition stands beside the Scripture, that the church can say a man is forgiven, and that the pope cannot err in faith and morals. She also says that the creeds are what make men Christians, that a woman may preach,' + preach_note() + ' that not everything Paul said was right, and that the order of God made sense two thousand years ago but does not anymore. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
@@ -52,7 +55,7 @@ P('See ' + BC('genesis-numbers', 'The Flood Was Real') + '.')
 H('VII', '"It Doesn\'t Make Sense Anymore"')
 P('Asked about the order of God, she says,')
 Q(fs('I don\'t believe men are over women.', 'Rose Pacatte'))
-P('She calls herself ' + fq('a Christian feminist') + ', says a woman ' + fq('can preach') + ', and says of the order Paul gives,')
+P('She calls herself ' + fq('a Christian feminist') + ', says a woman ' + fq('can preach') + ',' + preach_note() + ' and says of the order Paul gives,')
 Q(fs('I think 2000 years ago, as society organized itself and the church organized itself based on secular world, I think that it made sense, but it doesn\'t make sense anymore.', 'Rose Pacatte'))
 P('But Paul did not ground it in the society of his day. He grounded it in creation:')
 Q(S('1 Timothy', 2, 12, 13))
