@@ -109,7 +109,7 @@ P('He said He came "to give his soul a ransom for many" (' + r('Matthew', 20, 28
 H('VII', '"God Never Called Them Sin"')
 P('In ' + ep('434') + ', when a pastor names adultery and homosexuality as sins, Peterson asks,')
 Q(fs('Why do you call those sins when God never called them sin?', JLP))
-P('In ' + ep('365') + ' a guest asks him, ' + fq('So like adultery, would that be a sin? No.') + ' And in ' + ep('429') + ', ' + fq('Your only sin is to play God by being angry at yourself and others') + '. But "the sin is the lawlessness" (' + r('1 John', 3, 4) + '), the breaking of God\'s law, and the law says "You shall not commit adultery" (' + r('Exodus', 20, 14) + '). Joseph called adultery sin: "how can I do this great bad and sin against Gods" (' + r('Genesis', 39, 9) + '). Christ named what defiles a man:')
+P('In ' + ep('365') + ' a guest asks him, ' + fq('So like adultery, would that be a sin?') + ' Peterson answers, ' + fq('No.', 'would that be a sin? No.') + ' And in ' + ep('429') + ', ' + fq('Your only sin is to play God by being angry at yourself and others') + '. But "the sin is the lawlessness" (' + r('1 John', 3, 4) + '), the breaking of God\'s law, and the law says "You shall not commit adultery" (' + r('Exodus', 20, 14) + '). Joseph called adultery sin: "how can I do this great bad and sin against Gods" (' + r('Genesis', 39, 9) + '). Christ named what defiles a man:')
 Q(darwin('Matthew', 15, 19, 20))
 P('These come out of the heart, as Peterson says sin does. But they are sins, and those who do them "will not inherit God\'s kingdom" (' + r('1 Corinthians', 6, 9) + ').')
 
