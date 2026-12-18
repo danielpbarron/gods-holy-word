@@ -47,5 +47,5 @@ P('They received the Spirit by hearing and believing, and were immersed afterwar
 H('V', 'Conclusion')
 P('Jennings stands against much that Peterson stands against. But he will not say that the Jesus who was born, bled and rose is God, and he adds his own requirements to the good news. Thomas said it with his hand in Jesus\' side: "My Lord and My God!"')
 
-finish('gino-jennings', 'A Spirit Does Not Have Flesh And Bones: Pastor Gino Jennings On The Fallen State', 'A Spirit Does Not Have Flesh And Bones',
+finish('gino-jennings', 'The Flesh Was Not The Word: Pastor Gino Jennings On The Fallen State', 'The Flesh Was Not The Word',
        'The False Teaching Of Gino Jennings')

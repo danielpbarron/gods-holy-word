@@ -34,5 +34,5 @@ P('Wohlberg says, ' + fq('I was in the dormitory and that\'s where I accepted Je
 H('IV', 'Conclusion')
 P('Wohlberg knows that Jesus is God and that He is coming again, and he says so to a man who denies both. But he denies that the souls of the dead are awake, and he chose his church by a day. Paul did not expect to sleep. He expected "the departing and being with Christ."')
 
-finish('steve-wohlberg', 'To Depart And Be With Christ: Pastor Steve Wohlberg On The Fallen State', 'To Depart And Be With Christ',
+finish('steve-wohlberg', 'To Depart And Sleep: Pastor Steve Wohlberg On The Fallen State', 'To Depart And Sleep',
        'The False Teaching Of Steve Wohlberg')

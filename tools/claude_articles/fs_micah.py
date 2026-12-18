@@ -26,7 +26,7 @@ P('Paul gives the same two reasons from Genesis when he writes, "I do not permit
 H('II', '"Women Are Preachers Throughout The Whole Bible"')
 P('Micah says, ' + fq('actually women are preachers throughout the whole Bible') + ', and asks, ' + fq('How can you be a prophet if you\'re not a preacher?') + ' She points to Deborah as ' + fq('basically the president of Israel') + '. Deborah was a prophetess and judged Israel (' + r('Judges', 4, 4, 'Judges 4:4-5') + '). But when Barak would not go to battle without her, she told him it was to his shame:')
 Q(darwin('Judges', 4, 8, 9))
-P('A woman leading was a mark against the men of that day, not a pattern for the assemblies. "My people, children are their oppressors, and women rule over them" (' + r('Isaiah', 3, 12) + '). Women prophesied (' + r('Acts', 21, 9) + '), but in the assemblies the word is plain: "Let your women be silent." See ' + FS('garland-hunt', 'Let A Woman Learn In Quietness') + '.')
+P('A woman leading was a mark against the men of that day, not a pattern for the assemblies. "My people, children are their oppressors, and women rule over them" (' + r('Isaiah', 3, 12) + '). Women prophesied (' + r('Acts', 21, 9) + '), but in the assemblies the word is plain: "Let your women be silent." See ' + FS('garland-hunt', 'Let A Woman Teach') + '.')
 
 H('III', '"Patriarchy Is Part Of The Fallen State"')
 P('Micah says,')
@@ -56,10 +56,10 @@ P('She says, ' + fq('Well, let me tell you who some of the strongest Christians 
 H('VII', '"What To Do With Their Bodies"')
 P('Micah says she is pro-life, and yet,')
 Q(fs('I believe very much and that the government should not tell women what to do with their bodies', 'Jory Micah'))
-P('But the child is not the woman\'s body. David says to God, ' + sq('You wove me together in my mother\'s belly', 'Psalms', 139, 13) + '. And the ruler is God\'s servant to punish the one who does evil (' + r('Romans', 13, 4) + '). God\'s own law set the penalty for harm to a child in the womb: "soul for soul" (' + r('Exodus', 21, 23) + '). She says she supports ' + fq('people having their free will to choose what they want to do with their life') + '. God does not: ' + sq('the God now commands all men everywhere to repent', 'Acts', 17, 30) + '. See ' + FS('michael-lee', 'Soul For Soul') + '.')
+P('But the child is not the woman\'s body. David says to God, ' + sq('You wove me together in my mother\'s belly', 'Psalms', 139, 13) + '. And the ruler is God\'s servant to punish the one who does evil (' + r('Romans', 13, 4) + '). God\'s own law set the penalty for harm to a child in the womb: "soul for soul" (' + r('Exodus', 21, 23) + '). She says she supports ' + fq('people having their free will to choose what they want to do with their life') + '. God does not: ' + sq('the God now commands all men everywhere to repent', 'Acts', 17, 30) + '. See ' + FS('michael-lee', 'Choice For Soul') + '.')
 
 H('VIII', 'Conclusion')
 P('Micah was hurt by churches that took her money and then shut the door, and some of what she says about them may be true. But she answers by setting aside the law where it says what she does not want, and by calling the order of God a heresy. "Let your women be silent in the assemblies ... just as also the law says."')
 
-finish('jory-micah', 'Just As Also The Law Says: Jory Micah On The Fallen State', 'Just As Also The Law Says',
+finish('jory-micah', 'As The Law Never Said: Jory Micah On The Fallen State', 'As The Law Never Said',
        'The Errors Of Jory Micah')

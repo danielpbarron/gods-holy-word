@@ -41,5 +41,5 @@ P('and ' + sq('without shedding of blood there is no forgiveness', 'Hebrews', 9,
 H('V', 'Conclusion')
 P('Schneider knows that an innocent one died in the sinner\'s place. But he puts the new birth in the will of man, where John says it is not, he explains God with a word the Scripture never uses, and he wears a title Christ forbade.')
 
-finish('kirt-schneider', 'Not Of The Will Of Man: Rabbi Kirt Schneider On The Fallen State', 'Not Of The Will Of Man',
+finish('kirt-schneider', 'Born Of The Will Of Man: Rabbi Kirt Schneider On The Fallen State', 'Born Of The Will Of Man',
        'The False Teaching Of Kirt Schneider')

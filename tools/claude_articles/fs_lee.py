@@ -50,5 +50,5 @@ P('God made the woman for the man: ' + sq('I will make for him a helper as his o
 H('VI', 'Conclusion')
 P('Lee is wrong that the Bible is silent. It says "You shall not kill," and it calls the unborn child a soul, a baby, and a man. He has many truths because he will not have the one. And "whoever sheds the Adam\'s blood, by the Adam his blood shall be shed" (' + r('Genesis', 9, 6) + ').')
 
-finish('michael-lee', 'Soul For Soul: Michael Lee On The Fallen State', 'Soul For Soul',
+finish('michael-lee', 'Choice For Soul: Michael Lee On The Fallen State', 'Choice For Soul',
        'The Errors Of Michael Lee')

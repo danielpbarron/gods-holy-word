@@ -34,14 +34,14 @@ Q(fs('But yeah, there\'s nothing in the Hebrew Bible or subsequent Jewish teachi
 P('But the Hebrew Bible says the woman was made for the man and from the man:')
 Q(darwin('Genesis', 2, 22, 23))
 P('and after the fall God said to her, "your man will be your desire, and he will rule over you" (' + r('Genesis', 3, 16) + '). Sarah called Abraham "my lord" (' + r('Genesis', 18, 12) + '). A husband could cancel his wife\'s vow on the day he heard it (' + r('Numbers', 30, 6, 'Numbers 30:6-8') + '). And when the queen of Persia refused her husband, the decree went out "that every man should be ruling in his house" (' + r('Esther', 1, 22) + ').')
-P('Mark cites God\'s word to Abraham, ' + fq('do what Sarah tells you to do') + ' (' + r('Genesis', 21, 12) + '). That was a word about sending away Hagar and Ishmael, "for in Isaac seed shall be called to you." It does not overturn the order of creation. And Isaiah counted it a mark of a people led astray that "women rule over them" (' + r('Isaiah', 3, 12) + '). See ' + FS('garland-hunt', 'Let A Woman Learn In Quietness') + ' and <a href="../../atc/women/#i-the-curse">Scriptural View Of Women, section I</a>.')
+P('Mark cites God\'s word to Abraham, ' + fq('do what Sarah tells you to do') + ' (' + r('Genesis', 21, 12) + '). That was a word about sending away Hagar and Ishmael, "for in Isaac seed shall be called to you." It does not overturn the order of creation. And Isaiah counted it a mark of a people led astray that "women rule over them" (' + r('Isaiah', 3, 12) + '). See ' + FS('garland-hunt', 'Let A Woman Teach') + ' and <a href="../../atc/women/#i-the-curse">Scriptural View Of Women, section I</a>.')
 
 H('IV', '"We Think The Messiah Has Not Come Yet"')
 P('Mark says,')
 Q(fs('And we think the Messiah has not come yet, but we\'re preparing that we view our roles to prepare the world for the Messiah.', 'Mark Gerson'))
 P('But Daniel said when He would come and be cut off, and that it would be before the city and the sanctuary were destroyed:')
 Q(rendering('', 'Daniel', 9, 25, ref='Daniel 9:25-26'))
-P('The sanctuary was destroyed in AD 70. The Messiah came before it, as Daniel said, born in Bethlehem, "whose goings forth are from of old, from the days of eternity" (' + r('Micah', 5, 2) + '). See ' + FS('tovia-singer', 'Pierced For Our Transgressions') + '.')
+P('The sanctuary was destroyed in AD 70. The Messiah came before it, as Daniel said, born in Bethlehem, "whose goings forth are from of old, from the days of eternity" (' + r('Micah', 5, 2) + '). See ' + FS('tovia-singer', 'Pierced For His Own Transgressions') + '.')
 
 H('V', '"God Is Not Seeking Perfection"')
 P('Erica says,')
@@ -59,5 +59,5 @@ P('Erica hopes that people will say of the Jews, ' + fq('these are children of G
 H('VIII', 'Conclusion')
 P('Mark Gerson says God was right, and so He was. But the Gersons do not believe what He said in the books they hold. ' + 'For the Torah he praises points to the prophet like Moses, the Hebrew Bible his wife reads puts the wife under her husband, and the new covenant they call another faith was promised to the house of Israel. The Messiah they wait for has come. "If you were believing Moses, you would be believing me."')
 
-finish('gerson', 'He Wrote Concerning Me: Mark And Rabbi Erica Gerson On The Fallen State', 'He Wrote Concerning Me',
+finish('gerson', 'Moses Wrote Of Another: Mark And Rabbi Erica Gerson On The Fallen State', 'Moses Wrote Of Another',
        'How Mark And Erica Gerson Do Not Believe Moses And The Prophets')

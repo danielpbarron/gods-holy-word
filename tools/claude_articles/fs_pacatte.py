@@ -56,10 +56,10 @@ P('She calls herself ' + fq('a Christian feminist') + ', says a woman ' + fq('ca
 Q(fs('I think 2000 years ago, as society organized itself and the church organized itself based on secular world, I think that it made sense, but it doesn\'t make sense anymore.', 'Rose Pacatte'))
 P('But Paul did not ground it in the society of his day. He grounded it in creation:')
 Q(S('1 Timothy', 2, 12, 13))
-P('Adam was formed first in every century. ' + sq('head of a woman is the man', '1 Corinthians', 11, 3) + ', and ' + sq('For man is not out of woman, but woman out of man', '1 Corinthians', 11, 8) + '. See ' + FS('john-west', 'The Head Of The Woman') + '.')
+P('Adam was formed first in every century. ' + sq('head of a woman is the man', '1 Corinthians', 11, 3) + ', and ' + sq('For man is not out of woman, but woman out of man', '1 Corinthians', 11, 8) + '. See ' + FS('john-west', 'Neither Is The Head Of The Other') + '.')
 
 H('VIII', 'Conclusion')
 P('Sister Pacatte is kind and sincere, but her church rests on Peter instead of Christ, on tradition beside the Scripture, on creeds and sacraments, and on a pope who "cannot make a mistake," while the apostle Paul, she says, could. "No one is able to lay another foundation besides the one which is laid."')
 
-finish('catholic-nun', 'Another Foundation: Sister Rose Pacatte On The Fallen State', 'Another Foundation',
+finish('catholic-nun', 'Another Foundation Is Laid: Sister Rose Pacatte On The Fallen State', 'Another Foundation Is Laid',
        'The Errors Of Sister Rose Pacatte')

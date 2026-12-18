@@ -21,7 +21,7 @@ P('The body does have a head, and the Scripture names him: ' + sq('he is the hea
 H('II', '"We Give People Spiritual Life"')
 P('Peterson asks why priests are called father when Jesus said to call no man father (quoted at the top). Gadberry says, ' + fq('That verse refers in that time to making people your God.') + ' and then,')
 Q(fs('And through the sacraments that we celebrate a baptism of marriage, of Eucharist, of confessions, of anointing of the sick, we generate spiritual life. We give people spiritual life. We give them this spiritual energy. So therefore spiritually we\'re the fathers because we give them that life.', 'Stephen Gadberry'))
-P('That is exactly the fatherhood Jesus forbids men to claim: "for one is your father, who is in the heavens." No priest generates spiritual life. God does, and not through rites: ' + sq('Having willed, he brought us forth by a word of truth', 'James', 1, 18) + '. Men are ' + sq('begotten again, not out of corruptible seed, but incorruptible, through a living word of God', '1 Peter', 1, 23) + '. And He saves ' + sq('not out of works which are in righteousness which we did, but according to his mercy', 'Titus', 3, 5) + '. See ' + FS('daniel-brandenburg', 'I Became Dead, section II').replace('/">', '/#ii-call-no-man-father">') + ', where another priest answers the same question another way.')
+P('That is exactly the fatherhood Jesus forbids men to claim: "for one is your father, who is in the heavens." No priest generates spiritual life. God does, and not through rites: ' + sq('Having willed, he brought us forth by a word of truth', 'James', 1, 18) + '. Men are ' + sq('begotten again, not out of corruptible seed, but incorruptible, through a living word of God', '1 Peter', 1, 23) + '. And He saves ' + sq('not out of works which are in righteousness which we did, but according to his mercy', 'Titus', 3, 5) + '. See ' + FS('daniel-brandenburg', 'I Became Dead, But Only In Part, section II').replace('/">', '/#ii-call-no-man-father">') + ', where another priest answers the same question another way.')
 
 H('III', '"If You\'re Baptized In Christ"')
 P('Gadberry says,')
@@ -47,5 +47,5 @@ P('Asked whether the man is over the woman, Gadberry says, ' + fq('No, I think t
 H('VII', 'Conclusion')
 P('Gadberry is a likable man who has given his life to a church. But that church has put a pope where Christ is head, priests where God is father, water where the new birth is, and its own testimony where the Scripture is. "And do not call anyone on the earth your father; for one is your father, who is in the heavens."')
 
-finish('stephen-gadberry', 'One Is Your Father: Father Stephen Gadberry On The Fallen State', 'One Is Your Father',
+finish('stephen-gadberry', 'Call The Priest Your Father: Father Stephen Gadberry On The Fallen State', 'Call The Priest Your Father',
        'The False Teaching Of Stephen Gadberry')

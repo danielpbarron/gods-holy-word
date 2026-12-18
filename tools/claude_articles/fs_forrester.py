@@ -78,5 +78,5 @@ P('Asked whether she is a saint or a sinner, Forrester says, ' + fq('I can\'t ca
 H('IX', 'Conclusion')
 P('Forrester preaches a God who never hates, a family of God that includes everyone, a new birth that is a man\'s own choice, and a gospel of social justice. But "unless someone has been born from above, he is not able to see the kingdom of God," no one is able to come to Christ unless the father drags him, and the good news is that Christ died on behalf of our sins and has been raised.')
 
-finish('christian-democrats', 'Born From Above: Christian Democrats Of America On The Fallen State', 'Born From Above',
+finish('christian-democrats', 'The Love Of God Remains On Him: Christian Democrats Of America On The Fallen State', 'The Love Of God Remains On Him',
        'The False Teaching Of Christina Forrester')

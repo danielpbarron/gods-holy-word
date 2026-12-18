@@ -34,7 +34,7 @@ P('The Son is God, and the Father is God, and the Son has a God: "the God, your 
 H('III', '"The Church Predates The Bible"')
 P('Kousouli says, ' + fq('I believe in the Eastern Ortholaxi religion that was the first Catholic and Apostolic religion of the apostles') + ', and')
 Q(fs('So whatever\'s written there, We even predate the Bible. The church predates the Bible.', 'Theo Kousouli'))
-P('But the first believers were built "upon the foundation of the apostles and prophets, Joshua Christ himself being the chief cornerstone" (' + r('Ephesians', 2, 20) + '). The prophets wrote long before any church, and the apostles preached from their writings. The Bereans did not trust even Paul without them: they were ' + sq('daily examining the writings, if they have these things so', 'Acts', 17, 11) + '. A church that sets its own age above the Scripture has it backward. See ' + FS('jay-dyer', 'Queen Of The Heavens') + '.')
+P('But the first believers were built "upon the foundation of the apostles and prophets, Joshua Christ himself being the chief cornerstone" (' + r('Ephesians', 2, 20) + '). The prophets wrote long before any church, and the apostles preached from their writings. The Bereans did not trust even Paul without them: they were ' + sq('daily examining the writings, if they have these things so', 'Acts', 17, 11) + '. A church that sets its own age above the Scripture has it backward. See ' + FS('jay-dyer', 'One Mediator, And Many More') + '.')
 
 H('IV', '"The Godhead Inside Of Us"')
 P('Kousouli says,')
@@ -59,5 +59,5 @@ P('There was not. The twelve are named, and they are twelve men (' + r('Matthew'
 H('VIII', 'Conclusion')
 P('Kousouli believes Jesus is God, but he rests it on what his church taught him, and from the same church, his practice, and his patients he has taken much that the Scripture does not say. The answer is in the Scripture, where he would not go: "before Abraham was, I am."')
 
-finish('theo-kousouli', 'Before Abraham Was, I Am: Dr. Theo Kousouli On The Fallen State', 'Before Abraham Was, I Am',
+finish('theo-kousouli', 'Before Abraham Was, Perhaps I Am: Dr. Theo Kousouli On The Fallen State', 'Before Abraham Was, Perhaps I Am',
        'The Errors Of Theo Kousouli')

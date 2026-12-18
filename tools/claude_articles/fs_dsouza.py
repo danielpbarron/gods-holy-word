@@ -38,5 +38,5 @@ P('Peter did not soften the charge. He preached it, and those who heard were cut
 H('IV', 'Conclusion')
 P('D\'Souza is right that the Bible is history and that the stones agree with it. But he opens a door to a flood the Bible does not describe, he treats faith as less than fact, and he calls an apostle\'s words stupid. Jesus said, "if these should be silent, the stones would have cried out" (' + r('Luke', 19, 40) + '). The stones do not need to cry out over Noah. Moses already said it plainly.')
 
-finish('dinesh-dsouza', 'All The High Mountains: Dinesh D\'Souza On The Fallen State', 'All The High Mountains',
+finish('dinesh-dsouza', 'Some Of The High Mountains Were Covered: Dinesh D\'Souza On The Fallen State', 'Some Of The High Mountains Were Covered',
        'The Errors Of Dinesh D\'Souza')

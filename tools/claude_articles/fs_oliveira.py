@@ -46,5 +46,5 @@ P('Jesus said, ' + sq('He who has seen me has seen the father', 'John', 14, 9) +
 H('V', 'Conclusion')
 P('Oliveira has seen real evil, and Peterson rightly asks him about the anger that drove him to beat his wife and children. But the cure the Scripture gives is not a minister who drives out demons through coughing and yawning. It is God, who delivers a man "out of the authority of the darkness" and makes him His temple.')
 
-finish('exorcist', 'With A Word: Exorcist Carlos Oliveira On The Fallen State', 'With A Word',
+finish('exorcist', 'He Cast Them Out With A Cough: Exorcist Carlos Oliveira On The Fallen State', 'He Cast Them Out With A Cough',
        'The False Teaching Of Carlos Oliveira')

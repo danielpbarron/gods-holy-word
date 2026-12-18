@@ -33,5 +33,5 @@ P('Comfort says, ' + fq('I don\'t try and get decisions from people or talk them
 H('IV', 'Conclusion')
 P('In this episode Ray Comfort defends the Bible against a man who calls it a roadmap, and he should. But he is a guide who points men to the gate and will not tell them which roads beyond it lead to destruction. "Everyone who transgresses and does not remain in the teaching of the Christ does not have God" (' + r('2 John', 1, 9, '2 John 9') + ').')
 
-finish('ray-comfort', 'One Faith: Ray Comfort On The Fallen State', 'One Faith',
+finish('ray-comfort', 'Wide Is The Gate That Leads To Life: Ray Comfort On The Fallen State', 'Wide Is The Gate That Leads To Life',
        'The False Teaching Of Ray Comfort')
