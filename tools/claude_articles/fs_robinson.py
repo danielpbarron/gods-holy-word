@@ -9,7 +9,7 @@ EPU = episode('418')
 Q(darwin('John', 10, 30, 33))
 
 P('In August 2025 Jesse Lee Peterson had Calvin Robinson, an Anglo-Catholic priest, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 418</a>). '
-  'Most of the hour is about Britain, Islam and politics. When Peterson says Jesus never called Himself God, Robinson rightly points him to John 1:1 and to "before Abraham was, I am." But he explains it by the creed of three persons in one God, says that in a way Jesus is His own father, rests it all on what "the church has taught" for 2,000 years, and says that baptism makes us God\'s children and that Mary undid what Eve did. '
+  'Most of the hour is about Britain, Islam and politics. When Peterson says Jesus never called Himself God, Robinson rightly points him to John 1:1 and to "before Abraham was, I am." But he explains it by the creed of three persons in one God, supposes that in a way Jesus is His own father, rests it all on what "the church has taught" for 2,000 years, and says that baptism makes us God\'s children and that Mary undid what Eve did. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
@@ -21,7 +21,7 @@ P('and, ' + fq('So even though they are one substance, they are three persons, t
 H('II', '"In A Way, I Suppose He Is"')
 P('Peterson asks, ' + fq('Do you believe that Jesus is his own father?') + ' Robinson answers,')
 Q(fs('I\'ve never heard it put like that, but in a way, I suppose he is. Although I\'d say God the Father is still the Father.', 'Calvin Robinson'))
-P('In no way is He. The men who heard Jesus say "I and the father are one" took up stones "because you, being a man, make yourself God" (quoted at the top), not because He made Himself the father. The son is God, and He has a God, and He says so: "I ascend to my father and your father, and my God and your God" (' + r('John', 20, 17) + '). The creed\'s "one being" is what leads a man to suppose the son could be His own father. See <a href="../../atc/lordisaman/#iii-distinctions-between-the-father-and-the-son">The Lord Is A Man of War, section III</a>.')
+P('The Scripture does not say that the son is His own father, and it does not say that He is not. It is a mysterious thing, and "The secret things are Yehvah our Gods\'" (' + r('Deuteronomy', 29, 29) + '). What the Scripture does say is this. The son is Yehvah (' + r('John', 8, 58) + '; ' + r('Jeremiah', 23, 6) + '), and His father is Yehvah. The son is even named "Father of Eternity" (' + r('Isaiah', 9, 6) + '). Yet they are two (' + r('John', 8, 17) + '-18), and the son has a God: "I ascend to my father and your father, and my God and your God" (' + r('John', 20, 17) + '). The men who heard Jesus say "I and the father are one" took up stones "because you, being a man, make yourself God" (quoted at the top). Robinson does not answer from any of this. He supposes, and where the Scripture has not spoken a man should not suppose (' + r('Proverbs', 30, 6) + '). See <a href="../../atc/lordisaman/#iii-distinctions-between-the-father-and-the-son">The Lord Is A Man of War, section III</a>.')
 
 H('III', '"The Church Has Taught This For 2,000 Years"')
 P('Asked when he first heard that Jesus was God, Robinson says, ' + fq('I can\'t tell you. I really can\'t tell you.') + ' and')
@@ -43,7 +43,7 @@ Q(S('Romans', 5, 19))
 P('One man, not a man and his mother. When a woman cried out that Mary was blessed for bearing Him, Jesus said, ' + sq('Yet indeed, blessed are those who hear the word of God and keep it!', 'Luke', 11, 27, 28, ref='Luke 11:28') + '. See ' + FS('jay-dyer', 'Queen Of The Heavens') + '.')
 
 H('VI', 'Conclusion')
-P('Robinson says rightly that Jesus is God, but he defends it with what the Scripture does not say. Jesus is God, and He has a God. He is not "one substance" with His Father in a God who may not be called Gods, He is not His own father, and He is not God because a church has said so for two thousand years. "Let the God be true and every man a liar" (' + r('Romans', 3, 4) + ').')
+P('Robinson says rightly that Jesus is God, but he defends it with what the Scripture does not say. Jesus is God, and He has a God. He is not "one substance" with His Father in a God who may not be called Gods, what He is to His Father is for the Scripture to say and not for a man to suppose, and He is not God because a church has said so for two thousand years. "Let the God be true and every man a liar" (' + r('Romans', 3, 4) + ').')
 
 finish('calvin-robinson', 'Make Yourself God: Father Calvin Robinson On The Fallen State', 'Make Yourself God',
        'The False Teaching Of Calvin Robinson')
