@@ -56,7 +56,7 @@ Q(darwin('Matthew', 26, 28))
 Q(rendering('', 'Isaiah', 53, 10))
 Q(rendering('', 'Hebrews', 9, 22))
 Q(rendering('', '1 Peter', 2, 24))
-P('"Justified now in his blood." "My blood ... shed for many for forgiveness of sins." "Without shedding of blood there is no forgiveness." A gospel without the death of Christ for sins is "another gospel" (' + r('Galatians', 1, 8, 'Galatians 1:6-9') + '), and it saves no one. See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
+P('"Justified now in his blood." "My blood ... shed for many for forgiveness of sins." "Without shedding of blood there is no forgiveness." A gospel without the death of Christ for sins is "a different good news" (' + r('Galatians', 1, 6, 'Galatians 1:6-9') + '), and it saves no one. See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
 H('IV', 'No Voice Today Commands A Father To Kill His Child')
 P('The episode spends a long time on parents who murdered their children because they believed God told them to. That is horrible, and the Collinses are right to be horrified. '

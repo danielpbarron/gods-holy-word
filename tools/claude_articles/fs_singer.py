@@ -43,7 +43,7 @@ Q(darwin('Genesis', 8, 21))
 P('"There is none who does good, not even one" (' + r('Psalms', 14, 3) + '), and "there is not a righteous man on the earth who does good and does not sin" (' + r('Ecclesiastes', 7, 20) + '). Abraham was not righteous by nature. "He believed in Yehvah and it was accounted to him - righteousness" (' + r('Genesis', 15, 6) + ').')
 P('Singer says, ' + fq('So scripture says that God gives us complete free will.') + ' and,')
 Q(fs('Judaism teaches what the Bible says, and that is if you turn back to the Lord, the Lord will take you back.', 'Tovia Singer'))
-P('But "Can the Ethiopian change his skin, or the leopard his spots? Then you also can do good, who are accustomed to do evil" (' + r('Jeremiah', 13, 23) + '). Moses said the turning would be God\'s work:')
+P('But "Can the Ethiopian change his skin, or the leopard his spots? Then you also can do good, who are accustomed to do bad" (' + r('Jeremiah', 13, 23) + '). Moses said the turning would be God\'s work:')
 Q(darwin('Deuteronomy', 30, 6))
 
 H('IV', '"It\'s Not Of God, It\'s Of Men"')
