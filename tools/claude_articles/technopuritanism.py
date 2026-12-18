@@ -49,7 +49,7 @@ Q(tp('It is a Judeo-Christian denomination in the Abrahamic tree and keeps faith
 P('But which Jesus? In its own words,')
 Q(tp('Jesus is held to be the human Messiah of the house of David … a son of God only in the sense that God chose to relate to him as a son', '#trinity'))
 P('It also says, ' + tq('Tract 31 calls the traditional Trinity post-biblical', '#trinity') + '. On that point it is right. The word "Trinity" is not in the Bible, and the creeds that define it, such as the '
-  '<a href="../../atc/athanasian.creed/">Athanasian Creed</a>, were written long after the apostles (see <a href="../../atc/heisholygods/">He Is Holy Gods</a>). '
+  'Athanasian Creed, were written long after the apostles (see <a href="../../atc/heisholygods/">He Is Holy Gods</a>). '
   'Rejecting a man-made creed is not the error. The error is rejecting what the Scripture itself says about Joshua: he is not only a man; he is God.')
 Q(darwin('John', 1, 1))
 Q(darwin('John', 1, 14))
