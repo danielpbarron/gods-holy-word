@@ -8,7 +8,7 @@ EPU = episode('229')
 
 Q(darwin('Matthew', 8, 16))
 
-P('In July 2021 Jesse Lee Peterson had Carlos Oliveira, a deliverance minister who calls himself an exorcist, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 229</a>). '
+P('In July 2021 Jesse Lee Peterson had <a href="https://www.dailylivechurch.com/">Carlos Oliveira</a>,' + site('https://www.dailylivechurch.com/', 'His GodTube channel, which describes him as a Christian exorcist and deliverance minister, gives this website as his, and the website names Brother Carlos (Carlos A. Oliveira) as the one who runs the ministry.') + ' a deliverance minister who calls himself an exorcist, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 229</a>). '
   'Oliveira says that after he was saved he found he had many demons in him, that demons leave through the mouth, the ears, vomiting or yawning, that he can cast demons out of his son and his wife because they are under his authority, that God is not seen because He is a spirit, and that the real man is a spirit and not his flesh. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

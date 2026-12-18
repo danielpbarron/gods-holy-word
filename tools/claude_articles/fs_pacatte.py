@@ -8,7 +8,7 @@ EPU = episode('171')
 
 Q(rendering('', '1 Corinthians', 3, 11))
 
-P('In May 2020 Jesse Lee Peterson had Sister Rose Pacatte, a Catholic nun of the Daughters of St. Paul, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 171</a>). '
+P('In May 2020 Jesse Lee Peterson had Sister Rose Pacatte, a Catholic nun of the <a href="https://pauline.org/">Daughters of St. Paul</a>,' + site('https://pauline.org/', 'The website is that of the Daughters of St. Paul, a Catholic congregation of sisters. It is the website of her order, not her own.') + ' on <i>The Fallen State</i> (<a href="' + EPU + '">episode 171</a>). '
   'She explains Catholic belief: that the church is built on Peter and the popes, that its tradition stands beside the Scripture, that the church can say a man is forgiven, and that the pope cannot err in faith and morals. She also says that the creeds are what make men Christians, that a woman may preach, that not everything Paul said was right, and that the order of God made sense two thousand years ago but does not anymore. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

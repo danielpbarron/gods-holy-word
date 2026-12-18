@@ -8,7 +8,7 @@ EPU = episode('228')
 
 Q(darwin('Romans', 11, 23))
 
-P('In July 2021 Jesse Lee Peterson had Dr. Arik Greenberg, founder of the Institute for Religious Tolerance, Peace and Justice and a doctor of religious studies, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 228</a>). '
+P('In July 2021 Jesse Lee Peterson had Dr. Arik Greenberg, founder of the <a href="https://www.instituteforreligioustolerance.org/">Institute for Religious Tolerance, Peace and Justice</a>' + site('https://www.instituteforreligioustolerance.org/', 'The website is that of the Institute for Religious Tolerance, Peace and Justice. Its front page does not name its founder, so it is matched to Dr. Greenberg by the name of the institute alone.') + ' and a doctor of religious studies, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 228</a>). '
   'Greenberg says he is both a Jew and a follower of Jesus. He believes Jesus is a son of God but not the only Son, that Paul taught the Jewish people do not need to believe in Jesus to be right with the Father, that Jews, Christians and Muslims worship the same God, that all men are naturally sons of God, that a man comes to God by being a good person, and that God is everything. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

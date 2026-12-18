@@ -9,7 +9,7 @@ WOMEN = '<a href="../../atc/women/#iii-submission">Scriptural View Of Women</a>'
 
 Q(S('1 Timothy', 2, 11, 12))
 
-P('Jesse Lee Peterson had Bishop Garland Hunt of The Father\'s House in Atlanta on <i>The Fallen State</i> (<a href="' + EPU + '">episode 463</a>). '
+P('Jesse Lee Peterson had Bishop Garland Hunt of <a href="https://thefathershouseatl.org/">The Father\'s House</a>' + site('https://thefathershouseatl.org/', 'The leadership page of the website names Bishop Garland R. Hunt as senior pastor of The Father\'s House, in Peachtree Corners, Georgia, outside Atlanta.') + ' in Atlanta on <i>The Fallen State</i> (<a href="' + EPU + '">episode 463</a>). '
   'Hunt and his wife are co-pastors. He says God called her to preach, that "a calling is not based on gender," that Paul\'s command of silence was Hebrew tradition, and that a woman can be an evangelist, a pastor or a prophet. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
