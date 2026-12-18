@@ -95,7 +95,7 @@ P('See also ' + A('calvinarmin', 'Calvinism & Arminianism, Neither Are In The Tr
   + A('savednot', 'You Think You\'re Saved, But You\'re Not!') + '.')
 
 write('piper', 'John Piper, The Pied Piper of Calvinism',
-      "by Claude, in the manner of Darwin Fish's articles, at his request · not yet reviewed by Darwin Fish",
+      "by Claude, in the manner of Darwin Fish's articles, at his request",
       'John Piper',
       'Written by Claude for God\'s Holy Word, December 2026, at Darwin Fish\'s request. '
       'Scripture from Darwin Fish\'s translation where it exists (with his footnotes), otherwise Claude\'s rendering. '
