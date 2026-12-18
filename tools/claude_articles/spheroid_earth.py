@@ -20,7 +20,7 @@ Q(rendering('', 'Isaiah', 40, 22))
 P('The word is ' + H_('חוּג') + ' (chug). Some say it can only mean a flat circle like a coin. But the Scripture uses the same word for the heavens:')
 Q(rendering('', 'Job', 22, 14))
 P('The heavens are not a flat coin lying on the ground. They arch over the whole earth. So ' + H_('חוּג') + ' (chug) is a round sweep, a circuit, '
-  'whatever its depth. And notice where the Lord is: He "sits above" the circle of the earth. From above, a round world is a circle every way it is seen.')
+  'whatever its depth. And notice where the Lord is: He "sits upon" the circle of the earth. From above, a round world is a circle every way it is seen.')
 P('Now see where Job puts this circle:')
 Q(rendering('', 'Job', 26, 10))
 P('A circle "at the boundary of light with darkness." The sun lights half of a round world at once, and the line between the half in day and the half in '
@@ -73,7 +73,7 @@ P('And "every eye will see him, and those who pierced him" (Revelation 1:7). Tho
   'raises them, not because the earth is flat. His coming is seen by every eye by the power of God, like the lightning from east to west (Matthew 24:27).')
 
 H('VII', 'Spread Out And Extended')
-P('The Lord "spread out the earth above the waters" (Psalm 136:6). The verb is ' + H_('רָקַע') + ' (raqa`), and from it comes the "extended surface" of the heavens:')
+P('The Lord "spread out the earth upon the waters" (Psalm 136:6). The verb is ' + H_('רָקַע') + ' (raqa`), and from it comes the "extended surface" of the heavens:')
 Q(darwin('Genesis', 1, 20))
 P('The flying creatures fly "upon the face of the extended surface of the heavens." It is the open sky the birds fly in. To "spread out" the earth is to lay out the dry land '
   'and all that grows on it over the waters, "who spread out the earth and what comes from it, who gives breath to the people upon it" (Isaiah 42:5). '

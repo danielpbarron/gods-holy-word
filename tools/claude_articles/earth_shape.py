@@ -14,7 +14,7 @@ P('Some say the Scripture teaches a flat earth. Others say it teaches a ball. Ea
 H('I', 'What The Scripture Says Plainly')
 Q(darwin('Genesis', 1, 1))
 Q(rendering('', 'Psalms', 24, 1))
-P('These things are not in doubt. Gods created the earth. It is His, with all that is in it. He "sits above the circle of the earth" (Isaiah 40:22), '
+P('These things are not in doubt. Gods created the earth. It is His, with all that is in it. He "sits upon the circle of the earth" (Isaiah 40:22), '
   '"hangs the earth upon nothing" (Job 26:7), and has established it so that "it will not be moved" (Psalm 93:1). '
   'Every one of these is true, whatever shape the earth is. What the Scripture does not say is whether that circle is a disk or the outline of a ball.')
 
