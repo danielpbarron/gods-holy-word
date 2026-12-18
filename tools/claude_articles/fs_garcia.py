@@ -59,7 +59,7 @@ H('VII', '"God\'s Children That Are Loved"')
 P('Garcia says of the oppressed that ' + fq('we are actually free and children of God and worthy of love and belonging and worthy of justice') + '. But no one is a child of God for being oppressed, and no one is worthy. Children of God are those who receive Christ, ' + sq('born not of blood, nor of the will of the flesh, nor of the will of man, but of God', 'John', 1, 13) + '. And the man who commits sin is not free: ' + sq('everyone who practices sin is a slave of sin', 'John', 8, 34) + '.')
 
 H('VIII', 'Conclusion')
-P('Garcia reads the Bible through the eyes of the poor and finds a God who sides with the poor, loves everyone the same, made men homosexual on purpose, marched with the rioters, and has not said what He approves. The God of the Bible judges without favoring the poor or the great, hates workers of iniquity, gives men over to their lusts as punishment, knows a child in the womb, and has spoken.')
+P('Garcia reads the Bible through the eyes of the poor and finds a God who sides with the poor, loves everyone the same, calls homosexuality good because He made men so, marched with the rioters, and has not said what He approves. The God of the Bible judges without favoring the poor or the great, hates workers of iniquity, gives men over to their lusts as punishment, knows a child in the womb, and has spoken.')
 
 finish('damon-garcia', 'You Shall Not Favor The Poor: Damon Garcia On The Fallen State', 'You Shall Not Favor The Poor',
        'The Errors Of Damon Garcia')
