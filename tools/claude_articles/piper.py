@@ -13,6 +13,7 @@ def A(page, name, anchor=''): return f'<a href="../../atc/{page}/{anchor}">{name
 SUICIDE = 'https://en.gospeltranslations.org/wiki/Funeral_Meditation_for_a_Christian_Who_Committed_Suicide_(1981)'
 FIVE = 'https://www.desiringgod.org/articles/what-we-believe-about-the-five-points-of-calvinism'
 CT = 'https://www.christianitytoday.com/2010/10/qa-john-piper-on-think/'
+PROPH = 'https://www.desiringgod.org/messages/the-authority-and-nature-of-the-gift-of-prophecy'
 
 Q(darwin('Matthew', 7, 15))
 P('John Piper, longtime pastor of Bethlehem Baptist Church in Minneapolis, MN, and founder of Desiring God ministries, '
@@ -64,9 +65,30 @@ P('and, "I think he\'s been slandered." But Rick Warren\'s gospel is not the gos
 Q(rendering('', '2 John', 1, 10, '2 John 10-11'))
 Q(rendering('', 'Ephesians', 5, 11))
 
-H('V', 'Conclusion')
+H('V', 'Fallible Prophecy')
+P('Piper teaches that the gift of prophecy continues today, and that what it produces can be mistaken. In a 1990 sermon he said of it,')
+Q(piper('It is prompted by the Spirit and sustained by the Spirit and based on a revelation from God.',
+        frag(PROPH, 'It is prompted by the Spirit and sustained by the Spirit'), 'The Authority and Nature of the Gift of Prophecy, 1990'))
+P('Yet of that same gift he said,')
+Q(piper('The gift of prophecy results in fallible prophecy just like the gift of teaching results in fallible teaching.',
+        frag(PROPH, 'The gift of prophecy results in fallible prophecy'), 'The Authority and Nature of the Gift of Prophecy, 1990'))
+P('So, according to Piper, a man may speak by the Spirit of God, from a revelation of God, and what he says may be wrong. '
+  'He does not call such a man a false prophet. He says, "It is the prophecies that are being sifted for what is good and bad." '
+  'But God gives a different test, and a different verdict:')
+Q(darwin('Deuteronomy', 18, 20, 22))
+P('When the word does not come to pass, the Lord does not say the prophet had a true gift imperfectly delivered. He says, "Yehvah did not speak it." '
+  'A word that fails is not from Him, and the one who spoke it in His name "spoke it in presumption" '
+  '(see ' + A('falseteachers', 'False Teachers') + ', and ' + A('bennyhinn', 'Benny Hinn') + ' for an example of a prophecy that failed). '
+  'Those who speak what the Lord did not say speak from their own heart:')
+Q(rendering('', 'Jeremiah', 23, 16))
+P('True prophecy is not a mixture of God\'s word and man\'s mistakes:')
+Q(rendering('', '2 Peter', 1, 21))
+P('Believers are indeed told to test (' + r('1 Thessalonians', 5, 21) + '; ' + r('1 John', 4, 1) + '). But John says why: "because many false prophets have gone out into the world." '
+  'The testing is to know the true from the false, not to excuse error spoken in the name of the Lord. Piper\'s teaching gives cover to anyone who says "the Lord told me" and is wrong.')
+
+H('VI', 'Conclusion')
 P('Piper teaches that a believer can murder himself and go to heaven, he limits the death of Christ where the Scripture '
-  'does not, he says the faith of those who fall away was never genuine, and he calls false teachers "biblical." Like the piper of the old tale, he plays a sweet tune, and many follow '
+  'does not, he says the faith of those who fall away was never genuine, he calls false teachers "biblical," and he says prophecy from the Spirit of God can be mistaken. Like the piper of the old tale, he plays a sweet tune, and many follow '
   'him. But the Lord says to test every spirit (' + r('1 John', 4, 1) + '), and not to follow a voice that is not His:')
 Q(darwin('John', 10, 4, 5))
 P('See also ' + A('calvinarmin', 'Calvinism & Arminianism, Neither Are In The Truth') + ' and '
