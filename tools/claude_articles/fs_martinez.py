@@ -9,7 +9,7 @@ EPU = episode('444')
 Q(S('Romans', 1, 3, 4))
 
 P('In March 2026 Jesse Lee Peterson had Pastor Miguel Martinez of <a href="https://firstbaptistnorwalk.org/">First Baptist Church of Norwalk</a>' + site('https://firstbaptistnorwalk.org/', 'The website is that of First Baptist Church of Norwalk, California, and its sermons page lists Miguel Martinez as the preacher of recent sermons. The show\'s page for this episode calls him head pastor of the First Baptist Church of Norwalk.') + ' on <i>The Fallen State</i> (<a href="' + EPU + '">episode 444</a>). '
-  'Martinez answers Peterson from the Scripture on several points, and on some he is right: sin entered through one man, and Christ is God. But he says the woman is made to stand "toe to toe" with the man, that Christ was conceived in Mary "ex nihilo," and that God is three persons. '
+  'Martinez answers Peterson from the Scripture on several points, and on some he is right: sin entered through one man, and Christ is God. But he says the woman is made to stand "toe to toe" with the man, that Christ was conceived in Mary "ex nihilo," and he confesses the creed of the Trinity. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
@@ -34,11 +34,11 @@ P('If He were made out of nothing, He would not be of Abraham\'s seed or David\'
 H('III', '"I\'m A Trinitarian"')
 P('Martinez rightly says that Christ is God and that He prayed to the Father. But asked why God would pray to God, he says,')
 Q(fs('Because they\'re two persons. I\'m a Trinitarian again.', 'Miguel Martinez'))
-P('and, ' + fq('So yes, it\'s three persons and they speak to each other.') + ' The Scripture never says "three persons," and it never says, as the creed of the Trinity does, that "they are not three Gods, but one God." It says, ' + sq('he is holy Gods', 'Joshua', 24, 19) + ', and it shows God speaking to God: ' + sq('My God, my God, why did you forsake me?', 'Matthew', 27, 46) + '. Peterson\'s question has an answer in the Scripture\'s own words, and it is not the creed. See <a href="../../atc/heisholygods/#v-an-unholy-creed">He Is Holy Gods, section V, "An Unholy Creed"</a>.')
+P('and, ' + fq('So yes, it\'s three persons and they speak to each other.') + ' The error is not in speaking of persons. The Father and the Son are two (' + r('John', 8, 17) + '-18), and a person who is God is a God. The error is the creed\'s, which forbids saying so: "they are not three Gods, but one God." The Scripture never says that. It says, ' + sq('he is holy Gods', 'Joshua', 24, 19) + ', and it shows God speaking to God: ' + sq('My God, my God, why did you forsake me?', 'Matthew', 27, 46) + '. Peterson\'s question has an answer in the Scripture\'s own words, and it is not the creed. See <a href="../../atc/heisholygods/#v-an-unholy-creed">He Is Holy Gods, section V, "An Unholy Creed"</a>.')
 P('He also says of Philippians 2, ' + fq('it says He emptied Himself by taking up the nature of a man.') + ' Paul\'s words are that He ' + sq('emptied himself, taking a servant\'s form, coming to be in likeness of men', 'Philippians', 2, 7) + '. It does not say He first became a man then. ' + sq('The second man is the lord out of heaven', '1 Corinthians', 15, 47) + '. See <a href="../../atc/lordisaman/#viii-the-word-became-flesh-john-1-14">The Lord Is A Man of War, section VIII</a>.')
 
 H('IV', 'Conclusion')
-P('Martinez knows that sin entered through one man and that Christ is God. But he sets the woman toe to toe with the man where God set the man as her head, he has Christ\'s flesh made out of nothing where God says it is from David\'s seed, and he confesses three persons where Scripture says "he is holy Gods."')
+P('Martinez knows that sin entered through one man and that Christ is God. But he sets the woman toe to toe with the man where God set the man as her head, he has Christ\'s flesh made out of nothing where God says it is from David\'s seed, and he confesses the creed of the Trinity, which says "not three Gods," where Scripture says "he is holy Gods."')
 
 finish('miguel-martinez', 'Not From David\'s Seed: Pastor Miguel Martinez On The Fallen State', 'Not From David\'s Seed',
        'The False Teaching Of Miguel Martinez')
