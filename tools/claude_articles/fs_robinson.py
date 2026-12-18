@@ -16,7 +16,7 @@ P('In August 2025 Jesse Lee Peterson had Calvin Robinson, an Anglo-Catholic prie
 H('I', '"Three Persons In One God"')
 P('Robinson says Jesus is')
 Q(fs('of the Trinity of the Godhead, the God the Father, God the Son and God the Holy Spirit, the three in one, one God but three persons in one God', 'Calvin Robinson'))
-P('and, ' + fq('So even though they are one substance, they are three persons, that\'s that that\'s where it becomes difficult.') + ' and, ' + fq('The Trinity is like the hardest thing to comprehend, three persons in one God.') + ' The Scripture never says "three persons in one God" or "one substance," and it never says, as the creed does, that "they are not three Gods, but one God." It says, "He is holy Gods" (' + r('Joshua', 24, 19) + '), and it shows God forsaking God on the cross: "My God, my God, why did you forsake me?" (' + r('Matthew', 27, 46) + '). It is hard to understand because it is not what the Scripture says. See <a href="../../atc/heisholygods/#v-an-unholy-creed">He Is Holy Gods, section V, "An Unholy Creed"</a>, and ' + A('athanasian.creed', 'Athanasian Creed') + '.')
+P('and, ' + fq('So even though they are one substance, they are three persons, that\'s that that\'s where it becomes difficult.') + ' and, ' + fq('The Trinity is like the hardest thing to comprehend, three persons in one God.') + ' The error is not in speaking of more than one person. The Father and the Son are two (' + r('John', 8, 17) + '-18), and a person who is God is a God. The error is the creed\'s, which forbids saying so: "they are not three Gods, but one God." The Scripture never says that, and it never says "one substance." It says, "He is holy Gods" (' + r('Joshua', 24, 19) + '), and it shows God forsaking God on the cross: "My God, my God, why did you forsake me?" (' + r('Matthew', 27, 46) + '). It is hard to understand because it is not what the Scripture says. See <a href="../../atc/heisholygods/#v-an-unholy-creed">He Is Holy Gods, section V, "An Unholy Creed"</a>, and ' + A('athanasian.creed', 'Athanasian Creed') + '.')
 
 H('II', '"In A Way, I Suppose He Is"')
 P('Peterson asks, ' + fq('Do you believe that Jesus is his own father?') + ' Robinson answers,')
@@ -43,7 +43,7 @@ Q(S('Romans', 5, 19))
 P('One man, not a man and his mother. When a woman cried out that Mary was blessed for bearing Him, Jesus said, ' + sq('Yet indeed, blessed are those who hear the word of God and keep it!', 'Luke', 11, 27, 28, ref='Luke 11:28') + '. See ' + FS('jay-dyer', 'Queen Of The Heavens') + '.')
 
 H('VI', 'Conclusion')
-P('Robinson says rightly that Jesus is God, but he defends it with what the Scripture does not say. Jesus is God, and He has a God. He is not one of "three persons in one God," He is not His own father, and He is not God because a church has said so for two thousand years. "Let the God be true and every man a liar" (' + r('Romans', 3, 4) + ').')
+P('Robinson says rightly that Jesus is God, but he defends it with what the Scripture does not say. Jesus is God, and He has a God. He is not "one substance" with His Father in a God who may not be called Gods, He is not His own father, and He is not God because a church has said so for two thousand years. "Let the God be true and every man a liar" (' + r('Romans', 3, 4) + ').')
 
 finish('calvin-robinson', 'Make Yourself God: Father Calvin Robinson On The Fallen State', 'Make Yourself God',
        'The False Teaching Of Calvin Robinson')
