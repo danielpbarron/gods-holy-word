@@ -167,7 +167,7 @@ KEEP_NOTES = [
     'He who is slow to anger', 'only place in the gospels where Joshua', 'εικη (eikê)', '“his soul” hates',
     'Jesus noted Himself as “I am”', 'For the queen of the heavens', 'ἐντυγχάνειν', 'There is no record of any conversation',
     'ὁ θεὸς τοῦ αἰῶνος τούτου', 'The “word” (λογος', '“God was the word”', 'καθηγητης', '“medium” = one who calls up the dead',
-    '“demons” NKJV, NAS', '“demons,” as Darwin renders', 'δαιμονίοις', 'תִּרְצָח', '“evil,” the common word for evil',
+    '“demons” NKJV, NAS', '“demons,” as Darwin renders', 'δαιμονίοις', 'תִּרְצָח', '“bad,” the common word for evil',
     'ἐπιλαμβάνεται', 'when is “today”', 'Psalm 2:7, אֲנִי', '2 Samuel 7:14 - TT', 'While He hated us',
     '“only begotten son” begotten in eternity', '“there are no Gods”', 'φαρμακεία', 'you will be like Gods knowing” - this phrase',
     'σκιὰ (skia)', '"in the soul" – This is the same word', '“guilt offering,” as Leviticus', '“Son,” the Aramaic word',
