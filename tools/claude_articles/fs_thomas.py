@@ -11,7 +11,7 @@ HOMO = '<a href="../../atc/homosexuality/#ii-homosexuality-is-evil">Homosexualit
 
 Q(S('1 Timothy', 3, 2, 2))
 
-P('In 2019 Jesse Lee Peterson had Curt D. Thomas, senior pastor of the Renewed Church of Los Angeles, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 131</a>). '
+P('In 2019 Jesse Lee Peterson had Curt D. Thomas, senior pastor of the <a href="https://www.thercla.org/">Renewed Church of Los Angeles</a>,' + site('https://www.thercla.org/', 'The leadership page of the website names Overseer Curt D. Thomas as senior pastor of the Renewed Church of Los Angeles.') + ' on <i>The Fallen State</i> (<a href="' + EPU + '">episode 131</a>). '
   'Thomas says he is a homosexual pastor. Asked why God would call him and not change him, he answers that God can be whatever a person needs Him to be, even a woman, and that the Bible says God is neither male nor female. He walks off before the interview ends. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

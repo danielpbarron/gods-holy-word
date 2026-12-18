@@ -198,3 +198,9 @@ def fn(html):
     common.NOTE_ID[0] += 1; nid = common.NOTE_ID[0]
     common.ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{common.roman(nid)}</a><div><p data-own="1">{html}</p></div></li>')
     return f'<sup class="fn"><a href="#n-{nid}" id="r-{nid}">{common.roman(nid)}</a></sup>'
+
+
+def site(url, how):
+    """Footnote for a link to a guest's church or website: how the guest was matched to it, plus an archived copy
+    (Daniel 2026-12-18). Place the marker after the punctuation that follows the link."""
+    return fn(how + f' An archived copy of the website is at <a href="https://archive.is/newest/{url}">archive.is</a>.')

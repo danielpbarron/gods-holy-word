@@ -11,7 +11,7 @@ HOMO = '<a href="../../atc/homosexuality/#ii-homosexuality-is-evil">Homosexualit
 
 Q(rendering('', '1 Corinthians', 14, 34))
 
-P('In February 2021 Jesse Lee Peterson had Jory Micah, a minister, seminary graduate and author of <i>Breaking the Glass Steeple</i>, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 207</a>). '
+P('In February 2021 Jesse Lee Peterson had <a href="https://www.jorymicah.com/">Jory Micah</a>,' + site('https://www.jorymicah.com/', 'The website is Jory Micah\'s own blog, and it bears the name of her book, <i>Breaking the Glass Steeple</i>.') + ' a minister, seminary graduate and author of <i>Breaking the Glass Steeple</i>, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 207</a>). '
   'She tells how churches trained her and then would not hire her because she is a woman. She says there is no law that men are to be in authority over women, that women are preachers throughout the Bible, that the rule of the man is part of the fallen state, that the order of God is a heresy, that Jesus would sit under a woman preacher, and that she does not know for sure whether God is pleased with two men or two women married. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

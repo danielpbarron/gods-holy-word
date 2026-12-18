@@ -8,7 +8,7 @@ EPU = episode('409')
 
 Q(darwin('John', 5, 46, 47))
 
-P('In June 2025 Jesse Lee Peterson had Mark Gerson, author of <i>God Was Right</i>, and his wife, Rabbi Erica Gerson, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 409</a>). '
+P('In June 2025 Jesse Lee Peterson had Mark Gerson, author of <a href="https://www.godwasright.com/"><i>God Was Right</i></a>,' + site('https://www.godwasright.com/', 'The website is for the book <i>God Was Right</i> and names Mark Gerson as its author.') + ' and his wife, Rabbi Erica Gerson, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 409</a>). '
   'Mark says that every piece of guidance in the Bible is true. But they set the New Testament aside as the book of another faith. Mark says the Hebrew Bible never tells a wife to obey her husband, and that he is blessed to follow his wife. Both say the Messiah has not yet come, that men are to repair the world until he does, and that God does not seek perfection. '
   'This article shows from the Old Testament itself that they do not believe it. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '

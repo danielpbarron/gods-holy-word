@@ -8,7 +8,7 @@ EPU = episode('434')
 
 Q(S('1 Timothy', 2, 12, 14))
 
-P('In December 2025 Jesse Lee Peterson had Krissy Miles, executive pastor of Influence Church, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 434</a>). '
+P('In December 2025 Jesse Lee Peterson had Krissy Miles, executive pastor of <a href="https://nfluencechurch.org/">Nfluence Church</a>,' + site('https://nfluencechurch.org/', 'The website names Krissy Miles as executive pastor of Nfluence Church, in Granger, Indiana, and Lucas Miles as its senior pastor.') + ' on <i>The Fallen State</i> (<a href="' + EPU + '">episode 434</a>). '
   'Miles says she was called by God to be a pastor, that the Bible teaches there is no difference between male and female, that Adam is to blame for Eve\'s confusion, that a man is born again by inviting Jesus to be his Lord, that God is "one God, three persons," and that we can do greater works than God. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

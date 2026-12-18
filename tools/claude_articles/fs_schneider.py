@@ -8,7 +8,7 @@ EPU = episode('478')
 
 Q(S('John', 1, 12, 13))
 
-P('In November 2026 Jesse Lee Peterson had the Messianic Jewish pastor Kirt Schneider on <i>The Fallen State</i> (<a href="' + EPU + '">episode 478</a>) to talk about why the Jews reject Jesus. '
+P('In November 2026 Jesse Lee Peterson had the Messianic Jewish pastor <a href="https://discoveringthejewishjesus.com/">Kirt Schneider</a>' + site('https://discoveringthejewishjesus.com/', 'The website is that of the ministry Discovering The Jewish Jesus and names Rabbi K. A. Schneider as the one who leads it.') + ' on <i>The Fallen State</i> (<a href="' + EPU + '">episode 478</a>) to talk about why the Jews reject Jesus. '
   'Schneider rightly says that God forgives a sinner through the death of an innocent one in his place. But he says a man becomes a Christian by the choice of his own will, he calls God "multidimensional," he goes by the title Rabbi, and when Peterson says Jesus was against blood sacrifice he answers, "No and yes." '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
