@@ -28,7 +28,7 @@ Q(fs('I see women in leadership all throughout the Bible, not in leadership over
 Q(fs('You would have to ask God, why would he allow Dabora, the prophetess, to lead an entire nation or Mariam to lead an entire nation?', 'Gerald Johnson'))
 P('Miriam did not lead a nation. She was a prophetess, and when she led, ' + sq('all the women went out after her', 'Exodus', 15, 20, 21) + '. When she spoke against Moses, God struck her with leprosy (' + r('Numbers', 12, 1, 'Numbers 12:1-10') + '). Deborah judged Israel (' + r('Judges', 4, 4, 'Judges 4:4-5') + '), and told Barak that his leaning on her was to his shame (' + r('Judges', 4, 9) + '). Neither one preached in an assembly. And for the assembly there is a commandment, which no example sets aside:')
 Q(S('1 Timothy', 2, 11, 12))
-P('Johnson says the women he sees are ' + fq('not in leadership over the man') + '. But a woman who preaches to an assembly with men in it is teaching men. An overseer is to be ' + sq('a man of one woman', '1 Timothy', 3, 2) + ', and Paul says these things are ' + sq('the lord\'s commandments', '1 Corinthians', 14, 37) + '. See ' + FS('garland-hunt', 'Let A Woman Learn In Quietness') + '.')
+P('Johnson says the women he sees are ' + fq('not in leadership over the man') + '. But a woman who preaches to an assembly with men in it is teaching men. An overseer is to be ' + sq('a man of one woman', '1 Timothy', 3, 2) + ', and Paul says these things are ' + sq('the lord\'s commandments', '1 Corinthians', 14, 37) + '. See ' + FS('garland-hunt', 'Let A Woman Teach') + '.')
 
 H('III', '"When I Gave My Heart To God"')
 P('Johnson says, ' + fq('When I gave my heart to God, I did go to a church.') + ' That is how many speak, but the Scripture speaks the other way. A man does not give God his heart. God gives the man a new one:')
@@ -37,5 +37,5 @@ Q(S('Ezekiel', 36, 26))
 H('IV', 'Conclusion')
 P('Johnson believes in hell, in the lake of fire, and in the Bible as the word of God, and he presses Peterson on where his teaching comes from: ' + fq('So these things that you\'re saying now, they\'re not coming from the Bible.') + ' The same must be asked of him. A night journey to hell is not the word of God, and Deborah is not a commandment. "What is the straw to the wheat?"')
 
-finish('gerald-johnson', 'The Straw And The Wheat: Pastor Gerald Johnson On The Fallen State', 'The Straw And The Wheat',
+finish('gerald-johnson', 'The Straw Is As The Wheat: Pastor Gerald Johnson On The Fallen State', 'The Straw Is As The Wheat',
        'The False Teaching Of Gerald Johnson')

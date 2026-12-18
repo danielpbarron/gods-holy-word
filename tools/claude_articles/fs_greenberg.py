@@ -23,7 +23,7 @@ P('"The gifts and the calling of the God are irrevocable" (' + r('Romans', 11, 2
 H('II', '"You Can Return To The Father Without Believing In The Son"')
 P('Peterson says, ' + fq('And Jesus said himself that no man can return to the Father without believing in the Son.') + ' He is right:')
 Q(darwin('John', 14, 6))
-P('Jesus said to the Jews of His own day, "if you do not believe that I am, you will die in your sins" (' + r('John', 8, 24) + '). Greenberg answers that John was written ' + fq('by whoever it was') + ', that the New Testament holds ' + fq('some ideas that are maybe a bit at odds with others') + ', and that ' + fq('Every time we open the Bible, we\'re picking and choosing.') + ' Of John\'s word that some are of the devil he says, ' + fq('I don\'t think that I agree with John') + '. But a man who picks and chooses is his own authority. ' + sq('the writing is not able to be destroyed', 'John', 10, 35) + ', and "Every writing is God-breathed" (' + r('2 Timothy', 3, 16) + '), John\'s Gospel as much as Paul\'s letters. See ' + FS('ray-comfort', 'One Faith') + '.')
+P('Jesus said to the Jews of His own day, "if you do not believe that I am, you will die in your sins" (' + r('John', 8, 24) + '). Greenberg answers that John was written ' + fq('by whoever it was') + ', that the New Testament holds ' + fq('some ideas that are maybe a bit at odds with others') + ', and that ' + fq('Every time we open the Bible, we\'re picking and choosing.') + ' Of John\'s word that some are of the devil he says, ' + fq('I don\'t think that I agree with John') + '. But a man who picks and chooses is his own authority. ' + sq('the writing is not able to be destroyed', 'John', 10, 35) + ', and "Every writing is God-breathed" (' + r('2 Timothy', 3, 16) + '), John\'s Gospel as much as Paul\'s letters. See ' + FS('ray-comfort', 'Wide Is The Gate That Leads To Life') + '.')
 
 H('III', '"I Have Trouble With The Idea Of The Only Son Of God"')
 P('Greenberg says the Synoptic Gospels can be read as calling Jesus "a son of God," and that ' + fq('I have trouble with the idea of the only Son of God which we see in the Gospel of John.') + ' He points to Romans 8, where Jesus is "the firstborn among many brethren" (' + r('Romans', 8, 29) + '). But the Synoptics say what John says. In Mark, the Father says from heaven, "You are my beloved son" (' + r('Mark', 1, 11) + '), and in Jesus\' own parable the owner of the vineyard sends servant after servant, the prophets, and last of all his son:')
@@ -35,7 +35,7 @@ P('Of Jews, Christians and Muslims Greenberg says,')
 Q(fs('I believe that we come from the same God, I believe that we believe in the same God, we worship the same God, albeit from a different theological perspective.', 'Arik Greenberg'))
 P('and he calls Muslims ' + fq('our brothers and sisters under the same God') + '. But the difference is not one of perspective. It is whether a man has God at all:')
 Q(S('1 John', 2, 23))
-P(sq('He who does not honor the son does not honor the father who sent him', 'John', 5, 23) + '. The Muslim says God has no son, and the Jew who rejects Jesus rejects the Son the Father sent. Neither has the Father. See ' + FS('tovia-singer', 'Pierced For Our Transgressions') + '.')
+P(sq('He who does not honor the son does not honor the father who sent him', 'John', 5, 23) + '. The Muslim says God has no son, and the Jew who rejects Jesus rejects the Son the Father sent. Neither has the Father. See ' + FS('tovia-singer', 'Pierced For His Own Transgressions') + '.')
 
 H('V', '"Naturally Sons And Daughters Of God"')
 P('Greenberg says,')
@@ -55,5 +55,5 @@ P('But God is not His creation. He is ' + sq('The God who made the world and all
 H('VIII', 'Conclusion')
 P('Greenberg wants peace among the faiths, and he hopes the Jewish people, and all people, can come to the Father without the Son. Paul hoped for something better for them: that they would not "continue in the unbelief," and be grafted in again.')
 
-finish('arik-greenberg', 'Grafted In Again: Dr. Arik Greenberg On The Fallen State', 'Grafted In Again',
+finish('arik-greenberg', 'Grafted In By Unbelief: Dr. Arik Greenberg On The Fallen State', 'Grafted In By Unbelief',
        'The Errors Of Arik Greenberg')

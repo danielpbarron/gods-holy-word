@@ -46,5 +46,5 @@ P('See ' + A('whatmustido', 'What Must I Do To Be Saved?') + '.')
 H('V', 'Conclusion')
 P('Hunt sets a "calling" above what the Scripture plainly says, and explains the commandment away as a custom of the Hebrews. But Paul wrote ' + sq("the lord's commandments", '1 Corinthians', 14, 37) + ', and the commandment is, ' + sq('Let a woman learn in quietness in all submission', '1 Timothy', 2, 11) + '.')
 
-finish('garland-hunt', 'Let A Woman Learn In Quietness: Bishop Garland Hunt On The Fallen State', 'Let A Woman Learn In Quietness',
+finish('garland-hunt', 'Let A Woman Teach: Bishop Garland Hunt On The Fallen State', 'Let A Woman Teach',
        'The False Teaching Of Garland Hunt')

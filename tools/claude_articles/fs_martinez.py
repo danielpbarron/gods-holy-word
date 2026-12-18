@@ -40,5 +40,5 @@ P('He also says of Philippians 2, ' + fq('it says He emptied Himself by taking u
 H('IV', 'Conclusion')
 P('Martinez knows that sin entered through one man and that Christ is God. But he sets the woman toe to toe with the man where God set the man as her head, he has Christ\'s flesh made out of nothing where God says it is from David\'s seed, and he confesses three persons where Scripture says "he is holy Gods."')
 
-finish('miguel-martinez', 'From David\'s Seed: Pastor Miguel Martinez On The Fallen State', 'From David\'s Seed',
+finish('miguel-martinez', 'Not From David\'s Seed: Pastor Miguel Martinez On The Fallen State', 'Not From David\'s Seed',
        'The False Teaching Of Miguel Martinez')

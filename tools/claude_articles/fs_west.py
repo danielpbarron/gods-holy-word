@@ -33,7 +33,7 @@ P('Peterson asks whether women should be allowed to be preachers and teachers in
 Q(fs('I\'ve been part of churches that think both things, and I think there\'s scriptural support. So, in the Old Testament, you had female prophetesses, in fact, even in the New Testament, and then you have Paul saying that he doesn\'t allow women to teach over man.', 'John G. West'))
 P('and, ' + fq('there are good biblical reasons why people offer on both sides of that debate') + '. This from a man who has written a book against Christian leaders who make peace with the culture. The Scripture does not have two sides here. There were prophetesses, and there is a commandment for the assemblies, and the one does not undo the other:')
 Q(S('1 Corinthians', 14, 33, 35))
-P('Paul adds what a man must do with it: ' + sq('let him acknowledge the things which I write to you, that they are the lord\'s commandments', '1 Corinthians', 14, 37, 38) + '. A man who has been ' + fq('part of churches that are on both sides') + ' has been part of churches that disobey it. See ' + FS('garland-hunt', 'Let A Woman Learn In Quietness') + '.')
+P('Paul adds what a man must do with it: ' + sq('let him acknowledge the things which I write to you, that they are the lord\'s commandments', '1 Corinthians', 14, 37, 38) + '. A man who has been ' + fq('part of churches that are on both sides') + ' has been part of churches that disobey it. See ' + FS('garland-hunt', 'Let A Woman Teach') + '.')
 
 H('IV', '"If You Accept Jesus"')
 P('West says, ' + fq('So the first time I can remember sort of personally accepting Jesus as my Savior and Lord was when I was in grade school.') + ' and, ' + fq('if you accept Jesus and His saving work, you have peace with God') + '. Peace with God comes by being justified by faith (' + r('Romans', 5, 1) + '). But the Scripture does not speak of a man accepting Jesus, as if the matter were in the man\'s hands. ' + sq('No one is able to come to me unless the father who sent me drags him', 'John', 6, 44) + '.')
@@ -41,5 +41,5 @@ P('West says, ' + fq('So the first time I can remember sort of personally accept
 H('V', 'Conclusion')
 P('West is right that Jesus is God, that all sinned in Adam, and that the Old Testament is the word of God. But he holds to a creed the Scripture never states and thanks a council for it, he calls the plain command "Wives, be subject to your own husbands" "only half," and on women preaching he finds two sides where the Scripture has one. That is its own peace with the culture. "Every saying of God is refined. ... Do not add upon his words, lest he reprove you, and you be found a liar" (' + r('Proverbs', 30, 6, 'Proverbs 30:5-6') + ').')
 
-finish('john-west', 'The Head Of The Woman: Dr. John G. West On The Fallen State', 'The Head Of The Woman',
+finish('john-west', 'Neither Is The Head Of The Other: Dr. John G. West On The Fallen State', 'Neither Is The Head Of The Other',
        'The Errors Of John G. West')

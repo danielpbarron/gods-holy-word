@@ -24,7 +24,7 @@ P('It does not forbid what God Himself provides. In the Torah God gave the blood
 Q(darwin('Leviticus', 17, 11))
 P('And in the prophets He says of His servant, "Yehvah has laid on him the iniquity of us all" (quoted at the top), and,')
 Q(rendering('', 'Isaiah', 53, 10))
-P('The Hebrew Bible Singer claims to follow says the very thing he calls cruel: "Yehvah was pleased to crush him." See ' + A('whatmustido', 'What Must I Do To Be Saved?') + ' and ' + FS('kirt-schneider', 'Not Of The Will Of Man') + '.')
+P('The Hebrew Bible Singer claims to follow says the very thing he calls cruel: "Yehvah was pleased to crush him." See ' + A('whatmustido', 'What Must I Do To Be Saved?') + ' and ' + FS('kirt-schneider', 'Born Of The Will Of Man') + '.')
 
 H('II', 'The Son And The Mediator')
 P('Singer says Jesus was the son of God')
@@ -51,7 +51,7 @@ P('Singer says,')
 Q(fs('I do not believe in the Christian Bible. I don\'t believe it\'s the Word of God', 'Tovia Singer'))
 P('and of the New Testament,')
 Q(fs('I believe the core tenets of the New Testament are opposed by the Hebrew Scriptures, and therefore it\'s not of God, it\'s of men.', 'Tovia Singer'))
-P('He compares it to the Book of Mormon, and says, ' + fq('do we follow what the Bible says, or do we follow what Paul said? And if we\'ve got to choose between the two, we\'re going with Moses, Daniel, and Abraham every time.') + ' But there is no such choice. The Hebrew Scriptures themselves promise more to come: a prophet like Moses, of whom God says, ' + sq('the man who does not listen to my word that he speaks in my name, I myself will seek it from him', 'Deuteronomy', 18, 18, 19) + ', and ' + sq('a new covenant with the house of Israel and with the house of Judah', 'Jeremiah', 31, 31) + '. To go with Moses is to hear that prophet. Jesus said, "if you were believing Moses, you would be believing me, for he wrote concerning me" (' + r('John', 5, 46) + '), and the righteousness Paul preached is ' + sq('witnessed by the law and the prophets', 'Romans', 3, 21) + '. See ' + FS('gerson', 'He Wrote Concerning Me') + '.')
+P('He compares it to the Book of Mormon, and says, ' + fq('do we follow what the Bible says, or do we follow what Paul said? And if we\'ve got to choose between the two, we\'re going with Moses, Daniel, and Abraham every time.') + ' But there is no such choice. The Hebrew Scriptures themselves promise more to come: a prophet like Moses, of whom God says, ' + sq('the man who does not listen to my word that he speaks in my name, I myself will seek it from him', 'Deuteronomy', 18, 18, 19) + ', and ' + sq('a new covenant with the house of Israel and with the house of Judah', 'Jeremiah', 31, 31) + '. To go with Moses is to hear that prophet. Jesus said, "if you were believing Moses, you would be believing me, for he wrote concerning me" (' + r('John', 5, 46) + '), and the righteousness Paul preached is ' + sq('witnessed by the law and the prophets', 'Romans', 3, 21) + '. See ' + FS('gerson', 'Moses Wrote Of Another') + '.')
 
 H('V', '"The True Messiah"')
 P('Singer says, ' + fq('I believe in Christ, meaning I believe in the coming of the Messiah.') + ' and he wants Jews who believe in Jesus ' + fq('to believe in the true Messiah that, please God, will come very, very soon') + '. But Daniel, whom he says he follows every time, told when the Messiah would come: before the city and the sanctuary were destroyed.')
@@ -61,5 +61,5 @@ P('The sanctuary was destroyed in AD 70. A Messiah who has not yet come has miss
 H('VI', 'Conclusion')
 P('Singer does not believe the Scriptures he says he follows. Moses gave blood to atone for the soul, and Singer calls it cruel. Moses said the form of man\'s heart is bad from his youth, and Singer says we are intrinsically good. Daniel said the Messiah would be cut off before the sanctuary was destroyed, and Singer says he has not come. Singer rejects the New Testament, and so he must also reject the servant whom "Yehvah was pleased to crush," the son whom the nations must kiss, the prophet like Moses, and the God who circumcises the heart. He turns Jews away from the only one who was "pierced for our transgressions."')
 
-finish('tovia-singer', 'Pierced For Our Transgressions: Rabbi Tovia Singer On The Fallen State', 'Pierced For Our Transgressions',
+finish('tovia-singer', 'Pierced For His Own Transgressions: Rabbi Tovia Singer On The Fallen State', 'Pierced For His Own Transgressions',
        'How Tovia Singer Does Not Believe Moses And The Prophets')

@@ -18,7 +18,7 @@ P('Peterson asks whether she went to school to be a pastor or was called by God.
 Q(fs('I was definitely called by God.', 'Krissy Miles'))
 P('and later, ' + fq('Well, I do because I\'m a pastor') + '. God does not call a woman to what He has forbidden to women. The passage at the top is His word on it, and He says it again:')
 Q(S('1 Corinthians', 14, 34, 35))
-P('Paul says the things he writes are ' + sq("the lord's commandments", '1 Corinthians', 14, 37) + '. An overseer is to be ' + sq('a man of one woman', '1 Timothy', 3, 2) + '. A woman who says God called her to pastor is saying that God called her to break His commandment. See <a href="../../atc/women/#ii-authority">Scriptural View Of Women, section II</a>, and ' + FS('garland-hunt', 'Let A Woman Learn In Quietness') + '.')
+P('Paul says the things he writes are ' + sq("the lord's commandments", '1 Corinthians', 14, 37) + '. An overseer is to be ' + sq('a man of one woman', '1 Timothy', 3, 2) + '. A woman who says God called her to pastor is saying that God called her to break His commandment. See <a href="../../atc/women/#ii-authority">Scriptural View Of Women, section II</a>, and ' + FS('garland-hunt', 'Let A Woman Teach') + '.')
 
 H('II', '"No Difference Between Male And Female"')
 P('Asked whether she obeys her husband, Miles says, ' + fq('We are mutually submitted to one another, as Scripture says') + ', and')
@@ -62,5 +62,5 @@ P('Whatever works a believer does, God does them, and no work of God is greater 
 H('VII', 'Conclusion')
 P('Miles says God called her to do what God forbids a woman to do. She makes husband and wife mutually subject, blames Adam where God says the woman was deceived, has a man born again by his own invitation, confesses a creed of councils, and says we can do greater works than God. ' + sq('I do not permit a woman to teach', '1 Timothy', 2, 12) + '.')
 
-finish('krissy-miles', 'Adam Was Not Deceived: Pastor Krissy Miles On The Fallen State', 'Adam Was Not Deceived',
-       'Against The False Teaching Of Krissy Miles')
+finish('krissy-miles', 'The Woman Was Not Deceived: Pastor Krissy Miles On The Fallen State', 'The Woman Was Not Deceived',
+       'The False Teaching Of Krissy Miles')

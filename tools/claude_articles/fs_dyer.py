@@ -30,7 +30,7 @@ Q(rendering('', 'Revelation', 12, 1))
 P('The Scripture uses the words "queen of the heavens" for one thing only, the goddess that Judah burned incense to, the idolatry that brought Jerusalem down. The people answered Jeremiah,')
 Q(rendering('', 'Jeremiah', 44, 17))
 P('Mary herself said, "my spirit rejoices in God my Savior" (' + r('Luke', 1, 47) + '). She needed a Savior. When a woman cried out to Jesus, "Blessed is the womb which bore you," He answered, "Yet indeed, blessed are those who hear the word of God and keep it!" (' + r('Luke', 11, 27, 28) + ').')
-P('Dyer says, ' + fq('So if the book of Revelation presents her in chapter 12 as Queen of Heaven, that\'s also Jesus saying she\'s the Queen of Heaven.') + ' The woman of Revelation 12 flees into the wilderness for ' + sq('a thousand two hundred and sixty days', 'Revelation', 12, 6) + ', and the dragon makes war ' + sq('with the rest of her seed, who keep the commandments of the God and have the testimony of Joshua', 'Revelation', 12, 17) + '. Jesus did not say there what Dyer says. See ' + IDOL + ', and ' + FS('catholic-nun', 'Another Foundation') + '.')
+P('Dyer says, ' + fq('So if the book of Revelation presents her in chapter 12 as Queen of Heaven, that\'s also Jesus saying she\'s the Queen of Heaven.') + ' The woman of Revelation 12 flees into the wilderness for ' + sq('a thousand two hundred and sixty days', 'Revelation', 12, 6) + ', and the dragon makes war ' + sq('with the rest of her seed, who keep the commandments of the God and have the testimony of Joshua', 'Revelation', 12, 17) + '. Jesus did not say there what Dyer says. See ' + IDOL + ', and ' + FS('catholic-nun', 'Another Foundation Is Laid') + '.')
 
 H('III', '"They Pray For Us"')
 P('Dyer says of Mary and the saints,')
@@ -51,5 +51,5 @@ P('Scripture says nothing of the kind about Mary. She called God her Savior, as 
 H('V', 'Conclusion')
 P('Dyer looked for the oldest church and found one that calls Mary "Queen of Heaven," a name the Bible gives only to an idol, that prays to the dead, and that rests on fathers and traditions instead of what is written. ' + sq('Well do you leave the commandent of God, so that you might keep your tradition', 'Mark', 7, 9) + '.')
 
-finish('jay-dyer', 'Queen Of The Heavens: Jay Dyer On The Fallen State', 'Queen Of The Heavens',
+finish('jay-dyer', 'One Mediator, And Many More: Jay Dyer On The Fallen State', 'One Mediator, And Many More',
        'The Errors Of Jay Dyer')

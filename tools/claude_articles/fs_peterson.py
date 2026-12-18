@@ -34,7 +34,7 @@ P('and in ' + ep('434') + ', ' + fq('Well, God said, because you listen to that 
 Q(darwin('Genesis', 3, 17))
 P('God did not say "every time." He spoke of one act, in which Adam listened to his woman <i>and ate from the tree</i> God had commanded him not to eat from. The sin was the eating. And the same God said to Abraham,')
 Q(darwin('Genesis', 21, 12))
-P('The man is the head of the woman (' + r('1 Corinthians', 11, 3) + '), and wives are to be subject to their own husbands (' + r('Ephesians', 5, 22) + '). But a word from a woman is not a curse. Abigail\'s counsel kept David from bloodshed, and he said, "blessed is your discretion, and blessed are you" (' + r('1 Samuel', 25, 33) + '). See ' + ATC('women', 'iv-the-wise-woman', 'Women, section IV') + ', and ' + FS('miguel-martinez', 'From David\'s Seed') + '.')
+P('The man is the head of the woman (' + r('1 Corinthians', 11, 3) + '), and wives are to be subject to their own husbands (' + r('Ephesians', 5, 22) + '). But a word from a woman is not a curse. Abigail\'s counsel kept David from bloodshed, and he said, "blessed is your discretion, and blessed are you" (' + r('1 Samuel', 25, 33) + '). See ' + ATC('women', 'iv-the-wise-woman', 'Women, section IV') + ', and ' + FS('miguel-martinez', 'Not From David\'s Seed') + '.')
 
 H('II', '"Satan Is The Woman\'s God"')
 P('This is the teaching Peterson repeats most, in 45 of the episodes. In ' + ep('436') + ' he puts it this way:')
@@ -79,7 +79,7 @@ Q(fs('When the people were worshiping him, he was like, don\'t worship me, it\'s
 P('He never said that. When Peter was worshipped he said, "I also am myself a man" (' + r('Acts', 10, 26) + '), and the angel told John, "Worship the God" (' + r('Revelation', 22, 9) + '). But Jesus received worship. "Those in the boat came and worshipped him" (' + r('Matthew', 14, 33) + '). The women "took hold of his feet and worshipped him" (' + r('Matthew', 28, 9) + '). The man born blind "worshiped him" (' + r('John', 9, 38) + ').')
 P('And in ' + ep('449') + ' he argues from the "greater works": ' + fq('Would God ever tell you that, that you could do greater ways than Him?') + ' Christ gave the reason Himself:')
 Q(darwin('John', 14, 12))
-P('That the son prays to the Father and does the Father\'s will shows that the Father and the son are two. It does not show that the son is not God. See ' + ATC('lordisaman', 'iii-distinctions-between-the-father-and-the-son', 'The Lord Is A Man of War, section III') + ' and ' + ATC('heisholygods', 'i-various-testimonies', 'He Is Holy Gods') + ', and ' + FS('calvin-robinson', 'Make Yourself God') + ', section II.')
+P('That the son prays to the Father and does the Father\'s will shows that the Father and the son are two. It does not show that the son is not God. See ' + ATC('lordisaman', 'iii-distinctions-between-the-father-and-the-son', 'The Lord Is A Man of War, section III') + ' and ' + ATC('heisholygods', 'i-various-testimonies', 'He Is Holy Gods') + ', and ' + FS('calvin-robinson', 'Thus Says The Church') + ', section II.')
 
 H('V', '"Forgive Your Mother"')
 P('Peterson\'s gospel, given in 34 of the episodes, is that a man is born again when he forgives his mother. In ' + ep('365') + ':')
@@ -104,7 +104,7 @@ P('In ' + ep('478') + ', with a Messianic rabbi, Peterson says,')
 Q(fs('Paul believed in the blood, sacrifice of blood, where Jesus did not.', JLP))
 P('and, ' + fq('But when Christ came onto the earth, He would like telling the Jews, uh-uh, I\'m not here for blood sacrifice.') + ' In ' + ep('474') + ' he says, ' + fq('But Jesus never said he died for your sins on the cross.') + ' Jesus said it the night before He died:')
 Q(darwin('Matthew', 26, 28))
-P('He said He came "to give his soul a ransom for many" (' + r('Matthew', 20, 28) + '). Paul did not preach another thing. He delivered "that which I also received, that Christ died on behalf of our sins according to the writings" (' + r('1 Corinthians', 15, 3) + '). We are "justified now in his blood" (' + r('Romans', 5, 9) + '), and "without shedding of blood there is no forgiveness" (' + r('Hebrews', 9, 22) + '). See ' + FS('kirt-schneider', 'Not Of The Will Of Man') + ', section IV.')
+P('He said He came "to give his soul a ransom for many" (' + r('Matthew', 20, 28) + '). Paul did not preach another thing. He delivered "that which I also received, that Christ died on behalf of our sins according to the writings" (' + r('1 Corinthians', 15, 3) + '). We are "justified now in his blood" (' + r('Romans', 5, 9) + '), and "without shedding of blood there is no forgiveness" (' + r('Hebrews', 9, 22) + '). See ' + FS('kirt-schneider', 'Born Of The Will Of Man') + ', section IV.')
 
 H('VII', '"God Never Called Them Sin"')
 P('In ' + ep('434') + ', when a pastor names adultery and homosexuality as sins, Peterson asks,')
