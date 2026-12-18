@@ -63,4 +63,4 @@ H('VII', 'Conclusion')
 P('Miles says God called her to do what God forbids a woman to do. She makes husband and wife mutually subject, blames Adam where God says the woman was deceived, has a man born again by his own invitation, confesses a creed of councils, and says we can do greater works than God. ' + sq('I do not permit a woman to teach', '1 Timothy', 2, 12) + '.')
 
 finish('krissy-miles', 'Adam Was Not Deceived: Pastor Krissy Miles On The Fallen State', 'Adam Was Not Deceived',
-       'The False Teaching Of Krissy Miles')
+       'Against The False Teaching Of Krissy Miles')
