@@ -22,7 +22,7 @@ ATC = lambda page, anchor, name: f'<a href="../../atc/{page}/#{anchor}">{name}</
 
 Q(darwin('Deuteronomy', 18, 20))
 
-P('Jesse Lee Peterson hosts <i>The Fallen State</i>. His guests change every week, but what he teaches does not. He puts the same few questions to nearly every guest and gives the same few answers, and many of them he gives as the words of God or of Christ. '
+P('Jesse Lee Peterson hosts ' + SHOW_LINK + '.' + show_note() + ' His guests change every week, but what he teaches does not. He puts the same few questions to nearly every guest and gives the same few answers, and many of them he gives as the words of God or of Christ. '
   'In the 101 episodes transcribed for these articles, Peterson himself says something contrary to the Scripture more than 1,200 times, and about three quarters of those fall under five teachings: that God said things He never said, that Satan is the woman\'s god, that anger is always of the devil, that Jesus is not God, and that a man is born again by forgiving his mother. '
   'This article answers those and the lesser ones that go with them. The guests are answered in the articles on their own episodes. '
   'The show publishes no transcripts, so the quotations below are from Claude\'s own transcription of each episode\'s audio, and each one links to its moment in the audio.')

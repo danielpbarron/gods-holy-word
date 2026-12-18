@@ -8,7 +8,7 @@ EPU = episode('418')
 
 Q(darwin('John', 10, 30, 33))
 
-P('In August 2025 Jesse Lee Peterson had <a href="https://www.calvinrobinson.com/">Calvin Robinson</a>,' + site('https://www.calvinrobinson.com/', 'The website bears his name and presents itself as the publication of Fr Calvin Robinson, titled "Common Sense Crusade."') + ' an Anglo-Catholic priest, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 418</a>). '
+P('In August 2025 Jesse Lee Peterson had <a href="https://www.calvinrobinson.com/">Calvin Robinson</a>,' + site('https://www.calvinrobinson.com/', 'The website bears his name and presents itself as the publication of Fr Calvin Robinson, titled "Common Sense Crusade."') + ' an Anglo-Catholic priest, on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 418</a>). '
   'Most of the hour is about Britain, Islam and politics. When Peterson says Jesus never called Himself God, Robinson rightly points him to John 1:1 and to "before Abraham was, I am." But he explains it by the creed of three persons in one God, supposes that in a way Jesus is His own father, rests it all on what "the church has taught" for 2,000 years, and says that baptism makes us God\'s children and that Mary undid what Eve did. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

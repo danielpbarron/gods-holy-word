@@ -204,3 +204,10 @@ def site(url, how):
     """Footnote for a link to a guest's church or website: how the guest was matched to it, plus an archived copy
     (Daniel 2026-12-18). Place the marker after the punctuation that follows the link."""
     return fn(how + f' An archived copy of the website is at <a href="https://archive.is/newest/{url}">archive.is</a>.')
+
+
+SHOW_URL = 'https://thefallenstate.tv/'
+SHOW_LINK = f'<a href="{SHOW_URL}"><i>The Fallen State</i></a>'
+def show_note():
+    """Footnote for the link to the show's own website (Daniel 2026-12-18)."""
+    return site(SHOW_URL, 'The show\'s own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson."')

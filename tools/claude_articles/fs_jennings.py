@@ -11,7 +11,7 @@ FULL = '<a href="../../atc/heisholygods/#vi-all-the-fullness">He Is Holy Gods, s
 
 Q(darwin('Luke', 24, 39))
 
-P('In February 2021 Jesse Lee Peterson had Pastor Gino Jennings, founder of the <a href="https://truthofgod.com/">First Church of Our Lord Jesus Christ</a>' + site('https://truthofgod.com/', 'The website is that of the First Church of Our Lord Jesus Christ and names Gino Jennings as its pastor.') + ' in Philadelphia, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 208</a>). '
+P('In February 2021 Jesse Lee Peterson had Pastor Gino Jennings, founder of the <a href="https://truthofgod.com/">First Church of Our Lord Jesus Christ</a>' + site('https://truthofgod.com/', 'The website is that of the First Church of Our Lord Jesus Christ and names Gino Jennings as its pastor.') + ' in Philadelphia, on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 208</a>). '
   'Jennings agrees with Peterson on the order of God and against women preachers, and he rebukes Peterson for calling Donald Trump\'s life a demonstration of God\'s love. But when Peterson asks him whether Jesus is God, he divides Jesus in two, and he makes the new birth a matter of water baptism in a certain form of words. Darwin Fish has an article on him, ' + A('ginojennings', 'Gino Jennings, Deceiver and Antichrist') + '. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

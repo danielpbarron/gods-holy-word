@@ -8,7 +8,7 @@ EPU = episode('475')
 
 Q(darwin('Genesis', 7, 19, 20))
 
-P('In October 2026 Jesse Lee Peterson had <a href="https://dineshdsouza.com/">Dinesh D\'Souza</a>' + site('https://dineshdsouza.com/', 'The website presents itself as the official website of Dinesh D\'Souza, author and filmmaker.') + ' on <i>The Fallen State</i> (<a href="' + EPU + '">episode 475</a>) to talk about his book <i>The Stones Cry Out</i>, on biblical archaeology. '
+P('In October 2026 Jesse Lee Peterson had <a href="https://dineshdsouza.com/">Dinesh D\'Souza</a>' + site('https://dineshdsouza.com/', 'The website presents itself as the official website of Dinesh D\'Souza, author and filmmaker.') + ' on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 475</a>) to talk about his book <i>The Stones Cry Out</i>, on biblical archaeology. '
   'D\'Souza says the digging confirms the Bible as history. But he says Noah\'s flood may have covered only the region where men lived, that faith needed facts to make it more than faith, that the Bible never shows Jesus on a ship, and that it is "a little bit of a stupid statement" to say the Jews killed Jesus. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

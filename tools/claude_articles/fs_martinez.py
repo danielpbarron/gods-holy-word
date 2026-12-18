@@ -8,7 +8,7 @@ EPU = episode('444')
 
 Q(S('Romans', 1, 3, 4))
 
-P('In March 2026 Jesse Lee Peterson had Pastor Miguel Martinez of <a href="https://firstbaptistnorwalk.org/">First Baptist Church of Norwalk</a>' + site('https://firstbaptistnorwalk.org/', 'The website is that of First Baptist Church of Norwalk, California, and its sermons page lists Miguel Martinez as the preacher of recent sermons. The show\'s page for this episode calls him head pastor of the First Baptist Church of Norwalk.') + ' on <i>The Fallen State</i> (<a href="' + EPU + '">episode 444</a>). '
+P('In March 2026 Jesse Lee Peterson had Pastor Miguel Martinez of <a href="https://firstbaptistnorwalk.org/">First Baptist Church of Norwalk</a>' + site('https://firstbaptistnorwalk.org/', 'The website is that of First Baptist Church of Norwalk, California, and its sermons page lists Miguel Martinez as the preacher of recent sermons. The show\'s page for this episode calls him head pastor of the First Baptist Church of Norwalk.') + ' on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 444</a>). '
   'Martinez answers Peterson from the Scripture on several points, and on some he is right: sin entered through one man, and Christ is God. But he says the woman is made to stand "toe to toe" with the man, that Christ was conceived in Mary "ex nihilo," and he confesses the creed of the Trinity. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

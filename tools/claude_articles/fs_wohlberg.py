@@ -8,7 +8,7 @@ EPU = episode('369')
 
 Q(S('Philippians', 1, 23))
 
-P('In August 2024 Jesse Lee Peterson had the Seventh-day Adventist pastor <a href="https://www.whitehorsemedia.com/">Steve Wohlberg</a>' + site('https://www.whitehorsemedia.com/', 'The website is that of White Horse Media, a ministry in Priest River, Idaho, and names Steve Wohlberg as the one who leads it.') + ' on <i>The Fallen State</i> (<a href="' + EPU + '">episode 369</a>). '
+P('In August 2024 Jesse Lee Peterson had the Seventh-day Adventist pastor <a href="https://www.whitehorsemedia.com/">Steve Wohlberg</a>' + site('https://www.whitehorsemedia.com/', 'The website is that of White Horse Media, a ministry in Priest River, Idaho, and names Steve Wohlberg as the one who leads it.') + ' on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 369</a>). '
   'Peterson tells him that the Bible nowhere says Jesus is God and that Jesus has already returned, and Wohlberg answers both rightly, from John 1:1 and Titus 2:13. But Wohlberg is a minister of a church that Darwin Fish answers in ' + A('adventists', 'Seventh-Day Adventists') + ', and he brings its teaching with him: that the dead lie in their graves knowing nothing until the resurrection, and that the Sabbath commandment is what marks the true church. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
