@@ -89,3 +89,6 @@ footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;c
 .hide-fn .chapter sup.fn:not(.on),.hide-fn .chapter sup.fn:not(.on) a,.hide-fn h1.book sup.fn,.hide-fn p.sub sup.fn{font-size:0;margin:0;padding:0}
 .chapter sup.fn.on a{background:var(--hi);border-radius:3px;padding:0 2px}
 span.v.vb{vertical-align:baseline;font-size:13px}
+.art .body a,.art .notes a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;text-decoration-color:color-mix(in srgb,var(--acc) 55%,transparent)}
+.art .body a:hover,.art .notes a:hover{text-decoration-thickness:2px;text-decoration-color:var(--acc)}
+.art .body sup.fn a,.art .notes li>a.n,.art .body p.endnote a.n,.art .body a:has(img){text-decoration:none}
