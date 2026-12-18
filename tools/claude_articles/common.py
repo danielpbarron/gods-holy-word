@@ -119,7 +119,31 @@ def section_links(html):
     html = re.sub(r'(?<!>)(section ([IVXL]+) (?:below|above))', sub, html)
     return re.sub(r'(?<=[Ss]ee )(section ([IVXL]+))(?![IVXLa-z<])', sub, html)
 
+def keep_relevant(slug):
+    """Daniel 2026-12-17: a footnote on a quoted verse is left out unless it bears on the article.
+    keep_notes.json lists, per article, the opening words of the notes that stay; the rest are dropped
+    and the markers renumbered. An article not in the file keeps all its notes."""
+    import json, html as _h
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'keep_notes.json')
+    keep = json.load(open(f, encoding='utf-8')).get(slug) if os.path.exists(f) else None
+    if keep is None: return
+    body = '\n'.join(sections); kept = []
+    for li in ALL_NOTES:
+        m = re.match(r'<li id="n-(\d+)"><a class="n" href="#r-\1">[ivxlcdm]+</a>(.*)</li>$', li, flags=re.S)
+        n, rest = m.group(1), m.group(2)
+        text = re.sub(r'\s+', ' ', _h.unescape(re.sub(r'<[^>]+>', '', rest))).strip()
+        sup = rf'<sup class="fn"><a href="#n-{n}" id="r-{n}">[ivxlcdm]+</a></sup>'
+        if any(text.startswith(k) for k in keep):
+            rn = roman(len(kept) + 1)
+            kept.append(f'<li id="n-{n}"><a class="n" href="#r-{n}">{rn}</a>{rest}</li>')
+            body = re.sub(sup, f'<sup class="fn"><a href="#n-{n}" id="r-{n}">{rn}</a></sup>', body)
+        else:
+            body = re.sub(sup, '', body)
+    ALL_NOTES[:] = kept
+    sections[:] = [body.replace('<b></b>', '').replace('</b><b>', '')]
+
 def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
+    keep_relevant(slug)
     body = section_links(top_quote_links('\n'.join(sections) + before_notes))
     sub_html = f'<p class="sub">{sub}</p>' if sub else ''
     # "footnote for <Leviticus 17:7>": the word "footnote" links to that verse's footnotes on the site

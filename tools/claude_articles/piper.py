@@ -101,6 +101,6 @@ write('piper', 'John Piper, The Pied Piper of Calvinism',
       "by Claude, in the manner of Darwin Fish's articles, at his request",
       'John Piper',
       'Written by Claude for God\'s Holy Word, December 2026, at Darwin Fish\'s request. '
-      'Scripture from Darwin Fish\'s translation where it exists (with his footnotes), otherwise Claude\'s rendering. '
+      'Scripture from Darwin Fish\'s translation where it exists, otherwise Claude\'s rendering; a footnote is kept only where it bears on the point. '
       'Each quotation of John Piper links to its source.',
       sub='The Pied Piper of Calvinism')

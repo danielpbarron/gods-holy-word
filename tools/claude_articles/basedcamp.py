@@ -180,7 +180,7 @@ P('See also ' + A('whatmustido', 'What Must I Do To Be Saved?') + ' and ' + A('s
 
 write('basedcamp', "One Blood: Based Camp's Pre-Adamite \"NPCs\" Deny The Word Of God",
       "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish",
-      'One Blood', f'''Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists (with his footnotes), otherwise Claude's rendering. Quotations of the episode from its <a href="{EP}">transcript</a>.''',
+      'One Blood', f'''Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists, otherwise Claude's rendering; a footnote is kept only where it bears on the point. Quotations of the episode from its <a href="{EP}">transcript</a>.''',
       sub='Based Camp\'s Pre-Adamite "NPCs" Deny The Word Of God')
 
 # The page lives one level deeper (claude/basedcamp/pre-adamites/, one article per episode; Daniel 2026-12-16),

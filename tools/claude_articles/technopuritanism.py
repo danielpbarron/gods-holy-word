@@ -114,4 +114,4 @@ P('See also <a href="../../atc/whatmustido/">What Must I Do To Be Saved?</a> and
 
 write('technopuritanism', "Deus Ex Machina: Techno-Puritanism Is A False Religion",
       "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish",
-      'Deus Ex Machina', f'''Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists (with his footnotes), otherwise Claude's rendering. Quotations of Techno-Puritanism from its <a href="{FAQ}">FAQ</a>.''', sub='Techno-Puritanism Is A False Religion')
+      'Deus Ex Machina', f'''Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists, otherwise Claude's rendering; a footnote is kept only where it bears on the point. Quotations of Techno-Puritanism from its <a href="{FAQ}">FAQ</a>.''', sub='Techno-Puritanism Is A False Religion')

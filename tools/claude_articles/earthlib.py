@@ -18,8 +18,8 @@ def pair_note(this_slug, *_):
 
 def finish(slug, title, short, sub):
     common.write(slug, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish", short,
-                 "Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists "
-                 "(with his footnotes), otherwise Claude's rendering.", sub=sub)
+                 "Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists, "
+                 "otherwise Claude's rendering; a footnote is kept only where it bears on the point.", sub=sub)
     p = f'{common.ROOT}/claude/{slug}/index.html'
     s = bclib.linkify(open(p, encoding='utf-8').read())
     open(p, 'w', encoding='utf-8').write(s)
