@@ -8,7 +8,7 @@ EPU = episode('350')
 
 Q(darwin('Exodus', 21, 22, 23))
 
-P('In March 2024 Jesse Lee Peterson had Michael Lee, the author of <i>The Abortion Bible</i>, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 350</a>). '
+P('In March 2024 Jesse Lee Peterson had Michael Lee, the author of <i>The Abortion Bible</i>, on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 350</a>). '
   'Lee calls himself a Christian and says he supports abortion when a woman chooses it. He says the Bible is silent on it, that God gave women free agency, that there are many truths, that God\'s word is open to different interpretations, and that marriage is a partnership with no head. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

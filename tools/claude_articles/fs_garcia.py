@@ -10,7 +10,7 @@ HOMO = '<a href="../../atc/homosexuality/#ii-homosexuality-is-evil">Homosexualit
 
 Q(darwin('Exodus', 23, 2, 3))
 
-P('In January 2021 Jesse Lee Peterson had <a href="https://www.damongarcia.com/">Damon Garcia</a>,' + site('https://www.damongarcia.com/', 'The website presents itself as the site of Damon Garcia, an author, speaker and public theologian. It is matched to the guest by his name and that description.') + ' a YouTuber who calls himself a Christian socialist, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 204</a>). '
+P('In January 2021 Jesse Lee Peterson had <a href="https://www.damongarcia.com/">Damon Garcia</a>,' + site('https://www.damongarcia.com/', 'The website presents itself as the site of Damon Garcia, an author, speaker and public theologian. It is matched to the guest by his name and that description.') + ' a YouTuber who calls himself a Christian socialist, on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 204</a>). '
   'Garcia grew up Pentecostal and once trained to be a pastor. He now follows "liberation theology," and says it saved his faith. He tells Peterson that God made some people homosexual, that the Old Testament says life begins at first breath, that he cannot say what is fine with God, and that Jesus Himself rioted. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

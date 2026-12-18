@@ -10,7 +10,7 @@ JEWS2 = '<a href="../../atc/jews/#ii-the-jews">section II, "The Jews?"</a>'
 
 Q(darwin('Romans', 9, 6, 8))
 
-P('In January 2021 Jesse Lee Peterson had Captain Tazaryach of the <a href="https://www.isupk.com/">Israelite School of Universal Practical Knowledge</a>,' + site('https://www.isupk.com/', 'The website is that of the Israelite School of Universal Practical Knowledge. It is the website of the group, not his own, and it is matched to him by the name of the group alone.') + ' a Hebrew Israelite group, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 202</a>). '
+P('In January 2021 Jesse Lee Peterson had Captain Tazaryach of the <a href="https://www.isupk.com/">Israelite School of Universal Practical Knowledge</a>,' + site('https://www.isupk.com/', 'The website is that of the Israelite School of Universal Practical Knowledge. It is the website of the group, not his own, and it is matched to him by the name of the group alone.') + ' a Hebrew Israelite group, on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 202</a>). '
   'Tazaryach teaches that the Jews are only one of the twelve tribes, that the real Israelites today are blacks, Hispanics and Native Americans, that they are the angels who rebelled, that God hates the white man and loves only Israel, that believing God is keeping the 613 laws, and that Jesus will return to enslave the white people. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

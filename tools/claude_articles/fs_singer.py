@@ -8,7 +8,7 @@ EPU = episode('421')
 
 Q(rendering('', 'Isaiah', 53, 5, ref='Isaiah 53:5-6'))
 
-P('In September 2025 Jesse Lee Peterson had the anti-missionary rabbi <a href="https://www.outreachjudaism.org/">Tovia Singer</a>' + site('https://www.outreachjudaism.org/', 'The website is that of Outreach Judaism and names Rabbi Tovia Singer as its founder and director.') + ' on <i>The Fallen State</i> (<a href="' + EPU + '">episode 421</a>). '
+P('In September 2025 Jesse Lee Peterson had the anti-missionary rabbi <a href="https://www.outreachjudaism.org/">Tovia Singer</a>' + site('https://www.outreachjudaism.org/', 'The website is that of Outreach Judaism and names Rabbi Tovia Singer as its founder and director.') + ' on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 421</a>). '
   'Singer, whose work is turning Jews who believe in Jesus back to Judaism, says that the innocent cannot die for the wicked, that Jesus was the son of God no more than any man, that no one needs a mediator, that men are good by nature, and that whoever turns back to God is taken back. '
   'He says the New Testament is not the word of God, and that the true Messiah has not yet come. '
   'He says he goes with Moses, Daniel and Abraham every time. This article shows from the Old Testament alone that he does not believe them. '

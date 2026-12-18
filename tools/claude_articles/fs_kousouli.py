@@ -10,7 +10,7 @@ DIST = '<a href="../../atc/lordisaman/#iii-distinctions-between-the-father-and-t
 
 Q(darwin('John', 8, 58))
 
-P('In February 2024 Jesse Lee Peterson had <a href="https://www.drkousouli.com/">Dr. Theo Kousouli</a>,' + site('https://www.drkousouli.com/', 'The website presents itself as the site of Dr. Theo Kousouli, a chiropractor and hypnotist in Mount Kisco, New York.') + ' a Greek Orthodox hypnotherapist and chiropractor, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 345</a>). '
+P('In February 2024 Jesse Lee Peterson had <a href="https://www.drkousouli.com/">Dr. Theo Kousouli</a>,' + site('https://www.drkousouli.com/', 'The website presents itself as the site of Dr. Theo Kousouli, a chiropractor and hypnotist in Mount Kisco, New York.') + ' a Greek Orthodox hypnotherapist and chiropractor, on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 345</a>). '
   'Kousouli says he believes Jesus is God, but he rests it on his church and cannot say whether Jesus said so. He says the Father, Son and Holy Spirit are like ice, water and vapor, that the church predates the Bible, that the Godhead is inside all of us and all are children of God, that the law of attraction is the Bible, that people under hypnosis see God, and that there was a woman among the apostles. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

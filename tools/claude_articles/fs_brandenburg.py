@@ -9,7 +9,7 @@ BLOOD = '<a href="../../atc/lordisaman/#vii-god-s-soul-god-s-blood">The LORD Is 
 
 Q(rendering('', 'Revelation', 1, 18))
 
-P('In November 2025 Jesse Lee Peterson had <a href="https://www.frdanielbrandenburg.com/">Father Daniel Brandenburg</a>,' + site('https://www.frdanielbrandenburg.com/', 'The website presents itself as the site of Fr. Daniel Brandenburg, LC, a Catholic missionary priest, and a press release for <i>Leader Like No Other</i> gives this address as his.') + ' a Catholic priest and the author of <i>Leader Like No Other</i>, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 430</a>). '
+P('In November 2025 Jesse Lee Peterson had <a href="https://www.frdanielbrandenburg.com/">Father Daniel Brandenburg</a>,' + site('https://www.frdanielbrandenburg.com/', 'The website presents itself as the site of Fr. Daniel Brandenburg, LC, a Catholic missionary priest, and a press release for <i>Leader Like No Other</i> gives this address as his.') + ' a Catholic priest and the author of <i>Leader Like No Other</i>, on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 430</a>). '
   'Brandenburg says that Christ died only in His humanity, that the word "father" Jesus forbade is a different word, that Mary is the mother of God and the new Eve who brings us back to God, that priests imitate Christ by not marrying, that heaven is not a place, and he rests his teaching again and again on the fathers of the church and two thousand years of tradition. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

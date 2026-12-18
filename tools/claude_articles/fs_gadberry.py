@@ -8,7 +8,7 @@ EPU = episode('429')
 
 Q(darwin('Matthew', 23, 9))
 
-P('In November 2025 Jesse Lee Peterson had Stephen Gadberry, a Catholic priest and Air Force veteran, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 429</a>). '
+P('In November 2025 Jesse Lee Peterson had Stephen Gadberry, a Catholic priest and Air Force veteran, on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 429</a>). '
   'Gadberry speaks for the Catholic Church: the pope and the hierarchy, a Spirit given in baptism, sacraments by which priests give spiritual life and so are called fathers, and a priesthood that does not marry. Asked where he learned that Jesus is God, he says it is what he was taught in the church, by those who know more than he does. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

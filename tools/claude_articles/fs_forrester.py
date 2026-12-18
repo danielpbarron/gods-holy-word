@@ -8,7 +8,7 @@ EPU = episode('112')
 
 Q(darwin('John', 3, 36))
 
-P('In December 2018 Jesse Lee Peterson debated Christina Forrester, the founder of <a href="https://www.christiandemocratsofamerica.org/">Christian Democrats of America</a>,' + site('https://www.christiandemocratsofamerica.org/', 'The website is that of Christian Democrats of America, and it says the group was founded in 2006 by Christina Forrester.') + ' on <i>The Fallen State</i> (<a href="' + EPU + '">episode 112</a>), asking whether a Christian can be a Democrat. '
+P('In December 2018 Jesse Lee Peterson debated Christina Forrester, the founder of <a href="https://www.christiandemocratsofamerica.org/">Christian Democrats of America</a>,' + site('https://www.christiandemocratsofamerica.org/', 'The website is that of Christian Democrats of America, and it says the group was founded in 2006 by Christina Forrester.') + ' on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 112</a>), asking whether a Christian can be a Democrat. '
   'Forrester says that God loves us as we are, that hate is not a Christian value, that every person is a child of God, that being born again is a personal choice of our free will, that God created the homosexual, that Jesus never spoke of abortion or homosexuality, that it is not her right as a Christian to judge, and that the gospel is a social justice gospel. '
   'This article answers what Forrester taught. Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')

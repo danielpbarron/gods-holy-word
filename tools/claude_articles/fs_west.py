@@ -8,7 +8,7 @@ EPU = episode('420')
 
 Q(rendering('', '1 Corinthians', 11, 3))
 
-P('In September 2025 Jesse Lee Peterson had Dr. John G. West of the <a href="https://www.discovery.org/p/west/">Discovery Institute</a>' + site('https://www.discovery.org/p/west/', 'The link is to John G. West\'s own page on the website of the Discovery Institute, which names him a vice president.') + ' on <i>The Fallen State</i> (<a href="' + EPU + '">episode 420</a>) to talk about his book <i>Stockholm Syndrome Christianity</i>, on Christian leaders who make peace with the culture. '
+P('In September 2025 Jesse Lee Peterson had Dr. John G. West of the <a href="https://www.discovery.org/p/west/">Discovery Institute</a>' + site('https://www.discovery.org/p/west/', 'The link is to John G. West\'s own page on the website of the Discovery Institute, which names him a vice president.') + ' on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 420</a>) to talk about his book <i>Stockholm Syndrome Christianity</i>, on Christian leaders who make peace with the culture. '
   'West rightly says that Jesus is God, that Satan is not the god of women only, and that the Old Testament is the word of God. But he defends the creed of three equal persons and credits a council for it, he calls the headship of the man "only half" of the teaching, he will not say whether a woman may preach, and he speaks of salvation as accepting Jesus. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
