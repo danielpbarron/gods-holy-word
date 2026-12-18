@@ -55,7 +55,7 @@ P('But no one may remove a book of the Scripture:')
 Q(rendering('', 'Revelation', 22, 19))
 
 H('VI', 'Conclusion')
-P('The tract makes the devil, the angels, the holy spirit, and Jesus into "frameworks," and makes the elect into God. But Jesus came "to destroy the works of the devil" (' + r('1 John', 3, 8) + '), a real enemy, and God will crush Satan under the feet of His saints (' + r('Romans', 16, 20) + '). '
+P('The tract makes the devil, the angels, the holy spirit, and Jesus into "frameworks," and makes the elect into God. But the Son of God was manifested "so that he might destroy the works of the devil" (' + r('1 John', 3, 8) + '), a real enemy, and God will crush Satan under the feet of His saints (' + r('Romans', 16, 20) + '). '
   'The tract also says it is "a form of idolatry most high" to try to know God directly. But Jesus said, "this is eternal life, that they might know you, the only true God" (' + r('John', 17, 3) + '). See ' + BC('idolatry', 'A Jealous God') + ' and ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
 finish('devil', 'The Father Of Lies: Based Camp on the Devil', 'The Father Of Lies',

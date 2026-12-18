@@ -19,7 +19,7 @@ P('There the word is ' + H_('כַּדּוּר') + ' (kaddur), "a ball." Had the 
   'And that is just how the Scripture speaks of this circle. It is drawn upon a face:')
 Q(rendering('', 'Proverbs', 8, 27))
 Q(rendering('', 'Job', 26, 10))
-P('A circle drawn "on the face of the deep" is a circle on a surface. A compass does not draw a ball. And over that circle, Isaiah says, the Lord '
+P('A circle drawn "upon the face of the deep" is a circle on a surface. A compass does not draw a ball. And over that circle, Isaiah says, the Lord '
   '"spreads them out like a tent to dwell in" (Isaiah 40:22). A tent is pitched over level ground, not wrapped around a ball.')
 
 H('II', 'He Spread Out The Earth')
@@ -79,8 +79,8 @@ Q(rendering('', 'Ecclesiastes', 1, 5))
 P('"The sun and moon stood still in their lofty place" (Habakkuk 3:11). The Scripture says the sun moves and the earth stands. Men say the sun stands and the earth moves.')
 
 H('VIII', 'Answering The Objections')
-P('"He hangs the earth upon nothing" (Job 26:7). This says nothing of the earth\'s shape. A plate may hang on nothing as well as a ball, and in the same breath '
-  'Job speaks of the circle drawn "on the face of the waters" (Job 26:10) and "the pillars of the heavens" (Job 26:11).')
+P('He "hangs the earth upon nothing" (Job 26:7). This says nothing of the earth\'s shape. A plate may hang on nothing as well as a ball, and in the same breath '
+  'Job speaks of the circle drawn "upon the face of the waters" (Job 26:10) and "the pillars of the heavens" (Job 26:11).')
 P('"In this night there shall be two upon one bed" while "two will be grinding together" (Luke 17:34-35). Day in one place and night in another at the same time '
   'does not need a ball. The sun is a light "to give light upon the earth" (Genesis 1:15); it runs its circuit (Psalm 19:6), and where it is not, it is night.')
 P('"It is only the language of appearance." The Lord who made the sun and the earth does not need to speak as men see. He tells us what He did, '
