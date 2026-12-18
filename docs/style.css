@@ -1,4 +1,4 @@
-:root{color-scheme:light dark;
+:root{color-scheme:light;
 --bg:light-dark(#a6d396,#14110e);--paper:light-dark(#eef7e8,#1c1814);--ink:light-dark(#000000,#ece6dc);
 --mute:light-dark(#33472c,#a79e90);--acc:light-dark(#06114b,#e39a8a);--acc2:light-dark(#630000,#9fbbe0);
 --rule:light-dark(#7fae6d,#352e27);--chip:light-dark(#c3e3b5,#26201b);--warn:light-dark(#f3e6d2,#2b2417);--hi:light-dark(#fff27a,#4a3f17);--tan:light-dark(#c79b67,#3a2e20)}
@@ -69,7 +69,6 @@ sup.fn a{color:var(--acc2);cursor:pointer;padding:0 1px}
 .gr{font-family:'Noto Serif','Gentium Plus',serif}
 span.hx{display:inline-block;vertical-align:middle;background-repeat:no-repeat}
 :root[data-theme=dark] span.hx{filter:invert(1)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) span.hx{filter:invert(1)}}
 .claude-label{background:var(--warn);border-left:4px dashed var(--acc2);padding:10px 14px;font-size:15px;line-height:1.5;border-radius:6px;margin:12px 0}
 .pop{position:absolute;z-index:9;max-width:min(520px,92vw);background:var(--paper);border:1px solid var(--rule);border-radius:10px;box-shadow:0 12px 40px -12px rgba(0,0,0,.35);padding:12px 14px;font-size:15px;line-height:1.55;max-height:50vh;overflow:auto}
 .pop .n{font-weight:700;color:var(--acc2);margin-right:6px;font-family:system-ui,sans-serif;font-size:13px}
