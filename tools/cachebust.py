@@ -1,0 +1,23 @@
+# Give every page's local .css/.js links a ?v=<md5> of the file, so browsers fetch a changed stylesheet or script
+# instead of a cached one. Safe to run again (only changes pages whose files changed).
+import glob, hashlib, os, re
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs')
+D = os.path.normpath(D)
+cache = {}
+def ver(path):
+    if path not in cache:
+        cache[path] = hashlib.md5(open(path, 'rb').read()).hexdigest()[:8] if os.path.isfile(path) else None
+    return cache[path]
+n = 0
+for page in glob.glob(f'{D}/**/*.html', recursive=True):
+    s = open(page, encoding='utf-8').read()
+    def r(m):
+        url = m.group(2)
+        if '://' in url or url.startswith(('data:', '//')): return m.group(0)
+        base = url.split('?')[0]
+        v = ver(os.path.normpath(os.path.join(os.path.dirname(page), base)))
+        return m.group(0) if not v else f'{m.group(1)}{base}?v={v}"'
+    t = re.sub(r'((?:href|src)=")([^"]+\.(?:css|js)(?:\?v=[0-9a-f]*)?)"', r, s)
+    if t != s:
+        open(page, 'w', encoding='utf-8').write(t); n += 1
+print('pages updated:', n)
