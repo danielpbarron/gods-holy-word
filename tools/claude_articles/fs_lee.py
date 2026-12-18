@@ -33,7 +33,7 @@ Q(rendering('', 'Psalms', 106, 37, ref='Psalms 106:37-38'))
 H('III', '"God Gave Women Free Agency"')
 P('Asked why a Christian would favor abortion, Lee says,')
 Q(fs('Because I feel that God gave man free agency and women, And the reality is, is that women are in all different kinds of situations.', 'Michael Lee'))
-P('God causes all things, even the evil that men do. ' + sq('If there is bad in a city, has not Yehvah done it?', 'Amos', 3, 6) + '. See ' + A('calvinarmin', 'Calvinism &amp; Arminianism, Neither Are In The Truth', '#i-total-depravity-or-free-will-calvinists-contend') + '. But He never gave anyone the right to it. When He set the choice before Israel, He told them which one to take:')
+P('God causes all things, even the evil that men do. ' + sq('If there is bad in a city, has not Yehvah done it?', 'Amos', 3, 6) + '. See ' + A('calvinarmin/#i-total-depravity-or-free-will-calvinists-contend', 'Calvinism &amp; Arminianism, Neither Are In The Truth') + '. But He never gave anyone the right to it. When He set the choice before Israel, He told them which one to take:')
 Q(darwin('Deuteronomy', 30, 19))
 P('Lee says he would support even his own wife\'s choice to abort, and that ' + fq('Everybody is against abortion.') + ' But no one is against a thing he would let his own child die by. "Behold, sons are an inheritance from Yehvah, the fruit of the womb is a reward" (' + r('Psalms', 127, 3) + ').')
 
