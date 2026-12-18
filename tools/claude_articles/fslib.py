@@ -182,7 +182,7 @@ def prune_notes(s):
         n, body = m.group(1), m.group(2)
         text = _re_mod.sub(r'<[^>]+>', '', body)
         sup = _re_mod.search(rf'<sup class="fn"><a href="#n-{n}" id="r-{n}">[ivxlcdm]+</a></sup>', s)
-        if any(k in text for k in KEEP_NOTES):
+        if 'data-own' in body or any(k in text for k in KEEP_NOTES):
             kept += 1; rn = common.roman(kept)
             s = s.replace(m.group(0), f'<li id="n-{n}"><a class="n" href="#r-{n}">{rn}</a>{body}</li>')
             if sup: s = s.replace(sup.group(0), f'<sup class="fn"><a href="#n-{n}" id="r-{n}">{rn}</a></sup>')
@@ -192,3 +192,9 @@ def prune_notes(s):
     if not kept:
         s = _re_mod.sub(r'<section aria-label="Footnotes" class="notes">.*?</section>', '', s, flags=_re_mod.S)
     return s.replace('<b></b>', '')
+
+def fn(html):
+    """A footnote of the article's own, placed inline; it joins the list at the end and is always kept."""
+    common.NOTE_ID[0] += 1; nid = common.NOTE_ID[0]
+    common.ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{common.roman(nid)}</a><div><p data-own="1">{html}</p></div></li>')
+    return f'<sup class="fn"><a href="#n-{nid}" id="r-{nid}">{common.roman(nid)}</a></sup>'
