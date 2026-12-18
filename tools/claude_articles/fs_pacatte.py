@@ -28,7 +28,7 @@ P('In May 2020 Jesse Lee Peterson had Sister Rose Pacatte, a Catholic nun of the
 H('I', '"Upon This Rock I Will Build My Church"')
 P('Pacatte says the Catholic Church preserved the faith ' + fq('because Jesus said, you are Peter and upon this rock, I will build my church') + '. Jesus did say,')
 Q(darwin('Matthew', 16, 18))
-P('But the rock is not Peter and his successors. "No one is able to lay another foundation besides the one which is laid, which is Joshua Christ" (quoted at the top), and "the rock was the Christ" (' + r('1 Corinthians', 10, 4) + '). Peter called himself "the fellow elder" of the elders he wrote to (' + r('1 Peter', 5, 1) + '), not their head.')
+P('The assembly is built on the apostles and prophets, and Peter is one of them. It was ' + sq('built upon the foundation of the apostles and prophets, Joshua Christ himself being the chief cornerstone', 'Ephesians', 2, 20) + ', and of the holy city it is written, ' + sq('the wall of the city has twelve foundations, and upon them twelve names of the twelve apostles of the lamb', 'Revelation', 21, 14) + '. So Christ is the chief rock, but not the only rock: "the rock was the Christ" (' + r('1 Corinthians', 10, 4) + '), and "No one is able to lay another foundation besides the one which is laid, which is Joshua Christ" (quoted at the top). But Peter is not the only one it is built on, nor is he set over the rest, and Scripture gives him no successors. He called himself "the fellow elder" of the elders he wrote to (' + r('1 Peter', 5, 1) + '), not their head. The popes are another foundation.')
 
 H('II', '"Sacred Scripture And Sacred Tradition"')
 P('She says,')
@@ -71,7 +71,7 @@ Q(S('1 Timothy', 2, 12, 13))
 P('Adam was formed first in every century. ' + sq('head of a woman is the man', '1 Corinthians', 11, 3) + ', and ' + sq('For man is not out of woman, but woman out of man', '1 Corinthians', 11, 8) + '. See ' + FS('john-west', 'Neither Is The Head Of The Other') + '.')
 
 H('VIII', 'Conclusion')
-P('Sister Pacatte is kind and sincere, but her church rests on Peter instead of Christ, on tradition beside the Scripture, on creeds and sacraments, and on a pope who "cannot make a mistake," while the apostle Paul, she says, could. "No one is able to lay another foundation besides the one which is laid."')
+P('Sister Pacatte is kind and sincere, but her church rests on popes instead of on the apostles and prophets with Christ the chief cornerstone, on tradition beside the Scripture, on creeds and sacraments, and on a pope who "cannot make a mistake," while the apostle Paul, she says, could. "No one is able to lay another foundation besides the one which is laid."')
 
 finish('catholic-nun', 'Another Foundation Is Laid: Sister Rose Pacatte On The Fallen State', 'Another Foundation Is Laid',
        'The Errors Of Sister Rose Pacatte')
