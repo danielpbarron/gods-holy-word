@@ -142,8 +142,37 @@ def keep_relevant(slug):
     ALL_NOTES[:] = kept
     sections[:] = [body.replace('<b></b>', '').replace('</b><b>', '')]
 
+def add_back(li, n, k):
+    """Give note n one more jump-back link (letters a, b, ...), for its k-th marker (k >= 2)."""
+    if 'class="backs"' not in li:
+        li = re.sub(r'(<div><p[^>]*>)', rf'\1<sup class="backs"><a class="n" href="#r-{n}">a</a></sup> ', li, count=1)
+    return li.replace('</a></sup> ', f'</a> <a class="n" href="#r-{n}-{k}">{chr(96 + k)}</a></sup> ', 1)
+
+def merge_same_notes():
+    """Daniel 2026-12-18: no duplicate footnotes. Notes with the same text are listed once; every place
+    that refers to the note carries its numeral, and the note has a jump-back link for each place."""
+    body = '\n'.join(sections); seen = {}; count = {}; kept = []
+    for li in ALL_NOTES:
+        m = re.match(r'<li id="n-(\d+)"><a class="n" href="#r-\1">[ivxlcdm]+</a>(.*)</li>$', li, flags=re.S)
+        n, rest = m.group(1), m.group(2)
+        key = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', rest)).strip()
+        sup = rf'<sup class="fn"><a href="#n-{n}" id="r-{n}">[ivxlcdm]+</a></sup>'
+        if key in seen and re.search(sup, body):
+            i = seen[key]; n0 = re.match(r'<li id="n-(\d+)"', kept[i]).group(1)
+            k = count[n0] = count.get(n0, 1) + 1
+            kept[i] = add_back(kept[i], n0, k)
+            body = re.sub(sup, f'<sup class="fn"><a href="#n-{n0}" id="r-{n0}-{k}" data-again="1">i</a></sup>', body)
+        else:
+            seen.setdefault(key, len(kept)); kept.append(li)
+    for i, li in enumerate(kept):
+        n = re.match(r'<li id="n-(\d+)"', li).group(1); rn = roman(i + 1)
+        kept[i] = re.sub(rf'^(<li id="n-{n}"><a class="n" href="#r-{n}">)[ivxlcdm]+</a>', rf'\g<1>{rn}</a>', li)
+        body = re.sub(rf'(<a href="#n-{n}" id="r-{n}(?:-\d+)?"(?: data-again="1")?>)[ivxlcdm]+</a>', rf'\g<1>{rn}</a>', body)
+    ALL_NOTES[:] = kept; sections[:] = [body]
+
 def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
     keep_relevant(slug)
+    merge_same_notes()
     body = section_links(top_quote_links('\n'.join(sections) + before_notes))
     sub_html = f'<p class="sub">{sub}</p>' if sub else ''
     # "footnote for <Leviticus 17:7>": the word "footnote" links to that verse's footnotes on the site
