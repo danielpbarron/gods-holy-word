@@ -8,7 +8,7 @@ EPU = episode('300')
 
 Q(rendering('', 'Jeremiah', 23, 28))
 
-P('In March 2023 Jesse Lee Peterson had Gerald Johnson, senior pastor of <a href="https://faithculturechurch.org/">Faith Culture Church</a>,' + fn('The front page of this website does not name the pastor. It is matched to Gerald Johnson by a contact listing that gives his email address at that domain, and by his LinkedIn title, "Pastor Gerald Johnson - Faith Culture Church."') + ' on <i>The Fallen State</i> (<a href="' + EPU + '">episode 300</a>). '
+P('In March 2023 Jesse Lee Peterson had Gerald Johnson, senior pastor of <a href="https://faithculturechurch.org/">Faith Culture Church</a>,' + fn('The front page of this website does not name the pastor. It is matched to Gerald Johnson by a contact listing that gives his email address at that domain, and by his LinkedIn title, "Pastor Gerald Johnson - Faith Culture Church." An archived copy of the website is at <a href="https://archive.is/newest/https://faithculturechurch.org/">archive.is</a>.') + ' on <i>The Fallen State</i> (<a href="' + EPU + '">episode 300</a>). '
   'Johnson tells of a night in 2016 when he felt his spirit leave his body and travel down to hell. He builds his teaching about hell, demons and music on that night. His wife is also a pastor, and he defends it by Deborah and Miriam. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
