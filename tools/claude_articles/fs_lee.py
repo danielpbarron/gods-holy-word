@@ -27,7 +27,7 @@ P('Lee says,')
 Q(fs('It\'s fascinating on the abortion question that in the New Testament in the Gospels of Matthew, Mark, Luke and John, Jesus doesn\'t speak about it all one way or the other.', 'Michael Lee'))
 P('and that Paul is ' + fq('pretty much silent') + '. But Jesus said, "out of the heart come evil thoughts, murders" (' + r('Matthew', 15, 19) + '), and Paul wrote, "you shall not murder" (' + r('Romans', 13, 9) + '). Neither of them had to say again that the child in the womb is a man, because Luke wrote it down:')
 Q(darwin('Luke', 1, 41))
-P('The word for the unborn John is the same word the angel used of the born Jesus: "You shall find a baby wrapped in cloths" (' + r('Luke', 2, 12) + '). Before birth and after, he is a baby. Israel once killed its children for its gods, and God called it what it is:')
+P('The word for the unborn John is the same word the angel used of the born Jesus: "You shall find a baby wrapped in cloths" (' + r('Luke', 2, 12) + '). Before birth and after, he is a baby. And Job says of the night he was conceived that it said, ' + sq('A man is conceived', 'Job', 3, 3) + '. Israel once killed its children for its gods, and God called it what it is:')
 Q(rendering('', 'Psalms', 106, 37, ref='Psalms 106:37-38'))
 
 H('III', '"God Gave Women Free Agency"')
