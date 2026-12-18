@@ -33,7 +33,7 @@ P('Jesus is God because the Scripture says so, not because a church says so. And
 H('IV', '"In Our Baptism"')
 P('Robinson says,')
 Q(fs('In our baptism, in our members, becoming members of his church, we become his adopted children.', 'Calvin Robinson'))
-P('But the Scripture says, "For you are all sons of God through the faith in Christ Joshua" (' + r('Galatians', 3, 26) + '), and those who receive Him are "born not of blood, nor of the will of the flesh, nor of the will of man, but of God" (' + r('John', 1, 13) + '). Water and church membership do not make a man a child of God. See ' + A('whatmustido', 'What Must I Do To Be Saved?') + '.')
+P('But the Scripture says, "For you are all sons of God through the faith in Christ Joshua" (' + r('Galatians', 3, 26) + '), and those who receive Him are "born not of blood, nor of the will of the flesh, nor of the will of man, but of God" (' + r('John', 1, 13) + '). Water and church membership do not make a man a child of God. Yet one who is saved should desire to be baptized, as the answer of a good conscience toward God (' + r('1 Peter', 3, 21) + '; ' + r('Acts', 8, 36) + '), and to be with fellow believers, as those who gladly received the word at Pentecost "were immersed" and "were continuing in the doctrine of the apostles and in the fellowship" (' + r('Acts', 2, 41) + '-42; ' + r('Hebrews', 10, 25) + '). See ' + A('whatmustido', 'What Must I Do To Be Saved?') + '.')
 
 H('V', '"It Did Happen With Mother Mary"')
 P('Peterson says the woman must stop listening to the devil. Robinson answers that it has been done:')
