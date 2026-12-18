@@ -11,6 +11,7 @@ Q(rendering('', 'Isaiah', 53, 5, ref='Isaiah 53:5-6'))
 P('In September 2025 Jesse Lee Peterson had the anti-missionary rabbi Tovia Singer on <i>The Fallen State</i> (<a href="' + EPU + '">episode 421</a>). '
   'Singer, whose work is turning Jews who believe in Jesus back to Judaism, says that the innocent cannot die for the wicked, that Jesus was the son of God no more than any man, that no one needs a mediator, that men are good by nature, and that whoever turns back to God is taken back. '
   'He says the New Testament is not the word of God, and that the true Messiah has not yet come. '
+  'He says he goes with Moses, Daniel and Abraham every time. This article shows from the Old Testament alone that he does not believe them. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
@@ -58,7 +59,7 @@ Q(S('Daniel', 9, 26))
 P('The sanctuary was destroyed in AD 70. A Messiah who has not yet come has missed the time Daniel gave. Singer says that if Jesus is not God in the flesh, ' + fq('then it would be idolatry to believe in him') + '. He is right about what is at stake. And the son whom the nations are told to kiss, the child called Mighty God, and the servant crushed for the iniquity of us all are in his own Bible.')
 
 H('VI', 'Conclusion')
-P('Singer rejects the New Testament, and so he must also reject the servant whom "Yehvah was pleased to crush," the son whom the nations must kiss, the prophet like Moses, and the God who circumcises the heart. He turns Jews away from the only one who was "pierced for our transgressions."')
+P('Singer does not believe the Scriptures he says he follows. Moses gave blood to atone for the soul, and Singer calls it cruel. Moses said the form of man\'s heart is bad from his youth, and Singer says we are intrinsically good. Daniel said the Messiah would be cut off before the sanctuary was destroyed, and Singer says he has not come. Singer rejects the New Testament, and so he must also reject the servant whom "Yehvah was pleased to crush," the son whom the nations must kiss, the prophet like Moses, and the God who circumcises the heart. He turns Jews away from the only one who was "pierced for our transgressions."')
 
 finish('tovia-singer', 'Pierced For Our Transgressions: Rabbi Tovia Singer On The Fallen State', 'Pierced For Our Transgressions',
-       'The Errors Of Tovia Singer')
+       'How Tovia Singer Does Not Believe Moses And The Prophets')

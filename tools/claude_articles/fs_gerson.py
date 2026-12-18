@@ -10,6 +10,7 @@ Q(darwin('John', 5, 46, 47))
 
 P('In June 2025 Jesse Lee Peterson had Mark Gerson, author of <i>God Was Right</i>, and his wife, Rabbi Erica Gerson, on <i>The Fallen State</i> (<a href="' + EPU + '">episode 409</a>). '
   'Mark says that every piece of guidance in the Bible is true. But they set the New Testament aside as the book of another faith. Erica says the Hebrew Bible never tells a wife to obey her husband, and Mark says he is blessed to follow her. Both say the Messiah has not yet come, that men are to repair the world until he does, and that God does not seek perfection. '
+  'This article shows from the Old Testament itself that they do not believe it. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
@@ -49,14 +50,14 @@ P('and that our task is ' + fq('to be like God and partner with God') + ' in rep
 Q(S('Isaiah', 53, 5, 6))
 
 H('VI', '"We Find Joy In The Struggle"')
-P('Peterson asks how a rabbi can teach about God without perfect peace. Erica says the Jews ' + fq('don\'t expect to ever have perfect peace') + ', and Mark says, ' + fq('we find joy in the struggle') + '. But the prophet said, "The steadfast mind you will keep in peace, peace, because it trusts in you" (' + r('Isaiah', 26, 3) + '). That peace comes through the Messiah they are still waiting for:')
+P('Peterson asks how a rabbi can teach about God without perfect peace. Erica says the Jews ' + fq('don\'t expect to ever have perfect peace') + ', and Mark says, ' + fq('we find joy in the struggle') + '. But the prophet said, "The steadfast mind you will keep in peace, peace, because it trusts in you" (' + r('Isaiah', 26, 3) + '). Isaiah names the one through whom that peace comes, ' + sq('Prince of Peace', 'Isaiah', 9, 6) + ', and how: ' + sq('The chastisement of our peace was upon him', 'Isaiah', 53, 5) + '. The peace they do not expect is in the Messiah they do not receive:')
 Q(darwin('Romans', 5, 1))
 
 H('VII', '"These Are Children Of God"')
-P('Mark hopes that people will say of the Jews, ' + fq('these are children of God and they are no different from you and me') + '. Men are to be defended from those who hate them, Jews as any others. But Jesus said to Jews who claimed God as their father, ' + sq('If God were your father, you would love me', 'John', 8, 42) + '. And Paul, a Jew, wrote, ' + sq('not the children of the flesh, these are children of the God', 'Romans', 9, 6, 8, ref='Romans 9:8') + '. See ' + A('jews', 'Ten Lost Tribes? &amp; Who Are The Jews?') + '.')
+P('Mark hopes that people will say of the Jews, ' + fq('these are children of God and they are no different from you and me') + '. Men are to be defended from those who hate them, Jews as any others. But Moses and the prophets do not say that descent from Abraham makes a man a child of God. Moses called Israel ' + sq('sons with no faithfulness in them', 'Deuteronomy', 32, 20) + ', Isaiah called them ' + sq('a seed of evildoers, sons who act corruptly', 'Isaiah', 1, 4) + ', and God said through Hosea, ' + sq('you are not my people, and I will not be yours', 'Hosea', 1, 9) + '. So Jesus said to Jews who claimed God as their father, ' + sq('If God were your father, you would love me', 'John', 8, 42) + '. And Paul, a Jew, wrote, ' + sq('not the children of the flesh, these are children of the God', 'Romans', 9, 6, 8, ref='Romans 9:8') + '. See ' + A('jews', 'Ten Lost Tribes? &amp; Who Are The Jews?') + '.')
 
 H('VIII', 'Conclusion')
-P('Mark Gerson says God was right, and so He was. But the Torah he praises points to the prophet like Moses, the Hebrew Bible his wife reads puts the wife under her husband, and the new covenant they call another faith was promised to the house of Israel. The Messiah they wait for has come. "If you were believing Moses, you would be believing me."')
+P('Mark Gerson says God was right, and so He was. But the Gersons do not believe what He said in the books they hold. ' + 'For the Torah he praises points to the prophet like Moses, the Hebrew Bible his wife reads puts the wife under her husband, and the new covenant they call another faith was promised to the house of Israel. The Messiah they wait for has come. "If you were believing Moses, you would be believing me."')
 
 finish('gerson', 'He Wrote Concerning Me: Mark And Rabbi Erica Gerson On The Fallen State', 'He Wrote Concerning Me',
-       'The Errors Of Mark And Erica Gerson')
+       'How Mark And Erica Gerson Do Not Believe Moses And The Prophets')
