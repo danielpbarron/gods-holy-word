@@ -76,8 +76,8 @@ H('VII', 'Spread Out And Extended')
 P('The Lord "spread out the earth above the waters" (Psalm 136:6). The verb is ' + H_('רָקַע') + ' (raqa`), and from it comes the "extended surface" of the heavens:')
 Q(darwin('Genesis', 1, 20))
 P('The flying creatures fly "upon the face of the extended surface of the heavens." It is the open sky the birds fly in. To "spread out" the earth is to lay out the dry land '
-  'and all that grows on it over the waters, "who spread out the earth and what comes from it, who gives breath to the people on it" (Isaiah 42:5). '
-  'It is about the land being made wide and habitable, "formed to be inhabited" (Isaiah 45:18), not about its being thin.')
+  'and all that grows on it over the waters, "who spread out the earth and what comes from it, who gives breath to the people upon it" (Isaiah 42:5). '
+  'It is about the land being made wide and habitable, formed "to be inhabited" (Isaiah 45:18), not about its being thin.')
 
 H('VIII', 'The Sun Rises')
 P('"The sun rises, and the sun goes down" (Ecclesiastes 1:5). The Lord "raises his sun upon evil and good" (Matthew 5:45). The Scripture speaks of the sun as men see it '

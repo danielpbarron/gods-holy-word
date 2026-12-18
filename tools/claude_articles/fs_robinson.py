@@ -28,7 +28,7 @@ P('Asked when he first heard that Jesus was God, Robinson says, ' + fq('I can\'t
 Q(fs('And the church has taught this for 2,000 years. This is not new teaching.', 'Calvin Robinson'))
 P('He also says his brotherhood holds to ' + fq('what the Christian Church has always taught for 2000 years') + ' and that he prays for ' + fq('one church again') + ', with Rome. But what a church has taught is not the test of truth. Most of what calls itself the church leads to hell (' + r('Matthew', 7, 13, 'Matthew 7:13-14') + '), and Jesus said of men who held to their traditions,')
 Q(darwin('Matthew', 15, 9))
-P('Jesus is God because the Scripture says so, not because a church says so. And where the creed goes beyond the Scripture, the Scripture says, "Do not add to his words, lest he reprove you, and you be found a liar" (' + r('Proverbs', 30, 6) + '). See ' + A('catholicism', 'Roman Catholicism Leads to Hell') + '.')
+P('Jesus is God because the Scripture says so, not because a church says so. And where the creed goes beyond the Scripture, the Scripture says, "Do not add upon his words, lest he reprove you, and you be found a liar" (' + r('Proverbs', 30, 6) + '). See ' + A('catholicism', 'Roman Catholicism Leads to Hell') + '.')
 
 H('IV', '"In Our Baptism"')
 P('Robinson says,')

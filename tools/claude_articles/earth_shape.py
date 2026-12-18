@@ -36,8 +36,8 @@ P('The extended surface of the heavens (Genesis 1:6-8) is where the flying creat
   'but so it does in every man\'s speech today, whatever he believes about the earth.')
 
 H('III', 'The Spheroid Earth Verses Do Not Settle It')
-P('"He hangs the earth upon nothing" (Job 26:7). A disk can hang upon nothing as well as a ball. The verse tells us what holds the earth up: nothing but the Lord. It does not tell us its shape.')
-P('"He has drawn a circle on the face of the waters, at the boundary of light with darkness" (Job 26:10). On a ball the line between day and night is a circle, '
+P('He "hangs the earth upon nothing" (Job 26:7). A disk can hang upon nothing as well as a ball. The verse tells us what holds the earth up: nothing but the Lord. It does not tell us its shape.')
+P('"He has drawn a circle upon the face of the waters, at the boundary of light with darkness" (Job 26:10). On a ball the line between day and night is a circle, '
   'but on a disk lit by a sun that goes around above it, the edge of the light is round too. The verse fits both.')
 P('In Luke 17 the same coming finds two "upon one bed" in "this night" while others are grinding and in the field (Luke 17:31, 34-35). Day in one place and night in another '
   'at the same moment is what a turning ball gives, but a sun that runs its circuit over a flat earth (Psalm 19:6) would give the same. The Lord was teaching that one will be '
@@ -50,7 +50,7 @@ P('The Scripture was not written to be a book of measurements. It says what it w
 Q(rendering('', '2 Timothy', 3, 15, ref='2 Timothy 3:15-17'))
 Q(darwin('John', 20, 31))
 P('The Lord tells us everything we need to be saved and to be "thoroughly equipped for every good work." He has not told us everything there is. '
-  '"It is the glory of Gods to hide a matter" (Proverbs 25:2), and "man cannot find out the work that the Gods have done from the beginning to the end" (Ecclesiastes 3:11). '
+  '"It is the glory of Gods to hide a matter" (Proverbs 25:2), and "man cannot find out the work that the Gods has done from the beginning to the end" (Ecclesiastes 3:11). '
   'When the Lord questioned Job about the earth, it was not to teach him its shape. It was to show him how little he knew:')
 Q(rendering('', 'Job', 38, 4))
 

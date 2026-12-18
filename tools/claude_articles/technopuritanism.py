@@ -79,7 +79,7 @@ P('and it reads paradise as ' + tq('a future technological achievement', '#after
 Q(darwin('John', 5, 28, 29))
 Q(rendering('in a moment, in the twinkling of an eye, at the last trumpet. For the trumpet will sound, and the dead will be raised incorruptible, and we shall be changed.', '1 Corinthians', 15, 52))
 Q(rendering('And as it is appointed for men to die once, but after this the judgment,', 'Hebrews', 9, 27))
-P('A copy of a man\'s data in a machine is not the resurrection, and a city built by man is not the holy city, which comes "down out of heaven from God" (' + r('Revelation', 21, 2) + '). In fact, God says what will become of the works of men:')
+P('A copy of a man\'s data in a machine is not the resurrection, and a city built by man is not the holy city, which comes "down out of the heaven from the God" (' + r('Revelation', 21, 2) + '). In fact, God says what will become of the works of men:')
 Q(rendering('But the day of the Lord will come as a thief in the night, in which the heavens will pass away with a great noise, and the elements will melt with fervent heat; both the earth and the works that are in it will be burned up.', '2 Peter', 3, 10))
 Q(rendering('Beware lest anyone cheat you through philosophy and empty deceit, according to the tradition of men, according to the basic principles of the world, and not according to Christ.', 'Colossians', 2, 8))
 
