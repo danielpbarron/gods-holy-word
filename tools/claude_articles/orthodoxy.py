@@ -80,7 +80,7 @@ Q(oq('we conclude that, “You shall not make for yourself any idol, or likeness
      DOS, DOSL + ', Question 4', 'we conclude that'))
 P('But God did not say only, "You shall not adore strange Gods." He said,')
 Q(darwin('Exodus', 20, 4, 5))
-P('Not every image is forbidden. God Himself commanded the cherubim and the bronze serpent to be made (see Darwin\'s footnote on these verses). '
+P('Not every image is forbidden. God Himself commanded the cherubim and the bronze serpent to be made (see Darwin\'s <a href="#n-7">footnote i</a> on ' + r('Exodus', 20, 4) + '). '
   'What He forbids is bowing to an image and serving it, which is exactly what the Orthodox do with theirs. He forbade it even as an image of Himself, the true God:')
 Q(darwin('Deuteronomy', 4, 15, 16))
 P('The golden calf was made as an image of the God who brought Israel out of Egypt, and Aaron called its feast "a feast to Yehvah" (' + r('Exodus', 32, 5) + '). '
