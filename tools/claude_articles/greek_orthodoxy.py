@@ -43,7 +43,7 @@ P('"Behold, in the inner rooms! Do not believe." The tomb chamber is such an inn
   'But the messenger at the tomb said,')
 Q(darwin('Matthew', 28, 5, 6))
 P('"Why are you seeking the living among the dead?" (' + r('Luke', 24, 5, 'Luke 24:5') + '). He is not in that tomb, nor does He send fire out of it once a year. '
-  'He ascended into heaven and will come from there (' + r('Acts', 1, 11) + '). Nor is Jerusalem a holy place to worship Him at:')
+  'He ascended into heaven and will come from there (' + r('Acts', 1, 11) + '). Jerusalem is holy, for Jerusalem is God (see ' + A('jerusalemisgod', 'Jerusalem is God') + '). But the Lord said the true worshippers would worship the Father in spirit and truth, not by going to a place, "neither on this mountain nor in Jerusalem":')
 Q(darwin('John', 4, 21, 24))
 P('A wonder does not prove that a thing is of God. God Himself tests His people by signs that come to pass, to see whether they will follow another god:')
 Q(darwin_text('Deuteronomy', 13, 1, '“If a prophet<sup', ' [4H5]', 'Deuteronomy 13:1-3'))
