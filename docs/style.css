@@ -91,3 +91,4 @@ span.v.vb{vertical-align:baseline;font-size:13px}
 .art .body a,.art .notes a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;text-decoration-color:color-mix(in srgb,var(--acc) 55%,transparent)}
 .art .body a:hover,.art .notes a:hover{text-decoration-thickness:2px;text-decoration-color:var(--acc)}
 .art .body sup.fn a,.art .notes li>a.n,.art .body p.endnote a.n,.art .body a:has(img){text-decoration:none}
+.list .by{font-size:.85em;color:var(--mute);font-style:italic}

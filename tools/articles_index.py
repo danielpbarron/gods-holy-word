@@ -78,7 +78,12 @@ def build():
     for c in order:
         if c not in groups: continue
         ps = sorted(groups[c], key=blog_key if c == 'Blog' else key)
-        li = ''.join(f'<li><a href="{urllib.parse.quote(p)}">{html.escape(titles[p])}</a></li>' for p in ps)
+        items = [(key(p), f'<li><a href="{urllib.parse.quote(p)}">{html.escape(titles[p])}</a></li>') for p in ps]
+        if c != 'Blog':
+            # articles written by Claude (docs/claude/), listed with Darwin's and marked as Claude's (Daniel)
+            items += [(t.lower(), f'<li><a href="{u}">{html.escape(t)}</a> <span class="by">(by Claude)</span></li>') for u, t in CLAUDE_LIST.get(c, [])]
+            items.sort(key=lambda x: x[0])
+        li = ''.join(x[1] for x in items)
         parts.append(f'<h2 id="{slug(c)}">{html.escape(c)}</h2><ul class="list">{li}</ul>')
     f = f'{OUT}/articles.html'
     soup = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser')
@@ -98,6 +103,8 @@ def build():
             '<meta http-equiv="refresh" content="0; url=articles.html"><link rel="canonical" href="articles.html">'
             '<p><a href="articles.html">Articles by Darwin Fish</a></p>')
     return {c: len(v) for c, v in groups.items()}
+
+CLAUDE_LIST = {'False Teachers': [('../claude/piper/', 'John Piper')]}
 
 def slug(c): return re.sub(r'[^a-z]+', '-', c.lower()).strip('-')
 
