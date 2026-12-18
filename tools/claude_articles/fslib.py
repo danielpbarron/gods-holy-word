@@ -186,6 +186,7 @@ def prune_notes(s):
             kept += 1; rn = common.roman(kept)
             s = s.replace(m.group(0), f'<li id="n-{n}"><a class="n" href="#r-{n}">{rn}</a>{body}</li>')
             if sup: s = s.replace(sup.group(0), f'<sup class="fn"><a href="#n-{n}" id="r-{n}">{rn}</a></sup>')
+            s = _re_mod.sub(rf'(<a href="#n-{n}" data-again="1">)[ivxlcdm]+</a>', rf'\g<1>{rn}</a>', s)
         else:
             s = s.replace(m.group(0), '')
             if sup: s = s.replace(sup.group(0), '')
@@ -198,6 +199,13 @@ def fn(html):
     common.NOTE_ID[0] += 1; nid = common.NOTE_ID[0]
     common.ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{common.roman(nid)}</a><div><p data-own="1">{html}</p></div></li>')
     return f'<sup class="fn"><a href="#n-{nid}" id="r-{nid}">{common.roman(nid)}</a></sup>'
+
+
+def again(marker):
+    """A second marker for a footnote already placed with fn(): same note, same numeral, listed once
+    (Daniel 2026-12-18: no duplicate footnotes)."""
+    n = _re_mod.search(r'#n-(\d+)', marker).group(1)
+    return f'<sup class="fn"><a href="#n-{n}" data-again="1">i</a></sup>'
 
 
 def site(url, how):
