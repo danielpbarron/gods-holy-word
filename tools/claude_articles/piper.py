@@ -5,6 +5,9 @@ import os, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
 
+# footnotes on Greek/Hebrew wording or manuscript readings that do not bear on the article's points
+DROP.update({1, 5, 10, 11, 12, 13, 14, 17})
+
 def frag(url, words): return url + '#:~:text=' + urllib.parse.quote(words, safe='')
 def piper(text, url, label):
     return f'<blockquote class="tp"><p>{text} (<a href="{url}">{label}</a>)</p></blockquote>'

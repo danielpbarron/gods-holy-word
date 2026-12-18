@@ -34,6 +34,11 @@ def site_links(el):
     return el
 
 NOTE_ID = [0]
+# Footnotes that do not bear on the article are left out (Daniel): an article adds to DROP the positions,
+# counted from 1 over every footnote its quotes carry in order, of the notes to leave out.
+DROP = set(); SEQ = [0]
+def dropped():
+    SEQ[0] += 1; return SEQ[0] in DROP
 ALL_NOTES = []
 def darwin(book, ch, v1, v2=None, ref=None, fix=None):
     """A quote from Darwin's translation, its footnotes go in the list at the end."""
@@ -42,6 +47,8 @@ def darwin(book, ch, v1, v2=None, ref=None, fix=None):
     if fix:
         for a, b in fix: html = html.replace(a, b)
     for n in ns:
+        if dropped():
+            html = re.sub(rf'<sup class="fn"><a href="#fn{n}" id="r{n}">{n}</a></sup>', '', html, count=1); continue
         NOTE_ID[0] += 1; nid = k = NOTE_ID[0]
         html = re.sub(rf'<sup class="fn"><a href="#fn{n}" id="r{n}">{n}</a></sup>',
                       f'</b><sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(k)}</a></sup><b>', html, count=1)
@@ -73,6 +80,7 @@ def rendering(_old, book, ch, v1, ref=None, start=None):
     if start: html = html[html.index(start):]
     notes = dict((n, h) for n, h in c.get('notes', []))
     def sub(m):
+        if dropped(): return ''
         n = int(m.group(1)); NOTE_ID[0] += 1; nid = NOTE_ID[0]
         body = re.sub(r'\s*<a class="back"[^>]*>.*?</a>', '', notes[n])
         body = body.replace('href="#', 'href="../../#')
