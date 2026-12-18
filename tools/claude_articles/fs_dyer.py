@@ -10,7 +10,7 @@ IDOL = '<a href="../../atc/catholicism/#viii-idolatry">Roman Catholicism Leads t
 
 Q(darwin('Mark', 7, 7, 9))
 
-P('In April 2026 Jesse Lee Peterson had <a href="https://jaysanalysis.com/">Jay Dyer</a>,' + site('https://jaysanalysis.com/', 'The website is named JaysAnalysis.com and presents itself as the site of Jay Dyer.') + ' a writer and YouTuber who was raised Baptist and became Eastern Orthodox, on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 449</a>). '
+P('In April 2026 Jesse Lee Peterson had <a href="https://jaysanalysis.com/">Jay Dyer</a>,' + site('https://jaysanalysis.com/', 'The website is named JaysAnalysis.com and presents itself as the site of Jay Dyer.') + ' a writer and YouTuber who was raised Baptist and became ' + C('orthodoxy', 'Eastern Orthodox') + ', on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 449</a>). '
   'Dyer says the Orthodox Church is the true church because of its fathers, its bishops and its unwritten tradition, that Mary is the Queen of Heaven and the new Ark of the Covenant and is deified, and that the saints in heaven pray for us. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
