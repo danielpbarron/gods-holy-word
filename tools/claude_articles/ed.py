@@ -26,6 +26,10 @@ def note(book, n):
     s=doc(SLUG[book]); soup=BeautifulSoup(s[s.find(f'<li id="fn{n}"'):s.find('</li>',s.find(f'<li id="fn{n}"'))+5],'html.parser')
     li=soup.find('li')
     for x in li.select('a.back'): x.decompose()
+    # links to verses in the same book are written "#v37-7" in the editions; give them the book (Daniel 2026-12-18)
+    for x in li.find_all('a', href=True):
+        m=re.match(r'^#v(\d+)-(\d+)$', x['href'])
+        if m: x['href']=f'https://www.biblegateway.com/passage/?search={book.replace(" ","+")}+{m.group(1)}%3A{m.group(2)}&version=NKJV'
     return li
 if __name__=='__main__':
     s,n=passage('John',8,58); print(s, n)
