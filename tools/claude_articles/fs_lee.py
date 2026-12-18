@@ -48,7 +48,7 @@ Q(fs('Well, I think it\'s equal. I think God made Adam and Eve. He didn\'t make 
 P('God made the woman for the man: ' + sq('I will make for him a helper as his opposite', 'Genesis', 2, 18) + '. And ' + sq('the husband is head of the wife, as also the Christ is head of the assembly', 'Ephesians', 5, 23) + '. A man who will not be the head of his wife will not tell her she may not kill his child. The two errors go together.')
 
 H('VI', 'Conclusion')
-P('Lee is wrong that the Bible is silent. It says "You shall not kill," and it calls the unborn child a soul and a baby. He has many truths because he will not have the one. And "whoever sheds the Adam\'s blood, by the Adam his blood shall be shed" (' + r('Genesis', 9, 6) + ').')
+P('Lee is wrong that the Bible is silent. It says "You shall not kill," and it calls the unborn child a soul, a baby, and a man. He has many truths because he will not have the one. And "whoever sheds the Adam\'s blood, by the Adam his blood shall be shed" (' + r('Genesis', 9, 6) + ').')
 
 finish('michael-lee', 'Soul For Soul: Michael Lee On The Fallen State', 'Soul For Soul',
        'The Errors Of Michael Lee')
