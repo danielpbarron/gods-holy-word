@@ -16,6 +16,7 @@ function parseRoute(h) {
   h = (h || '').replace(/^#/, '');
   if (!h || h === 'home') return {view: 'home'};
   if (h === 'books' || h === 'about') return {view: h};
+  if (h.startsWith('search=')) { let q = h.slice(7); try { q = decodeURIComponent(q); } catch (e) {} return {view: 'search', q}; }
   let best = null;
   for (const b of BOOKS) if ((h === b.s || h.startsWith(b.s + '-')) && (!best || b.s.length > best.s.length)) best = b;
   if (!best) return {view: 'home'};
@@ -239,17 +240,92 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft' && pn.length && pn[0].textContent.startsWith('←')) location.hash = pn[0].getAttribute('href');
   if (e.key === 'ArrowRight' && pn.length) { const l = pn[pn.length - 1]; if (l.textContent.endsWith('→')) location.hash = l.getAttribute('href'); }
 });
-document.getElementById('go').addEventListener('submit', e => {
-  e.preventDefault();
-  const h = parseRef(document.getElementById('q').value);
-  if (h) { location.hash = h; document.getElementById('q').value = ''; }
-  else document.getElementById('q').setCustomValidity('Try a reference like "John 3:16"'), document.getElementById('q').reportValidity(), setTimeout(() => document.getElementById('q').setCustomValidity(''), 2000);
-});
+// ---------- search (header box on every page; Daniel 2026-12-19) ----------
+// A reference ("John 3:16", "Ruth", "1 Cor 13") goes to the passage; anything else is searched in
+// Scripture and the articles. Like Bible Gateway: every word typed must appear, whole or partial, in any order.
+function refFor(q) {
+  const h = parseRef(q); if (!h) return null;
+  if (/\d/.test(q)) return h;
+  // a word alone opens a book only when it is the book's name or abbreviation, not just the start of one ("judge" is searched)
+  const key = q.trim().toLowerCase().replace(/[ .]/g, '');
+  return BOOKS.some(b => b.s.replace(/-/g, '') === key || b.n.toLowerCase().replace(/ /g, '') === key) || ABBR[key] ? h : null;
+}
+function submitQuery(q) {
+  q = q.trim(); if (!q) return;
+  const ref = refFor(q);
+  location.hash = ref || '#search=' + encodeURIComponent(q);
+  const box = document.getElementById('q'); box.blur(); if (ref) box.value = '';
+}
+document.getElementById('go').addEventListener('submit', e => { e.preventDefault(); submitQuery(document.getElementById('q').value); });
+const fold = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ');
+const terms = q => [...new Set(fold(q).split(' ').filter(Boolean))];
+let SV = null, SA = null;
+function loadSearch() {
+  if (!SV) SV = fetch('data/search-verses.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => ({b: d.b, v: d.v.map(x => [...x, ' ' + fold(x[3]) + ' '])})).catch(e => { SV = null; throw e; });
+  if (!SA) SA = fetch('data/search-articles.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => d.map(([u, t, x]) => ({u, t, x, ft: fold(t), fx: fold(x)}))).catch(e => { SA = null; throw e; });
+  return Promise.all([SV, SA]);
+}
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+// <mark> every place a search word appears (case-insensitive; text is escaped first)
+function marks(text, ts) {
+  if (!ts.length) return esc(text);
+  const re = new RegExp(ts.map(reEsc).sort((a, b) => b.length - a.length).join('|'), 'giu');
+  let out = '', i = 0;
+  for (const m of text.matchAll(re)) { out += esc(text.slice(i, m.index)) + '<mark>' + esc(m[0]) + '</mark>'; i = m.index + m[0].length; }
+  return out + esc(text.slice(i));
+}
+function count(hay, t) { let n = 0, i = 0; while ((i = hay.indexOf(t, i)) >= 0) { n++; i += t.length; } return n; }
+// a piece of the article around the first place a search word appears, and that word for a #:~:text= link
+function snippet(x, ts) {
+  const re = new RegExp(ts.map(reEsc).join('|'), 'iu');
+  const m = re.exec(x); const at = m ? m.index : 0;
+  let a = Math.max(0, at - 90), z = Math.min(x.length, at + 170);
+  if (a > 0) a = x.indexOf(' ', a) + 1; if (z < x.length) z = Math.max(x.lastIndexOf(' ', z), at + 1);
+  let word = '';
+  if (m) { let s = at, e = at + m[0].length; while (s > 0 && /[\p{L}\p{N}'’]/u.test(x[s - 1])) s--; while (e < x.length && /[\p{L}\p{N}'’]/u.test(x[e])) e++; word = x.slice(s, e); }
+  return {html: (a > 0 ? '… ' : '') + marks(x.slice(a, z), ts) + (z < x.length ? ' …' : ''), word};
+}
+const SHOW = {v: 100, a: 25};
+async function searchView(r) {
+  const q = r.q || '';
+  document.title = `${q ? q + ' · ' : ''}Search · God's Holy Word`;
+  const box = document.getElementById('q'); if (box && document.activeElement !== box) box.value = q;
+  const ts = terms(q);
+  const ref = refFor(q);
+  const top = `<div class="read search"><h1 class="book">Search</h1>${ref ? `<p class="go-ref">Go to <a href="${ref}">${esc(q)}</a></p>` : ''}`;
+  if (!ts.length) { app.innerHTML = top + '<p class="sum">Type words to find in Scripture and the articles, or a reference like John 3:16.</p></div>'; return; }
+  app.innerHTML = top + '<p class="loading">Searching…</p></div>';
+  window.scrollTo(0, 0);
+  let V, A;
+  try { [V, A] = await loadSearch(); } catch (e) { app.innerHTML = top + '<p class="loading">Could not load the search data.</p></div>'; return; }
+  if (parseRoute(location.hash.split('~hl=')[0]).q !== q) return; // a newer search has started
+  const vh = V.v.filter(x => ts.every(t => x[4].includes(t)));
+  const ah = A.filter(a => ts.every(t => a.ft.includes(t) || a.fx.includes(t)))
+    .map(a => ({a, s: ts.reduce((n, t) => n + count(a.fx, t) + 20 * count(a.ft, t), 0)})).sort((p, q) => q.s - p.s).map(p => p.a);
+  const verse = x => { const b = BY[V.b[x[0]]]; const id = `${b.s}-${x[1]}-${x[2]}`;
+    return `<li><a class="vref" href="#${id}"><span class="dot ${b.d ? 'd' : 'c'}" title="${b.d ? "Darwin Fish's translation" : "Claude's rendering"}"></span>${esc(b.n)} ${x[1]}:${x[2]}</a><span class="vt">${marks(x[3], ts)}</span></li>`; };
+  const art = a => { const sn = snippet(a.x, ts);
+    return `<li><a class="at" href="${a.u}${sn.word ? '#:~:text=' + encodeURIComponent(sn.word) : ''}">${marks(a.t, ts)}</a>${a.u.startsWith('claude/') ? ' <span class="by">(by Claude)</span>' : ''}<span class="vt">${sn.html}</span></li>`; };
+  const more = (k, n) => n > SHOW[k] ? `<button type="button" class="btn more" data-more="${k}">Show all ${n.toLocaleString()}</button>` : '';
+  const plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`;
+  app.innerHTML = top + `<p class="sum"><a href="#" data-jump="s-scripture">${plural(vh.length, 'verse')}</a> and <a href="#" data-jump="s-articles">${plural(ah.length, 'article')}</a> with ${ts.length > 1 ? 'all of ' : ''}${ts.map(t => `“${esc(t)}”`).join(', ')}</p>
+  <h2 class="t" id="s-scripture">Scripture</h2>${vh.length ? `<ol class="hits" id="hv">${vh.slice(0, SHOW.v).map(verse).join('')}</ol>${more('v', vh.length)}` : '<p class="none">No verses found.</p>'}
+  <h2 class="t" id="s-articles">Articles</h2>${ah.length ? `<ol class="hits" id="ha">${ah.slice(0, SHOW.a).map(art).join('')}</ol>${more('a', ah.length)}` : '<p class="none">No articles found.</p>'}</div>`;
+  app.querySelectorAll('[data-jump]').forEach(l => l.addEventListener('click', e => { e.preventDefault(); document.getElementById(l.dataset.jump).scrollIntoView({block: 'start'}); }));
+  app.querySelectorAll('button[data-more]').forEach(btn => btn.addEventListener('click', () => {
+    const k = btn.dataset.more, list = k === 'v' ? vh : ah;
+    document.getElementById(k === 'v' ? 'hv' : 'ha').insertAdjacentHTML('beforeend', list.slice(SHOW[k]).map(k === 'v' ? verse : art).join(''));
+    btn.remove();
+  }));
+}
 function route() {
   closePop();
   const h0 = location.hash.split("~hl=")[0];
   const r = parseRoute(h0.replace(/~fn$/, ''));
   r.fn = h0.endsWith('~fn');
+  if (r.view === 'search') { searchView(r); return; }
   if (r.view === 'home') home();
   else if (r.view === 'books') { document.title = "Books · God's Holy Word"; app.innerHTML = `<div class="read books"><h1 class="book">Books</h1><p class="legend"><span><span class="dot d"></span>Darwin Fish's translation</span><span><span class="dot c"></span>Claude's rendering in his style</span></p></div>${booksGrid()}`; window.scrollTo(0, 0); }
   else if (r.view === 'about') { about(); window.scrollTo(0, 0); }
@@ -259,6 +335,9 @@ function route() {
 }
 fetch('data/books.json').then(r => r.json()).then(bs => {
   BOOKS = bs; bs.forEach(b => BY[b.s] = b);
+  // the header box on other pages sends "?q=..." here
+  const sq = new URLSearchParams(location.search).get('q');
+  if (sq !== null) history.replaceState(null, '', location.pathname + (sq.trim() ? refFor(sq) || '#search=' + encodeURIComponent(sq.trim()) : location.hash));
   window.addEventListener('hashchange', route);
   route();
 }).catch(() => { app.innerHTML = '<p class="loading">Could not load the book list.</p>'; });

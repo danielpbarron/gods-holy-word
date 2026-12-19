@@ -121,5 +121,19 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 .read.about h2.t,.read.books~h2.t{border-bottom:0}
 /* Title right under the header bar (no byline above it) gets more room (Daniel 2026-12-19) */
 :is(.read.art,.read.about,.read.books)>h1.book:first-child{margin-top:40px}
+/* Search results (header search box, Daniel 2026-12-19) */
+.read.search .sum{text-align:center;color:var(--mute);font-family:'Source Sans 3',system-ui,sans-serif}
+.read.search .go-ref{text-align:center;font-size:18px}
+.read.search h2.t{scroll-margin-top:80px}
+.hits{list-style:none;margin:0 0 14px;padding:0}
+.hits li{padding:10px 0;border-bottom:1px solid var(--rule)}
+.hits a.vref,.hits a.at{display:block;font-family:'Source Sans 3',system-ui,sans-serif;font-weight:600}
+.hits a.vref .dot{margin-right:6px;vertical-align:1px}
+.hits .vt{display:block;margin-top:2px}
+.hits .by{font-size:14px;color:var(--mute)}
+.hits mark{background:#f0c96a80;color:inherit;padding:0 1px;border-radius:2px}
+.read.search .more{display:block;margin:0 auto 20px}
+.read.search .none{color:var(--mute)}
+.read.search h1.book{text-align:center}
 .dcbtn{white-space:nowrap}.dcbtn .sm{display:none}
 @media(max-width:560px){.dcbtn .lg{display:none}.dcbtn .sm{display:inline}}
