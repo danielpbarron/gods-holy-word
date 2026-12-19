@@ -14,8 +14,7 @@ NOTE_RE = re.compile(r'<aside class="correction">.*?</aside>\n?', re.S)
 def note(root):
     """root: relative path from the page to docs/, ending in '/' (e.g. '../../')."""
     return (f'<aside class="correction"><p><b>We love correction</b> '
-            f'(<a class="ref" href="{root}#proverbs-10-17">Proverbs 10:17</a>; '
-            f'<a class="ref" href="{root}#proverbs-12-1">12:1</a>; see the '
+            f'(<a class="ref" href="{root}#proverbs-12-1">Proverbs 12:1</a>; see the '
             f'<a href="{root}atc/statement/#:~:text=If%20it%20can%20be%20shown%20from%20the%20Bible">Statement of Faith</a>). '
             f'If anything here is wrong, please tell us: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p></aside>\n')
 
