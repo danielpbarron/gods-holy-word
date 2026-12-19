@@ -121,3 +121,5 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 .read.about h2.t,.read.books~h2.t{border-bottom:0}
 /* Title right under the header bar (no byline above it) gets more room (Daniel 2026-12-19) */
 :is(.read.art,.read.about,.read.books)>h1.book:first-child{margin-top:40px}
+.dcbtn{white-space:nowrap}.dcbtn .sm{display:none}
+@media(max-width:560px){.dcbtn .lg{display:none}.dcbtn .sm{display:inline}}
