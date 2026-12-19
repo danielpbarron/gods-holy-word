@@ -8,6 +8,10 @@ import sections
 print("pages with section headings marked:", sections.apply_all())
 import hostmove
 print('pages with host redirect updated:', hostmove.apply_all())
+import searchbox
+print('pages with search box updated:', searchbox.apply_all())
+import search_index
+print('search data (verses, articles):', search_index.build())
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs')
 D = os.path.normpath(D)
 cache = {}
