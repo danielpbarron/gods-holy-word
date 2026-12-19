@@ -157,3 +157,6 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 .chs.chrows a em{flex:1;font:300 17px/1.4 'Josefin Sans',system-ui,sans-serif;font-style:normal;color:var(--mute);padding-top:3px}
 .chs.chrows a small{flex:none;padding-top:5px;font:13px 'Source Sans 3',system-ui,sans-serif;color:var(--mute)}
 .chs.chrows a:hover{text-decoration:none}.chs.chrows a:hover em{color:var(--ink)}
+
+/* Legend matches the book list: upright = Darwin, italic = Claude (Daniel 2026-12-19) */
+.legend b{font-weight:600;color:var(--ink)}.read.books .legend,.hero .legend{justify-content:center;text-align:center}

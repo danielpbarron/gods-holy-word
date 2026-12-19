@@ -66,7 +66,7 @@ function home() {
     <p class="by">A translation with footnotes<br>by Darwin Fish</p>
     <p>Darwin Fish translated Genesis through 2 Kings from the Hebrew and Matthew through Romans from the Greek Majority Text, with footnotes on the original words, names and passages. His translation is given here in full, with every footnote.</p>
     <p>The remaining books are Claude's renderings, made from the Hebrew and Greek to follow Darwin's conventions as closely as possible. They are marked on every page and are not Darwin Fish's translation.</p>
-    <p class="legend"><span><span class="dot d"></span>Darwin Fish's translation</span><span><span class="dot c"></span>Claude's rendering in his style</span></p>
+    <p class="legend"><span><b>Upright names</b>: Darwin Fish's translation</span><span><b><i>Italic names</i></b>: Claude's rendering in his style</span></p>
     <p><a class="btn" href="#genesis-1" style="display:inline-flex;align-items:center">Begin at Genesis 1</a> &nbsp; <a href="#matthew-1">Matthew 1</a></p>
     <p><a class="btn dcbtn" href="${DISCORD_INVITE}" target="_blank" rel="noopener">${DISCORD_ICON}<span class="lg">Add this translation to your Discord server</span><span class="sm">Add to your Discord server</span></a></p>
   </div>
@@ -350,7 +350,7 @@ function route() {
   if (r.view === 'search') { searchView(r); return; }
   const box = document.getElementById('q'); if (box && document.activeElement !== box) box.value = '';
   if (r.view === 'home') home();
-  else if (r.view === 'books') { document.title = "Books · God's Holy Word"; app.innerHTML = `<div class="read books"><h1 class="book">Books</h1><p class="legend"><span><span class="dot d"></span>Darwin Fish's translation</span><span><span class="dot c"></span>Claude's rendering in his style</span></p></div>${booksGrid()}`; window.scrollTo(0, 0); }
+  else if (r.view === 'books') { document.title = "Books · God's Holy Word"; app.innerHTML = `<div class="read books"><h1 class="book">Books</h1><p class="legend"><span><b>Upright names</b>: Darwin Fish's translation</span><span><b><i>Italic names</i></b>: Claude's rendering in his style</span></p></div>${booksGrid()}`; window.scrollTo(0, 0); }
   else if (r.view === 'about') { about(); window.scrollTo(0, 0); }
   else if (r.view === 'book') { book(r); window.scrollTo(0, 0); }
   else chapter(r);
