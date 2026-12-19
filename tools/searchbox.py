@@ -7,7 +7,7 @@
 import glob, os, re
 
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs'))
-PLACEHOLDER = 'Search, or John 3:16'
+PLACEHOLDER = 'Search, or Joshua 24:19'
 FORM_RE = re.compile(r'\s*<form\b[^>]*role="search".*?</form>', re.S)
 BRAND_RE = re.compile(r'<a class="brand" href="([^"#]*?)(?:index\.html)?#home"')
 
