@@ -140,3 +140,12 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 .dcrow{text-align:right}
 /* Home page matches the other pages (Daniel 2026-12-19) */
 .hero p.by{font-size:clamp(22px,5vw,30px);margin:0 0 20px}
+/* Book list (Daniel 2026-12-19, samples 5b+5c): name, subtitle, dotted leader, chapter count */
+.blist{max-width:820px;margin:0 auto}
+.blist a.bk{display:flex;flex-direction:row;align-items:baseline;gap:10px;padding:7px 2px;min-height:0;background:none;border:0;border-radius:0;color:var(--ink);line-height:1.4}
+.blist a.bk:hover{text-decoration:none;background:none}.blist a.bk:hover .n{text-decoration:underline}
+.blist a.bk .n{flex:none}.blist a.bk.c .n{font-style:italic}
+.blist a.bk em{font:300 16px 'Josefin Sans',system-ui,sans-serif;font-style:normal;color:var(--mute)}
+.blist a.bk i{flex:1;border-bottom:2px dotted var(--rule);transform:translateY(-4px);min-width:16px}
+.blist a.bk small{flex:none;font-size:13px;color:var(--mute)}
+@media(max-width:600px){.blist a.bk{flex-wrap:wrap;row-gap:0}.blist a.bk em{order:3;flex-basis:100%;line-height:1.3}}

@@ -40,13 +40,16 @@ async function load(slug) {
   if (!cache[slug]) cache[slug] = fetch('data/' + slug + '.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
   return cache[slug];
 }
+// Book list subtitles for books without one (Daniel 2026-12-19): shown only in the book list, never on Darwin's pages
+const LIST_SUB = {"Judges": "Those Who Judged", "Ruth": "In the Days the Judges Judged", "1 Samuel": "Kingdoms, First", "2 Samuel": "Kingdoms, Second", "1 Kings": "Kingdoms, Third", "2 Kings": "Kingdoms, Fourth", "Ezra": "In Year One of Cyrus", "Nehemiah": "Words of Nehemiah", "Esther": "In the Days of Ahasuerus", "Job": "A Man Was in the Land of Uz", "Psalms": "Praises", "Proverbs": "Proverbs of Solomon", "Ecclesiastes": "Words of the Preacher", "Song of Songs": "Which Is Solomon's", "Isaiah": "The Vision of Isaiah", "Jeremiah": "Words of Jeremiah", "Lamentations": "How", "Ezekiel": "Visions of Gods", "Daniel": "In Babylon", "Hosea": "Take a Wife of Harlotry", "Joel": "Hear This, You Elders", "Amos": "Among the Herdsmen of Tekoa", "Obadiah": "The Vision of Obadiah", "Jonah": "Arise, Go to Nineveh", "Micah": "Hear, All You Peoples", "Nahum": "The Burden of Nineveh", "Habakkuk": "The Burden Habakkuk Saw", "Zephaniah": "The Day of Yehvah Is Near", "Haggai": "Build the House", "Zechariah": "Return to Me", "Malachi": "My Messenger", "Romans": "To Romans", "1 Corinthians": "To Corinthians, First", "2 Corinthians": "To Corinthians, Second", "Galatians": "To Galatians", "Ephesians": "To Ephesians", "Philippians": "To Philippians", "Colossians": "To Colossians", "1 Thessalonians": "To Thessalonians, First", "2 Thessalonians": "To Thessalonians, Second", "1 Timothy": "To Timothy, First", "2 Timothy": "To Timothy, Second", "Titus": "To Titus", "Philemon": "To Philemon", "Hebrews": "To Hebrews", "James": "Letter of James", "1 Peter": "Letter of Peter, First", "2 Peter": "Letter of Peter, Second", "1 John": "Letter of John, First", "2 John": "Letter of John, Second", "3 John": "Letter of John, Third", "Jude": "Letter of Jude", "Revelation": "Revelation of Joshua Christ"};
 function bookCard(b) {
-  return `<a class="bk ${b.d ? 'd' : 'c'}" href="#${b.s}">${esc(b.n)}<small>${b.d ? 'Darwin Fish' : 'Claude, in his style'} · ${b.c} ch.</small></a>`;
+  const sub = (b.sub || '').replace(/\d+$/, '') || LIST_SUB[b.n] || '';
+  return `<a class="bk ${b.d ? 'd' : 'c'}" href="#${b.s}"><span class="n">${esc(b.n)}</span><em>${esc(sub)}</em><i></i><small>${b.d ? '' : 'Claude · '}${b.c} ch.</small></a>`;
 }
 function booksGrid() {
   const ot = BOOKS.filter(b => b.t === 'ot'), nt = BOOKS.filter(b => b.t === 'nt');
-  return `<h2 class="t" id="ot">Old Testament</h2><div class="grid">${ot.map(bookCard).join('')}</div>
-  <h2 class="t" id="nt">New Testament</h2><div class="grid">${nt.map(bookCard).join('')}</div>`;
+  return `<h2 class="t" id="ot">Old Testament</h2><div class="blist">${ot.map(bookCard).join('')}</div>
+  <h2 class="t" id="nt">New Testament</h2><div class="blist">${nt.map(bookCard).join('')}</div>`;
 }
 // Invite link for the God's Holy Word Discord bot. Permissions 274877991936 =
 // View Channels, Send Messages, Send Messages in Threads, Embed Links, Read Message History.
