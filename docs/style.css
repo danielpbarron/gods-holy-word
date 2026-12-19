@@ -107,6 +107,6 @@ header.top .bar>a,.crumbs a,.toc a,.list a{font-weight:600}
 /* Section headings (Daniel 2026-12-19, sample g1 with the line in the text's color): Josefin Sans spaced capitals, centered, short line under */
 .read.art .body .sec{margin:30px 0 12px;font-family:'Josefin Sans',system-ui,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.12em;text-align:center;line-height:1.25;padding-bottom:12px;background:linear-gradient(currentColor,currentColor) center bottom/60px 2px no-repeat;font-size:clamp(24px,5.6vw,32px)}
 .read.art .body .sec :is(.big,.mid,b,strong){font:inherit;display:inline;margin:0;letter-spacing:inherit}
-/* Article titles (Daniel 2026-12-19, sample 6e): Josefin Sans light, centered, thin lines above and below as wide as the words */
-.read.art h1.book:not(.img){font-family:'Josefin Sans',system-ui,sans-serif;font-weight:300;text-align:center;font-size:clamp(30px,7vw,42px);line-height:1.15;padding:12px 6px;border-top:1px solid currentColor;border-bottom:1px solid currentColor;width:fit-content;max-width:100%;margin:12px auto 16px}
+/* Article titles (Daniel 2026-12-19, sample b2, replacing 6e): Josefin Sans light, centered, large, no lines */
+.read.art h1.book:not(.img){font-family:'Josefin Sans',system-ui,sans-serif;font-weight:300;text-align:center;font-size:clamp(38px,9.4vw,58px);line-height:1.08;margin:12px 0 16px}
 .read.art h1.book:not(.img)+p.sub{text-align:center}
