@@ -41,7 +41,7 @@ P('Mark says,')
 Q(fs('And we think the Messiah has not come yet, but we\'re preparing that we view our roles to prepare the world for the Messiah.', 'Mark Gerson'))
 P('But Daniel said when He would come and be cut off, and that it would be before the city and the sanctuary were destroyed:')
 Q(rendering('', 'Daniel', 9, 25, ref='Daniel 9:25-26'))
-P('The sanctuary was destroyed in AD 70.' + fn('This date is not recorded in Scripture. The temple was destroyed at some point, for it is not there today, but we cannot know for sure when it happened.') + ' The Messiah came before it, as Daniel said, born in Bethlehem, "whose goings forth are from of old, from the days of eternity" (' + r('Micah', 5, 2) + '). See ' + FS('tovia-singer', 'Pierced For His Own Transgressions') + '.')
+P('The sanctuary was destroyed in AD 70.' + fn('This date is not recorded in Scripture. The temple was destroyed at some point, for it is not there today, but we cannot know with certainty when it happened.') + ' The Messiah came before it, as Daniel said, born in Bethlehem, "whose goings forth are from of old, from the days of eternity" (' + r('Micah', 5, 2) + '). See ' + FS('tovia-singer', 'Pierced For His Own Transgressions') + '.')
 
 H('V', '"God Is Not Seeking Perfection"')
 P('Erica says,')
