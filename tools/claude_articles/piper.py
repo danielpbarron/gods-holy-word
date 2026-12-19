@@ -11,6 +11,11 @@ DROP.update({1, 5, 10, 11, 12, 13, 14, 17})
 def frag(url, words): return url + '#:~:text=' + urllib.parse.quote(words, safe='')
 def piper(text, url, label):
     return f'<blockquote class="tp"><p>{text} (<a href="{url}">{label}</a>)</p></blockquote>'
+def own_note(html):
+    """A footnote of the article's own (not on a quoted verse); it joins the list at the end and is always kept."""
+    NOTE_ID[0] += 1; nid = NOTE_ID[0]
+    ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(nid)}</a><div><p data-own="1">{html}</p></div></li>')
+    return f'<sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(nid)}</a></sup>'
 def A(page, name, anchor=''): return f'<a href="../../atc/{page}/{anchor}">{name}</a>'
 
 SUICIDE = 'https://en.gospeltranslations.org/wiki/Funeral_Meditation_for_a_Christian_Who_Committed_Suicide_(1981)'
@@ -19,7 +24,8 @@ CT = 'https://www.christianitytoday.com/2010/10/qa-john-piper-on-think/'
 PROPH = 'https://www.desiringgod.org/messages/the-authority-and-nature-of-the-gift-of-prophecy'
 
 Q(darwin('Matthew', 7, 15))
-P('John Piper, longtime pastor of Bethlehem Baptist Church in Minneapolis, MN, and founder of Desiring God ministries, '
+BBC = 'https://bethlehem.church/'
+P('John Piper, longtime pastor of <a href="' + BBC + '">Bethlehem Baptist Church</a> in Minneapolis, MN,' + own_note('The website is that of Bethlehem Baptist Church, 720 13th Avenue South, Minneapolis, Minnesota, whose stated mission is "to spread a passion for the supremacy of God in all things for the joy of all peoples through Jesus Christ." Piper was its pastor for preaching from 1980 to 2013 and still preaches there. An archived copy of the website is at <a href="https://archive.is/newest/' + BBC + '">archive.is</a>.') + ' and founder of Desiring God ministries, '
   'is one of the best known Calvinist teachers of our time. Many look to him as a sound teacher. But when his teaching '
   'is held up to the Word of God, it does not stand (' + r('Isaiah', 8, 20) + ').')
 
