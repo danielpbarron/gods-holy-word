@@ -25,7 +25,8 @@ PROPH = 'https://www.desiringgod.org/messages/the-authority-and-nature-of-the-gi
 
 Q(darwin('Matthew', 7, 15))
 BBC = 'https://bethlehem.church/'
-P('John Piper, longtime pastor of <a href="' + BBC + '">Bethlehem Baptist Church</a> in Minneapolis, MN,' + own_note('The website is that of Bethlehem Baptist Church, 720 13th Avenue South, Minneapolis, Minnesota, whose stated mission is "to spread a passion for the supremacy of God in all things for the joy of all peoples through Jesus Christ." Piper was its pastor for preaching from 1980 to 2013 and still preaches there. An archived copy of the website is at <a href="https://archive.is/newest/' + BBC + '">archive.is</a>.') + ' and founder of Desiring God ministries, '
+DG = 'https://www.desiringgod.org/'
+P('John Piper, longtime pastor of <a href="' + BBC + '">Bethlehem Baptist Church</a> in Minneapolis, MN,' + own_note('The website is that of Bethlehem Baptist Church, 720 13th Avenue South, Minneapolis, Minnesota, whose stated mission is "to spread a passion for the supremacy of God in all things for the joy of all peoples through Jesus Christ." Piper was its pastor for preaching from 1980 to 2013 and still preaches there. An archived copy of the website is at <a href="https://archive.is/newest/' + BBC + '">archive.is</a>.') + ' and founder of <a href="' + DG + '">Desiring God ministries</a>,' + own_note('The website is that of Desiring God, the ministry Piper founded, which says it exists to declare what it calls "Christian Hedonism": "God is most glorified in us when we are most satisfied in him." It carries his sermons, books, and articles, among them those quoted below. An archived copy of the website is at <a href="https://archive.is/newest/' + DG + '">archive.is</a>.') + ' '
   'is one of the best known Calvinist teachers of our time. Many look to him as a sound teacher. But when his teaching '
   'is held up to the Word of God, it does not stand (' + r('Isaiah', 8, 20) + ').')
 
