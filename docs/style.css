@@ -8,7 +8,10 @@ html{scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Literata,Georgia,serif;overflow-x:clip}
 a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 button,input,select{font:inherit;color:inherit}
-header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--tan) 95%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+header.top{--hh:clamp(170px,17vw,300px);position:sticky;top:calc(62px - var(--hh));z-index:5;min-height:var(--hh);display:flex;align-items:flex-end;background:linear-gradient(180deg,rgba(20,12,4,0) 30%,rgba(20,12,4,.35) 62%,rgba(20,12,4,.78)),url(img/titus.jpg) 0 calc(-1vw - 14px)/100% auto no-repeat #3a2c16;border-bottom:1px solid #2a1e0c}
+header.top .bar{width:100%}
+header.top .brand,header.top .bar>a{color:#f6e7bf;text-shadow:0 1px 6px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.6)}
+header.top .bar>a:hover{color:#fff}
 .bar{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 16px;flex-wrap:wrap}
 .brand{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:26px;color:var(--ink);white-space:nowrap}
 .brand:hover{text-decoration:none}
@@ -20,13 +23,7 @@ header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--ta
 main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 .read{max-width:760px;margin:0 auto}
 /* home */
-.banner{position:relative;margin:28px 0 0;border-radius:6px;overflow:hidden;background:#2a2010;box-shadow:0 20px 50px -30px rgba(60,30,10,.6)}
-.banner img{display:block;width:100%;height:auto;aspect-ratio:8/3;object-fit:cover;object-position:left center}
-.banner::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,12,4,0) 35%,rgba(20,12,4,.72) 68%,rgba(20,12,4,.82))}
-.banner figcaption{position:absolute;z-index:1;right:4%;top:50%;transform:translateY(-50%);max-width:56%;text-align:right;color:#f0d9a0}
-.banner h1{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(34px,6.4vw,76px);line-height:1;margin:0 0 10px;font-weight:700;color:#f0d9a0;text-shadow:0 2px 12px rgba(0,0,0,.6);padding-bottom:12px;border-bottom:2px solid rgba(240,217,160,.75)}
-.banner .by{font-size:clamp(14px,2vw,21px);margin:0;font-style:italic;color:#f3e6c4;text-shadow:0 1px 8px rgba(0,0,0,.7)}
-.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center;padding:36px 0 40px}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center;padding:56px 0 40px}
 .hero h1{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(48px,8vw,84px);line-height:1;margin:0 0 12px;font-weight:700}
 .hero .by{font-size:20px;color:var(--mute);margin:0 0 18px;font-style:italic}
 .hero p{margin:0 0 12px}
@@ -83,7 +80,7 @@ span.hx{display:inline-block;vertical-align:middle;background-repeat:no-repeat}
 footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;color:var(--mute);font-size:14px;text-align:center}
 .loading{color:var(--mute);padding:40px 0}
 .about p{margin:0 0 14px}.about dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:16px}.about dt{font-weight:700}
-@media(max-width:760px){.banner{margin-top:16px}.banner img{aspect-ratio:4/3;object-position:22% center}.banner::after{background:linear-gradient(180deg,rgba(20,12,4,0) 40%,rgba(20,12,4,.85) 82%)}.banner figcaption{top:auto;bottom:14px;transform:none;left:16px;right:16px;max-width:none;text-align:center}.banner h1{font-size:40px;padding-bottom:8px;margin-bottom:6px;white-space:nowrap}.banner .by{font-size:15px}.hero{grid-template-columns:1fr;padding:20px 0 16px;gap:20px}.scroll{aspect-ratio:auto}body{font-size:17px}.brand{font-size:22px}.bar form{margin-left:0;width:100%}.bar input{flex:1;width:auto}}
+@media(max-width:760px){header.top{--hh:250px;top:-140px;background-size:100% 100%,250% auto;background-position:0 0,-34vw -9vw}.hero{grid-template-columns:1fr;padding:28px 0 16px;gap:20px}.scroll{aspect-ratio:auto}body{font-size:17px}.brand{font-size:22px}.bar form{margin-left:0;width:100%}.bar input{flex:1;width:auto}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
 .chapter>p:first-of-type{text-indent:0}

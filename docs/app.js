@@ -58,9 +58,9 @@ function discordBox() {
 }
 function home() {
   document.title = "God's Holy Word";
-  app.innerHTML = `<figure class="banner"><img src="img/titus.jpg" srcset="img/titus-960.jpg 960w, img/titus.jpg 1920w" sizes="(max-width:1100px) 100vw, 1100px" width="1920" height="720" alt="The Arch of Titus in Rome: Roman soldiers carry the menorah and the trumpets from the temple in Jerusalem, taken in AD 70.">
-    <figcaption><h1>God's Holy Word</h1><p class="by">A translation with footnotes, by Darwin Fish</p></figcaption></figure>
-  <section class="hero"><div>
+  app.innerHTML = `<section class="hero"><div>
+    <h1>God's Holy Word</h1>
+    <p class="by">A translation with footnotes, by Darwin Fish</p>
     <p>Darwin Fish translated Genesis through 2 Kings from the Hebrew and Matthew through Romans from the Greek Majority Text, with footnotes on the original words, names and passages. His translation is given here in full, with every footnote.</p>
     <p>The remaining books are Claude's renderings, made from the Hebrew and Greek to follow Darwin's conventions as closely as possible. They are marked on every page and are not Darwin Fish's translation.</p>
     <p class="legend"><span><span class="dot d"></span>Darwin Fish's translation</span><span><span class="dot c"></span>Claude's rendering in his style</span></p>
