@@ -4,6 +4,8 @@ import glob, hashlib, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import correction
 print('pages with correction note updated:', correction.apply_all())
+import sections
+print("pages with section headings marked:", sections.apply_all())
 import hostmove
 print('pages with host redirect updated:', hostmove.apply_all())
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs')

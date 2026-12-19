@@ -226,6 +226,8 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
     import sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
     import correction
     page = correction.add(page, '../' * (slug.count('/') + 2))
+    import sections
+    page = sections.mark(page)
     import hostmove
     page = hostmove.add(page)
     open(f'{OUT}/index.html', 'w', encoding='utf-8').write(page.replace('See als o', 'See also'))

@@ -84,7 +84,7 @@ def build():
             items += [(t.lower(), f'<li><a href="{u}">{html.escape(t)}</a> <span class="by">(by Claude)</span></li>') for u, t in CLAUDE_LIST.get(c, [])]
             items.sort(key=lambda x: x[0])
         li = ''.join(x[1] for x in items)
-        parts.append(f'<h2 id="{slug(c)}">{html.escape(c)}</h2><ul class="list">{li}</ul>')
+        parts.append(f'<h2 id="{slug(c)}" class="sec">{html.escape(c)}</h2><ul class="list">{li}</ul>')
     f = f'{OUT}/articles.html'
     soup = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser')
     body = soup.select_one('div.body'); body.clear()
