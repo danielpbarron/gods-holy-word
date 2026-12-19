@@ -187,7 +187,7 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>{tab} · God's Holy Word</title>
 <link href="data:," rel="icon"/>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&amp;family=Noto+Serif+Hebrew:wght@400&amp;family=Noto+Serif:wght@400&amp;family=Source+Sans+3:wght@400;600&amp;family=Josefin+Sans:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&amp;family=Noto+Serif+Hebrew:wght@400&amp;family=Noto+Serif:wght@400&amp;family=Source+Sans+3:wght@400;600&amp;family=Josefin+Sans:wght@300;600&amp;display=swap" rel="stylesheet"/>
 <link href="../../style.css" rel="stylesheet"/>
 <link href="../../atc/article.css" rel="stylesheet"/>
 <style>

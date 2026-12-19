@@ -7,15 +7,22 @@
 import glob, os, re
 
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs'))
-SEC = re.compile(r'<(p|h2|h3) id="([ivxlc]+-[^"]*)"( class="([^"]*)")?>')
+SEC = re.compile(r'<(p|h2|h3)((?:\s+[a-z-]+="[^"]*")*)>')
 GROUP = re.compile(r'<h2 id="([^"]+)">(?=[^<]*</h2><ul class="list">)')
 
 
 def _sec(m):
-    tag, i, cls = m.group(1), m.group(2), (m.group(4) or '').split()
-    if 'sec' not in cls:
-        cls.append('sec')
-    return f'<{tag} id="{i}" class="{" ".join(cls)}">'
+    tag, attrs = m.group(1), m.group(2)
+    if not re.search(r'\bid="[ivxlc]+-[^"]*"', attrs):
+        return m.group(0)
+    c = re.search(r'\sclass="([^"]*)"', attrs)
+    if c:
+        if 'sec' in c.group(1).split():
+            return m.group(0)
+        attrs = attrs.replace(c.group(0), f' class="{c.group(1)} sec"')
+    else:
+        attrs += ' class="sec"'
+    return f'<{tag}{attrs}>'
 
 
 def mark(html):
