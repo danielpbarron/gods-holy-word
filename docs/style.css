@@ -105,10 +105,10 @@ header.top .bar>a:not(.brand),.crumbs,.toc,.list{font-family:'Source Sans 3',sys
 header.top .bar>a:not(.brand),.crumbs a,.toc a,.list a{font-weight:600}
 .art .body .toc a,.art .body .list a{text-decoration:none}.art .body .toc a:hover,.art .body .list a:hover{text-decoration:underline}
 /* Section headings (Daniel 2026-12-19, sample g1 with the line in the text's color): Josefin Sans spaced capitals, centered, short line under */
-.read.art .body .sec,.read.about h2.t,.read.books~h2.t{margin:30px 0 12px;font-family:'Josefin Sans',system-ui,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.12em;text-align:center;line-height:1.25;padding-bottom:12px;background:linear-gradient(currentColor,currentColor) center bottom/60px 2px no-repeat;font-size:clamp(24px,5.6vw,32px)}
+.read.art .body .sec,.read.about h2.t,.read.books~h2.t,.hero~h2.t{margin:30px 0 12px;font-family:'Josefin Sans',system-ui,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.12em;text-align:center;line-height:1.25;padding-bottom:12px;background:linear-gradient(currentColor,currentColor) center bottom/60px 2px no-repeat;font-size:clamp(24px,5.6vw,32px)}
 .read.art .body .sec :is(.big,.mid,b,strong){font:inherit;display:inline;margin:0;letter-spacing:inherit}
 /* Article titles (Daniel 2026-12-19, sample b2, replacing 6e): Josefin Sans light, centered, large, no lines */
-.read.art h1.book:not(.img),.read.about h1.book,.read.books h1.book{font-family:'Josefin Sans',system-ui,sans-serif;font-weight:300;text-align:center;font-size:clamp(38px,9.4vw,58px);line-height:1.08;margin:12px 0 16px}
+.read.art h1.book:not(.img),.read.about h1.book,.read.books h1.book,.hero h1{font-family:'Josefin Sans',system-ui,sans-serif;font-weight:300;text-align:center;font-size:clamp(38px,9.4vw,58px);line-height:1.08;margin:12px 0 16px}
 .read.art h1.book:not(.img)+p.sub{text-align:center}
 /* Header (Daniel 2026-12-19): site name = sample 6.4 (Cormorant bold, gold, larger); menu links get 6.10's thin gold line under */
 header.top .bar>a.brand{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;color:#f0c96a;font-size:34px}
@@ -116,9 +116,9 @@ header.top .bar>a:not(.brand){padding-bottom:2px;border-bottom:1px solid #f0c96a
 header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#fff}
 @media(max-width:760px){header.top .bar>a.brand{font-size:26px}header.top .bar>a:not(.brand){font-size:16px}header.top .bar{gap:10px}}
 /* Article subtitles (Daniel 2026-12-19): like the title, a bit smaller and lighter */
-.read.art p.sub{font-family:'Josefin Sans',system-ui,sans-serif;font-weight:300;font-style:normal;text-align:center;font-size:clamp(28px,7vw,42px);line-height:1.12;color:#3c4f35;margin:-6px 0 18px}
+.read.art p.sub,.hero p.by{font-family:'Josefin Sans',system-ui,sans-serif;font-weight:300;font-style:normal;text-align:center;font-size:clamp(28px,7vw,42px);line-height:1.12;color:#3c4f35;margin:-6px 0 18px}
 /* About and Books pages use the article title and heading styles (Daniel 2026-12-19) */
-.read.about h2.t,.read.books~h2.t{border-bottom:0}
+.read.about h2.t,.read.books~h2.t,.hero~h2.t{border-bottom:0}
 /* Title right under the header bar (no byline above it) gets more room (Daniel 2026-12-19) */
 :is(.read.art,.read.about,.read.books)>h1.book:first-child{margin-top:40px}
 /* Search results (header search box, Daniel 2026-12-19) */
@@ -138,3 +138,5 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 .dcbtn{white-space:nowrap}.dcbtn .sm{display:none}
 @media(max-width:560px){.dcbtn .lg{display:none}.dcbtn .sm{display:inline}}
 .dcrow{text-align:right}
+/* Home page matches the other pages (Daniel 2026-12-19) */
+.hero p.by{font-size:clamp(22px,5vw,30px);margin:0 0 20px}
