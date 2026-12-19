@@ -1,6 +1,9 @@
 # Give every page's local .css/.js links a ?v=<md5> of the file, so browsers fetch a changed stylesheet or script
 # instead of a cached one. Safe to run again (only changes pages whose files changed).
-import glob, hashlib, os, re
+import glob, hashlib, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import correction
+print('pages with correction note updated:', correction.apply_all())
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs')
 D = os.path.normpath(D)
 cache = {}
