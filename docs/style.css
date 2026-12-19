@@ -101,8 +101,8 @@ span.v.vb{vertical-align:baseline;font-size:13px}
 .discord .dcbtn{margin:4px 0 10px}
 .read>h1.book:first-child{margin-top:32px}
 /* UI font (Daniel 2026-12-19, sample 1c): menu, byline line, category row, link lists */
-header.top .bar>a,.crumbs,.toc,.list{font-family:'Source Sans 3',system-ui,sans-serif}
-header.top .bar>a,.crumbs a,.toc a,.list a{font-weight:600}
+header.top .bar>a:not(.brand),.crumbs,.toc,.list{font-family:'Source Sans 3',system-ui,sans-serif}
+header.top .bar>a:not(.brand),.crumbs a,.toc a,.list a{font-weight:600}
 .art .body .toc a,.art .body .list a{text-decoration:none}.art .body .toc a:hover,.art .body .list a:hover{text-decoration:underline}
 /* Section headings (Daniel 2026-12-19, sample g1 with the line in the text's color): Josefin Sans spaced capitals, centered, short line under */
 .read.art .body .sec{margin:30px 0 12px;font-family:'Josefin Sans',system-ui,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.12em;text-align:center;line-height:1.25;padding-bottom:12px;background:linear-gradient(currentColor,currentColor) center bottom/60px 2px no-repeat;font-size:clamp(24px,5.6vw,32px)}
@@ -110,3 +110,8 @@ header.top .bar>a,.crumbs a,.toc a,.list a{font-weight:600}
 /* Article titles (Daniel 2026-12-19, sample b2, replacing 6e): Josefin Sans light, centered, large, no lines */
 .read.art h1.book:not(.img){font-family:'Josefin Sans',system-ui,sans-serif;font-weight:300;text-align:center;font-size:clamp(38px,9.4vw,58px);line-height:1.08;margin:12px 0 16px}
 .read.art h1.book:not(.img)+p.sub{text-align:center}
+/* Header (Daniel 2026-12-19): site name = sample 6.4 (Cormorant bold, gold, larger); menu links get 6.10's thin gold line under */
+header.top .bar>a.brand{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;color:#f0c96a;font-size:34px}
+header.top .bar>a:not(.brand){padding-bottom:2px;border-bottom:1px solid #f0c96a}
+header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#fff}
+@media(max-width:760px){header.top .bar>a.brand{font-size:26px}header.top .bar>a:not(.brand){font-size:16px}header.top .bar{gap:10px}}
