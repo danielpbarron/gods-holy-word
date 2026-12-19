@@ -27,7 +27,7 @@ Q(rendering('', 'Isaiah', 53, 10))
 P('The Hebrew Bible Singer claims to follow says the very thing he calls cruel: "Yehvah was pleased to crush him." See ' + A('whatmustido', 'What Must I Do To Be Saved?') + ' and ' + FS('kirt-schneider', 'Born Of The Will Of Man') + '.')
 
 H('II', 'The Son And The Mediator')
-P('Singer says Jesus was the son of God')
+P('Singer, speaking of Jesus, says He was')
 Q(fs('no more or no less the Son of God than you or me.', 'Tovia Singer'))
 P('But the son of whom the prophets speak is no mere man. "His name will be called Wonderful, Counselor, Mighty God, Father of Eternity, Prince of Peace" (' + r('Isaiah', 9, 6) + '), and the nations are told,')
 Q(rendering('', 'Psalms', 2, 12))
