@@ -41,7 +41,7 @@ P('And those whom Christ purchased by His blood are ' + sq('out of every tribe a
 H('V', '"The 613 Laws"')
 P('Asked how he knows he believes in God, Tazaryach says,')
 Q(fs('Because I keep his commandments. And what are his commandments. His commandments are the 613 laws that you\'re following throughout the Bible.', 'Tazaryach'))
-P('He faults Christians because ' + fq('They go to church on Sunday, which is the worship of the son.') + ' and because they eat what the law forbids, and he says, ' + fq('God is not in the Christian.') + ' But no man stands before God by keeping the law:')
+P('He faults Christians because ' + fq('They go to church on Sunday, which is the worship of the sun.', 'They go to church on Sunday, which is the worship of the son.') + ' and because they eat what the law forbids, and he says, ' + fq('God is not in the Christian.') + ' But no man stands before God by keeping the law:')
 Q(S('Galatians', 2, 16))
 P('The man who rests on the law must keep all of it, and is cursed if he does not (' + r('Galatians', 3, 10) + '). And of foods and days Paul says, ' + sq('let no one judge you in food or in drink, or in respect of a feast or of a new moon or of Sabbaths, which are a shadow of the things about to be', 'Colossians', 2, 16, 17) + '. See ' + A('sabbath', 'The Sabbath') + ' and ' + A('lawofgod', 'The Law of God') + '.')
 
