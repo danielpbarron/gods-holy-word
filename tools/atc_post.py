@@ -234,6 +234,7 @@ TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions', 'churchofchrist.html
 FIRST = object()  # the article's first paragraph is the subtitle
 SUBTITLE = {'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.'), 'cleanshrimp.html': (None, 'Are Shrimp, Lobster, and Crawdad Clean?'), 'Yeshupg2180.html': (None, FIRST), 'centralchristian.html': ('Central Christian Church', 'Is Antichrist'), 'familybiblefilms.html': (None, 'Not So Bible'), 'march.html': (None, 'Marching On The Broad Way'), 'mormonism.html': ('Mormonism', 'A Polytheism of Corruptible Man'), 'newlife.html': (None, 'Promotes Spiritual Death'), 'stand1.html': ('Where Do We Stand?', 'Part One'), 'stand2.html': ('Where Do We Stand?', 'Part Two'), 'stand3.html': ('Where Do We Stand?', 'Part Three'), 'newlifeministries.html': (None, 'Steve Arterburn and New Life Ministries Lead To Hell!'), 'promisekeepers.html': ('Promise Keepers', 'Are On The Broad Way'), 'adventists.html': ('Seventh-Day Adventists', 'On The Road To Hell'), 'twelvetribes.html': ('Twelve Tribes', 'The Commonwealth of Deceit'), 'believers.html': ('Believers Of The Past', 'What Should We Expect To Find?'), 'kenham.html': ('Ken Ham', 'Is Full of Hog'), 'spurgeon.html': ('Charles Spurgeon', 'An Ecumenical False Teacher'), 'harrybethel.html': ('Harry Bethel', 'The Psychopath'), 'paulwasher.html': ('Paul Washer', 'A Passionate Impostor'), 'feldick.html': ('Les Feldick', "Don't Settle For Les"), 'davehunt.html': ('Dave Hunt', 'A False Berean'), 'cobrae.html': ('Jim Cobrae', 'Poisonous As a Cobra'), 'keithgreen.html': ('Keith Green', 'An Impostor'), 'chicktracts.html': ('Chick Tracts', 'Turned Aside To Fables'), 'bertolini.html': ('Dewey Bertolini', 'A False Teacher in Oregon'), 'ginojennings.html': ('Gino Jennings', 'Deceiver and Antichrist'), 'rickwarren.html': ('Rick Warren', 'The Purpose-Driven Death'), 'joycemeyer.html': ('Joyce Meyer', 'Caught in the Mire of Deceit')}  # Daniel: title and subtitle
 TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel: the title is drawn in the opening image
+CRUMBS = {'member.html': 'Grace Community Church\'s membership agreement, which Darwin and his wife signed, cited in <a href="ourside.html">Our Side Of The Story</a>'}  # Daniel: not by Darwin, not A True Church's
 HEADING_TITLE = {'horses.html', 'rockwood.html', 'crimoney.html', 'cogic.html', 'rejecttapes.html'}  # Daniel: the large heading is the real title (page title is the short name)
 KEEP_TITLE = {'darp.html'}  # the heading under the title is a subtitle, not a longer title
 SPLIT = []
@@ -604,6 +605,8 @@ def main():
         SPLIT.append((name, split_quotes(body)))
         wrap_epigraphs(body, name)
         mark_verse_quotes(body)
+        if name in CRUMBS and soup.select_one('p.crumbs'):
+            cr = soup.select_one('p.crumbs'); cr.clear(); cr.append(BeautifulSoup(CRUMBS[name], 'html.parser'))
         if name in SUBTITLE and soup.select_one('h1.book'):
             t, sub = SUBTITLE[name]
             if sub is FIRST:
