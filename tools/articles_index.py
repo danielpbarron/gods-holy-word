@@ -89,6 +89,8 @@ def build():
     soup = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser')
     body = soup.select_one('div.body'); body.clear()
     body.append(BeautifulSoup(''.join(parts), 'html.parser'))
+    cr = soup.select_one('p.crumbs')  # Daniel 2026-12-19: no byline on the list page
+    if cr: cr.decompose()
     open(f, 'w', encoding='utf-8').write(str(soup))
     # atruechurch.info's home page repeats "You Think You're Saved, But You're Not!" with its picture menu;
     # in the mirror the article list is the home page, so send links and the old pages there
