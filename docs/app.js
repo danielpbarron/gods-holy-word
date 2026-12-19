@@ -243,6 +243,7 @@ document.addEventListener('keydown', e => {
 // A reference ("John 3:16", "Ruth", "1 Cor 13") goes to the passage; anything else is searched in
 // Scripture and the articles. Like Bible Gateway: every word typed must appear, whole or partial, in any order.
 function refFor(q) {
+  if (/["“”„]/.test(q)) return null;
   const h = parseRef(q); if (!h) return null;
   if (/\d/.test(q)) return h;
   // a word alone opens a book only when it is the book's name or abbreviation, not just the start of one ("judge" is searched)
@@ -257,7 +258,11 @@ function submitQuery(q) {
 }
 document.getElementById('go').addEventListener('submit', e => { e.preventDefault(); submitQuery(document.getElementById('q').value); });
 const fold = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ');
-const terms = q => [...new Set(fold(q).split(' ').filter(Boolean))];
+// Text in quotes ("..." or “...”) is one fragment, words in that order (Daniel 2026-12-19); other words are separate
+const QUOTE = /["“”„]([^"“”„]*)["“”„]?/g;
+const terms = q => [...new Set([...[...q.matchAll(QUOTE)].map(m => fold(m[1]).trim()), ...fold(q.replace(QUOTE, ' ')).split(' ')].filter(Boolean))];
+// a search word as a regular expression on the original text (a quoted fragment allows any spaces or punctuation between its words)
+const termRe = t => t.split(' ').map(reEsc).join('[^\\p{L}\\p{N}]+');
 let SV = null, SA = null;
 function loadSearch() {
   if (!SV) SV = fetch('data/search-verses.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -270,7 +275,7 @@ const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // <mark> every place a search word appears (case-insensitive; text is escaped first)
 function marks(text, ts) {
   if (!ts.length) return esc(text);
-  const re = new RegExp(ts.map(reEsc).sort((a, b) => b.length - a.length).join('|'), 'giu');
+  const re = new RegExp(ts.slice().sort((a, b) => b.length - a.length).map(termRe).join('|'), 'giu');
   let out = '', i = 0;
   for (const m of text.matchAll(re)) { out += esc(text.slice(i, m.index)) + '<mark>' + esc(m[0]) + '</mark>'; i = m.index + m[0].length; }
   return out + esc(text.slice(i));
@@ -278,7 +283,7 @@ function marks(text, ts) {
 function count(hay, t) { let n = 0, i = 0; while ((i = hay.indexOf(t, i)) >= 0) { n++; i += t.length; } return n; }
 // a piece of the article around the first place a search word appears, and that word for a #:~:text= link
 function snippet(x, ts) {
-  const re = new RegExp(ts.map(reEsc).join('|'), 'iu');
+  const re = new RegExp(ts.map(termRe).join('|'), 'iu');
   const m = re.exec(x); const at = m ? m.index : 0;
   let a = Math.max(0, at - 90), z = Math.min(x.length, at + 170);
   if (a > 0) a = x.indexOf(' ', a) + 1; if (z < x.length) z = Math.max(x.lastIndexOf(' ', z), at + 1);
