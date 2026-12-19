@@ -294,7 +294,7 @@ async function searchView(r) {
   const ts = terms(q);
   const ref = refFor(q);
   const top = `<div class="read search"><h1 class="book">Search</h1>${ref ? `<p class="go-ref">Go to <a href="${ref}">${esc(q)}</a></p>` : ''}`;
-  if (!ts.length) { app.innerHTML = top + '<p class="sum">Type words to find in Scripture and the articles, or a reference like John 3:16.</p></div>'; return; }
+  if (!ts.length) { app.innerHTML = top + '<p class="sum">Type words to find in Scripture and the articles, or a reference like Joshua 24:19.</p></div>'; return; }
   app.innerHTML = top + '<p class="loading">Searching…</p></div>';
   window.scrollTo(0, 0);
   let V, A;
