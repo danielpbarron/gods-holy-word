@@ -153,7 +153,12 @@ async function chapter(r) {
     if (p.t === 'poem') h = `<div class="poem">${p.l.map(l => `<div>${l}</div>`).join('')}</div>`;
     else if (p.t === 'h') return `<p class="h">${p.h}</p>`;
     else h = `<p>${p.h}</p>`;
-    if (first) { first = false; if (p.t === 'p') h = `<span class="chnum" aria-hidden="true">${ch.n}</span>` + h; }
+    if (first) {
+      first = false;
+      const num = `<span class="chnum" aria-hidden="true">${ch.n}</span>`;
+      // a chapter that opens with poetry gets the big number too (class "pc" makes room for the poem's hanging indent)
+      h = (p.t === 'poem' ? num.replace('chnum', 'chnum pc') : num) + h;
+    }
     return h;
   }).join('');
   const notes = ch.notes.length ? `<section class="notes" aria-label="Footnotes"><h3>Footnotes to ${esc(b.n)} ${ch.n}${b.d ? '' : ' (Claude\'s notes)'}</h3><ol>${ch.notes.map(([n, h]) => `<li id="fn-${n}"><a class="n" data-back="${n}">${rn(n)}</a><div>${fnlinks(h)}</div></li>`).join('')}</ol></section>` : '';

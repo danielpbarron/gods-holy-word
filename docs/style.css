@@ -51,6 +51,8 @@ h1.book{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(40px,6vw,
 .chapter p{margin:0 0 14px;text-indent:1.4em}
 .chapter p.h{text-indent:0;text-align:center;font-style:italic;color:var(--mute);margin:18px 0 8px}
 .chapter .poem{margin:6px 0 16px 1.4em}.chapter .poem div{padding-left:1.6em;text-indent:-1.6em}
+/* chapter number beside an opening poem: 12px gap plus the poem's 1.4em left margin */
+.chapter .chnum.pc{margin-right:37px}
 .chnum{font-family:Literata,Georgia,serif;font-weight:600;font-size:54px;line-height:1;color:var(--acc);float:left;margin:4px 12px 0 0}
 span.v{font-size:12px;font-weight:700;color:var(--acc);vertical-align:super;line-height:0;margin:0 2px 0 3px;font-family:system-ui,sans-serif}
 span.v.on{background:var(--hi);border-radius:3px;padding:0 2px}
