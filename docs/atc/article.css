@@ -32,3 +32,6 @@
 .list{columns:2 300px;column-gap:32px;padding:0;list-style:none}
 .list li{break-inside:avoid;margin:0 0 6px}
 .list small{color:var(--mute)}
+.art .correction{margin:32px 0 8px;padding:10px 14px;border:1px solid var(--rule);border-left:3px solid var(--acc);border-radius:6px;font-size:15px;text-align:left}
+.art .correction p{margin:0}
+.art .correction a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
