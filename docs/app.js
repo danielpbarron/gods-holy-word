@@ -84,7 +84,7 @@ async function fixJohn() {
 }
 function about() {
   document.title = "About · God's Holy Word";
-  app.innerHTML = `<div class="read about"><p class="crumbs"><a href="#home">Home</a></p><h1 class="book">About this site</h1>
+  app.innerHTML = `<div class="read about"><h1 class="book">About this site</h1>
   <p><b>God's Holy Word, A Translation with Footnotes</b>, by Darwin Fish (Copyright © 2024 by Darwin Fish). Volume 1 contains Genesis through 2 Kings; Volume 2 contains Matthew through Romans. This site follows the October 28, 2026 editions of both volumes. "This book or parts thereof may be reproduced in any form so long as it is faithful to the text, and author and his contact information are included." Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA · 1-800-HOW-TRUE · <a href="https://www.atruechurch.info">www.atruechurch.info</a> · <a href="https://www.800howtrue.com">www.800howtrue.com</a></p>
   <h2 class="t">Preface</h2>
   <p>The following is a translation combination of the Biblia Hebraica Stuttgartensia (BHS), Leningrad (WTT), and Ginsburg edition of the Bomberg/Ben Chayyim Masoretic Hebrew text with consideration of the Greek Septuagint (LXX) of the Old Testament in the footnotes (e.g. <a href="#genesis-11-12">Genesis 11:12</a>). Books translated are Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 and 2 Samuel and 1 and 2 Kings. In Volume 2 in the New Testament, Matthew, Mark, Luke, John, Acts, and Romans are translated from <i>The Greek New Testament According to The Majority Text</i>, by Hodges and Farstad (2nd Edition) and the Robinson-Pierpont Majority Text (1995) with footnotes of other readings. Although not in these editions, <a href="#luke-17-36">Luke 17:36</a> (Scrivener, TR) is included.</p>
@@ -251,7 +251,7 @@ function route() {
   const r = parseRoute(h0.replace(/~fn$/, ''));
   r.fn = h0.endsWith('~fn');
   if (r.view === 'home') home();
-  else if (r.view === 'books') { document.title = "Books · God's Holy Word"; app.innerHTML = `<div class="read"><p class="crumbs"><a href="#home">Home</a></p><h1 class="book">Books</h1><p class="legend"><span><span class="dot d"></span>Darwin Fish's translation</span><span><span class="dot c"></span>Claude's rendering in his style</span></p></div>${booksGrid()}`; window.scrollTo(0, 0); }
+  else if (r.view === 'books') { document.title = "Books · God's Holy Word"; app.innerHTML = `<div class="read"><h1 class="book">Books</h1><p class="legend"><span><span class="dot d"></span>Darwin Fish's translation</span><span><span class="dot c"></span>Claude's rendering in his style</span></p></div>${booksGrid()}`; window.scrollTo(0, 0); }
   else if (r.view === 'about') { about(); window.scrollTo(0, 0); }
   else if (r.view === 'book') { book(r); window.scrollTo(0, 0); }
   else chapter(r);
