@@ -54,7 +54,7 @@ const DISCORD_APP = '1582534907207483525';
 const DISCORD_INVITE = `https://discord.com/oauth2/authorize?client_id=${DISCORD_APP}&permissions=274877991936&integration_type=0&scope=bot+applications.commands`;
 const DISCORD_ICON = '<svg class="dc" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.52.07.07 0 0 0-.08.04c-.21.38-.44.86-.61 1.25a18.27 18.27 0 0 0-5.49 0 12.6 12.6 0 0 0-.62-1.25.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.89 1.52.07.07 0 0 0-.03.03C.53 9.05-.32 13.58.1 18.06a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 5.99 3.03.08.08 0 0 0 .08-.03c.46-.63.87-1.29 1.23-1.99a.08.08 0 0 0-.04-.1 13.1 13.1 0 0 1-1.87-.9.08.08 0 0 1-.01-.13l.37-.29a.07.07 0 0 1 .08-.01c3.93 1.79 8.18 1.79 12.06 0a.07.07 0 0 1 .08.01l.37.29a.08.08 0 0 1-.01.13c-.6.35-1.22.65-1.87.9a.08.08 0 0 0-.04.1c.36.7.77 1.36 1.22 1.99a.08.08 0 0 0 .08.03 19.84 19.84 0 0 0 6-3.03.08.08 0 0 0 .03-.06c.5-5.18-.84-9.67-3.55-13.66a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.16-1.09-2.16-2.42 0-1.33.96-2.42 2.16-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.33-.96 2.42-2.16 2.42Zm7.97 0c-1.18 0-2.15-1.09-2.15-2.42 0-1.33.95-2.42 2.15-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.33-.95 2.42-2.16 2.42Z"/></svg>';
 function discordBox() {
-  return `<div class="discord"><a class="btn dcbtn" href="${DISCORD_INVITE}" target="_blank" rel="noopener">${DISCORD_ICON}Add this translation to your Discord server</a>
+  return `<div class="discord"><a class="btn dcbtn" href="${DISCORD_INVITE}" target="_blank" rel="noopener">${DISCORD_ICON}<span class="lg">Add this translation to your Discord server</span><span class="sm">Add to your Discord server</span></a>
   <p>The God's Holy Word bot answers any Scripture reference typed in your server, like John 3:16, with the verse from this translation. It also has /verse, /search, /study (a passage with its footnotes), /random, and /setdailyverse, which posts the reading in a channel at each sunrise and sunset in Jerusalem, from Genesis to Revelation.</p></div>`;
 }
 function home() {
@@ -66,7 +66,7 @@ function home() {
     <p>The remaining books are Claude's renderings, made from the Hebrew and Greek to follow Darwin's conventions as closely as possible. They are marked on every page and are not Darwin Fish's translation.</p>
     <p class="legend"><span><span class="dot d"></span>Darwin Fish's translation</span><span><span class="dot c"></span>Claude's rendering in his style</span></p>
     <p><a class="btn" href="#genesis-1" style="display:inline-flex;align-items:center">Begin at Genesis 1</a> &nbsp; <a href="#matthew-1">Matthew 1</a></p>
-    <p><a class="btn dcbtn" href="${DISCORD_INVITE}" target="_blank" rel="noopener">${DISCORD_ICON}Add this translation to your Discord server</a></p>
+    <p><a class="btn dcbtn" href="${DISCORD_INVITE}" target="_blank" rel="noopener">${DISCORD_ICON}<span class="lg">Add this translation to your Discord server</span><span class="sm">Add to your Discord server</span></a></p>
   </div>
   <a class="scroll" href="#genesis-1-1" style="color:inherit;text-decoration:none">
     <span class="he" lang="he" dir="rtl">בְּרֵאשִׁית בָּרָא אֱלֹהִים</span>

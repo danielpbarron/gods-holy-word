@@ -135,3 +135,5 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 .read.search .more{display:block;margin:0 auto 20px}
 .read.search .none{color:var(--mute)}
 .read.search h1.book{text-align:center}
+.dcbtn{white-space:nowrap}.dcbtn .sm{display:none}
+@media(max-width:560px){.dcbtn .lg{display:none}.dcbtn .sm{display:inline}}
