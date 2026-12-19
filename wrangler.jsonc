@@ -1,0 +1,13 @@
+// Cloudflare Workers static-assets config: serves the site in docs/ as is.
+// Cloudflare builds from main on every push and runs `npx wrangler deploy`.
+{
+  "name": "gods-holy-word",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./docs",
+    // atc/<name>/ pages are folders with index.html; /atc/<name> redirects to /atc/<name>/
+    "html_handling": "auto-trailing-slash",
+    // Plain 404 for missing files (chapters use #hash routes, so no SPA fallback is needed)
+    "not_found_handling": "none"
+  }
+}
