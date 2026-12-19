@@ -577,12 +577,25 @@ def join_split_bigs(body):
 def main():
     report = []
     for f in sorted(glob.glob(f'{OUT}/*.html')):
+        process_file(f, report)
+    for r in report: print(*r)
+    print('quotes split:', sum(x[1] for x in SPLIT), 'in', sum(1 for x in SPLIT if x[1]), 'pages')
+    print('epigraphs:', EPI)
+    print('bigs joined:', [x for x in JOINED if x[1]])
+    print('links merged:', sum(MERGED))
+    print('titles deduped:', len(DEDUPED))
+    for x in FUZZY: print('  fuzzy:', *x)
+
+def process_file(f, report=None):
+    """Post-process one restyled page (written by mirror2's TEMPLATE) in place. Used by main and by tools/mirror_sync.py."""
+    if report is None: report = []
+    if True:
         name = os.path.basename(f)
-        if name == 'articles.html': continue
+        if name == 'articles.html': return
         s = open(f, encoding='utf-8').read()
         soup = BeautifulSoup(s, 'html.parser')
         body = soup.select_one('div.body')
-        if body is None: continue
+        if body is None: return
         for t in body.find_all(string=lambda x: x and '<!DOCTYPE' in x): t.extract()
         from bs4 import Doctype, Declaration, Comment
         for t in body.find_all(string=lambda x: isinstance(x, (Doctype, Declaration, Comment))): t.extract()
@@ -682,13 +695,6 @@ def main():
             h1.clear()
             for c in list(nh.contents): h1.append(c)
         open(f, 'w', encoding='utf-8').write(str(soup))
-    for r in report: print(*r)
-    print('quotes split:', sum(x[1] for x in SPLIT), 'in', sum(1 for x in SPLIT if x[1]), 'pages')
-    print('epigraphs:', EPI)
-    print('bigs joined:', [x for x in JOINED if x[1]])
-    print('links merged:', sum(MERGED))
-    print('titles deduped:', len(DEDUPED))
-    for x in FUZZY: print('  fuzzy:', *x)
 
 if __name__ == '__main__':
     main()

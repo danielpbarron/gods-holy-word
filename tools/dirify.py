@@ -64,37 +64,41 @@ def rewrite(url):
     if f is not None: return '../' + f
     return '../' + url
 
-n = 0
-for p in real:
-    src = f'{A}/{p}'
-    soup = BeautifulSoup(open(src, encoding='utf-8').read(), 'html.parser')
-    for el in soup.find_all(True):
-        for at in ('href', 'src'):
-            if el.has_attr(at): el[at] = rewrite(el[at])
-    out = f'{A}/{p[:-5]}'
-    os.makedirs(out, exist_ok=True)
-    for el in soup.find_all(['link', 'script']):
-        at = 'href' if el.name == 'link' else 'src'
-        if el.has_attr(at): el[at] = ver(el[at], out)
-    open(f'{out}/index.html', 'w', encoding='utf-8').write(str(soup))
-    open(src, 'w', encoding='utf-8').write(stub(urllib.parse.quote(p[:-5], safe='') + '/'))
-    n += 1
-for p, t in fwd.items():
-    t = t if t.endswith('/') else folder_of(t)
-    open(f'{A}/{p}', 'w', encoding='utf-8').write(stub(t))
+def main():
+    global n, k
+    n = 0
+    for p in real:
+        src = f'{A}/{p}'
+        soup = BeautifulSoup(open(src, encoding='utf-8').read(), 'html.parser')
+        for el in soup.find_all(True):
+            for at in ('href', 'src'):
+                if el.has_attr(at): el[at] = rewrite(el[at])
+        out = f'{A}/{p[:-5]}'
+        os.makedirs(out, exist_ok=True)
+        for el in soup.find_all(['link', 'script']):
+            at = 'href' if el.name == 'link' else 'src'
+            if el.has_attr(at): el[at] = ver(el[at], out)
+        open(f'{out}/index.html', 'w', encoding='utf-8').write(str(soup))
+        open(src, 'w', encoding='utf-8').write(stub(urllib.parse.quote(p[:-5], safe='') + '/'))
+        n += 1
+    for p, t in fwd.items():
+        t = t if t.endswith('/') else folder_of(t)
+        open(f'{A}/{p}', 'w', encoding='utf-8').write(stub(t))
 
-# links into the articles from the Bible pages and the app
-def fix_text(s):
-    def r(m):
-        f = to_folder(m.group(2))
-        return m.group(1) + 'atc/' + f if f is not None else m.group(0)
-    return re.sub(r'(["(=\s])atc/([^"\\\s)<>]+)', r, s)
-k = 0
-for f in glob.glob(f'{D}/data/*.json') + [f'{D}/app.js', f'{D}/index.html']:
-    s = open(f, encoding='utf-8').read(); t = fix_text(s)
-    if t != s: open(f, 'w', encoding='utf-8').write(t); k += 1
-# the Bible pages' own stylesheet and scripts
-ix = open(f'{D}/index.html', encoding='utf-8').read()
-ix2 = re.sub(r'(<(?:link|script)[^>]*(?:href|src)=")([^"]+\.(?:css|js))(?:\?v=[0-9a-f]+)?(")', lambda m: m.group(1) + ver(m.group(2), D) + m.group(3), ix)
-if ix2 != ix: open(f'{D}/index.html', 'w', encoding='utf-8').write(ix2)
-print(f'articles moved to folders: {n}; files with links updated: {k}')
+    # links into the articles from the Bible pages and the app
+    def fix_text(s):
+        def r(m):
+            f = to_folder(m.group(2))
+            return m.group(1) + 'atc/' + f if f is not None else m.group(0)
+        return re.sub(r'(["(=\s])atc/([^"\\\s)<>]+)', r, s)
+    k = 0
+    for f in glob.glob(f'{D}/data/*.json') + [f'{D}/app.js', f'{D}/index.html']:
+        s = open(f, encoding='utf-8').read(); t = fix_text(s)
+        if t != s: open(f, 'w', encoding='utf-8').write(t); k += 1
+    # the Bible pages' own stylesheet and scripts
+    ix = open(f'{D}/index.html', encoding='utf-8').read()
+    ix2 = re.sub(r'(<(?:link|script)[^>]*(?:href|src)=")([^"]+\.(?:css|js))(?:\?v=[0-9a-f]+)?(")', lambda m: m.group(1) + ver(m.group(2), D) + m.group(3), ix)
+    if ix2 != ix: open(f'{D}/index.html', 'w', encoding='utf-8').write(ix2)
+    print(f'articles moved to folders: {n}; files with links updated: {k}')
+
+if __name__ == '__main__': main()

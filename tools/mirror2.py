@@ -3,7 +3,7 @@ import os, re, json, html, urllib.parse, shutil
 from bs4 import BeautifulSoup, NavigableString, Comment
 RAW = '/tmp/atc/raw'; AS = '/tmp/atc/assets'; OUT = '/home/user/gods-holy-word/docs/atc'
 ORIG = 'https://www.atruechurch.info/'
-pages = set(os.listdir(RAW)); assets = {f.replace('__', '/') for f in os.listdir(AS)}
+pages = set(os.listdir(RAW)) if os.path.isdir(RAW) else set(); assets = {f.replace('__', '/') for f in os.listdir(AS)} if os.path.isdir(AS) else set()
 HEADER_IMGS = {'greenbluenew.png', 'images/New/atcbannerbackhome.jpg', 'images/smallatcbanner.gif'}
 
 def dec(b):
@@ -189,4 +189,4 @@ def main():
     import sections; sections.link_all()
     import articles_index; articles_index.build()
     print(len(titles), 'pages')
-main()
+if __name__ == '__main__': main()  # rebuilds all of docs/atc from a full crawl (tools/mirror_sync.py adds or updates one page)
