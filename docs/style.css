@@ -94,3 +94,5 @@ span.v.vb{vertical-align:baseline;font-size:13px}
 .art .body a:hover,.art .notes a:hover{text-decoration-thickness:2px;text-decoration-color:var(--acc)}
 .art .body sup.fn a,.art .notes li>a.n,.art .body p.endnote a.n,.art .body a:has(img){text-decoration:none}
 .list .by{font-size:.85em;color:var(--mute);font-style:italic}
+.dcbtn{display:inline-flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none!important}.dcbtn .dc{width:20px;height:20px;color:#5865f2;flex:none}
+.discord .dcbtn{margin:4px 0 10px}
