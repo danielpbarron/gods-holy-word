@@ -7,7 +7,7 @@
     "directory": "./docs",
     // atc/<name>/ pages are folders with index.html; /atc/<name> redirects to /atc/<name>/
     "html_handling": "auto-trailing-slash",
-    // Plain 404 for missing files (chapters use #hash routes, so no SPA fallback is needed)
-    "not_found_handling": "none"
+    // Missing files get docs/404.html (chapters use #hash routes, so no SPA fallback is needed)
+    "not_found_handling": "404-page"
   }
 }
