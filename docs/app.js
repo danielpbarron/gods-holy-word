@@ -111,7 +111,19 @@ function about() {
   <p>Hebrew words in a few of Darwin's footnotes are shown as small images taken from the printed volumes, so that their vowel points appear exactly as printed.</p></div>`;
 }
 function chapterGrid(b) {
-  return `<nav class="chs" aria-label="Chapters">${Array.from({length: b.c}, (_, i) => `<a href="#${b.s}-${i + 1}">${i + 1}</a>`).join('')}</nav>`;
+  // Chapter list (Daniel 2026-12-19, sample d1 + e1): number, the chapter's first words, verse count; filled in by chapterWords()
+  return `<nav class="chs chrows" aria-label="Chapters">${Array.from({length: b.c}, (_, i) => `<a href="#${b.s}-${i + 1}"><span>${i + 1}</span><em id="chw-${i + 1}"></em><small id="chv-${i + 1}"></small></a>`).join('')}</nav>`;
+}
+function paraHtml(p) { return p.l ? p.l.join(' ') : (p.h || ''); }
+function firstWords(ch, n) {
+  const t = document.createElement('div');
+  t.innerHTML = (ch.paras || []).filter(p => !(p.t === 'h' && /^Book [A-Z][a-z]+$/.test(p.h || ''))).slice(0, 3).map(paraHtml).join(' ');
+  t.querySelectorAll('sup, span.v, .chnum').forEach(e => e.remove());
+  const w = t.textContent.replace(/\s+/g, ' ').trim().split(' ');
+  return w.length > n ? w.slice(0, n).join(' ').replace(/[,;:.]$/, '') + '…' : w.join(' ');
+}
+function chapterWords(d) {
+  (d.chapters || []).forEach(ch => { const el = document.getElementById('chw-' + ch.n); if (el) el.textContent = firstWords(ch, 16); const vc = document.getElementById('chv-' + ch.n); if (vc) { const t = document.createElement('div'); t.innerHTML = (ch.paras || []).map(paraHtml).join(' '); const v = Math.max(0, ...[...t.querySelectorAll('span.v')].map(e => parseInt(e.textContent, 10) || 0)); if (v) vc.textContent = v + ' v.'; } });
 }
 function label(b) {
   return b.d ? '' : `<div class="claude-label">Claude's rendering in the style of Darwin Fish's <i>God's Holy Word</i>. This is not Darwin Fish's translation.</div>`;
@@ -119,10 +131,13 @@ function label(b) {
 async function book(r) {
   const b = r.b;
   document.title = `${b.n} · God's Holy Word`;
-  app.innerHTML = `<div class="read"><p class="crumbs"><a href="#home">Home</a> / <a href="#books">Books</a></p><h1 class="book">${esc(b.n)}</h1>${b.sub ? `<p class="sub">${esc(b.sub)}</p>` : ''}${label(b)}${chapterGrid(b)}<div class="intro" id="intro"></div></div>`;
-  if (!b.d) {
-    try { const d = await load(b.s); const el = document.getElementById('intro'); if (el) el.innerHTML = d.intro || ''; } catch (e) {}
-  }
+  const sub = (b.sub || '').replace(/\d+$/, '');
+  app.innerHTML = `<div class="read bookpg"><p class="crumbs"><a href="#home">Home</a> / <a href="#books">Books</a></p><h1 class="book">${esc(b.n)}</h1>${sub ? `<p class="sub">${esc(sub)}</p>` : ''}${label(b)}${chapterGrid(b)}<div class="intro" id="intro"></div></div>`;
+  try {
+    const d = await load(b.s);
+    chapterWords(d);
+    if (!b.d) { const el = document.getElementById('intro'); if (el) el.innerHTML = d.intro || ''; }
+  } catch (e) {}
 }
 function sprite(d, html) { return html;
   return d.sprite ? html.replace(/class="hx"/g, `class="hx" style-bg="1"`).replace(/style-bg="1" role="img" aria-label="Hebrew" style="/g, `role="img" aria-label="Hebrew" style="background-image:url(${d.sprite});`) : html;
