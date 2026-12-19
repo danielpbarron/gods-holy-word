@@ -104,3 +104,6 @@ span.v.vb{vertical-align:baseline;font-size:13px}
 header.top .bar>a,.crumbs,.toc,.list{font-family:'Source Sans 3',system-ui,sans-serif}
 header.top .bar>a,.crumbs a,.toc a,.list a{font-weight:600}
 .art .body .toc a,.art .body .list a{text-decoration:none}.art .body .toc a:hover,.art .body .list a:hover{text-decoration:underline}
+/* Section headings (Daniel 2026-12-19, sample g1 with the line in the text's color): Josefin Sans spaced capitals, centered, short line under */
+.read.art .body :is(h1,h2,h3):not(.notes h3){font-family:'Josefin Sans',system-ui,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.12em;text-align:center;line-height:1.25;padding-bottom:12px;background:linear-gradient(currentColor,currentColor) center bottom/60px 2px no-repeat;font-size:clamp(24px,5.6vw,32px)}
+.read.art .body h3:not(.notes h3){font-size:clamp(20px,4.6vw,26px)}
