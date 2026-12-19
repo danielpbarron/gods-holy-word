@@ -60,7 +60,7 @@ function home() {
   document.title = "God's Holy Word";
   app.innerHTML = `<section class="hero"><div>
     <h1>God's Holy Word</h1>
-    <p class="by">A translation with footnotes, by Darwin Fish</p>
+    <p class="by">A translation with footnotes<br>by Darwin Fish</p>
     <p>Darwin Fish translated Genesis through 2 Kings from the Hebrew and Matthew through Romans from the Greek Majority Text, with footnotes on the original words, names and passages. His translation is given here in full, with every footnote.</p>
     <p>The remaining books are Claude's renderings, made from the Hebrew and Greek to follow Darwin's conventions as closely as possible. They are marked on every page and are not Darwin Fish's translation.</p>
     <p class="legend"><span><span class="dot d"></span>Darwin Fish's translation</span><span><span class="dot c"></span>Claude's rendering in his style</span></p>
