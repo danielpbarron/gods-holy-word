@@ -8,6 +8,8 @@ import correction
 print('pages with correction note updated:', correction.apply_all())
 import trackbacks
 print('pages with trackbacks updated:', trackbacks.apply_all())
+import byline_link
+print('bylines linked to the original article:', byline_link.apply_all())
 import updated_date
 print('pages with updated date changed:', updated_date.apply_all())
 import sections
