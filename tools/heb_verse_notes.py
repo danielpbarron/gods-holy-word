@@ -137,7 +137,7 @@ def fix_book(slug):
                 else:
                     t = note_text(c, key, val, m.get(1))
                 n = nxt; nxt += 1; count += 1
-                ch['notes'].append([n, f'{t} <a class="back" href="#r{n}">↩</a>'])
+                ch['notes'].append([n, f'{t}'])
                 done.add(key)
                 return SUP.format(n=n)
             def sub_verses(t):
