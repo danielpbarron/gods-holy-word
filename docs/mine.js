@@ -18,7 +18,14 @@
 
   // ---------- storage ----------
   function all() { try { const a = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
-  function save(a) { try { localStorage.setItem(KEY, JSON.stringify(a)); return true; } catch (e) { return false; } }
+  function save(a) {
+    try { localStorage.setItem(KEY, JSON.stringify(a)); if (localStorage.getItem(KEY) !== null) return true; } catch (e) {}
+    toast('This browser did not let the site save it. Private browsing or a storage setting may be blocking it.'); return false;
+  }
+  function toast(msg) {
+    const t = document.createElement('div'); t.className = 'mine-toast mine-ui'; t.setAttribute('role', 'alert'); t.textContent = msg;
+    document.body.appendChild(t); setTimeout(() => t.remove(), 6000);
+  }
   function put(it) { const a = all().filter(x => x.id !== it.id); a.push(it); save(a); }
   function drop(id) { save(all().filter(x => x.id !== id)); }
   const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
@@ -41,7 +48,9 @@
   const href = (u, v) => u.startsWith('#') ? BASE.href + u + (v ? '-' + v : '') : BASE.href + u;
 
   // ---------- text of the page and positions in it ----------
-  const SKIP = 'script, style, .toggles, .mine-x, .pop';
+  // Footnote markers (sup) are left out of the text that saved places are found by: they are renumbered
+  // whenever a chapter's notes change, which would lose every highlight that crossed one.
+  const SKIP = 'script, style, .toggles, .mine-x, .pop, sup';
   function textIndex(r) {
     const w = document.createTreeWalker(r, NodeFilter.SHOW_TEXT, {acceptNode: n => n.parentNode.closest(SKIP) ? 2 : 1});
     const nodes = []; let full = '', n;
@@ -80,6 +89,16 @@
       sc -= Math.abs(i - (q.o || 0)) / 1e6;
       if (!best || sc > best.sc) best = {s: i, e: i + q.x.length, sc};
     }
+    return best;
+  }
+  // when the exact words are gone (saved before footnote markers were left out, or the text changed a
+  // little), look for the words with any spacing, nearest to where they were
+  function loose(words, ix, o) {
+    const w = (words || '').replace(/\s+/g, ' ').trim().split(' ').filter(Boolean);
+    if (!w.length) return null;
+    const re = new RegExp(w.map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('\\s*'), 'g');
+    let best = null, m;
+    while ((m = re.exec(ix.full))) { const d = Math.abs(m.index - (o || 0)); if (!best || d < best.d) best = {s: m.index, e: m.index + m[0].length, d}; if (!m[0].length) re.lastIndex++; }
     return best;
   }
   // the verse a position is in (chapters only): the last verse number before it
@@ -154,8 +173,13 @@
       cr.appendChild(b);
     }
     for (const it of items.filter(x => x.k !== 'p').sort((a, b) => (a.q.o || 0) - (b.q.o || 0))) {
-      const ix = textIndex(r); const at = locate(it.q, ix);
-      if (!at) continue;
+      const ix = textIndex(r); let at = locate(it.q, ix);
+      if (!at) {
+        at = loose(it.d, ix, it.q.o) || loose(it.q.x, ix, it.q.o);
+        if (!at) continue;
+        // keep the words as they are now, so it is found directly next time
+        const f = ix.full; it.q = {x: f.slice(at.s, at.e), pre: f.slice(Math.max(0, at.s - 40), at.s), suf: f.slice(at.e, at.e + 40), o: at.s}; put(it);
+      }
       if (it.k === 'h') {
         const ms = wrap(ix, at.s, at.e, () => { const m = document.createElement('mark'); m.className = 'mine-hl mine-c-' + (it.c || 'y'); m.dataset.mine = it.id; return m; });
         if (ms.length && it.n) {
@@ -189,6 +213,10 @@
 
   // ---------- floating bits: selection bar and item popover ----------
   let bar = null, sel = null, card = null;
+  // iPhone: the first tap after selecting text can be eaten (it closes the system's copy menu, and no click
+  // follows), and the selection can collapse before the click. So the bar's and card's buttons act on the
+  // pointer being lifted from the same button, with the selection taken when it was pressed (Daniel 2026-12-20).
+  let press = null, pressSel = null, tapped = 0;
   function place(el, rect) {
     document.body.appendChild(el);
     const w = el.offsetWidth, vw = document.documentElement.clientWidth;
@@ -198,8 +226,22 @@
     el.style.top = (window.scrollY + (below ? rect.bottom + 10 : rect.top - 10 - h)) + 'px';
   }
   function hideBar() { if (bar) { bar.remove(); bar = null; sel = null; } }
-  function closeCard() { if (card) { card.remove(); card = null; } }
+  function closeCard() {
+    if (!card) return;
+    const ta = card.querySelector('textarea'), id = card.dataset.id;
+    card.remove(); card = null;
+    if (ta) commitNote(id, ta.value);
+  }
+  // a note is kept as it is typed, so leaving the card any way at all never loses it
+  function commitNote(id, text) {
+    const it = all().find(x => x.id === id); if (!it) return null;
+    it.n = text.trim();
+    if (!it.n && it.c === 'n') { drop(id); draw(); return null; }
+    if (it.n) delete it.fresh;
+    put(it); draw(); return it;
+  }
   function showBar() {
+    if (press) return;
     const s = getSelection();
     if (!s.rangeCount || s.isCollapsed) { if (!(bar && bar.matches(':hover'))) hideBar(); return; }
     const range = s.getRangeAt(0); const r = root(); const u = page();
@@ -231,7 +273,7 @@
     closeCard(); hideBar();
     const anchorEl = document.querySelector(`.mine-pin[data-mine="${CSS.escape(id)}"], .mine-bm[data-mine="${CSS.escape(id)}"]`) || document.querySelector(`[data-mine="${CSS.escape(id)}"]`);
     if (!anchorEl) return;
-    card = document.createElement('div'); card.className = 'mine-card mine-ui'; card.dataset.id = id;
+    card = document.createElement('div'); card.className = 'mine-card mine-ui'; card.dataset.id = id; card.dataset.orig = it.n || '';
     const head = it.k === 'b' ? 'Bookmark' : it.c === 'n' ? 'Note' : 'Highlight';
     card.innerHTML = `<div class="hd"><b>${head}</b>${it.ref ? ` · ${esc(it.ref)}` : ''}<button type="button" class="x" data-act="close" aria-label="Close">×</button></div>` +
       (edit ? `<textarea rows="4" placeholder="Your note (only you can see it)">${esc(it.n || '')}</textarea><div class="row"><button type="button" class="btn sv" data-act="savenote">Save note</button><button type="button" class="btn" data-act="cancel">Cancel</button></div>`
@@ -244,10 +286,30 @@
   }
   document.addEventListener('selectionchange', () => { clearTimeout(showBar.t); showBar.t = setTimeout(showBar, 300); });
   document.addEventListener('pointerdown', e => {
+    const b = e.target.closest('.mine-bar button, .mine-card button');
+    if (b) { press = b; pressSel = sel; e.preventDefault(); return; }
     if (e.target.closest('.mine-bar')) { e.preventDefault(); return; }
     if (card && !e.target.closest('.mine-card') && !e.target.closest('.mine-x, mark.mine-hl')) closeCard();
   });
+  document.addEventListener('pointerup', e => {
+    const b = press; press = null;
+    if (!b || e.target.closest('button') !== b) return;
+    if (b.closest('.mine-bar') && !sel) sel = pressSel;
+    tapped = Date.now(); onTap(e);
+  });
+  document.addEventListener('pointercancel', () => { press = null; });
   document.addEventListener('click', e => {
+    // already done when the pointer was lifted
+    if (e.target.closest('.mine-bar button, .mine-card button') && Date.now() - tapped < 1000) return;
+    onTap(e);
+  });
+  // typing in a note saves it as you go
+  document.addEventListener('input', e => {
+    if (!card || !e.target.matches('.mine-card textarea')) return;
+    const it = all().find(x => x.id === card.dataset.id); if (!it) return;
+    it.n = e.target.value; put(it);
+  });
+  function onTap(e) {
     const t = e.target;
     // selection bar
     const bb = t.closest('.mine-bar button');
@@ -280,15 +342,11 @@
       else if (a === 'close') closeCard();
       else if (a === 'edit') cardFor(id, true);
       else if (a === 'del') { drop(id); closeCard(); draw(); }
-      else if (a === 'cancel') { if (it.fresh && !it.n) { drop(id); closeCard(); draw(); } else cardFor(id, false); }
-      else if (a === 'savenote') {
-        it.n = card.querySelector('textarea').value.trim(); delete it.fresh;
-        if (!it.n && it.c === 'n') { drop(id); closeCard(); draw(); return; }
-        put(it); draw(); cardFor(id, false);
-      }
+      else if (a === 'cancel') { const ta = card.querySelector('textarea'); if (ta) ta.value = card.dataset.orig || ''; const kept = (closeCard(), all().find(x => x.id === id)); if (kept) cardFor(id, false); }
+      else if (a === 'savenote') { const ta = card.querySelector('textarea'); const text = ta ? ta.value : ''; card.remove(); card = null; if (commitNote(id, text)) cardFor(id, false); }
       return;
     }
-  });
+  }
   // keys typed in a note must not turn the page (app.js uses the arrow keys for chapters)
   document.addEventListener('keydown', e => {
     if (e.target.closest && e.target.closest('.mine-ui')) {
@@ -407,6 +465,7 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-panel .ft{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 18px;border-top:1px solid var(--rule)}
 .mine-panel .ft .btn{display:inline-flex;align-items:center;height:36px;font-weight:600;font-size:15px}.mine-panel .msg{font-size:14px;color:var(--mute)}
 html.mine-open{overflow:hidden}
+.mine-toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:40;max-width:min(480px,calc(100vw - 24px));background:#630000;color:#fff;padding:10px 14px;border-radius:10px;font:15px/1.4 'Source Sans 3',system-ui,sans-serif;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
 .mine-home{margin:8px auto 26px;max-width:820px}.mine-home h2.t{margin:30px 0 14px;font-family:'Josefin Sans',system-ui,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.12em;text-align:center;line-height:1.25;padding-bottom:12px;border-bottom:0;background:linear-gradient(currentColor,currentColor) center bottom/60px 2px no-repeat;font-size:clamp(24px,5.6vw,32px)}.mine-home .more{text-align:center}.mine-home .empty{color:var(--mute);font-size:16px;max-width:760px}
 .mine-cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
 .mine-cards li{background:var(--paper);border:1px solid var(--rule);border-radius:10px}
