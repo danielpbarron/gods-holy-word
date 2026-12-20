@@ -18,8 +18,9 @@ HOW THIS FILE IS LAID OUT
 - Footnote markers are numbers in square brackets, e.g. [3]. They start at 1 in each article, and the
   footnotes follow the article.
 - *Asterisks* mark italics and **double asterisks** mark bold. Links are written as <https://...>.
-- Scripture is quoted from Darwin Fish's translation "God's Holy Word" where he has translated it. Scripture
-  references are plain text; the translation itself is in the companion file gods-holy-word.txt.
+- Scripture is quoted as each article's author wrote it (Darwin's articles often quote the NKJV). Scripture
+  references are plain text; Darwin Fish's translation "God's Holy Word" is in the companion file
+  gods-holy-word.txt (or gods-holy-word-darwin.txt for his books only).
 - Pictures are not included; where a picture has a caption it appears as [Image: ...].
 
 CONTENTS

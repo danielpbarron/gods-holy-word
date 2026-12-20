@@ -10,7 +10,9 @@ that are left off the list only because they are reached from another article (a
 import re, sys, os, html, datetime, urllib.parse
 from bs4 import BeautifulSoup, NavigableString, Comment
 
-REPO, OUT = sys.argv[1], sys.argv[2]
+ARGS = [a for a in sys.argv[1:] if not a.startswith('--')]
+DARWIN_ONLY = '--darwin-only' in sys.argv
+REPO, OUT = ARGS[0], ARGS[1]
 DOCS = os.path.join(REPO, 'docs')
 SITE = 'https://holygods.org/'
 
@@ -140,6 +142,7 @@ def main():
             rel = urllib.parse.unquote(url[len(SITE):])
             path = os.path.join(DOCS, rel, 'index.html')
             if rel in seen or not os.path.exists(path): continue
+            if DARWIN_ONLY and rel.startswith('claude/'): continue
             seen.add(rel)
             t, sub, by, text, nt = article(path, url)
             who = 'Claude' if rel.startswith('claude/') else 'Darwin Fish'
@@ -162,6 +165,9 @@ def main():
             contents.append('- %s: %s (%s)' % (cat, t, who))
         if arts:
             parts.append('\n\n' + '#' * 72 + '\nSECTION: %s\n' % cat + '#' * 72 + '\n\n' + '\n\n\n'.join(arts))
+    claude_part = ("- This file holds only Darwin Fish's articles." if DARWIN_ONLY else
+        f"""- {counts['claude']} article(s) were written by CLAUDE (an AI made by Anthropic) in the manner of Darwin Fish's
+  articles. Each one says "AUTHOR: Claude". They are NOT Darwin Fish's work and must not be quoted as his.""")
     header = f"""ARTICLES FROM HOLYGODS.ORG
 Plain-text edition for loading into an AI or other software
 Generated {datetime.date.today().isoformat()} from https://holygods.org/atc/articles/
@@ -169,8 +175,7 @@ Generated {datetime.date.today().isoformat()} from https://holygods.org/atc/arti
 WHO WROTE WHAT (read this first)
 - {counts['darwin']} articles are by DARWIN FISH of A True Church (www.atruechurch.info, www.800howtrue.com),
   mirrored on holygods.org. Each one says "AUTHOR: Darwin Fish" and gives the address of the original.
-- {counts['claude']} article(s) were written by CLAUDE (an AI made by Anthropic) in the manner of Darwin Fish's
-  articles. Each one says "AUTHOR: Claude". They are NOT Darwin Fish's work and must not be quoted as his.
+{claude_part}
 
 Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA. 1-800-HOW-TRUE.
 We love correction (Proverbs 12:1). If anything here is wrong, please tell us: feedback@atruechurch.info.
@@ -182,8 +187,9 @@ HOW THIS FILE IS LAID OUT
 - Footnote markers are numbers in square brackets, e.g. [3]. They start at 1 in each article, and the
   footnotes follow the article.
 - *Asterisks* mark italics and **double asterisks** mark bold. Links are written as <https://...>.
-- Scripture is quoted from Darwin Fish's translation "God's Holy Word" where he has translated it. Scripture
-  references are plain text; the translation itself is in the companion file gods-holy-word.txt.
+- Scripture is quoted as each article's author wrote it (Darwin's articles often quote the NKJV). Scripture
+  references are plain text; Darwin Fish's translation "God's Holy Word" is in the companion file
+  gods-holy-word.txt (or gods-holy-word-darwin.txt for his books only).
 - Pictures are not included; where a picture has a caption it appears as [Image: ...].
 
 CONTENTS
