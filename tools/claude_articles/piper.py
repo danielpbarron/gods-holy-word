@@ -16,6 +16,8 @@ def own_note(html):
     NOTE_ID[0] += 1; nid = NOTE_ID[0]
     ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(nid)}</a><div><p data-own="1">{html}</p></div></li>')
     return f'<sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(nid)}</a></sup>'
+# Byline date = the article's last update (Daniel 2026-12-20). Change it whenever the article's text changes.
+UPDATED = 'December 19, 2026'
 def A(page, name, anchor=''): return f'<a href="../../atc/{page}/{anchor}">{name}</a>'
 
 SUICIDE = 'https://en.gospeltranslations.org/wiki/Funeral_Meditation_for_a_Christian_Who_Committed_Suicide_(1981)'
@@ -105,7 +107,7 @@ P('See also ' + A('calvinarmin', 'Calvinism & Arminianism, Neither Are In The Tr
   + A('savednot', 'You Think You\'re Saved, But You\'re Not!') + '.')
 
 write('piper', 'John Piper, The Pied Piper of Calvinism',
-      "by Claude, in the manner of Darwin Fish's articles, at his request",
+      "by Claude, in the manner of Darwin Fish's articles, at his request · " + UPDATED,
       'John Piper',
       'Written by Claude for God\'s Holy Word, December 2026, at Darwin Fish\'s request. '
       'Scripture from Darwin Fish\'s translation where it exists, otherwise Claude\'s rendering; a footnote is kept only where it bears on the point. '
