@@ -52,7 +52,7 @@ h2{font:600 15px 'Josefin Sans',sans-serif;letter-spacing:.06em;text-transform:u
 <body>
 <header><div class="w">
 <h1>Hebrew pictures → real text</h1>
-<p>The Hebrew pictures in Darwin's footnotes on holygods.org that need your eye: 144 to compare and 31 stray pieces, each beside the typed Hebrew that would replace it. The other 3,733 match the Masoretic text and are left out. The text was read from the same letter shapes in Darwin's PDF that the picture was cut from, then checked word by word against the Masoretic Hebrew text. Nothing on the website changes until you approve.</p>
+<p>The Hebrew pictures in Darwin's footnotes on holygods.org that need your eye: 144 to compare and 31 stray pieces, each beside the typed Hebrew that would replace it. As Darwin asked, the typed Hebrew keeps every vowel point but drops accent marks and other marks (meteg, paseq); “Accent marks removed” lists every word that changed, with how it looked before. Words that match the Masoretic text and had no marks to remove are left out. The text was read from the same letter shapes in Darwin's PDF that the picture was cut from, then checked word by word against the Masoretic Hebrew text. Nothing on the website changes until you approve.</p>
 <div class="stats" id="stats"></div>
 </div></header>
 <nav><div class="w">
@@ -61,6 +61,8 @@ h2{font:600 15px 'Josefin Sans',sans-serif;letter-spacing:.06em;text-transform:u
 </div></nav>
 <main>
 <div class="key">
+<div><b class="lab exact">✓ Matches</b>: the same word, letters and vowels, is in the Masoretic text. These rows are shown only because accent marks were removed.</div>
+<div><b class="lab partial">✓ Matches inside a word</b>: found as the end of a Masoretic word (Darwin quoted it without a prefix like ו or ה).</div>
 <div><b class="lab holem">⚠ Matches except a holem dot</b>: same letters and vowels; the Masoretic text adds a holem (e.g. יְהוִה as Darwin prints it).</div>
 <div><b class="lab no">⚠ Not found</b>: often a written (kethib) form, a root or dictionary form, or a name spelled as Darwin gives it. Please compare the picture.</div>
 <div><b class="lab stray">✕ Stray piece</b>: a scrap of letters cut from the line above or beside, not a word. It would be removed; the full word is already in the picture next to it.</div>
@@ -75,8 +77,8 @@ const LAB={exact:'✓ Matches',partial:'✓ Matches inside a word',holem:'⚠ Ma
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let data=[],book=null,filt='all',shown=0;const PAGE=150;
 const look=x=>x.st==='no'||x.st==='holem'||x.st==='stray';
-const F=[['all','All'],['cmp','To compare'],['stray','Stray pieces']];
-const ok=(x,f)=>f==='all'||(f==='cmp'?x.st!=='stray':x.st===f);
+const F=[['all','All'],['cmp','To compare'],['stray','Stray pieces'],['acc','Accent marks removed']];
+const ok=(x,f)=>f==='all'||(f==='acc'?!!x.orig:f==='cmp'?(look(x)&&x.st!=='stray'):x.st===f);
 function rows(){return data.filter(x=>ok(x,filt)&&(!book||x.b===book))}
 function pic(x){const[w,h,px,py,bw,bh]=x.i;return `<span role="img" aria-label="Hebrew picture" style="width:${(w*S).toFixed(1)}px;height:${(h*S).toFixed(1)}px;background-image:url(../../sprites/${x.s}.webp);background-position:${(px*S).toFixed(1)}px ${(py*S).toFixed(1)}px;background-size:${(bw*S).toFixed(1)}px ${(bh*S).toFixed(1)}px"></span>`}
 function ref(x){return x.b+' '+x.c+(x.v?':'+x.v:'')}
@@ -87,6 +89,7 @@ function item(x){
  return `<div class="it ${x.st}"><div class="top"><a href="${link(x)}">${esc(ref(x))}</a><span>note ${x.n} · PDF ${x.vol==='v1'?'1':'2'} p. ${x.pg}</span></div>
  <div class="pair"><div class="pic">${pic(x)}</div><div class="arr">→</div>${t}</div>
  <div class="lab ${x.st}">${LAB[x.st]}${x.bad.length&&x.st==='no'&&x.t.split(/\s+/).length>1?': '+x.bad.map(esc).join(', '):''}</div>
+ ${x.orig?`<div class="alt">Before removing accent marks: <span lang="he" dir="rtl">${esc(x.orig)}</span></div>`:''}
  ${x.sug?`<div class="alt">Closest Masoretic spelling: <span lang="he" dir="rtl">${x.sug.map(esc).join(' · ')}</span></div>`:''}
  ${x.alt?`<div class="alt">Older reading (Discord bot data): <span lang="he" dir="rtl">${esc(x.alt)}</span></div>`:''}
  <div class="ctx">${ctx(x)}</div></div>`}
@@ -108,9 +111,9 @@ document.getElementById('filters').addEventListener('click',e=>{const b=e.target
 document.getElementById('books').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;book=b.dataset.b||null;bar();render(true)});
 document.getElementById('more').addEventListener('click',()=>render(false));
 addEventListener('claude:export',e=>e.detail.setRows('#list',rows().map(x=>({Verse:ref(x),Note:x.n,Text:x.t||'(remove)',Check:LAB[x.st],Link:link(x)}))));
-fetch('list.json?v=1').then(r=>r.json()).then(d=>{data=d.filter(look);
+fetch('list.json?v=2').then(r=>r.json()).then(d=>{data=d.filter(x=>look(x)||x.orig);
  const c=k=>d.filter(x=>x.st===k).length;
- document.getElementById('stats').innerHTML=[[c('holem')+c('no'),'to compare'],[c('stray'),'stray pieces']].map(([n,l])=>`<div><b>${n.toLocaleString()}</b>${l}</div>`).join('');
+ document.getElementById('stats').innerHTML=[[c('holem')+c('no'),'to compare'],[c('stray'),'stray pieces'],[d.filter(x=>x.orig).length,'with accent marks removed']].map(([n,l])=>`<div><b>${n.toLocaleString()}</b>${l}</div>`).join('');
  bar();render(true)});
 }
 </script>
