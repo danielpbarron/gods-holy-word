@@ -216,7 +216,7 @@ async function chapter(r) {
       const n = li.id.slice(3), ms = FNM[n]; if (!ms) return;
       const seen = new Set(), links = [];
       ms.forEach((m, i) => { if (seen.has(m.v)) return; seen.add(m.v); links.push(`<a class="fb" data-back="${n}" data-i="${i}">${lab(m.v)}</a>`); });
-      const bk = document.createElement('span'); bk.className = 'fnback'; bk.innerHTML = '↩ back to ' + links.join(', ');
+      const bk = document.createElement('span'); bk.className = 'fnback'; bk.innerHTML = 'back to ' + links.join(', ');
       const box = li.querySelector(':scope > div'), last = box.lastElementChild;
       (last && last.matches('p') ? last : box).append(' ', bk);
     });
