@@ -165,7 +165,7 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 .hero p.aidl{font-size:14px;color:var(--mute)}
 
 /* footnote "↩ back to 2:16" links (Daniel 2026-12-20, mockup a; several markers listed, the one you came from bold) */
-.fnback{font-family:'Source Sans 3',system-ui,sans-serif;font-size:.85em;color:var(--acc);white-space:nowrap}
+.fnback{margin-left:.7em;font-family:'Source Sans 3',system-ui,sans-serif;font-size:.85em;color:var(--acc);white-space:nowrap}
 .fnback a,.art .notes .fnback a{color:var(--acc);text-decoration:none;cursor:pointer}
 .fnback a:hover{text-decoration:underline}
 .fnback a.cur{font-weight:700}
