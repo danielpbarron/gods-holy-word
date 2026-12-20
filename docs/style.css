@@ -164,6 +164,8 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 .legend b{font-weight:600;color:var(--ink)}.read.books .legend,.hero .legend{justify-content:center;text-align:center}
 .hero p.aidl{font-size:14px;color:var(--mute)}
 
-/* footnote "back to 2:16" / "back to text" link (Daniel 2026-12-20, mockup a) */
-.notes a.fnback,.art .notes a.fnback,.art .body p.endnote a.fnback{font-family:'Source Sans 3',system-ui,sans-serif;font-size:.85em;color:var(--acc);text-decoration:none;cursor:pointer;white-space:nowrap}
-.notes a.fnback:hover{text-decoration:underline}
+/* footnote "↩ back to 2:16" links (Daniel 2026-12-20, mockup a; several markers listed, the one you came from bold) */
+.fnback{font-family:'Source Sans 3',system-ui,sans-serif;font-size:.85em;color:var(--acc);white-space:nowrap}
+.fnback a,.art .notes .fnback a{color:var(--acc);text-decoration:none;cursor:pointer}
+.fnback a:hover{text-decoration:underline}
+.fnback a.cur{font-weight:700}

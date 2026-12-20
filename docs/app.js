@@ -204,16 +204,19 @@ async function chapter(r) {
   const nav = `<nav class="pn">${prev ? `<a href="#${prev[0].s}-${prev[1]}">← ${esc(prev[0].n)} ${prev[1]}</a>` : '<span></span>'}<a href="#${b.s}">All chapters</a>${next ? `<a href="#${next[0].s}-${next[1]}">${esc(next[0].n)} ${next[1]} →</a>` : '<span></span>'}</nav>`;
   app.innerHTML = sprite(d, `<div class="read"><p class="crumbs"><a href="#home">Home</a> / <a href="#${b.s}">${esc(b.n)}</a></p>${head}${label(b)}${toggles()}<article class="chapter">${body}</article>${nav}${notes}</div>`);
   app.querySelectorAll('.chapter sup.fn a[data-n]').forEach(a => { a.textContent = rn(a.dataset.n); });
-  // "back to 2:16" at the end of each footnote (Daniel 2026-12-20): the verse its marker is in; goes back like the note's number
-  { let cur = 0; const at = {};
+  // "↩ back to 2:16" at the end of each footnote (Daniel 2026-12-20): the verse(s) whose markers point to the note,
+  // each going back to its marker like the note's number; the one the reader came from is bold (setCur)
+  { let cur = 0; FNM = {};
     app.querySelectorAll('.chapter span.v, .chapter sup.fn a[data-n]').forEach(el => {
       if (el.matches('span.v')) cur = parseInt((el.id || '').slice(1), 10) || parseInt(el.textContent, 10) || cur;
-      else if (!(el.dataset.n in at)) at[el.dataset.n] = cur;
+      else (FNM[el.dataset.n] = FNM[el.dataset.n] || []).push({el, v: cur});
     });
+    const lab = v => v ? `${ch.n}:${v}` : b.s === 'psalms' ? 'title' : 'text';
     app.querySelectorAll('.notes li[id^="fn-"]').forEach(li => {
-      const n = li.id.slice(3); if (!(n in at)) return;
-      const bk = document.createElement('a'); bk.className = 'fnback'; bk.dataset.back = n;
-      bk.textContent = at[n] ? `back to ${ch.n}:${at[n]}` : b.s === 'psalms' ? 'back to title' : 'back to text';
+      const n = li.id.slice(3), ms = FNM[n]; if (!ms) return;
+      const seen = new Set(), links = [];
+      ms.forEach((m, i) => { if (seen.has(m.v)) return; seen.add(m.v); links.push(`<a class="fb" data-back="${n}" data-i="${i}">${lab(m.v)}</a>`); });
+      const bk = document.createElement('span'); bk.className = 'fnback'; bk.innerHTML = '↩ back to ' + links.join(', ');
       const box = li.querySelector(':scope > div'), last = box.lastElementChild;
       (last && last.matches('p') ? last : box).append(' ', bk);
     });
@@ -226,7 +229,7 @@ async function chapter(r) {
       let first = null, inV = false;
       app.querySelectorAll('.chapter span.v, .chapter sup.fn a[data-n]').forEach(el => {
         if (el.matches('span.v')) inV = el === v;
-        else if (inV) { const li = document.getElementById('fn-' + el.dataset.n); if (li) { li.classList.add('on'); first = first || li; } }
+        else if (inV) { const li = document.getElementById('fn-' + el.dataset.n); if (li) { li.classList.add('on'); setCur(el.dataset.n, el); first = first || li; } }
       });
       if (first) first.scrollIntoView({block: 'center'});
     }
@@ -236,7 +239,12 @@ async function chapter(r) {
 function fnlinks(h) {
   return h.replace(/\b(footnotes?)((?:\s+(?:for|on|in|at|to))?\s+(?:<b>\s*)?(?:(?:[1-3] )?[A-Z][a-z]+ )?<a class="ref" href="#([a-z0-9-]+-\d+-\d+)")/gi, (m, w, rest, t) => `<a class="ref" href="#${t}~fn">${w}</a>${rest}`);
 }
-let pop = null;
+let pop = null, popFrom = null, FNM = {};
+// bold the "back to" entry for the marker the reader came from (only when a note has more than one)
+function setCur(n, el) {
+  const ms = FNM[n] || [], i = ms.findIndex(m => m.el === el), v = i < 0 ? null : ms[i].v;
+  document.querySelectorAll(`#fn-${n} .fnback a.fb`).forEach(x => x.classList.toggle('cur', ms.length > 1 && v !== null && ms[+x.dataset.i].v === v && new Set(ms.map(m => m.v)).size > 1));
+}
 function closePop() { if (pop) { pop.remove(); pop = null; } }
 app.addEventListener('click', e => {
   const a = e.target.closest('sup.fn a');
@@ -246,22 +254,22 @@ app.addEventListener('click', e => {
     if (!li) return;
     closePop();
     pop = document.createElement('div'); pop.className = 'pop';
-    const body = li.querySelector('div').cloneNode(true); body.querySelectorAll('a.fnback').forEach(x => x.remove());
+    const body = li.querySelector('div').cloneNode(true); body.querySelectorAll('.fnback').forEach(x => x.remove());
     pop.innerHTML = `<span class="n">${li.querySelector('a.n').textContent}</span>${body.innerHTML.replace(/\s+$/, '')} <a href="#" class="go" data-n="${esc(n)}">Show in notes</a>`;
     document.body.appendChild(pop);
     const r = a.getBoundingClientRect();
     const w = pop.offsetWidth;
     pop.style.left = Math.max(8, Math.min(window.scrollX + r.left - w / 2, window.scrollX + document.documentElement.clientWidth - w - 8)) + 'px';
     pop.style.top = (window.scrollY + r.bottom + 8) + 'px';
-    a.id = 'ref-' + n;
+    a.id = 'ref-' + n; popFrom = a;
     return;
   }
   // the footnote number goes back to its marker; so does any leftover "↩" link inside a note (its #rN href isn't a route)
-  const back = e.target.closest('a.n[data-back], a.fnback[data-back], .notes a.back');
+  const back = e.target.closest('a.n[data-back], .fnback a.fb, .notes a.back');
   if (back) {
     e.preventDefault();
     const n = back.dataset.back || (back.closest('li[id^="fn-"]') || {id: ''}).id.slice(3);
-    const s = app.querySelector(`sup.fn a[data-n="${n}"]`);
+    const s = back.dataset.i ? FNM[n][+back.dataset.i].el : app.querySelector(`sup.fn a[data-n="${n}"]`);
     if (s) {
       // mark the marker (and show it even when footnote markers are hidden)
       app.querySelectorAll('.chapter sup.fn.on').forEach(x => x.classList.remove('on'));
@@ -273,7 +281,7 @@ app.addEventListener('click', e => {
 document.addEventListener('click', e => {
   if (!pop) return;
   const go = e.target.closest('.pop a.go');
-  if (go) { e.preventDefault(); const li = document.getElementById('fn-' + go.dataset.n); closePop(); if (li) { document.querySelectorAll('.notes li.on').forEach(x => x.classList.remove('on')); li.classList.add('on'); li.scrollIntoView({block: 'center'}); } return; }
+  if (go) { e.preventDefault(); const li = document.getElementById('fn-' + go.dataset.n); setCur(go.dataset.n, popFrom); closePop(); if (li) { document.querySelectorAll('.notes li.on').forEach(x => x.classList.remove('on')); li.classList.add('on'); li.scrollIntoView({block: 'center'}); } return; }
   if (!e.target.closest('.pop') && !e.target.closest('sup.fn')) closePop();
   if (e.target.closest('.pop a.ref')) closePop();
 });

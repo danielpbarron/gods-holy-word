@@ -1,15 +1,15 @@
 // Footnote popovers for the mirrored articles, like the Bible chapters
 (() => {
-  let pop = null;
+  let pop = null, from = null;
   const close = () => { if (pop) { pop.remove(); pop = null; } };
   document.addEventListener('click', e => {
     const a = e.target.closest('sup.fn a[href^="#n-"]');
     if (a) {
       const n = a.getAttribute('href').slice(1), note = document.getElementById(n);
       if (!note) return;
-      e.preventDefault(); close();
+      e.preventDefault(); close(); from = a;
       const body = note.matches('li') ? note.querySelector(':scope > div').cloneNode(true) : note.cloneNode(true);
-      body.querySelectorAll('a.n, a.fnback').forEach(x => x.remove());
+      body.querySelectorAll('a.n, .fnback').forEach(x => x.remove());
       body.querySelectorAll('[id]').forEach(x => x.removeAttribute('id'));
       pop = document.createElement('div'); pop.className = 'pop';
       const lab = document.createElement('span'); lab.className = 'n'; lab.textContent = a.textContent;
@@ -25,14 +25,26 @@
       pop.style.top = (scrollY + r.bottom + 8) + 'px';
       return;
     }
+    const go = e.target.closest('.pop a.go');
+    if (go && from) setCur(go.getAttribute('href').slice(1), from);
     if (pop && (!e.target.closest('.pop') || e.target.closest('.pop a'))) close();
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
-  // "back to text" at the end of each footnote (Daniel 2026-12-20), going to the note's marker like its number does
+  // "↩ back to text" at the end of each footnote (Daniel 2026-12-20), going to the note's marker like its number does.
+  // A note several markers point to lists them all ("↩ back to text: 1, 2"); the one the reader came from is bold.
+  const marks = id => [...document.querySelectorAll(`sup.fn a[href="#${id}"]`)];
+  const setCur = (id, el) => {
+    const ms = marks(id), i = ms.indexOf(el);
+    document.querySelectorAll(`[id="${id}"] .fnback a`).forEach((x, k) => x.classList.toggle('cur', ms.length > 1 && k === i));
+  };
   const addBacks = () => document.querySelectorAll('.notes li[id^="n-"], p.endnote').forEach(note => {
     const n = note.querySelector(':scope > a.n[href^="#r-"]');
-    if (!n || note.querySelector('a.fnback') || !document.getElementById(n.getAttribute('href').slice(1))) return;
-    const bk = document.createElement('a'); bk.className = 'fnback'; bk.href = n.getAttribute('href'); bk.textContent = 'back to text';
+    if (!n || note.querySelector('.fnback') || !document.getElementById(n.getAttribute('href').slice(1))) return;
+    const ms = marks(note.id);
+    ms.forEach((m, k) => { if (!m.id) m.id = n.getAttribute('href').slice(1) + '-' + (k + 1); });
+    const bk = document.createElement('span'); bk.className = 'fnback';
+    if (ms.length > 1) bk.innerHTML = '↩ back to text: ' + ms.map((m, k) => `<a href="#${m.id}">${k + 1}</a>`).join(', ');
+    else bk.innerHTML = `↩ <a href="${n.getAttribute('href')}">back to text</a>`;
     const box = note.matches('li') ? note.querySelector(':scope > div') : note;
     const last = box && box.lastElementChild;
     const at = last && last.matches('p') ? last : box;
