@@ -6,6 +6,8 @@ import empty_quotes
 print('pages with empty quote boxes removed:', empty_quotes.apply_all())
 import correction
 print('pages with correction note updated:', correction.apply_all())
+import updated_date
+print('pages with updated date changed:', updated_date.apply_all())
 import sections
 print("pages with section headings marked:", sections.apply_all())
 import hostmove
