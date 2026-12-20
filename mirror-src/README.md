@@ -28,3 +28,10 @@ him decide (update the mirror, or keep it as it is).
 3. Commit docs/ and mirror-src/state.json changes (PR, merge = publish).
 
 `python3 tools/mirror_sync.py build page.html` writes a preview of a page to /tmp/mirror-sync/build/ without changing docs/.
+
+## Exact copies
+
+Seven pages are kept as exact copies of Darwin's files, not restyled (Daniel 2026-12-20): catholicparable1.htm,
+catholicparable2.htm, elohim3.htm, falsewine2.htm, lutheransuicide.htm, macsuicide.htm, stinkychick.htm (EXACT in
+mirror_sync.py). Most are other groups' pages Darwin saved to quote. `check` compares them byte for byte and shows
+any word changes; `update` copies Darwin's file as it is. Don't run site-wide tools over docs/atc/*.htm.
