@@ -360,14 +360,16 @@ function snippet(x, ts) {
   return {html: (a > 0 ? '… ' : '') + marks(x.slice(a, z), ts) + (z < x.length ? ' …' : ''), word};
 }
 // "Did you mean this verse?" (Daniel 2026-12-20): when this translation has fewer than ALT_UNDER verses with all the
-// words, look for verses that have them in another translation's wording (KJV, BSB, YLT, BLB, all public domain), and
+// words, look for verses that have them in another translation's wording (KJV, KJV in modern words, BSB, YLT, BLB; all public domain), and
 // show those verses in this translation's own text. data/search-alt.json holds, per verse and translation, only the
 // words that translation uses there and this one doesn't (tools/search_alt.py); the reader never sees its text.
 const ALT_UNDER = 5;
 let SALT = null;
 function loadAlt() {
   if (!SALT) SALT = fetch('data/search-alt.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(d => ({t: d.t, v: d.v.map(row => row.map(x => x ? ' ' + x + ' ' : ''))})).catch(e => { SALT = null; throw e; });
+    .then(d => { const m = d.t.indexOf('KJV (in modern words)'), k = d.t.indexOf('KJV');
+      // the modern-words column holds only what it adds to the KJV's words
+      return {t: d.t, v: d.v.map(row => row.map((x, i) => i === m && row[k] ? row[k] + ' ' + x : x).map(x => x.trim() ? ' ' + x.trim() + ' ' : ''))}; }).catch(e => { SALT = null; throw e; });
   return SALT;
 }
 // verses (not already found) where every word is in this translation's verse or in one other translation's words for it;
@@ -382,6 +384,8 @@ function altHits(V, ALT, ts, skip) {
     if (own.every(Boolean)) return;
     const row = ALT.v[i], names = [];
     row.forEach((bag, k) => { if (bag && ws.every((t, j) => own[j] || has(bag, t))) names.push(ALT.t[k]); });
+    // the KJV in modern words has every KJV word, so name it only when the KJV itself didn't match
+    if (names.includes('KJV')) names.splice(names.indexOf('KJV (in modern words)'), names.includes('KJV (in modern words)') ? 1 : 0);
     if (names.length) out.push({i, names});
   });
   return out.sort((a, b) => b.names.length - a.names.length || V.v[a.i][3].length - V.v[b.i][3].length || a.i - b.i);
@@ -410,7 +414,7 @@ async function searchView(r) {
   }
   const list = n => n.length < 3 ? n.join(' and ') : n.slice(0, -1).join(', ') + ' and ' + n[n.length - 1];
   const verse = (x, names) => { const b = BY[V.b[x[0]]]; const id = `${b.s}-${x[1]}-${x[2]}`;
-    return `<li><a class="vref" href="#${id}"><span class="dot ${b.d ? 'd' : 'c'}" title="${b.d ? "Darwin Fish's translation" : "Claude's rendering"}"></span>${esc(b.n)} ${x[1]}:${x[2]}</a><span class="vt">${marks(x[3], ts)}</span>${names ? `<span class="alt">Your words match how the ${list(names)} word${names.length === 1 ? 's' : ''} this verse.</span>` : ''}</li>`; };
+    return `<li><a class="vref" href="#${id}"><span class="dot ${b.d ? 'd' : 'c'}" title="${b.d ? "Darwin Fish's translation" : "Claude's rendering"}"></span>${esc(b.n)} ${x[1]}:${x[2]}</a><span class="vt">${marks(x[3], ts)}</span>${names ? `<span class="alt">Your words match this verse in the ${list(names)}.</span>` : ''}</li>`; };
   const dverse = h => verse(V.v[h.i], h.names);
   const dym = dh.length ? `<div class="dym"><h3>Did you mean ${dh.length === 1 ? 'this verse' : 'one of these verses'}?</h3><p class="dsum">${vh.length ? 'Few verses' : 'No verses'} in this translation have ${ts.length > 1 ? 'all of ' : ''}those words, but ${dh.length === 1 ? 'this one has' : 'these have'} them in another translation's wording. Shown here as this translation reads.</p><ol class="hits" id="hd">${dh.slice(0, SHOW.d).map(dverse).join('')}</ol>${more('d', dh.length)}</div>` : '';
   const art = a => { const sn = snippet(a.x, ts);
