@@ -11,6 +11,8 @@
   const COLORS = [['y', 'Yellow'], ['p', 'Pink'], ['b', 'Blue'], ['o', 'Orange']];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const RIBBON = '<svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1h9v14L6 11.2 1.5 15z" fill="currentColor"/></svg>';
+  const LINK = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.6 9.4a3 3 0 0 0 4.2 0l2.8-2.8a3 3 0 0 0-4.2-4.2L8.2 3.6M9.4 6.6a3 3 0 0 0-4.2 0L2.4 9.4a3 3 0 0 0 4.2 4.2l1.2-1.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+  const LINKTXT = () => matchMedia('(max-width:440px)').matches ? 'Link' : 'Copy link';
   const PEN = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14h3l8.5-8.5-3-3L2 11v3zm9.9-12.3 3 3 .8-.8a1 1 0 0 0 0-1.4L14.1.9a1 1 0 0 0-1.4 0l-.8.8z" fill="currentColor"/></svg>';
 
   // ---------- storage ----------
@@ -194,7 +196,7 @@
     if (!bar) {
       bar = document.createElement('div'); bar.className = 'mine-bar mine-ui'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Save the selected words');
       bar.innerHTML = COLORS.map(([c, n]) => `<button type="button" class="sw mine-c-${c}" data-hl="${c}" title="Highlight ${n.toLowerCase()}" aria-label="Highlight ${n.toLowerCase()}"></button>`).join('') +
-        `<button type="button" class="tx" data-act="note">${PEN}<span>Note</span></button><button type="button" class="tx" data-act="bm">${RIBBON}<span>Bookmark</span></button>`;
+        `<button type="button" class="tx" data-act="note">${PEN}<span>Note</span></button><button type="button" class="tx" data-act="bm">${RIBBON}<span>Bookmark</span></button><button type="button" class="tx" data-act="link">${LINK}<span>${LINKTXT()}</span></button>`;
     }
     const rects = range.getClientRects(); const last = rects[rects.length - 1] || range.getBoundingClientRect();
     place(bar, last);
@@ -219,7 +221,7 @@
     const rects = anchorEl.getClientRects(); place(card, rects[rects.length - 1] || anchorEl.getBoundingClientRect());
     if (edit) { const ta = card.querySelector('textarea'); ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); }
   }
-  document.addEventListener('selectionchange', () => { clearTimeout(showBar.t); showBar.t = setTimeout(showBar, 220); });
+  document.addEventListener('selectionchange', () => { clearTimeout(showBar.t); showBar.t = setTimeout(showBar, 300); });
   document.addEventListener('pointerdown', e => {
     if (e.target.closest('.mine-bar')) { e.preventDefault(); return; }
     if (card && !e.target.closest('.mine-card') && !e.target.closest('.mine-x, mark.mine-hl')) closeCard();
@@ -232,6 +234,13 @@
       const s = sel;
       if (bb.dataset.hl) { make('h', {q: s.q, d: s.d, c: bb.dataset.hl, ref: s.ref, v: s.v}); getSelection().removeAllRanges(); hideBar(); draw(); }
       else if (bb.dataset.act === 'note') { const it = make('h', {q: s.q, d: s.d, c: 'n', ref: s.ref, v: s.v, fresh: 1}); getSelection().removeAllRanges(); hideBar(); draw(); cardFor(it.id, true); }
+      else if (bb.dataset.act === 'link') {
+        // the link share.js has put in the address bar for this selection (#...~hl=...)
+        const url = location.href;
+        const done = ok => { const t = bb.querySelector('span'); t.textContent = ok ? 'Copied' : 'Could not copy'; setTimeout(() => { if (bar) t.textContent = LINKTXT(); }, 1600); };
+        const old = () => { const ta = document.createElement('textarea'); ta.value = url; ta.className = 'mine-ui'; ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (err) {} ta.remove(); done(ok); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(() => done(true), old); else old();
+      }
       else if (bb.dataset.act === 'bm') { make('b', {q: s.q, d: s.d, ref: s.ref, v: s.v}); getSelection().removeAllRanges(); hideBar(); draw(); }
       return;
     }
@@ -352,11 +361,11 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-pagebm{float:right;display:inline-flex;align-items:center;gap:5px;border:1px solid var(--rule);background:var(--paper);border-radius:999px;padding:1px 11px 1px 9px;font:600 14px/1.6 'Source Sans 3',system-ui,sans-serif;color:var(--mute);cursor:pointer;margin-left:10px}
 .mine-pagebm svg{width:10px;height:13px}.mine-pagebm[aria-pressed="true"]{color:#630000;border-color:#630000}.mine-pagebm:hover{border-color:var(--acc)}
 .mine-bar,.mine-card{position:absolute;z-index:20;background:var(--paper);border:1px solid var(--rule);border-radius:10px;box-shadow:0 10px 30px -10px rgba(0,0,0,.4);font:15px/1.4 'Source Sans 3',system-ui,sans-serif}
-.mine-bar{display:flex;align-items:center;gap:6px;padding:6px 8px;user-select:none;-webkit-user-select:none}
+.mine-bar{display:flex;flex-wrap:wrap;max-width:calc(100vw - 16px);align-items:center;gap:6px;padding:6px 8px;user-select:none;-webkit-user-select:none}
 .mine-ui .sw{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.25);padding:0;cursor:pointer;flex:none}
 .mine-ui .sw.on{box-shadow:0 0 0 2px var(--paper),0 0 0 4px #630000}
 .mine-bar .tx{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 9px;border:1px solid var(--rule);border-radius:7px;background:none;cursor:pointer;font-weight:600;color:var(--ink)}
-.mine-bar .tx svg{width:12px;height:13px;color:#630000}.mine-bar .tx:hover,.mine-ui .sw:hover{border-color:var(--acc)}
+.mine-bar .tx svg{width:12px;height:13px;color:#630000}.mine-bar .tx[data-act=link] svg{width:14px;height:14px}.mine-bar .tx:hover,.mine-ui .sw:hover{border-color:var(--acc)}
 .mine-card{width:min(340px,calc(100vw - 16px));padding:10px 12px}
 .mine-card .hd{display:flex;align-items:center;gap:4px;color:var(--mute)}.mine-card .hd b{color:var(--ink)}
 .mine-ui .x{margin-left:auto;border:0;background:none;font-size:22px;line-height:1;cursor:pointer;color:var(--mute);padding:0 4px}
@@ -385,6 +394,7 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-panel .ft{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 18px;border-top:1px solid var(--rule)}
 .mine-panel .ft .btn{display:inline-flex;align-items:center;height:36px;font-weight:600;font-size:15px}.mine-panel .msg{font-size:14px;color:var(--mute)}
 html.mine-open{overflow:hidden}
+@media(max-width:440px){.mine-bar{gap:4px;padding:6px;font-size:14px}.mine-bar .sw{width:22px;height:22px}.mine-bar .tx{padding:0 5px;gap:3px}}
 @media(max-width:420px){.mine-panel .tabs{gap:0;padding:10px 10px 0}.mine-panel .tabs button{padding:7px 6px;font-size:15px}}
 @media print{.mine-x,.mine-ui{display:none!important}mark.mine-hl{background:none}}
 `;
