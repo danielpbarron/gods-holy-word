@@ -176,9 +176,14 @@ async function chapter(r) {
   const i = BOOKS.indexOf(b);
   const prev = ch.n > 1 ? [b, ch.n - 1] : i > 0 ? [BOOKS[i - 1], BOOKS[i - 1].c] : null;
   const next = ch.n < b.c ? [b, ch.n + 1] : i < BOOKS.length - 1 ? [BOOKS[i + 1], 1] : null;
-  const ix = {}; ch.notes.forEach(([n], i) => { ix[n] = i + 1; });
+  // a note with the same text as an earlier one in this chapter is listed once; its markers point to the first
+  // (Daniel 2026-12-20; the note's "back to" then lists every verse that points to it)
+  const same = {}, seenNote = {}, ntext = h => h.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  const notesShown = ch.notes.filter(([n, h]) => { const t = ntext(h); if (t in seenNote) { same[n] = seenNote[t]; return false; } seenNote[t] = n; return true; });
+  const dd = h => h.replace(/data-n="(\d+)"/g, (m, n) => same[n] ? `data-n="${same[n]}"` : m);
+  const ix = {}; notesShown.forEach(([n], i) => { ix[n] = i + 1; });
   const rn = n => roman(ix[n] || n);
-  const fnsup = refs => refs.map(n => `<sup class="fn"><a data-n="${n}">${rn(n)}</a></sup>`).join('');
+  const fnsup = refs => refs.map(n => `<sup class="fn"><a data-n="${same[n] || n}">${rn(same[n] || n)}</a></sup>`).join('');
   let head = '';
   if (ch.n === 1) head = `<h1 class="book">${esc(b.n)}${fnsup(d.title_refs || [])}</h1>${d.sub ? `<p class="sub">${esc(d.sub[0])}${fnsup(d.sub[1] || [])}</p>` : ''}`;
   else head = `<h1 class="book">${esc(b.n)} ${ch.n}</h1>`;
@@ -187,7 +192,7 @@ async function chapter(r) {
   const vb = h => h.replace(/\[(\d+),H[\d:]+\]/g, (m, v) => `<span class="v vb" id="v${v}">${m}</span>`);
   const body = ch.paras.map(p => {
     if (typeof p === 'string') p = {t: 'p', h: p};
-    p = p.t === 'poem' ? {...p, l: p.l.map(vb)} : {...p, h: vb(p.h)};
+    p = p.t === 'poem' ? {...p, l: p.l.map(l => vb(dd(l)))} : {...p, h: vb(dd(p.h))};
     let h;
     if (p.t === 'poem') h = `<div class="poem">${p.l.map(l => `<div>${l}</div>`).join('')}</div>`;
     else if (p.t === 'h') return `<p class="h">${p.h}</p>`;
@@ -200,7 +205,7 @@ async function chapter(r) {
     }
     return h;
   }).join('');
-  const notes = ch.notes.length ? `<section class="notes" aria-label="Footnotes"><h3>Footnotes to ${esc(b.n)} ${ch.n}${b.d ? '' : ' (Claude\'s notes)'}</h3><ol>${ch.notes.map(([n, h]) => `<li id="fn-${n}"><a class="n" data-back="${n}">${rn(n)}</a><div>${fnlinks(h)}</div></li>`).join('')}</ol></section>` : '';
+  const notes = ch.notes.length ? `<section class="notes" aria-label="Footnotes"><h3>Footnotes to ${esc(b.n)} ${ch.n}${b.d ? '' : ' (Claude\'s notes)'}</h3><ol>${notesShown.map(([n, h]) => `<li id="fn-${n}"><a class="n" data-back="${n}">${rn(n)}</a><div>${fnlinks(h)}</div></li>`).join('')}</ol></section>` : '';
   const nav = `<nav class="pn">${prev ? `<a href="#${prev[0].s}-${prev[1]}">← ${esc(prev[0].n)} ${prev[1]}</a>` : '<span></span>'}<a href="#${b.s}">All chapters</a>${next ? `<a href="#${next[0].s}-${next[1]}">${esc(next[0].n)} ${next[1]} →</a>` : '<span></span>'}</nav>`;
   app.innerHTML = sprite(d, `<div class="read"><p class="crumbs"><a href="#home">Home</a> / <a href="#${b.s}">${esc(b.n)}</a></p>${head}${label(b)}${toggles()}<article class="chapter">${body}</article>${nav}${notes}</div>`);
   app.querySelectorAll('.chapter sup.fn a[data-n]').forEach(a => { a.textContent = rn(a.dataset.n); });
@@ -214,8 +219,9 @@ async function chapter(r) {
     const lab = v => v ? `${ch.n}:${v}` : b.s === 'psalms' ? 'title' : 'text';
     app.querySelectorAll('.notes li[id^="fn-"]').forEach(li => {
       const n = li.id.slice(3), ms = FNM[n]; if (!ms) return;
-      const seen = new Set(), links = [];
-      ms.forEach((m, i) => { if (seen.has(m.v)) return; seen.add(m.v); links.push(`<a class="fb" data-back="${n}" data-i="${i}">${lab(m.v)}</a>`); });
+      // two markers in one verse are told apart by letter: "4:1a, 4:1b"
+      const per = {}, k = {}; ms.forEach(m => per[m.v] = (per[m.v] || 0) + 1);
+      const links = ms.map((m, i) => `<a class="fb" data-back="${n}" data-i="${i}">${lab(m.v)}${per[m.v] > 1 ? 'abcdefghij'[k[m.v] = (k[m.v] ?? -1) + 1] : ''}</a>`);
       const bk = document.createElement('span'); bk.className = 'fnback'; bk.innerHTML = 'back to ' + links.join(', ');
       const box = li.querySelector(':scope > div'), last = box.lastElementChild;
       (last && last.matches('p') ? last : box).append(' ', bk);
@@ -242,8 +248,8 @@ function fnlinks(h) {
 let pop = null, popFrom = null, FNM = {};
 // bold the "back to" entry for the marker the reader came from (only when a note has more than one)
 function setCur(n, el) {
-  const ms = FNM[n] || [], i = ms.findIndex(m => m.el === el), v = i < 0 ? null : ms[i].v;
-  document.querySelectorAll(`#fn-${n} .fnback a.fb`).forEach(x => x.classList.toggle('cur', ms.length > 1 && v !== null && ms[+x.dataset.i].v === v && new Set(ms.map(m => m.v)).size > 1));
+  const ms = FNM[n] || [], i = ms.findIndex(m => m.el === el);
+  document.querySelectorAll(`#fn-${n} .fnback a.fb`).forEach(x => x.classList.toggle('cur', ms.length > 1 && +x.dataset.i === i));
 }
 function closePop() { if (pop) { pop.remove(); pop = null; } }
 app.addEventListener('click', e => {
