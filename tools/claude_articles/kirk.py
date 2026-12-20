@@ -28,6 +28,7 @@ def own_note(html):
     common.ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(nid)}</a><div><p data-own="1">{html}</p></div></li>')
     return f'<sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(nid)}</a></sup>'
 TPUSA = 'https://www.tpusa.com/'
+TPF = 'https://tpusafaith.com/'
 MAHER = 'https://singjupost.com/transcript-charlie-kirks-interview-on-club-random-w-bill-maher-podcast/'
 MAHERL = 'Charlie Kirk, <i>Club Random</i> with Bill Maher, April 21, 2025'
 PETER = 'https://singjupost.com/transcript-charlie-kirks-interview-on-the-dr-jordan-b-peterson-podcast/'
@@ -66,7 +67,7 @@ P('But, as the Lord said in the words quoted at the top, many say "Lord, Lord" a
 
 H('I', 'His Church')
 P('Kirk called himself an evangelical. His pastor was Rob McCoy, who served 25 years at '
-  '<a href="' + MCCOY + '">Godspeak Calvary Chapel in Thousand Oaks, California</a>, co-chaired Turning Point Faith, and was known as "Charlie\'s Pastor." '
+  '<a href="' + MCCOY + '">Godspeak Calvary Chapel in Thousand Oaks, California</a>, co-chaired <a href="' + TPF + '">Turning Point Faith</a>,' + own_note('Turning Point Faith (TPUSA Faith) is the church branch of Turning Point USA. Its website says it "exists to unite the Church around primary doctrine and to eliminate wokeism from the American pulpit," and that it is "dedicated to empowering Christians to put their faith into action," equipping them "to defend our God-given rights" and to "articulate the connection between Faith and Freedom." It works through pastors and church small groups and holds a monthly event it calls "Freedom Night in America." An archived copy of the website is at <a href="https://archive.is/newest/' + TPF + '">archive.is</a>.') + ' and was known as "Charlie\'s Pastor." '
   'Calvary Chapel is the movement of Chuck Smith (see ' + A('smith1', 'Chuck Smith &amp; Calvary Chapel') + '). '
   'Protestant and evangelical churches teach most of the same false doctrines as Rome: a gospel of man\'s free will, a broad way where only "essentials" matter, '
   'and fellowship with those in false religions. So the problem with Kirk\'s faith is not that he leaned toward Rome at the end. '
