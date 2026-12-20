@@ -153,9 +153,9 @@ P('This is the broad way Darwin Fish describes, where doctrine is set aside so t
 Q(S('Jude', 1, 3))
 Q(S('Matthew', 10, 28))
 Q(S('1 Timothy', 6, 3, 5))
-P('So it was with the men Kirk praised. When Tucker Carlson, who was raised Episcopalian and said "I don\'t know what I am," told him he had not read the Bible at all before, and that he was "such a flawed person" that he did not even want to be associated with Christianity, Kirk answered,')
+P('So it was with the men Kirk praised. When Tucker Carlson, who was raised Episcopalian and said "I don\'t know what I am," told him he had not read the Bible at all before, and that he was "such a flawed person" that he did not even want to be associated with Christianity,' + own_note('Carlson meant mainstream Christianity, which a true believer rightly does not want to be associated with (' + r('2 Corinthians', 6, 17) + '). But Kirk viewed mainstream Christianity as a good thing.') + ' Kirk answered,')
 Q(kq('That means you\'re a true Christian.', TUCK, TUCKL))
-P('Earlier, when Carlson spoke of his "inherent shittiness," Kirk said, ' + il('That\'s why you\'re a good Christian.', TUCK) + ' '
+P('Earlier, when Carlson spoke of his "inherent shittiness," Kirk said, ' + il('That\'s why you\'re a good Christian.', TUCK) + own_note('A true believer rightly knows that he is inherently bad (' + r('Romans', 7, 18) + '; ' + r('Jeremiah', 17, 9) + '), but that knowledge on its own does not prove that someone is a good Christian. Even Judas said, "I sinned" (' + r('Matthew', 27, 4) + ').') + ' '
   'But the Lord said His true disciples are those who remain in His word:')
 Q(S('John', 8, 31, 32))
 P('And to Jordan Peterson, about his lecture series on the Bible, Kirk said,')
