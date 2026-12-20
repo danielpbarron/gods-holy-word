@@ -71,7 +71,8 @@ sup.fn a{color:var(--acc2);cursor:pointer;padding:0 1px}
 .notes li.on{background:var(--hi)}
 .pn{display:flex;justify-content:space-between;gap:12px;margin:28px 0 0;flex-wrap:wrap}
 .pn a{padding:10px 16px;border:1px solid var(--rule);border-radius:8px;background:var(--paper)}
-.he{font-family:'Noto Serif Hebrew','SBL Hebrew',serif;font-size:1.15em}
+@font-face{font-family:'SBL Hebrew web';src:url(fonts/SBL_Hbrw.ttf) format('truetype');font-display:swap}
+.he{font-family:'SBL Hebrew web','SBL Hebrew','Noto Serif Hebrew',serif;font-size:1.15em}
 .gr{font-family:'Noto Serif','Gentium Plus',serif}
 span.hx{display:inline-block;vertical-align:middle;background-repeat:no-repeat}
 :root[data-theme=dark] span.hx{filter:invert(1)}
