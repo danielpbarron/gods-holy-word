@@ -53,7 +53,7 @@
     const shown = out.map((l, k) => k && labs[k] === labs[k - 1] ? l.slice(labs[k].length + 1) : l);
     const bk = document.createElement('span'); bk.className = 'fnback';
     const esc = t => t.replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'})[c]);
-    bk.innerHTML = '↩ back to ' + ms.map((m, k) => `<a href="#${m.id}">${esc(shown[k])}</a>`).join(', ');
+    bk.innerHTML = 'back to ' + ms.map((m, k) => `<a href="#${m.id}">${esc(shown[k])}</a>`).join(', ');
     const box = note.matches('li') ? note.querySelector(':scope > div') : note;
     const last = box && box.lastElementChild;
     const at = last && last.matches('p') ? last : box;
