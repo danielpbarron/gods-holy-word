@@ -29,3 +29,28 @@
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
 })();
+// Trackbacks: other sites that linked to this article, shown once Daniel approved them (worker/index.js)
+(() => {
+  const sec = document.querySelector('section.trackbacks[data-trackbacks]');
+  if (!sec || !/(^|\.)holygods\.org$/.test(location.hostname)) return;
+  const box = sec.querySelector('.tblist');
+  fetch('/api/trackbacks?path=' + encodeURIComponent(sec.dataset.trackbacks))
+    .then(r => r.ok ? r.json() : [])
+    .then(list => {
+      if (!Array.isArray(list) || !list.length) { box.textContent = 'None yet.'; box.className = 'tblist none'; return; }
+      const ul = document.createElement('ul');
+      for (const t of list) {
+        let u; try { u = new URL(t.source); } catch { continue; }
+        if (!/^https?:$/.test(u.protocol)) continue;
+        const li = document.createElement('li');
+        const a = document.createElement('a'); a.href = u.href; a.rel = 'nofollow ugc noopener'; a.textContent = t.title || u.hostname;
+        const who = document.createElement('span'); who.className = 'who';
+        who.textContent = [t.blog, (t.at || '').slice(0, 10)].filter(Boolean).join(' · ');
+        li.append(a, ' ', who);
+        if (t.excerpt) { const p = document.createElement('p'); p.textContent = t.excerpt; li.append(p); }
+        ul.append(li);
+      }
+      box.replaceChildren(ul);
+    })
+    .catch(() => { box.textContent = 'None yet.'; box.className = 'tblist none'; });
+})();

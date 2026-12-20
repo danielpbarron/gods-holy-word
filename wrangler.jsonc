@@ -1,13 +1,21 @@
-// Cloudflare Workers static-assets config: serves the site in docs/ as is.
+// Cloudflare Workers config: serves the site in docs/ as is, plus a small Worker for trackbacks.
 // Cloudflare builds from main on every push and runs `npx wrangler deploy`.
 {
   "name": "gods-holy-word",
   "compatibility_date": "2026-12-01",
+  // worker/index.js takes trackbacks, pingbacks and webmentions for the articles, and the approval page.
+  "main": "worker/index.js",
   "assets": {
     "directory": "./docs",
+    "binding": "ASSETS",
+    // Only these paths go to the Worker; every other request is a plain file from docs/.
+    "run_worker_first": ["/trackback/*", "/webmention", "/xmlrpc", "/xmlrpc.php", "/api/*", "/admin/*"],
     // atc/<name>/ pages are folders with index.html; /atc/<name> redirects to /atc/<name>/
     "html_handling": "auto-trailing-slash",
     // Missing files get docs/404.html (chapters use #hash routes, so no SPA fallback is needed)
     "not_found_handling": "404-page"
-  }
+  },
+  // Trackbacks are kept here. Wrangler creates the namespace on the first deploy.
+  "kv_namespaces": [{ "binding": "TB" }]
+  // The approval page's password is the Worker secret ADMIN_PASSWORD (set in the Cloudflare dashboard).
 }
