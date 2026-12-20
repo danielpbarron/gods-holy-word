@@ -210,6 +210,7 @@ def check():
         # Darwin's edits since it was mirrored (plus fixes made by hand on the site, which Daniel accepts once)
         try: built = build(p, assets=False, flat=not f.endswith('/index.html'))[0]
         except Exception as e: print('could not rebuild', p, e); continue
+        import updated_date; built = updated_date.take_stamp(built)[0]  # the site shows Darwin's date line on the byline
         mw, nw = page_words(open(f, encoding='utf-8').read()), page_words(built)
         if mw is None or nw is None: continue
         hs = [h for h in hunks(mw, nw) if h['sig'] not in st['accepted'].get(p, [])]
@@ -221,7 +222,7 @@ def check():
         b = open(f'{TMP}/800home.html', 'rb').read(); now = orig_text_words(b)
         old = st.get('home800_words')
         if old is not None and old != now: rep['home800'] = hunks(old, now)
-        st['home800_words_new'] = now
+        json.dump(now, open(f'{TMP}/home800_words.json', 'w'))
         for u in sorted(set(links(b.decode('utf-8', 'replace'), B800))):
             if urllib.parse.urlparse(u).netloc.lower().endswith('800howtrue.com') and u.lower().endswith('.pdf'):
                 name = urllib.parse.unquote(u.rsplit('/', 1)[1]); info = pdf_info(u)
@@ -266,7 +267,7 @@ def accept(pages, all_hunks=True):
 
 def accept_800():
     rep = json.load(open(f'{TMP}/report.json')); st = load_state()
-    if 'home800_words_new' in st: st['home800_words'] = st.pop('home800_words_new')
+    if os.path.exists(f'{TMP}/home800_words.json'): st['home800_words'] = json.load(open(f'{TMP}/home800_words.json'))
     for x in rep['pdf800']: st['pdf800'][x['name']] = x['now']
     save_state(st)
 
