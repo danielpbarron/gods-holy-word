@@ -16,7 +16,7 @@ function parseRoute(h) {
   h = (h || '').replace(/^#/, '');
   if (!h || h === 'home') return {view: 'home'};
   if (h === 'books' || h === 'about') return {view: h};
-  if (h.startsWith('search=')) { let q = h.slice(7); const whole = q.endsWith('&whole'); if (whole) q = q.slice(0, -6); try { q = decodeURIComponent(q); } catch (e) {} return {view: 'search', q, whole}; }
+  if (h.startsWith('search=')) { let q = h.slice(7); try { q = decodeURIComponent(q); } catch (e) {} return {view: 'search', q}; }
   let best = null;
   for (const b of BOOKS) if ((h === b.s || h.startsWith(b.s + '-')) && (!best || b.s.length > best.s.length)) best = b;
   if (!best) return {view: 'home'};
@@ -280,23 +280,25 @@ function refFor(q) {
 function submitQuery(q) {
   q = q.trim(); if (!q) return;
   const ref = refFor(q);
-  location.hash = ref || searchHash(q);
+  location.hash = ref || '#search=' + encodeURIComponent(q);
   const box = document.getElementById('q'); box.blur(); if (ref) box.value = '';
 }
 document.getElementById('go').addEventListener('submit', e => { e.preventDefault(); submitQuery(document.getElementById('q').value); });
-// Whole words only (Daniel 2026-12-20): "vessel" then finds vessel but not vessels. A checkbox on the
-// results page turns it on or off; the choice is kept in the address (#search=vessel&whole) and
-// remembered for the next search on this device.
-const wholePref = () => { try { return localStorage.getItem('ghw-whole') === '1'; } catch (e) { return false; } };
-const searchHash = (q, whole = wholePref()) => '#search=' + encodeURIComponent(q) + (whole ? '&whole' : '');
 const fold = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ');
-// Text in quotes ("..." or “...”) is one fragment, words in that order (Daniel 2026-12-19); other words are separate
+// Text in quotes ("..." or “...”) is one fragment, words in that order (Daniel 2026-12-19), and whole words only
+// (Daniel 2026-12-20: "vessel" in quotes finds vessel, not vessels). Other words are separate and match partly.
+// A term is {t: folded text, w: whole words only}.
 const QUOTE = /["“”„]([^"“”„]*)["“”„]?/g;
-const terms = q => [...new Set([...[...q.matchAll(QUOTE)].map(m => fold(m[1]).trim()), ...fold(q.replace(QUOTE, ' ')).split(' ')].filter(Boolean))];
-// a search word as a regular expression on the original text (a quoted fragment allows any spaces or punctuation between its words)
-const termRe = (t, whole) => (whole ? '(?<![\\p{L}\\p{N}])' : '') + t.split(' ').map(reEsc).join('[^\\p{L}\\p{N}]+') + (whole ? '(?![\\p{L}\\p{N}])' : '');
-// does folded text (padded with a space at each end) contain the term, whole words only when asked
-const has = (hay, t, whole) => hay.includes(whole ? ' ' + t + ' ' : t);
+const terms = q => {
+  const out = new Map();
+  for (const m of q.matchAll(QUOTE)) { const t = fold(m[1]).trim(); if (t) out.set('w' + t, {t, w: true}); }
+  for (const t of fold(q.replace(QUOTE, ' ')).split(' ')) if (t && !out.has('w' + t)) out.set('p' + t, {t, w: false});
+  return [...out.values()];
+};
+// a search term as a regular expression on the original text (a quoted fragment allows any spaces or punctuation between its words)
+const termRe = ({t, w}) => (w ? '(?<![\\p{L}\\p{N}])' : '') + t.split(' ').map(reEsc).join('[^\\p{L}\\p{N}]+') + (w ? '(?![\\p{L}\\p{N}])' : '');
+// does folded text (padded with a space at each end) contain the term
+const has = (hay, {t, w}) => hay.includes(w ? ' ' + t + ' ' : t);
 let SV = null, SA = null;
 function loadSearch() {
   if (!SV) SV = fetch('data/search-verses.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -307,55 +309,50 @@ function loadSearch() {
 }
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // <mark> every place a search word appears (case-insensitive; text is escaped first)
-function marks(text, ts, whole) {
+function marks(text, ts) {
   if (!ts.length) return esc(text);
-  const re = new RegExp(ts.slice().sort((a, b) => b.length - a.length).map(t => termRe(t, whole)).join('|'), 'giu');
+  const re = new RegExp(ts.slice().sort((a, b) => b.t.length - a.t.length).map(termRe).join('|'), 'giu');
   let out = '', i = 0;
   for (const m of text.matchAll(re)) { out += esc(text.slice(i, m.index)) + '<mark>' + esc(m[0]) + '</mark>'; i = m.index + m[0].length; }
   return out + esc(text.slice(i));
 }
-function count(hay, t, whole) { if (whole) t = ' ' + t + ' '; let n = 0, i = 0; while ((i = hay.indexOf(t, i)) >= 0) { n++; i += t.length - (whole ? 1 : 0); } return n; }
+function count(hay, {t, w}) { if (w) t = ' ' + t + ' '; let n = 0, i = 0; while ((i = hay.indexOf(t, i)) >= 0) { n++; i += t.length - (w ? 1 : 0); } return n; }
 // a piece of the article around the first place a search word appears, and that word for a #:~:text= link
-function snippet(x, ts, whole) {
-  const re = new RegExp(ts.map(t => termRe(t, whole)).join('|'), 'iu');
+function snippet(x, ts) {
+  const re = new RegExp(ts.map(termRe).join('|'), 'iu');
   const m = re.exec(x); const at = m ? m.index : 0;
   let a = Math.max(0, at - 90), z = Math.min(x.length, at + 170);
   if (a > 0) a = x.indexOf(' ', a) + 1; if (z < x.length) z = Math.max(x.lastIndexOf(' ', z), at + 1);
   let word = '';
   if (m) { let s = at, e = at + m[0].length; while (s > 0 && /[\p{L}\p{N}'’]/u.test(x[s - 1])) s--; while (e < x.length && /[\p{L}\p{N}'’]/u.test(x[e])) e++; word = x.slice(s, e); }
-  return {html: (a > 0 ? '… ' : '') + marks(x.slice(a, z), ts, whole) + (z < x.length ? ' …' : ''), word};
+  return {html: (a > 0 ? '… ' : '') + marks(x.slice(a, z), ts) + (z < x.length ? ' …' : ''), word};
 }
 const SHOW = {v: 100, a: 25};
 async function searchView(r) {
-  const q = r.q || '', whole = !!r.whole;
+  const q = r.q || '';
   document.title = `${q ? q + ' · ' : ''}Search · God's Holy Word`;
   const box = document.getElementById('q'); if (box && document.activeElement !== box) box.value = q;
   const ts = terms(q);
   const ref = refFor(q);
-  const top = `<div class="read search"><h1 class="book">Search</h1>${ref ? `<p class="go-ref">Go to <a href="${ref}">${esc(q)}</a></p>` : ''}<p class="whole"><label><input type="checkbox" id="whole"${whole ? ' checked' : ''}> Whole words only</label> <span class="hint">(“vessel” won’t find “vessels”)</span></p>`;
-  const wireWhole = () => { const c = document.getElementById('whole'); if (c) c.addEventListener('change', () => {
-    try { localStorage.setItem('ghw-whole', c.checked ? '1' : '0'); } catch (e) {}
-    if (q) location.hash = searchHash(q, c.checked); }); };
-  if (!ts.length) { app.innerHTML = top + '<p class="sum">Type words to find in Scripture and the articles, or a reference like Joshua 24:19.</p></div>'; wireWhole(); return; }
+  const top = `<div class="read search"><h1 class="book">Search</h1>${ref ? `<p class="go-ref">Go to <a href="${ref}">${esc(q)}</a></p>` : ''}`;
+  if (!ts.length) { app.innerHTML = top + '<p class="sum">Type words to find in Scripture and the articles, or a reference like Joshua 24:19. Words match partly (vessel also finds vessels); put a word or phrase in quotes to find exactly that ("vessel").</p></div>'; return; }
   app.innerHTML = top + '<p class="loading">Searching…</p></div>';
   window.scrollTo(0, 0);
   let V, A;
   try { [V, A] = await loadSearch(); } catch (e) { app.innerHTML = top + '<p class="loading">Could not load the search data.</p></div>'; return; }
-  const now = parseRoute(location.hash.split('~hl=')[0]);
-  if (now.q !== q || !!now.whole !== whole) return; // a newer search has started
-  const vh = V.v.filter(x => ts.every(t => has(x[4], t, whole)));
-  const ah = A.filter(a => ts.every(t => has(a.ft, t, whole) || has(a.fx, t, whole)))
-    .map(a => ({a, s: ts.reduce((n, t) => n + count(a.fx, t, whole) + 20 * count(a.ft, t, whole), 0)})).sort((p, q) => q.s - p.s).map(p => p.a);
+  if (parseRoute(location.hash.split('~hl=')[0]).q !== q) return; // a newer search has started
+  const vh = V.v.filter(x => ts.every(t => has(x[4], t)));
+  const ah = A.filter(a => ts.every(t => has(a.ft, t) || has(a.fx, t)))
+    .map(a => ({a, s: ts.reduce((n, t) => n + count(a.fx, t) + 20 * count(a.ft, t), 0)})).sort((p, q) => q.s - p.s).map(p => p.a);
   const verse = x => { const b = BY[V.b[x[0]]]; const id = `${b.s}-${x[1]}-${x[2]}`;
-    return `<li><a class="vref" href="#${id}"><span class="dot ${b.d ? 'd' : 'c'}" title="${b.d ? "Darwin Fish's translation" : "Claude's rendering"}"></span>${esc(b.n)} ${x[1]}:${x[2]}</a><span class="vt">${marks(x[3], ts, whole)}</span></li>`; };
-  const art = a => { const sn = snippet(a.x, ts, whole);
-    return `<li><a class="at" href="${a.u}${sn.word ? '#:~:text=' + encodeURIComponent(sn.word) : ''}">${marks(a.t, ts, whole)}</a>${a.u.startsWith('claude/') ? ' <span class="by">(by Claude)</span>' : ''}<span class="vt">${sn.html}</span></li>`; };
+    return `<li><a class="vref" href="#${id}"><span class="dot ${b.d ? 'd' : 'c'}" title="${b.d ? "Darwin Fish's translation" : "Claude's rendering"}"></span>${esc(b.n)} ${x[1]}:${x[2]}</a><span class="vt">${marks(x[3], ts)}</span></li>`; };
+  const art = a => { const sn = snippet(a.x, ts);
+    return `<li><a class="at" href="${a.u}${sn.word ? '#:~:text=' + encodeURIComponent(sn.word) : ''}">${marks(a.t, ts)}</a>${a.u.startsWith('claude/') ? ' <span class="by">(by Claude)</span>' : ''}<span class="vt">${sn.html}</span></li>`; };
   const more = (k, n) => n > SHOW[k] ? `<button type="button" class="btn more" data-more="${k}">Show all ${n.toLocaleString()}</button>` : '';
   const plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`;
-  app.innerHTML = top + `<p class="sum"><a href="#" data-jump="s-scripture">${plural(vh.length, 'verse')}</a> and <a href="#" data-jump="s-articles">${plural(ah.length, 'article')}</a> with ${ts.length > 1 ? 'all of ' : ''}${ts.map(t => `“${esc(t)}”`).join(', ')}${whole ? ' as whole words' : ''}</p>
+  app.innerHTML = top + `<p class="sum"><a href="#" data-jump="s-scripture">${plural(vh.length, 'verse')}</a> and <a href="#" data-jump="s-articles">${plural(ah.length, 'article')}</a> with ${ts.length > 1 ? 'all of ' : ''}${ts.map(t => `“${esc(t.t)}”${t.w ? ' (whole word' + (t.t.includes(' ') ? 's' : '') + ')' : ''}`).join(', ')}</p>
   <h2 class="t" id="s-scripture">Scripture</h2>${vh.length ? `<ol class="hits" id="hv">${vh.slice(0, SHOW.v).map(verse).join('')}</ol>${more('v', vh.length)}` : '<p class="none">No verses found.</p>'}
   <h2 class="t" id="s-articles">Articles</h2>${ah.length ? `<ol class="hits" id="ha">${ah.slice(0, SHOW.a).map(art).join('')}</ol>${more('a', ah.length)}` : '<p class="none">No articles found.</p>'}</div>`;
-  wireWhole();
   app.querySelectorAll('[data-jump]').forEach(l => l.addEventListener('click', e => { e.preventDefault(); document.getElementById(l.dataset.jump).scrollIntoView({block: 'start'}); }));
   app.querySelectorAll('button[data-more]').forEach(btn => btn.addEventListener('click', () => {
     const k = btn.dataset.more, list = k === 'v' ? vh : ah;
@@ -381,7 +378,7 @@ fetch('data/books.json').then(r => r.json()).then(bs => {
   BOOKS = bs; bs.forEach(b => BY[b.s] = b);
   // the header box on other pages sends "?q=..." here
   const sq = new URLSearchParams(location.search).get('q');
-  if (sq !== null) history.replaceState(null, '', location.pathname + (sq.trim() ? refFor(sq) || searchHash(sq.trim()) : location.hash));
+  if (sq !== null) history.replaceState(null, '', location.pathname + (sq.trim() ? refFor(sq) || '#search=' + encodeURIComponent(sq.trim()) : location.hash));
   window.addEventListener('hashchange', route);
   route();
 }).catch(() => { app.innerHTML = '<p class="loading">Could not load the book list.</p>'; });
