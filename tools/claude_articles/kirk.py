@@ -163,7 +163,7 @@ Q(kq('you presented it in a way that I\'d never have, because you have a very un
 Q(S('2 Peter', 1, 20, 21))
 
 H('VII', 'Conclusion')
-P('Kirk said he wanted to be remembered ' + il('for courage, for my faith', ICED, 'for courage, for my faith') + '. Courage is not the test, nor fame, nor even dying for what one says:')
+P('Kirk said he wanted to be remembered ' + il('for courage, for my faith', ICED, 'for courage, for my faith') + '. Courage is not the test,' + own_note('True believers do have courage: "The wicked flee when no one pursues, but the righteous are confident like a young lion" (' + r('Proverbs', 28, 1) + '). But courage alone is not evidence that someone is saved.') + ' nor fame, nor even dying for what one says:')
 Q(S('1 Corinthians', 13, 3))
 P('Love "rejoices with the truth" (' + r('1 Corinthians', 13, 6) + '). The faith Kirk taught made a man\'s salvation his own decision, called Mary the solution and the Mass something to be open-minded about, '
   'called the Catholic and Orthodox churches a positive trend, Mormons great people, Adventists prophetic, and a man who had not read the Bible a true Christian, '
