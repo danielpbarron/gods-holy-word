@@ -1,4 +1,4 @@
-# Builds docs/claude/e71afd7588/index.html: "Charlie Kirk And The Broad Way", an article by Claude in the manner of
+# Builds docs/claude/e71afd7588/index.html: "Charlie Kirk Is In Hell", an article by Claude in the manner of
 # Darwin Fish's articles, at Daniel's request (2026-12-20), weighing Charlie Kirk's own recorded words against Scripture.
 # Published at an unguessable address and kept out of search engines (Daniel: "publish it with a hidden url").
 # Every Kirk quotation is copied word for word from the page it links to (read 2026-12-20).
@@ -153,7 +153,7 @@ P('This is the broad way Darwin Fish describes, where doctrine is set aside so t
 Q(S('Jude', 1, 3))
 Q(S('Matthew', 10, 28))
 Q(S('1 Timothy', 6, 3, 5))
-P('So it was with the men Kirk praised. When Tucker Carlson, who was raised Episcopalian and said "I don\'t know what I am," told him he had not read the Bible at all before, and that he was "such a flawed person" that he did not even want to be associated with Christianity,' + own_note('Carlson meant mainstream Christianity, which a true believer rightly does not want to be associated with (' + r('2 Corinthians', 6, 17) + '). But Kirk viewed mainstream Christianity as a good thing.') + ' Kirk answered,')
+P('So it was with the men Kirk praised. When Tucker Carlson, who was raised Episcopalian and said "I don\'t know what I am," told him he had not read the Bible at all before, and that he was "such a flawed person" that he did not even want to be associated with Christianity,' + own_note('Carlson meant mainstream Christianity, which a true believer rightly does not want to be associated with (' + r('2 Corinthians', 6, 17) + '). But that is not how Carlson meant it: he views mainstream Christianity as a good thing, and himself as too flawed to be associated with it.') + ' Kirk answered,')
 Q(kq('That means you\'re a true Christian.', TUCK, TUCKL))
 P('Earlier, when Carlson spoke of his "inherent shittiness," Kirk said, ' + il('That\'s why you\'re a good Christian.', TUCK) + own_note('A true believer rightly knows that he is inherently bad (' + r('Romans', 7, 18) + '; ' + r('Jeremiah', 17, 9) + '), but that knowledge on its own does not prove that someone is a good Christian. Even Judas said, "I sinned" (' + r('Matthew', 27, 4) + ').') + ' '
   'But the Lord said His true disciples are those who remain in His word:')
@@ -166,16 +166,16 @@ H('VII', 'Conclusion')
 P('Kirk said he wanted to be remembered ' + il('for courage, for my faith', ICED, 'for courage, for my faith') + '. Courage is not the test,' + own_note('True believers do have courage: "The wicked flee when no one pursues, but the righteous are confident like a young lion" (' + r('Proverbs', 28, 1) + '). But courage alone is not evidence that someone is saved.') + ' nor fame, nor even dying for what one says:')
 Q(S('1 Corinthians', 13, 3))
 P('Love "rejoices with the truth" (' + r('1 Corinthians', 13, 6) + '). The faith Kirk taught made a man\'s salvation his own decision, called Mary the solution and the Mass something to be open-minded about, '
-  'called the Catholic and Orthodox churches a positive trend, Mormons great people, Adventists prophetic, and a man who had not read the Bible a true Christian, '
+  'called the Catholic and Orthodox churches a positive trend, Mormons great people, Adventists prophetic, and a man who had not read the Bible a true Christian,' + own_note('A person does not need to read the Bible to be a true Christian, but this is not a very positive sign. A man in Carlson\'s position surely has the opportunity and means to read it, and a believer has a desire to search these things out to see if they are true, as the Bereans did: "They received the word with all readiness, daily examining the writings, if they have these things so" (' + r('Acts', 17, 11) + ').') + ' '
   'and put doctrine below liberty. That is the broad way the Lord warned of, and Christ\'s sheep do not follow it:')
 Q(S('John', 10, 5))
-P('If he died holding these things, Scripture\'s word is that he did not have God (' + r('2 John', 1, 9) + '). '
+P('If he died holding these things, Scripture\'s word is that he did not have God (' + r('2 John', 1, 9) + ').' + own_note('And where do such people go? "These will go away into eternal punishment" (' + r('Matthew', 25, 46) + '), into "the eternal fire that was prepared for the Devil and his messengers" (' + r('Matthew', 25, 41) + '). See ' + A('hell', 'Hell', '#iii-the-people') + ', III. The People.') + ' '
   'Being famous for Christianity is not the test, and neither is a large memorial. "Not everyone who says to me, \'Lord, Lord,\' will enter the kingdom of the heavens" (' + r('Matthew', 7, 21) + '). '
   'See ' + A('savednot', 'You Think You\'re Saved, But You\'re Not!') + ' and ' + A('whatmustido', 'What Must I Do To Be Saved?') + '.')
 
-write(SLUG, 'Charlie Kirk And The Broad Way',
+write(SLUG, 'Charlie Kirk Is In Hell',
       f"by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · {UPDATED}",
-      'Charlie Kirk And The Broad Way',
+      'Charlie Kirk Is In Hell',
       "Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists, otherwise Claude's rendering; "
       'a footnote is kept only where it bears on the point. Each quotation of Charlie Kirk links to its source: podcast transcripts (The Singju Post, HappyScribe) '
       'and news reports (ChurchPOP, ChurchLeaders, Crisis Magazine, the New York Post, the Forward, Fox News).')
