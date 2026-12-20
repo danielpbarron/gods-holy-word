@@ -116,10 +116,30 @@
     r.querySelectorAll('.mine-x').forEach(x => x.remove());
     r.querySelectorAll('mark.mine-hl').forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); m.remove(); p.normalize(); });
   }
+  function row(x, home) {
+    const icon = x.k === 'p' || x.k === 'b' ? `<span class="ic bm">${RIBBON}</span>` : x.c === 'n' ? `<span class="ic nt">${PEN}</span>` : `<span class="ic sw mine-c-${esc(x.c)}"></span>`;
+    const what = x.k === 'p' ? (home ? esc(x.ti || '') : 'Whole page') : esc(x.ref || (home ? x.ti || '' : ''));
+    return `<li><a href="${esc(href(x.u, x.v))}" data-go="${esc(x.id)}">${icon}<span class="tx">${what ? `<span class="rf">${what}</span>` : ''}${x.q ? `<q>${esc(snippet(x.d || x.q.x, home ? 120 : 160))}</q>` :(home && x.k === 'p' ? '<q>Whole page</q>' : '')}${x.n ? `<span class="nt">${esc(x.n)}</span>` : ''}<span class="dt">${new Date(x.t).toLocaleDateString(undefined, {month: 'short', day: 'numeric', year: 'numeric'})}</span></span></a>${home ? '' : `<button type="button" class="x" data-drop="${esc(x.id)}" aria-label="Remove">×</button>`}</li>`;
+  }
+  // Home page (Daniel 2026-12-20): the reader's latest saved things, between the welcome and the book list
+  function homeBox() {
+    const app = document.querySelector('main#app'); if (!app) return;
+    const hero = app.querySelector(':scope > section.hero'); const old = app.querySelector('.mine-home');
+    if (!hero) { if (old) old.remove(); return; }
+    const items = all().sort((a, b) => b.t - a.t); const N = 6;
+    const html = `<h2 class="t">My Notes</h2>` + (items.length
+      ? `<ul class="mine-cards">${items.slice(0, N).map(x => row(x, true)).join('')}</ul><p class="more"><a href="#" class="mine-link">${items.length > N ? `See all ${items.length}` : 'Open My Notes'}</a> <span>Saved only in this browser. No one else can see them.</span></p>`
+      : `<p class="empty">Select any words in Scripture or an article to highlight them, write a note on them, or bookmark that line. They will show here, saved only in this browser, where no one else can see them.</p>`);
+    if (old && old.dataset.h === html) return;
+    const box = old || document.createElement('section');
+    box.className = 'mine-home mine-x'; box.dataset.h = html; box.innerHTML = html;
+    if (!old) hero.after(box);
+  }
   function draw() {
+    busy = true; homeBox(); mo.takeRecords(); busy = false;
     const r = root(); const u = page();
-    if (!r || !u) return;
-    busy = true;
+    if (!r || !u) { draw.n = (draw.n || 0) + 1; return; }
+    busy = true; draw.n = (draw.n || 0) + 1;
     clear(r);
     const items = all().filter(x => x.u === u);
     // page bookmark button beside the breadcrumbs
@@ -148,7 +168,7 @@
         if (node) { let t = node[0]; if (at.s - node[1] > 0) t = t.splitText(at.s - node[1]); t.parentNode.insertBefore(rib, t); }
       }
     }
-    busy = false;
+    mo.takeRecords(); busy = false;
     goPending();
   }
   function goPending() {
@@ -291,12 +311,7 @@
     shown.sort((a, b) => b.t - a.t).forEach(x => { if (!groups.has(x.u)) groups.set(x.u, []); groups.get(x.u).push(x); });
     const cnt = k => items.filter(kinds[k]).length;
     const tabs = [['all', 'All'], ['bm', 'Bookmarks'], ['hl', 'Highlights'], ['nt', 'Notes']].map(([k, n]) => `<button type="button" role="tab" aria-selected="${tab === k}" data-tab="${k}">${n} <small>${cnt(k)}</small></button>`).join('');
-    const row = x => {
-      const icon = x.k === 'p' || x.k === 'b' ? `<span class="ic bm">${RIBBON}</span>` : x.c === 'n' ? `<span class="ic nt">${PEN}</span>` : `<span class="ic sw mine-c-${esc(x.c)}"></span>`;
-      const what = x.k === 'p' ? 'Whole page' : esc(x.ref || '');
-      return `<li><a href="${esc(href(x.u, x.v))}" data-go="${esc(x.id)}">${icon}<span class="tx">${what ? `<span class="rf">${what}</span>` : ''}${x.q ? `<q>${esc(snippet(x.d || x.q.x, 160))}</q>` : ''}${x.n ? `<span class="nt">${esc(x.n)}</span>` : ''}<span class="dt">${new Date(x.t).toLocaleDateString(undefined, {month: 'short', day: 'numeric', year: 'numeric'})}</span></span></a><button type="button" class="x" data-drop="${esc(x.id)}" aria-label="Remove">×</button></li>`;
-    };
-    const list = groups.size ? [...groups].map(([u, xs]) => `<section><h3><a href="${esc(href(u))}">${esc(xs[0].ti || u)}</a></h3><ul>${xs.map(row).join('')}</ul></section>`).join('')
+    const list = groups.size ? [...groups].map(([u, xs]) => `<section><h3><a href="${esc(href(u))}">${esc(xs[0].ti || u)}</a></h3><ul>${xs.map(x => row(x)).join('')}</ul></section>`).join('')
       : `<p class="empty">${items.length ? 'Nothing here yet.' : 'Select any words in Scripture or an article to highlight them, write a note on them, or bookmark that line. Use <b>Bookmark</b> beside a page\u2019s title to save the whole page.'}</p>`;
     panel.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="My bookmarks, highlights and notes"><div class="hd"><h2>My Notes</h2><button type="button" class="x" data-act="close" aria-label="Close">×</button></div>
       <p class="priv">Your bookmarks, highlights and notes are saved only in this browser on this device. No one else can see them. To keep them safe or move them to another device, download a backup.</p>
@@ -311,6 +326,7 @@
   }
   document.addEventListener('click', e => {
     const lk = e.target.closest('a.mine-link'); if (lk) { e.preventDefault(); openPanel(); return; }
+    const hg = e.target.closest('.mine-home a[data-go]'); if (hg) { try { sessionStorage.setItem('ghw-mine-go', hg.dataset.go); } catch (err) {} return; }
     if (!panel || !panel.contains(e.target)) return;
     const t = e.target;
     if (t === panel || t.closest('[data-act="close"]')) { closePanel(); return; }
@@ -341,6 +357,7 @@
       panel.querySelector('.msg').textContent = add.length ? `Restored ${add.length} item${add.length === 1 ? '' : 's'}.` : 'Everything in that backup is already here.';
     }).catch(() => { panel.querySelector('.msg').textContent = 'That file is not a backup from this site.'; });
   });
+  window.addEventListener('hashchange', () => { closeCard(); hideBar(); });
   window.addEventListener('storage', e => { if (e.key === KEY) { draw(); if (panel) renderPanel(); } });
 
   // ---------- header link and styles ----------
@@ -394,6 +411,14 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-panel .ft{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 18px;border-top:1px solid var(--rule)}
 .mine-panel .ft .btn{display:inline-flex;align-items:center;height:36px;font-weight:600;font-size:15px}.mine-panel .msg{font-size:14px;color:var(--mute)}
 html.mine-open{overflow:hidden}
+.mine-home{margin:8px auto 26px;max-width:820px}.mine-home h2.t{margin:30px 0 14px;font-family:'Josefin Sans',system-ui,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.12em;text-align:center;line-height:1.25;padding-bottom:12px;border-bottom:0;background:linear-gradient(currentColor,currentColor) center bottom/60px 2px no-repeat;font-size:clamp(24px,5.6vw,32px)}.mine-home .more{text-align:center}.mine-home .empty{color:var(--mute);font-size:16px;max-width:760px}
+.mine-cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.mine-cards li{background:var(--paper);border:1px solid var(--rule);border-radius:10px}
+.mine-cards li>a{display:flex;gap:10px;padding:11px 13px;color:var(--ink);height:100%;font:16px/1.45 'Source Sans 3',system-ui,sans-serif}.mine-cards li>a:hover{text-decoration:none;border-radius:10px;background:var(--chip)}
+.mine-cards .ic{flex:none;width:16px;height:16px;margin-top:3px;color:#630000;display:inline-flex;justify-content:center}.mine-cards .ic svg{height:15px;width:12px}.mine-cards .ic.sw{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.25)}
+.mine-cards .tx{display:flex;flex-direction:column;gap:2px}.mine-cards .rf{font-weight:600}
+.mine-cards q{font:15px/1.5 Literata,Georgia,serif;color:var(--mute)}.mine-cards .nt{white-space:pre-wrap;font-style:italic}.mine-cards .dt{font-size:12px;color:var(--mute)}
+.mine-home .more{margin:10px 0 0;font:15px/1.4 'Source Sans 3',system-ui,sans-serif;color:var(--mute)}.mine-home .more a{font-weight:600;margin-right:8px}
 @media(max-width:440px){.mine-bar{gap:4px;padding:6px;font-size:14px}.mine-bar .sw{width:22px;height:22px}.mine-bar .tx{padding:0 5px;gap:3px}}
 @media(max-width:420px){.mine-panel .tabs{gap:0;padding:10px 10px 0}.mine-panel .tabs button{padding:7px 6px;font-size:15px}}
 @media print{.mine-x,.mine-ui{display:none!important}mark.mine-hl{background:none}}
