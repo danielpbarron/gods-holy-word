@@ -13,6 +13,18 @@ def body_html(tokens, chn):
     s = re.sub(r' +(<sup class="fn">)', r'\1', s)
     return s
 
+# Darwin's own corrections to his printed PDF (tools/author_corrections.json)
+CORR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'author_corrections.json'), encoding='utf-8'))
+
+def apply_corrections(sl, chapters):
+    for c in CORR:
+        if c['book'] != sl: continue
+        for ch in chapters:
+            if ch['n'] != c['chapter']: continue
+            hits = [i for i, p in enumerate(ch['paras']) if c['from'] in p]
+            assert len(hits) == 1, ('author correction not found once', c)
+            ch['paras'][hits[0]] = ch['paras'][hits[0]].replace(c['from'], c['to'], 1)
+
 frag_used = {}
 for name, b in D.items():
     sl = refs.slug(name)
@@ -30,6 +42,7 @@ for name, b in D.items():
         for p in c['paras']:
             nrefs += [t[1] for t in p if t[0] == 'ref']
         chapters.append({'n': c['n'], 'paras': paras, 'refs': nrefs})
+    apply_corrections(sl, chapters)
     # head notes go to chapter 1
     head_refs = title_refs + (sub[1] if sub else [])
     chapters[0]['refs'] = head_refs + chapters[0]['refs']

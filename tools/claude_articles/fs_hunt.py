@@ -39,7 +39,7 @@ P('There were women who prophesied. Philip had ' + sq('four virgin daughters who
 H('IV', '"Once You Give Your Life To Jesus"')
 P('Hunt says of his own beginning, ' + fq('Now, I had just given my life to the Lord just to show you my confusion.') + ' and later,')
 Q(fs('Once you give your life to Jesus, the Lord gives you power over sin and death.', 'Garland Hunt'))
-P('The new birth does not begin with a man giving something to the Lord. It begins with God: ' + sq('You did not choose me, but I choose you', 'John', 15, 16) + ', and')
+P('The new birth does not begin with a man giving something to the Lord. It begins with God: ' + sq('You did not choose me, but I chose you', 'John', 15, 16) + ', and')
 Q(S('John', 1, 12, 13))
 P('See ' + A('whatmustido', 'What Must I Do To Be Saved?') + '.')
 
