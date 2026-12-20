@@ -125,10 +125,6 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 /* Search results (header search box, Daniel 2026-12-19) */
 .read.search .sum{text-align:center;color:var(--mute);font-family:'Source Sans 3',system-ui,sans-serif}
 .read.search .go-ref{text-align:center;font-size:18px}
-.read.search .whole{text-align:center;margin:0 0 6px;font-family:'Source Sans 3',system-ui,sans-serif}
-.read.search .whole label{cursor:pointer;font-weight:600}
-.read.search .whole input{width:16px;height:16px;vertical-align:-2px;margin:0 4px 0 0;accent-color:var(--link,#06114b)}
-.read.search .whole .hint{color:var(--mute);font-size:14px}
 .read.search h2.t{scroll-margin-top:80px}
 .hits{list-style:none;margin:0 0 14px;padding:0}
 .hits li{padding:10px 0;border-bottom:1px solid var(--rule)}
