@@ -3,7 +3,8 @@
 # nothing or little in this translation also looks at other translations, then shows the verse in
 # this translation's own text).
 #
-# Only public domain translations are used: KJV, BSB, YLT, BLB (see /mnt/project-files/sources/README.md).
+# Only public domain translations are used: KJV, BSB, YLT, BLB, plus the KJV's words with likely modern words added
+# (tools/kjv_modern.py, Daniel 2026-12-20; shown to readers as "KJV (in modern words)") (see /mnt/project-files/sources/README.md).
 # Not the NKJV (copyrighted, and Bible Gateway forbids bulk copying), not the ESV or Jubilee 2000
 # (Daniel's personal copies), not the Douay-Rheims (Vulgate numbering, so its verses don't line up).
 # The reader never sees these translations' text: for each verse and translation the file keeps only
@@ -11,7 +12,8 @@
 # (lowercase, no accents or punctuation), each word once, in alphabetical order. That's enough to
 # tell which verse a reader means, not something you can read the verse from.
 #
-#   {"t": ["KJV", "BSB", "YLT", "BLB"], "v": [[extra KJV words, extra BSB words, ...], ...]}
+#   {"t": ["KJV", "KJV (in modern words)", "BSB", "YLT", "BLB"], "v": [[extra KJV words, extra BSB words, ...], ...]}
+#   "KJV (in modern words)" holds only the modern words it adds; the site adds the KJV column to it.
 #   "v" lines up with search-verses.json "v" (same order, same length).
 #
 # Needs the source files in /mnt/project-files/sources/english/ (not in this repo), so it isn't run by
@@ -76,7 +78,10 @@ def build():
     sv = json.load(open(f'{D}/data/search-verses.json', encoding='utf-8'))
     books = json.load(open(f'{D}/data/books.json', encoding='utf-8'))
     tr = load(books)
-    names = ['KJV', 'BSB', 'YLT', 'BLB']
+    sys.path.insert(0, T)
+    from kjv_modern import modern
+    names = ['KJV', 'KJV (in modern words)', 'BSB', 'YLT', 'BLB']
+    tr[names[1]] = tr['KJV']
     rows, found = [], {n: 0 for n in names}
     for bi, c, v, text in sv['v']:
         own = set(fold(text))
@@ -86,7 +91,10 @@ def build():
             t = tr[n].get(key)
             if t is not None:
                 found[n] += 1
-            row.append(' '.join(sorted(set(fold(t)) - own)) if t else '')
+            ws = set(fold(t)) if t else set()
+            if n == names[1]:  # stored as only the words it adds to the KJV's (the site puts the two together)
+                ws = modern(ws) - ws
+            row.append(' '.join(sorted(ws - own)))
         rows.append(row)
     json.dump({'t': names, 'v': rows}, open(f'{D}/data/search-alt.json', 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))
