@@ -136,6 +136,12 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 .hits mark{background:#f0c96a80;color:inherit;padding:0 1px;border-radius:2px}
 .read.search .more{display:block;margin:0 auto 20px}
 .read.search .none{color:var(--mute)}
+.read.search .dym{margin:6px 0 18px;padding:14px 16px 4px;background:#f3e6d3;border-radius:6px;box-shadow:0 1px 4px #0002}
+.read.search .dym h3{margin:0 0 4px;font-family:'Josefin Sans',system-ui,sans-serif;font-weight:600;font-size:20px;text-align:center}
+.read.search .dym .dsum{margin:0 0 6px;text-align:center;color:var(--mute);font-family:'Source Sans 3',system-ui,sans-serif;font-size:15px}
+.read.search .dym .hits li:last-child{border-bottom:0}
+.hits .alt{display:block;margin-top:3px;font-family:'Source Sans 3',system-ui,sans-serif;font-size:14px;color:var(--mute);font-style:italic}
+[data-theme=dark] .read.search .dym{background:#2a2a22}
 .read.search h1.book{text-align:center}
 .dcbtn{white-space:nowrap}.dcbtn .sm{display:none}
 @media(max-width:560px){.dcbtn .lg{display:none}.dcbtn .sm{display:inline}}
