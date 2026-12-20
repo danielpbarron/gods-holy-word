@@ -241,9 +241,12 @@ app.addEventListener('click', e => {
     a.id = 'ref-' + n;
     return;
   }
-  const back = e.target.closest('a.n[data-back]');
+  // the footnote number goes back to its marker; so does any leftover "↩" link inside a note (its #rN href isn't a route)
+  const back = e.target.closest('a.n[data-back], .notes a.back');
   if (back) {
-    const s = app.querySelector(`sup.fn a[data-n="${back.dataset.back}"]`);
+    e.preventDefault();
+    const n = back.dataset.back || (back.closest('li[id^="fn-"]') || {id: ''}).id.slice(3);
+    const s = app.querySelector(`sup.fn a[data-n="${n}"]`);
     if (s) {
       // mark the marker (and show it even when footnote markers are hidden)
       app.querySelectorAll('.chapter sup.fn.on').forEach(x => x.classList.remove('on'));

@@ -73,7 +73,7 @@ def do_chapter(c):
     k = order.index(nid); before = set(order[:k])
     notes = c.setdefault('notes', [])
     idx = max([i + 1 for i, (n, _) in enumerate(notes) if n in before], default=0)
-    notes.insert(idx, [nid, text + f' <a class="back" href="#r{nid}">↩</a>'])
+    notes.insert(idx, [nid, text])
     return True
 
 n = 0
