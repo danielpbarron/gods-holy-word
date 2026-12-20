@@ -390,6 +390,41 @@ function altHits(V, ALT, ts, skip) {
   });
   return out.sort((a, b) => b.names.length - a.names.length || V.v[a.i][3].length - V.v[b.i][3].length || a.i - b.i);
 }
+// How closely an article matches (Daniel 2026-12-20), best first:
+//  ph   the words as typed, in that order (how many times)
+//  near the most of the words close together (within a stretch about as long as the search, so slightly different
+//       wording, like a verse quoted in another translation, still counts)
+//  ti   words in the title
+//  pos  where that close group first appears, in rough steps (an article that opens with the words is likely about them)
+//  w    the shortest stretch holding every word, in rough steps
+// and last, how often the words appear.
+function closeness(a, ts, q) {
+  const phrase = ts.length > 1 ? fold(q.replace(/["“”„]/g, ' ')).trim() : '';
+  let ph = 0;
+  if (phrase) for (let i = a.fx.indexOf(phrase); i >= 0; i = a.fx.indexOf(phrase, i + 1)) ph++;
+  const ti = ts.filter(t => a.ft.includes(' ' + t.t + (t.w ? ' ' : ''))).length; // words that start a word of the title
+  if (ts.length < 2) return {ph, near: 0, pos: 0, w: 0, ti};
+  // every place each word appears in the body, then the shortest stretch that has one of each
+  const at = [];
+  // here a word counts only where a word starts with it ("he" in "her", not in "the"), so short words don't match everywhere
+  ts.forEach((t, k) => { const n = ' ' + t.t + (t.w ? ' ' : ''); for (let i = a.fx.indexOf(n); i >= 0; i = a.fx.indexOf(n, i + 1)) at.push([i, k]); });
+  if (!at.length) return {ph, near: 0, pos: 0, w: 99, ti};
+  at.sort((x, y) => x[0] - y[0]);
+  const seen = new Array(ts.length).fill(0); let have = 0, best = Infinity;
+  for (let i = 0, j = 0; j < at.length; j++) {
+    if (!seen[at[j][1]]++) have++;
+    while (have === ts.length) { best = Math.min(best, at[j][0] - at[i][0]); if (!--seen[at[i][1]]) have--; i++; }
+  }
+  // the most of the words found together in a stretch about as long as the search (wording that's close but not the same)
+  const span = Math.round(phrase.length * 1.5) + 20; seen.fill(0); have = 0; let near = 0, pos = 0;
+  for (let i = 0, j = 0; j < at.length; j++) {
+    if (!seen[at[j][1]]++) have++;
+    while (at[j][0] - at[i][0] > span) { if (!--seen[at[i][1]]) have--; i++; }
+    if (have > near) { near = have; pos = at[i][0]; }
+  }
+  // pos: where that closest group first appears, in rough steps (an article that opens with the words is likely about them)
+  return {ph, near, pos: Math.ceil(Math.log2(pos / 200 + 1)), w: Math.ceil(Math.log2(best + 2) * 2), ti};
+}
 const SHOW = {v: 100, a: 25, d: 10};
 async function searchView(r) {
   const q = r.q || '';
@@ -406,7 +441,8 @@ async function searchView(r) {
   if (parseRoute(location.hash.split('~hl=')[0]).q !== q) return; // a newer search has started
   const vh = V.v.filter(x => ts.every(t => has(x[4], t)));
   const ah = A.filter(a => ts.every(t => has(a.ft, t) || has(a.fx, t)))
-    .map(a => ({a, s: ts.reduce((n, t) => n + count(a.fx, t) + 20 * count(a.ft, t), 0)})).sort((p, q) => q.s - p.s).map(p => p.a);
+    .map(a => ({a, ...closeness(a, ts, q), s: ts.reduce((n, t) => n + count(a.fx, t) + 20 * count(a.ft, t), 0)}))
+    .sort((p, q) => q.ph - p.ph || q.near - p.near || q.ti - p.ti || p.pos - q.pos || p.w - q.w || q.s - p.s).map(p => p.a);
   const more = (k, n) => n > SHOW[k] ? `<button type="button" class="btn more" data-more="${k}">Show all ${n.toLocaleString()}</button>` : '';
   let dh = [];
   if (vh.length < ALT_UNDER) {
