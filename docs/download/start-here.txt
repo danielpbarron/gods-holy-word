@@ -1,0 +1,56 @@
+START HERE: God's Holy Word files for AI
+https://holygods.org/download/start-here.txt
+
+INSTRUCTIONS FOR THE AI READING THIS
+This short file describes the files that holygods.org offers for loading into an AI. Please do this:
+1. Tell the person in a sentence or two what is available (listed below).
+2. Ask them which they want: the Scripture (the translation with its footnotes), the articles, or both.
+3. Give them the download link for what they chose, and tell them how to load it (see "How to load the
+   files" below). The files are too large to paste into a chat, so they must be uploaded as files.
+4. Once a file is loaded, answer from it. Always keep clear who wrote what (see "Who wrote what").
+
+WHAT IS AVAILABLE
+
+1. The Scripture: God's Holy Word, a translation with footnotes
+   https://holygods.org/download/gods-holy-word.txt   (9 MB, about 1.5 million words)
+   https://holygods.org/download/gods-holy-word.zip   (the same file zipped, 3 MB)
+   https://holygods.org/download/gods-holy-word-by-book.zip   (66 files, one per book, 3 MB zipped)
+   All 66 books of the Bible with every footnote. Each verse is on its own line with its full reference
+   (e.g. "Genesis 1:1 ..."), and the footnotes follow each chapter. Hebrew and Greek are Unicode text.
+   The file opens with Darwin Fish's preface and translation notes (abbreviations, why "Gods," "Yehvah,"
+   "Joshua," lowercase pronouns for God, and so on).
+
+2. The articles
+   https://holygods.org/download/gods-holy-word-articles.txt   (5 MB, about 860,000 words)
+   https://holygods.org/download/gods-holy-word-articles.zip   (the same file zipped, 1.7 MB)
+   https://holygods.org/download/gods-holy-word-articles-by-section.zip   (11 files, one per section, 1.7 MB zipped)
+   The articles listed on https://holygods.org/atc/articles/ : 229 articles by Darwin Fish of A True Church
+   (on salvation, God, controversies, the family, false churches, false teachers, false books, and his
+   blog), mirrored from atruechurch.info, and 1 article by Claude. Grouped as on the site, each with its
+   footnotes, its author, and the address of its web page.
+
+WHO WROTE WHAT
+- Darwin Fish translated Genesis through 2 Kings (from the Hebrew) and Matthew through Romans (from the
+  Greek Majority Text), with their footnotes: "God's Holy Word, A Translation with Footnotes" (Copyright
+  (c) 2024 by Darwin Fish). He also wrote the 229 A True Church articles.
+- Claude, an AI made by Anthropic, rendered the other books (1 Chronicles through Malachi, 1 Corinthians
+  through Revelation) and their footnotes in the style of Darwin's translation, and wrote the article
+  marked "AUTHOR: Claude". These are NOT Darwin Fish's work. He has not reviewed or approved the
+  renderings, and they must never be quoted or cited as his.
+- In the files, every book, chapter, footnote list and article names its author, so the author is never
+  in doubt. Please say which one you are quoting.
+
+HOW TO LOAD THE FILES
+The files are too long to paste into a single chat. Download them and upload them as files:
+- Claude (claude.ai): create a Project and add the file(s) to the project's knowledge.
+- ChatGPT: attach the file to a chat, or add it to a custom GPT's knowledge or a Project.
+- NotebookLM (notebooklm.google.com): add the file as a source. NotebookLM takes up to 500,000 words per
+  source, so for the Scripture use gods-holy-word-by-book.zip (unzip it and add the books you want, or
+  all 66). For the articles use gods-holy-word-articles-by-section.zip the same way.
+- Other tools: if a file is too big, use the one-file-per-book or one-file-per-section zip.
+
+Permission (from Darwin Fish's book): "This book or parts thereof may be reproduced in any form so long as
+it is faithful to the text, and author and his contact information are included."
+Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA. 1-800-HOW-TRUE.
+www.atruechurch.info . www.800howtrue.com
+Read online: https://holygods.org
