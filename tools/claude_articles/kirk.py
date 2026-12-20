@@ -148,7 +148,8 @@ P('At the TPUSA Faith Pastors Summit in 2023, Kirk told the pastors that spreadi
 Q(kq('The second most important thing is make sure we can do that first thing', SUMMIT, SUMMITL, 'The second most important thing'))
 Q(kq('If we don\'t get this right, though, and if we continue theological disputes and don\'t focus on liberty, then we\'re gonna be having those theological disputes from prison.', SUMMIT + '/3', SUMMITL, 'get this right, though'))
 P('This is the broad way Darwin Fish describes, where doctrine is set aside so that men who disagree on the gospel can stand together (' + A('savednot', 'You Think You\'re Saved, But You\'re Not!', '#i-the-broad-way') + ', I. The Broad Way). '
-  'The apostles did not set doctrine aside to stay out of prison. They contended for the faith, and Paul wrote several of his letters from prison:')
+  'The apostles did not set doctrine aside to stay out of prison. Paul wrote several of his letters from prison (' + r('Ephesians', 6, 20) + '; ' + r('Philippians', 1, 13) + '). '
+  'And Scripture tells us to contend for the faith, to fear Him who can destroy soul and body rather than those who can only kill the body, and to withdraw from any who do not come to healthy words:')
 Q(S('Jude', 1, 3))
 Q(S('Matthew', 10, 28))
 Q(S('1 Timothy', 6, 3, 5))
