@@ -120,6 +120,16 @@ def orig_text_words(b):
     for t in soup(['script', 'style', 'map', 'noscript', 'head']): t.decompose()
     return clean_words(words(soup.get_text(' ')))
 
+# Pages kept as exact copies of Darwin's originals (Daniel 2026-12-20): mostly other groups' pages he saved to quote.
+EXACT = {'catholicparable1.htm', 'catholicparable2.htm', 'elohim3.htm', 'falsewine2.htm', 'lutheransuicide.htm',
+         'macsuicide.htm', 'stinkychick.htm'}
+
+def exact_words(b):
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(b, 'html.parser')
+    for t in soup(['script', 'style', 'head']): t.decompose()
+    return soup.get_text(' ').split()
+
 def mirror_file(p):
     for f in (f'{ATC}/{stem(p)}/index.html', f'{ATC}/{p}'):
         if os.path.exists(f) and 'data-dirify' not in open(f, encoding='utf-8').read(400): return f
@@ -131,7 +141,7 @@ def page_words(page_html):
     soup = BeautifulSoup(page_html, 'html.parser')
     r = soup.select_one('div.read')
     if r is None: return None
-    for t in r.select('aside.correction, p.crumbs'): t.decompose()
+    for t in r.select('aside.correction, p.crumbs, section.trackbacks'): t.decompose()  # parts the site adds
     return r.get_text(' ').split()
 
 def _key(w):
@@ -144,7 +154,7 @@ def mirror_text_words(p):
     soup = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser')
     r = soup.select_one('div.read')
     if r is None: return None
-    for t in r.select('aside.correction, p.crumbs'): t.decompose()
+    for t in r.select('aside.correction, p.crumbs, section.trackbacks'): t.decompose()  # parts the site adds
     return clean_words(words(r.get_text(' ')))
 
 def hunks(old, new, ctx=10):
@@ -203,6 +213,15 @@ def check():
         if p not in have:
             if p not in st['ignored_new']:
                 rep['new'].append({'page': p, 'title': title_of(b), 'url': BASE + urllib.parse.quote(p)})
+            continue
+        if p in EXACT:
+            mine = open(f'{ATC}/{p}', 'rb').read()
+            if mine != b:
+                hs = [h for h in hunks(exact_words(mine), exact_words(b)) if h['sig'] not in st['accepted'].get(p, [])]
+                if not hs: hs = [{'sig': 'markup', 'before': '', 'removed': '', 'added': '(only the page\'s markup changed, not its words)', 'after': ''}]
+                if 'markup' not in st['accepted'].get(p, []) or hs[0]['sig'] != 'markup':
+                    rep['changed'].append({'page': p, 'title': title_of(b), 'url': BASE + urllib.parse.quote(p),
+                                           'mirror': 'https://holygods.org/atc/' + urllib.parse.quote(p), 'hunks': hs, 'exact': True})
             continue
         f = mirror_file(p)
         if f is None: continue  # a forwarding page (home.html, index.html)
@@ -380,6 +399,8 @@ def update(pages):
     """Rebuild mirrored pages from the fresh crawl. Writes the new page next to the old one first (…/index.new.html) and
     prints the difference in the mirror's own words, so hand-made fixes on the old page can be carried over."""
     for p in pages:
+        if p in EXACT:  # an exact copy: Darwin's file as it is now
+            open(f'{ATC}/{p}', 'wb').write(open(f'{RAW}/{fname(p)}', 'rb').read()); print(p, 'copied'); continue
         page_html, assets = build(p)
         old = mirror_file(p)
         write_page(p, page_html)

@@ -69,6 +69,7 @@ function home() {
     <p class="legend"><span><b>Upright names</b>: Darwin Fish's translation</span><span><b><i>Italic names</i></b>: Claude's rendering in his style</span></p>
     <p><a class="btn" href="#genesis-1" style="display:inline-flex;align-items:center">Begin at Genesis 1</a> &nbsp; <a href="#matthew-1">Matthew 1</a></p>
     <p><a class="btn dcbtn" href="${DISCORD_INVITE}" target="_blank" rel="noopener">${DISCORD_ICON}<span class="lg">Add this translation to your Discord server</span><span class="sm">Add to your Discord server</span></a></p>
+    <p class="aidl">For AI: <a href="download/start-here.txt">start here</a>, or download the translation with its footnotes (<a href="download/gods-holy-word-darwin.txt" download>Darwin's books only</a> · <a href="download/gods-holy-word.txt" download>all 66 books</a>) or the articles (<a href="download/gods-holy-word-articles-darwin.txt" download>Darwin's only</a> · <a href="download/gods-holy-word-articles.txt" download>all</a>). <a href="#about">More about the files</a></p>
   </div>
   <a class="scroll" href="#genesis-1-1" style="color:inherit;text-decoration:none">
     <span class="he" lang="he" dir="rtl">בְּרֵאשִׁית בָּרָא אֱלֹהִים</span>
@@ -88,9 +89,12 @@ async function fixJohn() {
 function about() {
   document.title = "About · God's Holy Word";
   app.innerHTML = `<div class="read about"><h1 class="book">About this site</h1>
-  <p><b>God's Holy Word, A Translation with Footnotes</b>, by Darwin Fish (Copyright © 2024 by Darwin Fish). Volume 1 contains Genesis through 2 Kings; Volume 2 contains Matthew through Romans. This site follows the October 28, 2026 editions of both volumes. "This book or parts thereof may be reproduced in any form so long as it is faithful to the text, and author and his contact information are included." Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA · 1-800-HOW-TRUE · <a href="https://www.atruechurch.info">www.atruechurch.info</a> · <a href="https://www.800howtrue.com">www.800howtrue.com</a></p>
+  <p><b>God's Holy Word, A Translation with Footnotes</b>, by Darwin Fish (Copyright © 2024 by Darwin Fish). <a href="download/GodsHolyWord1.pdf">Volume 1</a> contains Genesis through 2 Kings; <a href="download/GodsHolyWord2.pdf">Volume 2</a> contains Matthew through Romans. This site follows the October 28, 2026 editions of both volumes. "This book or parts thereof may be reproduced in any form so long as it is faithful to the text, and author and his contact information are included." Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA · 1-800-HOW-TRUE · <a href="https://www.atruechurch.info">www.atruechurch.info</a> · <a href="https://www.800howtrue.com">www.800howtrue.com</a></p>
   <h2 class="t">Preface</h2>
   <p>The following is a translation combination of the Biblia Hebraica Stuttgartensia (BHS), Leningrad (WTT), and Ginsburg edition of the Bomberg/Ben Chayyim Masoretic Hebrew text with consideration of the Greek Septuagint (LXX) of the Old Testament in the footnotes (e.g. <a href="#genesis-11-12">Genesis 11:12</a>). Books translated are Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 and 2 Samuel and 1 and 2 Kings. In Volume 2 in the New Testament, Matthew, Mark, Luke, John, Acts, and Romans are translated from <i>The Greek New Testament According to The Majority Text</i>, by Hodges and Farstad (2nd Edition) and the Robinson-Pierpont Majority Text (1995) with footnotes of other readings. Although not in these editions, <a href="#luke-17-36">Luke 17:36</a> (Scrivener, TR) is included.</p>
+  <h2 class="t">Claude's renderings</h2>
+  <p>The books Darwin has not yet translated (1 Chronicles through Malachi, and 1 Corinthians through Revelation) are Claude's renderings, written to follow the conventions of his translation as closely as possible: the Hebrew and Greek word order, "Gods" for אֱלֹהִים, "Yehvah," "Joshua," lowercase pronouns for God, and footnotes on the original words in his manner. Each book opens with a note on how it was made. They are not Darwin Fish's translation and should not be quoted as his work.</p>
+  <p>Hebrew words in Darwin's footnotes are typed text, read from the letter shapes in the printed volumes and checked against the Masoretic Hebrew text, so they can be copied and searched. They keep all their vowel points; accent marks and other marks are left out, as Darwin asked.</p>
   <h2 class="t">Translation notes</h2>
   <dl><dt>AF</dt><dd>years After the Flood</dd><dt>A&amp;G</dt><dd><i>A Greek-English Lexicon of the New Testament</i>, Arndt &amp; Gingrich</dd><dt>BCL</dt><dd>years Before Christ, that is, Lunar years. The dates given are mathematically figured. Because there are no specifics in the text regarding what time of year is indicated, these numbers may not be accurate. Also, Scriptural years are lunar years which are 5 days shorter (6 on leap years) than the 365 days of the solar calendar.</dd><dt>BDB</dt><dd><i>Brown, Driver, and Briggs Hebrew-English Lexicon of the Old Testament</i></dd><dt>BSB</dt><dd>Berean Study Bible</dd><dt>BLB</dt><dd>Berean Literal Bible</dd><dt>CT</dt><dd>Critical Text</dd><dt>DRB</dt><dd>Douay-Rheims Bible</dd><dt>ESV</dt><dd>English Standard Version</dd><dt>HCSB</dt><dd>Holman Christian Standard Bible</dd><dt>JB2000</dt><dd>Jubilee Bible 2000</dd><dt>Louw-Nida</dt><dd><i>Greek-English Lexicon of the New Testament Based on Semantic Domains</i>, Nida &amp; Louw</dd><dt>LXX</dt><dd>Septuagint, Greek translation of the Old Testament</dd><dt>MT</dt><dd>Majority Text</dd><dt>SC</dt><dd>Since Creation</dd><dt>TR or RT</dt><dd>Textus Receptus or Received Text</dd><dt>YLT</dt><dd>Young's Literal Translation</dd><dt>H</dt><dd>Hebrew. Sometimes the chapter and verses are not the same in the Hebrew text as they are in the English text. Thus, H is used to indicate the coinciding Hebrew verse.</dd><dt>TT</dt><dd>This translation</dd></dl>
   <p>Most names are spelled as they have been handed down through the English Bibles. The first time a name appears, a footnote is given with the original language, a phonetic transliteration, and often where that name can be found elsewhere.</p>
@@ -103,12 +107,17 @@ function about() {
   <p>Original language words are not always translated with the identical (same) English word. Context often weighs heavily on a proper translation for any particular word.</p>
   <h2 class="t">Appendix</h2>
   <p>Volume 1 closes with the appendix "He is Holy Gods." Darwin Fish publishes it on his site; read the <a href="atc/heisholygods/">mirrored copy here</a> or the original at <a href="https://www.atruechurch.info/heisholygods.html">atruechurch.info/heisholygods.html</a>.</p>
+  <p>The <a href="atc/articles/">articles from atruechurch.info</a> are mirrored on this site, and footnotes that name an article link to the mirrored copy.</p>
   <h2 class="t">Discord bot</h2>
   ${discordBox()}
-  <h2 class="t">Claude's renderings</h2>
-  <div class="note-box">The books Darwin has not yet translated (1 Chronicles through Malachi, and 1 Corinthians through Revelation) are Claude's renderings, written to follow the conventions of his translation as closely as possible: the Hebrew and Greek word order, "Gods" for אֱלֹהִים, "Yehvah," "Joshua," lowercase pronouns for God, and footnotes on the original words in his manner. Each book opens with a note on how it was made. They are not Darwin Fish's translation and should not be quoted as his work.</div>
-  <p>The <a href="atc/articles/">articles from atruechurch.info</a> are mirrored on this site, and footnotes that name an article link to the mirrored copy.</p>
-  <p>Hebrew words in a few of Darwin's footnotes are shown as small images taken from the printed volumes, so that their vowel points appear exactly as printed.</p></div>`;
+  <h2 class="t">Download for AI</h2>
+  <p>The translation with every footnote, and the articles, are offered as plain text files, ready to load into an AI (for example as a source in a Claude Project, ChatGPT or NotebookLM) or any other software. The files are too long to paste into a single chat, so upload them as files. There are files with Darwin Fish's work only, and files that also hold Claude's renderings and article. Each file says at the top who wrote what, and every book, chapter, footnote list and article names its author.</p>
+  <p><b><a href="download/start-here.txt">start-here.txt</a></b> is a short file to paste into any AI. It tells the AI what is here, has it ask you whether you want the Scripture, the articles or both, and Darwin Fish's work only or Claude's too, and explains how to load them.</p>
+  <p><b>The Scripture.</b> Each verse is on its own line with its full reference, the footnotes follow each chapter, and the Hebrew and Greek are real text. Each file opens with Darwin's preface and translation notes.</p>
+  <ul class="dl"><li>Darwin Fish's translation only (18 books): <a href="download/gods-holy-word-darwin.txt" download>text file</a> (4 MB) · <a href="download/gods-holy-word-darwin.zip">zip</a> (1.4 MB) · <a href="download/gods-holy-word-darwin-by-book.zip">one file per book</a> (1.4 MB)</li><li>All 66 books, with Claude's renderings: <a href="download/gods-holy-word.txt" download>text file</a> (9 MB) · <a href="download/gods-holy-word.zip">zip</a> (3 MB) · <a href="download/gods-holy-word-by-book.zip">one file per book</a> (3 MB)</li></ul>
+  <p><b>The articles.</b> Every article on the <a href="atc/articles/">Articles list</a>, grouped as on the list, each with its footnotes and web address.</p>
+  <ul class="dl"><li>Darwin Fish's 229 articles only: <a href="download/gods-holy-word-articles-darwin.txt" download>text file</a> (5 MB) · <a href="download/gods-holy-word-articles-darwin.zip">zip</a> (1.7 MB) · <a href="download/gods-holy-word-articles-darwin-by-section.zip">one file per section</a> (1.7 MB)</li><li>All the articles, with Claude's: <a href="download/gods-holy-word-articles.txt" download>text file</a> (5 MB) · <a href="download/gods-holy-word-articles.zip">zip</a> (1.7 MB) · <a href="download/gods-holy-word-articles-by-section.zip">one file per section</a> (1.7 MB)</li></ul>
+</div>`;
 }
 function chapterGrid(b) {
   // Chapter list (Daniel 2026-12-19, sample d1 + e1): number, the chapter's first words, verse count; filled in by chapterWords()
@@ -167,9 +176,14 @@ async function chapter(r) {
   const i = BOOKS.indexOf(b);
   const prev = ch.n > 1 ? [b, ch.n - 1] : i > 0 ? [BOOKS[i - 1], BOOKS[i - 1].c] : null;
   const next = ch.n < b.c ? [b, ch.n + 1] : i < BOOKS.length - 1 ? [BOOKS[i + 1], 1] : null;
-  const ix = {}; ch.notes.forEach(([n], i) => { ix[n] = i + 1; });
+  // a note with the same text as an earlier one in this chapter is listed once; its markers point to the first
+  // (Daniel 2026-12-20; the note's "back to" then lists every verse that points to it)
+  const same = {}, seenNote = {}, ntext = h => h.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  const notesShown = ch.notes.filter(([n, h]) => { const t = ntext(h); if (t in seenNote) { same[n] = seenNote[t]; return false; } seenNote[t] = n; return true; });
+  const dd = h => h.replace(/data-n="(\d+)"/g, (m, n) => same[n] ? `data-n="${same[n]}"` : m);
+  const ix = {}; notesShown.forEach(([n], i) => { ix[n] = i + 1; });
   const rn = n => roman(ix[n] || n);
-  const fnsup = refs => refs.map(n => `<sup class="fn"><a data-n="${n}">${rn(n)}</a></sup>`).join('');
+  const fnsup = refs => refs.map(n => `<sup class="fn"><a data-n="${same[n] || n}">${rn(same[n] || n)}</a></sup>`).join('');
   let head = '';
   if (ch.n === 1) head = `<h1 class="book">${esc(b.n)}${fnsup(d.title_refs || [])}</h1>${d.sub ? `<p class="sub">${esc(d.sub[0])}${fnsup(d.sub[1] || [])}</p>` : ''}`;
   else head = `<h1 class="book">${esc(b.n)} ${ch.n}</h1>`;
@@ -178,7 +192,7 @@ async function chapter(r) {
   const vb = h => h.replace(/\[(\d+),H[\d:]+\]/g, (m, v) => `<span class="v vb" id="v${v}">${m}</span>`);
   const body = ch.paras.map(p => {
     if (typeof p === 'string') p = {t: 'p', h: p};
-    p = p.t === 'poem' ? {...p, l: p.l.map(vb)} : {...p, h: vb(p.h)};
+    p = p.t === 'poem' ? {...p, l: p.l.map(l => vb(dd(l)))} : {...p, h: vb(dd(p.h))};
     let h;
     if (p.t === 'poem') h = `<div class="poem">${p.l.map(l => `<div>${l}</div>`).join('')}</div>`;
     else if (p.t === 'h') return `<p class="h">${p.h}</p>`;
@@ -191,10 +205,28 @@ async function chapter(r) {
     }
     return h;
   }).join('');
-  const notes = ch.notes.length ? `<section class="notes" aria-label="Footnotes"><h3>Footnotes to ${esc(b.n)} ${ch.n}${b.d ? '' : ' (Claude\'s notes)'}</h3><ol>${ch.notes.map(([n, h]) => `<li id="fn-${n}"><a class="n" data-back="${n}">${rn(n)}</a><div>${fnlinks(h)}</div></li>`).join('')}</ol></section>` : '';
+  const notes = ch.notes.length ? `<section class="notes" aria-label="Footnotes"><h3>Footnotes to ${esc(b.n)} ${ch.n}${b.d ? '' : ' (Claude\'s notes)'}</h3><ol>${notesShown.map(([n, h]) => `<li id="fn-${n}"><a class="n" data-back="${n}">${rn(n)}</a><div>${fnlinks(h)}</div></li>`).join('')}</ol></section>` : '';
   const nav = `<nav class="pn">${prev ? `<a href="#${prev[0].s}-${prev[1]}">← ${esc(prev[0].n)} ${prev[1]}</a>` : '<span></span>'}<a href="#${b.s}">All chapters</a>${next ? `<a href="#${next[0].s}-${next[1]}">${esc(next[0].n)} ${next[1]} →</a>` : '<span></span>'}</nav>`;
   app.innerHTML = sprite(d, `<div class="read"><p class="crumbs"><a href="#home">Home</a> / <a href="#${b.s}">${esc(b.n)}</a></p>${head}${label(b)}${toggles()}<article class="chapter">${body}</article>${nav}${notes}</div>`);
   app.querySelectorAll('.chapter sup.fn a[data-n]').forEach(a => { a.textContent = rn(a.dataset.n); });
+  // "↩ back to 2:16" at the end of each footnote (Daniel 2026-12-20): the verse(s) whose markers point to the note,
+  // each going back to its marker like the note's number; the one the reader came from is bold (setCur)
+  { let cur = 0; FNM = {};
+    app.querySelectorAll('.chapter span.v, .chapter sup.fn a[data-n]').forEach(el => {
+      if (el.matches('span.v')) cur = parseInt((el.id || '').slice(1), 10) || parseInt(el.textContent, 10) || cur;
+      else (FNM[el.dataset.n] = FNM[el.dataset.n] || []).push({el, v: cur});
+    });
+    const lab = v => v ? `${ch.n}:${v}` : b.s === 'psalms' ? 'title' : 'text';
+    app.querySelectorAll('.notes li[id^="fn-"]').forEach(li => {
+      const n = li.id.slice(3), ms = FNM[n]; if (!ms) return;
+      // two markers in one verse are told apart by letter: "4:1a, 4:1b"
+      const per = {}, k = {}; ms.forEach(m => per[m.v] = (per[m.v] || 0) + 1);
+      const links = ms.map((m, i) => `<a class="fb" data-back="${n}" data-i="${i}">${lab(m.v)}${per[m.v] > 1 ? 'abcdefghij'[k[m.v] = (k[m.v] ?? -1) + 1] : ''}</a>`);
+      const bk = document.createElement('span'); bk.className = 'fnback'; bk.innerHTML = 'back to ' + links.join(', ');
+      const box = li.querySelector(':scope > div'), last = box.lastElementChild;
+      (last && last.matches('p') ? last : box).append(' ', bk);
+    });
+  }
   if (r.v) {
     const v = app.querySelector(`.chapter #v${r.v}`);
     if (v) { v.classList.add('on'); v.scrollIntoView({block: 'center'}); }
@@ -203,7 +235,7 @@ async function chapter(r) {
       let first = null, inV = false;
       app.querySelectorAll('.chapter span.v, .chapter sup.fn a[data-n]').forEach(el => {
         if (el.matches('span.v')) inV = el === v;
-        else if (inV) { const li = document.getElementById('fn-' + el.dataset.n); if (li) { li.classList.add('on'); first = first || li; } }
+        else if (inV) { const li = document.getElementById('fn-' + el.dataset.n); if (li) { li.classList.add('on'); setCur(el.dataset.n, el); first = first || li; } }
       });
       if (first) first.scrollIntoView({block: 'center'});
     }
@@ -213,7 +245,12 @@ async function chapter(r) {
 function fnlinks(h) {
   return h.replace(/\b(footnotes?)((?:\s+(?:for|on|in|at|to))?\s+(?:<b>\s*)?(?:(?:[1-3] )?[A-Z][a-z]+ )?<a class="ref" href="#([a-z0-9-]+-\d+-\d+)")/gi, (m, w, rest, t) => `<a class="ref" href="#${t}~fn">${w}</a>${rest}`);
 }
-let pop = null;
+let pop = null, popFrom = null, FNM = {};
+// bold the "back to" entry for the marker the reader came from (only when a note has more than one)
+function setCur(n, el) {
+  const ms = FNM[n] || [], i = ms.findIndex(m => m.el === el);
+  document.querySelectorAll(`#fn-${n} .fnback a.fb`).forEach(x => x.classList.toggle('cur', ms.length > 1 && +x.dataset.i === i));
+}
 function closePop() { if (pop) { pop.remove(); pop = null; } }
 app.addEventListener('click', e => {
   const a = e.target.closest('sup.fn a');
@@ -223,18 +260,22 @@ app.addEventListener('click', e => {
     if (!li) return;
     closePop();
     pop = document.createElement('div'); pop.className = 'pop';
-    pop.innerHTML = `<span class="n">${li.querySelector('a.n').textContent}</span>${li.querySelector('div').innerHTML} <a href="#" class="go" data-n="${esc(n)}">Show in notes</a>`;
+    const body = li.querySelector('div').cloneNode(true); body.querySelectorAll('.fnback').forEach(x => x.remove());
+    pop.innerHTML = `<span class="n">${li.querySelector('a.n').textContent}</span>${body.innerHTML.replace(/\s+$/, '')} <a href="#" class="go" data-n="${esc(n)}">Show in notes</a>`;
     document.body.appendChild(pop);
     const r = a.getBoundingClientRect();
     const w = pop.offsetWidth;
     pop.style.left = Math.max(8, Math.min(window.scrollX + r.left - w / 2, window.scrollX + document.documentElement.clientWidth - w - 8)) + 'px';
     pop.style.top = (window.scrollY + r.bottom + 8) + 'px';
-    a.id = 'ref-' + n;
+    a.id = 'ref-' + n; popFrom = a;
     return;
   }
-  const back = e.target.closest('a.n[data-back]');
+  // the footnote number goes back to its marker; so does any leftover "↩" link inside a note (its #rN href isn't a route)
+  const back = e.target.closest('a.n[data-back], .fnback a.fb, .notes a.back');
   if (back) {
-    const s = app.querySelector(`sup.fn a[data-n="${back.dataset.back}"]`);
+    e.preventDefault();
+    const n = back.dataset.back || (back.closest('li[id^="fn-"]') || {id: ''}).id.slice(3);
+    const s = back.dataset.i ? FNM[n][+back.dataset.i].el : app.querySelector(`sup.fn a[data-n="${n}"]`);
     if (s) {
       // mark the marker (and show it even when footnote markers are hidden)
       app.querySelectorAll('.chapter sup.fn.on').forEach(x => x.classList.remove('on'));
@@ -246,7 +287,7 @@ app.addEventListener('click', e => {
 document.addEventListener('click', e => {
   if (!pop) return;
   const go = e.target.closest('.pop a.go');
-  if (go) { e.preventDefault(); const li = document.getElementById('fn-' + go.dataset.n); closePop(); if (li) { document.querySelectorAll('.notes li.on').forEach(x => x.classList.remove('on')); li.classList.add('on'); li.scrollIntoView({block: 'center'}); } return; }
+  if (go) { e.preventDefault(); const li = document.getElementById('fn-' + go.dataset.n); setCur(go.dataset.n, popFrom); closePop(); if (li) { document.querySelectorAll('.notes li.on').forEach(x => x.classList.remove('on')); li.classList.add('on'); li.scrollIntoView({block: 'center'}); } return; }
   if (!e.target.closest('.pop') && !e.target.closest('sup.fn')) closePop();
   if (e.target.closest('.pop a.ref')) closePop();
 });
@@ -276,29 +317,38 @@ function submitQuery(q) {
 }
 document.getElementById('go').addEventListener('submit', e => { e.preventDefault(); submitQuery(document.getElementById('q').value); });
 const fold = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ');
-// Text in quotes ("..." or “...”) is one fragment, words in that order (Daniel 2026-12-19); other words are separate
+// Text in quotes ("..." or “...”) is one fragment, words in that order (Daniel 2026-12-19), and whole words only
+// (Daniel 2026-12-20: "vessel" in quotes finds vessel, not vessels). Other words are separate and match partly.
+// A term is {t: folded text, w: whole words only}.
 const QUOTE = /["“”„]([^"“”„]*)["“”„]?/g;
-const terms = q => [...new Set([...[...q.matchAll(QUOTE)].map(m => fold(m[1]).trim()), ...fold(q.replace(QUOTE, ' ')).split(' ')].filter(Boolean))];
-// a search word as a regular expression on the original text (a quoted fragment allows any spaces or punctuation between its words)
-const termRe = t => t.split(' ').map(reEsc).join('[^\\p{L}\\p{N}]+');
+const terms = q => {
+  const out = new Map();
+  for (const m of q.matchAll(QUOTE)) { const t = fold(m[1]).trim(); if (t) out.set('w' + t, {t, w: true}); }
+  for (const t of fold(q.replace(QUOTE, ' ')).split(' ')) if (t && !out.has('w' + t)) out.set('p' + t, {t, w: false});
+  return [...out.values()];
+};
+// a search term as a regular expression on the original text (a quoted fragment allows any spaces or punctuation between its words)
+const termRe = ({t, w}) => (w ? '(?<![\\p{L}\\p{N}])' : '') + t.split(' ').map(reEsc).join('[^\\p{L}\\p{N}]+') + (w ? '(?![\\p{L}\\p{N}])' : '');
+// does folded text (padded with a space at each end) contain the term
+const has = (hay, {t, w}) => hay.includes(w ? ' ' + t + ' ' : t);
 let SV = null, SA = null;
 function loadSearch() {
   if (!SV) SV = fetch('data/search-verses.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(d => ({b: d.b, v: d.v.map(x => [...x, ' ' + fold(x[3]) + ' '])})).catch(e => { SV = null; throw e; });
   if (!SA) SA = fetch('data/search-articles.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(d => d.map(([u, t, x]) => ({u, t, x, ft: fold(t), fx: fold(x)}))).catch(e => { SA = null; throw e; });
+    .then(d => d.map(([u, t, x]) => ({u, t, x, ft: ' ' + fold(t) + ' ', fx: ' ' + fold(x) + ' '}))).catch(e => { SA = null; throw e; });
   return Promise.all([SV, SA]);
 }
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // <mark> every place a search word appears (case-insensitive; text is escaped first)
 function marks(text, ts) {
   if (!ts.length) return esc(text);
-  const re = new RegExp(ts.slice().sort((a, b) => b.length - a.length).map(termRe).join('|'), 'giu');
+  const re = new RegExp(ts.slice().sort((a, b) => b.t.length - a.t.length).map(termRe).join('|'), 'giu');
   let out = '', i = 0;
   for (const m of text.matchAll(re)) { out += esc(text.slice(i, m.index)) + '<mark>' + esc(m[0]) + '</mark>'; i = m.index + m[0].length; }
   return out + esc(text.slice(i));
 }
-function count(hay, t) { let n = 0, i = 0; while ((i = hay.indexOf(t, i)) >= 0) { n++; i += t.length; } return n; }
+function count(hay, {t, w}) { if (w) t = ' ' + t + ' '; let n = 0, i = 0; while ((i = hay.indexOf(t, i)) >= 0) { n++; i += t.length - (w ? 1 : 0); } return n; }
 // a piece of the article around the first place a search word appears, and that word for a #:~:text= link
 function snippet(x, ts) {
   const re = new RegExp(ts.map(termRe).join('|'), 'iu');
@@ -317,14 +367,14 @@ async function searchView(r) {
   const ts = terms(q);
   const ref = refFor(q);
   const top = `<div class="read search"><h1 class="book">Search</h1>${ref ? `<p class="go-ref">Go to <a href="${ref}">${esc(q)}</a></p>` : ''}`;
-  if (!ts.length) { app.innerHTML = top + '<p class="sum">Type words to find in Scripture and the articles, or a reference like Joshua 24:19.</p></div>'; return; }
+  if (!ts.length) { app.innerHTML = top + '<p class="sum">Type words to find in Scripture and the articles, or a reference like Joshua 24:19. Words match partly (vessel also finds vessels); put a word or phrase in quotes to find exactly that ("vessel").</p></div>'; return; }
   app.innerHTML = top + '<p class="loading">Searching…</p></div>';
   window.scrollTo(0, 0);
   let V, A;
   try { [V, A] = await loadSearch(); } catch (e) { app.innerHTML = top + '<p class="loading">Could not load the search data.</p></div>'; return; }
   if (parseRoute(location.hash.split('~hl=')[0]).q !== q) return; // a newer search has started
-  const vh = V.v.filter(x => ts.every(t => x[4].includes(t)));
-  const ah = A.filter(a => ts.every(t => a.ft.includes(t) || a.fx.includes(t)))
+  const vh = V.v.filter(x => ts.every(t => has(x[4], t)));
+  const ah = A.filter(a => ts.every(t => has(a.ft, t) || has(a.fx, t)))
     .map(a => ({a, s: ts.reduce((n, t) => n + count(a.fx, t) + 20 * count(a.ft, t), 0)})).sort((p, q) => q.s - p.s).map(p => p.a);
   const verse = x => { const b = BY[V.b[x[0]]]; const id = `${b.s}-${x[1]}-${x[2]}`;
     return `<li><a class="vref" href="#${id}"><span class="dot ${b.d ? 'd' : 'c'}" title="${b.d ? "Darwin Fish's translation" : "Claude's rendering"}"></span>${esc(b.n)} ${x[1]}:${x[2]}</a><span class="vt">${marks(x[3], ts)}</span></li>`; };
@@ -332,7 +382,7 @@ async function searchView(r) {
     return `<li><a class="at" href="${a.u}${sn.word ? '#:~:text=' + encodeURIComponent(sn.word) : ''}">${marks(a.t, ts)}</a>${a.u.startsWith('claude/') ? ' <span class="by">(by Claude)</span>' : ''}<span class="vt">${sn.html}</span></li>`; };
   const more = (k, n) => n > SHOW[k] ? `<button type="button" class="btn more" data-more="${k}">Show all ${n.toLocaleString()}</button>` : '';
   const plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`;
-  app.innerHTML = top + `<p class="sum"><a href="#" data-jump="s-scripture">${plural(vh.length, 'verse')}</a> and <a href="#" data-jump="s-articles">${plural(ah.length, 'article')}</a> with ${ts.length > 1 ? 'all of ' : ''}${ts.map(t => `“${esc(t)}”`).join(', ')}</p>
+  app.innerHTML = top + `<p class="sum"><a href="#" data-jump="s-scripture">${plural(vh.length, 'verse')}</a> and <a href="#" data-jump="s-articles">${plural(ah.length, 'article')}</a> with ${ts.length > 1 ? 'all of ' : ''}${ts.map(t => `“${esc(t.t)}”${t.w ? ' (whole word' + (t.t.includes(' ') ? 's' : '') + ')' : ''}`).join(', ')}</p>
   <h2 class="t" id="s-scripture">Scripture</h2>${vh.length ? `<ol class="hits" id="hv">${vh.slice(0, SHOW.v).map(verse).join('')}</ol>${more('v', vh.length)}` : '<p class="none">No verses found.</p>'}
   <h2 class="t" id="s-articles">Articles</h2>${ah.length ? `<ol class="hits" id="ha">${ah.slice(0, SHOW.a).map(art).join('')}</ol>${more('a', ah.length)}` : '<p class="none">No articles found.</p>'}</div>`;
   app.querySelectorAll('[data-jump]').forEach(l => l.addEventListener('click', e => { e.preventDefault(); document.getElementById(l.dataset.jump).scrollIntoView({block: 'start'}); }));

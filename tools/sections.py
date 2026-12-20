@@ -27,13 +27,16 @@ def _sec(m):
 
 # Unnumbered headings Darwin set as a big bold line of their own (Daniel 2026-12-20: the
 # Christmas article's "Introduction" is a section heading). Numbered ones without an id too.
-BIG = re.compile(r'<p((?:\s+[a-z-]+="[^"]*")*)>(\s*(?:<(?:b|strong|font|u)[^>]*>\s*)*<span class="big">((?:(?!</p>).)*?)</span>(?:\s*(?:</?[a-z]+[^>]*>))*\s*</p>)', re.S)
+BIG = re.compile(r'<p((?:\s+[a-z-]+="[^"]*")*)>(\s*(?:<(?:b|strong|font|u)[^>]*>\s*)*<span class="(big|mid)">((?:(?!</p>).)*?)</span>(?:\s*(?:</?[a-z]+[^>]*>))*\s*</p>)', re.S)
 HEADWORDS = re.compile(r'^(?:Introduction|Conclusion|POST SCRIPT|Email Exchange On Christmas):?$|^(?:[IVX]+\.?|[A-H]\.)\s+\S')
+WORDHEAD = re.compile(r'^(?:Introduction|Conclusion):?$')  # Daniel 2026-12-20: Father's Love Letter's "Introduction"
 APOCRYPHA_TITLE = 'Apocrypha'
 
 
 def _big(m, apoc):
-    attrs, text = m.group(1), re.sub(r'<[^>]+>', '', m.group(3)).strip()
+    attrs, text = m.group(1), re.sub(r'<[^>]+>', '', m.group(4)).strip()
+    if m.group(3) == 'mid' and not WORDHEAD.match(text):  # smaller type: only "Introduction" and the like (lettered A./B. lines are sub-points)
+        return m.group(0)
     if re.search(r'\bclass="[^"]*\bsec\b', attrs) or not text:
         return m.group(0)
     if not (HEADWORDS.search(text) or (apoc and not re.match(r'Endnotes?:?$', text))):

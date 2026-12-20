@@ -36,7 +36,7 @@ def build():
         if p in ('articles.html', 'index.html'): continue
         h1 = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser').select_one('h1.book')
         titles[p] = LIST_TITLE.get(p) or (' '.join(h1.get_text().split()) if h1 else p)
-    skip = {'home.html', 'mischome.html', 'falseteachershome.html', 'falseteachers.html', 'passport.html', 'member.html', 'wordsforthefearofgod.html', 'falsewine1.html', 'stand2.html', 'stand3.html', 'macarthuronsuicide.html', 'macsonship.html', 'macstudybible.html', 'praiseshayford.html', 'macletter1.html', 'macshypocrisy.html', 'AndersonCorrectingtheKJVB.html', 'macresponse.html', "anderson'stwistedeternalsecurity.html", 'saulssuicide.html', 'hunt2.html', 'wolveswhoteachgoddoesnotsendpeopletohell.html'}  # from passport on: not listed (Daniel)
+    skip = {'home.html', 'mischome.html', 'falseteachershome.html', 'falseteachers.html', 'passport.html', 'member.html', 'wordsforthefearofgod.html', 'falsewine1.html', 'stand2.html', 'stand3.html', 'macarthuronsuicide.html', 'macsonship.html', 'macstudybible.html', 'praiseshayford.html', 'macletter1.html', 'macshypocrisy.html', 'AndersonCorrectingtheKJVB.html', 'macresponse.html', "anderson'stwistedeternalsecurity.html", 'saulssuicide.html', 'hunt2.html', 'wolveswhoteachgoddoesnotsendpeopletohell.html', 'athanasian.creed.html'}  # from passport on: not listed (Daniel)
     placed = {}; groups = {}
     force = {'pilgrimsprogress.html': 'False Books, Films & Doctrines', 'familybiblefilms.html': 'False Books, Films & Doctrines', 'fathersloveletter.html': 'False Books, Films & Doctrines', 'earlychurchfathers.html': 'Controversy', 'hermeneutics.html': 'About A True Church'}  # Daniel
     for p, name in force.items():
@@ -54,7 +54,6 @@ def build():
         'God': ['wordsforthefearofgod.html'],
         'Various': ['wolf.html', 'stand2.html', 'stand3.html'],
         'Controversy': ['falsewine1.html', 'falsewine3.html'],
-        'False Books, Films & Doctrines': ['athanasian.creed.html'],
         'About A True Church': ['darwin.html', 'statement.html', 'faq.html', 'contactus.html', 'member.html', 'ourside.html', 'rejecttapes.html', 'passport.html'],
     }
     for name, pages in extra.items():

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script data-hostmove>if(/github\.io$/.test(location.hostname))location.replace("https://holygods.org"+location.pathname.replace(/^\/gods-holy-word/,"")+location.search+location.hash)</script>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hebrew pictures review · God's Holy Word</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;600&family=Noto+Serif+Hebrew:wght@400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef5ea,#10170f);--card:light-dark(#fff,#1b2419);--ink:light-dark(#1b2418,#e6eee2);--mute:light-dark(#56624f,#a9b5a3);--head:#a6d396;--tan:#c79b67;--navy:light-dark(#06114b,#a9b8ff);--maroon:light-dark(#630000,#ff9c9c);--warn:light-dark(#fff1d6,#3a2c10);--stray:light-dark(#f6e3e3,#3a1c1c);--line:light-dark(#d9e3d3,#2c3829)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+header{background:var(--head);color:#13240f;padding:28px 16px 22px}
+header .w,main{max-width:900px;margin:0 auto}
+h1{font:300 clamp(32px,7vw,48px)/1.05 'Josefin Sans',sans-serif;margin:0 0 10px}
+header p{margin:6px 0;max-width:68ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px}
+.stats div{font-size:14px}.stats b{display:block;font:600 26px/1.1 'Josefin Sans',sans-serif}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px}
+nav .w{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:8px}
+.row{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+button{font:600 15px 'Source Sans 3',sans-serif;min-height:40px;padding:6px 12px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);white-space:nowrap;cursor:pointer;flex:none}
+button[aria-pressed=true]{background:var(--navy);color:var(--bg);border-color:var(--navy)}
+button:focus-visible{outline:3px solid var(--tan);outline-offset:2px}
+main{padding:8px 16px 60px}
+h2{font:600 15px 'Josefin Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:26px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.it{background:var(--card);border-radius:10px;padding:12px 14px;margin:8px 0;border:1px solid var(--line)}
+.it.no,.it.holem{background:var(--warn)}.it.stray{background:var(--stray)}
+.top{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute);flex-wrap:wrap}
+.top a{color:var(--navy);font-weight:600}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin:10px 0 6px}
+.pic{justify-self:end;overflow:hidden;max-width:100%}
+.pic span{display:inline-block;background-repeat:no-repeat}
+:root[data-theme=dark] .pic span{filter:invert(1)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pic span{filter:invert(1)}}
+.arr{color:var(--mute)}
+.heb{font:400 27px/1.5 'Noto Serif Hebrew',serif;direction:rtl;text-align:right;justify-self:start;color:var(--ink)}
+.heb.none{font:italic 15px 'Source Sans 3',sans-serif;direction:ltr;color:var(--maroon)}
+.lab{font-size:14px;font-weight:600}
+.lab.exact,.lab.partial{color:light-dark(#2e6b22,#9fdc8f)}.lab.no,.lab.holem{color:light-dark(#8a5300,#ffc56b)}.lab.stray{color:var(--maroon)}
+.ctx{font-size:14px;color:var(--mute);margin-top:4px}
+.ctx mark{background:var(--tan);color:#000;border-radius:3px;padding:0 4px}
+.alt{font-size:14px;margin-top:4px}.alt span{font:20px 'Noto Serif Hebrew',serif}
+.key{font-size:14px;color:var(--mute);margin:14px 0 0;display:grid;gap:4px}
+.more{display:block;margin:16px auto}
+@media(max-width:520px){.pair{grid-template-columns:minmax(0,1fr);justify-items:end}.arr{display:none}.heb{justify-self:end}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1>Accent marks removed</h1>
+<p>Every Hebrew picture in Darwin's footnotes on holygods.org whose typed replacement loses accent marks or other marks (meteg, paseq), as Darwin asked: “Keep all vowel points, but remove any accent marks or other marks.” Each row shows the picture, the typed Hebrew without the marks, and how it looked before. Nothing on the website changes until you approve.</p>
+<div class="stats" id="stats"></div>
+</div></header>
+<nav><div class="w">
+<div class="row" id="filters" hidden></div>
+<div class="row" id="books"></div>
+</div></nav>
+<main>
+<div class="key">
+<div><b class="lab exact">✓ Matches</b>: the same word, letters and vowels, is in the Masoretic text. </div>
+<div><b class="lab partial">✓ Matches inside a word</b>: found as the end of a Masoretic word (Darwin quoted it without a prefix like ו or ה).</div>
+<div><b class="lab holem">⚠ Matches except a holem dot</b>: same letters and vowels; the Masoretic text adds a holem (e.g. יְהוִה as Darwin prints it).</div>
+<div><b class="lab no">⚠ Not found</b>: often a written (kethib) form, a root or dictionary form, or a name spelled as Darwin gives it. Please compare the picture.</div>
+</div>
+<div id="list"></div>
+<button class="more" id="more" hidden>Show more</button>
+</main>
+<script>
+{
+const S=2.0;
+const LAB={exact:'✓ Matches',partial:'✓ Matches inside a word',holem:'⚠ Matches except a holem dot',no:'⚠ Not found in the Masoretic text',stray:'✕ Stray piece: remove'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let data=[],book=null,filt='all',shown=0;const PAGE=150;
+const look=x=>x.st==='no'||x.st==='holem'||x.st==='stray';
+const F=[];
+const ok=(x,f)=>f==='all'||(f==='acc'?!!x.orig:f==='cmp'?(look(x)&&x.st!=='stray'):x.st===f);
+function rows(){return data.filter(x=>ok(x,filt)&&(!book||x.b===book))}
+function pic(x){const[w,h,px,py,bw,bh]=x.i;return `<span role="img" aria-label="Hebrew picture" style="width:${(w*S).toFixed(1)}px;height:${(h*S).toFixed(1)}px;background-image:url(../../sprites/${x.s}.webp);background-position:${(px*S).toFixed(1)}px ${(py*S).toFixed(1)}px;background-size:${(bw*S).toFixed(1)}px ${(bh*S).toFixed(1)}px"></span>`}
+function ref(x){return x.b+' '+x.c+(x.v?':'+x.v:'')}
+function link(x){return 'https://holygods.org/#'+x.s+'-'+x.c+(x.v?'-'+x.v+'~fn':'')}
+function ctx(x){return esc(x.ctx).replace('\u2063','<mark>picture</mark>').replace(/\u2062/g,'[pic]')}
+function item(x){
+ const t=x.t?`<div class="heb" lang="he">${esc(x.t)}</div>`:`<div class="heb none">nothing (remove)</div>`;
+ return `<div class="it ${x.st}"><div class="top"><a href="${link(x)}">${esc(ref(x))}</a><span>note ${x.n} · PDF ${x.vol==='v1'?'1':'2'} p. ${x.pg}</span></div>
+ <div class="pair"><div class="pic">${pic(x)}</div><div class="arr">→</div>${t}</div>
+ <div class="lab ${x.st}">${LAB[x.st]}${x.bad.length&&x.st==='no'&&x.t.split(/\s+/).length>1?': '+x.bad.map(esc).join(', '):''}</div>
+ ${x.orig?`<div class="alt">Before removing accent marks: <span lang="he" dir="rtl">${esc(x.orig)}</span></div>`:''}
+ ${x.sug?`<div class="alt">Closest Masoretic spelling: <span lang="he" dir="rtl">${x.sug.map(esc).join(' · ')}</span></div>`:''}
+ ${x.alt?`<div class="alt">Older reading (Discord bot data): <span lang="he" dir="rtl">${esc(x.alt)}</span></div>`:''}
+ <div class="ctx">${ctx(x)}</div></div>`}
+function render(reset){
+ const r=rows();if(reset){shown=0;document.getElementById('list').innerHTML=''}
+ let html='',last=shown?r[shown-1]:null;
+ for(const x of r.slice(shown,shown+PAGE)){const k=x.b+' '+x.c;if(!last||last.b+' '+last.c!==k)html+=`<h2>${esc(k)}</h2>`;html+=item(x);last=x}
+ document.getElementById('list').insertAdjacentHTML('beforeend',html||(reset?'<p>None here.</p>':''));
+ shown=Math.min(r.length,shown+PAGE);document.getElementById('more').hidden=shown>=r.length;
+ document.getElementById('more').textContent=`Show more (${r.length-shown} left)`;
+}
+function bar(){
+ document.getElementById('filters').innerHTML=F.map(([k,l])=>`<button data-f="${k}" aria-pressed="${filt===k}">${l} (${data.filter(x=>ok(x,k)).length})</button>`).join('');
+ const bs=[...new Set(data.map(x=>x.b))];
+ const n=b=>rows.call(null).length;
+ document.getElementById('books').innerHTML=`<button data-b="" aria-pressed="${!book}">All books</button>`+bs.map(b=>{const c=data.filter(x=>x.b===b&&ok(x,filt)).length;return `<button data-b="${esc(b)}" aria-pressed="${book===b}"${c?'':' disabled'}>${esc(b)} ${c}</button>`}).join('');
+}
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filt=b.dataset.f;bar();render(true)});
+document.getElementById('books').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;book=b.dataset.b||null;bar();render(true)});
+document.getElementById('more').addEventListener('click',()=>render(false));
+addEventListener('claude:export',e=>e.detail.setRows('#list',rows().map(x=>({Verse:ref(x),Note:x.n,Text:x.t||'(remove)',Check:LAB[x.st],Link:link(x)}))));
+fetch('list.json?v=3').then(r=>r.json()).then(d=>{data=d.filter(x=>x.orig);
+ const c=k=>d.filter(x=>x.st===k).length;
+ document.getElementById('stats').innerHTML=[[d.filter(x=>x.orig).length,'words with accent marks removed']].map(([n,l])=>`<div><b>${n.toLocaleString()}</b>${l}</div>`).join('');
+ bar();render(true)});
+}
+</script>
+</body>
+</html>

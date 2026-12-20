@@ -10,7 +10,7 @@
 .art .body .c{text-align:center}
 .art .body .l{text-align:left}
 .art .body .big{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;line-height:1.15;font-weight:700;margin:24px 0 8px}
-.art .body .big .he,.art .body .he.big{font-family:'Noto Serif Hebrew',serif;font-weight:400}
+.art .body .big .he,.art .body .he.big{font-family:'SBL Hebrew web','SBL Hebrew','Noto Serif Hebrew',serif;font-weight:400}
 .art .body .mid{font-size:19px;font-weight:600}
 .art .body h1,.art .body h2,.art .body h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.15;margin:28px 0 10px}
 .art .body h1{font-size:34px}.art .body h2{font-size:28px}.art .body h3{font-size:23px}
@@ -38,3 +38,14 @@
 .art .correction a{color:#06114b;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
 .art .correction .nw{white-space:nowrap}
 @media(max-width:600px){.art .correction{padding:12px 10px;margin-left:18px;margin-right:18px}.art .correction p{text-wrap:pretty}}
+/* Trackbacks at the end of each article (tools/trackbacks.py, filled by atc.js) */
+.art .trackbacks{margin:36px 0 8px;font:15px/1.5 'Source Sans 3',system-ui,sans-serif;text-align:left}
+.art .trackbacks h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:23px;font-weight:600;line-height:1.15;margin:0 0 10px;text-transform:none}
+.art .trackbacks ul{list-style:none;padding:0;margin:0}
+.art .trackbacks li{margin:0 0 12px}
+.art .trackbacks li a{font-weight:600}
+.art .trackbacks .who{color:var(--mute);font-size:14px}
+.art .trackbacks li p{margin:2px 0 0;color:inherit}
+.art .trackbacks .tblist.none{color:var(--mute)}
+.art .trackbacks .tburl{margin:8px 0 0;font-size:13px;color:var(--mute)}
+.art .trackbacks .tburl .u{word-break:break-all;user-select:all}
