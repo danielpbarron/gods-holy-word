@@ -163,3 +163,7 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 /* Legend matches the book list: upright = Darwin, italic = Claude (Daniel 2026-12-19) */
 .legend b{font-weight:600;color:var(--ink)}.read.books .legend,.hero .legend{justify-content:center;text-align:center}
 .hero p.aidl{font-size:14px;color:var(--mute)}
+
+/* footnote "back to 2:16" / "back to text" link (Daniel 2026-12-20, mockup a) */
+.notes a.fnback,.art .notes a.fnback,.art .body p.endnote a.fnback{font-family:'Source Sans 3',system-ui,sans-serif;font-size:.85em;color:var(--acc);text-decoration:none;cursor:pointer;white-space:nowrap}
+.notes a.fnback:hover{text-decoration:underline}

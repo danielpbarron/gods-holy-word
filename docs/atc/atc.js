@@ -9,7 +9,7 @@
       if (!note) return;
       e.preventDefault(); close();
       const body = note.matches('li') ? note.querySelector(':scope > div').cloneNode(true) : note.cloneNode(true);
-      body.querySelectorAll('a.n').forEach(x => x.remove());
+      body.querySelectorAll('a.n, a.fnback').forEach(x => x.remove());
       body.querySelectorAll('[id]').forEach(x => x.removeAttribute('id'));
       pop = document.createElement('div'); pop.className = 'pop';
       const lab = document.createElement('span'); lab.className = 'n'; lab.textContent = a.textContent;
@@ -28,6 +28,17 @@
     if (pop && (!e.target.closest('.pop') || e.target.closest('.pop a'))) close();
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  // "back to text" at the end of each footnote (Daniel 2026-12-20), going to the note's marker like its number does
+  const addBacks = () => document.querySelectorAll('.notes li[id^="n-"], p.endnote').forEach(note => {
+    const n = note.querySelector(':scope > a.n[href^="#r-"]');
+    if (!n || note.querySelector('a.fnback') || !document.getElementById(n.getAttribute('href').slice(1))) return;
+    const bk = document.createElement('a'); bk.className = 'fnback'; bk.href = n.getAttribute('href'); bk.textContent = 'back to text';
+    const box = note.matches('li') ? note.querySelector(':scope > div') : note;
+    const last = box && box.lastElementChild;
+    const at = last && last.matches('p') ? last : box;
+    if (at) at.append(' ', bk);
+  });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addBacks); else addBacks();
 })();
 // Trackbacks: other sites that linked to this article, shown once Daniel approved them (worker/index.js)
 (() => {

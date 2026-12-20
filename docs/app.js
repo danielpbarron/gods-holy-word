@@ -204,6 +204,20 @@ async function chapter(r) {
   const nav = `<nav class="pn">${prev ? `<a href="#${prev[0].s}-${prev[1]}">← ${esc(prev[0].n)} ${prev[1]}</a>` : '<span></span>'}<a href="#${b.s}">All chapters</a>${next ? `<a href="#${next[0].s}-${next[1]}">${esc(next[0].n)} ${next[1]} →</a>` : '<span></span>'}</nav>`;
   app.innerHTML = sprite(d, `<div class="read"><p class="crumbs"><a href="#home">Home</a> / <a href="#${b.s}">${esc(b.n)}</a></p>${head}${label(b)}${toggles()}<article class="chapter">${body}</article>${nav}${notes}</div>`);
   app.querySelectorAll('.chapter sup.fn a[data-n]').forEach(a => { a.textContent = rn(a.dataset.n); });
+  // "back to 2:16" at the end of each footnote (Daniel 2026-12-20): the verse its marker is in; goes back like the note's number
+  { let cur = 0; const at = {};
+    app.querySelectorAll('.chapter span.v, .chapter sup.fn a[data-n]').forEach(el => {
+      if (el.matches('span.v')) cur = parseInt((el.id || '').slice(1), 10) || parseInt(el.textContent, 10) || cur;
+      else if (!(el.dataset.n in at)) at[el.dataset.n] = cur;
+    });
+    app.querySelectorAll('.notes li[id^="fn-"]').forEach(li => {
+      const n = li.id.slice(3); if (!(n in at)) return;
+      const bk = document.createElement('a'); bk.className = 'fnback'; bk.dataset.back = n;
+      bk.textContent = at[n] ? `back to ${ch.n}:${at[n]}` : b.s === 'psalms' ? 'back to title' : 'back to text';
+      const box = li.querySelector(':scope > div'), last = box.lastElementChild;
+      (last && last.matches('p') ? last : box).append(' ', bk);
+    });
+  }
   if (r.v) {
     const v = app.querySelector(`.chapter #v${r.v}`);
     if (v) { v.classList.add('on'); v.scrollIntoView({block: 'center'}); }
@@ -232,7 +246,8 @@ app.addEventListener('click', e => {
     if (!li) return;
     closePop();
     pop = document.createElement('div'); pop.className = 'pop';
-    pop.innerHTML = `<span class="n">${li.querySelector('a.n').textContent}</span>${li.querySelector('div').innerHTML} <a href="#" class="go" data-n="${esc(n)}">Show in notes</a>`;
+    const body = li.querySelector('div').cloneNode(true); body.querySelectorAll('a.fnback').forEach(x => x.remove());
+    pop.innerHTML = `<span class="n">${li.querySelector('a.n').textContent}</span>${body.innerHTML.replace(/\s+$/, '')} <a href="#" class="go" data-n="${esc(n)}">Show in notes</a>`;
     document.body.appendChild(pop);
     const r = a.getBoundingClientRect();
     const w = pop.offsetWidth;
@@ -242,7 +257,7 @@ app.addEventListener('click', e => {
     return;
   }
   // the footnote number goes back to its marker; so does any leftover "↩" link inside a note (its #rN href isn't a route)
-  const back = e.target.closest('a.n[data-back], .notes a.back');
+  const back = e.target.closest('a.n[data-back], a.fnback[data-back], .notes a.back');
   if (back) {
     e.preventDefault();
     const n = back.dataset.back || (back.closest('li[id^="fn-"]') || {id: ''}).id.slice(3);
