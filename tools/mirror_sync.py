@@ -23,12 +23,16 @@ SKIP_DIRS = ('cathen/', 'utility/')
 def fname(p): return p.replace('/', '__')
 def stem(p): return os.path.splitext(p)[0]  # 'hank.html' -> 'hank' (the page's folder in docs/atc)
 
+LASTMOD = {}
+
 def curl(url, out=None, head=False):
-    args = ['curl', '-sL', '-A', UA, '--max-time', '90', '-w', '%{http_code}']
+    args = ['curl', '-sL', '-A', UA, '--max-time', '90', '-w', '%{http_code}\\n%header{last-modified}']
     if head: args += ['-I', '-o', '/dev/null'] if out is None else ['-D', out, '-o', '/dev/null']
     else: args += ['-o', out or '/dev/null']
     r = subprocess.run(args + [url], capture_output=True, text=True)
-    return r.stdout.strip()[-3:]
+    code, _, lm = r.stdout.partition('\n')
+    if code.strip() == '200' and lm.strip(): LASTMOD[url] = lm.strip()
+    return code.strip()[-3:]
 
 MISSING = set()
 
@@ -43,7 +47,7 @@ def get(url, out):
             time.sleep(3 * (attempt + 1)); continue
         b = open(out, 'rb').read()
         if b'One moment, please' in b[:3000]:
-            os.remove(out); time.sleep(1.5 + attempt * 0.5); continue
+            LASTMOD.pop(url, None); os.remove(out); time.sleep(1.5 + attempt * 0.5); continue
         return b
     return None
 
@@ -88,7 +92,8 @@ def crawl(resume=False):
             else: assets[path] += 1
         time.sleep(1)
     json.dump({'when': time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), 'pages': sorted(seen), 'failed': failed, 'missing': missing,
-               'assets': sorted(assets), 'home800': s800 is not None}, open(f'{TMP}/crawl.json', 'w'), indent=1)
+               'assets': sorted(assets), 'home800': s800 is not None,
+               'modified': {p: LASTMOD[BASE + urllib.parse.quote(p)] for p in seen if BASE + urllib.parse.quote(p) in LASTMOD}}, open(f'{TMP}/crawl.json', 'w'), indent=1)
     print(len(seen) - len(failed) - len(missing), 'pages fetched,', len(failed), 'failed (bot check),', len(missing), 'not found')
 
 # ---------- comparing Darwin's page with the mirrored one (by words, so markup changes don't count) ----------
@@ -378,10 +383,16 @@ def update(pages):
         old = mirror_file(p)
         write_page(p, page_html)
         print(p, 'rebuilt', '(new images: ' + ', '.join(assets) + ')' if assets else '')
-    finish()
     st = load_state()
     for p in pages: st['accepted'].pop(p, None)
+    # "Updated <date>" on the byline (Daniel 2026-12-20): the date Darwin's server gives for the page, else today
+    import email.utils
+    mod = json.load(open(f'{TMP}/crawl.json')).get('modified', {}) if os.path.exists(f'{TMP}/crawl.json') else {}
+    for p in pages:
+        try: st.setdefault('updated', {})[p] = email.utils.parsedate_to_datetime(mod[p]).date().isoformat()
+        except Exception: st.setdefault('updated', {})[p] = time.strftime('%Y-%m-%d')
     save_state(st)
+    finish()
 
 if __name__ == '__main__':
     cmd, args = (sys.argv[1], sys.argv[2:]) if len(sys.argv) > 1 else ('', [])

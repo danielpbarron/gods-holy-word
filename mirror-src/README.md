@@ -18,7 +18,8 @@ him decide (update the mirror, or keep it as it is).
      runs cachebust (correction note, search box, search data). Check the page, then publish (PR, merge) and tell Daniel.
      A page he doesn't want: `python3 tools/mirror_sync.py accept page.html` (never reported again).
    - **Changed**: Darwin's wording changed since the mirror was made. Show Daniel the report's lines for it and ask.
-     Update: `python3 tools/mirror_sync.py update page.html` (rebuilds that page, keeps its address). Keep as is:
+     Update: `python3 tools/mirror_sync.py update page.html` (rebuilds that page, keeps its address, and puts
+     "Updated <date>" on its byline from the server's Last-Modified date; tools/updated_date.py, run by cachebust). Keep as is:
      `python3 tools/mirror_sync.py accept page.html` (those differences won't be reported again; new ones will).
    - **Gone**: the page is gone from atruechurch.info. Tell Daniel; change nothing unless he says.
    - **800howtrue.com**: its home page text or its PDFs (God's Holy Word 1 & 2, Not Taught!, False Teachers) changed.
