@@ -25,10 +25,30 @@ def _sec(m):
     return f'<{tag}{attrs}>'
 
 
+# Unnumbered headings Darwin set as a big bold line of their own (Daniel 2026-12-20: the
+# Christmas article's "Introduction" is a section heading). Numbered ones without an id too.
+BIG = re.compile(r'<p((?:\s+[a-z-]+="[^"]*")*)>(\s*(?:<(?:b|strong|font|u)[^>]*>\s*)*<span class="big">((?:(?!</p>).)*?)</span>(?:\s*(?:</?[a-z]+[^>]*>))*\s*</p>)', re.S)
+HEADWORDS = re.compile(r'^(?:Introduction|Conclusion|POST SCRIPT|Email Exchange On Christmas):?$|^(?:[IVX]+\.?|[A-H]\.)\s+\S')
+APOCRYPHA_TITLE = 'Apocrypha'
+
+
+def _big(m, apoc):
+    attrs, text = m.group(1), re.sub(r'<[^>]+>', '', m.group(3)).strip()
+    if re.search(r'\bclass="[^"]*\bsec\b', attrs) or not text:
+        return m.group(0)
+    if not (HEADWORDS.search(text) or (apoc and not re.match(r'Endnotes?:?$', text))):
+        return m.group(0)
+    c = re.search(r'\sclass="([^"]*)"', attrs)
+    attrs = attrs.replace(c.group(0), f' class="{c.group(1)} sec"') if c else attrs + ' class="sec"'
+    return f'<p{attrs}>{m.group(2)}'
+
+
 def mark(html):
     if '<div class="read art">' not in html:
         return html
     html = SEC.sub(_sec, html)
+    apoc = '<title>The Apocrypha' in html or '<title>Apocrypha' in html
+    html = BIG.sub(lambda m: _big(m, apoc), html)
     return GROUP.sub(r'<h2 id="\1" class="sec">', html)
 
 
