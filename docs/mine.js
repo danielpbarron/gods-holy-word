@@ -429,6 +429,7 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 @keyframes mineflash{0%,40%{box-shadow:0 0 0 4px #630000}100%{box-shadow:0 0 0 4px transparent}}
 .mine-pin,.mine-bm{display:inline-flex;align-items:center;justify-content:center;border:0;padding:0;margin:0 1px;background:none;color:#630000;cursor:pointer;vertical-align:baseline;line-height:1}
 .mine-pin svg{width:.72em;height:.72em}.mine-bm svg{width:.6em;height:.85em;position:relative;top:.06em}
+.crumbs{display:flow-root}
 .mine-pagebm{float:right;display:inline-flex;align-items:center;gap:5px;border:1px solid var(--rule);background:var(--paper);border-radius:999px;padding:1px 11px 1px 9px;font:600 14px/1.6 'Source Sans 3',system-ui,sans-serif;color:var(--mute);cursor:pointer;margin-left:10px}
 .mine-pagebm svg{width:10px;height:13px}.mine-pagebm[aria-pressed="true"]{color:#630000;border-color:#630000}.mine-pagebm:hover{border-color:var(--acc)}
 .mine-bar,.mine-card{position:absolute;z-index:20;background:var(--paper);border:1px solid var(--rule);border-radius:10px;box-shadow:0 10px 30px -10px rgba(0,0,0,.4);font:15px/1.4 'Source Sans 3',system-ui,sans-serif}

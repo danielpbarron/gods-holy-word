@@ -1,4 +1,4 @@
-# Builds docs/claude/e71afd7588/index.html: "Charlie Kirk Is In Hell", an article by Claude in the manner of
+# Builds docs/claude/charlie-kirk/index.html (old address docs/claude/e71afd7588/ forwards here): "Charlie Kirk Is In Hell", an article by Claude in the manner of
 # Darwin Fish's articles, at Daniel's request (2026-12-20), weighing Charlie Kirk's own recorded words against Scripture.
 # Published at an unguessable address and kept out of search engines (Daniel: "publish it with a hidden url").
 # Every Kirk quotation is copied word for word from the page it links to (read 2026-12-20).
@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
 import common, fslib
 
-SLUG = 'e71afd7588'
+SLUG = 'charlie-kirk'  # was e71afd7588 (now a forwarding stub)
 UPDATED = 'December 20, 2026'
 
 def frag(url, words): return url + '#:~:text=' + urllib.parse.quote(words, safe='')
@@ -54,8 +54,7 @@ MCCOY = 'https://www.foxnews.com/lifestyle/who-pastor-rob-mccoy-charlie-kirks-pa
 Q(S('Matthew', 7, 21, 23))
 P('Charlie Kirk founded <a href="' + TPUSA + '">Turning Point USA</a> in 2012, when he was eighteen,' + own_note('Turning Point USA is a 501(c)(3) non-profit organization headquartered in Phoenix, Arizona. Its website says its mission is "to identify, educate, train, and organize Americans to champion the principles of fiscal responsibility, free markets, and limited government," and that Kirk built it "to win the American Culture War by instilling a love for conservatism, faith, family, and America in the hearts of the youth." It claims a presence on over 6,200 high school and college campuses, and its Turning Point Faith branch works with churches and pastors. An archived copy of the website is at <a href="https://archive.is/newest/' + TPUSA + '">archive.is</a>.') + ' and in time became one of the best known Christians in America. '
   'On September 10, 2025, he was shot and killed while speaking at Utah Valley University. Since then many have asked whether he went to heaven. '
-  'Scripture says that "it is appointed to men once to die, and after this judgment" (' + r('Hebrews', 9, 27) + '), and that judgment belongs to God. '
-  'But God has also told us how to tell a true faith from a false one. The Lord said of false prophets, "from their fruits you will know them" (' + r('Matthew', 7, 16) + '), '
+  'Scripture says that "it is appointed to men once to die, and after this judgment" (' + r('Hebrews', 9, 27) + '). God has told us how to tell a true faith from a false one, and to judge by what He has said is simply to believe Him. The Lord said of false prophets, "from their fruits you will know them" (' + r('Matthew', 7, 16) + '), '
   'and the test of a man\'s faith is what he believes and teaches, measured against the word of God:')
 Q(S('2 John', 1, 9, 11))
 Q(S('Isaiah', 8, 20))
@@ -169,7 +168,8 @@ P('Love "rejoices with the truth" (' + r('1 Corinthians', 13, 6) + '). The faith
   'called the Catholic and Orthodox churches a positive trend, Mormons great people, Adventists prophetic, and a man who had not read the Bible a true Christian,' + own_note('A person does not need to read the Bible to be a true Christian, but this is not a very positive sign. A man in Carlson\'s position surely has the opportunity and means to read it, and a believer has a desire to search these things out to see if they are true, as the Bereans did: "They received the word with all readiness, daily examining the writings, if they have these things so" (' + r('Acts', 17, 11) + ').') + ' '
   'and put doctrine below liberty. That is the broad way the Lord warned of, and Christ\'s sheep do not follow it:')
 Q(S('John', 10, 5))
-P('If he died holding these things, Scripture\'s word is that he did not have God (' + r('2 John', 1, 9) + ').' + own_note('And where do such people go? "These will go away into eternal punishment" (' + r('Matthew', 25, 46) + '), into "the eternal fire that was prepared for the Devil and his messengers" (' + r('Matthew', 25, 41) + '). See ' + A('hell', 'Hell', '#iii-the-people') + ', III. The People.') + ' '
+P('He died holding these things. Minutes before he was shot at Utah Valley University, he told the crowd ' + il('Mormons are great people', UVU) + ', and he was still speaking live to that crowd when he was shot. '
+  'He had every opportunity to confess and forsake these errors, and there is no reason to believe that he did. The fruit is evident, and Scripture\'s word is that he did not have God (' + r('2 John', 1, 9) + ').' + own_note('And where do such people go? "These will go away into eternal punishment" (' + r('Matthew', 25, 46) + '), into "the eternal fire that was prepared for the Devil and his messengers" (' + r('Matthew', 25, 41) + '). See ' + A('hell', 'Hell', '#iii-the-people') + ', III. The People.') + ' '
   'Being famous for Christianity is not the test, and neither is a large memorial. "Not everyone who says to me, \'Lord, Lord,\' will enter the kingdom of the heavens" (' + r('Matthew', 7, 21) + '). '
   'See ' + A('savednot', 'You Think You\'re Saved, But You\'re Not!') + ' and ' + A('whatmustido', 'What Must I Do To Be Saved?') + '.')
 
