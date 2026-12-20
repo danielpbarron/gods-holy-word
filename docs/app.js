@@ -359,7 +359,34 @@ function snippet(x, ts) {
   if (m) { let s = at, e = at + m[0].length; while (s > 0 && /[\p{L}\p{N}'’]/u.test(x[s - 1])) s--; while (e < x.length && /[\p{L}\p{N}'’]/u.test(x[e])) e++; word = x.slice(s, e); }
   return {html: (a > 0 ? '… ' : '') + marks(x.slice(a, z), ts) + (z < x.length ? ' …' : ''), word};
 }
-const SHOW = {v: 100, a: 25};
+// "Did you mean this verse?" (Daniel 2026-12-20): when this translation has fewer than ALT_UNDER verses with all the
+// words, look for verses that have them in another translation's wording (KJV, BSB, YLT, BLB, all public domain), and
+// show those verses in this translation's own text. data/search-alt.json holds, per verse and translation, only the
+// words that translation uses there and this one doesn't (tools/search_alt.py); the reader never sees its text.
+const ALT_UNDER = 5;
+let SALT = null;
+function loadAlt() {
+  if (!SALT) SALT = fetch('data/search-alt.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => ({t: d.t, v: d.v.map(row => row.map(x => x ? ' ' + x + ' ' : ''))})).catch(e => { SALT = null; throw e; });
+  return SALT;
+}
+// verses (not already found) where every word is in this translation's verse or in one other translation's words for it;
+// quoted phrases count as their separate whole words there, since the word order isn't kept. First the verses where the
+// most translations have the words, then the shorter verses (where the words are more of the verse).
+function altHits(V, ALT, ts, skip) {
+  const ws = ts.flatMap(t => t.w ? t.t.split(' ').map(x => ({t: x, w: true})) : [t]);
+  const out = [];
+  V.v.forEach((x, i) => {
+    if (skip.has(i)) return;
+    const own = ws.map(t => has(x[4], t));
+    if (own.every(Boolean)) return;
+    const row = ALT.v[i], names = [];
+    row.forEach((bag, k) => { if (bag && ws.every((t, j) => own[j] || has(bag, t))) names.push(ALT.t[k]); });
+    if (names.length) out.push({i, names});
+  });
+  return out.sort((a, b) => b.names.length - a.names.length || V.v[a.i][3].length - V.v[b.i][3].length || a.i - b.i);
+}
+const SHOW = {v: 100, a: 25, d: 10};
 async function searchView(r) {
   const q = r.q || '';
   document.title = `${q ? q + ' · ' : ''}Search · God's Holy Word`;
@@ -376,19 +403,26 @@ async function searchView(r) {
   const vh = V.v.filter(x => ts.every(t => has(x[4], t)));
   const ah = A.filter(a => ts.every(t => has(a.ft, t) || has(a.fx, t)))
     .map(a => ({a, s: ts.reduce((n, t) => n + count(a.fx, t) + 20 * count(a.ft, t), 0)})).sort((p, q) => q.s - p.s).map(p => p.a);
-  const verse = x => { const b = BY[V.b[x[0]]]; const id = `${b.s}-${x[1]}-${x[2]}`;
-    return `<li><a class="vref" href="#${id}"><span class="dot ${b.d ? 'd' : 'c'}" title="${b.d ? "Darwin Fish's translation" : "Claude's rendering"}"></span>${esc(b.n)} ${x[1]}:${x[2]}</a><span class="vt">${marks(x[3], ts)}</span></li>`; };
+  const more = (k, n) => n > SHOW[k] ? `<button type="button" class="btn more" data-more="${k}">Show all ${n.toLocaleString()}</button>` : '';
+  let dh = [];
+  if (vh.length < ALT_UNDER) {
+    try { const ALT = await loadAlt(); if (parseRoute(location.hash.split('~hl=')[0]).q !== q) return; dh = altHits(V, ALT, ts, new Set(vh.map(x => V.v.indexOf(x)))); } catch (e) { dh = []; }
+  }
+  const list = n => n.length < 3 ? n.join(' and ') : n.slice(0, -1).join(', ') + ' and ' + n[n.length - 1];
+  const verse = (x, names) => { const b = BY[V.b[x[0]]]; const id = `${b.s}-${x[1]}-${x[2]}`;
+    return `<li><a class="vref" href="#${id}"><span class="dot ${b.d ? 'd' : 'c'}" title="${b.d ? "Darwin Fish's translation" : "Claude's rendering"}"></span>${esc(b.n)} ${x[1]}:${x[2]}</a><span class="vt">${marks(x[3], ts)}</span>${names ? `<span class="alt">Your words match how the ${list(names)} word${names.length === 1 ? 's' : ''} this verse.</span>` : ''}</li>`; };
+  const dverse = h => verse(V.v[h.i], h.names);
+  const dym = dh.length ? `<div class="dym"><h3>Did you mean ${dh.length === 1 ? 'this verse' : 'one of these verses'}?</h3><p class="dsum">${vh.length ? 'Few verses' : 'No verses'} in this translation have ${ts.length > 1 ? 'all of ' : ''}those words, but ${dh.length === 1 ? 'this one has' : 'these have'} them in another translation's wording. Shown here as this translation reads.</p><ol class="hits" id="hd">${dh.slice(0, SHOW.d).map(dverse).join('')}</ol>${more('d', dh.length)}</div>` : '';
   const art = a => { const sn = snippet(a.x, ts);
     return `<li><a class="at" href="${a.u}${sn.word ? '#:~:text=' + encodeURIComponent(sn.word) : ''}">${marks(a.t, ts)}</a>${a.u.startsWith('claude/') ? ' <span class="by">(by Claude)</span>' : ''}<span class="vt">${sn.html}</span></li>`; };
-  const more = (k, n) => n > SHOW[k] ? `<button type="button" class="btn more" data-more="${k}">Show all ${n.toLocaleString()}</button>` : '';
   const plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`;
   app.innerHTML = top + `<p class="sum"><a href="#" data-jump="s-scripture">${plural(vh.length, 'verse')}</a> and <a href="#" data-jump="s-articles">${plural(ah.length, 'article')}</a> with ${ts.length > 1 ? 'all of ' : ''}${ts.map(t => `“${esc(t.t)}”${t.w ? ' (whole word' + (t.t.includes(' ') ? 's' : '') + ')' : ''}`).join(', ')}</p>
-  <h2 class="t" id="s-scripture">Scripture</h2>${vh.length ? `<ol class="hits" id="hv">${vh.slice(0, SHOW.v).map(verse).join('')}</ol>${more('v', vh.length)}` : '<p class="none">No verses found.</p>'}
+  <h2 class="t" id="s-scripture">Scripture</h2>${vh.length ? `<ol class="hits" id="hv">${vh.slice(0, SHOW.v).map(x => verse(x)).join('')}</ol>${more('v', vh.length)}` : `<p class="none">No verses found${dh.length ? ' in this translation' : ''}.</p>`}${dym}
   <h2 class="t" id="s-articles">Articles</h2>${ah.length ? `<ol class="hits" id="ha">${ah.slice(0, SHOW.a).map(art).join('')}</ol>${more('a', ah.length)}` : '<p class="none">No articles found.</p>'}</div>`;
   app.querySelectorAll('[data-jump]').forEach(l => l.addEventListener('click', e => { e.preventDefault(); document.getElementById(l.dataset.jump).scrollIntoView({block: 'start'}); }));
   app.querySelectorAll('button[data-more]').forEach(btn => btn.addEventListener('click', () => {
-    const k = btn.dataset.more, list = k === 'v' ? vh : ah;
-    document.getElementById(k === 'v' ? 'hv' : 'ha').insertAdjacentHTML('beforeend', list.slice(SHOW[k]).map(k === 'v' ? verse : art).join(''));
+    const k = btn.dataset.more, all = {v: vh, a: ah, d: dh}[k];
+    document.getElementById('h' + k).insertAdjacentHTML('beforeend', all.slice(SHOW[k]).map({v: x => verse(x), a: art, d: dverse}[k]).join(''));
     btn.remove();
   }));
 }
