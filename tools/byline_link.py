@@ -9,7 +9,7 @@ ORIG = re.compile(r'Mirrored from <a href="([^"]+)"')
 
 def apply_all():
     k = 0
-    for f in glob.glob(f'{D}/atc/*/index.html') + glob.glob(f'{D}/atc/*.htm'):
+    for f in glob.glob(f'{D}/atc/*/index.html'):
         s = open(f, encoding='utf-8').read()
         o = ORIG.search(s)
         if not o or o.group(1).rstrip('/') in ('https://www.atruechurch.info', 'http://www.atruechurch.info'): continue
