@@ -43,7 +43,8 @@ h2.t{font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;margin:36px 0
 .bk:hover{text-decoration:none;border-color:var(--acc)}
 .note-box{background:var(--warn);border-left:4px solid var(--acc2);padding:12px 16px;border-radius:6px;font-size:16px;line-height:1.55;margin:16px 0}
 /* book */
-.crumbs{font-size:15px;color:var(--mute);margin:38px 0 6px}
+/* Byline line: room under the header bar (22px was too tight, 38px too far: Daniel 2026-12-20) */
+.crumbs{font-size:15px;color:var(--mute);margin:28px 0 6px}
 h1.book{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(40px,6vw,60px);line-height:1.05;margin:4px 0 6px}
 .sub{font-style:italic;color:var(--mute);font-size:20px;margin:0 0 10px}
 .chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px;margin:16px 0 24px}
