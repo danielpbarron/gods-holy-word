@@ -1,7 +1,8 @@
 # Trackbacks on every article (Daniel, 2026-12-20). Each article page gets:
 #  - in <head>: pingback and webmention links and the Trackback RDF block, so other blogs find where to ping;
-#  - at the very end of the article (after its footnotes): a "Trackbacks" section naming the article's
-#    trackback address. atc/atc.js fills it with the trackbacks Daniel approved (from /api/trackbacks).
+#  - at the very end of the article (after its footnotes): a hidden "Trackbacks" section. atc/atc.js fills it
+#    with the trackbacks Daniel approved (from /api/trackbacks) and shows it only when there are some
+#    (Daniel 2026-12-20: no empty Trackbacks section).
 # The Worker (worker/index.js) takes the pings and holds them for Daniel's approval at /admin/trackbacks.
 # Safe to run again. Run on its own (python3 tools/trackbacks.py) or through tools/cachebust.py;
 # tools/claude_articles/common.py calls add() when it writes a Claude article.
@@ -31,7 +32,7 @@ def head(path, title):
 
 def section(path):
     ping = SITE + '/trackback' + quote(path, safe="/'")
-    return (f'<section class="trackbacks" data-trackbacks="{H.escape(path, quote=True)}" aria-label="Trackbacks">'
+    return (f'<section class="trackbacks" data-trackbacks="{H.escape(path, quote=True)}" aria-label="Trackbacks" hidden>'
             '<h3>Trackbacks</h3><div class="tblist"></div>'
             f'<p class="tburl">Linked to this article? Send a trackback to <span class="u">{H.escape(ping)}</span></p>'
             '</section>\n')

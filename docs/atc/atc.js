@@ -37,7 +37,7 @@
   fetch('/api/trackbacks?path=' + encodeURIComponent(sec.dataset.trackbacks))
     .then(r => r.ok ? r.json() : [])
     .then(list => {
-      if (!Array.isArray(list) || !list.length) { box.textContent = 'None yet.'; box.className = 'tblist none'; return; }
+      if (!Array.isArray(list) || !list.length) return;  // stays hidden when there are none
       const ul = document.createElement('ul');
       for (const t of list) {
         let u; try { u = new URL(t.source); } catch { continue; }
@@ -50,7 +50,9 @@
         if (t.excerpt) { const p = document.createElement('p'); p.textContent = t.excerpt; li.append(p); }
         ul.append(li);
       }
+      if (!ul.children.length) return;
       box.replaceChildren(ul);
+      sec.hidden = false;
     })
-    .catch(() => { box.textContent = 'None yet.'; box.className = 'tblist none'; });
+    .catch(() => {});
 })();
