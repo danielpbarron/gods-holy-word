@@ -1,0 +1,6 @@
+[
+  {"book": "john", "chapter": 15, "verse": 16,
+   "from": "but I choose you", "to": "but I chose you",
+   "date": "2026-12-20",
+   "note": "Darwin Fish's own correction (Greek ἐξελεξάμην, aorist), sent through Daniel. His printed PDF still reads 'choose'; apply this on every rebuild from the PDF."}
+]
