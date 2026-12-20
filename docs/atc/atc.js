@@ -30,8 +30,9 @@
     if (pop && (!e.target.closest('.pop') || e.target.closest('.pop a'))) close();
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
-  // "↩ back to text" at the end of each footnote (Daniel 2026-12-20), going to the note's marker like its number does.
-  // A note several markers point to lists them all ("↩ back to text: 1, 2"); the one the reader came from is bold.
+  // "↩ back to II. Two Men?" at the end of each footnote (Daniel 2026-12-20): the section heading each marker sits in
+  // ("text" before the first heading or in articles without sections). A note several markers point to lists them all,
+  // comma-separated, each going back to its own marker; the one the reader came from is bold.
   const marks = id => [...document.querySelectorAll(`sup.fn a[href="#${id}"]`)];
   const setCur = (id, el) => {
     const ms = marks(id), i = ms.indexOf(el);
@@ -42,9 +43,17 @@
     if (!n || note.querySelector('.fnback') || !document.getElementById(n.getAttribute('href').slice(1))) return;
     const ms = marks(note.id);
     ms.forEach((m, k) => { if (!m.id) m.id = n.getAttribute('href').slice(1) + '-' + (k + 1); });
+    const secs = [...document.querySelectorAll('.sec')].filter(h => !h.closest('.notes'));
+    const secOf = m => { let h = null; for (const x of secs) { if (x.compareDocumentPosition(m) & Node.DOCUMENT_POSITION_FOLLOWING) h = x; else break; } return h; };
+    const labs = ms.map(m => { const h = secOf(m); return h ? h.textContent.replace(/\s+/g, ' ').trim() : 'text'; });
+    // repeated labels get numbers ("text 1, text 2"; "II. Two Men? 1, II. Two Men? 2")
+    const cnt = {}, k2 = {}; labs.forEach(l => cnt[l] = (cnt[l] || 0) + 1);
+    const out = labs.map(l => cnt[l] > 1 ? `${l} ${k2[l] = (k2[l] || 0) + 1}` : l);
+    // a run of one label reads "text 1, 2" / "III. Washer's Bad Hermeneutics 1, 2, 3"
+    const shown = out.map((l, k) => k && labs[k] === labs[k - 1] ? l.slice(labs[k].length + 1) : l);
     const bk = document.createElement('span'); bk.className = 'fnback';
-    if (ms.length > 1) bk.innerHTML = '↩ back to text: ' + ms.map((m, k) => `<a href="#${m.id}">${k + 1}</a>`).join(', ');
-    else bk.innerHTML = `↩ <a href="${n.getAttribute('href')}">back to text</a>`;
+    const esc = t => t.replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'})[c]);
+    bk.innerHTML = '↩ back to ' + ms.map((m, k) => `<a href="#${m.id}">${esc(shown[k])}</a>`).join(', ');
     const box = note.matches('li') ? note.querySelector(':scope > div') : note;
     const last = box && box.lastElementChild;
     const at = last && last.matches('p') ? last : box;
