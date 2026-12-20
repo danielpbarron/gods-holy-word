@@ -67,6 +67,27 @@ def take_stamp(h):
     return h[:i] + body[:lo] + seg + body[hi:], label_stamp(m)
 
 
+# A bare date line opening an article ("July 2001", "12-21-93"): the date Darwin wrote it (Daniel 2026-12-20,
+# Calvinism & Arminianism). Shown on the byline as written, without "Updated".
+_DATE = (r'(?:(?P<mon>' + '|'.join(MONTHS) + r')\.?\s+(?:(?P<day>\d{1,2})(?:st|nd|rd|th)?,?\s+)?(?P<yr>\d{4})'
+         r'|(?P<m>\d{1,2})[-/](?P<d>\d{1,2})[-/](?P<y>\d{4}|\d{2}))')
+_INLINE = r'(?:\s|&nbsp;|<(?!/?(?:p|div|h\d|blockquote|img)\b)[^>]+>)*'
+BARE = re.compile(r'<(p|h[1-6]|div)\b[^>]*>' + _INLINE + _DATE + r'\.?' + _INLINE + r'</\1>\n?', re.I)
+
+
+def take_bare(h):
+    i = h.find('<div class="body">')
+    if i < 0: return h, None
+    m = BARE.search(h, i)
+    if not m or re.sub(r'<[^>]+>|&nbsp;|\s', '', h[i:m.start()]): return h, None  # only the article's first line
+    if m.group('mon'):
+        lab = m.group('mon').capitalize() + (f" {int(m.group('day'))}," if m.group('day') else '') + ' ' + m.group('yr')
+    else:
+        y = int(m.group('y')); y = y + (2000 if y < 50 else 1900) if y < 100 else y
+        lab = f"{MONTHS[int(m.group('m')) - 1]} {int(m.group('d'))}, {y}"
+    return h[:m.start()] + h[m.end():], lab
+
+
 def apply_all():
     dates = json.load(open(STATE)).get('updated', {}) if os.path.exists(STATE) else {}
     k = 0
@@ -80,6 +101,8 @@ def apply_all():
         t = s
         t, got = take_stamp(t)
         if got: lab = got
+        t, got = take_bare(t)
+        if got and not (lab and lab.startswith('Updated')): lab = got
         page = next((p for p in dates if os.path.splitext(p)[0] == name), None)
         if page: lab = label_iso(dates[page])
         t = SPAN.sub('', t)

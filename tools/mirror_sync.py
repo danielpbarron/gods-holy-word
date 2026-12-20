@@ -229,7 +229,7 @@ def check():
         # Darwin's edits since it was mirrored (plus fixes made by hand on the site, which Daniel accepts once)
         try: built = build(p, assets=False, flat=not f.endswith('/index.html'))[0]
         except Exception as e: print('could not rebuild', p, e); continue
-        import updated_date; built = updated_date.take_stamp(built)[0]  # the site shows Darwin's date line on the byline
+        import updated_date; built = updated_date.take_bare(updated_date.take_stamp(built)[0])[0]  # the site shows Darwin's date line on the byline
         mw, nw = page_words(open(f, encoding='utf-8').read()), page_words(built)
         if mw is None or nw is None: continue
         hs = [h for h in hunks(mw, nw) if h['sig'] not in st['accepted'].get(p, [])]
