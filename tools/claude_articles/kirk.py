@@ -22,6 +22,12 @@ def S(book, ch, v1, v2=None):
     if book in fslib.DARWIN: return darwin(book, ch, v1, v2)
     return rendering('', book, ch, v1, ref=f'{book} {ch}:{v1}' + (f'-{v2}' if v2 and v2 != v1 else ''))
 
+def own_note(html):
+    """A footnote of the article's own (not on a quoted verse); it joins the list at the end."""
+    common.NOTE_ID[0] += 1; nid = common.NOTE_ID[0]
+    common.ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(nid)}</a><div><p data-own="1">{html}</p></div></li>')
+    return f'<sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(nid)}</a></sup>'
+TPUSA = 'https://www.tpusa.com/'
 MAHER = 'https://singjupost.com/transcript-charlie-kirks-interview-on-club-random-w-bill-maher-podcast/'
 MAHERL = 'Charlie Kirk, <i>Club Random</i> with Bill Maher, April 21, 2025'
 PETER = 'https://singjupost.com/transcript-charlie-kirks-interview-on-the-dr-jordan-b-peterson-podcast/'
@@ -45,7 +51,7 @@ BRANDL = 'Charlie Kirk to Russell Brand, 2024, as quoted by Fox News'
 MCCOY = 'https://www.foxnews.com/lifestyle/who-pastor-rob-mccoy-charlie-kirks-pastor-delivers-emotional-tribute-memorial'
 
 Q(S('Matthew', 7, 21, 23))
-P('Charlie Kirk founded Turning Point USA in 2012, when he was eighteen, and in time became one of the best known Christians in America. '
+P('Charlie Kirk founded <a href="' + TPUSA + '">Turning Point USA</a> in 2012, when he was eighteen,' + own_note('Turning Point USA is a 501(c)(3) non-profit organization headquartered in Phoenix, Arizona. Its website says its mission is "to identify, educate, train, and organize Americans to champion the principles of fiscal responsibility, free markets, and limited government," and that Kirk built it "to win the American Culture War by instilling a love for conservatism, faith, family, and America in the hearts of the youth." It claims a presence on over 6,200 high school and college campuses, and its Turning Point Faith branch works with churches and pastors. An archived copy of the website is at <a href="https://archive.is/newest/' + TPUSA + '">archive.is</a>.') + ' and in time became one of the best known Christians in America. '
   'On September 10, 2025, he was shot and killed while speaking at Utah Valley University. Since then many have asked whether he went to heaven. '
   'Scripture says that "it is appointed to men once to die, and after this judgment" (' + r('Hebrews', 9, 27) + '), and that judgment belongs to God. '
   'But God has also told us how to tell a true faith from a false one. The Lord said of false prophets, "from their fruits you will know them" (' + r('Matthew', 7, 16) + '), '
