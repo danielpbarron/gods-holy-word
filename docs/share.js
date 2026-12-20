@@ -82,3 +82,18 @@
     })();
   }
 })();
+// iPhone (Daniel 2026-12-20): typing in the header search box on a scrolled-down page nudged the page up about half a
+// line per letter. The box sits in the sticky header, and the phone's browser keeps "scrolling it into view" on each
+// keystroke although it is already in view. Undo such small scrolls that come right after a keystroke.
+(() => {
+  const q = document.getElementById('q'); if (!q) return;
+  let y = null, until = 0;
+  const mark = () => { y = scrollY; until = Date.now() + 500; };
+  q.addEventListener('beforeinput', mark);
+  q.addEventListener('keydown', mark);
+  q.addEventListener('pointerdown', mark); // tapping into the box did the same once
+  q.addEventListener('blur', () => { y = null; });
+  addEventListener('scroll', () => {
+    if (y !== null && Date.now() < until && (document.activeElement === q || Date.now() < until) && scrollY !== y && Math.abs(scrollY - y) < 120) scrollTo(scrollX, y);
+  }, {passive: true});
+})();
