@@ -2,7 +2,8 @@
 // browser (localStorage "ghw-mine"); nothing is sent anywhere, and no one else can see it.
 // - Select words in Scripture or an article: highlight them (four colors), add a note, or bookmark that line.
 // - "Bookmark" beside a page's breadcrumbs saves the whole page.
-// - "My Notes" in the header lists everything, with a backup download and restore.
+// - The home page shows the latest six; its "Open My Notes" link lists everything, with a backup download and restore
+//   (Daniel 2026-12-20: no My Notes link in the header).
 // Saved places are found again by their words (with the words around them), like share.js's links.
 (() => {
   if (!window.localStorage || !document.querySelector) return;
@@ -129,7 +130,7 @@
     const items = all().sort((a, b) => b.t - a.t); const N = 6;
     const html = `<h2 class="t">My Notes</h2>` + (items.length
       ? `<ul class="mine-cards">${items.slice(0, N).map(x => row(x, true)).join('')}</ul><p class="more"><a href="#" class="mine-link">${items.length > N ? `See all ${items.length}` : 'Open My Notes'}</a> <span>Saved only in this browser. No one else can see them.</span></p>`
-      : `<p class="empty">Select any words in Scripture or an article to highlight them, write a note on them, or bookmark that line. They will show here, saved only in this browser, where no one else can see them.</p>`);
+      : `<p class="empty">Select any words in Scripture or an article to highlight them, write a note on them, or bookmark that line. They will show here, saved only in this browser, where no one else can see them. <a href="#" class="mine-link">Restore a backup</a></p>`);
     if (old && old.dataset.h === html) return;
     const box = old || document.createElement('section');
     box.className = 'mine-home mine-x'; box.dataset.h = html; box.innerHTML = html;
@@ -361,11 +362,6 @@
   window.addEventListener('storage', e => { if (e.key === KEY) { draw(); if (panel) renderPanel(); } });
 
   // ---------- header link and styles ----------
-  function headerLink() {
-    const b = document.querySelector('header.top .bar'); if (!b || b.querySelector('.mine-link')) return;
-    const a = document.createElement('a'); a.href = '#'; a.className = 'mine-link'; a.textContent = 'My Notes';
-    const f = b.querySelector('form'); f ? b.insertBefore(a, f) : b.appendChild(a);
-  }
   const css = document.createElement('style');
   css.textContent = `
 mark.mine-hl{color:inherit;border-radius:2px;cursor:pointer;padding:0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -424,7 +420,6 @@ html.mine-open{overflow:hidden}
 @media print{.mine-x,.mine-ui{display:none!important}mark.mine-hl{background:none}}
 `;
   document.head.appendChild(css);
-  headerLink();
   watch();
   draw();
 })();
