@@ -161,3 +161,4 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 
 /* Legend matches the book list: upright = Darwin, italic = Claude (Daniel 2026-12-19) */
 .legend b{font-weight:600;color:var(--ink)}.read.books .legend,.hero .legend{justify-content:center;text-align:center}
+.hero p.aidl{font-size:14px;color:var(--mute)}

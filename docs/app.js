@@ -69,6 +69,7 @@ function home() {
     <p class="legend"><span><b>Upright names</b>: Darwin Fish's translation</span><span><b><i>Italic names</i></b>: Claude's rendering in his style</span></p>
     <p><a class="btn" href="#genesis-1" style="display:inline-flex;align-items:center">Begin at Genesis 1</a> &nbsp; <a href="#matthew-1">Matthew 1</a></p>
     <p><a class="btn dcbtn" href="${DISCORD_INVITE}" target="_blank" rel="noopener">${DISCORD_ICON}<span class="lg">Add this translation to your Discord server</span><span class="sm">Add to your Discord server</span></a></p>
+    <p class="aidl">Load the whole translation with its footnotes into an AI: <a href="download/gods-holy-word.txt" download>text file</a> (9 MB) · <a href="download/gods-holy-word.zip">zip</a> (3 MB) · <a href="#about">more about the file</a></p>
   </div>
   <a class="scroll" href="#genesis-1-1" style="color:inherit;text-decoration:none">
     <span class="he" lang="he" dir="rtl">בְּרֵאשִׁית בָּרָא אֱלֹהִים</span>
@@ -105,6 +106,9 @@ function about() {
   <p>Volume 1 closes with the appendix "He is Holy Gods." Darwin Fish publishes it on his site; read the <a href="atc/heisholygods/">mirrored copy here</a> or the original at <a href="https://www.atruechurch.info/heisholygods.html">atruechurch.info/heisholygods.html</a>.</p>
   <h2 class="t">Discord bot</h2>
   ${discordBox()}
+  <h2 class="t">Download for AI</h2>
+  <p>The whole translation with every footnote is offered as one plain text file, ready to load into an AI (for example as a source in ChatGPT, Claude or NotebookLM) or any other software. At the top it says who wrote which books: Darwin Fish's books and Claude's renderings are named on every book, chapter and footnote list. Each verse is on its own line with its full reference, the footnotes follow each chapter, and the Hebrew and Greek are real text. It is about 1.5 million words, too long to paste into a single chat, so upload it as a file.</p>
+  <ul class="dl"><li><a href="download/gods-holy-word.txt" download>gods-holy-word.txt</a> (9 MB, all 66 books)</li><li><a href="download/gods-holy-word.zip">gods-holy-word.zip</a> (the same file zipped, 3 MB)</li><li><a href="download/gods-holy-word-by-book.zip">gods-holy-word-by-book.zip</a> (one text file per book, 3 MB, for tools that limit file size)</li></ul>
   <h2 class="t">Claude's renderings</h2>
   <div class="note-box">The books Darwin has not yet translated (1 Chronicles through Malachi, and 1 Corinthians through Revelation) are Claude's renderings, written to follow the conventions of his translation as closely as possible: the Hebrew and Greek word order, "Gods" for אֱלֹהִים, "Yehvah," "Joshua," lowercase pronouns for God, and footnotes on the original words in his manner. Each book opens with a note on how it was made. They are not Darwin Fish's translation and should not be quoted as his work.</div>
   <p>The <a href="atc/articles/">articles from atruechurch.info</a> are mirrored on this site, and footnotes that name an article link to the mirrored copy.</p>
