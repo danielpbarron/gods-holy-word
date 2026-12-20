@@ -37,3 +37,4 @@
 .art .correction p{margin:0;text-wrap:balance}
 .art .correction a{color:#06114b;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
 .art .correction .nw{white-space:nowrap}
+@media(max-width:600px){.art .correction{padding:12px 10px}.art .correction p{text-wrap:pretty}}
