@@ -325,7 +325,14 @@ const QUOTE = /["“”„]([^"“”„]*)["“”„]?/g;
 const terms = q => {
   const out = new Map();
   for (const m of q.matchAll(QUOTE)) { const t = fold(m[1]).trim(); if (t) out.set('w' + t, {t, w: true}); }
-  for (const t of fold(q.replace(QUOTE, ' ')).split(' ')) if (t && !out.has('w' + t)) out.set('p' + t, {t, w: false});
+  // words with an apostrophe (Daniel 2026-12-20: "God's love" matched "Gods"): a possessive finds the word itself,
+  // whole (God's -> God and God's, not Gods); other ones are found as typed (don't)
+  const rest = q.replace(QUOTE, ' ').replace(/[\p{L}\p{N}]+(?:['’‘][\p{L}\p{N}]+)+/gu, m => {
+    const pos = /['’‘]s$/i.test(m), t = fold(pos ? m.slice(0, -2) : m).trim();
+    if (t && !out.has('w' + t)) out.set('w' + t, {t, w: true});
+    return ' ';
+  });
+  for (const t of fold(rest).split(' ')) if (t && !out.has('w' + t)) out.set('p' + t, {t, w: false});
   return [...out.values()];
 };
 // a search term as a regular expression on the original text (a quoted fragment allows any spaces or punctuation between its words)
@@ -521,7 +528,12 @@ async function searchView(r) {
     sq = fx.q; ts = terms(sq);
     spell = `<p class="spell">Showing results for <a href="#search=${encodeURIComponent(sq)}">${fx.html}</a>. Search instead for <a href="#search=${encodeURIComponent(fx.orig)}">${esc(fx.orig)}</a>.</p>`;
   }
+  // Scripture results, closest first (Daniel 2026-12-20): the words as typed, then the longest run of them standing
+  // together in order, then Bible order
+  const qw = fold(sq.replace(/["“”„]/g, ' ')).trim().split(' '), phr = ' ' + qw.join(' ') + ' ';
   const vh = V.v.filter(x => ts.every(t => has(x[4], t)));
+  if (qw.length > 1) vh.splice(0, vh.length, ...vh.map((x, i) => ({x, i, p: x[4].includes(phr) ? 1 : 0, r: run(x[4], qw)}))
+    .sort((a, b) => b.p - a.p || b.r - a.r || a.i - b.i).map(o => o.x));
   const ah = A.filter(a => ts.every(t => has(a.ft, t) || has(a.fx, t)))
     .map(a => ({a, ...closeness(a, ts, sq), s: ts.reduce((n, t) => n + count(a.fx, t) + 20 * count(a.ft, t), 0)}))
     .sort((p, q) => q.ph - p.ph || q.near - p.near || q.ti - p.ti || p.pos - q.pos || p.w - q.w || q.s - p.s).map(p => p.a);
