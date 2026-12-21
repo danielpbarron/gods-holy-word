@@ -7,7 +7,9 @@
 # (tools/kjv_modern.py, Daniel 2026-12-20; shown to readers as "KJV (in modern words)") (see /mnt/project-files/sources/README.md).
 # Not the NKJV (copyrighted, and Bible Gateway forbids bulk copying), not the ESV or Jubilee 2000
 # (Daniel's personal copies), not the Douay-Rheims (Vulgate numbering, so its verses don't line up).
-# The reader never sees these translations' text: for each verse and translation the file keeps only
+# The reader never sees these translations' text. The KJV column (public domain) is the whole verse's words in order,
+# folded, so a quoted phrase can be matched in KJV word order ("the Lord is a man" -> Exodus 15:3). For the others
+# the file keeps only
 # the words that translation uses there and this site's verse doesn't, folded like the search does
 # (lowercase, no accents or punctuation), each word once, in alphabetical order. That's enough to
 # tell which verse a reader means, not something you can read the verse from.
@@ -91,6 +93,9 @@ def build():
             t = tr[n].get(key)
             if t is not None:
                 found[n] += 1
+            if n == 'KJV':  # the whole verse, in order, so the site can match a phrase as the KJV words it
+                row.append(' '.join(fold(t)) if t else '')
+                continue
             ws = set(fold(t)) if t else set()
             if n == names[1]:  # stored as only the words it adds to the KJV's (the site puts the two together)
                 ws = modern(ws) - ws
