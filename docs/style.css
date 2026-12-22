@@ -45,6 +45,10 @@ h2.t{font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;margin:36px 0
 /* book */
 /* Byline line: room under the header bar (22px was too tight, 38px too far: Daniel 2026-12-20) */
 .crumbs{font-size:15px;color:var(--mute);margin:28px 0 6px}
+/* Articles: where the text sits 16px from the screen's edge, the byline's letters also start 16px under the header bar
+   (9px margin + the space above the letters in the line); it breaks between its parts, not inside one (Daniel 2026-12-22) */
+@media(max-width:792px){.read.art .crumbs{margin-top:9px}}
+.crumbs :is(.bp,.upd){display:inline-block}
 h1.book{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(40px,6vw,60px);line-height:1.05;margin:4px 0 6px}
 .sub{font-style:italic;color:var(--mute);font-size:20px;margin:0 0 10px}
 .chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px;margin:16px 0 24px}
