@@ -216,7 +216,7 @@
   // iPhone: the first tap after selecting text can be eaten (it closes the system's copy menu, and no click
   // follows), and the selection can collapse before the click. So the bar's and card's buttons act on the
   // pointer being lifted from the same button, with the selection taken when it was pressed (Daniel 2026-12-20).
-  let press = null, pressSel = null, tapped = 0;
+  let press = null, pressSel = null, tapped = 0, tapAt = null;
   function place(el, rect) {
     document.body.appendChild(el);
     const w = el.offsetWidth, vw = document.documentElement.clientWidth;
@@ -225,6 +225,30 @@
     const h = el.offsetHeight, below = rect.bottom + 10 + h <= window.innerHeight || rect.top - 10 - h < 0;
     el.style.top = (window.scrollY + (below ? rect.bottom + 10 : rect.top - 10 - h)) + 'px';
   }
+  // Phones and tablets show their own copy menu right beside the selected words (above or below them), over the
+  // page, so there the bar keeps away from the words: at the bottom of the screen, or under the header when the
+  // selection ends down there (Daniel 2026-12-22).
+  let touch = matchMedia('(pointer: coarse)').matches;
+  function dock() {
+    const s = getSelection(); if (!bar || !s.rangeCount || s.isCollapsed) return;
+    if (!bar.isConnected) document.body.appendChild(bar);
+    bar.classList.add('dock');
+    const vv = window.visualViewport || {offsetTop: 0, offsetLeft: 0, width: innerWidth, height: innerHeight};
+    const rects = s.getRangeAt(0).getClientRects(); if (!rects.length) return;
+    const h = bar.offsetHeight, head = document.querySelector('header.top');
+    const start = rects[0].top, end = rects[rects.length - 1].bottom;
+    const top = Math.max(vv.offsetTop, head ? head.getBoundingClientRect().bottom : 0) + 8;
+    const bottom = vv.offsetTop + vv.height - h - 14;
+    const MENU = 80, HANDLE = 24; // room for the phone's menu above the words, and for the drag handle below them
+    const up = end + HANDLE > bottom && start - MENU > top + h;
+    bar.style.top = (up ? top : bottom) + 'px';
+    bar.style.left = Math.max(vv.offsetLeft + 8, vv.offsetLeft + (vv.width - bar.offsetWidth) / 2) + 'px';
+  }
+  let docking = 0;
+  const redock = () => { if (bar && bar.classList.contains('dock') && !docking) docking = requestAnimationFrame(() => { docking = 0; dock(); }); };
+  window.addEventListener('scroll', redock, {passive: true});
+  window.addEventListener('resize', redock);
+  if (window.visualViewport) { visualViewport.addEventListener('resize', redock); visualViewport.addEventListener('scroll', redock); }
   function hideBar() { if (bar) { bar.remove(); bar = null; sel = null; } }
   function closeCard() {
     if (!card) return;
@@ -261,6 +285,8 @@
       bar.innerHTML = COLORS.map(([c, n]) => `<button type="button" class="sw mine-c-${c}" data-hl="${c}" title="Highlight ${n.toLowerCase()}" aria-label="Highlight ${n.toLowerCase()}"></button>`).join('') +
         `<button type="button" class="tx" data-act="note">${PEN}<span>Note</span></button><button type="button" class="tx" data-act="bm">${RIBBON}<span>Bookmark</span></button><button type="button" class="tx" data-act="link">${LINK}<span>${LINKTXT()}</span></button>`;
     }
+    if (touch) { dock(); return; }
+    bar.classList.remove('dock');
     const rects = range.getClientRects(); const last = rects[rects.length - 1] || range.getBoundingClientRect();
     place(bar, last);
   }
@@ -286,6 +312,7 @@
   }
   document.addEventListener('selectionchange', () => { clearTimeout(showBar.t); showBar.t = setTimeout(showBar, 300); });
   document.addEventListener('pointerdown', e => {
+    touch = e.pointerType ? e.pointerType !== 'mouse' : touch;
     const b = e.target.closest('.mine-bar button, .mine-card button');
     if (b) { press = b; pressSel = sel; e.preventDefault(); return; }
     if (e.target.closest('.mine-bar')) { e.preventDefault(); return; }
@@ -295,9 +322,16 @@
     const b = press; press = null;
     if (!b || e.target.closest('button') !== b) return;
     if (b.closest('.mine-bar') && !sel) sel = pressSel;
-    tapped = Date.now(); onTap(e);
+    tapped = Date.now(); tapAt = [e.clientX, e.clientY]; onTap(e);
   });
   document.addEventListener('pointercancel', () => { press = null; });
+  // the bar is gone by the time the same tap's click comes, so that click would land on whatever was under the bar
+  // (a link there opened): drop it
+  document.addEventListener('click', e => {
+    if (!tapAt || Date.now() - tapped > 700) return;
+    const same = Math.abs(e.clientX - tapAt[0]) < 12 && Math.abs(e.clientY - tapAt[1]) < 12; tapAt = null;
+    if (same && !e.target.closest('.mine-ui')) { e.preventDefault(); e.stopPropagation(); }
+  }, true);
   document.addEventListener('click', e => {
     // already done when the pointer was lifted
     if (e.target.closest('.mine-bar button, .mine-card button') && Date.now() - tapped < 1000) return;
@@ -438,6 +472,7 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-ui .sw.on{box-shadow:0 0 0 2px var(--paper),0 0 0 4px #630000}
 .mine-bar .tx{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 9px;border:1px solid var(--rule);border-radius:7px;background:none;cursor:pointer;font-weight:600;color:var(--ink)}
 .mine-bar .tx svg{width:12px;height:13px;color:#630000}.mine-bar .tx[data-act=link] svg{width:14px;height:14px}.mine-bar .tx:hover,.mine-ui .sw:hover{border-color:var(--acc)}
+.mine-bar.dock{position:fixed;width:max-content}
 .mine-card{width:min(340px,calc(100vw - 16px));padding:10px 12px}
 .mine-card .hd{display:flex;align-items:center;gap:4px;color:var(--mute)}.mine-card .hd b{color:var(--ink)}
 .mine-ui .x{margin-left:auto;border:0;background:none;font-size:22px;line-height:1;cursor:pointer;color:var(--mute);padding:0 4px}
