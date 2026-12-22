@@ -3,7 +3,7 @@
 #  - Scripture references linked to the site's chapters (../index.html#book-ch-v)
 import re, sys, glob, os, difflib
 sys.path.insert(0, '/home/user/gods-holy-word/tools')
-import refs
+import refs, exact
 from bs4 import BeautifulSoup, NavigableString
 
 OUT = '/home/user/gods-holy-word/docs/atc'
@@ -577,7 +577,7 @@ def join_split_bigs(body):
 
 def main():
     report = []
-    for f in sorted(glob.glob(f'{OUT}/*.html')):
+    for f in sorted(exact.skip(glob.glob(f'{OUT}/*.html'))):
         process_file(f, report)
     for r in report: print(*r)
     print('quotes split:', sum(x[1] for x in SPLIT), 'in', sum(1 for x in SPLIT if x[1]), 'pages')

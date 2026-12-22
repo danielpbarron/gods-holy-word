@@ -5,6 +5,7 @@
 # Run on its own (python3 tools/searchbox.py) or through tools/cachebust.py, which calls it;
 # tools/claude_articles/common.py calls add() when it writes an article.
 import glob, os, re
+import exact
 
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs'))
 PLACEHOLDER = 'Search, or Joshua 24:19'
@@ -39,7 +40,7 @@ def add(html, root=None, reader=False):
 
 def apply_all():
     k = 0
-    for page in glob.glob(f'{D}/**/*.html', recursive=True):
+    for page in exact.skip(glob.glob(f'{D}/**/*.html', recursive=True)):
         s = open(page, encoding='utf-8').read()
         rel = os.path.relpath(page, D)
         t = add(s, reader=rel in ('index.html', '404.html'))

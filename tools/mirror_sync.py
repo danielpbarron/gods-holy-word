@@ -120,9 +120,7 @@ def orig_text_words(b):
     for t in soup(['script', 'style', 'map', 'noscript', 'head']): t.decompose()
     return clean_words(words(soup.get_text(' ')))
 
-# Pages kept as exact copies of Darwin's originals (Daniel 2026-12-20): mostly other groups' pages he saved to quote.
-EXACT = {'catholicparable1.htm', 'catholicparable2.htm', 'elohim3.htm', 'falsewine2.htm', 'lutheransuicide.htm',
-         'macsuicide.htm', 'stinkychick.htm'}
+from exact import EXACT  # pages kept as exact copies of Darwin's originals
 
 def exact_words(b):
     from bs4 import BeautifulSoup

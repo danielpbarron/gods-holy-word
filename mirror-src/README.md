@@ -31,7 +31,8 @@ him decide (update the mirror, or keep it as it is).
 
 ## Exact copies
 
-Seven pages are kept as exact copies of Darwin's files, not restyled (Daniel 2026-12-20): catholicparable1.htm,
-catholicparable2.htm, elohim3.htm, falsewine2.htm, lutheransuicide.htm, macsuicide.htm, stinkychick.htm (EXACT in
-mirror_sync.py). Most are other groups' pages Darwin saved to quote. `check` compares them byte for byte and shows
-any word changes; `update` copies Darwin's file as it is. Don't run site-wide tools over docs/atc/*.htm.
+Eight pages are kept as exact copies of Darwin's files, not restyled (Daniel 2026-12-20, falsewine3 2026-12-22): catholicparable1.htm,
+catholicparable2.htm, elohim3.htm, falsewine2.htm, falsewine3.html, lutheransuicide.htm, macsuicide.htm, stinkychick.htm (EXACT in
+tools/exact.py). Most are other groups' pages Darwin saved to quote. `check` compares them byte for byte and shows
+any word changes; `update` copies Darwin's file as it is. They aren't on the Articles list. Site-wide tools must
+leave them alone (exact.skip()).

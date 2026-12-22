@@ -2,6 +2,7 @@
 # atc/hank/ (Daniel's ask). atc/hank.html stays as a small page that forwards to atc/hank/ (old links keep working).
 # Run after mirror2.py and data_sections.py; running it again changes nothing.
 import glob, hashlib, json, os, re, urllib.parse
+import exact
 from bs4 import BeautifulSoup
 
 D = '/home/user/gods-holy-word/docs'
@@ -19,7 +20,7 @@ def is_stub(path):
     with open(path, encoding='utf-8') as f: head = f.read(400)
     return MARK in head or 'http-equiv="refresh"' in head
 
-pages = sorted(os.path.basename(p) for p in glob.glob(f'{A}/*.html'))
+pages = sorted(os.path.basename(p) for p in exact.skip(glob.glob(f'{A}/*.html')))
 # pages that only forward somewhere (home.html, index.html -> articles.html) forward to that page's folder
 fwd = {}
 for p in pages:

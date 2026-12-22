@@ -4,6 +4,7 @@
 # (Daniel spotted one on Driscoll, 2026-12-19). This removes every blockquote that holds no text
 # and no image or media. Safe to run again. Run on its own or through tools/cachebust.py.
 import glob, os, re
+import exact
 
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs'))
 # innermost blockquote (no nested blockquote) whose content is only tags without media, spaces, &nbsp;
@@ -20,7 +21,7 @@ def clean(html):
 
 def apply_all():
     n = 0
-    for page in glob.glob(f'{D}/atc/**/*.html', recursive=True) + glob.glob(f'{D}/claude/**/*.html', recursive=True):
+    for page in exact.skip(glob.glob(f'{D}/atc/**/*.html', recursive=True)) + glob.glob(f'{D}/claude/**/*.html', recursive=True):
         s = open(page, encoding='utf-8').read()
         t = clean(s)
         if t != s:
