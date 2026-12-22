@@ -1,6 +1,6 @@
 # Builds docs/claude/charlie-kirk/index.html (old address docs/claude/e71afd7588/ forwards here): "Charlie Kirk Is In Hell", an article by Claude in the manner of
 # Darwin Fish's articles, at Daniel's request (2026-12-20), weighing Charlie Kirk's own recorded words against Scripture.
-# Published at an unguessable address and kept out of search engines (Daniel: "publish it with a hidden url").
+# Listed under False Teachers as "Charlie Kirk" (Daniel 2026-12-22); first published unlisted.
 # Every Kirk quotation is copied word for word from the page it links to (read 2026-12-20).
 import os, re, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -205,5 +205,4 @@ write(SLUG, 'Charlie Kirk Is In Hell',
 
 p = f'{common.ROOT}/claude/{SLUG}/index.html'
 s = fslib.linkify(open(p, encoding='utf-8').read())
-s = s.replace('<meta charset="utf-8"/>', '<meta charset="utf-8"/>\n<meta content="noindex, nofollow" name="robots"/>', 1)
 open(p, 'w', encoding='utf-8').write(s)
