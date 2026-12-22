@@ -68,11 +68,11 @@ def take_stamp(h):
 
 
 # A bare date line opening an article ("July 2001", "12-21-93"): the date Darwin wrote it (Daniel 2026-12-20,
-# Calvinism & Arminianism). Shown on the byline as written, without "Updated".
-_DATE = (r'(?:(?P<mon>' + '|'.join(MONTHS) + r')\.?\s+(?:(?P<day>\d{1,2})(?:st|nd|rd|th)?,?\s+)?(?P<yr>\d{4})'
+# Calvinism & Arminianism), also in parentheses ("(April 2001)", Daniel 2026-12-22, Charles Spurgeon). Shown on the byline as written, without "Updated".
+_DATE = (r'(?:(?P<mon>' + '|'.join(MONTHS) + r')[.,]?\s+(?:(?P<day>\d{1,2})(?:st|nd|rd|th)?,?\s+)?(?P<yr>\d{4})'
          r'|(?P<m>\d{1,2})[-/](?P<d>\d{1,2})[-/](?P<y>\d{4}|\d{2}))')
 _INLINE = r'(?:\s|&nbsp;|<(?!/?(?:p|div|h\d|blockquote|img)\b)[^>]+>)*'
-BARE = re.compile(r'<(p|h[1-6]|div)\b[^>]*>' + _INLINE + _DATE + r'\.?' + _INLINE + r'</\1>\n?', re.I)
+BARE = re.compile(r'<(p|h[1-6]|div)\b[^>]*>' + _INLINE + r'\(?' + _DATE + r'\)?\.?' + _INLINE + r'</\1>\n?', re.I)
 
 
 def take_bare(h):
