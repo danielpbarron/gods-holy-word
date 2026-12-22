@@ -239,6 +239,8 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
     import sections as _sections
     page = _sections.mark(page)
     page = whole_range(page)
+    import byline_parts
+    page = byline_parts.mark(page)
     import hostmove
     page = hostmove.add(page)
     import searchbox
