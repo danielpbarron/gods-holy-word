@@ -17,7 +17,11 @@ Everything served is in `docs/` (a static site, no build step needed to host it)
 - `sprites/<book>.webp`: Hebrew words from a few of Darwin's footnotes, cropped from the printed
   volumes because the PDF's text layer loses their vowel points.
 
-To publish with GitHub Pages: Settings → Pages → Source "Deploy from a branch" → `main` / `/docs`.
+The site is live at https://holygods.org. Cloudflare Workers builds it from `main` on every push
+(settings in `wrangler.jsonc`), so merging publishes. The old GitHub Pages address forwards there.
+
+The Discord links on the home and About pages are the `DISCORD_*` constants in `docs/app.js`: `DISCORD_INVITE`
+adds the bot to someone's server, and `DISCORD_SERVER` is the invite to our own server.
 
 ## How the data was made (`tools/`)
 
