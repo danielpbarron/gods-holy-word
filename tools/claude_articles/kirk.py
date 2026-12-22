@@ -8,15 +8,34 @@ from common import *
 import common, fslib
 
 SLUG = 'charlie-kirk'  # was e71afd7588 (now a forwarding stub)
-UPDATED = 'December 20, 2026'
+UPDATED = 'December 21, 2026'
 
 def frag(url, words): return url + '#:~:text=' + urllib.parse.quote(words, safe='')
+# Daniel 2026-12-20: quotes from recorded audio link to a short clip of the words themselves, cut from the episode
+# (Claude's own Whisper transcripts: /mnt/project-files/charlie-kirk/transcripts/). Podcast files carry
+# different inserted ads per download, so a timestamp in the original would not land reliably.
+CLIPS = [  # (opening words of the quote, clip file in docs/claude/charlie-kirk/audio/)
+    ('Grace would be Jesus', 'grace'), ('I mean, I still had to make the decision', 'decision'),
+    ('But let me first say', 'mary'), ('I think that we, as Evangelicals', 'mary'),
+    ('This is not a major issue', 'ecumenical'), ('Catholicism goes way too far', 'ecumenical'), ('sinful like all the rest', 'ecumenical'), ("we're very ecumenical", 'ecumenical'),
+    ('So I get asked all the time', 'ancient-churches'), ('find yourself back to church', 'young-men'),
+    ('do what the church tells you', 'young-men'), ("That means you're a true Christian", 'true-christian'),
+    ("That's why you're a good Christian", 'good-christian'), ('And I think young people want', 'unchanging-church'),
+    ("Like, if you're a Catholic father", 'catholic-father'), ('for courage for my faith', 'remembered'),
+    ('you presented it in a way', 'peterson'),
+]
+def clip(text):
+    for start, f in CLIPS:
+        if text.replace("\\'", "'").startswith(start): return f'audio/{f}.mp3'
+    return None
 def kq(text, url, label, words=None):
-    """A block quotation of Kirk, linked to the place it is found on its source page."""
+    """A block quotation of Kirk, linked to a clip of him saying it, or else to the place it is found on its source page."""
+    c = clip(text)
+    if c: return f'<blockquote class="tp"><p>{text} ({label} · <a href="{c}">listen</a>)</p></blockquote>'
     return f'<blockquote class="tp"><p>{text} (<a href="{frag(url, words or text[:60])}">{label}</a>)</p></blockquote>'
 def il(text, url, words=None):
-    """An inline quotation of Kirk, linked to its source."""
-    return f'"<a href="{frag(url, words or text)}">{text}</a>"'
+    """An inline quotation of Kirk, linked to a clip of him saying it, or else to its source."""
+    return f'"<a href="{clip(text) or frag(url, words or text)}">{text}</a>"'
 def A(page, name, anchor=''): return f'<a href="../../atc/{page}/{anchor}">{name}</a>'
 def S(book, ch, v1, v2=None):
     if book in fslib.DARWIN: return darwin(book, ch, v1, v2)
@@ -40,7 +59,7 @@ TUCKL = 'Charlie Kirk with Tucker Carlson, 2024, replayed on <i>The Tucker Carls
 SUMMIT = 'https://churchleaders.com/news/451741-charlie-kirk-exhorts-church-leaders-at-sold-out-tpusa-faith-pastors-summit-if-you-love-god-you-must-hate-evil.html'
 SUMMITL = 'Charlie Kirk, TPUSA Faith Pastors Summit, May 2023, as reported by ChurchLeaders'
 MARY = 'https://www.churchpop.com/charlie-kirk-said-mary-is-the-solution-to-toxic-feminism-in-america-we-dont-talk-about-mary-enough/'
-MARYL = 'Charlie Kirk, <i>The Charlie Kirk Show</i>, July 16, 2025, as transcribed by ChurchPOP'
+MARYL = 'Charlie Kirk, <i>The Charlie Kirk Show</i>, "Ask Charlie Anything 231," July 21, 2025'
 MASS = 'https://crisismagazine.com/opinion/conservatisms-inevitable-conversion-to-catholicism'
 MASSL = 'Charlie Kirk, interview with Church Militant, 2021, as quoted by <i>Crisis Magazine</i>'
 UVU = 'https://www.aol.com/articles/tyler-robinson-raised-mormon-allegedly-174723408.html'
@@ -90,9 +109,13 @@ P('A man does believe, and he does choose, but the choice is caused by God. As D
 
 H('III', 'Mary And The Mass')
 P('In July 2025, two months before he died, Kirk said on his show,')
-Q(kq('But let me first say, I think we as Protestants and Evangelicals under-venerate Mary. She was very important. She was a vessel for our Lord and Savior.', MARY, MARYL, 'But let me first say'))
-Q(kq('I think that we, as Evangelicals and Protestants, we\'ve overcorrected. We don\'t talk about Mary enough. We don\'t venerate her enough. Mary was clearly important to early Christians. There\'s something there. In fact, I believe one of the ways that we fix toxic feminism in America is that Mary is the solution.', MARY, MARYL, 'overcorrected'))
-P('Scripture never tells anyone to venerate Mary. When a woman blessed the womb that bore the Lord, He turned the praise away from His mother:')
+Q(kq('But let me first say, I think we as Protestants and Evangelicals under venerate Mary. She was very important. She was a vessel for our Lord and Savior.', MARY, MARYL, 'But let me first say'))
+Q(kq('I think that we, as Evangelicals and Protestants, we\'ve over-corrected. We don\'t talk about Mary enough, we don\'t venerate her enough. Mary was clearly important to early Christians. There\'s something there. In fact, I believe one of the ways that we fix toxic feminism in America is Mary is the solution.', MARY, MARYL, 'overcorrected'))
+P('In the same answer he said that ' + il('Catholicism goes way too far', MARY) + ', that Mary was ' + il('sinful like all the rest of us', MARY) + ', and that he could not enter a faith that holds anyone but Christ to be without sin. Yet he went on,')
+Q(kq('This is not a major issue for me between me getting along with Catholics, me loving Catholics, me thinking that Catholics are doing a great job for the planet and for the world', MARY, MARYL, 'This is not a major issue'))
+P('and a moment later, ' + il('we\'re very ecumenical. I just want to say again, Catholics are just fabulous in so many different ways.', MARY) + ' '
+  'So his quarrel with Rome over Mary was a matter of degree, and not one that kept him from calling Rome\'s people fabulous. '
+  'Scripture never tells anyone to venerate Mary. When a woman blessed the womb that bore the Lord, He turned the praise away from His mother:')
 Q(S('Luke', 11, 27, 28))
 Q(S('Mark', 3, 33, 35))
 Q(S('Acts', 4, 12))
@@ -110,9 +133,9 @@ Q(S('1 John', 5, 21))
 
 H('IV', '"Ancient" Churches')
 P('Kirk saw young people going to the Catholic and Orthodox churches and called it good. Speaking with Tucker Carlson in 2024 he said,')
-Q(kq('So I get asked all the time, why are they going to the Catholic church? Why are they going to Orthodox Church more than the evangelical Church? And I\'m evangelical. '
-     'I\'ll say, well, first of all, they want something that has lasted. They want something that is ancient and that is beautiful, something that has stood the test of time, '
-     'something that\'s not going to change, something that\'s all of a sudden not going to all of a sudden just flip around and have some transgender story hour. So that\'s a really positive trend in the midst of all this.',
+Q(kq('So I get asked all the time, well, why are they going to the Catholic church? Why are they going to Orthodox church more than the evangelical church? And I\'m evangelical. '
+     'I\'ll say, well, first of all, they want something that has lasted. They want something that is ancient and that is beautiful. Something that has stood the test of time. '
+     'Something that\'s not gonna change. Something that\'s all of a sudden, not gonna all of a sudden just flip around and have some sort of, you know, transgender story hour. They are, so that\'s a really positive trend in the midst of all this.',
      TUCK, TUCKL, 'So I get asked all the time'))
 P('He told young men, ' + il('find yourself back to church. That will reorient your life.', TUCK) + ' and ' + il('do what the church tells you to do.', TUCK) + ' '
   'He said the same on <i>The Iced Coffee Hour</i>:')
@@ -121,7 +144,7 @@ P('Age does not make a church true, and beauty does not either. A church is of G
   'Rome and the Orthodox teach as doctrine the commandments of men (see ' + A('catholicism', 'Roman Catholicism Leads to Hell') + ' and <a href="../orthodoxy/">Eastern Orthodoxy Leads To Hell</a>), and doing "what the church tells you" in them is the very thing the Lord condemned:')
 Q(S('Matthew', 15, 9))
 P('In the same interview Kirk said everyone has "a moral obligation to get married and have kids," and then he made an exception:')
-Q(kq('Like, if you\'re a Catholic Father, like a priest. I\'m not Catholic. You\'re actually helping society or doing something.', ICED, ICEDL, 'if you\'re a Catholic Father'))
+Q(kq('Like, if you\'re a Catholic father, like a priest, I\'m not Catholic, okay, you\'re actually helping society, you\'re doing something.', ICED, ICEDL, 'if you\'re a Catholic Father'))
 P('The Lord said, "do not call anyone upon the earth your father" (' + r('Matthew', 23, 9) + '), and Rome\'s rule that its priests may not marry is what Paul called a teaching of demons '
   '(see ' + A('catholicism', 'Roman Catholicism Leads to Hell', '#iv-forbidding-to-marry') + ', IV. Forbidding to Marry):')
 Q(S('1 Timothy', 4, 1, 3))
@@ -162,7 +185,7 @@ Q(kq('you presented it in a way that I\'d never have, because you have a very un
 Q(S('2 Peter', 1, 20, 21))
 
 H('VII', 'Conclusion')
-P('Kirk said he wanted to be remembered ' + il('for courage, for my faith', ICED, 'for courage, for my faith') + '. Courage is not the test,' + own_note('True believers do have courage: "The wicked flee when no one pursues, but the righteous are confident like a young lion" (' + r('Proverbs', 28, 1) + '). But courage alone is not evidence that someone is saved.') + ' nor fame, nor even dying for what one says:')
+P('Kirk said he wanted to be remembered ' + il('for courage for my faith', ICED, 'courage for my faith') + '. Courage is not the test,' + own_note('True believers do have courage: "The wicked flee when no one pursues, but the righteous are confident like a young lion" (' + r('Proverbs', 28, 1) + '). But courage alone is not evidence that someone is saved.') + ' nor fame, nor even dying for what one says:')
 Q(S('1 Corinthians', 13, 3))
 P('Love "rejoices with the truth" (' + r('1 Corinthians', 13, 6) + '). The faith Kirk taught made a man\'s salvation his own decision, called Mary the solution and the Mass something to be open-minded about, '
   'called the Catholic and Orthodox churches a positive trend, Mormons great people, Adventists prophetic, and a man who had not read the Bible a true Christian,' + own_note('A person does not need to read the Bible to be a true Christian, but this is not a very positive sign. A man in Carlson\'s position surely has the opportunity and means to read it, and a believer has a desire to search these things out to see if they are true, as the Bereans did: "They received the word with all readiness, daily examining the writings, if they have these things so" (' + r('Acts', 17, 11) + ').') + ' '
@@ -177,8 +200,8 @@ write(SLUG, 'Charlie Kirk Is In Hell',
       f"by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · {UPDATED}",
       'Charlie Kirk Is In Hell',
       "Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists, otherwise Claude's rendering; "
-      'a footnote is kept only where it bears on the point. Each quotation of Charlie Kirk links to its source: podcast transcripts (The Singju Post, HappyScribe) '
-      'and news reports (ChurchPOP, ChurchLeaders, Crisis Magazine, the New York Post, the Forward, Fox News).')
+      'a footnote is kept only where it bears on the point. Quotations of Charlie Kirk from recorded shows were checked against Claude\'s own transcripts of the audio, '
+      'and each links to a short clip of him saying the words; the rest link to the news reports that carry them (ChurchLeaders, Crisis Magazine, the New York Post, the Forward, Fox News).')
 
 p = f'{common.ROOT}/claude/{SLUG}/index.html'
 s = fslib.linkify(open(p, encoding='utf-8').read())
