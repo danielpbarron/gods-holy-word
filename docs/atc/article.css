@@ -5,7 +5,7 @@
 .art .body p.endnote,.art .notes li,.art .body sup.fn a{scroll-margin-top:80px}
 .art .notes li>div>:first-child{margin-top:0}.art .notes li>div>:last-child{margin-bottom:0}.art .notes{font-size:15px;text-align:left}.art .body .notes .c,.art .body .notes p,.pop .c{text-align:left}.art .body .notes ol{padding:0;margin:0}.pop p{margin:0 0 8px}.pop p:last-child{margin:0}.pop blockquote{margin:0 0 8px 12px}.art .notes li>div p{margin:0 0 8px}
 .art .notes li>a.n{text-decoration:none}
-.art .body{font-size:17px;line-height:1.7}
+.art .body{font-size:17px;line-height:1.7;overflow-wrap:break-word} /* long web addresses wrap on phones */
 .art .body p{margin:0 0 14px}
 .art .body .c{text-align:center}
 .art .body .l{text-align:left}
@@ -22,6 +22,8 @@
 .art .body .c blockquote,.art .body blockquote.c{border-left:0;padding-left:0;margin-left:24px;margin-right:24px}
 .art .body .c blockquote.v{border-left:3px solid var(--acc);padding-left:18px;margin-left:0;margin-right:0;text-align:left}
 .art .body blockquote blockquote{border-left:0;padding-left:0}
+/* left-aligned text inside a centered wrapper: its quotes are ordinary quotes (Ray Comfort, Joel Osteen, Gino Jennings) */
+.art .body .c .l blockquote:not(.c,blockquote blockquote,.l .c blockquote){border-left:3px solid var(--acc);padding-left:18px;margin-left:0;margin-right:0}
 .art .body img{max-width:100%;height:auto;border-radius:4px}
 .art .body table{border-collapse:collapse;max-width:100%;display:block;overflow-x:auto;margin:12px 0}
 .art .body td,.art .body th{padding:6px 8px;border:1px solid var(--rule);vertical-align:top}

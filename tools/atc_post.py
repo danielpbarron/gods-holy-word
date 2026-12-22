@@ -233,7 +233,7 @@ FUZZY = []
 TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions', 'churchofchrist.html': '"Church of Christ" Is A Lie', 'deception.html': 'Yehvah [<span class="he" dir="rtl" lang="he">יְהוָה</span>] Is The Cause of Deception'}  # Daniel
 FIRST = object()  # the article's first paragraph is the subtitle
 BIG = object()  # the article's first big-type paragraph is the subtitle (it may come after a "See also" line)
-SUBTITLE = {'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.'), 'cleanshrimp.html': (None, 'Are Shrimp, Lobster, and Crawdad Clean?'), 'Yeshupg2180.html': (None, FIRST), 'centralchristian.html': ('Central Christian Church', 'Is Antichrist'), 'familybiblefilms.html': (None, 'Not So Bible'), 'march.html': (None, 'Marching On The Broad Way'), 'mormonism.html': ('Mormonism', 'A Polytheism of Corruptible Man'), 'newlife.html': (None, 'Promotes Spiritual Death'), 'stand1.html': ('Where Do We Stand?', 'Part One'), 'stand2.html': ('Where Do We Stand?', 'Part Two'), 'stand3.html': ('Where Do We Stand?', 'Part Three'), 'newlifeministries.html': (None, 'Steve Arterburn and New Life Ministries Lead To Hell!'), 'promisekeepers.html': ('Promise Keepers', 'Are On The Broad Way'), 'adventists.html': ('Seventh-Day Adventists', 'On The Road To Hell'), 'twelvetribes.html': ('Twelve Tribes', 'The Commonwealth of Deceit'), 'believers.html': ('Believers Of The Past', 'What Should We Expect To Find?'), 'kenham.html': ('Ken Ham', 'Is Full of Hog'), 'spurgeon.html': ('Charles Spurgeon', 'An Ecumenical False Teacher'), 'harrybethel.html': ('Harry Bethel', 'The Psychopath'), 'paulwasher.html': ('Paul Washer', 'A Passionate Impostor'), 'feldick.html': ('Les Feldick', "Don't Settle For Les"), 'davehunt.html': ('Dave Hunt', 'A False Berean'), 'cobrae.html': ('Jim Cobrae', 'Poisonous As a Cobra'), 'keithgreen.html': ('Keith Green', 'An Impostor'), 'chicktracts.html': ('Chick Tracts', 'Turned Aside To Fables'), 'bertolini.html': ('Dewey Bertolini', 'A False Teacher in Oregon'), 'ginojennings.html': ('Gino Jennings', 'Deceiver and Antichrist'), 'rickwarren.html': ('Rick Warren', 'The Purpose-Driven Death'), 'joycemeyer.html': ('Joyce Meyer', 'Caught in the Mire of Deceit'), 'chappell.html': ('Paul Chappell', 'A Chap on the Dark Side'), 'babylonreligion.html': (None, BIG), 'drb.html': (None, BIG), 'thepassion.html': (None, BIG), 'westminster.html': (None, BIG), 'quran.html': (None, BIG)}  # Daniel: title and subtitle
+SUBTITLE = {'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.'), 'cleanshrimp.html': (None, 'Are Shrimp, Lobster, and Crawdad Clean?'), 'Yeshupg2180.html': (None, FIRST), 'centralchristian.html': ('Central Christian Church', 'Is Antichrist'), 'familybiblefilms.html': (None, 'Not So Bible'), 'march.html': (None, 'Marching On The Broad Way'), 'mormonism.html': ('Mormonism', 'A Polytheism of Corruptible Man'), 'newlife.html': (None, 'Promotes Spiritual Death'), 'stand1.html': ('Where Do We Stand?', 'Part One'), 'stand2.html': ('Where Do We Stand?', 'Part Two'), 'stand3.html': ('Where Do We Stand?', 'Part Three'), 'newlifeministries.html': (None, 'Steve Arterburn and New Life Ministries Lead To Hell!'), 'promisekeepers.html': ('Promise Keepers', 'Are On The Broad Way'), 'adventists.html': ('Seventh-Day Adventists', 'On The Road To Hell'), 'twelvetribes.html': ('Twelve Tribes', 'The Commonwealth of Deceit'), 'believers.html': ('Believers Of The Past', 'What Should We Expect To Find?'), 'kenham.html': ('Ken Ham', 'Is Full of Hog'), 'raycomfort.html': ('Ray Comfort', 'A False Evangelist'), 'spurgeon.html': ('Charles Spurgeon', 'An Ecumenical False Teacher'), 'harrybethel.html': ('Harry Bethel', 'The Psychopath'), 'paulwasher.html': ('Paul Washer', 'A Passionate Impostor'), 'feldick.html': ('Les Feldick', "Don't Settle For Les"), 'davehunt.html': ('Dave Hunt', 'A False Berean'), 'cobrae.html': ('Jim Cobrae', 'Poisonous As a Cobra'), 'keithgreen.html': ('Keith Green', 'An Impostor'), 'chicktracts.html': ('Chick Tracts', 'Turned Aside To Fables'), 'bertolini.html': ('Dewey Bertolini', 'A False Teacher in Oregon'), 'ginojennings.html': ('Gino Jennings', 'Deceiver and Antichrist'), 'rickwarren.html': ('Rick Warren', 'The Purpose-Driven Death'), 'joycemeyer.html': ('Joyce Meyer', 'Caught in the Mire of Deceit'), 'chappell.html': ('Paul Chappell', 'A Chap on the Dark Side'), 'babylonreligion.html': (None, BIG), 'drb.html': (None, BIG), 'thepassion.html': (None, BIG), 'westminster.html': (None, BIG), 'quran.html': (None, BIG)}  # Daniel: title and subtitle
 TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel: the title is drawn in the opening image
 CRUMBS = {'member.html': None}  # Daniel: no byline (it's a false church's document; Darwin's article explains it)
 HEADING_TITLE = {'horses.html', 'rockwood.html', 'crimoney.html', 'cogic.html', 'rejecttapes.html'}  # Daniel: the large heading is the real title (page title is the short name)
@@ -532,6 +532,24 @@ def lift_see_also(body):
             if not q.get_text().strip() and not q.find('img'): q.decompose()
     return n
 
+def join_epigraph_refs(body):
+    """A centered bold verse with its reference on a line of its own under it ("**text**" / "(Matthew 7:15; see also
+    Proverbs 26:28)", Benny Hinn): one paragraph, so wrap_epigraphs shows it as a quote."""
+    for p in list(body.find_all('p')):
+        nx = p.find_next_sibling()
+        if nx is None or nx.name != 'p' or p.find_parent('blockquote') or p.find(['img', 'table']) or p.get('id') or nx.get('id'): continue
+        if any(not (x.find_parent(class_='c') or 'c' in (x.get('class') or [])) for x in (p, nx)): continue
+        t = ' '.join(nx.get_text().split())
+        if _cites(p) or not re.fullmatch(r'\([^()]*\)[.;:]?', t) or not nx.select('a.ref'): continue
+        tl = len(''.join(p.get_text().split()))
+        bl = sum(len(''.join(b.get_text().split())) for b in p.find_all(['b', 'strong']) if not b.find_parent(['b', 'strong']))
+        if not tl or bl < 0.6 * tl: continue
+        while p.contents and getattr(p.contents[-1], 'name', None) is None and not str(p.contents[-1]).strip(): p.contents[-1].extract()
+        if p.contents and getattr(p.contents[-1], 'name', None) is None: p.contents[-1].replace_with(str(p.contents[-1]).rstrip())
+        p.append(' ')
+        for c in list(nx.contents): p.append(c.extract())
+        nx.decompose()
+
 def wrap_epigraphs(body, name=''):
     """Centered verse lines (bold Scripture with its reference) not set in a quote box: show them as quotes, at
     normal size."""
@@ -617,6 +635,7 @@ def process_file(f, report=None):
         body.clear()
         for c in list(new.contents): body.append(c)
         SPLIT.append((name, split_quotes(body)))
+        join_epigraph_refs(body)
         wrap_epigraphs(body, name)
         mark_verse_quotes(body)
         if name in CRUMBS and soup.select_one('p.crumbs'):
