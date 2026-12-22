@@ -41,6 +41,7 @@ def own_note(html):
     common.ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(nid)}</a><div><p data-own="1">{html}</p></div></li>')
     return f'<sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(nid)}</a></sup>'
 
+TPF = 'https://tpusafaith.com/'
 FOX = 'https://www.foxnews.com/lifestyle/who-pastor-rob-mccoy-charlie-kirks-pastor-delivers-emotional-tribute-memorial'
 KCLU = 'https://www.kclu.org/covid-19/2020-04-05/south-coast-city-councilman-resigns-as-church-where-he-is-pastor-breaks-rules-holds-communion'
 MAYOR = 'https://archive.org/details/toaksca-2019_State_of_The_City_Address_-_Mayor_Rob_McCoy_City_of_Thousand_Oaks'
@@ -49,7 +50,7 @@ KIRK = '<a href="../charlie-kirk/">Charlie Kirk Is In Hell</a>'
 
 Q(S('2 Timothy', 4, 3, 4))
 P('Rob McCoy was the pastor of <a href="../charlie-kirk/">Charlie Kirk</a>. For 25 years he led <a href="' + FOX + '">Godspeak Calvary Chapel in Thousand Oaks, California</a>, '
-  'and in 2021 he co-founded Turning Point USA Faith with Kirk. He was also a Thousand Oaks city councilman and, in 2019, the city\'s '
+  'and in 2021 he co-founded <a href="' + TPF + '">Turning Point USA Faith</a> with Kirk.' + own_note('Turning Point USA Faith (TPUSA Faith, also called Turning Point Faith) is the church branch of Turning Point USA, the organization Charlie Kirk founded. Its website says it "exists to unite the Church around primary doctrine and to eliminate wokeism from the American pulpit," and that it is "dedicated to empowering Christians to put their faith into action," equipping them "to defend our God-given rights" and to "articulate the connection between Faith and Freedom." It works through pastors and church small groups and holds a monthly event it calls "Freedom Night in America." An archived copy of the website is at <a href="https://archive.is/newest/' + TPF + '">archive.is</a>.') + ' He was also a Thousand Oaks city councilman and, in 2019, the city\'s '
   '<a href="' + MAYOR + '">mayor</a>, and in 2020 he <a href="' + KCLU + '">resigned from the council</a> when his church held services against the county\'s COVID orders. '
   'He has since retired from the pulpit, though he still preaches there at times.' + own_note(
       'Sources for this article: McCoy\'s sermons on the church\'s own podcast, <a href="' + FEED + '">Godspeak Calvary Chapel</a> (Buzzsprout), of which this article '
