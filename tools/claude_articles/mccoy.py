@@ -1,7 +1,7 @@
 # Builds docs/claude/rob-mccoy/index.html: "The False Teaching Of Rob McCoy", an article by Claude in the manner of
 # Darwin Fish's articles, at Daniel's request (2026-12-20): Charlie Kirk's pastor, "focusing on doctrine not already
-# covered in other articles", from transcripts Claude made of McCoy's own sermons. Kept out of search engines and
-# unlinked, like the Kirk article.
+# covered in other articles", from transcripts Claude made of McCoy's own sermons. Listed under False Teachers as
+# "Rob McCoy" (Daniel 2026-12-22); first published unlisted.
 # Every McCoy quotation was transcribed by Claude from the Godspeak Calvary Chapel podcast audio (Buzzsprout, show 6238)
 # with Whisper medium.en, and links to the second it starts. Transcripts: /mnt/project-files/rob-mccoy/transcripts/.
 import os, re, sys, urllib.parse
@@ -221,5 +221,4 @@ write(SLUG, 'The False Teaching Of Rob McCoy',
 
 p = f'{common.ROOT}/claude/{SLUG}/index.html'
 s = fslib.linkify(open(p, encoding='utf-8').read())
-s = s.replace('<meta charset="utf-8"/>', '<meta charset="utf-8"/>\n<meta content="noindex, nofollow" name="robots"/>', 1)
 open(p, 'w', encoding='utf-8').write(s)
