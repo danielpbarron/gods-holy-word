@@ -170,6 +170,10 @@ def merge_same_notes():
         body = re.sub(rf'(<a href="#n-{n}" id="r-{n}(?:-\d+)?"(?: data-again="1")?>)[ivxlcdm]+</a>', rf'\g<1>{rn}</a>', body)
     ALL_NOTES[:] = kept; sections[:] = [body]
 
+def whole_range(html):
+    """A reference link covers its whole range (Daniel): "<a>Romans 8:29</a>-30" becomes "<a>Romans 8:29-30</a>"."""
+    return re.sub(r'(<a class="ref"[^>]*>[^<]*\d)</a>([-–]\d+)(?![\d:])', r'\1\2</a>', html)
+
 def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
     keep_relevant(slug)
     merge_same_notes()
@@ -228,6 +232,7 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
     page = correction.add(page, '../' * (slug.count('/') + 2))
     import sections as _sections
     page = _sections.mark(page)
+    page = whole_range(page)
     import hostmove
     page = hostmove.add(page)
     import searchbox
