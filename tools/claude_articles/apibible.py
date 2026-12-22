@@ -2,7 +2,7 @@
 # articles, at Daniel's request (2026-12-22): API.Bible (American Bible Society) gives a key to its Bible texts only to
 # those who accept a "Statement of Orthodoxy" (the Apostles' Creed). Daniel's point: agreeing to the creed IS the payment,
 # even on the free plan; he is unsure about the money side, so the paid plans are left out.
-# Unlisted and kept out of search engines, like the Kirk and McCoy articles.
+# Listed under False Churches as "American Bible Society" (Daniel 2026-12-22).
 # Terms as read 2026-12-22: /mnt/project-files/api-bible/terms-snapshot-2026-12-22.txt.
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -131,5 +131,4 @@ write(SLUG, 'A Creed For A Key',
 
 p = f'{common.ROOT}/claude/{SLUG}/index.html'
 s = fslib.linkify(open(p, encoding='utf-8').read())
-s = s.replace('<meta charset="utf-8"/>', '<meta charset="utf-8"/>\n<meta content="noindex, nofollow" name="robots"/>', 1)
 open(p, 'w', encoding='utf-8').write(s)

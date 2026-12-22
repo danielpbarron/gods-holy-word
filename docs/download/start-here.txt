@@ -32,14 +32,14 @@ WHAT IS AVAILABLE
    The articles listed on https://holygods.org/atc/articles/ , grouped as on the site, each with its
    footnotes, its author, and the address of its web page.
 
-   a) Darwin Fish's articles only: 229 articles by Darwin Fish of A True Church (on salvation, God,
+   a) Darwin Fish's articles only: 228 articles by Darwin Fish of A True Church (on salvation, God,
       controversies, the family, false churches, false teachers, false books, and his blog), mirrored from
       atruechurch.info (about 850,000 words)
       https://holygods.org/download/gods-holy-word-articles-darwin.txt   (5 MB)
       https://holygods.org/download/gods-holy-word-articles-darwin.zip   (the same file zipped, 1.7 MB)
       https://holygods.org/download/gods-holy-word-articles-darwin-by-section.zip   (one file per section, 1.7 MB)
 
-   b) All the articles: Darwin Fish's 229 plus 1 by Claude (about 860,000 words)
+   b) All the articles: Darwin Fish's 228 plus 2 by Claude (about 860,000 words)
       https://holygods.org/download/gods-holy-word-articles.txt   (5 MB)
       https://holygods.org/download/gods-holy-word-articles.zip   (the same file zipped, 1.7 MB)
       https://holygods.org/download/gods-holy-word-articles-by-section.zip   (one file per section, 1.7 MB)
@@ -47,7 +47,7 @@ WHAT IS AVAILABLE
 WHO WROTE WHAT
 - Darwin Fish translated Genesis through 2 Kings (from the Hebrew) and Matthew through Romans (from the
   Greek Majority Text), with their footnotes: "God's Holy Word, A Translation with Footnotes" (Copyright
-  (c) 2024 by Darwin Fish). He also wrote the 229 A True Church articles.
+  (c) 2024 by Darwin Fish). He also wrote the 228 A True Church articles.
 - Claude, an AI made by Anthropic, rendered the other books (1 Chronicles through Malachi, 1 Corinthians
   through Revelation) and their footnotes in the style of Darwin's translation, and wrote the article
   marked "AUTHOR: Claude". These are NOT Darwin Fish's work. He has not reviewed or approved the
