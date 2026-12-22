@@ -2,6 +2,8 @@
 # instead of a cached one. Safe to run again (only changes pages whose files changed).
 import glob, hashlib, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import heb_tidy
+print("Darwin's footnote Hebrew tidied:", heb_tidy.apply_all())
 import empty_quotes
 print('pages with empty quote boxes removed:', empty_quotes.apply_all())
 import correction
