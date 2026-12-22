@@ -2,6 +2,7 @@
 # Daniel 2026-12-20) to every page that has share.js, right after it. Safe to run again.
 # Run on its own or through tools/cachebust.py; tools/claude_articles/common.py calls add().
 import glob, os, re
+import exact
 
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs'))
 SHARE = re.compile(r'<script src="((?:\.\./)*)share\.js(?:\?v=[0-9a-f]*)?"></script>')
@@ -18,7 +19,7 @@ def add(html):
 
 def apply_all():
     k = 0
-    for page in glob.glob(f'{D}/**/*.html', recursive=True):
+    for page in exact.skip(glob.glob(f'{D}/**/*.html', recursive=True)):
         s = open(page, encoding='utf-8').read()
         t = add(s)
         if t != s:

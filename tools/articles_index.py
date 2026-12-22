@@ -2,6 +2,7 @@
 # (God, Controversy, Various, Family, Salvation on his "misc" page; false teachers, false churches and
 # ministries, and false books on his false teachers page), plus the blog and other pages.
 import re, glob, os, html, urllib.parse
+import exact
 from bs4 import BeautifulSoup
 
 RAW = '/tmp/atc/raw'; OUT = '/home/user/gods-holy-word/docs/atc'
@@ -31,7 +32,7 @@ def build():
         ('False Books, Films & Doctrines', ft['falsenew.png'][:10]),
     ]
     titles = {}
-    for f in glob.glob(f'{OUT}/*.html'):
+    for f in exact.skip(glob.glob(f'{OUT}/*.html')):
         p = os.path.basename(f)
         if p in ('articles.html', 'index.html'): continue
         h1 = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser').select_one('h1.book')
@@ -53,7 +54,7 @@ def build():
                            'annegrahamlotz.html', 'AndersonCorrectingtheKJVB.html', "anderson'stwistedeternalsecurity.html"],
         'God': ['wordsforthefearofgod.html'],
         'Various': ['wolf.html', 'stand2.html', 'stand3.html'],
-        'Controversy': ['falsewine1.html', 'falsewine3.html'],
+        'Controversy': ['falsewine1.html'],
         'About A True Church': ['darwin.html', 'statement.html', 'faq.html', 'contactus.html', 'member.html', 'ourside.html', 'rejecttapes.html', 'passport.html'],
     }
     for name, pages in extra.items():
@@ -93,7 +94,7 @@ def build():
     open(f, 'w', encoding='utf-8').write(str(soup))
     # atruechurch.info's home page repeats "You Think You're Saved, But You're Not!" with its picture menu;
     # in the mirror the article list is the home page, so send links and the old pages there
-    for g in glob.glob(f'{OUT}/*.html'):
+    for g in exact.skip(glob.glob(f'{OUT}/*.html')):
         p = os.path.basename(g)
         if p in ('home.html', 'index.html'): continue
         t = open(g, encoding='utf-8').read()

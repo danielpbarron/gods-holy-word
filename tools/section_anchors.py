@@ -3,6 +3,7 @@
 # This ran over the whole flat mirror on 2026-12-15/16 (then it was tools/sections.py). tools/mirror_sync.py now calls
 # link_one() for a page it adds or rebuilds; links to sections of other articles use the headings those pages have.
 import re, glob, os
+import exact
 from bs4 import BeautifulSoup, NavigableString
 
 OUT = '/home/user/gods-holy-word/docs/atc'
@@ -58,7 +59,7 @@ def link_one(f):
 def link_all(files=None):
     pages = {}
     soups = {}
-    for f in (files or sorted(glob.glob(f'{OUT}/*.html'))):
+    for f in (files or sorted(exact.skip(glob.glob(f'{OUT}/*.html')))):
         name = os.path.basename(f)
         soup = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser')
         body = soup.select_one('div.body')

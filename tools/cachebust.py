@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import heb_tidy
 print("Darwin's footnote Hebrew tidied:", heb_tidy.apply_all())
 import empty_quotes
+import exact
 print('pages with empty quote boxes removed:', empty_quotes.apply_all())
 import correction
 print('pages with correction note updated:', correction.apply_all())
@@ -34,7 +35,7 @@ def ver(path):
         cache[path] = hashlib.md5(open(path, 'rb').read()).hexdigest()[:8] if os.path.isfile(path) else None
     return cache[path]
 n = 0
-for page in glob.glob(f'{D}/**/*.html', recursive=True):
+for page in exact.skip(glob.glob(f'{D}/**/*.html', recursive=True)):
     s = open(page, encoding='utf-8').read()
     def r(m):
         url = m.group(2)
