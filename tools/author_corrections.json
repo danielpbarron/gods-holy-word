@@ -2,5 +2,9 @@
   {"book": "john", "chapter": 15, "verse": 16,
    "from": "but I choose you", "to": "but I chose you",
    "date": "2026-12-20",
-   "note": "Darwin Fish's own correction (Greek ἐξελεξάμην, aorist), sent through Daniel. His printed PDF still reads 'choose'; apply this on every rebuild from the PDF."}
+   "note": "Darwin Fish's own correction (Greek ἐξελεξάμην, aorist), sent through Daniel. His printed PDF still reads 'choose'; apply this on every rebuild from the PDF."},
+  {"book": "mark", "chapter": 7, "verse": 22,
+   "from": "coveteousnesses", "to": "covetousnesses",
+   "date": "2026-12-22",
+   "note": "Spelling, confirmed by Darwin Fish through Daniel. His printed PDF still reads 'coveteousnesses'; apply this on every rebuild from the PDF."}
 ]
