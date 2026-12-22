@@ -169,7 +169,7 @@ P('He calls their gospel heresy and then calls their work good and stands on the
 Q(S('Titus', 3, 10, 11))
 Q(S('2 John', 1, 9, 11))
 P('His own text for a sermon that August was Romans 16:17, "note those who make the divisions and the offenses contrary to the teaching that you learned, and turn aside from them" (' + r('Romans', 16, 17) + '). '
-  'He preached it as a call to unity.')
+  'He preached it as a call to unity.' + own_note('On the unity Scripture commands, see Darwin Fish\'s article ' + A('unity', 'The Unity of the Saints') + '.'))
 
 H('V', 'Politics As The Gospel')
 P('McCoy has made voting a command of God. To a pastor who told his church he would not vote for either candidate in 2024, he said, ' + il('It\'s Gnosticism.', '16041352', 3039) + ' Then to everyone:')
