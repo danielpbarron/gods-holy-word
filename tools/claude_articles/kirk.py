@@ -84,7 +84,7 @@ P('But, as the Lord said in the words quoted at the top, many say "Lord, Lord" a
   'Saying right things about the cross is not the whole test. "Not by bread alone shall man live, but by every word going out through the mouth of God" (' + r('Matthew', 4, 4) + ').')
 
 H('I', 'His Church')
-P('Kirk called himself an evangelical. His pastor was Rob McCoy, who served 25 years at '
+P('Kirk called himself an evangelical. His pastor was <a href="../rob-mccoy/">Rob McCoy</a>, who served 25 years at '
   '<a href="' + MCCOY + '">Godspeak Calvary Chapel in Thousand Oaks, California</a>, co-chaired <a href="' + TPF + '">Turning Point Faith</a>,' + own_note('Turning Point Faith (TPUSA Faith) is the church branch of Turning Point USA. Its website says it "exists to unite the Church around primary doctrine and to eliminate wokeism from the American pulpit," and that it is "dedicated to empowering Christians to put their faith into action," equipping them "to defend our God-given rights" and to "articulate the connection between Faith and Freedom." It works through pastors and church small groups and holds a monthly event it calls "Freedom Night in America." An archived copy of the website is at <a href="https://archive.is/newest/' + TPF + '">archive.is</a>.') + ' and was known as "Charlie\'s Pastor." '
   'Calvary Chapel is the movement of Chuck Smith (see ' + A('smith1', 'Chuck Smith &amp; Calvary Chapel') + '). '
   'Protestant and evangelical churches teach most of the same false doctrines as Rome: a gospel of man\'s free will, a broad way where only "essentials" matter, '
