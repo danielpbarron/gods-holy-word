@@ -106,7 +106,8 @@ def build():
     return {c: len(v) for c, v in groups.items()}
 
 CLAUDE_LIST = {'False Churches': [('../claude/api-bible/', 'American Bible Society')],
-               'False Teachers': [('../claude/piper/', 'John Piper'), ('../claude/charlie-kirk/', 'Charlie Kirk')]}
+               'False Teachers': [('../claude/piper/', 'John Piper'), ('../claude/charlie-kirk/', 'Charlie Kirk'),
+                                  ('../claude/rob-mccoy/', 'Rob McCoy')]}
 
 def slug(c): return re.sub(r'[^a-z]+', '-', c.lower()).strip('-')
 
