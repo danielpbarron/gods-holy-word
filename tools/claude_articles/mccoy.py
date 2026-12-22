@@ -48,7 +48,7 @@ FEED = 'https://www.buzzsprout.com/6238'
 KIRK = '<a href="../charlie-kirk/">Charlie Kirk Is In Hell</a>'
 
 Q(S('2 Timothy', 4, 3, 4))
-P('Rob McCoy was the pastor of Charlie Kirk. For 25 years he led <a href="' + FOX + '">Godspeak Calvary Chapel in Thousand Oaks, California</a>, '
+P('Rob McCoy was the pastor of <a href="../charlie-kirk/">Charlie Kirk</a>. For 25 years he led <a href="' + FOX + '">Godspeak Calvary Chapel in Thousand Oaks, California</a>, '
   'and in 2021 he co-founded Turning Point USA Faith with Kirk. He was also a Thousand Oaks city councilman and, in 2019, the city\'s '
   '<a href="' + MAYOR + '">mayor</a>, and in 2020 he <a href="' + KCLU + '">resigned from the council</a> when his church held services against the county\'s COVID orders. '
   'He has since retired from the pulpit, though he still preaches there at times.' + own_note(
