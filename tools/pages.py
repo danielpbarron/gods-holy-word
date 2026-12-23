@@ -187,7 +187,7 @@ def chapter(b, d, ch, prev, next_):
     # "We love correction", as at the end of the articles (Daniel 2026-12-23); My Notes leaves it out of the page's text
     love = correction.note('../../', addresses.near('proverbs-12-1', here), 'in this ' + ('translation' if b['d'] else 'rendering')).strip()
     main = (f'<div class="read"><p class="crumbs"><a href="../../home/">Home</a> / <a href="../">{esc(b["n"])}</a></p>{head}'
-            f'{"" if b["d"] else LABEL}{TOGGLES}<article class="chapter" data-page="{s}-{n}">{body}</article>{nav}{love}{notes}</div>')
+            f'{"" if b["d"] else LABEL}<article class="chapter" data-page="{s}-{n}">{body}</article>{nav}{love}{notes}</div>')
     whose = "Darwin Fish's translation, with footnotes" if b['d'] else "Claude's rendering in the style of Darwin Fish's translation, with footnotes"
     rel = ''.join(f'<link rel="{r}" href="{to(x)}">\n' for r, x in (('prev', prev), ('next', next_)) if x)
     return page(f'{s}/{n}', f'{b["n"]} {n}', f'{whose}: {cut(opening(ch), 190)}', main, ('app.js', 'share.js', 'mine.js'), rel)
