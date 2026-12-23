@@ -15,7 +15,7 @@ const ABBR = {gen:'genesis',ge:'genesis',gn:'genesis',ex:'exodus',exo:'exodus',e
 function parseRoute(h) {
   h = (h || '').replace(/^#/, '');
   if (!h || h === 'home') return {view: 'home'};
-  if (h === 'books' || h === 'about') return {view: h};
+  if (h === 'books' || h === 'about' || h === 'welcome') return {view: h};
   if (h.startsWith('search=')) { let q = h.slice(7); try { q = decodeURIComponent(q); } catch (e) {} return {view: 'search', q}; }
   let best = null;
   for (const b of BOOKS) if ((h === b.s || h.startsWith(b.s + '-')) && (!best || b.s.length > best.s.length)) best = b;
@@ -62,36 +62,46 @@ const DISCORD_ICON = '<svg class="dc" viewBox="0 0 24 24" aria-hidden="true"><pa
 function discordBox() {
   return `<div class="discord"><p>The God's Holy Word bot answers any Scripture reference typed in your server, like Joshua 24:19, with the verse from this translation. It also has /verse, /search, /study (a passage with its footnotes), /random, and /setdailyverse, which posts the reading in a channel at each sunrise and sunset in Jerusalem, from Genesis to Revelation.</p><p class="dcrow"><a class="btn dcbtn" href="${DISCORD_INVITE}" target="_blank" rel="noopener">${DISCORD_ICON}<span class="lg">Add this translation to your Discord server</span><span class="sm">Add to your Discord server</span></a></p><p>You can also talk with us in our own Discord server, A True Church.</p><p class="dcrow"><a class="btn dcbtn" href="${DISCORD_SERVER}" target="_blank" rel="noopener">${DISCORD_ICON}<span>Join our Discord server</span></a></p></div>`;
 }
+// Welcome page and home page (Daniel 2026-12-22). The welcome page explains the site; the home page, where the site's
+// name in the header goes, is for getting to work: search, continue reading, articles, My Notes, the books.
+// The bare address shows the welcome page the first time it is opened on a device and the home page after that. Which of
+// the two it showed is kept with that entry in the browser's history, so Back and refresh show the same page again, while
+// the address itself stays bare for bookmarks and home screen icons. #welcome and #home always open their own page.
+function bareView() {
+  if (history.state && history.state.view) return history.state.view;
+  if (location.hash) return 'welcome'; // "#~hl=...": a link to words of the introduction, from when the home page had it
+  try { return localStorage.getItem('ghw-welcome') ? 'home' : 'welcome'; } catch (e) { return 'welcome'; }
+}
+function welcome() {
+  document.title = "God's Holy Word";
+  try { localStorage.setItem('ghw-welcome', '1'); } catch (e) {}
+  app.innerHTML = `<div class="read welcome" id="welcome">
+  <img class="photo" src="img/titus.jpg" width="1920" height="720" alt="Relief on the Arch of Titus in Rome: men carry the lampstand, the table and the trumpets from the temple in Jerusalem">
+  <h1 class="book">God's Holy Word</h1>
+  <p class="sub">A translation with footnotes<br>by Darwin Fish</p>
+  <p>Darwin Fish translated Genesis through 2 Kings from the Hebrew and Matthew through Romans from the Greek Majority Text, with footnotes on the original words, names and passages. His translation is given here in full, with every footnote.</p>
+  <p>The remaining books are Claude's renderings, made from the Hebrew and Greek to follow Darwin's conventions as closely as possible. They are marked on every page and are not Darwin Fish's translation.</p>
+  <p>Tap any small raised numeral to read its footnote. The magnifying glass finds a verse, a word or an article. The menu has the list of books, Darwin's articles and Claude's.</p>
+  <p class="btns"><a class="btn" href="#genesis-1">Begin at Genesis 1</a><a class="btn" href="#matthew-1">Begin at Matthew 1</a><a class="btn wide" href="#books">See all the books</a></p></div>`;
+}
+// The last chapter opened on this device (saved by chapter())
+function lastRead() {
+  let h = ''; try { h = localStorage.getItem('ghw-last'); } catch (e) {}
+  const {b, c} = parseRoute(h);
+  return c >= 1 && c <= b.c ? {h: `#${b.s}-${c}`, n: b.n + (b.c > 1 ? ' ' + c : '')} : null;
+}
 function home() {
   document.title = "God's Holy Word";
-  app.innerHTML = `<section class="hero"><div>
-    <h1>God's Holy Word</h1>
-    <p class="by">A translation with footnotes<br>by Darwin Fish</p>
-    <p>Darwin Fish translated Genesis through 2 Kings from the Hebrew and Matthew through Romans from the Greek Majority Text, with footnotes on the original words, names and passages. His translation is given here in full, with every footnote.</p>
-    <p>The remaining books are Claude's renderings, made from the Hebrew and Greek to follow Darwin's conventions as closely as possible. They are marked on every page and are not Darwin Fish's translation.</p>
-    <p class="legend"><span><b>Upright names</b>: Darwin Fish's translation</span><span><b><i>Italic names</i></b>: Claude's rendering in his style</span></p>
-    <p><a class="btn" href="#genesis-1">Begin at Genesis 1</a> &nbsp; <a href="#matthew-1">Matthew 1</a></p>
-    <p><a class="btn dcbtn" href="${DISCORD_INVITE}" target="_blank" rel="noopener">${DISCORD_ICON}<span class="lg">Add this translation to your Discord server</span><span class="sm">Add to your Discord server</span></a></p>
-    <p class="aidl">For AI: <a href="download/start-here.txt">start here</a>, or download the translation with its footnotes (<a href="download/gods-holy-word-darwin.txt" download>Darwin's books only</a> · <a href="download/gods-holy-word.txt" download>all 66 books</a>) or the articles (<a href="download/gods-holy-word-articles-darwin.txt" download>Darwin's only</a> · <a href="download/gods-holy-word-articles.txt" download>all</a>). <a href="#about">More about the files</a></p>
-  </div>
-  <a class="scroll" href="#genesis-1-1" style="color:inherit;text-decoration:none">
-    <span class="he" lang="he" dir="rtl">בְּרֵאשִׁית בָּרָא אֱלֹהִים</span>
-    <q>In the beginning Gods, he created the heavens and the earth.</q>
-    <cite>Genesis 1:1</cite>
-    <span class="gk" lang="grc" style="margin-top:18px">Ἐν ἀρχῇ ἦν ὁ λόγος</span>
-    <q>In the beginning was the word, and the word was with the God, and the word was God.</q>
-    <cite>John 1:1</cite>
-  </a></section>${booksGrid()}`;
-  fixJohn();
-}
-async function fixJohn() {
-  try { const j = await load('john'); const p = j.chapters[0].paras[0]; const h = typeof p === 'string' ? p : p.h; const tmp = document.createElement('div'); tmp.innerHTML = h;
-    tmp.querySelectorAll('sup').forEach(s => s.remove()); const t = tmp.textContent; const m = t.match(/^\s*1\s*(.*?)\s2\s/);
-    const qs = app.querySelectorAll('.scroll q'); if (m && qs[1]) qs[1].textContent = m[1]; } catch (e) {}
+  const last = lastRead();
+  app.innerHTML = `<section class="home" id="home"><h1 class="vh">God's Holy Word</h1>
+  <form class="find" role="search"><input type="search" placeholder="Search, or Joshua 24:19" aria-label="Search Scripture and articles" autocomplete="off" enterkeyhint="search"><button class="btn">Search</button></form>
+  <p class="btns">${last ? `<a class="btn wide" href="${last.h}">Continue at ${esc(last.n)}</a>` : '<a class="btn wide" href="#genesis-1">Begin at Genesis 1</a>'}<a class="btn" href="atc/articles/">Articles</a><button type="button" class="btn mine-link">My Notes</button></p></section>${booksGrid()}`;
+  app.querySelector('.find').addEventListener('submit', e => { e.preventDefault(); submitQuery(e.target.querySelector('input').value); });
 }
 function about() {
   document.title = "About · God's Holy Word";
   app.innerHTML = `<div class="read about"><h1 class="book">About this site</h1>
+  <p>The <a href="#welcome">welcome page</a> explains this site in a few lines.</p>
   <p><b>God's Holy Word, A Translation with Footnotes</b>, by Darwin Fish (Copyright © 2024 by Darwin Fish). <a href="download/GodsHolyWord1.pdf">Volume 1</a> contains Genesis through 2 Kings; <a href="download/GodsHolyWord2.pdf">Volume 2</a> contains Matthew through Romans. This site follows the October 28, 2026 editions of both volumes. "This book or parts thereof may be reproduced in any form so long as it is faithful to the text, and author and his contact information are included." Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA · 1-800-HOW-TRUE · <a href="https://www.atruechurch.info">www.atruechurch.info</a> · <a href="https://www.800howtrue.com">www.800howtrue.com</a></p>
   <h2 class="t">Preface</h2>
   <p>The following is a translation combination of the Biblia Hebraica Stuttgartensia (BHS), Leningrad (WTT), and Ginsburg edition of the Bomberg/Ben Chayyim Masoretic Hebrew text with consideration of the Greek Septuagint (LXX) of the Old Testament in the footnotes (e.g. <a href="#genesis-11-12">Genesis 11:12</a>). Books translated are Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 and 2 Samuel and 1 and 2 Kings. In Volume 2 in the New Testament, Matthew, Mark, Luke, John, Acts, and Romans are translated from <i>The Greek New Testament According to The Majority Text</i>, by Hodges and Farstad (2nd Edition) and the Robinson-Pierpont Majority Text (1995) with footnotes of other readings. Although not in these editions, <a href="#luke-17-36">Luke 17:36</a> (Scrivener, TR) is included.</p>
@@ -175,6 +185,7 @@ async function chapter(r) {
   try { d = await load(b.s); } catch (e) { app.innerHTML = '<p class="loading">Could not load this book.</p>'; return; }
   const ch = d.chapters.find(c => c.n === r.c);
   if (!ch) { location.hash = '#' + b.s; return; }
+  try { localStorage.setItem('ghw-last', `#${b.s}-${ch.n}`); } catch (e) {}
   document.title = `${b.n} ${ch.n} · God's Holy Word`;
   const i = BOOKS.indexOf(b);
   const prev = ch.n > 1 ? [b, ch.n - 1] : i > 0 ? [BOOKS[i - 1], BOOKS[i - 1].c] : null;
@@ -589,16 +600,20 @@ function route() {
   const h0 = location.hash.split("~hl=")[0];
   const r = parseRoute(h0.replace(/~fn$/, ''));
   r.fn = h0.endsWith('~fn');
+  if (h0.length < 2) r.view = bareView();
   // the search box stays open across the header while its results are shown
   document.querySelector('header.top').classList.toggle('searching', r.view === 'search');
   if (r.view === 'search') { searchView(r); return; }
   const box = document.getElementById('q'); if (box && document.activeElement !== box) box.value = '';
-  if (r.view === 'home') home();
+  if (r.view === 'home' || r.view === 'welcome') {
+    const seen = history.state && history.state.view; // only on Back, Forward or refresh, when the browser puts the scroll back
+    (r.view === 'home' ? home : welcome)();
+    if (!seen) { history.replaceState({view: r.view}, ''); window.scrollTo(0, 0); }
+  }
   else if (r.view === 'books') { document.title = "Books · God's Holy Word"; app.innerHTML = `<div class="read books"><h1 class="book">Books</h1><p class="legend"><span><b>Upright names</b>: Darwin Fish's translation</span><span><b><i>Italic names</i></b>: Claude's rendering in his style</span></p></div>${booksGrid()}`; window.scrollTo(0, 0); }
   else if (r.view === 'about') { about(); window.scrollTo(0, 0); }
   else if (r.view === 'book') { book(r); window.scrollTo(0, 0); }
   else chapter(r);
-  try { localStorage.setItem('ghw-last', location.hash.split("~hl=")[0]); } catch (e) {}
 }
 fetch('data/books.json').then(r => r.json()).then(bs => {
   BOOKS = bs; bs.forEach(b => BY[b.s] = b);

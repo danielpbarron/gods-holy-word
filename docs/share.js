@@ -5,8 +5,10 @@
   if (!window.getSelection || !history.replaceState) return;
   const enc = s => encodeURIComponent(s).replace(/[-,&]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase());
   const M = '~hl=';
-  const clean = () => location.href.split(M)[0].replace(/#$/, '');
-  let set = false, timer = null;
+  // the reader's bare address shows the welcome page or the home page, so a link to words there names the page (#welcome~hl=...)
+  let set = false, named = false, timer = null;
+  const clean = () => location.href.split(M)[0].replace(named ? /#\w*$/ : /#$/, '');
+  addEventListener('hashchange', () => { named = false; });
   const isWord = c => /[\p{L}\p{N}]/u.test(c || '');
   function textOf(range) { return range.toString().replace(/\s+/g, ' ').trim(); }
   function frag(sel) {
@@ -35,7 +37,9 @@
       const pre = pw.slice(-3).join(' ');
       if (pre) d = enc(pre) + '-,' + d;
     }
-    return '#' + location.hash.split(M)[0].slice(1) + M + d;
+    let at = location.hash.split(M)[0].slice(1);
+    if (!at) { const p = document.querySelector('#app > #welcome, #app > #home'); if (p) { at = p.id; named = true; } }
+    return '#' + at + M + d;
   }
   document.addEventListener('selectionchange', () => {
     clearTimeout(timer);
