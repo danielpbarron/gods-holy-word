@@ -29,8 +29,8 @@ def button(cls, name, icon='', pref=''):
 def row(verses, notes):
     return ('<div class="pagerow toggles"><div class="pagebtns" role="group" aria-label="This page">'
             + button('pb-mark', 'Bookmark this page', MARK) + button('pb-link', 'Copy link', LINK)
-            + (button('pb-v', 'Verse numbers', pref='v') if verses else '')
-            + (button('pb-fn', 'Footnote markers', pref='fn') if notes else '') + '</div></div>')
+            + (button('pb-v', 'Verse numbers', '<i></i>', 'v') if verses else '')
+            + (button('pb-fn', 'Footnote markers', '<i></i>', 'fn') if notes else '') + '</div></div>')
 
 
 def add(html):

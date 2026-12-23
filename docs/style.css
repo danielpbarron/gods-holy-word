@@ -123,10 +123,12 @@ footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;c
 .pb{flex:none;position:relative;width:44px;height:40px;display:grid;place-items:center;padding:0;border:0;border-radius:var(--r);background:none;color:var(--ink);cursor:pointer}
 @media(hover:hover){.pb:hover{background:var(--chip)}}
 .pb-mark[aria-pressed=true]{color:var(--acc2)}.pb-mark[aria-pressed=true] svg{fill:currentColor}
-.pb-v::before{content:"12";font:600 18px/1 var(--ui)}
-.pb-fn::before{content:"iv";font:600 15px/1 var(--ui);transform:translateY(-4px)}
+/* verses: a blue 1 before a letter; footnotes: a red iv after it, as they stand in the text (Daniel's pick) */
+.pb-v::before,.pb-fn::before{content:"A";font:600 19px/1 var(--ui);transform:translateX(3px)}.pb-fn::before{transform:translateX(-4px)}
+.pb i{position:absolute;top:9px;left:calc(50% - 12px);font:600 13px/1 var(--ui);color:var(--acc)}.pb i::before{content:"1"}
+.pb-fn i{left:calc(50% + 3px);color:var(--acc2)}.pb-fn i::before{content:"iv"}
 /* off: faded, with a line through it */
-.hide-v .pb-v::before,.hide-fn .pb-fn::before{opacity:.5}
+.hide-v .pb-v::before,.hide-fn .pb-fn::before,.hide-v .pb-v i,.hide-fn .pb-fn i{opacity:.5}
 .hide-v .pb-v::after,.hide-fn .pb-fn::after{content:"";position:absolute;width:28px;border-top:2px solid currentColor;transform:rotate(-45deg)}
 .pb-tip{position:absolute;z-index:3;top:calc(100% + 6px);right:10px;padding:6px 12px;border-radius:var(--r);background:var(--ink);color:var(--paper);font:600 15px/1.3 var(--ui);white-space:nowrap;box-shadow:var(--shade)}
 .pb-tip:empty{display:none}
