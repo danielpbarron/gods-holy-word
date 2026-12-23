@@ -1,5 +1,6 @@
 # Every article (Darwin's mirrored ones and Claude's) ends with a short note welcoming correction
 # (Daniel and Darwin, 2026-12-19). Placed at the end of the article, before its footnotes.
+# Every chapter of Scripture has it too (Daniel 2026-12-23), in the same place: tools/pages.py puts it in with note().
 # Safe to run again: a page that already has the note is rewritten with the current text.
 # Run on its own (python3 tools/correction.py) or through tools/cachebust.py, which calls it first.
 import glob, os, re
@@ -11,12 +12,13 @@ SKIP = {'atc/articles', 'atc/contactus', 'atc/atc_photos', 'atc/audiofiles', 'at
 NOTE_RE = re.compile(r'<aside class="correction">.*?</aside>\n?', re.S)
 
 
-def note(root):
-    """root: relative path from the page to docs/, ending in '/' (e.g. '../../')."""
+def note(root, verse=None, where='here'):
+    """root: relative path from the page to docs/, ending in '/' (e.g. '../../'); verse: the page's link to Proverbs 12:1;
+    where: "If anything <where> is wrong"."""
     return (f'<aside class="correction"><p><b>We love correction</b> '
-            f'(<a class="ref" href="{root}proverbs/12/#1">Proverbs 12:1</a>; see our '
+            f'(<a class="ref" href="{verse or root + "proverbs/12/#1"}">Proverbs 12:1</a>; see our '
             f'<a class="nw" href="{root}atc/statement/#:~:text=If%20it%20can%20be%20shown%20from%20the%20Bible">Statement of Faith</a>). '
-            f'If&nbsp;anything here is wrong, <span class="nw">please tell us:</span> <a class="nw" href="mailto:{EMAIL}">{EMAIL}</a>.</p></aside>\n')
+            f'If&nbsp;anything {where} is wrong, <span class="nw">please tell us:</span> <a class="nw" href="mailto:{EMAIL}">{EMAIL}</a>.</p></aside>\n')
 
 
 def add(html, root):
