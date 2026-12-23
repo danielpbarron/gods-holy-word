@@ -1,14 +1,12 @@
 // Select text and the address bar gets a link to it: whoever opens that link sees the text highlighted
-// and scrolled into view (#john-3-16~hl=...). The syntax follows browser text fragments, but browsers hide those
+// and scrolled into view (john/3/#~hl=...). The syntax follows browser text fragments, but browsers hide those
 // from the address bar, so the site reads its own marker.
 (() => {
   if (!window.getSelection || !history.replaceState) return;
   const enc = s => encodeURIComponent(s).replace(/[-,&]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase());
   const M = '~hl=';
-  // the reader's bare address shows the welcome page or the home page, so a link to words there names the page (#welcome~hl=...)
-  let set = false, named = false, timer = null;
-  const clean = () => location.href.split(M)[0].replace(named ? /#\w*$/ : /#$/, '');
-  addEventListener('hashchange', () => { named = false; });
+  let set = false, timer = null;
+  const clean = () => location.href.split(M)[0].replace(/#$/, '');
   const isWord = c => /[\p{L}\p{N}]/u.test(c || '');
   function textOf(range) { return range.toString().replace(/\s+/g, ' ').trim(); }
   function frag(sel) {
@@ -37,9 +35,7 @@
       const pre = pw.slice(-3).join(' ');
       if (pre) d = enc(pre) + '-,' + d;
     }
-    let at = location.hash.split(M)[0].slice(1);
-    if (!at) { const p = document.querySelector('#app > #welcome, #app > #home'); if (p) { at = p.id; named = true; } }
-    return '#' + at + M + d;
+    return '#' + location.hash.split(M)[0].slice(1) + M + d;
   }
   document.addEventListener('selectionchange', () => {
     clearTimeout(timer);
@@ -49,8 +45,8 @@
       else if (set) { history.replaceState(history.state, '', clean()); set = false; }
     }, 250);
   });
-  // Opening such a link: find the text, highlight it and scroll to it (the Bible chapters are drawn after the
-  // page loads, so keep looking for a few seconds).
+  // Opening such a link: find the text, highlight it and scroll to it (search results are drawn after the page loads,
+  // so keep looking for a few seconds).
   const dir = location.hash.split(M)[1];
   if (dir) {
     const dec = x => decodeURIComponent(x);

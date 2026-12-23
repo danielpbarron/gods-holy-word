@@ -30,21 +30,19 @@
   const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 
   // ---------- which page is this ----------
+  // Chapters and books are kept as "#john-3" and "#john", their addresses when the first notes were saved; articles by their path
   function page() {
+    const s = document.querySelector('main [data-page]');
+    if (s) return '#' + s.dataset.page;
     let path = decodeURI(location.pathname);
     const bp = decodeURI(BASE.pathname);
     path = path.startsWith(bp) ? path.slice(bp.length) : path.replace(/^\//, '');
     path = path.replace(/index\.html$/, '');
-    if (path === '' || path === '404.html') {
-      const h = location.hash.replace(/^#/, '').split('~')[0];
-      if (!h || /^(home|welcome|books|about|search=)/.test(h)) return null;
-      return '#' + h.replace(/^(.*?-\d+)-\d+$/, '$1');
-    }
-    return path;
+    return path === '404.html' || /^((home|books|about|search)\/)?$/.test(path) ? null : path;
   }
   const root = () => document.querySelector('main .read');
   const title = () => document.title.replace(/ · (A True Church · )?God's Holy Word$/, '').replace(/^God's Holy Word$/, 'Home');
-  const href = (u, v) => u.startsWith('#') ? BASE.href + u + (v ? '-' + v : '') : BASE.href + u;
+  const href = (u, v) => BASE.href + (u.startsWith('#') ? u.slice(1).replace(/-(\d+)$/, '/$1') + '/' + (v ? '#' + v : '') : u);
 
   // ---------- text of the page and positions in it ----------
   // Footnote markers (sup) are left out of the text that saved places are found by: they are renumbered
@@ -103,8 +101,8 @@
   // the verse a position is in (chapters only): the last verse number before it
   function verseAt(range) {
     let v = null; const at = range.cloneRange(); at.collapse(true);
-    document.querySelectorAll('main .chapter span.v[id^="v"]').forEach(el => {
-      if (at.comparePoint(el, 0) <= 0) v = el.id.slice(1);
+    document.querySelectorAll('main .chapter span.v').forEach(el => {
+      if (at.comparePoint(el, 0) <= 0) v = el.textContent;
     });
     return v;
   }
@@ -434,7 +432,9 @@
     }).catch(() => { panel.querySelector('.msg').textContent = 'That file is not a backup from this site.'; });
   });
   window.addEventListener('hashchange', () => { closeCard(); hideBar(); });
-  window.addEventListener('storage', e => { if (e.key === KEY) { draw(); if (panel) renderPanel(); } });
+  const redraw = () => { draw(); if (panel) renderPanel(); };
+  window.addEventListener('storage', e => { if (e.key === KEY) redraw(); });
+  window.addEventListener('pageshow', e => { if (e.persisted) redraw(); });   // Back can show a page as it was before a change
 
   // ---------- header link and styles ----------
   const css = document.createElement('style');

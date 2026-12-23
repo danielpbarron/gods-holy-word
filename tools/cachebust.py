@@ -4,11 +4,15 @@ import glob, hashlib, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import heb_tidy
 print("Darwin's footnote Hebrew tidied:", heb_tidy.apply_all())
+import pages
+print('Scripture pages written:', pages.build())
 import empty_quotes
 import exact
 print('pages with empty quote boxes removed:', empty_quotes.apply_all())
 import correction
 print('pages with correction note updated:', correction.apply_all())
+import addresses
+print('pages with Scripture links updated:', addresses.apply_all())
 import trackbacks
 print('pages with trackbacks updated:', trackbacks.apply_all())
 import byline_link
@@ -47,5 +51,7 @@ for page in exact.skip(glob.glob(f'{D}/**/*.html', recursive=True)):
     if t != s:
         open(page, 'w', encoding='utf-8').write(t); n += 1
 print('pages updated:', n)
+import sitemap
+print('pages in the sitemap:', sitemap.build())
 import link_previews
 print('link previews:', link_previews.reminder())

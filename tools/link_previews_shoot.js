@@ -1,15 +1,17 @@
 // Draws the link preview images for tools/link_previews.py: opens each built page in light mode, photographs the top of it,
 // and lays the picture on an empty desk as a printed sheet that runs off the bottom edge (Daniel's style, 2026-12-22).
-//   node link_previews_shoot.js <docs folder>     jobs on stdin: [{"path": "/atc/lordisaman/index.html", "out": "/…/x.jpg"}]
+//   node link_previews_shoot.js <docs folder>     jobs on stdin: [{"path": "/atc/lordisaman/index.html", "out": "/…/x.jpg", "was": "/…/old.jpg"}]
+// "was" is the page's last picture, if it has one.
 // Changing this file redraws every image (it is part of each image's hash).
 const fs = require('fs'), http = require('http'), path = require('path');
 const { chromium } = require('playwright');
 
 const W = 1200, H = 630;
 const SHEET = { left: 90, top: 56, border: 22 };        // desk to the left/right and above; white paper around the page
-// Width a page is opened at: 840 keeps the full-width layout and is large enough to read in a chat. The bare address, which
-// shows a new visitor the welcome page, is opened wider, so that the photo, the title and the whole subtitle fit.
-const pageW = p => p === '/index.html' ? 1240 : 840;
+// Width a page is opened at: 840 keeps the full-width layout and is large enough to read in a chat. The welcome page, at the
+// bare address, is opened wider, so that the photo, the title and the whole subtitle fit; "#welcome" keeps it from going on
+// to the home page.
+const pageW = p => p === '/index.html' ? 1240 : 840, opened = p => p === '/index.html' ? p + '#welcome' : p;
 const shotW = W - 2 * SHEET.left - 2 * SHEET.border, shotH = H - SHEET.top - SHEET.border;
 const FONTS = ['600 16px "Source Sans 3"', '400 16px Literata', '600 24px "Josefin Sans"', '300 40px "Josefin Sans"'];
 
@@ -46,15 +48,20 @@ img{display:block;width:${shotW}px;height:auto}
   const desk = await (await browser.newContext({ viewport: { width: W, height: H } })).newPage();
   let next = 0, done = 0, deskFree = Promise.resolve(); const failed = [];
 
+  // Now and then the letters' edges come out a hair different for no reason. A picture that isn't the same as the page's last
+  // one is therefore drawn a second time, so that git doesn't fill up with copies that look alike.
   const draw = async job => {
-    const w = pageW(job.path), page = await (await context(w)).newPage();
-    try { await drawOn(page, job, w); } finally { await page.close(); }
+    const w = pageW(job.path), was = job.was && fs.readFileSync(job.was);
+    let jpg;
+    for (let i = 0; i < 2 && !(jpg && (!was || jpg.equals(was))); i++) {
+      const page = await (await context(w)).newPage();
+      try { jpg = await drawOn(page, job, w); } finally { await page.close(); }
+    }
+    fs.writeFileSync(job.out, jpg);
   };
   const drawOn = async (page, job, w) => {
-    const res = await page.goto(base + job.path, { waitUntil: 'load' });
+    const res = await page.goto(base + opened(job.path), { waitUntil: 'load' });
     if (!res.ok()) throw new Error(`answered ${res.status()}`);
-    await page.waitForFunction(() => !document.querySelector('main .loading'));
-    await page.waitForLoadState('networkidle');
     const missing = await page.evaluate(async fonts => {
       const bad = [];
       for (const f of fonts) { const got = await document.fonts.load(f).catch(() => []); if (!got.length) bad.push(f); }
@@ -69,10 +76,10 @@ img{display:block;width:${shotW}px;height:auto}
     const turn = deskFree.then(async () => {
       await desk.setContent(sheet(png));
       await desk.evaluate(() => document.querySelector('img').decode());
-      fs.writeFileSync(job.out, await desk.screenshot({ type: 'jpeg', quality: 82 }));
+      return desk.screenshot({ type: 'jpeg', quality: 82 });
     });
     deskFree = turn.catch(() => {});
-    await turn;
+    return turn;
   };
   const worker = async () => {
     while (next < jobs.length) {

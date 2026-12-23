@@ -42,7 +42,7 @@ header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1p
 :focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
 main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 .read{max-width:760px;margin:0 auto}
-/* Welcome page and home page (Daniel 2026-12-22) */
+/* Welcome page (index.html) and home page (Daniel 2026-12-22) */
 /* the photo runs across the whole window; the lampstand stays in view at any width (in the middle on phones) */
 .welcome .photo{display:block;width:100vw;max-width:none;height:min(66.7vw,max(260px,37.5vw),max(420px,22vw),55vh);margin:0 0 38px calc(50% - 50vw);object-fit:cover;object-position:13% 12%}
 .welcome p{margin:0 0 14px}
@@ -56,7 +56,6 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 .legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px;color:var(--mute);margin:8px 0 0}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:1px}
 .dot.d{background:var(--acc)}.dot.c{background:transparent;border:2px solid var(--acc2)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
 .bk{display:flex;flex-direction:column;justify-content:center;min-height:56px;padding:8px 12px;border-radius:var(--r);background:var(--paper);border:1px solid var(--rule);color:var(--ink);border-left:4px solid var(--acc);line-height:1.25}
 .bk.c{border-left:4px dashed var(--acc2)}
 .bk small{color:var(--mute);font-size:13px}
@@ -82,9 +81,10 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 /* an opening line that leads into a poem is as tall as the chapter number, so the poem starts clear below the number and in
    line with its other lines (Daniel 2026-12-22: verse 2 ran under the number, mostly in Job) */
 .chapter>.chnum+p:has(+.poem){min-height:2.6em}
+/* an address like john/3/#16 brings its verse to the middle of the screen */
+.chapter span.v{scroll-margin-block:40vh}
 span.v{font-size:13px;font-weight:600;color:var(--acc);vertical-align:super;line-height:0;margin:0 2px 0 3px;font-family:var(--ui)}
 span.v.on{background:var(--hi);border-radius:3px;padding:0 2px}
-.vhi{background:var(--hi)}
 sup.fn{line-height:0;font-size:12px;font-family:var(--ui)}
 sup.fn a{color:var(--acc2);cursor:pointer;padding:0 1px}
 .notes{border-top:1px solid var(--rule);margin-top:28px;padding-top:12px;font-size:15px;line-height:1.6}
@@ -92,7 +92,7 @@ sup.fn a{color:var(--acc2);cursor:pointer;padding:0 1px}
 .notes ol{list-style:none;padding:0;margin:0}
 .notes li{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:4px;padding:4px 6px;border-radius:6px;overflow-wrap:anywhere}
 .notes li>a.n{font-family:var(--ui);font-size:13px;font-weight:600;color:var(--acc2);cursor:pointer;text-align:right;padding-right:6px}
-.notes li.on{background:var(--hi)}
+.notes li.on,.notes li:target{background:var(--hi)}
 .pn{display:flex;justify-content:space-between;gap:12px;margin:28px 0 0;flex-wrap:wrap}
 .pn a{color:var(--acc);padding:6px 14px}
 @font-face{font-family:'SBL Hebrew web';src:url(fonts/SBL_Hbrw.ttf) format('truetype');font-display:swap}
@@ -112,8 +112,9 @@ footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;c
 
 .toggles{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:4px 0 18px}
 /* off: no fill and no check mark */
-.tg[aria-pressed="false"]{background:none;color:var(--mute)}
-.tg::before{content:"✓";color:var(--acc);opacity:0}.tg[aria-pressed="true"]::before{opacity:1}
+.tg::before{content:"✓";color:var(--acc)}
+.hide-v .tg[data-pref=v],.hide-fn .tg[data-pref=fn]{background:none;color:var(--mute)}
+.hide-v .tg[data-pref=v]::before,.hide-fn .tg[data-pref=fn]::before{opacity:0}
 .hide-v .chapter span.v:not(.on){font-size:0;margin:0;padding:0}
 .hide-fn .chapter sup.fn:not(.on),.hide-fn .chapter sup.fn:not(.on) a,.hide-fn h1.book sup.fn,.hide-fn p.sub sup.fn{font-size:0;margin:0;padding:0}
 .chapter sup.fn.on a{background:var(--hi);border-radius:3px;padding:0 2px}
@@ -139,7 +140,6 @@ h1.book:not(.img){font-family:var(--title);font-weight:300;text-align:center;fon
 .read>h1.book:first-child{margin-top:40px}
 /* Search results (header search box, Daniel 2026-12-19) */
 .read.search .sum{text-align:center;color:var(--mute);font-family:var(--ui)}
-.read.search .go-ref{text-align:center;font-size:18px}
 .read.search .spell{text-align:center;font-family:var(--ui);font-size:17px}
 .read.search .spell b{font-style:italic}
 .read.search h2.t{scroll-margin-top:72px}
@@ -186,7 +186,7 @@ h1.book:not(.img){font-family:var(--title);font-weight:300;text-align:center;fon
 .fnback a,.art .notes .fnback a{color:var(--acc);text-decoration:none;cursor:pointer}
 .fnback a:hover{text-decoration:underline}
 .fnback a.cur{font-weight:700}
-/* Book and chapter bar under the site header while a chapter is scrolled (Daniel 2026-12-22; whereBar in app.js) */
+/* Book and chapter bar under the site header while a chapter is scrolled (Daniel 2026-12-22; app.js) */
 .where{position:absolute;top:calc(100% + 1px);left:0;width:100%;padding:0 16px;border:0;border-bottom:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;visibility:hidden}
 .where.on{visibility:visible}
 .where span{display:block;max-width:760px;margin:0 auto;text-align:left;padding-top:3px;font-family:var(--title);font-weight:600;font-size:18px;line-height:33px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

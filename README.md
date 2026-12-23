@@ -12,10 +12,25 @@ www.atruechurch.info · www.800howtrue.com
 
 Everything served is in `docs/` (a static site, no build step needed to host it):
 
-- `index.html`, `style.css`, `app.js`: the reader. Pages are addressed by hash, e.g. `#genesis-1`, `#john-3-16`.
+- `<book>/<chapter>/index.html`: a page for each chapter, with its text and footnotes in it, at an address like
+  https://holygods.org/john/3/. A verse is `/john/3/#16`, and its footnotes are `/john/3/#16~fn`.
+- `<book>/index.html`: a page for each book, with its chapters.
+- `index.html`: the welcome page. `home/`, `books/`, `about/`, `search/`: the other pages.
 - `data/books.json`: the list of books; `data/<book>.json`: each book's chapters and footnotes.
 - `sprites/<book>.webp`: Hebrew words from a few of Darwin's footnotes, cropped from the printed
   volumes because the PDF's text layer loses their vowel points.
+- `sitemap.xml`: the list of public pages for search engines, written by `tools/sitemap.py`; `robots.txt` points to it.
+
+`tools/pages.py` writes the book and chapter pages and the list of books from `data/`, so **change the text in `data/`,
+never in the pages**. Links in `data/` are short (`#john-3-16`), and `tools/pages.py` turns them into addresses. The tools
+that write articles use the short form too (`../../#john-3-16`), and `tools/addresses.py` changes those.
+
+Until December 2026 every chapter was a `#` address on the home page (`https://holygods.org/#john-3-16`). Those still work:
+`refs.js` sends them to the chapter's page.
+
+What the pages do in the browser: `app.js` runs a chapter (footnotes, marking the verse in the address, hiding numbers),
+`search.js` the search page, `refs.js` reads references and old addresses, `share.js` makes links to selected words, and
+`mine.js` is My Notes.
 
 The header is the same on every page: the site name, a search button and a menu button. `tools/searchbox.py` writes it
 into each page (change the markup or the menu's links there), `docs/header.js` opens the search box and the menu, and
@@ -25,23 +40,22 @@ shared parts of every page and refreshes the `?v=` stamps, so browsers load the 
 The fonts, colors, corners, buttons and note boxes are set once, at the top of `style.css`, and used by the reader, the
 articles (`docs/atc/article.css`) and My Notes (`docs/mine.js`). New styles should use those variables, not their own fonts or colors.
 
-On chapter pages, the bar with the book and chapter that stays under the header is `whereBar` in `app.js`.
-
-The bare address shows the welcome page (`welcome` in `app.js`) the first time it is opened on a device, and the home page
-(`home`) after that. `#welcome` and `#home` always open their own page; the site's name in the header goes to `#home`, and
-the About page links to `#welcome`. "Continue at" on the home page is the last chapter opened, saved by `chapter`.
+The bare address shows the welcome page the first time it is opened on a device, and goes on to the home page (`home/`)
+after that (`front` in `refs.js`). `#welcome` always shows the welcome page; the About page links to it. The site's name in
+the header goes to `home/`. "Continue at" on the home page is the last chapter opened, saved by `app.js`.
 
 The site is live at https://holygods.org. Cloudflare Workers builds it from `main` on every push
 (settings in `wrangler.jsonc`), so merging publishes. The old GitHub Pages address forwards there.
 
-The Discord links on the About page are the `DISCORD_*` constants in `docs/app.js`: `DISCORD_INVITE`
-adds the bot to someone's server, and `DISCORD_SERVER` is the invite to our own server.
+The Discord links are on the About page (`about/index.html`): one adds the bot to someone's server, the other is the invite
+to our own server.
 
 ## Publishing
 
 Whenever a page is added or changed, before pushing:
 
-1. Rebuild it with its own tool, then run `python3 tools/cachebust.py`. Its last line says how many link previews are out of date.
+1. Rebuild it with its own tool (not needed for a change to `docs/data/`), then run `python3 tools/cachebust.py`. It writes the
+   book and chapter pages and the sitemap. Its last line says how many link previews are out of date.
 2. Run `python3 tools/link_previews.py`. It redraws the link preview image (the picture chat apps show when a link is
    pasted) of every page that changed and updates the page's preview tags. The Articles list changes when something is
    added to it, so it is redrawn too.
@@ -49,12 +63,12 @@ Whenever a page is added or changed, before pushing:
 4. Commit the pages and `docs/img/previews/` (new images and deleted old ones) together, in the same push.
 
 If `main` moved in the meantime, merge it first and do steps 1 to 3 again: a change to a shared file such as `style.css`
-puts every image out of date (a full redraw takes about a minute).
+puts every image out of date (a full redraw takes about five minutes).
 
-Public pages are the home page (its image shows the welcome page), the Articles list and everything on that list. Unlisted
-pages, redirects, the 404 page and the exact copies of Darwin's files (`tools/exact.py`) get no preview. Chapters are `#`
-addresses on the home page, so a chapter link shows the home page's image; when chapters get pages of their own, add their
-pattern to `EXTRA` in `tools/link_previews.py`.
+Public pages are the welcome page, the Articles list and everything on that list, and the pages in `EXTRA` in
+`tools/link_previews.py`: home, Books, About, and every book and chapter. The sitemap lists the same pages. Unlisted pages,
+redirects, the search page, the 404 page and the exact copies of Darwin's files (`tools/exact.py`) get no preview and are
+not in the sitemap.
 
 ## How the data was made (`tools/`)
 

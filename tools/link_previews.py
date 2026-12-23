@@ -2,7 +2,7 @@
 #
 #   python3 tools/link_previews.py                draw every missing or out-of-date image, delete the old ones, write the tags
 #   python3 tools/link_previews.py --all          draw every image again
-#   python3 tools/link_previews.py --only home,atc/lordisaman    just these pages
+#   python3 tools/link_previews.py --only welcome,john/3,atc/lordisaman    just these pages
 #   python3 tools/link_previews.py --check        change nothing; list pages whose image or tags are missing or out of date
 #                                                 (exit code 1 if there are any). Needs no browser.
 #
@@ -10,11 +10,11 @@
 # (README, "Publishing"). Drawing is done by tools/link_previews_shoot.js (needs node, Playwright and the network, for the fonts).
 #
 # Each image is docs/img/previews/<page>-<hash>.jpg. The hash covers the page's HTML (without these tags), its stylesheets
-# and the pictures they use, its own pictures, and for the home page also the script and photo that draw it. So a change to
-# style.css renames and redraws every image. Most pictures that look the same come out as the same bytes, which git stores once.
+# and the pictures they use, and its own pictures. So a change to style.css renames and redraws every image. Most pictures
+# that look the same come out as the same bytes, which git stores once.
 import glob, hashlib, html, json, os, re, subprocess, sys, urllib.parse
 from bs4 import BeautifulSoup
-import exact
+import addresses, exact
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = os.path.normpath(os.path.join(HERE, '..', 'docs'))
@@ -24,12 +24,9 @@ SITE = 'https://holygods.org/'
 W, H = 1200, 630
 ARTICLES = 'atc/articles/index.html'
 
-# Public pages that aren't on the Articles list, as glob patterns under docs/. Chapters are #hash addresses on the home
-# page today, and a chat app never sees the part after #. When chapters get pages of their own, add their pattern here.
-EXTRA = []
-
-# Files besides its HTML, CSS and pictures that decide what a page looks like
-DRAWN_BY = {'index.html': ['app.js', 'img/titus.jpg']}
+# Public pages that aren't on the Articles list: the home page, the book list, About, and every book and chapter
+EXTRA = ['home/index.html', 'books/index.html', 'about/index.html'] + [
+    f'{book}/{c}index.html' for book, n in addresses.CHAPTERS.items() for c in ['', *(f'{i}/' for i in range(1, n + 1))]]
 
 BLOCK = re.compile(r'<!--lp-->.*?<!--/lp-->\n?', re.S)
 OLD_TAGS = re.compile(r'<meta (?:property="og:|name="twitter:)[^>]*>\n?')
@@ -41,8 +38,8 @@ def read(page):
 
 
 def pages():
-    """The public pages: home, the Articles list, everything it links to on this site, and EXTRA. Redirects, the 404 page,
-    Darwin's exact copies and anything unlisted stay out."""
+    """The public pages: the welcome page, the Articles list, everything it links to on this site, and EXTRA. Redirects,
+    the 404 page, Darwin's exact copies and anything unlisted stay out. tools/sitemap.py lists these pages for search engines."""
     found = ['index.html', ARTICLES]
     main = BeautifulSoup(read(ARTICLES), 'html.parser').select_one('main')
     for a in main.select('a[href]'):
@@ -51,22 +48,25 @@ def pages():
         p = os.path.normpath(os.path.join(os.path.dirname(ARTICLES), urllib.parse.unquote(u.path)))
         if os.path.isdir(os.path.join(D, p)): p = os.path.join(p, 'index.html')
         found.append(p)
-    for g in EXTRA:
-        found += sorted(os.path.relpath(p, D) for p in glob.glob(os.path.join(D, g), recursive=True))
     out = []
-    for p in dict.fromkeys(found):
+    for p in dict.fromkeys(found + EXTRA):
         f = os.path.join(D, p)
         if not p.endswith('.html') or p == '404.html' or exact.is_exact(f): continue
         if not os.path.isfile(f):
-            print('linked from the Articles list but missing:', p); continue
+            print('public page missing:', p); continue
         if REFRESH.search(read(p)[:3000]): continue
         out.append(p)
     return out
 
 
 def name(page):
-    """atc/lordisaman/index.html -> atc/lordisaman; index.html -> home"""
-    return re.sub(r'(?:^|/)index\.html$', '', page) or 'home'
+    """atc/lordisaman/index.html -> atc/lordisaman; index.html, the bare address -> welcome"""
+    return re.sub(r'(?:^|/)index\.html$', '', page) or 'welcome'
+
+
+def address(page):
+    path = '' if page == 'index.html' else name(page) + '/' if page.endswith('/index.html') else page
+    return SITE + urllib.parse.quote(path)
 
 
 def strip(s):
@@ -95,7 +95,6 @@ def page_hash(page):
     refs = re.findall(r'<link[^>]*href="([^"]+\.css)"', s) + re.findall(r'<img[^>]*src="([^"]+)"', s)
     deps = [os.path.normpath(os.path.join(here, urllib.parse.unquote(html.unescape(u)).split('?')[0])) for u in refs
             if not re.match(r'data:|https?:|//', u)]
-    deps += [os.path.join(D, f) for f in DRAWN_BY.get(page, [])]
     for f in deps: h.update(file_hash(f).encode())
     return h.hexdigest()[:10]
 
@@ -106,6 +105,11 @@ def slug(page):
 
 def image(page):
     return f'{slug(page)}-{page_hash(page)}.jpg'
+
+
+def image_slug(x):
+    """john-3-0123456789.jpg -> john-3"""
+    return re.sub(r'-[0-9a-f]{10}\.jpg$', '', x)
 
 
 def words(el):
@@ -137,11 +141,11 @@ def describe(soup):
 
 
 def tags(page):
-    soup = BeautifulSoup(strip(read(page)), 'html.parser')
+    s = strip(read(page)); head = s.split('</head>')[0]
+    soup = BeautifulSoup(head if '<meta name="description"' in head else s, 'html.parser')
     title = ' '.join(soup.title.get_text().split()).split(' · ')[0]
-    path = name(page) + '/' if page.endswith('/index.html') else '' if page == 'index.html' else page
     rows = [('property', 'og:title', title), ('property', 'og:description', describe(soup)),
-            ('property', 'og:url', SITE + urllib.parse.quote(path)),
+            ('property', 'og:url', address(page)),
             ('property', 'og:image', f'{SITE}img/previews/{image(page)}'),
             ('property', 'og:image:width', W), ('property', 'og:image:height', H),
             ('name', 'twitter:card', 'summary_large_image')]
@@ -179,19 +183,14 @@ def untag_others(public):
 def check():
     """[(page, what is wrong)] for every public page that isn't up to date, plus images no page uses."""
     bad = []; used = set(); have = set(os.listdir(OUT)) if os.path.isdir(OUT) else set()
+    drawn = set(map(image_slug, have)); redo = set()
     for p in pages():
         img = image(p); used.add(img)
         if img not in have:
-            old = any(re.fullmatch(re.escape(slug(p)) + r'-[0-9a-f]{10}\.jpg', x) for x in have)
-            bad.append((name(p), 'image out of date' if old else 'image missing'))
+            bad.append((name(p), 'image out of date' if slug(p) in drawn else 'image missing')); redo.add(slug(p))
         elif read(p) != with_tags(p):
             bad.append((name(p), 'tags missing or out of date'))
-    return bad + [(x, 'image no page uses') for x in sorted(have - used)
-                  if not any(x.startswith(slug_ + '-') for slug_ in (slug_of(b) for b, _ in bad))]
-
-
-def slug_of(n):
-    return re.sub(r'[^A-Za-z0-9]+', '-', n).strip('-')
+    return bad + [(x, 'image no page uses') for x in sorted(have - used) if image_slug(x) not in redo]
 
 
 def reminder():
@@ -210,7 +209,8 @@ def build(redraw=False, only=None):
     chosen = [p for p in public if not only or name(p) in only]
     os.makedirs(OUT, exist_ok=True)
     for p in chosen: drop_old_tags(p)
-    jobs = [{'path': '/' + urllib.parse.quote(p), 'out': os.path.join(OUT, image(p))} for p in chosen
+    last = {image_slug(x): os.path.join(OUT, x) for x in os.listdir(OUT)}
+    jobs = [{'path': '/' + urllib.parse.quote(p), 'out': os.path.join(OUT, image(p)), 'was': last.get(slug(p))} for p in chosen
             if redraw or not os.path.isfile(os.path.join(OUT, image(p)))]
     print(f'{len(public)} public pages, {len(jobs)} images to draw')
     if jobs:

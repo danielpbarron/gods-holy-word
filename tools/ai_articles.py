@@ -15,6 +15,8 @@ DARWIN_ONLY = '--darwin-only' in sys.argv
 REPO, OUT = ARGS[0], ARGS[1]
 DOCS = os.path.join(REPO, 'docs')
 SITE = 'https://holygods.org/'
+sys.path.insert(0, os.path.join(REPO, 'tools'))
+import addresses
 
 # Darwin's articles not on the list because another article leads to them (tools/articles_index.py skip/extra)
 UNLISTED = {
@@ -61,7 +63,7 @@ def walk(el, base, fnmap, out):
                 addr = href[7:]
                 out.append(t if addr in t else '%s <%s>' % (t, addr)); continue
             u = absu(base, href)
-            if '/#' in u and u.startswith(SITE) and re.search(r'/#[a-z0-9-]+-\d+', u):
+            if addresses.is_scripture(u):
                 out.append(t); continue                       # Scripture link: the reference is the text
             tt = t.strip()
             out.append(t if (not tt or tt.rstrip('/') == u.rstrip('/') or tt in u) and tt.startswith('http') else '%s \x01%s\x02' % (t, u))
