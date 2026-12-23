@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into an AI or other software
-Generated 2026-12-22 from https://holygods.org
+Generated 2026-12-23 from https://holygods.org
 File 2 of 6: Joshua to 2 Kings, Darwin Fish's translation
 
 WHO WROTE WHAT (read this first)
@@ -199,8 +199,7 @@ Joshua 2:24 And they said to Joshua, “For Yehvah has given in our hand all the
 
 Footnotes to Joshua 2 (Darwin Fish):
 [1] (Joshua 2:1) שִּׁטִּים (shittiym) “Acacias” - NKJV “Acacia Grove”; KJV, NAS “Shittim” - see footnote for Numbers 25:1.
-[2] (Joshua 2:1) רָחָב (râchâv) “Rachab”; CJB, OJB “Rachav”; NKJV, etc. “Rahab” - LXX (Hraab) - found also in Joshua 2:3; Ῥααβ
-    6:17, 23, 25. In the NT “Rachab” the harlot is Ῥαὰβ (hraab) in Hebrews 11:31 & James 2:25. Matthew 1:5 has Ῥαχάβ (hrachab), see footnote for Mt 1:5. In Hebrew רָחָב (râchâv) is an adjective meaning “wide” or “broad” (e.g. Genesis 34:21; Exodus 3:8; Job 30:14; etc.), but her name given here is likely from her native Canaanite language. Also, this “Rachab” is NOT the “Rahab” רַהַב (rahav) of Job 9:13; 26:12 (NAS); Psalm 87:4; 89:10(H11); Isaiah 30:7; 51:9.
+[2] (Joshua 2:1) רָחָב (râchâv) “Rachab”; CJB, OJB “Rachav”; NKJV, etc. “Rahab” - LXX Ῥααβ (Hraab) - found also in Joshua 2:3; 6:17, 23, 25. In the NT “Rachab” the harlot is Ῥαὰβ (hraab) in Hebrews 11:31 & James 2:25. Matthew 1:5 has Ῥαχάβ (hrachab), see footnote for Mt 1:5. In Hebrew רָחָב (râchâv) is an adjective meaning “wide” or “broad” (e.g. Genesis 34:21; Exodus 3:8; Job 30:14; etc.), but her name given here is likely from her native Canaanite language. Also, this “Rachab” is NOT the “Rahab” רַהַב (rahav) of Job 9:13; 26:12 (NAS); Psalm 87:4; 89:10(H11); Isaiah 30:7; 51:9.
 [3] (Joshua 2:4) תִּצְפְּנוֹ (titspeno) “hid him” third masculine singular suffix “him” - LXX ἔκρυψεν αὐτοὺς (ekrupsen autous) “hid them”; NKJV “hid them”
 [4] (Joshua 2:6) הָעֲרֻכוֹת (hâ`arukhot) “arranged” - qal passive plural participle
 [5] (Joshua 2:6) לָהּ (lâh) “by her”
@@ -788,8 +787,7 @@ Footnotes to Joshua 13 (Darwin Fish):
 [2] (Joshua 13:3) שִּׁיחוֹר (shiychor) “Shihor” NAS - “Sihor” NKJV, KJV – found also in 1 Chronicles 13:5; Isaiah 23:3; Jeremiah 2:18
 [3] (Joshua 13:3) עֶקְרוֹן (`eqron) “Ekron” NKJV, etc. - found also in Joshua 15:11, 45-46; 19:43; Judges 1:18; 1 Samuel 5:10; 6:16-17; 7:14; 17:52; 2 Kings 1:2-3, 6, 16; Jeremiah 25:20; Amos 1:8; Zephaniah 2:4; Zechariah 9:5, 7
 [4] (Joshua 13:3) תֵּחָשֵׁב (têchâshêv) “it is thought” - NKJV “which is counted as”
-[5] (Joshua 13:3) סַרְנֵי (sarnêy) “lords” NKJV, KJV, NAS; “princes” YLT; “tyrants” or “lords” BDB; “tyrants” MSG; “satraps” LXX (satrapeiais) - this word is only used for the Philistines. Found also in Judges 3:3; 16:5, 8, 18, 23, 27, 30; 1 σατραπείαις
-    Samuel 5:8, 11; 6:4, 12, 16; 18; 7:7; 29:2, 6-7; 1 Chronicles 12:20; same word used once for “axles” (NKJV) in 1 Kings 7:30.
+[5] (Joshua 13:3) סַרְנֵי (sarnêy) “lords” NKJV, KJV, NAS; “princes” YLT; “tyrants” or “lords” BDB; “tyrants” MSG; “satraps” LXX σατραπείαις (satrapeiais) - this word is only used for the Philistines. Found also in Judges 3:3; 16:5, 8, 18, 23, 27, 30; 1 Samuel 5:8, 11; 6:4, 12, 16; 18; 7:7; 29:2, 6-7; 1 Chronicles 12:20; same word used once for “axles” (NKJV) in 1 Kings 7:30.
 [6] (Joshua 13:3) גִּתִּי (gittiy) singular noun, “Gittite” NAS; “Gittites” NKJV – this is from the word in Joshua 11:22 גַת (gat) “Winepress;” NKJV “Gath.”
 [7] (Joshua 13:3) See footnote for Deuteronomy 2:23.
 [8] (Joshua 13:4) מְעָרָה (me`ârâh) “cave” GNV; “Mearah” NKJV, KJV, NAS, YLT, etc.; “Arah” CSB, CEV, etc. - this is the same word for “cave” e.g. in Joshua 10:27(2x); 1 Samuel 24:3(H4); etc..
@@ -931,8 +929,7 @@ Footnotes to Joshua 15 (Darwin Fish):
 [6] (Joshua 15:6) בֹּהַן (bohan) “Bohan” - found here and in Joshua 18:17; there is also the stone of Israel (Genesis 49:24); stone of Abel (1 Samuel 6:8); stone of Zoheleth (1 Kings 1:9).
 [7] (Joshua 15:7) עָכוֹר (`âkhor) “Trouble” - NKJV “Achor” - see footnote for Joshua 7:24.
 [8] (Joshua 15:7) אֲדֻמִּים ('adummiym) “Adummim” NKJV, etc. - found also in Joshua 18:17.
-[9] (Joshua 15:7) עֵין שֶׁמֶשׁ (`êyn shemesh) “spring of sun,” LXX (pêyês hêliou) “spring of sun”; NKJV “En Shemesh”; πηγῆς ἡλίου
-    KJV “Enshemesh”; NAS “En-shemesh”; DRA “fountain of the sun”; WYC “well of the sun”; could also be translated “eye of sun” - found also in Joshua 18:17.
+[9] (Joshua 15:7) עֵין שֶׁמֶשׁ (`êyn shemesh) “spring of sun,” LXX πηγῆς ἡλίου (pêyês hêliou) “spring of sun”; NKJV “En Shemesh”; KJV “Enshemesh”; NAS “En-shemesh”; DRA “fountain of the sun”; WYC “well of the sun”; could also be translated “eye of sun” - found also in Joshua 18:17.
 [10] (Joshua 15:7) רֹגֵל (rogêl) “Rogel” NKJV, etc. - found also in Joshua 18:16; 2 Samuel 17:17; 1 Kings 1:9.
 [11] (Joshua 15:8) הִנֹּם (hinnom) “Hinnom” NKJV, KJV, etc.; - This is the valley where some would “make his son or his daughter pass through the fire to Molech” (2 Kings 23:10). This is where Ahaz “burned his children in the fire” (2 Chronicles 28:3), where Manasseh “caused his sons to pass through the fire” (2 Chronicles 33:6), where sons of Judah “built the high places of Tophet, . . . to burn their sons and their daughters in the fire” (Jeremiah 7:31-32), context of the prophet's prophecy, “I will cause them to eat the flesh of their sons and the flesh of their daughters” (see Jeremiah 19:2-9), where “they built the high places of Baal . . . to cause their sons and their daughters to pass through *the fire *to Molech” (Jeremiah 32:35) – all “valley of son of Hinnom” except the second mention in Joshua 15:8 & 18:16, and in Nehemiah 11:30 (“valley of Hinnom”).
 [12] (Joshua 15:8) גֵי־הִנֹּם (gêy-hinnom) “valley of Hinnom” = Greek NT γέεννα (geenna) “hell” - see footnote for Matthew 5:22.
@@ -985,8 +982,7 @@ Footnotes to Joshua 15 (Darwin Fish):
 [59] (Joshua 15:32) רִמּוֹן (rimmon) “Pomegranate” - NKJV, etc., “Rimmon” - see footnote for Numbers 33:19. For this location, see also Joshua 19:7;1 Chronicles 4:32; Zechariah 14:10. For location in Zebulun, Joshua 19:13;1 Chronicles 6:77(H62). For “Pomegranate Winepress” (NKJV “Gath-Rimmon”) see Joshua 19:45; 21:24-25; 1 Chronicles 6:69(H54); For “the rock of the Pomegranate” (NKJV “the rock of Rimmon”) see Judges 20:45, 47; 21:13. For the false God, “Pomegranate” (NKJV “Rimmon”) see 2 Kings 5:18(3x). For “Eye of Pomegranate” (NKJV “En Rimmon”) see Nehemiah 11:29. For “Hadad Pomegranate” (NKJV “Hadad Rimmon”) see Zechariah 12:11. For “sons of Pomegranate” (NKJV “sons of Rimmon”) see 2 Samuel 4:2, 5, 9.
 [60] (Joshua 15:32) עֶשְׂרִים וָתֵשַׁע (`esriym vâtêsha`) “twenty nine” - names of locations = 36 - “and their villages” = additional 7.
 [61] (Joshua 15:33) אֶשְׁתָּאוֹל ('eshtâ'ol) “Eshtaol” NKJV, etc. - found also in Joshua19:41; Judges 13:25; 16:31; 18:2, 8, 11.
-[62] (Joshua 15:33) צָרְעָה (tsâr`âh) “Zorah” NKJV, etc.; LXX (Saraa); BDB “15 miles W. from Jerus.” (Jerusalem) - found also in Σαραα
-    Joshua 19:41; Judges 13:2, 25; 16:31; 18:2, 8, 11; 2 Chronicles 11:10; Nehemiah 11:29.
+[62] (Joshua 15:33) צָרְעָה (tsâr`âh) “Zorah” NKJV, etc.; LXX Σαραα (Saraa); BDB “15 miles W. from Jerus.” (Jerusalem) - found also in Joshua 19:41; Judges 13:2, 25; 16:31; 18:2, 8, 11; 2 Chronicles 11:10; Nehemiah 11:29.
 [63] (Joshua 15:33) אַשְׁנָה ('ashnâh) “Ashnah” NKJV, etc. - found also in Joshua 15:43.
 [64] (Joshua 15:34) זָנוֹחַ (Zânoach) “Zanoah” NKJV, etc. - found also in 1 Chronicles 4:18; Nehemiah 3:13; 11:30; and a city “in the mountain” (Joshua 15:48), Joshua 15:56.
 [65] (Joshua 15:34) עֵין גַּנִּים (`êyn ganniym) “Eye of Gannim” - NKJV, etc. “En Gannim” - found only here for this location. Name also of a city in Issachar, Joshua 19:21; 21:29 (Levite city).
@@ -1286,8 +1282,7 @@ Footnotes to Joshua 19 (Darwin Fish):
 [47] (Joshua 19:27) נְעִיאֵל (ne`iy'êl) “Neiel” NKJV, etc. only here.
 [48] (Joshua 19:27) כָּבוּל (kâvul) “Cabul” - found also in 1 Kings 9:13.
 [49] (Joshua 19:28) חַמּוֹן (chammon) “Hammon” NKJV, etc. - found also in 1 Chronicles 6:76(H61).
-[50] (Joshua 19:29) צֹר (tsor) “Tyre” NKJV, etc.; LXX (Turiôn) “tyrian” (inhabitant of Tyre) - found also in 2 Samuel 5:11; 24:7; Τυρίων
-    1 Kings 5:1; 7:13-14; 9:11-12; 1 Chronicles 14:1; 22:4; 2 Chronicles 2:3, 11, 14; Ezra 3:7; Nehemiah 13:16; Psalm 45:12(H13); 83:7(H8); 87:4; Isaiah 23:1, 5, 8, 15, 17; Jeremiah 25:22; 27:3; 47:4; Ezekiel 26:2-4, 7, 15; 27:2-3, 8, 32; 28:2, 12; 29:18; Hosea 9:13; Joel 3:4(H4:4); Amos 1:9-10; Zechariah 9:2-3. צֹר (tsor) = “flint” e.g. in Exodus 4:25; Ezekiel 3:9.
+[50] (Joshua 19:29) צֹר (tsor) “Tyre” NKJV, etc.; LXX Τυρίων (Turiôn) “tyrian” (inhabitant of Tyre) - found also in 2 Samuel 5:11; 24:7; 1 Kings 5:1; 7:13-14; 9:11-12; 1 Chronicles 14:1; 22:4; 2 Chronicles 2:3, 11, 14; Ezra 3:7; Nehemiah 13:16; Psalm 45:12(H13); 83:7(H8); 87:4; Isaiah 23:1, 5, 8, 15, 17; Jeremiah 25:22; 27:3; 47:4; Ezekiel 26:2-4, 7, 15; 27:2-3, 8, 32; 28:2, 12; 29:18; Hosea 9:13; Joel 3:4(H4:4); Amos 1:9-10; Zechariah 9:2-3. צֹר (tsor) = “flint” e.g. in Exodus 4:25; Ezekiel 3:9.
 [51] (Joshua 19:29) חֹסָה (chosâh) “Hosah” NKJV, etc. (BDB “refuge”)- only here for location. Also, a man's name in 1 Chronicles 16:38; 26:10-11, 16.
 [52] (Joshua 19:30) עֻמָה (`umâh) “Umah” - NKJV, etc. “Ummah” - only here.
 [53] (Joshua 19:33) חֵלֶף (chêleph) “Exchange” - NKJV, etc. “Heleph” only here - same exact word as in Numbers 18:21, 31 (“exchange” TT; “in return” NKJV, NAS).
@@ -1566,8 +1561,7 @@ Footnotes to Joshua 24 (Darwin Fish):
 [8] (Joshua 24:19) אֱלֹהִים קְדֹשִׁים ('elohiym qedoshiym) “holy Gods” - plural adjective, plural noun, = same construction as e.g. in Joshua 24:2, 16 “other gods” אֱלֹהִים אֲחֵרִים ('elohiym 'achêriym) same plural noun, different plural adjective. For more on “He is Holy Gods <https://holygods.org/atc/heisholygods/>” see Appendix.
 [9] (Joshua 24:19) אֵל־קַנּוֹא הוּא ('êl-qanno' hu') “He is a jealous God.” - same sentence structure as “He is holy Gods” אֱלֹהִים קְדֹשִׁים הוּא ('elohiym qedoshiym hu') – both have the noun followed by the adjective followed by the pronoun (“he”).
 [10] (Joshua 24:19) Why does Joshua say He won't forgive them? See next verse.
-[11] (Joshua 24:20) כִּי (kiy) “When” YLT - “If” NKJV, KJV, NAS; “When, if” (hênika ean) LXX
-    ἡνίκα ἐὰν
+[11] (Joshua 24:20) כִּי (kiy) “When” YLT - “If” NKJV, KJV, NAS; “When, if” ἡνίκα ἐὰν (hênika ean) LXX
 [12] (Joshua 24:23) אֱלֹהֵי הַנֵּכָר ('elohay hannêkâr) “gods of the foreigner” - see footnote for Judges 10:16.
 [13] (Joshua 24:24) נִשְׁמָע (nishmâ`) “listen” LEB, WEB - “hear” JUB; “obey” NKJV, KJV, NAS “obey”; “hearken” YLT – same root word as in Deuteronomy 6:4 “Hear.”
 [14] (Joshua 24:25) לוֹ (lo) “for them” - this is more literally “for him” referring back to the “people” (masculine singular), עַם (`am).
@@ -1583,8 +1577,7 @@ Web page: https://holygods.org/judges/
 Title: Judges[1]
 
 Footnotes to the title of Judges (Darwin Fish):
-[1] This is both the Hebrew, שֹׁפְטִים (shophtiym), and Greek, LXX (kritai), title.
-    κριταὶ
+[1] This is both the Hebrew, שֹׁפְטִים (shophtiym), and Greek, LXX κριταὶ (kritai), title.
 
 === Judges 1 (Darwin Fish) ===
 Web page: https://holygods.org/judges/1/
@@ -1707,8 +1700,7 @@ Footnotes to Judges 2 (Darwin Fish):
 [5] (Judges 2:5) בֹּכִים (bochiym) “Weeping”- NKJV, etc. “Bochim” - same word as above.
 [6] (Judges 2:9) תִמְנַת־חֶרֶס (timnat-heres) “Timnath Heres” - only here
 [7] (Judges 2:11) בְּעָלִים (be`âliym) “Baals” - see Baal in Appendix.
-[8] (Judges 2:13) עַשְׁתָּרוֹת (`ashttârot) – “Ashtaroths” NKJV; “Ashtoreth” NAS, KJV, YLT; LXX (Astartais) - see footnote Ἀστάρταις
-    for Deuteronomy 1:4.
+[8] (Judges 2:13) עַשְׁתָּרוֹת (`ashttârot) – “Ashtaroths” NKJV; “Ashtoreth” NAS, KJV, YLT; LXX Ἀστάρταις (Astartais) - see footnote for Deuteronomy 1:4.
 [9] (Judges 2:15) יֵּצֶר (yêtser) “he was distressing” - NKJV, KJV, NAS “they were . . . distressed” - this is literally “he was distressed” or “distressing,” but “to them” לָהֶם (lâhem) indicates possession; thus “they were . . . distressed” or “it was distressing to them.”
 [10] (Judges 2:18) דֹחֲקֵיהֶם (dochaqêyhem) “their afflictors” - NAS “those who . . . afflicted them”; NKJV “those who . . . harassed them”; “them that . . . vexed them”; “those thrusting them away” YLT - found also only in Joel 2:8 “push” NKJV, “crowd” NAS; “thrust” KJV; “press” YLT
 [11] (Judges 2:19) הִפִּילוּ (hipiylu) “cease” - more literally, “cause to fall”
@@ -3153,7 +3145,7 @@ Footnotes to 1 Samuel 1 (Darwin Fish):
 [9] (1 Samuel 1:3) מִיָּמִים יָמִימָה (miyyâmiym yâmiymâh) “from days to days”; YLT “from time to time”; DRA “the appointed days”; WYC “the days that were ordained”; NKJV, KJV, NAS “yearly” - see footnote for Exodus 13:10.
 [10] (1 Samuel 1:3) לְהִשְׁתַּחֲוֹת (lehishttachaot) “to worship” = “to bow down” e.g. same exact word in Genesis 37:10; Leviticus 26:1.
 [11] (1 Samuel 1:3) צְבָאוֹת (tsevâ'ot) “hosts” - this is the same word for “armies” (e.g. Deuteronomy 20:9) or the “host” (singular form, צְבָא [tsevâ']) or “multitude” of the heavens (i.e. stars, etc., e.g. Deuteronomy 4:19). Yehvah is the God of armies. He is a Man of war (Exodus 15:3). And He is the God of all and everything (the hosts/multitudes) in existence (Colossians 1:16). “Yehvah of hosts” is found about 245 times in the OT. Here is the first appearance.
-[12] (1 Samuel 1:3) עֵלִי (`êliy) “Eli” - found also in 1 Samuel 1:9, 12-14, 17, 25; 2:11-12, 20, 22, 27; 3:1-2, 5-6, 8-9, 12, 14-16; 4:4, 11, 13-16, 18; 14:3; 1 Kings 2:27. This is *not* the same “Eli” as in Matthew 27:46 “Eli,” Greek (êli), Hebrew אֵלִי ('êliy) = Ἠλί “my God” (Psalm 22:1).
+[12] (1 Samuel 1:3) עֵלִי (`êliy) “Eli” - found also in 1 Samuel 1:9, 12-14, 17, 25; 2:11-12, 20, 22, 27; 3:1-2, 5-6, 8-9, 12, 14-16; 4:4, 11, 13-16, 18; 14:3; 1 Kings 2:27. This is *not* the same “Eli” as in Matthew 27:46 “Eli,” Greek Ἠλί (êli), Hebrew אֵלִי ('êliy) = “my God” (Psalm 22:1).
 [13] (1 Samuel 1:3) חָפְנִי (châphniy) “Chophni”; NKJV, etc. “Hophni” - found also in 1 Samuel 2:34; 4:4, 11, 17.
 [14] (1 Samuel 1:5) אַפָּיִם ('appâyim) “double portion” - this word is usually used for “nostrils,” e.g. Genesis 2:7, or “temper” [anger] e.g. Proverbs 14:17. See also footnote for “Appaim” in 1 Chronicles 2:30.
 [15] (1 Samuel 1:6) צָרָתָהּ (tsârâtâh) “her rival” - this concept of a rival wife can also be found in Leviticus 18:18 & Genesis 30.
@@ -3509,8 +3501,7 @@ Footnotes to 1 Samuel 9 (Darwin Fish):
 [4] (1 Samuel 9:1) בְּכוֹרַת (bekhorat) “Bechorath” - only here
 [5] (1 Samuel 9:1) אֲפִיחַ ('aphiyach) “Aphiah” - only here
 [6] (1 Samuel 9:1) בֶּן־אִישׁ יְמִינִי (ben-'iysh yemiyniy) “son of a Jaminite man” = son of a Benjaminite. See also 1 Samuel 9:4; 2 Samuel 20:1; Esther 2:5.
-[7] (1 Samuel 9:2) שָׁאוּל (shâul) “Saul”; LXX (Saoul) – see footnote for Genesis 36:37.
-    Σαουλ
+[7] (1 Samuel 9:2) שָׁאוּל (shâul) “Saul”; LXX Σαουλ (Saoul) – see footnote for Genesis 36:37.
 [8] (1 Samuel 9:4) שָׁלִשָׁה (shâlishâh) “Shalisha” - only here. There is also “Baal Shalisha” in 2 Kings 4:42.
 [9] (1 Samuel 9:4) שַׁעֲלִים (sha`alim) “Shaalim” - only here.
 [10] (1 Samuel 9:13) כִּי־אֹתוֹ כְהַיּוֹם (kiy-'oto khhayyom) “for him, even today”; “for at this time” YLT; “for about this time” NKJV; “at once” NAS – more literally, “for him, at today”
