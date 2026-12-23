@@ -1,15 +1,16 @@
-# Shared helpers for Claude's two companion articles on the shape of the earth (docs/claude/flat-earth/ and
-# docs/claude/spheroid-earth/), written at Daniel's request (2026-12-17). One argues from Scripture that the earth is
-# flat, the other that it is a spheroid. Darwin Fish has no article on the subject.
+# Shared helpers for Claude's three companion articles on the shape of the earth: docs/claude/earth-shape/ (the earth is a
+# spheroid; the Scripture agrees but does not set out to teach it), docs/claude/spheroid-earth/ (the passages that agree) and
+# docs/claude/flat-earth/ (an answer to the flat earth verses). flat-earth/ first argued FOR a flat earth; Daniel had it
+# turned into the answer on 2026-12-22. Darwin Fish has no article on the subject.
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
 import common, bclib
 
 def H_(t): return f'<span lang="he" dir="rtl">{t}</span>'
-TRIO = [('flat-earth', 'He Spread Out The Earth', 'argues from Scripture that the earth is flat'),
-        ('spheroid-earth', 'He Hangs The Earth Upon Nothing', 'argues from Scripture that the earth is a spheroid'),
-        ('earth-shape', 'Have You Understood The Breadth Of The Earth?', 'concedes that the Scripture does not settle the exact shape of the earth')]
+TRIO = [('earth-shape', 'Have You Understood The Breadth Of The Earth?', 'says that the earth is a spheroid, and that the Scripture agrees but does not set out to teach it'),
+        ('spheroid-earth', 'He Hangs The Earth Upon Nothing', 'goes through the passages that agree with a spheroid earth'),
+        ('flat-earth', 'The Scripture Does Not Teach A Flat Earth', 'answers the verses used for a flat earth')]
 def note_text(this_slug):
     """The note at the top of each article. Darwin's view is from Daniel (2026-12-22), who asked for it in the text, not a footnote."""
     this = [d for s, _, d in TRIO if s == this_slug][0]
