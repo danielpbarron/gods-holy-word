@@ -105,7 +105,7 @@ TEMPLATE = '''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · A True Church · God's Holy Word</title>
 <link rel="icon" href="data:,">
-<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Noto+Serif+Hebrew:wght@400&family=Noto+Serif:wght@400&family=Source+Sans+3:wght@400;600&family=Josefin+Sans:wght@300;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+Hebrew:wght@400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400;1,600&family=Josefin+Sans:wght@300;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="article.css">
 </head>
