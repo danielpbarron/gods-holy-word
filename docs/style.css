@@ -1,9 +1,10 @@
 /* Shared style (Daniel 2026-12-22). Every page takes its fonts, colors, corners, buttons and note boxes from this block and
    the "Buttons" and "Note box" rules below, so change them here, not page by page.
-   Fonts: --text Scripture and articles; --title every title, the site name, chapter numbers; --ui everything small.
+   Fonts: --verse the verses of Scripture, only there (Daniel 2026-12-23: not Scripture quoted in articles, not footnotes);
+   --text articles, footnotes and all other reading text; --title every title, the site name, chapter numbers; --ui everything small.
    Colors: --acc (navy) links and verse numbers; --acc2 (maroon) footnote markers and saved things; --hi (yellow)
    highlighting only; --paper buttons and panels; --warn (tan) note boxes; --mute quieter text. */
-:root{--text:Literata,Georgia,serif;--title:'Josefin Sans',system-ui,sans-serif;--ui:'Source Sans 3',system-ui,sans-serif;
+:root{--verse:'Source Serif 4',Georgia,serif;--text:'Source Sans 3',system-ui,sans-serif;--title:'Josefin Sans',system-ui,sans-serif;--ui:'Source Sans 3',system-ui,sans-serif;
 --r:8px;--shade:0 10px 30px -10px rgba(0,0,0,.4)}
 :root{color-scheme:light;
 --bg:light-dark(#a6d396,#14110e);--paper:light-dark(#eef7e8,#1c1814);--ink:light-dark(#000000,#ece6dc);
@@ -12,7 +13,7 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 var(--text);overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 var(--text);overflow-x:clip}
 a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 button,input,select{font:inherit;color:inherit}
 /* Site header (Daniel 2026-12-22): one slim plain bar on every page and screen: name left, search and menu buttons right */
@@ -77,6 +78,7 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 .chs a:hover{border-color:var(--acc);text-decoration:none}
 .intro{font-size:16px;line-height:1.6}.intro h2{font-size:22px;margin:24px 0 8px}
 /* chapter */
+.chapter,.hits .vt{font-family:var(--verse)}
 .chapter p{margin:0 0 14px;text-indent:1.4em}
 .chapter p.h{text-indent:0;text-align:center;font-style:italic;color:var(--mute);margin:18px 0 8px}
 .chapter .poem{margin:6px 0 16px 1.4em}.chapter .poem div{padding-left:1.6em;text-indent:-1.6em}
@@ -92,7 +94,7 @@ span.v{font-size:13px;font-weight:600;color:var(--acc);vertical-align:super;line
 span.v.on{background:var(--hi);border-radius:3px;padding:0 2px}
 sup.fn{line-height:0;font-size:12px;font-family:var(--ui)}
 sup.fn a{color:var(--acc2);cursor:pointer;padding:0 1px}
-.notes{border-top:1px solid var(--rule);margin-top:28px;padding-top:12px;font-size:15px;line-height:1.6}
+.notes{border-top:1px solid var(--rule);margin-top:28px;padding-top:12px;font-size:16px;line-height:1.5}
 .notes h3{font-size:14px;color:var(--mute);font-weight:600;margin:0 0 8px;font-family:var(--ui);text-transform:none}
 .notes ol{list-style:none;padding:0;margin:0}
 .notes li{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:4px;padding:4px 6px;border-radius:6px;overflow-wrap:anywhere}
@@ -102,15 +104,15 @@ sup.fn a{color:var(--acc2);cursor:pointer;padding:0 1px}
 .pn a{color:var(--acc);padding:6px 14px}
 @font-face{font-family:'SBL Hebrew web';src:url(fonts/SBL_Hbrw.ttf) format('truetype');font-display:swap}
 .he{font-family:'SBL Hebrew web','SBL Hebrew','Noto Serif Hebrew',serif;font-size:1.15em}
-.gr{font-family:'Noto Serif','Gentium Plus',serif}
+.gr{font-family:var(--text)}
 span.hx{display:inline-block;vertical-align:middle;background-repeat:no-repeat}
 :root[data-theme=dark] span.hx{filter:invert(1)}
-.pop{position:absolute;z-index:9;max-width:min(520px,92vw);background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--shade);padding:12px 14px;font-size:15px;line-height:1.55;max-height:50vh;overflow:auto}
+.pop{position:absolute;z-index:9;max-width:min(520px,92vw);background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--shade);padding:12px 14px;font-size:16px;line-height:1.5;max-height:50vh;overflow:auto}
 .pop .n{font-weight:700;color:var(--acc2);margin-right:6px;font-family:var(--ui);font-size:13px}
-footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;color:var(--mute);font-size:14px;text-align:center}
+footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;color:var(--mute);font-size:14px;text-align:center;overflow-wrap:anywhere}
 .loading{color:var(--mute);padding:40px 0}
 .about p{margin:0 0 14px}.about dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:16px}.about dt{font-weight:700}
-@media(max-width:760px){body{font-size:17px}}
+@media(max-width:760px){body{font-size:18px}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
 .chapter>p:first-of-type{text-indent:0}

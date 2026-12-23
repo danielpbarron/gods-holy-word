@@ -13,7 +13,7 @@ const SHEET = { left: 90, top: 56, border: 22 };        // desk to the left/righ
 // to the home page.
 const pageW = p => p === '/index.html' ? 1240 : 840, opened = p => p === '/index.html' ? p + '#welcome' : p;
 const shotW = W - 2 * SHEET.left - 2 * SHEET.border, shotH = H - SHEET.top - SHEET.border;
-const FONTS = ['600 16px "Source Sans 3"', '400 16px Literata', '600 24px "Josefin Sans"', '300 40px "Josefin Sans"'];
+const FONTS = ['600 16px "Source Sans 3"', '400 16px "Source Sans 3"', '400 16px "Source Serif 4"', '600 24px "Josefin Sans"', '300 40px "Josefin Sans"'];
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json',
   '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.gif': 'image/gif', '.webp': 'image/webp',
