@@ -10,7 +10,7 @@
 # (README, "Publishing"). Drawing is done by tools/link_previews_shoot.js (needs node, Playwright and the network, for the fonts).
 #
 # Each image is docs/img/previews/<page>-<hash>.jpg. The hash covers the page's HTML (without these tags), its stylesheets
-# and the pictures they use, its own pictures, and for the home page also the script and data that draw it. So a change to
+# and the pictures they use, its own pictures, and for the home page also the script and photo that draw it. So a change to
 # style.css renames and redraws every image. Most pictures that look the same come out as the same bytes, which git stores once.
 import glob, hashlib, html, json, os, re, subprocess, sys, urllib.parse
 from bs4 import BeautifulSoup
@@ -29,7 +29,7 @@ ARTICLES = 'atc/articles/index.html'
 EXTRA = []
 
 # Files besides its HTML, CSS and pictures that decide what a page looks like
-DRAWN_BY = {'index.html': ['app.js', 'data/books.json', 'data/john.json']}
+DRAWN_BY = {'index.html': ['app.js', 'img/titus.jpg']}
 
 BLOCK = re.compile(r'<!--lp-->.*?<!--/lp-->\n?', re.S)
 OLD_TAGS = re.compile(r'<meta (?:property="og:|name="twitter:)[^>]*>\n?')

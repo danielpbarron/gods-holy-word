@@ -7,9 +7,9 @@ const { chromium } = require('playwright');
 
 const W = 1200, H = 630;
 const SHEET = { left: 90, top: 56, border: 22 };        // desk to the left/right and above; white paper around the page
-// Width a page is opened at: 840 keeps the full-width layout and is large enough to read in a chat. The home page is opened
-// wider, because its verse card starts below the picture's edge at 840.
-const pageW = p => p === '/index.html' ? 1000 : 840;
+// Width a page is opened at: 840 keeps the full-width layout and is large enough to read in a chat. The bare address, which
+// shows a new visitor the welcome page, is opened wider, so that the photo, the title and the whole subtitle fit.
+const pageW = p => p === '/index.html' ? 1240 : 840;
 const shotW = W - 2 * SHEET.left - 2 * SHEET.border, shotH = H - SHEET.top - SHEET.border;
 const FONTS = ['600 16px "Source Sans 3"', '400 16px Literata', '600 24px "Josefin Sans"', '300 40px "Josefin Sans"'];
 

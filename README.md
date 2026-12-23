@@ -27,10 +27,14 @@ articles (`docs/atc/article.css`) and My Notes (`docs/mine.js`). New styles shou
 
 On chapter pages, the bar with the book and chapter that stays under the header is `whereBar` in `app.js`.
 
+The bare address shows the welcome page (`welcome` in `app.js`) the first time it is opened on a device, and the home page
+(`home`) after that. `#welcome` and `#home` always open their own page; the site's name in the header goes to `#home`, and
+the About page links to `#welcome`. "Continue at" on the home page is the last chapter opened, saved by `chapter`.
+
 The site is live at https://holygods.org. Cloudflare Workers builds it from `main` on every push
 (settings in `wrangler.jsonc`), so merging publishes. The old GitHub Pages address forwards there.
 
-The Discord links on the home and About pages are the `DISCORD_*` constants in `docs/app.js`: `DISCORD_INVITE`
+The Discord links on the About page are the `DISCORD_*` constants in `docs/app.js`: `DISCORD_INVITE`
 adds the bot to someone's server, and `DISCORD_SERVER` is the invite to our own server.
 
 ## Publishing
@@ -39,18 +43,18 @@ Whenever a page is added or changed, before pushing:
 
 1. Rebuild it with its own tool, then run `python3 tools/cachebust.py`. Its last line says how many link previews are out of date.
 2. Run `python3 tools/link_previews.py`. It redraws the link preview image (the picture chat apps show when a link is
-   pasted) of every page that changed and updates the page's preview tags. Pages that list the latest content, such as the
-   home page and the Articles list, change when something is added to them, so they are redrawn too.
+   pasted) of every page that changed and updates the page's preview tags. The Articles list changes when something is
+   added to it, so it is redrawn too.
 3. Run `python3 tools/link_previews.py --check`. It must say every public page is up to date.
 4. Commit the pages and `docs/img/previews/` (new images and deleted old ones) together, in the same push.
 
 If `main` moved in the meantime, merge it first and do steps 1 to 3 again: a change to a shared file such as `style.css`
 puts every image out of date (a full redraw takes about a minute).
 
-Public pages are the home page, the Articles list and everything on that list. Unlisted pages, redirects, the 404 page and
-the exact copies of Darwin's files (`tools/exact.py`) get no preview. Chapters are `#` addresses on the home page, so a
-chapter link shows the home page's image; when chapters get pages of their own, add their pattern to `EXTRA` in
-`tools/link_previews.py`.
+Public pages are the home page (its image shows the welcome page), the Articles list and everything on that list. Unlisted
+pages, redirects, the 404 page and the exact copies of Darwin's files (`tools/exact.py`) get no preview. Chapters are `#`
+addresses on the home page, so a chapter link shows the home page's image; when chapters get pages of their own, add their
+pattern to `EXTRA` in `tools/link_previews.py`.
 
 ## How the data was made (`tools/`)
 
