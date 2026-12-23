@@ -114,7 +114,8 @@ INTRO = ('<p>This page lists articles by Darwin Fish, mirrored from <a href="htt
          '<a href="{}">What Must I Do To Be Saved?</a> or <a href="{}">He Is Holy Gods</a>.</p>')
 
 FS = '../claude/fallenstate/'
-# Daniel 2026-12-22: people known to lead an assembly go under False Teachers, everyone else under False Christians.
+# Daniel 2026-12-22: people who lead an assembly, or identify as a minister, go under False Teachers; everyone else
+# under False Christians.
 # Not Christians by their own account, so under False Teachers though no assembly is known: the Gersons (she is a rabbi).
 CLAUDE_LIST = {'False Churches': [('../claude/api-bible/', 'American Bible Society'),
                                   ('../claude/orthodoxy/', 'Eastern Orthodoxy'), ('../claude/greek-orthodoxy/', 'Greek Orthodoxy')],
@@ -126,14 +127,21 @@ CLAUDE_LIST = {'False Churches': [('../claude/api-bible/', 'American Bible Socie
                                   (FS + 'hebrew-israelite/', 'Captain Tazaryach'), (FS + 'jesse-lee-peterson/', 'Jesse Lee Peterson'),
                                   (FS + 'kirt-schneider/', 'Kirt Schneider'), (FS + 'krissy-miles/', 'Krissy Miles'),
                                   (FS + 'miguel-martinez/', 'Miguel Martinez'), (FS + 'ray-comfort/', 'Ray Comfort'),
-                                  (FS + 'stephen-gadberry/', 'Stephen Gadberry'), (FS + 'tovia-singer/', 'Tovia Singer')],
-               'False Christians': [(FS + 'amanda-grace/', 'Amanda Grace'), (FS + 'arik-greenberg/', 'Arik Greenberg'),
-                                    (FS + 'catholic-nun/', 'Rose Pacatte'), (FS + 'christian-democrats/', 'Christina Forrester'),
-                                    (FS + 'damon-garcia/', 'Damon Garcia'), (FS + 'daniel-brandenburg/', 'Daniel Brandenburg'),
-                                    (FS + 'dinesh-dsouza/', "Dinesh D'Souza"), (FS + 'exorcist/', 'Carlos Oliveira'),
-                                    (FS + 'jay-dyer/', 'Jay Dyer'), (FS + 'john-west/', 'John G. West'),
-                                    (FS + 'jory-micah/', 'Jory Micah'), (FS + 'michael-lee/', 'Michael Lee'),
-                                    (FS + 'steve-wohlberg/', 'Steve Wohlberg'), (FS + 'theo-kousouli/', 'Theo Kousouli')]}
+                                  (FS + 'stephen-gadberry/', 'Stephen Gadberry'), (FS + 'tovia-singer/', 'Tovia Singer'),
+                                  (FS + 'amanda-grace/', 'Amanda Grace'),
+                                  (FS + 'daniel-brandenburg/', 'Daniel Brandenburg'),
+                                  (FS + 'exorcist/', 'Carlos Oliveira'),
+                                  (FS + 'jory-micah/', 'Jory Micah'),
+                                  (FS + 'steve-wohlberg/', 'Steve Wohlberg')],
+               'False Christians': [(FS + 'arik-greenberg/', 'Arik Greenberg'),
+                                    (FS + 'catholic-nun/', 'Rose Pacatte'),
+                                    (FS + 'christian-democrats/', 'Christina Forrester'),
+                                    (FS + 'damon-garcia/', 'Damon Garcia'),
+                                    (FS + 'dinesh-dsouza/', "Dinesh D'Souza"),
+                                    (FS + 'jay-dyer/', 'Jay Dyer'),
+                                    (FS + 'john-west/', 'John G. West'),
+                                    (FS + 'michael-lee/', 'Michael Lee'),
+                                    (FS + 'theo-kousouli/', 'Theo Kousouli')]}
 
 def refresh():
     """Bring the published list (docs/atc/articles/index.html) in line with INTRO and CLAUDE_LIST, leaving Darwin's
