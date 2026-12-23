@@ -28,6 +28,8 @@
 #
 # Not run by cachebust.py, since it needs the source files, which are not in this repo. Run it again after search_alt.py when
 # many verses have changed. A verse whose number of words changed since is still found by near.js, only without the places.
+# After a change to a few verses commit only search-near.json: the 1,024 files (23 MB) come out a little different every time,
+# and no better.
 # It takes about 4 minutes, and downloads the two models and the word list (240 MB) to WORK the first time:
 #   pip install numpy scipy onnxruntime tokenizers rapidfuzz
 #   python3 tools/search_near.py [sources/english folder]
