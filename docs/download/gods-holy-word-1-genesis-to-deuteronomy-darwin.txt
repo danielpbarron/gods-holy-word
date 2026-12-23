@@ -48,6 +48,9 @@ HOW THIS FILE IS LAID OUT
   numerals. The footnotes follow each chapter under "Footnotes to Genesis 1" and so on, each with
   its number and the verse it belongs to: "[3] (Genesis 1:1) ...". A note that belongs to several
   verses is listed once.
+- In Darwin Fish's books, a note that ends "(Note by Claude, ...)" is not his. It puts together the
+  Hebrew verse numbers that his book prints beside each verse, where they differ from the English
+  ones.
 - Hebrew and Greek are Unicode text. Hebrew is stored in logical (reading) order.
 - *Asterisks* mark italics and **double asterisks** mark bold, as in the printed footnotes.
 - Scripture references in footnotes are plain text; the verses they name are in this translation.
@@ -2389,101 +2392,70 @@ Footnotes to Genesis 31 (Darwin Fish):
 Web page: https://holygods.org/genesis/32/
 
 Genesis 32:1 [1] And Jacob went his way and the messengers of Gods met him.
-Genesis 32:2 [2] And when Jacob saw them he said, "This is Gods' camp!"[3] And he called the name of that place Two Camps.[4]
-Genesis 32:3 [5] And Jacob sent messengers[6] before him to Esau his brother to the land of Seir, the country of Edom.
+Genesis 32:2 [1] And when Jacob saw them he said, "This is Gods' camp!"[2] And he called the name of that place Two Camps.[3]
+Genesis 32:3 [1] And Jacob sent messengers[4] before him to Esau his brother to the land of Seir, the country of Edom.
 
-Genesis 32:4 [7] And he commanded them saying, "Speak thus to my lord Esau, 'Thus says your servant Jacob, "I have sojourned with White and remained until now.
-Genesis 32:5 [8] I have ox and donkey, flock, and male and female servant, and I have sent to tell my lord to find favor in your eyes."'"
-Genesis 32:6 [9] And the messengers returned to Jacob saying, "We came to your brother Esau and he also is coming to meet you and four hundred men are with him."
+Genesis 32:4 [1] And he commanded them saying, "Speak thus to my lord Esau, 'Thus says your servant Jacob, "I have sojourned with White and remained until now.
+Genesis 32:5 [1] I have ox and donkey, flock, and male and female servant, and I have sent to tell my lord to find favor in your eyes."'"
+Genesis 32:6 [1] And the messengers returned to Jacob saying, "We came to your brother Esau and he also is coming to meet you and four hundred men are with him."
 
-Genesis 32:7 [10] And Jacob feared greatly, and it was distressing to him. So he divided the people that were with him and the flocks and the cattle and the camels into two companies.
-Genesis 32:8 [11] And he said, "If Esau comes to the one company and attacks it, the remaining company will escape."
+Genesis 32:7 [1] And Jacob feared greatly, and it was distressing to him. So he divided the people that were with him and the flocks and the cattle and the camels into two companies.
+Genesis 32:8 [1] And he said, "If Esau comes to the one company and attacks it, the remaining company will escape."
 
-Genesis 32:9 [12] And Jacob said, "Gods of my father Abraham and Gods of my father Isaac, Yehvah who said to me, 'Return to your land and to your family and I will deal well with you,'
-Genesis 32:10 [13] I am not worthy of all the mercies and all the truth which you have done for your servant. For with my staff I crossed over this Jordan, and now I have become two companies.
-Genesis 32:11 [14] Deliver me, please, from the hand of my brother Esau, for I fear him,[15] lest he come and attack me and the mother with the children.
-Genesis 32:12 [16] For you said, 'I will surely deal well with you, and I will make your seed as the sand of the sea which can not be counted for multitude.'"[17]
+Genesis 32:9 [1] And Jacob said, "Gods of my father Abraham and Gods of my father Isaac, Yehvah who said to me, 'Return to your land and to your family and I will deal well with you,'
+Genesis 32:10 [1] I am not worthy of all the mercies and all the truth which you have done for your servant. For with my staff I crossed over this Jordan, and now I have become two companies.
+Genesis 32:11 [1] Deliver me, please, from the hand of my brother Esau, for I fear him,[5] lest he come and attack me and the mother with the children.
+Genesis 32:12 [1] For you said, 'I will surely deal well with you, and I will make your seed as the sand of the sea which can not be counted for multitude.'"[6]
 
-Genesis 32:13 [18] And he lodged there that night and he took from what came in his hand for a gift for Esau his brother,
-Genesis 32:14 [19] two hundred female goats and twenty male goats, two hundred ewes and twenty rams,
-Genesis 32:15 [20] thirty nursing camels and their young, forty cows and ten bulls,[21] twenty female donkeys and ten male donkeys.
+Genesis 32:13 [1] And he lodged there that night and he took from what came in his hand for a gift for Esau his brother,
+Genesis 32:14 [1] two hundred female goats and twenty male goats, two hundred ewes and twenty rams,
+Genesis 32:15 [1] thirty nursing camels and their young, forty cows and ten bulls,[7] twenty female donkeys and ten male donkeys.
 
-Genesis 32:16 [22] And he gave them into the hand of his servants, herd by herd, by itself, and he said to his servants, "Cross over before me and put some distance between each herd.
-Genesis 32:17 [23] And he commanded the first one saying, "When Esau my brother meets you and ask you saying, 'Whose are you and where are you going, and whose are these before you?'
-Genesis 32:18 [24] then you shall say, 'They are your servant's Jacob's. It is a gift sent to my lord Esau, and behold, he also is behind us.'"
+Genesis 32:16 [1] And he gave them into the hand of his servants, herd by herd, by itself, and he said to his servants, "Cross over before me and put some distance between each herd.
+Genesis 32:17 [1] And he commanded the first one saying, "When Esau my brother meets you and ask you saying, 'Whose are you and where are you going, and whose are these before you?'
+Genesis 32:18 [1] then you shall say, 'They are your servant's Jacob's. It is a gift sent to my lord Esau, and behold, he also is behind us.'"
 
-Genesis 32:19 [25] And he commanded also the second, also the third, and also all those who went after the herds, saying, "According to this word you shall speak to Esau when you find him."
+Genesis 32:19 [1] And he commanded also the second, also the third, and also all those who went after the herds, saying, "According to this word you shall speak to Esau when you find him."
 
-Genesis 32:20 [26] And you shall also say, 'Behold, your servant Jacob is behind us.'" For he said, "I will appease his face with the gift that goes before me and afterwards I will see his face. Perhaps he will receive my face.”[27]
-Genesis 32:21 [28] So the gift crossed over before his face, and he lodged that night in the camp.
+Genesis 32:20 [1] And you shall also say, 'Behold, your servant Jacob is behind us.'" For he said, "I will appease his face with the gift that goes before me and afterwards I will see his face. Perhaps he will receive my face.”[8]
+Genesis 32:21 [1] So the gift crossed over before his face, and he lodged that night in the camp.
 
-Genesis 32:22 [29] And he arose in that night and took his two women and his two maidservants and his eleven sons and crossed over the ford of Jabbok.[30]
-Genesis 32:23 [31] And he took them and made them cross over the stream and sent over what he had.
+Genesis 32:22 [1] And he arose in that night and took his two women and his two maidservants and his eleven sons and crossed over the ford of Jabbok.[9]
+Genesis 32:23 [1] And he took them and made them cross over the stream and sent over what he had.
 
-Genesis 32:24 [32] Then Jacob was left alone, and a man[33] wrestled with him until the rising of dawn.
-Genesis 32:25 [34] And when he saw that he did not prevail, he touched the socket of his hip[35] and the socket of Jacob's hip was dislocated in his wrestling with him.
+Genesis 32:24 [1] Then Jacob was left alone, and a man[10] wrestled with him until the rising of dawn.
+Genesis 32:25 [1] And when he saw that he did not prevail, he touched the socket of his hip[11] and the socket of Jacob's hip was dislocated in his wrestling with him.
 
-Genesis 32:26 [36] Then he said, "Let me go, for the dawn is rising." And he said, "I will not let you go unless you bless me."
-Genesis 32:27 [37] And he said to him, "What is your name?" And he said, "Jacob."
-Genesis 32:28 [38] And he said, "Your name will no longer be called Jacob, but Israel,[39] for you have struggled[40] with Gods and with men and have prevailed."
+Genesis 32:26 [1] Then he said, "Let me go, for the dawn is rising." And he said, "I will not let you go unless you bless me."
+Genesis 32:27 [1] And he said to him, "What is your name?" And he said, "Jacob."
+Genesis 32:28 [1] And he said, "Your name will no longer be called Jacob, but Israel,[12] for you have struggled[13] with Gods and with men and have prevailed."
 
-Genesis 32:29 [41] And Jacob asked and said, "Tell me, please, your name." And he said, "Why is this, you ask for my name?" And he blessed him there.
-Genesis 32:30 [42] And Jacob called the name of the place Peniel,[43] "For I have seen Gods face to face[44] and my soul is preserved."
+Genesis 32:29 [1] And Jacob asked and said, "Tell me, please, your name." And he said, "Why is this, you ask for my name?" And he blessed him there.
+Genesis 32:30 [1] And Jacob called the name of the place Peniel,[14] "For I have seen Gods face to face[15] and my soul is preserved."
 
-Genesis 32:31 [45] And the Sun rose on him when he passed through Penuel,[46] and he limped on his hip.
+Genesis 32:31 [1] And the Sun rose on him when he passed through Penuel,[16] and he limped on his hip.
 
-Genesis 32:32 [47] Therefore, the sons of Israel do not eat the sinew[48] of the nasheh[49] which is upon the socket of the hip to this day, because he touched the socket of Jacob's hip in the sinew of the nasheh.
+Genesis 32:32 [1] Therefore, the sons of Israel do not eat the sinew[17] of the nasheh[18] which is upon the socket of the hip to this day, because he touched the socket of Jacob's hip in the sinew of the nasheh.
 
 Footnotes to Genesis 32 (Darwin Fish):
-[1] (Genesis 32:1) In the Hebrew manuscripts this is verse 2.
-[2] (Genesis 32:2) In the Hebrew manuscripts this is verse 3.
-[3] (Genesis 32:2) מַחֲנֵה (machanêh) - "camp"
-[4] (Genesis 32:2) מַחֲנָיִם (machanâyim) - "Two Camps" YLT - NKJV transliterates "Mahanaim" – this is the same word for “camp” earlier in the verse but in the dual form.
-[5] (Genesis 32:3) In the Hebrew manuscripts this is verse 4.
-[6] (Genesis 32:3) This is the same word as in verse one for messengers. Also, it's important to have good messengers, especially in this kind of context (see Proverbs 13:17; 25:13; 26:6).
-[7] (Genesis 32:4) In the Hebrew manuscripts this is verse 5.
-[8] (Genesis 32:5) In the Hebrew manuscripts this is verse 6.
-[9] (Genesis 32:6) In the Hebrew manuscripts this is verse 7.
-[10] (Genesis 32:7) In the Hebrew manuscripts this is verse 8.
-[11] (Genesis 32:8) In the Hebrew manuscripts this is verse 9.
-[12] (Genesis 32:9) In the Hebrew manuscripts this is verse 10.
-[13] (Genesis 32:10) In the Hebrew manuscripts this is verse 11.
-[14] (Genesis 32:11) In the Hebrew manuscripts this is verse 12.
-[15] (Genesis 32:11) "I fear him" = an honest prayer (Psalm 15:2; 56:3-4)
-[16] (Genesis 32:12) In the Hebrew manuscripts this is verse 13.
-[17] (Genesis 32:12) He had God's word that He would take care of him, yet he sought the Lord and acted prudently, as David did when he fled from Saul (1 Samuel 18-30). See also Proverbs 13:16a; 14:15; 22:3 (27:12).
-[18] (Genesis 32:13) In the Hebrew manuscripts this is verse 14.
-[19] (Genesis 32:14) In the Hebrew manuscripts this is verse 15.
-[20] (Genesis 32:15) In the Hebrew manuscripts this is verse 16.
-[21] (Genesis 32:15) פָּרִים (par) - “bulls” - used simply for “bulls” e.g. in Psalm 22:12 (H13) & Isaiah 1:11.
-[22] (Genesis 32:16) In the Hebrew manuscripts this is verse 17.
-[23] (Genesis 32:17) In the Hebrew manuscripts this is verse 18.
-[24] (Genesis 32:18) In the Hebrew manuscripts this is verse 19.
-[25] (Genesis 32:19) In the Hebrew manuscripts this is verse 20.
-[26] (Genesis 32:20) In the Hebrew manuscripts this is verse 21.
-[27] (Genesis 32:20) יִשָּׂא פָנָי (yisâ' phânây) - "he will receive my face" - found also in Proverbs 6:35, NKJV footnotes "*lift up the face*" for "will accept." The verb can be translated “lift up,” “receive,” “take,” etc..
-[28] (Genesis 32:21) In the Hebrew manuscripts this is verse 22.
-[29] (Genesis 32:22) In the Hebrew manuscripts this is verse 23.
-[30] (Genesis 32:22) יַבֹּק (yabboq) - "Jabbok" - mentioned also in Numbers 21:24; Deuteronomy 2:37; 3:16; Joshua 12:2; Judges 11:13, 22.
-[31] (Genesis 32:23) In the Hebrew manuscripts this is verse 24.
-[32] (Genesis 32:24) In the Hebrew manuscripts this is verse 25.
-[33] (Genesis 32:24) אִישׁ ('iysh) - "man"
-[34] (Genesis 32:25) In the Hebrew manuscripts this is verse 26.
-[35] (Genesis 32:25) יְרֵכוֹ (yerêlkho) - “his hip” - same root word as “hip” יֶרֶךְ (yerekh) in the latter part of this verse and in verses 31-32. This is the same word for “thigh” e.g. in Genesis 24:2, 9.
-[36] (Genesis 32:26) In the Hebrew manuscripts this is verse 27.
-[37] (Genesis 32:27) In the Hebrew manuscripts this is verse 28.
-[38] (Genesis 32:28) In the Hebrew manuscripts this is verse 29.
-[39] (Genesis 32:28) יִשְׂרָאֵל (yisrâ'êl) - "Israel" - looks like it means "he struggled with God." See also Hosea 12:3-4 (same word used for struggled).
-[40] (Genesis 32:28) שָׂרִיתָ (sâriytâ) - "you struggled"
-[41] (Genesis 32:29) In the Hebrew manuscripts this is verse 30.
-[42] (Genesis 32:30) In the Hebrew manuscripts this is verse 31.
-[43] (Genesis 32:30) פְּנִיאֵל (peniy'êl) - "Peniel" = "face of God"; LXX Εἶδος θεοῦ (Eidos theou) “appearance of God.” – There is also a son of Shashak in 1 Chronicles 8:25 (written פְנִיאֵל [pheniy'êl], reading is פְנוּאֵל [phenu'êl]).
-[44] (Genesis 32:30) פָּנִים אֶל־פָּנִים (pâniym 'el-pâniym) “face to face” - see footnote for Deuteronomy 34:10.
-[45] (Genesis 32:31) In the Hebrew manuscripts this is verse 32.
-[46] (Genesis 32:31) פְּנוּאֵל (penu'êl) - "Penuel" - apparently also means "face of God"; LXX Εἶδος τοῦ θεοῦ (Eidos tou theou) “appearance of the God,” elsewhere, Judges 8:8-9, 17; 1 Kings 12:25; 1 Chronicles 4:4, LXX has Φανουηλ (Phanouêl) same as the daughter of “Phanuel” in Luke 2:36 Φανουηλ (Phanouêl) – as a location mentioned also in Judges 8:8-9, 17; 1 Kings 8:25. This is also the name of the father of Gedor (1 Chronicles 4:4), and a son of Shashak (1 Chronicles 8:25).
-[47] (Genesis 32:32) In the Hebrew manuscripts this is verse 33.
-[48] (Genesis 32:32) גִּיד (giyd) - "sinew" - also only found in Job 10:11; 40:17; Isaiah 48:4; Ezekiel 37:6, 8 (NKJV all "sinew"), NAS, NIV "tendon."
-[49] (Genesis 32:32) נָּשֶׁה (nâsheh) - "nasheh" - only found here - meaning uncertain
+[1] (Genesis 32:1-32) The Hebrew text numbers 31:55 through 32:32 differently: 31:55 is 32:1, and 32:1-32 are 32:2-33. The numbers agree again at 33:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
+[2] (Genesis 32:2) מַחֲנֵה (machanêh) - "camp"
+[3] (Genesis 32:2) מַחֲנָיִם (machanâyim) - "Two Camps" YLT - NKJV transliterates "Mahanaim" – this is the same word for “camp” earlier in the verse but in the dual form.
+[4] (Genesis 32:3) This is the same word as in verse one for messengers. Also, it's important to have good messengers, especially in this kind of context (see Proverbs 13:17; 25:13; 26:6).
+[5] (Genesis 32:11) "I fear him" = an honest prayer (Psalm 15:2; 56:3-4)
+[6] (Genesis 32:12) He had God's word that He would take care of him, yet he sought the Lord and acted prudently, as David did when he fled from Saul (1 Samuel 18-30). See also Proverbs 13:16a; 14:15; 22:3 (27:12).
+[7] (Genesis 32:15) פָּרִים (par) - “bulls” - used simply for “bulls” e.g. in Psalm 22:12 (H13) & Isaiah 1:11.
+[8] (Genesis 32:20) יִשָּׂא פָנָי (yisâ' phânây) - "he will receive my face" - found also in Proverbs 6:35, NKJV footnotes "*lift up the face*" for "will accept." The verb can be translated “lift up,” “receive,” “take,” etc..
+[9] (Genesis 32:22) יַבֹּק (yabboq) - "Jabbok" - mentioned also in Numbers 21:24; Deuteronomy 2:37; 3:16; Joshua 12:2; Judges 11:13, 22.
+[10] (Genesis 32:24) אִישׁ ('iysh) - "man"
+[11] (Genesis 32:25) יְרֵכוֹ (yerêlkho) - “his hip” - same root word as “hip” יֶרֶךְ (yerekh) in the latter part of this verse and in verses 31-32. This is the same word for “thigh” e.g. in Genesis 24:2, 9.
+[12] (Genesis 32:28) יִשְׂרָאֵל (yisrâ'êl) - "Israel" - looks like it means "he struggled with God." See also Hosea 12:3-4 (same word used for struggled).
+[13] (Genesis 32:28) שָׂרִיתָ (sâriytâ) - "you struggled"
+[14] (Genesis 32:30) פְּנִיאֵל (peniy'êl) - "Peniel" = "face of God"; LXX Εἶδος θεοῦ (Eidos theou) “appearance of God.” – There is also a son of Shashak in 1 Chronicles 8:25 (written פְנִיאֵל [pheniy'êl], reading is פְנוּאֵל [phenu'êl]).
+[15] (Genesis 32:30) פָּנִים אֶל־פָּנִים (pâniym 'el-pâniym) “face to face” - see footnote for Deuteronomy 34:10.
+[16] (Genesis 32:31) פְּנוּאֵל (penu'êl) - "Penuel" - apparently also means "face of God"; LXX Εἶδος τοῦ θεοῦ (Eidos tou theou) “appearance of the God,” elsewhere, Judges 8:8-9, 17; 1 Kings 12:25; 1 Chronicles 4:4, LXX has Φανουηλ (Phanouêl) same as the daughter of “Phanuel” in Luke 2:36 Φανουηλ (Phanouêl) – as a location mentioned also in Judges 8:8-9, 17; 1 Kings 8:25. This is also the name of the father of Gedor (1 Chronicles 4:4), and a son of Shashak (1 Chronicles 8:25).
+[17] (Genesis 32:32) גִּיד (giyd) - "sinew" - also only found in Job 10:11; 40:17; Isaiah 48:4; Ezekiel 37:6, 8 (NKJV all "sinew"), NAS, NIV "tendon."
+[18] (Genesis 32:32) נָּשֶׁה (nâsheh) - "nasheh" - only found here - meaning uncertain
 
 === Genesis 33 (Darwin Fish) ===
 Web page: https://holygods.org/genesis/33/
@@ -4221,95 +4193,65 @@ Web page: https://holygods.org/exodus/8/
 
 Exodus 8:1 [1] And Yehvah said to Moses, “Go in to Pharaoh and say to him, ‘Thus says Yehvah, send my people away that they may serve me.
 Exodus 8:2 [2] And if you refuse to send them away, behold, I will smite all your territory with frogs.
-Exodus 8:3 [3] And the river will swarm with frogs, and they shall go up and come into your house, and into your bedroom, and upon your bed, and into the houses of your servants, and on your people, and in your ovens, and in your kneading bowls.
-Exodus 8:4 [4] And the frogs[5] will go up on you, and your people, and on all your servants.’”
+Exodus 8:3 [2] And the river will swarm with frogs, and they shall go up and come into your house, and into your bedroom, and upon your bed, and into the houses of your servants, and on your people, and in your ovens, and in your kneading bowls.
+Exodus 8:4 [2] And the frogs[3] will go up on you, and your people, and on all your servants.’”
 
-Exodus 8:5 [6] And Yehvah said to Moses, “Say to Aaron, ‘Stretch out your hand with your rod over the streams, over the rivers, and over the ponds, and cause frogs to come up on the land of Egypt.”
-Exodus 8:6 [7] So Aaron stretched out his hand over the waters[8] of Egypt, and the frogs came up and covered the land of Egypt.
-Exodus 8:7 [9] And the magicians did so with their enchantments,[10] and the frogs came up upon the land of Egypt.
+Exodus 8:5 [2] And Yehvah said to Moses, “Say to Aaron, ‘Stretch out your hand with your rod over the streams, over the rivers, and over the ponds, and cause frogs to come up on the land of Egypt.”
+Exodus 8:6 [2] So Aaron stretched out his hand over the waters[4] of Egypt, and the frogs came up and covered the land of Egypt.
+Exodus 8:7 [2] And the magicians did so with their enchantments,[5] and the frogs came up upon the land of Egypt.
 
-Exodus 8:8 [11] And Pharaoh called for Moses and Aaron, and he said, “Entreat Yehvah that he might remove the frogs from me and my people, and I will send the people that they might sacrfice to Yehvah.”
-Exodus 8:9 [12] And Moses said to Pharaoh, “Assume the honor over me for when I pray for you and your servants and your people to cut off the frogs from you and from your houses. Only in the river will they remain.
-Exodus 8:10 [13] And he said, “Tomorrow.” So he said, “Let it be according to your word, that you may know that there is none like Yehvah our Gods.[14]
-Exodus 8:11 [15] And the frogs shall turn aside from you, and from your houses, and from your servants, and from your people. Only in the river shall they remain.”
+Exodus 8:8 [2] And Pharaoh called for Moses and Aaron, and he said, “Entreat Yehvah that he might remove the frogs from me and my people, and I will send the people that they might sacrfice to Yehvah.”
+Exodus 8:9 [2] And Moses said to Pharaoh, “Assume the honor over me for when I pray for you and your servants and your people to cut off the frogs from you and from your houses. Only in the river will they remain.
+Exodus 8:10 [2] And he said, “Tomorrow.” So he said, “Let it be according to your word, that you may know that there is none like Yehvah our Gods.[6]
+Exodus 8:11 [2] And the frogs shall turn aside from you, and from your houses, and from your servants, and from your people. Only in the river shall they remain.”
 
-Exodus 8:12 [16] So Moses and Aaron went out from[17] Pharaoh, and Moses cried out to Yehvah concerning the matter of the frogs which he put on Pharaoh.
-Exodus 8:13 [18] And Yehvah did according to the word of Moses, and the frogs died out of the houses, out of the courtyards, and out of the fields.
-Exodus 8:14 [19] And they heaped them up, heaps and heaps, and the land stank.
-Exodus 8:15 [20] When Pharaoh saw that there was relief, he hardened his heart and did not listen to them, just as Yehvah had said.
+Exodus 8:12 [2] So Moses and Aaron went out from[7] Pharaoh, and Moses cried out to Yehvah concerning the matter of the frogs which he put on Pharaoh.
+Exodus 8:13 [2] And Yehvah did according to the word of Moses, and the frogs died out of the houses, out of the courtyards, and out of the fields.
+Exodus 8:14 [2] And they heaped them up, heaps and heaps, and the land stank.
+Exodus 8:15 [2] When Pharaoh saw that there was relief, he hardened his heart and did not listen to them, just as Yehvah had said.
 
-Exodus 8:16 [21] And Yehvah said to Moses, “Say to Aaron, “Stretch out your rod and strike the dust of the earth, and it will become lice[22] in all the land of Egypt.”
-Exodus 8:17 [23] And they did so, and Aaron stretched out his hand with the rod and struck the dust of the earth, and it became lice on man and beast. All the dust[24] of the earth became lice in all the land of Egypt.
-Exodus 8:18 [25] And the magicians did so with their enchantments to bring forth lice, but they could not.[26] So the lice were on man and beast.
-Exodus 8:19 [27] And the magicians said to Pharaoh, “This is the finger[28] of Gods!” But the heart of Pharaoh grew hard, and he would not listen to them, just as Yehvah had said.
+Exodus 8:16 [2] And Yehvah said to Moses, “Say to Aaron, “Stretch out your rod and strike the dust of the earth, and it will become lice[8] in all the land of Egypt.”
+Exodus 8:17 [2] And they did so, and Aaron stretched out his hand with the rod and struck the dust of the earth, and it became lice on man and beast. All the dust[9] of the earth became lice in all the land of Egypt.
+Exodus 8:18 [2] And the magicians did so with their enchantments to bring forth lice, but they could not.[10] So the lice were on man and beast.
+Exodus 8:19 [2] And the magicians said to Pharaoh, “This is the finger[11] of Gods!” But the heart of Pharaoh grew hard, and he would not listen to them, just as Yehvah had said.
 
-Exodus 8:20 [29] And Yehvah said to Moses, “Rise early in the morning, and stand before Pharaoh. Behold, he will be going out to the water. And you shall say to him, ‘Thus says Yehvah, “Send away my people that they might serve me.
-Exodus 8:21 [30] For if you will not send my people away, behold, I will send on you, and on your servants, and on your people, and on your houses, the swarms of flies.[31] And the houses of the Egyptians will be filled with swarms of flies, and also the ground upon which they are.[32]
-Exodus 8:22 [33] And I will make a distinction in that day with the land of Goshen where my people dwell in it, that no swarms of flies will be there; so that you may know that I am Yehvah in the midst of the land.
-Exodus 8:23 [34] And I will put a ransom[35] between my people and your people. Tomorrow this sign shall be.”’”
+Exodus 8:20 [2] And Yehvah said to Moses, “Rise early in the morning, and stand before Pharaoh. Behold, he will be going out to the water. And you shall say to him, ‘Thus says Yehvah, “Send away my people that they might serve me.
+Exodus 8:21 [2] For if you will not send my people away, behold, I will send on you, and on your servants, and on your people, and on your houses, the swarms of flies.[12] And the houses of the Egyptians will be filled with swarms of flies, and also the ground upon which they are.[13]
+Exodus 8:22 [2] And I will make a distinction in that day with the land of Goshen where my people dwell in it, that no swarms of flies will be there; so that you may know that I am Yehvah in the midst of the land.
+Exodus 8:23 [2] And I will put a ransom[14] between my people and your people. Tomorrow this sign shall be.”’”
 
-Exodus 8:24 [36] And Yehvah did so. Heavy swarms of flies came into the house of Pharaoh, and the houses of his servants, and in all the land of Egypt. The land was ruined because of the swarms of flies.
-Exodus 8:25 [37] And Pharaoh called for Moses and Aaron and said, “Go, sacrifice to your Gods in the land.
-Exodus 8:26 [38] And Moses said, “It is not right to do so, for we would be sacrificing an abomination of the Egyptians to Yehvah our Gods. If we sacrifice an abomination of the Egyptians before their eyes, will they not stone us?
-Exodus 8:27 [39] We will go a three days journey in the wilderness, and sacrifice to Yehvah our Gods, just as said to us.
-Exodus 8:28 [40] And Pharaoh said, “I will send you away and you shall sacrifice to Yehvah your Gods in the wilderness. Only the distance, you shall not go far.[41] Intercede for me.”
+Exodus 8:24 [2] And Yehvah did so. Heavy swarms of flies came into the house of Pharaoh, and the houses of his servants, and in all the land of Egypt. The land was ruined because of the swarms of flies.
+Exodus 8:25 [2] And Pharaoh called for Moses and Aaron and said, “Go, sacrifice to your Gods in the land.
+Exodus 8:26 [2] And Moses said, “It is not right to do so, for we would be sacrificing an abomination of the Egyptians to Yehvah our Gods. If we sacrifice an abomination of the Egyptians before their eyes, will they not stone us?
+Exodus 8:27 [2] We will go a three days journey in the wilderness, and sacrifice to Yehvah our Gods, just as said to us.
+Exodus 8:28 [2] And Pharaoh said, “I will send you away and you shall sacrifice to Yehvah your Gods in the wilderness. Only the distance, you shall not go far.[15] Intercede for me.”
 
-Exodus 8:29 [42] And Moses said, “Behold, I am going out from[43] you, and I will entreat Yehvah, that the swarms of flies may depart from Pharaoh, from his servants, and from his people tomorrow. Only let not Pharaoh deceive again[44] so as to not send the people away to sacrifice to Yehvah.”
+Exodus 8:29 [2] And Moses said, “Behold, I am going out from[16] you, and I will entreat Yehvah, that the swarms of flies may depart from Pharaoh, from his servants, and from his people tomorrow. Only let not Pharaoh deceive again[17] so as to not send the people away to sacrifice to Yehvah.”
 
-Exodus 8:30 [45] So Moses went out from[17] Pharaoh, and prayed to Yehvah.
-Exodus 8:31 [46] And Yehvah did according to the word of Moses, and the swarms of flies departed from Pharaoh, from his servants, and from his people. Not one remained.[47]
-Exodus 8:32 [48] But Pharaoh hardened his heart this time also, and did not send the people away.[49]
+Exodus 8:30 [2] So Moses went out from[7] Pharaoh, and prayed to Yehvah.
+Exodus 8:31 [2] And Yehvah did according to the word of Moses, and the swarms of flies departed from Pharaoh, from his servants, and from his people. Not one remained.[18]
+Exodus 8:32 [2] But Pharaoh hardened his heart this time also, and did not send the people away.[19]
 
 Footnotes to Exodus 8 (Darwin Fish):
 [1] (Exodus 8:1) In the Hebrew text, this is 7:26. In chapter 9 the verses line back up being the same in both the English and the Hebrew.
-[2] (Exodus 8:2) In the Hebrew manuscripts this is 7:27.
-[3] (Exodus 8:3) In the Hebrew manuscripts this is 7:28.
-[4] (Exodus 8:4) In the Hebrew manuscripts this is 7:29.
-[5] (Exodus 8:4) This would be quite disgusting. Along with an abundance of frog urine and dung, it would no doubt be difficult to walk without squashing frogs. Psalm 78:45 says the frogs “destroyed them” (see also Psalm 105:30). The only other reference to frogs in the Bible is found in Revelation 16:13.
-[6] (Exodus 8:5) In the Hebrew manuscripts this is verse 1.
-[7] (Exodus 8:6) In the Hebrew manuscripts this is verse 2.
-[8] (Exodus 8:6) Exodus 7:25 notes seven days had passed since God turned the water into blood. Now, there is water again in Egypt.
-[9] (Exodus 8:7) In the Hebrew manuscripts this is verse 3.
-[10] (Exodus 8:7) This is the last miracle the magicians are able to match.
-[11] (Exodus 8:8) In the Hebrew manuscripts this is verse 4.
-[12] (Exodus 8:9) In the Hebrew manuscripts this is verse 5.
-[13] (Exodus 8:10) In the Hebrew manuscripts this is verse 6.
-[14] (Exodus 8:10) **There is none like Yehvah our God.** See Isaiah 40:12-18a, 21-28; 43:10-13; 44:6-7; 45:5-7; 46:9-10 (false gods, Isaiah 41:21-24). All things come from Him (Romans 11:36; Hebrews 2:10), including all life (Job 34:14-15; Acts 17:25, 28). There is nothing that exists that does not and did not come from Him. Time did not exist until He created it (John 1:2-3; 2 Timothy 1:9). All things continue to exist because of Him (Hebrews 1:3). He is infinite in power (Jeremiah 32:17; Luke 1:37), infinite in understanding (Psalm 147:5), infinite in size (1 Kings 8:27; 2 Chronicles 2:6; 6:18). He inhabits eternity (Isaiah 57:15). He is set apart from His creation (Psalm 113:4-6). He alone is holy (1 Samuel 2:2; Revelation 15:4). He alone does great wonders (Psalm 136:4). He alone is wise (Romans 16:27; 1 Timothy 1:17; Jude 25). He alone has immortality (John 5:26; 1 Timothy 6:16). He is the only Potentate (1 Timothy 6:15, δυναστης, dunastas, used in Luke 1:52 “mighty” and Acts 8:27 “great authority”). In other words, He is the only Sovereign. He rules all (Psalm 103:19; Revelation 1:5). His name alone is exalted (Psalm 148:13). He is the only one with the name Yahweh (Psalm 83:18). He alone is God (Psalm 86:10). And if anyone is safe, He alone is the one who makes them safe (Psalm 4:8).
-[15] (Exodus 8:11) In the Hebrew manuscripts this is verse 7.
-[16] (Exodus 8:12) In the Hebrew manuscripts this is verse 8.
-[17] (Exodus 8:12, Exodus 8:30) מֵעִם (mê`im) - more literally, “from with.”
-[18] (Exodus 8:13) In the Hebrew manuscripts this is verse 9.
-[19] (Exodus 8:14) In the Hebrew manuscripts this is verse 10.
-[20] (Exodus 8:15) In the Hebrew manuscripts this is verse 11.
-[21] (Exodus 8:16) In the Hebrew manuscripts this is verse 12.
-[22] (Exodus 8:16) כִנִּם (khinnim) - KJV and NKJV translate, “lice.” NAS and NIV translate “gnat.” The exact meaning is unknown.
-[23] (Exodus 8:17) In the Hebrew manuscripts this is verse 13.
-[24] (Exodus 8:17) “All the dust” - this is massive!
-[25] (Exodus 8:18) In the Hebrew manuscripts this is verse 14.
-[26] (Exodus 8:18) God limits what they can do, as he limits Satan (e.g. Job 1:12; 2:6; Luke 22:31).
-[27] (Exodus 8:19) In the Hebrew manuscripts this is verse 15.
-[28] (Exodus 8:19) God’s finger mentioned elsewhere in Scripture can be found in Exodus 31:18; Deuteronomy 9:10; Psalm 8:3; Luke 11:20; Mark 7:33; and John 8:6.
-[29] (Exodus 8:20) In the Hebrew manuscripts this is verse 16.
-[30] (Exodus 8:21) In the Hebrew manuscripts this is verse 17.
-[31] (Exodus 8:21) הֶעָרֹב (he`ârov) - KJV, NKJV, and NIV translate, “swarms of flies.” LXX has “dog-fly.” NAS has “swarms of insects.” The exact meaning is unknown.
-[32] (Exodus 8:21) גַם הָאֲדָמָה אֲשֶׁר־הֵם עָלֶיהָ (gham hâ'adâmâh'asher-hêm `âleyhâ) - more literally, “also the ground which they are upon it.”
-[33] (Exodus 8:22) In the Hebrew manuscripts this is verse 18.
-[34] (Exodus 8:23) In the Hebrew manuscripts this is verse 19.
-[35] (Exodus 8:23) פְדֻת (phedut) - This word is also used in Psalm 111:9 (NKJV “redemption”); 130:7 (NKJV “redemption”) and Isaiah 50:2 (NKJV “redeem”). NAS footnotes, “Lit., set a ransom.”
-[36] (Exodus 8:24) In the Hebrew manuscripts this is verse 20.
-[37] (Exodus 8:25) In the Hebrew manuscripts this is verse 21.
-[38] (Exodus 8:26) In the Hebrew manuscripts this is verse 22.
-[39] (Exodus 8:27) In the Hebrew manuscripts this is verse 23.
-[40] (Exodus 8:28) In the Hebrew manuscripts this is verse 24.
-[41] (Exodus 8:28) Pharaoh does not understand the ultimate goal, that is, for the Israelites to leave Egypt for good. God keeps him in the dark on this, as He does so often with the wicked (e.g. Isaiah 6:9-12; Daniel 12:10; Luke 10:21-22; 23:8-9; John 2:13-20; 12:37-41).
-[42] (Exodus 8:29) In the Hebrew manuscripts this is verse 25.
-[43] (Exodus 8:29) מֵעִמָּךְ (mê`immâkh) - more literally, “from with you.”
-[44] (Exodus 8:29) Exodus 8:8b
-[45] (Exodus 8:30) In the Hebrew manuscripts this is verse 26.
-[46] (Exodus 8:31) In the Hebrew manuscripts this is verse 27.
-[47] (Exodus 8:31) That’s amazing! God makes the clean up miraculous as well.
-[48] (Exodus 8:32) In the Hebrew manuscripts this is verse 28.
-[49] (Exodus 8:32) Pharaoh is doing exactly as God wants him to do, even though, Pharaoh is doing evil (Lamentations 3:38; Romans 11:36).
+[2] (Exodus 8:2-32) The Hebrew text numbers 8:1 through 8:32 differently: 8:1-4 are 7:26-29, and 8:5-32 are 8:1-28. The numbers agree again at 9:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
+[3] (Exodus 8:4) This would be quite disgusting. Along with an abundance of frog urine and dung, it would no doubt be difficult to walk without squashing frogs. Psalm 78:45 says the frogs “destroyed them” (see also Psalm 105:30). The only other reference to frogs in the Bible is found in Revelation 16:13.
+[4] (Exodus 8:6) Exodus 7:25 notes seven days had passed since God turned the water into blood. Now, there is water again in Egypt.
+[5] (Exodus 8:7) This is the last miracle the magicians are able to match.
+[6] (Exodus 8:10) **There is none like Yehvah our God.** See Isaiah 40:12-18a, 21-28; 43:10-13; 44:6-7; 45:5-7; 46:9-10 (false gods, Isaiah 41:21-24). All things come from Him (Romans 11:36; Hebrews 2:10), including all life (Job 34:14-15; Acts 17:25, 28). There is nothing that exists that does not and did not come from Him. Time did not exist until He created it (John 1:2-3; 2 Timothy 1:9). All things continue to exist because of Him (Hebrews 1:3). He is infinite in power (Jeremiah 32:17; Luke 1:37), infinite in understanding (Psalm 147:5), infinite in size (1 Kings 8:27; 2 Chronicles 2:6; 6:18). He inhabits eternity (Isaiah 57:15). He is set apart from His creation (Psalm 113:4-6). He alone is holy (1 Samuel 2:2; Revelation 15:4). He alone does great wonders (Psalm 136:4). He alone is wise (Romans 16:27; 1 Timothy 1:17; Jude 25). He alone has immortality (John 5:26; 1 Timothy 6:16). He is the only Potentate (1 Timothy 6:15, δυναστης, dunastas, used in Luke 1:52 “mighty” and Acts 8:27 “great authority”). In other words, He is the only Sovereign. He rules all (Psalm 103:19; Revelation 1:5). His name alone is exalted (Psalm 148:13). He is the only one with the name Yahweh (Psalm 83:18). He alone is God (Psalm 86:10). And if anyone is safe, He alone is the one who makes them safe (Psalm 4:8).
+[7] (Exodus 8:12, Exodus 8:30) מֵעִם (mê`im) - more literally, “from with.”
+[8] (Exodus 8:16) כִנִּם (khinnim) - KJV and NKJV translate, “lice.” NAS and NIV translate “gnat.” The exact meaning is unknown.
+[9] (Exodus 8:17) “All the dust” - this is massive!
+[10] (Exodus 8:18) God limits what they can do, as he limits Satan (e.g. Job 1:12; 2:6; Luke 22:31).
+[11] (Exodus 8:19) God’s finger mentioned elsewhere in Scripture can be found in Exodus 31:18; Deuteronomy 9:10; Psalm 8:3; Luke 11:20; Mark 7:33; and John 8:6.
+[12] (Exodus 8:21) הֶעָרֹב (he`ârov) - KJV, NKJV, and NIV translate, “swarms of flies.” LXX has “dog-fly.” NAS has “swarms of insects.” The exact meaning is unknown.
+[13] (Exodus 8:21) גַם הָאֲדָמָה אֲשֶׁר־הֵם עָלֶיהָ (gham hâ'adâmâh'asher-hêm `âleyhâ) - more literally, “also the ground which they are upon it.”
+[14] (Exodus 8:23) פְדֻת (phedut) - This word is also used in Psalm 111:9 (NKJV “redemption”); 130:7 (NKJV “redemption”) and Isaiah 50:2 (NKJV “redeem”). NAS footnotes, “Lit., set a ransom.”
+[15] (Exodus 8:28) Pharaoh does not understand the ultimate goal, that is, for the Israelites to leave Egypt for good. God keeps him in the dark on this, as He does so often with the wicked (e.g. Isaiah 6:9-12; Daniel 12:10; Luke 10:21-22; 23:8-9; John 2:13-20; 12:37-41).
+[16] (Exodus 8:29) מֵעִמָּךְ (mê`immâkh) - more literally, “from with you.”
+[17] (Exodus 8:29) Exodus 8:8b
+[18] (Exodus 8:31) That’s amazing! God makes the clean up miraculous as well.
+[19] (Exodus 8:32) Pharaoh is doing exactly as God wants him to do, even though, Pharaoh is doing evil (Lamentations 3:38; Romans 11:36).
 
 === Exodus 9 (Darwin Fish) ===
 Web page: https://holygods.org/exodus/9/
@@ -5136,51 +5078,51 @@ Web page: https://holygods.org/exodus/22/
 
 Exodus 22:1 [1] If a man steals an ox or one from the flock[2] and he slaughters it or sells it, he shall make peace with five oxen[3] for the ox; and four sheep[4] for the one from the flock.[5]
 Exodus 22:2 [6] If the thief is found breaking in, and he is struck, and dies, there shall be no blood for him.
-Exodus 22:3 [7] If the sun has risen upon him, there shall be blood for him. He shall surely make peace. If he has nothing, then he shall be sold for his theft.
-Exodus 22:4 [8] If the theft is certainly found in his hand, whether an ox or a donkey or one from the flock, he shall make peace with twice the lives.
+Exodus 22:3 [6] If the sun has risen upon him, there shall be blood for him. He shall surely make peace. If he has nothing, then he shall be sold for his theft.
+Exodus 22:4 [6] If the theft is certainly found in his hand, whether an ox or a donkey or one from the flock, he shall make peace with twice the lives.
 
-Exodus 22:5 [9] If a man causes a field or a vineyard to be grazed, and he sends away an animal and it grazes in the field of another, he shall make peace with the best of his field and the best of his vineyard.
+Exodus 22:5 [6] If a man causes a field or a vineyard to be grazed, and he sends away an animal and it grazes in the field of another, he shall make peace with the best of his field and the best of his vineyard.
 
-Exodus 22:6 [10] If a fire goes out and finds thorns and consumes stacked grain or standing grain or the field, the one who kindled the burning shall surely make peace.
+Exodus 22:6 [6] If a fire goes out and finds thorns and consumes stacked grain or standing grain or the field, the one who kindled the burning shall surely make peace.
 
-Exodus 22:7 [11] If a man gives to his neighbor silver[12] or articles to keep, and it is stolen from the man’s house, if the thief is found, he shall make peace twofold.
-Exodus 22:8 [13] If the thief is not found, then the owner[14] of the house shall be brought to the Gods,[15] to see[16] if he did not stretch out his hand into his neighbor’s property.
+Exodus 22:7 [6] If a man gives to his neighbor silver[7] or articles to keep, and it is stolen from the man’s house, if the thief is found, he shall make peace twofold.
+Exodus 22:8 [6] If the thief is not found, then the owner[8] of the house shall be brought to the Gods,[9] to see[10] if he did not stretch out his hand into his neighbor’s property.
 
-Exodus 22:9 [17] For every matter of transgression, for an ox, for a donkey, for one from the flock, for a garment, for anything lost which one says that it is his, the matter of the two shall be brought to the Gods.[18] Whomever the Gods[19] condemn,[20] he shall make peace twofold to his neighbor.
+Exodus 22:9 [6] For every matter of transgression, for an ox, for a donkey, for one from the flock, for a garment, for anything lost which one says that it is his, the matter of the two shall be brought to the Gods.[11] Whomever the Gods[12] condemn,[13] he shall make peace twofold to his neighbor.
 
-Exodus 22:10 [21] If a man gives to his neighbor a donkey, or an ox, or one from the flock, or any animal to keep, and it dies, or is hurt, or is taken captive,[22] no one seeing it,
-Exodus 22:11 [23] there shall be an oath of Yehvah between the two of them, if he did not stretch out his hand into his neighbor’s property, and its owners,[24] he shall accept it; and he shall not make peace.
-Exodus 22:12 [25] But if it was indeed stolen from him, he shall make peace to its owners.[24]
-Exodus 22:13 [26] If it was indeed torn up, he shall bring the torn animal as a witness. He shall not make peace.
+Exodus 22:10 [6] If a man gives to his neighbor a donkey, or an ox, or one from the flock, or any animal to keep, and it dies, or is hurt, or is taken captive,[14] no one seeing it,
+Exodus 22:11 [6] there shall be an oath of Yehvah between the two of them, if he did not stretch out his hand into his neighbor’s property, and its owners,[15] he shall accept it; and he shall not make peace.
+Exodus 22:12 [6] But if it was indeed stolen from him, he shall make peace to its owners.[15]
+Exodus 22:13 [6] If it was indeed torn up, he shall bring the torn animal as a witness. He shall not make peace.
 
-Exodus 22:14 [27] And if a man borrows from his neighbor, and it is hurt, or dies, its owners,[24] he is not with it, he shall surely make peace.
-Exodus 22:15 [28] If its owners,[24] he was with it, he shall not make peace. If it was for hire, it came for its hire.
+Exodus 22:14 [6] And if a man borrows from his neighbor, and it is hurt, or dies, its owners,[15] he is not with it, he shall surely make peace.
+Exodus 22:15 [6] If its owners,[15] he was with it, he shall not make peace. If it was for hire, it came for its hire.
 
-Exodus 22:16 [29] If a man seduces a virgin who is not engaged, and he lies with her, he shall surely pay her bride price for a woman for himself.[30]
-Exodus 22:17 [31] If her father completely refuses to give her to him, he shall weigh out[32] silver according to the bride price of the virgins.[33]
+Exodus 22:16 [6] If a man seduces a virgin who is not engaged, and he lies with her, he shall surely pay her bride price for a woman for himself.[16]
+Exodus 22:17 [6] If her father completely refuses to give her to him, he shall weigh out[17] silver according to the bride price of the virgins.[18]
 
-Exodus 22:18 [34] A sorceress you shall not let live.[35]
+Exodus 22:18 [6] A sorceress you shall not let live.[19]
 
-Exodus 22:19 [36] Anyone who lies with an animal shall surely be put to death.[37]
+Exodus 22:19 [6] Anyone who lies with an animal shall surely be put to death.[20]
 
-Exodus 22:20 [38] He who sacrifices to the Gods shall be destroyed,[39] unless it is to Yehvah only.
+Exodus 22:20 [6] He who sacrifices to the Gods shall be destroyed,[21] unless it is to Yehvah only.
 
-Exodus 22:21 [40] Moreover, a sojourner you shall not mistreat, and you shall not oppress him; for you were sojourners in the land of Egypt.
-Exodus 22:22 [41] Every widow and orphan you shall not afflict.
-Exodus 22:23 [42] If you indeed afflict him,[43] for if he indeed cries out to me, I will surely hear his cry.
-Exodus 22:24 [44] My anger will burn, and I will kill you with the sword; and your women will be widows and your sons orphans.
+Exodus 22:21 [6] Moreover, a sojourner you shall not mistreat, and you shall not oppress him; for you were sojourners in the land of Egypt.
+Exodus 22:22 [6] Every widow and orphan you shall not afflict.
+Exodus 22:23 [6] If you indeed afflict him,[22] for if he indeed cries out to me, I will surely hear his cry.
+Exodus 22:24 [6] My anger will burn, and I will kill you with the sword; and your women will be widows and your sons orphans.
 
-Exodus 22:25 [45] If you lend silver to my people, the poor with you, you shall not be to him as a lender. You shall not place upon him interest.[46]
+Exodus 22:25 [6] If you lend silver to my people, the poor with you, you shall not be to him as a lender. You shall not place upon him interest.[23]
 
-Exodus 22:26 [47] If you ever take your neighbor’s garment for a pledge,[48] at the coming in of the sun you shall return it to him.
-Exodus 22:27 [49] For it is his only covering. It is his garment for his skin. In what shall he lie down? And it shall be, when he cries out to me, that I will hear, for I am gracious.
+Exodus 22:26 [6] If you ever take your neighbor’s garment for a pledge,[24] at the coming in of the sun you shall return it to him.
+Exodus 22:27 [6] For it is his only covering. It is his garment for his skin. In what shall he lie down? And it shall be, when he cries out to me, that I will hear, for I am gracious.
 
-Exodus 22:28 [50] You shall not curse[51] Gods,[52] and a leader among your people you shall not curse.[53]
+Exodus 22:28 [6] You shall not curse[25] Gods,[26] and a leader among your people you shall not curse.[27]
 
-Exodus 22:29 [54] You shall not delay[55] with your full produce and your juice. The firstborn of your sons you shall give to me.[56]
-Exodus 22:30 [57] Thus you shall do to your ox and to your flock. Seven days it shall be with its mother. On the eighth day you shall give it to me.
+Exodus 22:29 [6] You shall not delay[28] with your full produce and your juice. The firstborn of your sons you shall give to me.[29]
+Exodus 22:30 [6] Thus you shall do to your ox and to your flock. Seven days it shall be with its mother. On the eighth day you shall give it to me.
 
-Exodus 22:31 [58] You shall be holy men to me, and the flesh of an animal torn in the field, you shall not eat.[59] You shall throw it to the dogs.
+Exodus 22:31 [6] You shall be holy men to me, and the flesh of an animal torn in the field, you shall not eat.[30] You shall throw it to the dogs.
 
 Footnotes to Exodus 22 (Darwin Fish):
 [1] (Exodus 22:1) In the Hebrew text, this is verse 37 of chapter 21, then verse 1 of chapter 22 in the Hebrew is verse 2 of chapter 22 in the English. The verses line up in number again in chapter 23.
@@ -5188,63 +5130,34 @@ Footnotes to Exodus 22 (Darwin Fish):
 [3] (Exodus 22:1) בָקָר (vâqâr) - “oxen” - this is the word used here, but the word used for the stolen “ox” is שׁוֹר (shor).
 [4] (Exodus 22:1) צֹאן (tso'n)
 [5] (Exodus 22:1) שֶׂה (seh)
-[6] (Exodus 22:2) In the Hebrew manuscripts this is verse 1.
-[7] (Exodus 22:3) In the Hebrew manuscripts this is verse 2.
-[8] (Exodus 22:4) In the Hebrew manuscripts this is verse 3.
-[9] (Exodus 22:5) In the Hebrew manuscripts this is verse 4.
-[10] (Exodus 22:6) In the Hebrew manuscripts this is verse 5.
-[11] (Exodus 22:7) In the Hebrew manuscripts this is verse 6.
-[12] (Exodus 22:7) כֶּסֶף (keseph) - more literally, “silver.”
-[13] (Exodus 22:8) In the Hebrew manuscripts this is verse 7.
-[14] (Exodus 22:8) בַּעַל (ba`al) “owner”
-[15] (Exodus 22:8) הָאֱלֹהִים (hâ'elohiym) - “the Gods” - KJV, NKJV, “judges”; NAS “judges” with footnote, “Or *God*”; NIV “judges” with footnote, “Or *before God*; also in verse 9”); LXX “the God” (τοῦ θεοῦ). See footnote for Exodus 21:6.
-[16] (Exodus 22:8) “to see” is not found in the text, but it appears to be implied by the context.
-[17] (Exodus 22:9) In the Hebrew manuscripts this is verse 8.
-[18] (Exodus 22:9) הָאֱלֹהִים (hâ'elohiym) - “the Gods” - KJV, NKJV, NAS (with footnote, “Or *God*”), and NIV translate, “judges,” LXX “the God” (τοῦ θεοῦ). See footnote for Exodus 21:6.
-[19] (Exodus 22:9) אֱלֹהִים ('elohiym) - “Gods” - KJV, NKJV, NAS (with footnote, “Or *God*”), and NIV (with footnote, “Or *whom God declares*”) translate, “judges,” LXX “God.” See footnote for Exodus 21:6.
-[20] (Exodus 22:9) יַרְשִׁיעֻן (yarshiy`un) - “condemn” - this verb is plural (i.e. they condemn). Other places where a plural verb is used with אֱלֹהִים ('elohiym) can be found in Genesis 3:5; 20:13; 31:53; 35:37; Deuteronomy 4:7; 1 Samuel 4:8; 2 Samuel 7:23; Psalm 58:11. See also “He Is Holy Gods <https://holygods.org/atc/heisholygods/>.”
-[21] (Exodus 22:10) In the Hebrew manuscripts this is verse 9.
-[22] (Exodus 22:10) נִשְׁבָּה (nishbâh) - “taken captive” - KJV, NKJV, and NAS, have “driven away,” NIV, “taken away,” Jay P. Green, “captured,” LXX, “be taken.” The word is used in this form (Niphal) with the idea of being taken in Genesis 14:14; 1 Samuel 30:3, 5; 1 Kings 8:47; 2 Chronicles 6:37; Jeremiah 13:17; and Ezekiel 6:9 .
-[23] (Exodus 22:11) In the Hebrew manuscripts this is verse 10.
-[24] (Exodus 22:11, Exodus 22:12, Exodus 22:14, Exodus 22:15) See footnote for Exodus 21:29.
-[25] (Exodus 22:12) In the Hebrew manuscripts this is verse 11.
-[26] (Exodus 22:13) In the Hebrew manuscripts this is verse 12.
-[27] (Exodus 22:14) In the Hebrew manuscripts this is verse 13.
-[28] (Exodus 22:15) In the Hebrew manuscripts this is verse 14.
-[29] (Exodus 22:16) In the Hebrew manuscripts this is verse 15.
-[30] (Exodus 22:16) Here, the man has to pay whether he gets the girl or not. The woman either becomes his wife or goes free (no punishment). This illustrates it was better for the woman to be open and honest about her affairs of this nature, rather than not. See Deuteronomy 22:20-21 for the death penalty for a bride found not to be a virgin *after* she marries.
-[31] (Exodus 22:17) In the Hebrew manuscripts this is verse 16.
-[32] (Exodus 22:17) יִשְׁקֹל (yishqol) - “weigh out” - can also be translated “pay” (e.g. NKJV, NAS, NIV). NAS footnotes, “Lit., weigh out silver.”
-[33] (Exodus 22:17) See Deuteronomy 22:28-29 in a similar situation in which the father is *not* given the right of refusal.
-[34] (Exodus 22:18) In the Hebrew manuscripts this is verse 17.
-[35] (Exodus 22:18) Deuteronomy 18:10; Revelation 21:8; 22:15.
-[36] (Exodus 22:19) In the Hebrew manuscripts this is verse 18.
-[37] (Exodus 22:19) Bestiality is also condemned in Leviticus 18:23; 20:15-16; Deuteronomy 27:21
-[38] (Exodus 22:20) In the Hebrew manuscripts this is verse 19.
-[39] (Exodus 22:20) יָחָרָם (yâchârâm) - “destroyed” - this word is used both for “devoted” (used as such in Leviticus 27:28 “devote” to Yehvah [LXX αναθη (anathê)]; Ezra 10:8 “would be confiscated” [LXX αναθεματισθησεται (anathematisthêsetai)]; Micah 4:13 “I will consecrate” . . . to Yehvah [LXX αναθησεις (anathêseis]) and “devoted to destruction” or “utterly destroy” (used as such in Leviticus 27:29 “become doomed to destruction”; Deuteronomy 2:34 “utterly destroyed”; 3:6 utterly destroy [2x]; 7:2 [2x both words translated with simply “utterly destroy”]; 13:15 [H16, LXX αναθεματιειτε (anathematieite)]; 20:17 [2x both words translated with simply “utterly destroy”]; Joshua 2:10 “utterly destroyed”; 6:18 “you become accursed”, 21 “utterly destroyed”; 8:26; 10:1, 28, 35, 37, 39-40 “utterly destroyed”; 11:11-12, 20-21; Judges 21:11 “utterly destroy”; 1 Samuel 15:3, 8-9 [2x], 15, 18, 20; 1 Kings 9:21 “destroy completely”; 2 Kings 19:11//Isaiah 37:11//2 Chronicles 32:14; 1 Chronicles 4:41; 2 Chronicles 20:23 “utterly kill”; Isaiah 11:15; 34:2; Jeremiah 25:9; 50:21, 26 “destroy . . . utterly”; 51:3; Daniel 11:44 “annihilate”). See also footnote for Numbers 21:2-3.
+[6] (Exodus 22:2-31) The Hebrew text numbers 22:1 through 22:31 differently: 22:1 is 21:37, and 22:2-31 are 22:1-30. The numbers agree again at 23:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
+[7] (Exodus 22:7) כֶּסֶף (keseph) - more literally, “silver.”
+[8] (Exodus 22:8) בַּעַל (ba`al) “owner”
+[9] (Exodus 22:8) הָאֱלֹהִים (hâ'elohiym) - “the Gods” - KJV, NKJV, “judges”; NAS “judges” with footnote, “Or *God*”; NIV “judges” with footnote, “Or *before God*; also in verse 9”); LXX “the God” (τοῦ θεοῦ). See footnote for Exodus 21:6.
+[10] (Exodus 22:8) “to see” is not found in the text, but it appears to be implied by the context.
+[11] (Exodus 22:9) הָאֱלֹהִים (hâ'elohiym) - “the Gods” - KJV, NKJV, NAS (with footnote, “Or *God*”), and NIV translate, “judges,” LXX “the God” (τοῦ θεοῦ). See footnote for Exodus 21:6.
+[12] (Exodus 22:9) אֱלֹהִים ('elohiym) - “Gods” - KJV, NKJV, NAS (with footnote, “Or *God*”), and NIV (with footnote, “Or *whom God declares*”) translate, “judges,” LXX “God.” See footnote for Exodus 21:6.
+[13] (Exodus 22:9) יַרְשִׁיעֻן (yarshiy`un) - “condemn” - this verb is plural (i.e. they condemn). Other places where a plural verb is used with אֱלֹהִים ('elohiym) can be found in Genesis 3:5; 20:13; 31:53; 35:37; Deuteronomy 4:7; 1 Samuel 4:8; 2 Samuel 7:23; Psalm 58:11. See also “He Is Holy Gods <https://holygods.org/atc/heisholygods/>.”
+[14] (Exodus 22:10) נִשְׁבָּה (nishbâh) - “taken captive” - KJV, NKJV, and NAS, have “driven away,” NIV, “taken away,” Jay P. Green, “captured,” LXX, “be taken.” The word is used in this form (Niphal) with the idea of being taken in Genesis 14:14; 1 Samuel 30:3, 5; 1 Kings 8:47; 2 Chronicles 6:37; Jeremiah 13:17; and Ezekiel 6:9 .
+[15] (Exodus 22:11, Exodus 22:12, Exodus 22:14, Exodus 22:15) See footnote for Exodus 21:29.
+[16] (Exodus 22:16) Here, the man has to pay whether he gets the girl or not. The woman either becomes his wife or goes free (no punishment). This illustrates it was better for the woman to be open and honest about her affairs of this nature, rather than not. See Deuteronomy 22:20-21 for the death penalty for a bride found not to be a virgin *after* she marries.
+[17] (Exodus 22:17) יִשְׁקֹל (yishqol) - “weigh out” - can also be translated “pay” (e.g. NKJV, NAS, NIV). NAS footnotes, “Lit., weigh out silver.”
+[18] (Exodus 22:17) See Deuteronomy 22:28-29 in a similar situation in which the father is *not* given the right of refusal.
+[19] (Exodus 22:18) Deuteronomy 18:10; Revelation 21:8; 22:15.
+[20] (Exodus 22:19) Bestiality is also condemned in Leviticus 18:23; 20:15-16; Deuteronomy 27:21
+[21] (Exodus 22:20) יָחָרָם (yâchârâm) - “destroyed” - this word is used both for “devoted” (used as such in Leviticus 27:28 “devote” to Yehvah [LXX αναθη (anathê)]; Ezra 10:8 “would be confiscated” [LXX αναθεματισθησεται (anathematisthêsetai)]; Micah 4:13 “I will consecrate” . . . to Yehvah [LXX αναθησεις (anathêseis]) and “devoted to destruction” or “utterly destroy” (used as such in Leviticus 27:29 “become doomed to destruction”; Deuteronomy 2:34 “utterly destroyed”; 3:6 utterly destroy [2x]; 7:2 [2x both words translated with simply “utterly destroy”]; 13:15 [H16, LXX αναθεματιειτε (anathematieite)]; 20:17 [2x both words translated with simply “utterly destroy”]; Joshua 2:10 “utterly destroyed”; 6:18 “you become accursed”, 21 “utterly destroyed”; 8:26; 10:1, 28, 35, 37, 39-40 “utterly destroyed”; 11:11-12, 20-21; Judges 21:11 “utterly destroy”; 1 Samuel 15:3, 8-9 [2x], 15, 18, 20; 1 Kings 9:21 “destroy completely”; 2 Kings 19:11//Isaiah 37:11//2 Chronicles 32:14; 1 Chronicles 4:41; 2 Chronicles 20:23 “utterly kill”; Isaiah 11:15; 34:2; Jeremiah 25:9; 50:21, 26 “destroy . . . utterly”; 51:3; Daniel 11:44 “annihilate”). See also footnote for Numbers 21:2-3.
     The related noun is חֵרֶם (chêrem) found in Leviticus 27:21 “devoted”, 28 “devoted *offering*” (NKJV 2x, LXX αναθεμα [anathema] 2x), 29 “under the ban”; Numbers 18:14 “devoted thing”; Deuteronomy 7:26 [2x, LXX αναθεμα] “doomed to destruction”, “accursed thing”; 13:15 (H16, LXX αναθεματι [anathemati]), 17 “accursed things” [H18, חֵרֶםsingular, never found in plural form in this usage; LXX αναθεματος]; Joshua 6:17 “doomed to destruction”, 18 [3x] “accursed things” 2x, “accursed” 1x; 7:1 [2x, “accursed things”], 11, 12 [2x, “doomed to destruction”, “accursed”], 13 [2x “accursed thing”], 15; 22:20; 1 Samuel 15:21 “which should have been utterly destroyed”; 1 Chronicles 2:7; 1 Kings 20:42 “appointed to utter destruction”; Isaiah 34:5 “curse”; 43:28 “curse”; Ezekiel 44:29 “dedicated thing”; Zechariah 14:11 “utter destruction”; Malachi 3:24 “curse”.
     חֵרֶם (chêrem) is also used as a “net” (Ecclesiastes 7:26; Ezekiel 26:5, 14; 32:3 (2nd “net”); 47:10; Micah 7:2; Habakkuk 1:15 (1st “net”), 16 (1st “net”), 17.
     On the worship of other gods, see also Deuteronomy 13:6-18.
-[40] (Exodus 22:21) In the Hebrew manuscripts this is verse 20.
-[41] (Exodus 22:22) In the Hebrew manuscripts this is verse 21.
-[42] (Exodus 22:23) In the Hebrew manuscripts this is verse 22.
-[43] (Exodus 22:23) עַנֵּה תְעַנֶּה אֹתוֹ (`annêh te`anneh 'oto) - “you indeed afflict him”
-[44] (Exodus 22:24) In the Hebrew manuscripts this is verse 23.
-[45] (Exodus 22:25) In the Hebrew manuscripts this is verse 24.
-[46] (Exodus 22:25) נֶשֶׁךְ (neshekh) – "interest" – this noun is also found only in Leviticus 25:36-37 (usury); Deuteronomy 23:19(H20, 3x interest); Psalm 15:5 (usury); Proverbs 28:8 (usury); Ezekiel 18:8, 13, 17 (usury); 22:12 (usury). This noun is related to the verb for "bite," נָשַׁךְ (nâshakh, e.g. Numbers 21:9), and this verb form is used for "charge interest" in Deuteronomy 23:19-20(H20, 1x, H21, 2x). For a righteous man who graciously lends, see Psalm 37:26 and 112:5. See also footnote for Leviticus 25:36 for the other word for “interest.” See also Luke 6:35 (Psalm 15:5) for the godly perspective towards lending.
-[47] (Exodus 22:26) In the Hebrew manuscripts this is verse 25.
-[48] (Exodus 22:26) חָבֹל תַּחְבֹּל שַׂלְמַת רֵעֶךָ (châvol tachbol salmat rê`ekha) - “you ever take your neighbor’s garment for a pledge” - more literally, “pledging you take for a pledge your neighbor’s garment.”
-[49] (Exodus 22:27) In the Hebrew manuscripts this is verse 26.
-[50] (Exodus 22:28) In the Hebrew manuscripts this is verse 27.
-[51] (Exodus 22:28) תְקַלֵּל (teqallêl) - This is the same word used in Exodus 21:17 for he who curses (מְקַלֵּל, meqallêl) his father or mother. Also, see Leviticus 24:10-16 for more on cursing.
-[52] (Exodus 22:28) אֱלֹהִים (elohiym) “Gods” 1611 KJV; “gods” KJV; “God” NKJV, NAS; θεοὺς (theous) LXX “Gods” or “gods”
-[53] (Exodus 22:28) תָאֹר (tâ'or) - “curse.” A different word here is used for curse. LXX translates this verse, “You shall not revile gods [or Gods] (θεους, theous), nor speak badly of a ruler of your people.” Acts 23:5 is similar to the latter part of this verse. See also Romans 13:7 and 1 Peter 1:13-17.
-[54] (Exodus 22:29) In the Hebrew manuscripts this is verse 28.
-[55] (Exodus 22:29) To delay is not good. See Deuteronomy 23:21; Psalm 119:60; Ecclesiastes 5:4.
-[56] (Exodus 22:29) Exodus 13:11-13
-[57] (Exodus 22:30) In the Hebrew manuscripts this is verse 29.
-[58] (Exodus 22:31) In the Hebrew manuscripts this is verse 30.
-[59] (Exodus 22:31) Genesis 9:4; Acts 15:29
+[22] (Exodus 22:23) עַנֵּה תְעַנֶּה אֹתוֹ (`annêh te`anneh 'oto) - “you indeed afflict him”
+[23] (Exodus 22:25) נֶשֶׁךְ (neshekh) – "interest" – this noun is also found only in Leviticus 25:36-37 (usury); Deuteronomy 23:19(H20, 3x interest); Psalm 15:5 (usury); Proverbs 28:8 (usury); Ezekiel 18:8, 13, 17 (usury); 22:12 (usury). This noun is related to the verb for "bite," נָשַׁךְ (nâshakh, e.g. Numbers 21:9), and this verb form is used for "charge interest" in Deuteronomy 23:19-20(H20, 1x, H21, 2x). For a righteous man who graciously lends, see Psalm 37:26 and 112:5. See also footnote for Leviticus 25:36 for the other word for “interest.” See also Luke 6:35 (Psalm 15:5) for the godly perspective towards lending.
+[24] (Exodus 22:26) חָבֹל תַּחְבֹּל שַׂלְמַת רֵעֶךָ (châvol tachbol salmat rê`ekha) - “you ever take your neighbor’s garment for a pledge” - more literally, “pledging you take for a pledge your neighbor’s garment.”
+[25] (Exodus 22:28) תְקַלֵּל (teqallêl) - This is the same word used in Exodus 21:17 for he who curses (מְקַלֵּל, meqallêl) his father or mother. Also, see Leviticus 24:10-16 for more on cursing.
+[26] (Exodus 22:28) אֱלֹהִים (elohiym) “Gods” 1611 KJV; “gods” KJV; “God” NKJV, NAS; θεοὺς (theous) LXX “Gods” or “gods”
+[27] (Exodus 22:28) תָאֹר (tâ'or) - “curse.” A different word here is used for curse. LXX translates this verse, “You shall not revile gods [or Gods] (θεους, theous), nor speak badly of a ruler of your people.” Acts 23:5 is similar to the latter part of this verse. See also Romans 13:7 and 1 Peter 1:13-17.
+[28] (Exodus 22:29) To delay is not good. See Deuteronomy 23:21; Psalm 119:60; Ecclesiastes 5:4.
+[29] (Exodus 22:29) Exodus 13:11-13
+[30] (Exodus 22:31) Genesis 9:4; Acts 15:29
 
 === Exodus 23 (Darwin Fish) ===
 Web page: https://holygods.org/exodus/23/
@@ -6686,90 +6599,62 @@ Web page: https://holygods.org/leviticus/6/
 
 Leviticus 6:1 [1] And Yehvah spoke to Moses saying,
 Leviticus 6:2 [2] “A soul that sins and acts unfaithfully against Yehvah and deceives his associate[3] in a deposit,[4] or security[5] of hand,[6] or in a robbery, or he extorts[7] his associate,
-Leviticus 6:3 [8] or he finds a lost thing and lies about it and swears upon falsehood, concerning any one which the man does to sin in them:[9]
-Leviticus 6:4 [10] then it shall be, because he has sinned and is guilty, he shall return the stolen item which he stole, or the extorted item which he extorted, or the deposit which was deposited with him, or the lost thing which he found,
-Leviticus 6:5 [11] or from anything that he swore upon for the falsehood. And he shall make peace with it in its full amount[12] and add its fifth upon it to whom it belongs. He shall give it on the day of his guilt offering.
-Leviticus 6:6 [13] And he shall bring his guilt offering to Yehvah, a perfect ram from the flock, with your[14] valuation for the guilt offering, to the priest.
-Leviticus 6:7 [15] And the priest shall atone for him before Yehvah, and it shall be forgiven him, concerning any one which he does unto guilt in it.”
+Leviticus 6:3 [2] or he finds a lost thing and lies about it and swears upon falsehood, concerning any one which the man does to sin in them:[8]
+Leviticus 6:4 [2] then it shall be, because he has sinned and is guilty, he shall return the stolen item which he stole, or the extorted item which he extorted, or the deposit which was deposited with him, or the lost thing which he found,
+Leviticus 6:5 [2] or from anything that he swore upon for the falsehood. And he shall make peace with it in its full amount[9] and add its fifth upon it to whom it belongs. He shall give it on the day of his guilt offering.
+Leviticus 6:6 [2] And he shall bring his guilt offering to Yehvah, a perfect ram from the flock, with your[10] valuation for the guilt offering, to the priest.
+Leviticus 6:7 [2] And the priest shall atone for him before Yehvah, and it shall be forgiven him, concerning any one which he does unto guilt in it.”
 
-Leviticus 6:8 [16]“And Yehvah spoke to Moses saying,
-Leviticus 6:9 [17] "Command Aaron and his sons saying, 'This is the law of the burnt offering:[18] The burnt offering shall be on the hearth upon the altar all the night until the morning. And the fire of the altar shall be burning on it.
-Leviticus 6:10 [19] And the priest shall wear his linen garment, and linen pants he shall wear upon his flesh. And he shall take up the ash which the fire consumed with the burnt offering upon the altar, and put it beside the altar.
-Leviticus 6:11 [20] And he shall take off his garments and put on other garments, and bring out the ash outside the camp to a clean place.[21]
-Leviticus 6:12 [22] And the fire upon the altar shall be burning on it. It shall not be extinguished. And the priest shall burn wood upon it every morning,[23] and arrange upon it the burnt offering,[24] and cause the fat of the peace offerings to smoke as incense upon it.
-Leviticus 6:13 [25] The fire shall always burn upon the altar. It shall not be extinguished.”
+Leviticus 6:8 [2]“And Yehvah spoke to Moses saying,
+Leviticus 6:9 [2] "Command Aaron and his sons saying, 'This is the law of the burnt offering:[11] The burnt offering shall be on the hearth upon the altar all the night until the morning. And the fire of the altar shall be burning on it.
+Leviticus 6:10 [2] And the priest shall wear his linen garment, and linen pants he shall wear upon his flesh. And he shall take up the ash which the fire consumed with the burnt offering upon the altar, and put it beside the altar.
+Leviticus 6:11 [2] And he shall take off his garments and put on other garments, and bring out the ash outside the camp to a clean place.[12]
+Leviticus 6:12 [2] And the fire upon the altar shall be burning on it. It shall not be extinguished. And the priest shall burn wood upon it every morning,[13] and arrange upon it the burnt offering,[14] and cause the fat of the peace offerings to smoke as incense upon it.
+Leviticus 6:13 [2] The fire shall always burn upon the altar. It shall not be extinguished.”
 
-Leviticus 6:14 [26] “And this is the law of the grain offering: The sons of Aaron shall bring[27] it before Yehvah to the face of the altar.
-Leviticus 6:15 [28] And he shall take from it in his fist from the fine flour of the grain offering and from its oil and with all of the frankincense which is upon the grain offering, and he shall cause it to smoke as incense on the altar, a soothing aroma, its memorial to Yehvah.
-Leviticus 6:16 [29] And what remains from it Aaron and his sons shall eat. With unleavened bread it shall be eaten in a holy place. In the court of the tent of meeting they shall eat it.
-Leviticus 6:17 [30] It shall not be baked with leaven. I have given it, their portion from my fire offerings. It is holy of holies, as the sin offering and as the guilt offering.
-Leviticus 6:18 [31] Every male among the sons of Aaron shall eat it, a statute forever throughout your generations from Yehvah's fire offerings. Everyone who touches them shall be holy.”
+Leviticus 6:14 [2] “And this is the law of the grain offering: The sons of Aaron shall bring[15] it before Yehvah to the face of the altar.
+Leviticus 6:15 [2] And he shall take from it in his fist from the fine flour of the grain offering and from its oil and with all of the frankincense which is upon the grain offering, and he shall cause it to smoke as incense on the altar, a soothing aroma, its memorial to Yehvah.
+Leviticus 6:16 [2] And what remains from it Aaron and his sons shall eat. With unleavened bread it shall be eaten in a holy place. In the court of the tent of meeting they shall eat it.
+Leviticus 6:17 [2] It shall not be baked with leaven. I have given it, their portion from my fire offerings. It is holy of holies, as the sin offering and as the guilt offering.
+Leviticus 6:18 [2] Every male among the sons of Aaron shall eat it, a statute forever throughout your generations from Yehvah's fire offerings. Everyone who touches them shall be holy.”
 
-Leviticus 6:19 [32] And Yehvah spoke to Moses saying,
-Leviticus 6:20 [33] “This is the offering of Aaron and his sons which they shall bring to Yehvah in the day he anoints him, a tenth of the ephah of fine flour,[34] a perfect grain offering, half of it in the morning and half of it in the evening.
-Leviticus 6:21 [35] Upon a pan in the oil it shall be made. When mixed, you shall bring it. The baked pieces[36] of the grain offering of morsels[37] you shall bring, a soothing aroma to Yehvah.
-Leviticus 6:22 [38] And the anointed priest[39] under him from his sons shall make it.[40] It is a statute forever to Yehvah. It shall be caused to smoke completely.
-Leviticus 6:23 [41] And every priest's grain offering shall be complete. It shall not be eaten.”
+Leviticus 6:19 [2] And Yehvah spoke to Moses saying,
+Leviticus 6:20 [2] “This is the offering of Aaron and his sons which they shall bring to Yehvah in the day he anoints him, a tenth of the ephah of fine flour,[16] a perfect grain offering, half of it in the morning and half of it in the evening.
+Leviticus 6:21 [2] Upon a pan in the oil it shall be made. When mixed, you shall bring it. The baked pieces[17] of the grain offering of morsels[18] you shall bring, a soothing aroma to Yehvah.
+Leviticus 6:22 [2] And the anointed priest[19] under him from his sons shall make it.[20] It is a statute forever to Yehvah. It shall be caused to smoke completely.
+Leviticus 6:23 [2] And every priest's grain offering shall be complete. It shall not be eaten.”
 
-Leviticus 6:24 [42] And Yehvah spoke to Moses saying,
-Leviticus 6:25 [43] “Speak to Aaron and to his sons saying, 'This is the law of the sin offering: In the place where the burnt offering is slaughtered, the sin offering shall be slaughtered before Yehvah. It is holy of holies.
-Leviticus 6:26 [44] The priest who makes the sin offering with it shall eat it in a holy place. It shall be eaten in the court of the tent of meeting.
-Leviticus 6:27 [45] Everyone who touches its flesh shall be holy, and whatever is splattered from its blood upon the garment, what was splattered upon, you shall wash in a holy place.
-Leviticus 6:28 [46] And the earthen vessel which it is boiled in shall be broken. And if it is boiled in a vessel of bronze, it shall be scoured and rinsed in water.
-Leviticus 6:29 [47] Every male among the priests shall eat it. It is holy of holies.
-Leviticus 6:30 [48] And every sin offering which from its blood is brought to the tent of meeting to atone in the holy place[49] shall not be eaten. It shall be burned in the fire.'[50]
+Leviticus 6:24 [2] And Yehvah spoke to Moses saying,
+Leviticus 6:25 [2] “Speak to Aaron and to his sons saying, 'This is the law of the sin offering: In the place where the burnt offering is slaughtered, the sin offering shall be slaughtered before Yehvah. It is holy of holies.
+Leviticus 6:26 [2] The priest who makes the sin offering with it shall eat it in a holy place. It shall be eaten in the court of the tent of meeting.
+Leviticus 6:27 [2] Everyone who touches its flesh shall be holy, and whatever is splattered from its blood upon the garment, what was splattered upon, you shall wash in a holy place.
+Leviticus 6:28 [2] And the earthen vessel which it is boiled in shall be broken. And if it is boiled in a vessel of bronze, it shall be scoured and rinsed in water.
+Leviticus 6:29 [2] Every male among the priests shall eat it. It is holy of holies.
+Leviticus 6:30 [2] And every sin offering which from its blood is brought to the tent of meeting to atone in the holy place[21] shall not be eaten. It shall be burned in the fire.'[22]
 
 Footnotes to Leviticus 6 (Darwin Fish):
 [1] (Leviticus 6:1) In the Hebrew text this is 5:20. The Hebrew text goes up to verse 26 in chapter 5. Thus, in the Hebrew text 6:1 = 6:8 in the English text. They align back together in 7:1.
-[2] (Leviticus 6:2) In the Hebrew manuscripts this is 5:21.
+[2] (Leviticus 6:2-30) The Hebrew text numbers 6:1 through 6:30 differently: 6:1-7 are 5:20-26, and 6:8-30 are 6:1-23. The numbers agree again at 7:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
 [3] (Leviticus 6:2) עֲמִית (`amiyt) - "associate" - NKJV "neighbor" - found also only in Leviticus 6:2 (H5:21) 18:20; 19:11 (more literally, "each to his associate"), 15, 17; 24:19; 25:14(2x)-15, 17 (more literally, "each his associate"); Zechariah 13:7. ("Companion" NKJV). שָׁכֵן (shâkhên) is the word for neighbor, and רֵעַ (rê`akh) "friend" or "companion" is also used for neighbor (e.g. Genesis 38:12, 20; Exodus 2:13; 20:16-17(3x); 21:14).
 [4] (Leviticus 6:2) פִקָּדוֹן (phiqqâdon) - "deposit" - found only also in Leviticus 6:4 (Hebrew 5:23) and Genesis 41:36.
 [5] (Leviticus 6:2) תְשׂוּמֶת (tesumet) - "security" - only found here. It is akin to the verb to put or place שׂוּם (sum).
 [6] (Leviticus 6:2) יָד (yâd) - "hand"
 [7] (Leviticus 6:2) עָשַׁק (`âshaq) - “extorts” - To obtain from another by coercion or intimidation. עָשַׁק (`âshaq) is the same word for oppress. It is also found only in Leviticus 5:23 (“extorted”); 19:13 (“cheat”); Deuteronomy 24:14 (“oppress”); 28:29, 33 (“oppressed”); 1 Samuel 12:3-4 (“cheated”); 1 Chronicles 16:21 (“to do . . . wrong”); Job 10:3 (“oppress”); 40:23 (“rage”); Psalm 72:4 (“oppressor,” participle, עוֹשֵׁק [`oshêq]); 103:6 (“oppressed”); 105:14 (“to do . . . wrong”); 119:121 (“oppressors”)-122 (“oppress”); 146:7 (“oppressed”); Proverbs 14:31; 22:16; 28:3 (“oppresses”), 17 (“burdened”); Ecclesiastes 4:1 (3x, “oppression,” “oppressed,” “oppressors”); Isaiah 23:12 (“oppressed”); Jeremiah 7:6 (“oppress”); 21:12 (“oppressor”); 50:33 (“oppressed”); Ezekiel 18:18 (“cruelly oppressed” עָשַׁק עֹשֶׁק [`âshaq `osheq]); 22:29 (2x, “used oppressions” עָשְׁקוּ עֹשֶׁק[`âshqu `osheq], better, "greatly oppressed;" also "oppress"); Hosea 5:11 (“oppressed”); 12:7 (H12:8 “oppress”); Amos 4:1 (“oppress”); Micah 2:2 (“oppress”); Zechariah 7:10 (“oppress”); Malachi 2:5 (“exploit”). Note also Matthew 23:25.
-[8] (Leviticus 6:3) In the Hebrew manuscripts this is 5:22.
-[9] (Leviticus 6:3) Evidently, these were not considered “high handed” sin. These can be forgiven (verse 7). See Numbers 15:30-31.
-[10] (Leviticus 6:4) In the Hebrew manuscripts this is 5:23.
-[11] (Leviticus 6:5) In the Hebrew manuscripts this is 5:24.
-[12] (Leviticus 6:5) בְּרֹאשׁוֹ (bero'sho) - "in its full amount" - more literally, "in its head." Used this way also in Numbers 5:7 and Psalm 139:17. Psalm 119:160 is similar as well. רֹאשׁ־דְּבָרְךָ אֱמֶת (ro'sh-devârkha 'emet) - more literally, "The head of your word is truth." NKJV has "The entirety of your word is truth." See also this translation for Exodus 30:12, "lift up the head," and footnote for Numbers 1:2.
-[13] (Leviticus 6:6) In the Hebrew manuscripts this is 5:25.
-[14] (Leviticus 6:6) Singular “your”
-[15] (Leviticus 6:7) In the Hebrew manuscripts this is 5:26.
-[16] (Leviticus 6:8) In the Hebrew manuscripts this is verse 1.
-[17] (Leviticus 6:9) In the Hebrew manuscripts this is verse 2.
-[18] (Leviticus 6:9) This is in addition to the burnt offerings of Leviticus 1 (see Leviticus 7:12 and its footnote).
-[19] (Leviticus 6:10) In the Hebrew manuscripts this is verse 3.
-[20] (Leviticus 6:11) In the Hebrew manuscripts this is verse 4.
-[21] (Leviticus 6:11) Apparently, this was to be done every morning (verse 9, 12).
-[22] (Leviticus 6:12) In the Hebrew manuscripts this is verse 5.
-[23] (Leviticus 6:12) בַּבֹּקֶר בַּבֹּקֶר (babboqer babboqer) - "every morning" - more literally, "in the morning in the morning"
-[24] (Leviticus 6:12) Exodus 29:38-42 (43)
-[25] (Leviticus 6:13) In the Hebrew manuscripts this is verse 6.
-[26] (Leviticus 6:14) In the Hebrew manuscripts this is verse 7.
-[27] (Leviticus 6:14) הַקְרֵב (haqrêv) - "shall bring" – singular imperative
-[28] (Leviticus 6:15) In the Hebrew manuscripts this is verse 8.
-[29] (Leviticus 6:16) In the Hebrew manuscripts this is verse 9.
-[30] (Leviticus 6:17) In the Hebrew manuscripts this is verse 10.
-[31] (Leviticus 6:18) In the Hebrew manuscripts this is verse 11.
-[32] (Leviticus 6:19) In the Hebrew manuscripts this is verse 12.
-[33] (Leviticus 6:20) In the Hebrew manuscripts this is verse 13.
-[34] (Leviticus 6:20) This is the same amount for the poor man in Leviticus 5:11.
-[35] (Leviticus 6:21) In the Hebrew manuscripts this is verse 14.
-[36] (Leviticus 6:21) תֻּפִינֵיּ (tuphiynêy) - "baked pieces" – only found here.
-[37] (Leviticus 6:21) פִּתִּים (pittiym) – "morsels"
-[38] (Leviticus 6:22) In the Hebrew manuscripts this is verse 15.
-[39] (Leviticus 6:22) הַכֹּהֵן הַמָּשִׁיחַ (hakkohên hammâshiyach) – "the anointed priest"
-[40] (Leviticus 6:22) In other words, the priest who is anointed in his place shall make it (see NKJV).
-[41] (Leviticus 6:23) In the Hebrew manuscripts this is verse 16.
-[42] (Leviticus 6:24) In the Hebrew manuscripts this is verse 17.
-[43] (Leviticus 6:25) In the Hebrew manuscripts this is verse 18.
-[44] (Leviticus 6:26) In the Hebrew manuscripts this is verse 19.
-[45] (Leviticus 6:27) In the Hebrew manuscripts this is verse 20.
-[46] (Leviticus 6:28) In the Hebrew manuscripts this is verse 21.
-[47] (Leviticus 6:29) In the Hebrew manuscripts this is verse 22.
-[48] (Leviticus 6:30) In the Hebrew manuscripts this is verse 23.
-[49] (Leviticus 6:30) This is apparently speaking of the “holy place inside the veil” (Leviticus 16:2). There is the “holy place” outside the veil, and the “holy place” inside the veil, also called the “Most Holy Place” (see Exodus 26:33) where once a year (Leviticus 16:34; Hebrews 9:7) the blood of a sin offering was brought (Leviticus 16:2-3, 15).
-[50] (Leviticus 6:30) Leviticus 16:27
+[8] (Leviticus 6:3) Evidently, these were not considered “high handed” sin. These can be forgiven (verse 7). See Numbers 15:30-31.
+[9] (Leviticus 6:5) בְּרֹאשׁוֹ (bero'sho) - "in its full amount" - more literally, "in its head." Used this way also in Numbers 5:7 and Psalm 139:17. Psalm 119:160 is similar as well. רֹאשׁ־דְּבָרְךָ אֱמֶת (ro'sh-devârkha 'emet) - more literally, "The head of your word is truth." NKJV has "The entirety of your word is truth." See also this translation for Exodus 30:12, "lift up the head," and footnote for Numbers 1:2.
+[10] (Leviticus 6:6) Singular “your”
+[11] (Leviticus 6:9) This is in addition to the burnt offerings of Leviticus 1 (see Leviticus 7:12 and its footnote).
+[12] (Leviticus 6:11) Apparently, this was to be done every morning (verse 9, 12).
+[13] (Leviticus 6:12) בַּבֹּקֶר בַּבֹּקֶר (babboqer babboqer) - "every morning" - more literally, "in the morning in the morning"
+[14] (Leviticus 6:12) Exodus 29:38-42 (43)
+[15] (Leviticus 6:14) הַקְרֵב (haqrêv) - "shall bring" – singular imperative
+[16] (Leviticus 6:20) This is the same amount for the poor man in Leviticus 5:11.
+[17] (Leviticus 6:21) תֻּפִינֵיּ (tuphiynêy) - "baked pieces" – only found here.
+[18] (Leviticus 6:21) פִּתִּים (pittiym) – "morsels"
+[19] (Leviticus 6:22) הַכֹּהֵן הַמָּשִׁיחַ (hakkohên hammâshiyach) – "the anointed priest"
+[20] (Leviticus 6:22) In other words, the priest who is anointed in his place shall make it (see NKJV).
+[21] (Leviticus 6:30) This is apparently speaking of the “holy place inside the veil” (Leviticus 16:2). There is the “holy place” outside the veil, and the “holy place” inside the veil, also called the “Most Holy Place” (see Exodus 26:33) where once a year (Leviticus 16:34; Hebrews 9:7) the blood of a sin offering was brought (Leviticus 16:2-3, 15).
+[22] (Leviticus 6:30) Leviticus 16:27
 
 === Leviticus 7 (Darwin Fish) ===
 Web page: https://holygods.org/leviticus/7/
@@ -9368,23 +9253,23 @@ Numbers 16:34 And all Israel who were around them fled at their sound, for they 
 Numbers 16:35 And fire went out from Yehvah and consumed the 250 men[20] who were offering the incense.
 
 Numbers 16:36 [21] And Yehvah spoke to Moses saying,
-Numbers 16:37 [22] “Speak to Eleazar, son of Aaron the priest, and pick up the fire-pans from between the burning, and scatter the fire out there, for they are holy.
-Numbers 16:38 [23] The fire-pans of those who sinned against their souls, so let them be made hammered plates, plating for the altar. Because they brought them near before Yehvah, and they are holy. And they shall be for a sign to the sons of Israel.”
+Numbers 16:37 [21] “Speak to Eleazar, son of Aaron the priest, and pick up the fire-pans from between the burning, and scatter the fire out there, for they are holy.
+Numbers 16:38 [21] The fire-pans of those who sinned against their souls, so let them be made hammered plates, plating for the altar. Because they brought them near before Yehvah, and they are holy. And they shall be for a sign to the sons of Israel.”
 
-Numbers 16:39 [24] And Eleazar the priest took the bronze fire-pans which those who were burned offered and hammered them out, plating for the altar.
-Numbers 16:40 [25] A memorial for the sons of Israel so that a man does not come near, a stranger who is not from the seed of Aaron, to offer incense before Yehvah, and he does not become like Korah and his congregation; just as Yehvah spoke to him by the hand of Moses.
+Numbers 16:39 [21] And Eleazar the priest took the bronze fire-pans which those who were burned offered and hammered them out, plating for the altar.
+Numbers 16:40 [21] A memorial for the sons of Israel so that a man does not come near, a stranger who is not from the seed of Aaron, to offer incense before Yehvah, and he does not become like Korah and his congregation; just as Yehvah spoke to him by the hand of Moses.
 
-Numbers 16:41 [26] And all the congregation of the sons of Israel complained on the next day against Moses and Aaron saying, “You killed the people of Yehvah.”
-Numbers 16:42 [27] And it was, in the assemblying of the congregation against Moses and Aaron, so they turned to the tent of meeting. And behold, the cloud covered it, and the glory of Yehvah appeared.
-Numbers 16:43 [28] And Moses and Aaron went to the face of the tent of meeting.
+Numbers 16:41 [21] And all the congregation of the sons of Israel complained on the next day against Moses and Aaron saying, “You killed the people of Yehvah.”
+Numbers 16:42 [21] And it was, in the assemblying of the congregation against Moses and Aaron, so they turned to the tent of meeting. And behold, the cloud covered it, and the glory of Yehvah appeared.
+Numbers 16:43 [21] And Moses and Aaron went to the face of the tent of meeting.
 
-Numbers 16:44 [29] And Yehvah spoke to Moses saying,
-Numbers 16:45 [30] “Rise up from the midst of this congregation, and I will finish them as in a moment.” And they fell on their faces.
-Numbers 16:46 [31] And Moses said to Aaron, “Take the fire-pan and put upon it fire from upon the altar and put incense and go speedily to the congregation and atone for them, for the rage has gone out from before Yehvah. The striking has begun.”
-Numbers 16:47 [32] And Aaron took just as Moses spoke, and he ran to the midst of the assembly. And behold, the striking had begun in the people, and he set the incense and atoned for the people.
-Numbers 16:48 [33] And he stood between the dead and the living, and the plague was restrained.
-Numbers 16:49 [34] And those who died in the plague were 14,700, besides the ones who died in the matter of Korah.
-Numbers 16:50 [35] And Aaron returned to Moses to the door of the tent of meeting, and the plague was restrained.
+Numbers 16:44 [21] And Yehvah spoke to Moses saying,
+Numbers 16:45 [21] “Rise up from the midst of this congregation, and I will finish them as in a moment.” And they fell on their faces.
+Numbers 16:46 [21] And Moses said to Aaron, “Take the fire-pan and put upon it fire from upon the altar and put incense and go speedily to the congregation and atone for them, for the rage has gone out from before Yehvah. The striking has begun.”
+Numbers 16:47 [21] And Aaron took just as Moses spoke, and he ran to the midst of the assembly. And behold, the striking had begun in the people, and he set the incense and atoned for the people.
+Numbers 16:48 [21] And he stood between the dead and the living, and the plague was restrained.
+Numbers 16:49 [21] And those who died in the plague were 14,700, besides the ones who died in the matter of Korah.
+Numbers 16:50 [21] And Aaron returned to Moses to the door of the tent of meeting, and the plague was restrained.
 
 Footnotes to Numbers 16 (Darwin Fish):
 [1] (Numbers 16:1) דָתָן (dâtân) – Dathan – found also only in Numbers 16:12, 24-25, 27; 26:9; Deuteronomy 11:6; Psalm 106:17.
@@ -9407,60 +9292,34 @@ Footnotes to Numbers 16 (Darwin Fish):
 [18] (Numbers 16:28) לֹא מִלִּבִּי (lo' millibiy) - “not from my heart” - KJV “not *done them *of mine own mind”; NKJV “not *done them *of my own will”; NAS “not my doing”
 [19] (Numbers 16:29) הָאָדָם (hâ'âdâm) - “mankind” - more literally, “the Adam”
 [20] (Numbers 16:35) אִישׁ ('iysh) - “men” - literally, “man” singular
-[21] (Numbers 16:36) In the Hebrew manuscripts this is 17:1.
-[22] (Numbers 16:37) In the Hebrew manuscripts this is 17:2.
-[23] (Numbers 16:38) In the Hebrew manuscripts this is 17:3.
-[24] (Numbers 16:39) In the Hebrew manuscripts this is 17:4.
-[25] (Numbers 16:40) In the Hebrew manuscripts this is 17:5.
-[26] (Numbers 16:41) In the Hebrew manuscripts this is 17:6.
-[27] (Numbers 16:42) In the Hebrew manuscripts this is 17:7.
-[28] (Numbers 16:43) In the Hebrew manuscripts this is 17:8.
-[29] (Numbers 16:44) In the Hebrew manuscripts this is 17:9.
-[30] (Numbers 16:45) In the Hebrew manuscripts this is 17:10.
-[31] (Numbers 16:46) In the Hebrew manuscripts this is 17:11.
-[32] (Numbers 16:47) In the Hebrew manuscripts this is 17:12.
-[33] (Numbers 16:48) In the Hebrew manuscripts this is 17:13.
-[34] (Numbers 16:49) In the Hebrew manuscripts this is 17:14.
-[35] (Numbers 16:50) In the Hebrew manuscripts this is 17:15.
+[21] (Numbers 16:36-50) The Hebrew text numbers 16:36 through 17:13 differently: 16:36-50 are 17:1-15, and 17:1-13 are 17:16-28. The numbers agree again at 18:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
 
 === Numbers 17 (Darwin Fish) ===
 Web page: https://holygods.org/numbers/17/
 
 Numbers 17:1 [1] And Yehvah spoke to Moses saying,
-Numbers 17:2 [2] “Speak to the sons of Israel and take from them a rod, a rod for a house of a father from each of all their leaders, according to the house of their fathers, 12 rods each with his name you shall write upon his rod.
-Numbers 17:3 [3] And the name of Aaron you shall write upon the rod of Levi, for there shall be one rod for the head of the house of their fathers.
-Numbers 17:4 [4] And you shall rest them in the tent of meeting before the testimony, which I will meet with you[5] there.
-Numbers 17:5 [6] And it shall be, the man I choose in him, his rod shall bud, and I will cause to subside[7] from upon me the complaints of the sons of Israel which they complain against you.”[8]
+Numbers 17:2 [1] “Speak to the sons of Israel and take from them a rod, a rod for a house of a father from each of all their leaders, according to the house of their fathers, 12 rods each with his name you shall write upon his rod.
+Numbers 17:3 [1] And the name of Aaron you shall write upon the rod of Levi, for there shall be one rod for the head of the house of their fathers.
+Numbers 17:4 [1] And you shall rest them in the tent of meeting before the testimony, which I will meet with you[2] there.
+Numbers 17:5 [1] And it shall be, the man I choose in him, his rod shall bud, and I will cause to subside[3] from upon me the complaints of the sons of Israel which they complain against you.”[4]
 
-Numbers 17:6 [9] And Moses spoke to the sons of Israel, and all their leaders gave to him a rod, for one leader a rod, for one leader for the house of their fathers, 12 rods, and the rod of Aaron in the midst of their rods.
-Numbers 17:7 [10] And Moses rested the rods before Yehvah in the tent of the testimony.
-Numbers 17:8 [11] And it was on the next day, and Moses went to the tent of the testimony. And behold, the rod of Aaron to the house of Levi budded. And the bud went out and blossomed a blossom[12] and yielded ripe almonds.
+Numbers 17:6 [1] And Moses spoke to the sons of Israel, and all their leaders gave to him a rod, for one leader a rod, for one leader for the house of their fathers, 12 rods, and the rod of Aaron in the midst of their rods.
+Numbers 17:7 [1] And Moses rested the rods before Yehvah in the tent of the testimony.
+Numbers 17:8 [1] And it was on the next day, and Moses went to the tent of the testimony. And behold, the rod of Aaron to the house of Levi budded. And the bud went out and blossomed a blossom[5] and yielded ripe almonds.
 
-Numbers 17:9 [13] And Moses went out with all the rods before Yehvah to all the sons of Israel, and they saw, and they each took his rod.
-Numbers 17:10 [14] And Yehvah said to Moses, “Return the rod of Aaron before the testimony to be kept for a sign to the sons of rebellion, and you shall finish their complaints from upon me; and they will not die.”
-Numbers 17:11 [15] And Moses did just as Yehvah commanded him, so he did.
-Numbers 17:12 [16] And the sons of Israel spoke to Moses saying, “Behold, we will die. We will perish. All of us, we will perish.
-Numbers 17:13 [17] Anyone who comes near, who comes near to dwelling of Yehvah shall die. Will we surely die?”[18]
+Numbers 17:9 [1] And Moses went out with all the rods before Yehvah to all the sons of Israel, and they saw, and they each took his rod.
+Numbers 17:10 [1] And Yehvah said to Moses, “Return the rod of Aaron before the testimony to be kept for a sign to the sons of rebellion, and you shall finish their complaints from upon me; and they will not die.”
+Numbers 17:11 [1] And Moses did just as Yehvah commanded him, so he did.
+Numbers 17:12 [1] And the sons of Israel spoke to Moses saying, “Behold, we will die. We will perish. All of us, we will perish.
+Numbers 17:13 [1] Anyone who comes near, who comes near to dwelling of Yehvah shall die. Will we surely die?”[6]
 
 Footnotes to Numbers 17 (Darwin Fish):
-[1] (Numbers 17:1) In the Hebrew manuscripts this is verse 16.
-[2] (Numbers 17:2) In the Hebrew manuscripts this is verse 17.
-[3] (Numbers 17:3) In the Hebrew manuscripts this is verse 18.
-[4] (Numbers 17:4) In the Hebrew manuscripts this is verse 19.
-[5] (Numbers 17:4) לָכֶם (lâkhem) - “with you” (plural you) – more literally, “to you”
-[6] (Numbers 17:5) In the Hebrew manuscripts this is verse 20.
-[7] (Numbers 17:5) הֲשִׁכֹּתִי (hashikotiy) - “I will cause to subside” - same root verb for the waters of the flood that subsided (Genesis 8:1) and the king's wrath subsiding (Esther 2:1; 7:10).
-[8] (Numbers 17:5) עֲלֵיכֶם (`alêykhem) - “against you” (plural you)
-[9] (Numbers 17:6) In the Hebrew manuscripts this is verse 21.
-[10] (Numbers 17:7) In the Hebrew manuscripts this is verse 22.
-[11] (Numbers 17:8) In the Hebrew manuscripts this is verse 23.
-[12] (Numbers 17:8) וַיָּצֵץ צִיץ (vayyetsêts tsiyts) - “and blossomed a blossom”
-[13] (Numbers 17:9) In the Hebrew manuscripts this is verse 24.
-[14] (Numbers 17:10) In the Hebrew manuscripts this is verse 25.
-[15] (Numbers 17:11) In the Hebrew manuscripts this is verse 26.
-[16] (Numbers 17:12) In the Hebrew manuscripts this is verse 27.
-[17] (Numbers 17:13) In the Hebrew manuscripts this is verse 28.
-[18] (Numbers 17:13) תַּמְנוּ לִגְוֹעַ (tamnu ligoa`) - “we surely die” - more literally, “we die to die”
+[1] (Numbers 17:1-13) The Hebrew text numbers 16:36 through 17:13 differently: 16:36-50 are 17:1-15, and 17:1-13 are 17:16-28. The numbers agree again at 18:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
+[2] (Numbers 17:4) לָכֶם (lâkhem) - “with you” (plural you) – more literally, “to you”
+[3] (Numbers 17:5) הֲשִׁכֹּתִי (hashikotiy) - “I will cause to subside” - same root verb for the waters of the flood that subsided (Genesis 8:1) and the king's wrath subsiding (Esther 2:1; 7:10).
+[4] (Numbers 17:5) עֲלֵיכֶם (`alêykhem) - “against you” (plural you)
+[5] (Numbers 17:8) וַיָּצֵץ צִיץ (vayyetsêts tsiyts) - “and blossomed a blossom”
+[6] (Numbers 17:13) תַּמְנוּ לִגְוֹעַ (tamnu ligoa`) - “we surely die” - more literally, “we die to die”
 
 === Numbers 18 (Darwin Fish) ===
 Web page: https://holygods.org/numbers/18/
@@ -10219,51 +10078,36 @@ Footnotes to Numbers 29 (Darwin Fish):
 [5] (Numbers 29:11) הַכִּפֻּרִים (hakipuriym) - “the atonements” - plural
 [6] (Numbers 29:12) Although not stated here, this is the feast of Booths. See Leviticus 23:34-43.
 [7] (Numbers 29:35) עֲצֶרֶת (`etseret) - “sacred assembly” - see footnote for Leviticus 23:36. Jeremiah 9:2(H1) has “assembly” KJV, NKJV, NAS, but should be “sacred assembly.”
-[8] (Numbers 29:40) In the Hebrew manuscripts this is 30:1.
+[8] (Numbers 29:40) The Hebrew text numbers 29:40 through 30:16 differently: 29:40 is 30:1, and 30:1-16 are 30:2-17. The numbers agree again at 31:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
 
 === Numbers 30 (Darwin Fish) ===
 Web page: https://holygods.org/numbers/30/
 
 Numbers 30:1 [1] And Moses spoke to the heads of the tribes to the sons of Israel saying, “This is the word which Yehvah has commanded:
-Numbers 30:2 [2] 'A man that vows a vow to Yehvah or swears an oath[3] to bind an obligation upon his soul, he shall not profane his word. According to all that went out from his mouth he shall do.[4]
-Numbers 30:3 [5] And a woman that vows a vow to Yehvah and binds an obligation in the house of her father in her youth,
-Numbers 30:4 [6] and her father hears her vow and obligation which she bound upon her soul and her father is silent to her, so all her vows shall stand. And every obligation which she bound upon her soul shall stand.'
+Numbers 30:2 [1] 'A man that vows a vow to Yehvah or swears an oath[2] to bind an obligation upon his soul, he shall not profane his word. According to all that went out from his mouth he shall do.[3]
+Numbers 30:3 [1] And a woman that vows a vow to Yehvah and binds an obligation in the house of her father in her youth,
+Numbers 30:4 [1] and her father hears her vow and obligation which she bound upon her soul and her father is silent to her, so all her vows shall stand. And every obligation which she bound upon her soul shall stand.'
 
-Numbers 30:5 [7] 'And if her father forbids her in the day of his hearing all her vows and her obligations which she bound upon her soul, it shall not stand. And Yehvah will forgive her, because her father forbid her.
-Numbers 30:6 [8] And if be, she has a man and her vows upon her or rash statement of her lips which she bound upon her soul,
-Numbers 30:7 [9] and her man heard in the day of his hearing, and he is silent to her, so they shall stand. Her vows and her obligations which she bound upon her soul shall stand.
-Numbers 30:8 [10] And if in the day her man hears he forbids her, and he breaks her vow which is upon her, and the rash statement of her lips which she bound upon her soul, so Yehvah shall forgive her.'
+Numbers 30:5 [1] 'And if her father forbids her in the day of his hearing all her vows and her obligations which she bound upon her soul, it shall not stand. And Yehvah will forgive her, because her father forbid her.
+Numbers 30:6 [1] And if be, she has a man and her vows upon her or rash statement of her lips which she bound upon her soul,
+Numbers 30:7 [1] and her man heard in the day of his hearing, and he is silent to her, so they shall stand. Her vows and her obligations which she bound upon her soul shall stand.
+Numbers 30:8 [1] And if in the day her man hears he forbids her, and he breaks her vow which is upon her, and the rash statement of her lips which she bound upon her soul, so Yehvah shall forgive her.'
 
-Numbers 30:9 [11] 'And a vow of a widow and divorced woman, everything which she bound upon her soul shall stand upon her.
-Numbers 30:10 [12] And if in the house of her man she vows or binds an obligation upon her soul in an oath,
-Numbers 30:11 [13] and her man heard and was silent to her, he did not forbid her, so they shall stand. All her vows and every obligation which she bound upon her soul shall stand.
-Numbers 30:12 [14] And if her man surely breaks them in the day of his hearing all going out of her lips concerning her vows and concerning the obligation of her soul shall not stand. Her man forbid them, and Yehvah will forgive her.
-Numbers 30:13 [15] Every vow and every oath of obligation to afflict a soul, her man makes it stand and her man breaks it.'
+Numbers 30:9 [1] 'And a vow of a widow and divorced woman, everything which she bound upon her soul shall stand upon her.
+Numbers 30:10 [1] And if in the house of her man she vows or binds an obligation upon her soul in an oath,
+Numbers 30:11 [1] and her man heard and was silent to her, he did not forbid her, so they shall stand. All her vows and every obligation which she bound upon her soul shall stand.
+Numbers 30:12 [1] And if her man surely breaks them in the day of his hearing all going out of her lips concerning her vows and concerning the obligation of her soul shall not stand. Her man forbid them, and Yehvah will forgive her.
+Numbers 30:13 [1] Every vow and every oath of obligation to afflict a soul, her man makes it stand and her man breaks it.'
 
-Numbers 30:14 [16] 'And if her man is surely silent to her from day to day and he causes all her vows to stand or all her obligations which are upon her he causes them to stand, because he was silent to her in the day of his hearing.
-Numbers 30:15 [17] And if he surely breaks them after his hearing, so he shall bear her iniquity.'”
-Numbers 30:16 [18] These are the statutes which Yehvah commanded Moses between a man to his woman and between a father to his daughter in her youth in the house of her father.[19]
+Numbers 30:14 [1] 'And if her man is surely silent to her from day to day and he causes all her vows to stand or all her obligations which are upon her he causes them to stand, because he was silent to her in the day of his hearing.
+Numbers 30:15 [1] And if he surely breaks them after his hearing, so he shall bear her iniquity.'”
+Numbers 30:16 [1] These are the statutes which Yehvah commanded Moses between a man to his woman and between a father to his daughter in her youth in the house of her father.[4]
 
 Footnotes to Numbers 30 (Darwin Fish):
-[1] (Numbers 30:1) In the Hebrew manuscripts this is verse 2.
-[2] (Numbers 30:2) In the Hebrew manuscripts this is verse 3.
-[3] (Numbers 30:2) For more on swearing an oath, see Matthew 5:33-37 and footnotes.
-[4] (Numbers 30:2) Jephthah understood this concept and took it very seriously, Judges 11:30-31, 34-40. See also Ecclesiastes 5:1-5.
-[5] (Numbers 30:3) In the Hebrew manuscripts this is verse 4.
-[6] (Numbers 30:4) In the Hebrew manuscripts this is verse 5.
-[7] (Numbers 30:5) In the Hebrew manuscripts this is verse 6.
-[8] (Numbers 30:6) In the Hebrew manuscripts this is verse 7.
-[9] (Numbers 30:7) In the Hebrew manuscripts this is verse 8.
-[10] (Numbers 30:8) In the Hebrew manuscripts this is verse 9.
-[11] (Numbers 30:9) In the Hebrew manuscripts this is verse 10.
-[12] (Numbers 30:10) In the Hebrew manuscripts this is verse 11.
-[13] (Numbers 30:11) In the Hebrew manuscripts this is verse 12.
-[14] (Numbers 30:12) In the Hebrew manuscripts this is verse 13.
-[15] (Numbers 30:13) In the Hebrew manuscripts this is verse 14.
-[16] (Numbers 30:14) In the Hebrew manuscripts this is verse 15.
-[17] (Numbers 30:15) In the Hebrew manuscripts this is verse 16.
-[18] (Numbers 30:16) In the Hebrew manuscripts this is verse 17.
-[19] (Numbers 30:16) A widow might likely return to her father's house (e.g. Genesis 38:11; Leviticus 22:13), but not necessarily always (e.g. Ruth 1:8-18).
+[1] (Numbers 30:1-16) The Hebrew text numbers 29:40 through 30:16 differently: 29:40 is 30:1, and 30:1-16 are 30:2-17. The numbers agree again at 31:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
+[2] (Numbers 30:2) For more on swearing an oath, see Matthew 5:33-37 and footnotes.
+[3] (Numbers 30:2) Jephthah understood this concept and took it very seriously, Judges 11:30-31, 34-40. See also Ecclesiastes 5:1-5.
+[4] (Numbers 30:16) A widow might likely return to her father's house (e.g. Genesis 38:11; Leviticus 22:13), but not necessarily always (e.g. Ruth 1:8-18).
 
 === Numbers 31 (Darwin Fish) ===
 Web page: https://holygods.org/numbers/31/
@@ -11421,59 +11265,42 @@ Footnotes to Deuteronomy 12 (Darwin Fish):
 [6] (Deuteronomy 12:9) מְּנוּחָה (menuchâh) “rest” - this is the same term used for “rest” in Psalm 95:11.
 [7] (Deuteronomy 12:16) This command is found *before* the old Mosaic covenant in Genesis 9:4, *in* the old covenant in Leviticus 7:26-27 (death penalty); 17:10-14 (death penalty); 19:26; Deuteronomy 12:23; 15:23; *and* in the new covenant in Acts 15:20, 29; 21:25. People ate blood in 1 Samuel 14:33-34; Zechariah 9:7(?); Revelation 16:3-6; 17:6/18:24. In light of this, note John 6:53-63.
 [8] (Deuteronomy 12:31) This is an example of how low, cruel, insane, and wretched the human heart is and the utter wickedness God turns men over to (Romans 1:18-32). Ahaz “burned his sons in the fire” (2 Chronicles 28:3). Judah burned “their sons and their daughters in the fire” (Jeremiah 7:31). Likewise, for causing their children to “pass through the fire” see Leviticus 18:21/2 Kings 23:10/Jeremiah 32:35; Deuteronomy 18:10; 2 Kings 16:3; 17:17; 21:6; 2 Chronicles 33:6; Ezekiel 16:21; 20:26, 31; 23:37.
-[9] (Deuteronomy 12:32) In the Hebrew manuscripts this is 13:1.
+[9] (Deuteronomy 12:32) The Hebrew text numbers 12:32 through 13:18 differently: 12:32 is 13:1, and 13:1-18 are 13:2-19. The numbers agree again at 14:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
 
 === Deuteronomy 13 (Darwin Fish) ===
 Web page: https://holygods.org/deuteronomy/13/
 
 Deuteronomy 13:1 [1] “If a prophet[2] arises in your midst or a dreamer of a dream, and he gives to you a sign or a wonder,
-Deuteronomy 13:2 [3] and the sign or the wonder comes where he spoke to you saying, 'Let us walk after other Gods (that you have not known them) and let us serve them,'
-Deuteronomy 13:3 [4] you shall not listen to the words of that prophet or to the dreamer of that dream, for Yehvah your Gods is testing you to know if you love Yehvah your Gods in all your heart and in all your soul.
-Deuteronomy 13:4 [5] After Yehvah your Gods you shall walk, and him you shall fear; and his commandments you shall keep. And in his voice[6] you shall hear, and him you shall serve; and in him you shall cling.
-Deuteronomy 13:5 [7] And that prophet or the dreamer of that dream shall be killed, because he spoke a turning upon Yehvah your Gods, who brought you from a land of Egypt and redeemed you from a house of slaves, to entice you from the way which Yehvah your Gods commanded you to walk in it. So, you shall burn out[8] the bad from your midst.”
+Deuteronomy 13:2 [1] and the sign or the wonder comes where he spoke to you saying, 'Let us walk after other Gods (that you have not known them) and let us serve them,'
+Deuteronomy 13:3 [1] you shall not listen to the words of that prophet or to the dreamer of that dream, for Yehvah your Gods is testing you to know if you love Yehvah your Gods in all your heart and in all your soul.
+Deuteronomy 13:4 [1] After Yehvah your Gods you shall walk, and him you shall fear; and his commandments you shall keep. And in his voice[3] you shall hear, and him you shall serve; and in him you shall cling.
+Deuteronomy 13:5 [1] And that prophet or the dreamer of that dream shall be killed, because he spoke a turning upon Yehvah your Gods, who brought you from a land of Egypt and redeemed you from a house of slaves, to entice you from the way which Yehvah your Gods commanded you to walk in it. So, you shall burn out[4] the bad from your midst.”
 
-Deuteronomy 13:6 [9] “If your brother, son of your mother, or your son or your daughter or the woman of your bosom or your friend, who is as your soul, entices you in secret saying, 'Let us walk and serve other Gods' whom you and your fathers have not known,
-Deuteronomy 13:7 [10] from the Gods of the peoples who are around you, the ones near to you or far from you from the end of the earth and unto the end of the earth,
-Deuteronomy 13:8 [11] you shall not yield to him; and you shall not listen to him. And your eyes shall not have pity upon him, and you shall not spare; and you shall not cover[12] over him.
-Deuteronomy 13:9 [13] For killing you shall kill him. Your hand shall be against him in the beginning to put him to death and the hand of the people in the thereafter.
-Deuteronomy 13:10 [14] And you shall stone him with the stones[15] and he shall die, because he sought to entice you from upon Yehvah your Gods who brought you from a land of Egypt from a house of slaves.
-Deuteronomy 13:11 [16] And all Israel shall hear and fear and not again do as this bad thing in your midst.”
+Deuteronomy 13:6 [1] “If your brother, son of your mother, or your son or your daughter or the woman of your bosom or your friend, who is as your soul, entices you in secret saying, 'Let us walk and serve other Gods' whom you and your fathers have not known,
+Deuteronomy 13:7 [1] from the Gods of the peoples who are around you, the ones near to you or far from you from the end of the earth and unto the end of the earth,
+Deuteronomy 13:8 [1] you shall not yield to him; and you shall not listen to him. And your eyes shall not have pity upon him, and you shall not spare; and you shall not cover[5] over him.
+Deuteronomy 13:9 [1] For killing you shall kill him. Your hand shall be against him in the beginning to put him to death and the hand of the people in the thereafter.
+Deuteronomy 13:10 [1] And you shall stone him with the stones[6] and he shall die, because he sought to entice you from upon Yehvah your Gods who brought you from a land of Egypt from a house of slaves.
+Deuteronomy 13:11 [1] And all Israel shall hear and fear and not again do as this bad thing in your midst.”
 
-Deuteronomy 13:12 [17] “If you hear in one of your cities, that Yehvah your Gods gives to you to dwell there, saying,
-Deuteronomy 13:13 [18] 'Men, sons of Belial,[19] went out from your midst and enticed the inhabitants of their city saying, “Let us walk and serve other Gods” whom you have not known,
-Deuteronomy 13:14 [20] so you shall inquire and search and ask good. And behold, the thing is established to be true. This abomination was done in your midst.
-Deuteronomy 13:15 [21] Striking you shall strike the inhabitants of that city by a sword's mouth[22] utterly destroying her and all that is in her, and her beast by a sword's mouth.
-Deuteronomy 13:16 [23] And all her spoil you shall gather to her open square, and burn in the fire the city and all her spoil completely for Yehvah your Gods. And she shall be a mound[24] forever. She shall not be built again.
-Deuteronomy 13:17 [25] Nothing shall cling in your hand from the utter destruction, so that Yehvah will turn from his burning anger. And he will give to you mercies and he will have mercy on you and multiply you, just as he swore to your fathers.
-Deuteronomy 13:18 [26] Because, you listened in the voice of Yehvah your Gods to keep all his commandments which I am commanding you today to do the right thing in the eyes of Yehvah your Gods.”
+Deuteronomy 13:12 [1] “If you hear in one of your cities, that Yehvah your Gods gives to you to dwell there, saying,
+Deuteronomy 13:13 [1] 'Men, sons of Belial,[7] went out from your midst and enticed the inhabitants of their city saying, “Let us walk and serve other Gods” whom you have not known,
+Deuteronomy 13:14 [1] so you shall inquire and search and ask good. And behold, the thing is established to be true. This abomination was done in your midst.
+Deuteronomy 13:15 [1] Striking you shall strike the inhabitants of that city by a sword's mouth[8] utterly destroying her and all that is in her, and her beast by a sword's mouth.
+Deuteronomy 13:16 [1] And all her spoil you shall gather to her open square, and burn in the fire the city and all her spoil completely for Yehvah your Gods. And she shall be a mound[9] forever. She shall not be built again.
+Deuteronomy 13:17 [1] Nothing shall cling in your hand from the utter destruction, so that Yehvah will turn from his burning anger. And he will give to you mercies and he will have mercy on you and multiply you, just as he swore to your fathers.
+Deuteronomy 13:18 [1] Because, you listened in the voice of Yehvah your Gods to keep all his commandments which I am commanding you today to do the right thing in the eyes of Yehvah your Gods.”
 
 Footnotes to Deuteronomy 13 (Darwin Fish):
-[1] (Deuteronomy 13:1) In the Hebrew manuscripts this is verse 2.
+[1] (Deuteronomy 13:1-18) The Hebrew text numbers 12:32 through 13:18 differently: 12:32 is 13:1, and 13:1-18 are 13:2-19. The numbers agree again at 14:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
 [2] (Deuteronomy 13:1) נָבִיא (nâviy') “prophet” - a prophet is someone who sees things from God (1 Samuel 9:9; Numbers 12:6) and proclaims prophecy, God's Word (2 Peter 1:20). To proclaim God's Word is to prophesy. “You can all prophesy” (1 Corinthians 14:31), but “Are all prophets?” (1 Corinthians 12:29), a rhetorical “No.”
-[3] (Deuteronomy 13:2) In the Hebrew manuscripts this is verse 3.
-[4] (Deuteronomy 13:3) In the Hebrew manuscripts this is verse 4.
-[5] (Deuteronomy 13:4) In the Hebrew manuscripts this is verse 5.
-[6] (Deuteronomy 13:4) קֹלוֹ (qolo) “his voice” - see Numbers 7:89; Deuteronomy 4:12, 33, 36; 5:22-29 (Hebrews 12:19); 18:15-22; Job 37:2-7; Psalm 29:3-9; 46:6; Proverbs 1:20; 8:1-4; Isaiah 30:30-31; 66:6 (7-9); Jeremiah 10:12-13 (same 51:15-16); Ezekiel 1:24; 43:2 (“like the sound of many waters”)/Revelation 1:15; Daniel 10:5-6; John 12:28-29; Hebrews 10:26; Revelation 14:2.
-[7] (Deuteronomy 13:5) In the Hebrew manuscripts this is verse 6.
-[8] (Deuteronomy 13:5) בִעַרְתָּ (bi`artâ) “burn out” - NKJV, KJV “put away”; NAS “purge” - this is the piel (intensive) form of the root word for “burn” as in e.g. Deuteronomy 9:15 “burned.” See also footnote for Deuteronomy 17:7.
-[9] (Deuteronomy 13:6) In the Hebrew manuscripts this is verse 7.
-[10] (Deuteronomy 13:7) In the Hebrew manuscripts this is verse 8.
-[11] (Deuteronomy 13:8) In the Hebrew manuscripts this is verse 9.
-[12] (Deuteronomy 13:8) תְכַסֶּה (tekhasseh) “cover” - this same word is used in Nehemiah 4:5(H3:37) for “Do not cover their iniquity.” Proverbs 17:9 uses this same word saying, “He who covers a transgression seeks love.” Likewise, Proverbs 10:12 says, “love covers all sins.” Obviously, God's command here was to hate him and NOT love him, as the next verse makes clear.
-[13] (Deuteronomy 13:9) In the Hebrew manuscripts this is verse 10.
-[14] (Deuteronomy 13:10) In the Hebrew manuscripts this is verse 11.
-[15] (Deuteronomy 13:10) בָאֲבָנִים (vâ'avâniym) “with the stones” - more literally, “in the stones” - see e.g. Deuteronomy 22:21 same word usage for a woman. See also footnote for Numbers 15:35.
-[16] (Deuteronomy 13:11) In the Hebrew manuscripts this is verse 12.
-[17] (Deuteronomy 13:12) In the Hebrew manuscripts this is verse 13.
-[18] (Deuteronomy 13:13) In the Hebrew manuscripts this is verse 14.
-[19] (Deuteronomy 13:13) בְּנֵי־בְלִיַּעַל (benêy-veliyya`al) “sons of Belial” - NKJV “Corrupt” men; KJV *Certain* men, “the children of Belial”-אֲנָשִׁים בְּנֵי בְלִיַּעַל ('anâshiym benêy veliyya`al), more literally, “Men, sons of Belial” (NKJV ft., “Lit. *sons of Belial.*” See NKJV footnotes for the verses below). בְּלִיַּעַל (beliyya`al) appears to be a combination of בְּלִי (beli) “without” (e.g. Job 8:11, 2nd “without”; 24:10; 33:9; 38:2) and יַעַל (ya`al), evidently from יָעַל (yâ`al) to “profit,” although this verb is only found in the Hiphil form (e.g. Job 35:3; Proverbs 10:2; 11:4). בְּלִיַּעַל (beliyya`al) is found also in Deuteronomy 15:9 (NKJV “a wicked” thought; KJV “wicked” heart; דָבָר עִם־לְבָבְךָ בְלִיַּעַל [dâvâr `im-levâvkhâ veliyya`al] more literally, “a word with your heart of Belial”); Judges 19:22 (NKJV “perverted men;” KJV “sons of Belial”; בְּנֵי־בְלִיַּעַל אַנְשֵׁי['aneshêy benêy veliyya`al] more literally, “men of the sons of Belial”); 20:13 (NKJV “the perverted men”; KJV “children of Belial”; הָאֲנָשִׁים בְּנֵי־בְלִיַּעַל ['anâshiym benêy veliyya`al], more literally, “the men of the sons of Belial”); 1 Samuel 1:16 (NKJV “a wicked woman”; KJV “a daughter of Belial”; אַל־תִּתֵּן אֶת־אֲמָתְךָ לִפְנֵי בַּת־בְלִיַּעַל ['al-titên 'et-'amâtkhâ liphnêy bat-veliyya`al], more literally, “Do not give your maidservant before a daughter of Belial”); 2:12 (NKJV “corrupt”; KJV “sons of Belial”; בְּנֵי בְלִיַּעַל[benêy veliyya`al]); 10:27 (NKJV “rebels”; KJV “children of Belial”; בְּנֵי בְלִיַּעַל [benêy veliyya`al]); 25:17 (NKJV “a scoundrel”' KJV “son of Belial”; בֶּן בְלִיַּעַל[ben veliyya`al]), 25 (NKJV “this scoundrel”; KJV “this man of Belial”; אִישׁ הַבְּלִיַּעַל הַזֶה ['iysh habeliyya`al hazeh], more literally, “a man of this Belial”); 30:22 (NKJV “worthless men”; KJV “*men *of Belial”; כָּל־אִישׁ־רָע וּבְלִיַּעַל [col-'iysh-râ uveliyya`al], more literally, “every man evil and Belial”); 2 Samuel 16:7 (NKJV “rogue”; KJV “man of Belial”; אִישׁ הַבְּלִיַּעַל ['iysh habeliyya`al], more literally, “man of the Belial” or “man of the worthless one”); 20:1 (NKJV “rebel”; **KJV** “a man of Belial”; אִישׁ בְּלִיַּעַל ['iysh beliyya`al]); 22:5 (NKJV “ungodliness”; KJV “ungodly men”; נַחֲלֵי בְלִיַּעַל[nachalêy veliyya`al], more literally, “torrents of Belial”); 23:6 (NKJV “*the sons* of rebellion”; KJV “*the sons* of Belial”; וּבְלִיַּעַל [uveliyya`al], more literally, “And Belial”, see 2 Samuel 23:6-7 in this translation); 1 Kings 21:10 (NKJV “scoundrels”; KJV “sons of Belial”; בְּנֵי בְלִיַּעַל), 13 (2x, NKJV “scoundrels”[2x]; KJV “children of Belial” בְּנֵי בְלִיַּעַל [beêny veliyya`al]; **KJV** “men of Belial” אַנְשֵׁי בְּלִיַּעַל['aneshêy beliyya`al]); **2 Chronicles 13:7** (NKJV “rogues”; KJV “children of Belial,” אֲנָשִׁים רֵקִים בְּנֵי בְלִיַּעַל['anâshiym rêqiym benêy veliyya`al], more literally, “vain men, sons of Belial”); Job 34:18 (NKJV “worthless”; KJV “wicked” בְּלִיַּעַל [beliyya`al], “Belial” or “worthless one”); Psalm 18:5 (same as 2 Samuel 22:5; NKJV ft. “Lit. 'Belial'”); 41:8 (H9, NKJV, KJV “An evil disease” דְבַר בְּלִיַּעַל יָצוּק בּוֹ [devar beliyya`al yâtsuq bo] more literally, “a thing of Belial is poured on him”); 101:3 (NKJV “wicked,” דְּבַר־בְלִיַּעַל[devar veliyya`al] more literally, “a thing of Belial”); Proverbs 6:12 (NKJV “A worthless person”; KJV “A naughty person” אָדָם בְּלִיַּעַל['âdâm beliyya`al] more literally, “A man of Belial”); 16:27 (NKJV, KJV “An ungodly man” אִישׁ בְּלִיַּעַל ['iysh beliyya`al] more literally, “A man of Belial”); 19:28 (NKJV “A disreputable witness”; KJV “An ungodly witness” עֵד בְּלִיַּעַל [`êd beliyya`al] more literally, “A witness of Belial”); Nahum 1:11 (NKJV, KJV “A wicked counselor” בְּלִיָּעַל יֹעֵץ[`êd beliyyâ`al] more literally, “A counselor of Belial”); 1:15 (H2:1, NKJV “the wicked one”; KJV “the wicked” בְּלִיַּעַל [beliyya`al] more literally, “Belial”). See also 2 Corinthians 6:15 “Belial,” Received Text, βελιαλ (belial); Critical & Majority Texts, βελιαρ (beliar).
-[20] (Deuteronomy 13:14) In the Hebrew manuscripts this is verse 15.
-[21] (Deuteronomy 13:15) In the Hebrew manuscripts this is verse 16.
-[22] (Deuteronomy 13:15) לְפִי־חָרֶב (lephiy-chârev) “by a sword's mouth” - more literally, “to mouth of sword” - See Genesis 34:26 footnote.
-[23] (Deuteronomy 13:16) In the Hebrew manuscripts this is verse 17.
-[24] (Deuteronomy 13:16) תֵּל (têl) "mound" – NKJV, KJV, YLT "heap"; NAS "ruin" – this is the modern Hebrew word for a hill or mound with ruins.
-[25] (Deuteronomy 13:17) In the Hebrew manuscripts this is verse 18.
-[26] (Deuteronomy 13:18) In the Hebrew manuscripts this is verse 19.
+[3] (Deuteronomy 13:4) קֹלוֹ (qolo) “his voice” - see Numbers 7:89; Deuteronomy 4:12, 33, 36; 5:22-29 (Hebrews 12:19); 18:15-22; Job 37:2-7; Psalm 29:3-9; 46:6; Proverbs 1:20; 8:1-4; Isaiah 30:30-31; 66:6 (7-9); Jeremiah 10:12-13 (same 51:15-16); Ezekiel 1:24; 43:2 (“like the sound of many waters”)/Revelation 1:15; Daniel 10:5-6; John 12:28-29; Hebrews 10:26; Revelation 14:2.
+[4] (Deuteronomy 13:5) בִעַרְתָּ (bi`artâ) “burn out” - NKJV, KJV “put away”; NAS “purge” - this is the piel (intensive) form of the root word for “burn” as in e.g. Deuteronomy 9:15 “burned.” See also footnote for Deuteronomy 17:7.
+[5] (Deuteronomy 13:8) תְכַסֶּה (tekhasseh) “cover” - this same word is used in Nehemiah 4:5(H3:37) for “Do not cover their iniquity.” Proverbs 17:9 uses this same word saying, “He who covers a transgression seeks love.” Likewise, Proverbs 10:12 says, “love covers all sins.” Obviously, God's command here was to hate him and NOT love him, as the next verse makes clear.
+[6] (Deuteronomy 13:10) בָאֲבָנִים (vâ'avâniym) “with the stones” - more literally, “in the stones” - see e.g. Deuteronomy 22:21 same word usage for a woman. See also footnote for Numbers 15:35.
+[7] (Deuteronomy 13:13) בְּנֵי־בְלִיַּעַל (benêy-veliyya`al) “sons of Belial” - NKJV “Corrupt” men; KJV *Certain* men, “the children of Belial”-אֲנָשִׁים בְּנֵי בְלִיַּעַל ('anâshiym benêy veliyya`al), more literally, “Men, sons of Belial” (NKJV ft., “Lit. *sons of Belial.*” See NKJV footnotes for the verses below). בְּלִיַּעַל (beliyya`al) appears to be a combination of בְּלִי (beli) “without” (e.g. Job 8:11, 2nd “without”; 24:10; 33:9; 38:2) and יַעַל (ya`al), evidently from יָעַל (yâ`al) to “profit,” although this verb is only found in the Hiphil form (e.g. Job 35:3; Proverbs 10:2; 11:4). בְּלִיַּעַל (beliyya`al) is found also in Deuteronomy 15:9 (NKJV “a wicked” thought; KJV “wicked” heart; דָבָר עִם־לְבָבְךָ בְלִיַּעַל [dâvâr `im-levâvkhâ veliyya`al] more literally, “a word with your heart of Belial”); Judges 19:22 (NKJV “perverted men;” KJV “sons of Belial”; בְּנֵי־בְלִיַּעַל אַנְשֵׁי['aneshêy benêy veliyya`al] more literally, “men of the sons of Belial”); 20:13 (NKJV “the perverted men”; KJV “children of Belial”; הָאֲנָשִׁים בְּנֵי־בְלִיַּעַל ['anâshiym benêy veliyya`al], more literally, “the men of the sons of Belial”); 1 Samuel 1:16 (NKJV “a wicked woman”; KJV “a daughter of Belial”; אַל־תִּתֵּן אֶת־אֲמָתְךָ לִפְנֵי בַּת־בְלִיַּעַל ['al-titên 'et-'amâtkhâ liphnêy bat-veliyya`al], more literally, “Do not give your maidservant before a daughter of Belial”); 2:12 (NKJV “corrupt”; KJV “sons of Belial”; בְּנֵי בְלִיַּעַל[benêy veliyya`al]); 10:27 (NKJV “rebels”; KJV “children of Belial”; בְּנֵי בְלִיַּעַל [benêy veliyya`al]); 25:17 (NKJV “a scoundrel”' KJV “son of Belial”; בֶּן בְלִיַּעַל[ben veliyya`al]), 25 (NKJV “this scoundrel”; KJV “this man of Belial”; אִישׁ הַבְּלִיַּעַל הַזֶה ['iysh habeliyya`al hazeh], more literally, “a man of this Belial”); 30:22 (NKJV “worthless men”; KJV “*men *of Belial”; כָּל־אִישׁ־רָע וּבְלִיַּעַל [col-'iysh-râ uveliyya`al], more literally, “every man evil and Belial”); 2 Samuel 16:7 (NKJV “rogue”; KJV “man of Belial”; אִישׁ הַבְּלִיַּעַל ['iysh habeliyya`al], more literally, “man of the Belial” or “man of the worthless one”); 20:1 (NKJV “rebel”; **KJV** “a man of Belial”; אִישׁ בְּלִיַּעַל ['iysh beliyya`al]); 22:5 (NKJV “ungodliness”; KJV “ungodly men”; נַחֲלֵי בְלִיַּעַל[nachalêy veliyya`al], more literally, “torrents of Belial”); 23:6 (NKJV “*the sons* of rebellion”; KJV “*the sons* of Belial”; וּבְלִיַּעַל [uveliyya`al], more literally, “And Belial”, see 2 Samuel 23:6-7 in this translation); 1 Kings 21:10 (NKJV “scoundrels”; KJV “sons of Belial”; בְּנֵי בְלִיַּעַל), 13 (2x, NKJV “scoundrels”[2x]; KJV “children of Belial” בְּנֵי בְלִיַּעַל [beêny veliyya`al]; **KJV** “men of Belial” אַנְשֵׁי בְּלִיַּעַל['aneshêy beliyya`al]); **2 Chronicles 13:7** (NKJV “rogues”; KJV “children of Belial,” אֲנָשִׁים רֵקִים בְּנֵי בְלִיַּעַל['anâshiym rêqiym benêy veliyya`al], more literally, “vain men, sons of Belial”); Job 34:18 (NKJV “worthless”; KJV “wicked” בְּלִיַּעַל [beliyya`al], “Belial” or “worthless one”); Psalm 18:5 (same as 2 Samuel 22:5; NKJV ft. “Lit. 'Belial'”); 41:8 (H9, NKJV, KJV “An evil disease” דְבַר בְּלִיַּעַל יָצוּק בּוֹ [devar beliyya`al yâtsuq bo] more literally, “a thing of Belial is poured on him”); 101:3 (NKJV “wicked,” דְּבַר־בְלִיַּעַל[devar veliyya`al] more literally, “a thing of Belial”); Proverbs 6:12 (NKJV “A worthless person”; KJV “A naughty person” אָדָם בְּלִיַּעַל['âdâm beliyya`al] more literally, “A man of Belial”); 16:27 (NKJV, KJV “An ungodly man” אִישׁ בְּלִיַּעַל ['iysh beliyya`al] more literally, “A man of Belial”); 19:28 (NKJV “A disreputable witness”; KJV “An ungodly witness” עֵד בְּלִיַּעַל [`êd beliyya`al] more literally, “A witness of Belial”); Nahum 1:11 (NKJV, KJV “A wicked counselor” בְּלִיָּעַל יֹעֵץ[`êd beliyyâ`al] more literally, “A counselor of Belial”); 1:15 (H2:1, NKJV “the wicked one”; KJV “the wicked” בְּלִיַּעַל [beliyya`al] more literally, “Belial”). See also 2 Corinthians 6:15 “Belial,” Received Text, βελιαλ (belial); Critical & Majority Texts, βελιαρ (beliar).
+[8] (Deuteronomy 13:15) לְפִי־חָרֶב (lephiy-chârev) “by a sword's mouth” - more literally, “to mouth of sword” - See Genesis 34:26 footnote.
+[9] (Deuteronomy 13:16) תֵּל (têl) "mound" – NKJV, KJV, YLT "heap"; NAS "ruin" – this is the modern Hebrew word for a hill or mound with ruins.
 
 === Deuteronomy 14 (Darwin Fish) ===
 Web page: https://holygods.org/deuteronomy/14/
@@ -11878,7 +11705,7 @@ Footnotes to Deuteronomy 22 (Darwin Fish):
 [16] (Deuteronomy 22:28) תְפָשָׂהּ (tephâsâh) “grabs” - NKJV, NAS, Green “seizes”; KJV “lay hold on.” NIV, GWT translate תְפָשָׂהּ (“grabs”) together with “lies with,” שָׁכַב עִמָּהּ (shâkhav `immâh), as “rapes,” NLT “has intercourse,” CEV “forces her to have sex with him,” GNT “raping.” CSB, HCSB, ISV, NETB translate “lies with” as “rapes.” This Hebrew word, תְפָשָׂהּ (tephâsâh) “grabs,” is used e.g. in Genesis 4:21 to “play” the harp; 39:12 for when Potiphar's wife “caught” Joseph by his garment; Numbers 5:13 for a woman who is *not* “caught” in the act of adultery; in Deuteronomy 21:19 when the father and mother of a rebellious child “take hold” of him to his execution; in 1 Samuel 23:26 when Saul attempted to “take” David and his men; in 1 Kings 13:4 for “Arrest him;” 1 Kings 18:40 for “Seize the prophets of Baal” and “they seized” them and executed them; 1 Kings 20:18; 2 Kings 10:14; for “take them alive” (3x) in the context of war; 2 Kings 7:12 “catch,” NAS “capture”; 2 Kings 14:13; 2 Chronicles 25:23 “captured”; Psalm 10:2 “caught”; Proverbs 30:9 “profane” God's name [BDB “*seize* (do violence to) the name”]; 30:28 a “spider” NKJV “grasps” with its hands; Jeremiah 26:8 “seized” Jeremiah to kill him; Ezekiel 14:5 “seize” the house of Israel's heart; Ezekiel 19:4, 8 “trapped” in a pit; Joshua 8:8; 2 Kings 14:7; 16:9; etc. for seizing a city; Jeremiah 2:8 those who “handle” the law; 46:9 those who “handle” the shield; Ezekiel 30:21; 38:4 to “hold” or handle a sword; Amos 2:15 bow; etc..
 [17] (Deuteronomy 22:28) Someone might argue this passage does not apply to the *rape* of a virgin who is not engaged. If so, then the law doesn't specifically address the *rape* of a virgin who is not engaged. The immediate prior passage (Deuteronomy 22:25-27) deals with the rape of an engaged woman. Thus, the flow of thought fits next with the rape of a non-engaged woman. The law for ***enticing*** a non-engaged virgin into sexual intercourse is different (Exodus 22:16-17). Thus, this is ***not*** the same situation. If she is not enticed (as in Exodus 22), then she would either be passive (caring not either way) or unwilling, thus raped. What about the consequence to the man who rapes a widow, or one divorced, or “one defiled, a harlot” (as those listed in Leviticus 21:14)? For the widow, see Exodus 22:22-24/Numbers 15:30-31/Deuteronomy 17:8-13/Hebrews 10:28. For one divorced, or a harlot, nothing specific given in the law (for judgment on a harlot, see Genesis 38:24; Leviticus 21:9; Deuteronomy 22:21). For the rape of a married woman, see Deuteronomy 22:22 footnote. For gang rape, see Judges 19:25. For Amnon's rape of his sister, see 2 Samuel 13:11-14 (see also Leviticus 18:9, 29, Amnon should have been killed). See also Judges 21:20-23 for the “stealing” of women for wives, and Numbers 31:18 & Deuteronomy 21:10-14 for taking women from war. No mention whatsoever of the willingness of these women taken. If the men fulfilled the law, they would apply Leviticus 19:18, “**love your neighbor as yourself**.”
 [18] (Deuteronomy 22:29) This is in keeping with Christ's words found in Matthew 19:4-6.
-[19] (Deuteronomy 22:30) In the Hebrew manuscripts this is 23:1.
+[19] (Deuteronomy 22:30) The Hebrew text numbers 22:30 through 23:25 differently: 22:30 is 23:1, and 23:1-25 are 23:2-26. The numbers agree again at 24:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
 [20] (Deuteronomy 22:30) Deuteronomy 27:20 speaks of this same thing and reveals lying with his father's wife = uncovering his father's “wing.”
 [21] (Deuteronomy 22:30) כְּנַף (kenaph) “wing” - NKJV “bed”; KJV, NAS “skirt”; ESV “nakedness” - this is the same word (but in the singular) as in Deuteronomy 22:12 for “wings” (NKJV “corners”). It is the word for “wing” (e.g. Genesis 1:21; 1 Kings 6:24, 27; Ruth 3:9) or extremity of the earth (e.g. Isaiah 24:16 “end” of the earth), four “corners” of the earth (Isaiah 11:12; Ezekiel 7:2) or the extremity of a garment (as in Deuteronomy 22:12, 30; 27:20; 1 Samuel 15:27 “edge” of his robe; 24:4[H5], 11[H12] “corner”).
 
@@ -11886,87 +11713,63 @@ Footnotes to Deuteronomy 22 (Darwin Fish):
 Web page: https://holygods.org/deuteronomy/23/
 
 Deuteronomy 23:1 [1] “One wounded-crushed[2] or penis[3] cut off shall not enter the assembly of Yehvah.
-Deuteronomy 23:2 [4] A bastard[5] shall not enter the assembly of Yehvah, even his tenth generation shall not enter the assembly of Yehvah.”
+Deuteronomy 23:2 [1] A bastard[4] shall not enter the assembly of Yehvah, even his tenth generation shall not enter the assembly of Yehvah.”
 
-Deuteronomy 23:3 [6] “An Ammonite or a Moabite[7] shall not enter the assembly of Yehvah, even their tenth generation shall not enter the assembly of Yehvah forever.
-Deuteronomy 23:4 [8] Upon a word that they did not meet you with the bread and with the water on the way in your going out from Egypt. And that he hired against you Balaam, son of Beor from Pethor of Aram of Two Rivers,[9] to curse you.
-Deuteronomy 23:5 [10] And Yehvah your Gods was not willing to listen to Balaam. And Yehvah your Gods turned for you the curse to a blessing, because Yehvah your Gods loves you.
-Deuteronomy 23:6 [11] You shall not seek their peace or their good all your days forever.”[12]
+Deuteronomy 23:3 [1] “An Ammonite or a Moabite[5] shall not enter the assembly of Yehvah, even their tenth generation shall not enter the assembly of Yehvah forever.
+Deuteronomy 23:4 [1] Upon a word that they did not meet you with the bread and with the water on the way in your going out from Egypt. And that he hired against you Balaam, son of Beor from Pethor of Aram of Two Rivers,[6] to curse you.
+Deuteronomy 23:5 [1] And Yehvah your Gods was not willing to listen to Balaam. And Yehvah your Gods turned for you the curse to a blessing, because Yehvah your Gods loves you.
+Deuteronomy 23:6 [1] You shall not seek their peace or their good all your days forever.”[7]
 
-Deuteronomy 23:7 [13] “You shall not abhor an Edomite, for he is your brother. You shall not abhor an Egyptian, for you were a stranger in his land.
-Deuteronomy 23:8 [14] Sons that are born to them of a third generation to them, he may enter the assembly of Yehvah.”
+Deuteronomy 23:7 [1] “You shall not abhor an Edomite, for he is your brother. You shall not abhor an Egyptian, for you were a stranger in his land.
+Deuteronomy 23:8 [1] Sons that are born to them of a third generation to them, he may enter the assembly of Yehvah.”
 
-Deuteronomy 23:9 [15] “When camp goes out against your enemies, you shall be kept from every bad thing.
-Deuteronomy 23:10 [16] “If there is in you a man who is not clean from a night occurrence,[17] so he shall go out to outside to the camp. He shall not go into the midst of the camp.[18]
-Deuteronomy 23:11 [19] And it shall be, at the turning of evening, he shall wash in the water, and as the sun goes in, he shall go to the midst of the camp.”
+Deuteronomy 23:9 [1] “When camp goes out against your enemies, you shall be kept from every bad thing.
+Deuteronomy 23:10 [1] “If there is in you a man who is not clean from a night occurrence,[8] so he shall go out to outside to the camp. He shall not go into the midst of the camp.[9]
+Deuteronomy 23:11 [1] And it shall be, at the turning of evening, he shall wash in the water, and as the sun goes in, he shall go to the midst of the camp.”
 
-Deuteronomy 23:12 [20] “And you shall have a hand[21] outside the camp, and you shall go out there outside.
-Deuteronomy 23:13 [22] And you shall have a peg[23] among your equipment. And it shall be in your sitting outside, so you shall dig with it and turn and cover your poop.[24]
-Deuteronomy 23:14 [25] For Yehvah your Gods walks to and fro in the midst of your camp to deliver you and to give your enemies before you. So, your camp shall be holy, and he shall not see in you a naked thing[26] and turn from behind you.”
+Deuteronomy 23:12 [1] “And you shall have a hand[10] outside the camp, and you shall go out there outside.
+Deuteronomy 23:13 [1] And you shall have a peg[11] among your equipment. And it shall be in your sitting outside, so you shall dig with it and turn and cover your poop.[12]
+Deuteronomy 23:14 [1] For Yehvah your Gods walks to and fro in the midst of your camp to deliver you and to give your enemies before you. So, your camp shall be holy, and he shall not see in you a naked thing[13] and turn from behind you.”
 
-Deuteronomy 23:15 [27] “You shall not surrender a slave[28] to his lords[29] who has escaped to you from his lords.[30]
-Deuteronomy 23:16 [31] He may dwell with you in your midst in the place which he chooses in one of your gates in the good to him. You shall not oppress him.”
+Deuteronomy 23:15 [1] “You shall not surrender a slave[14] to his lords[15] who has escaped to you from his lords.[16]
+Deuteronomy 23:16 [1] He may dwell with you in your midst in the place which he chooses in one of your gates in the good to him. You shall not oppress him.”
 
-Deuteronomy 23:17 [32] “There shall not be a temple prostitute[33] from the daughters of Israel, and there shall not be a male temple prostitute[34] from the sons of Israel.
-Deuteronomy 23:18 [35] You shall not bring the wages of a prostitute[36] nor a price of a dog[37] into the house of Yehvah your Gods for any vow, for an abomination of Yehvah your Gods are both of them.”
+Deuteronomy 23:17 [1] “There shall not be a temple prostitute[17] from the daughters of Israel, and there shall not be a male temple prostitute[18] from the sons of Israel.
+Deuteronomy 23:18 [1] You shall not bring the wages of a prostitute[19] nor a price of a dog[20] into the house of Yehvah your Gods for any vow, for an abomination of Yehvah your Gods are both of them.”
 
-Deuteronomy 23:19 [38] “You shall not charge interest[39] to your brother, silver interest, food interest, any thing interest which interest is charged.
-Deuteronomy 23:20 [40] To the foreigner you may charge interest. And to your brother you may not charge interest, so that Yehvah your Gods will bless you in all you put your hand upon the land which you are going there to possess it.”
+Deuteronomy 23:19 [1] “You shall not charge interest[21] to your brother, silver interest, food interest, any thing interest which interest is charged.
+Deuteronomy 23:20 [1] To the foreigner you may charge interest. And to your brother you may not charge interest, so that Yehvah your Gods will bless you in all you put your hand upon the land which you are going there to possess it.”
 
-Deuteronomy 23:21 [41] “When you vow a vow to Yehvah your Gods, do not delay to pay it. For seeking Yehvah your Gods will seek it from you, and it will be in you sin.
-Deuteronomy 23:22 [42] And if you cease to vow,[43] it shall not be in you sin.
-Deuteronomy 23:23 [44] You shall keep what goes out of your lips. And you shall do just as you vowed to Yehvah your Gods what you freely spoke in your mouth.”
+Deuteronomy 23:21 [1] “When you vow a vow to Yehvah your Gods, do not delay to pay it. For seeking Yehvah your Gods will seek it from you, and it will be in you sin.
+Deuteronomy 23:22 [1] And if you cease to vow,[22] it shall not be in you sin.
+Deuteronomy 23:23 [1] You shall keep what goes out of your lips. And you shall do just as you vowed to Yehvah your Gods what you freely spoke in your mouth.”
 
-Deuteronomy 23:24 [45] “When you come into your neighbor's vineyard, so you may eat grapes as your soul, your satisfaction. And to your container you shall not give.
-Deuteronomy 23:25 [46] When you go into your neighbor's standing grain, so you may pluck heads in your hand. And a sickle you may not swing upon your neighbor's standing grain.”
+Deuteronomy 23:24 [1] “When you come into your neighbor's vineyard, so you may eat grapes as your soul, your satisfaction. And to your container you shall not give.
+Deuteronomy 23:25 [1] When you go into your neighbor's standing grain, so you may pluck heads in your hand. And a sickle you may not swing upon your neighbor's standing grain.”
 
 Footnotes to Deuteronomy 23 (Darwin Fish):
-[1] (Deuteronomy 23:1) In the Hebrew manuscripts this is verse 2.
+[1] (Deuteronomy 23:1-25) The Hebrew text numbers 22:30 through 23:25 differently: 22:30 is 23:1, and 23:1-25 are 23:2-26. The numbers agree again at 24:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
 [2] (Deuteronomy 23:1) פְצוּעַ־דַּכָּא (phetsua`-dakâ') “One wounded-crushed” - YLT “'One wounded, bruised”; NKJV, NAS, NIV, “emasculated”; KJV, Jubilee, ASV, ERV, WEB “wounded in the stones”; NLT, ESV, NHEB, GWT “testicles are crushed”; BSB, NETB “crushed . . . genitals”; CSB, HCSB, ISV “testicles have been crushed”; CEV “private parts have been crushed”; JPST “crushed . . . privy parts”; BST “fractured . . . private parts”; DRB “eunuch, whose testicles are broken”; Darby “eunuch, whether he have been crushed”; Webster “wounded . . . in his secrets”; GNT “castrated”; Castration can be done via severe crushing. Here are some “fleshly ordinances” (Hebrews 9:10), for surely eunuchs can be saved (Isaiah 56:3; Acts 8:26-39). Leviticus 21:20 mentions a defective “testicle” אָשֶׁךְ ('âshekh).
 [3] (Deuteronomy 23:1) שָׁפְכָה (shâphkhâh) “penis” (NLT, CSB, GNT, HCSB, ISV, GWT) – NAS, NHEB, ESV “male organ”; DRB “yard”; YLT “the member”; KJV, WEB, ERV, ASV, AKJV “privy member”; Jubilee (combining with “cut off”) “castrated.” Only found here. Related verb, שָׁפַךְ (shâphakh), means to “pour” out (e.g. Deuteronomy 12:16, 24, 27; 15:23; 19:10/21:7 pour, “shed,” blood NKJV).
-[4] (Deuteronomy 23:2) In the Hebrew manuscripts this is verse 3.
-[5] (Deuteronomy 23:2) מַמְזֵר (mamzêr) “bastard” (KJV, JPST, Jubilee, AKJV, ASV, Darby, ERV, Webster, WEB, YLT) – NKJV, NAS, CSB, HCSB, NETB, NHEB, BSB, “illegitimate birth”; NIV “one born of a forbidden marriage”; ESV “one born of a forbidden union”; CEV “born outside of a legal marriage”; GNT “one born out of wedlock”; ISV “one born due to an illicit sexual relationship”; Darby “A mamzer, that is to say, one born of a prostitute”; modern Hebrew “bastard”; LXX εκ πορνης (ek pornês) “out of a prostitute” - only found also in Zechariah 9:6 (KJV “bastard”; NKJV “mixed race”; LXX αλλογενεις [allogeneis] “another genelology” or “another race”). See also KJV Hebrews 12:8 “bastards” νόθοι (nothoi) only found in Hebrews 12:8.
-[6] (Deuteronomy 23:3) In the Hebrew manuscripts this is verse 4.
-[7] (Deuteronomy 23:3) Ammonites and Moabites are the descendants of Lot's two daughters (Genesis 19:37-38).
-[8] (Deuteronomy 23:4) In the Hebrew manuscripts this is verse 5.
-[9] (Deuteronomy 23:4) אֲרַם נַהֲרַיִם ('aram naharayim) “Aram of Two Rivers” = Mesopotamia, see footnote for Genesis 24:10.
-[10] (Deuteronomy 23:5) In the Hebrew manuscripts this is verse 6.
-[11] (Deuteronomy 23:6) In the Hebrew manuscripts this is verse 7.
-[12] (Deuteronomy 23:6) Wow! Their decedents reap the consequences of their forefathers actions forever. This is not unlike Adam's sin (Romans 5:15 “by the one man's offense many died”; see also vs 16-19), in that all the decedents reap the consequences thereof. Man might call this unjust. But, Job 34:10-17.
-[13] (Deuteronomy 23:7) In the Hebrew manuscripts this is verse 8.
-[14] (Deuteronomy 23:8) In the Hebrew manuscripts this is verse 9.
-[15] (Deuteronomy 23:9) In the Hebrew manuscripts this is verse 10.
-[16] (Deuteronomy 23:10) In the Hebrew manuscripts this is verse 11.
-[17] (Deuteronomy 23:10) קְּרֵה (qerêh) “occurrence” (NKJV) – NAS nocturnal “emission”; KJV “chanceth” him by night; GNT “wet dream”
-[18] (Deuteronomy 23:10) See also Leviticus 15:16-17 for an emission of semen which would either be via a wet dream or masturbation. Sexual intercourse emission of semen is dealt with in Leviticus 15:18.
-[19] (Deuteronomy 23:11) In the Hebrew manuscripts this is verse 12.
-[20] (Deuteronomy 23:12) In the Hebrew manuscripts this is verse 13.
-[21] (Deuteronomy 23:12) יָד (yâd) “hand” - NKJV, KJV, NAS, etc. “place”; YLT “station”
-[22] (Deuteronomy 23:13) In the Hebrew manuscripts this is verse 14.
-[23] (Deuteronomy 23:13) יָתֵד (yâtêd) “peg” - NKJV “implement”; KJV “paddle”; NAS “spade” - in Exodus 27:19(2x); 35:18(2x); 38:20, 31(2x); 39:40; Numbers 3:37; 4:32 for “pegs” in tabernacle, Judges 4:21-22; 5:26 for tent “peg”; 16:14 (2x) “pin” (KJV) for Samson's hair, Ezra 9:8 give us a “peg” in His holy place; Isaiah 22:23, 25 (“peg”); 33:20; 54:2 (“stakes”); Ezekiel 15:3 “peg” . . . to hang any vessel; Zechariah 10:4 “tent peg.”
-[24] (Deuteronomy 23:13) צֵאָתֶךָ (tsê'âtekhâ) “poop” - NKJV “refuse”; KJV “that which cometh from thee”; NAS “excrement”; GNT “bowel movement”; YLT “filth” - found also in Ezekiel 4:12. For more on poop, see footnote for Leviticus 4:11.
-[25] (Deuteronomy 23:14) In the Hebrew manuscripts this is verse 15.
-[26] (Deuteronomy 23:14) עֶרְוַת דָּבָר (`ervat dâvâr) “naked thing” - used this same way in the sense of something bad also in Deuteronomy 24:1.
-[27] (Deuteronomy 23:15) In the Hebrew manuscripts this is verse 16.
-[28] (Deuteronomy 23:15) Slavery is not condemned in Scripture, even “just and fair” (Colossians 4:1) doesn't = giving slaves their freedom.
-[29] (Deuteronomy 23:15) אֲדֹנָיו ('adonâyv) literally “his lords” - same exact word, e.g. in Proverbs 25:13 (“his masters”)
-[30] (Deuteronomy 23:15) Yet, Paul sent Onesimus, a slave (Philemon 10-16), back to Philemon, his lord (master).
-[31] (Deuteronomy 23:16) In the Hebrew manuscripts this is verse 17.
-[32] (Deuteronomy 23:17) In the Hebrew manuscripts this is verse 18.
-[33] (Deuteronomy 23:17) קְדֵשָׁה (qedêshâh) “temple prostitute” - this is the term used for Tamar in Genesis 38:21-22. Earlier זוֹנָה (zonâh) “prostitute” is used (Genesis 38:15). קְדֵשָׁה (qedêshâh) is also found in Hosea 4:14.
-[34] (Deuteronomy 23:17) קָדֵשׁ (qâdêsh) “male temple prostitute”- found also in 1 Kings 14:24; 15:12 (plural); 22:46(H47); 2 Kings 23:7 (plural); Job 36:14 (plural).
-[35] (Deuteronomy 23:18) In the Hebrew manuscripts this is verse 19.
-[36] (Deuteronomy 23:18) זוֹנָה (zonâh) “prostitute”
-[37] (Deuteronomy 23:18) This refers back to the male temple prostitute in the prior verse.
-[38] (Deuteronomy 23:19) In the Hebrew manuscripts this is verse 20.
-[39] (Deuteronomy 23:19) תַשִּׁיךְ (tashiyk) “charge interest” - used for charging interest also in Deuteronomy 23:20; Habakkuk 2:7. Same word used for “bite” e.g. Genesis 49:17; Numbers 21:6, 8-9; Proverbs 23:32; etc.. This theme of not charging interest is found also in Exodus 22:24 (see footnote); Leviticus 25:36-37; Psalm 15:5; Proverbs 28:8; Jeremiah 15:10; Ezekiel 18:8, 13, 17; 22:12. Receiving interest from a bank is seen as a good thing in Matthew 25:27; Luke 19:23. See also Luke 6:35.
-[40] (Deuteronomy 23:20) In the Hebrew manuscripts this is verse 21.
-[41] (Deuteronomy 23:21) In the Hebrew manuscripts this is verse 22.
-[42] (Deuteronomy 23:22) In the Hebrew manuscripts this is verse 23.
-[43] (Deuteronomy 23:22) Ecclesiastes 5:4-5
-[44] (Deuteronomy 23:23) In the Hebrew manuscripts this is verse 24.
-[45] (Deuteronomy 23:24) In the Hebrew manuscripts this is verse 25.
-[46] (Deuteronomy 23:25) In the Hebrew manuscripts this is verse 26.
+[4] (Deuteronomy 23:2) מַמְזֵר (mamzêr) “bastard” (KJV, JPST, Jubilee, AKJV, ASV, Darby, ERV, Webster, WEB, YLT) – NKJV, NAS, CSB, HCSB, NETB, NHEB, BSB, “illegitimate birth”; NIV “one born of a forbidden marriage”; ESV “one born of a forbidden union”; CEV “born outside of a legal marriage”; GNT “one born out of wedlock”; ISV “one born due to an illicit sexual relationship”; Darby “A mamzer, that is to say, one born of a prostitute”; modern Hebrew “bastard”; LXX εκ πορνης (ek pornês) “out of a prostitute” - only found also in Zechariah 9:6 (KJV “bastard”; NKJV “mixed race”; LXX αλλογενεις [allogeneis] “another genelology” or “another race”). See also KJV Hebrews 12:8 “bastards” νόθοι (nothoi) only found in Hebrews 12:8.
+[5] (Deuteronomy 23:3) Ammonites and Moabites are the descendants of Lot's two daughters (Genesis 19:37-38).
+[6] (Deuteronomy 23:4) אֲרַם נַהֲרַיִם ('aram naharayim) “Aram of Two Rivers” = Mesopotamia, see footnote for Genesis 24:10.
+[7] (Deuteronomy 23:6) Wow! Their decedents reap the consequences of their forefathers actions forever. This is not unlike Adam's sin (Romans 5:15 “by the one man's offense many died”; see also vs 16-19), in that all the decedents reap the consequences thereof. Man might call this unjust. But, Job 34:10-17.
+[8] (Deuteronomy 23:10) קְּרֵה (qerêh) “occurrence” (NKJV) – NAS nocturnal “emission”; KJV “chanceth” him by night; GNT “wet dream”
+[9] (Deuteronomy 23:10) See also Leviticus 15:16-17 for an emission of semen which would either be via a wet dream or masturbation. Sexual intercourse emission of semen is dealt with in Leviticus 15:18.
+[10] (Deuteronomy 23:12) יָד (yâd) “hand” - NKJV, KJV, NAS, etc. “place”; YLT “station”
+[11] (Deuteronomy 23:13) יָתֵד (yâtêd) “peg” - NKJV “implement”; KJV “paddle”; NAS “spade” - in Exodus 27:19(2x); 35:18(2x); 38:20, 31(2x); 39:40; Numbers 3:37; 4:32 for “pegs” in tabernacle, Judges 4:21-22; 5:26 for tent “peg”; 16:14 (2x) “pin” (KJV) for Samson's hair, Ezra 9:8 give us a “peg” in His holy place; Isaiah 22:23, 25 (“peg”); 33:20; 54:2 (“stakes”); Ezekiel 15:3 “peg” . . . to hang any vessel; Zechariah 10:4 “tent peg.”
+[12] (Deuteronomy 23:13) צֵאָתֶךָ (tsê'âtekhâ) “poop” - NKJV “refuse”; KJV “that which cometh from thee”; NAS “excrement”; GNT “bowel movement”; YLT “filth” - found also in Ezekiel 4:12. For more on poop, see footnote for Leviticus 4:11.
+[13] (Deuteronomy 23:14) עֶרְוַת דָּבָר (`ervat dâvâr) “naked thing” - used this same way in the sense of something bad also in Deuteronomy 24:1.
+[14] (Deuteronomy 23:15) Slavery is not condemned in Scripture, even “just and fair” (Colossians 4:1) doesn't = giving slaves their freedom.
+[15] (Deuteronomy 23:15) אֲדֹנָיו ('adonâyv) literally “his lords” - same exact word, e.g. in Proverbs 25:13 (“his masters”)
+[16] (Deuteronomy 23:15) Yet, Paul sent Onesimus, a slave (Philemon 10-16), back to Philemon, his lord (master).
+[17] (Deuteronomy 23:17) קְדֵשָׁה (qedêshâh) “temple prostitute” - this is the term used for Tamar in Genesis 38:21-22. Earlier זוֹנָה (zonâh) “prostitute” is used (Genesis 38:15). קְדֵשָׁה (qedêshâh) is also found in Hosea 4:14.
+[18] (Deuteronomy 23:17) קָדֵשׁ (qâdêsh) “male temple prostitute”- found also in 1 Kings 14:24; 15:12 (plural); 22:46(H47); 2 Kings 23:7 (plural); Job 36:14 (plural).
+[19] (Deuteronomy 23:18) זוֹנָה (zonâh) “prostitute”
+[20] (Deuteronomy 23:18) This refers back to the male temple prostitute in the prior verse.
+[21] (Deuteronomy 23:19) תַשִּׁיךְ (tashiyk) “charge interest” - used for charging interest also in Deuteronomy 23:20; Habakkuk 2:7. Same word used for “bite” e.g. Genesis 49:17; Numbers 21:6, 8-9; Proverbs 23:32; etc.. This theme of not charging interest is found also in Exodus 22:24 (see footnote); Leviticus 25:36-37; Psalm 15:5; Proverbs 28:8; Jeremiah 15:10; Ezekiel 18:8, 13, 17; 22:12. Receiving interest from a bank is seen as a good thing in Matthew 25:27; Luke 19:23. See also Luke 6:35.
+[22] (Deuteronomy 23:22) Ecclesiastes 5:4-5
 
 === Deuteronomy 24 (Darwin Fish) ===
 Web page: https://holygods.org/deuteronomy/24/
@@ -12256,81 +12059,53 @@ Footnotes to Deuteronomy 28 (Darwin Fish):
 Web page: https://holygods.org/deuteronomy/29/
 
 Deuteronomy 29:1 [1] These are the words of the covenant that Yehvah commanded Moses to cut with the sons of Israel in a land of Moab, besides the covenant that he cut with them in Horeb.[2]
-Deuteronomy 29:2 [3] And Moses called to all Israel and said to them, “You see all that Yehvah has done before your eyes in the land of Egypt, to Pharoah and to all his servants and to all his land,
-Deuteronomy 29:3 [4] the great trials that your eyes saw, the signs and those great wonders.
-Deuteronomy 29:4 [5] And Yehvah did not give to you a heart to know and eyes to see and ears to hear unto this day.[6]
-Deuteronomy 29:5 [7] And I have led you forty years in the wilderness. Your garments did not wear out from upon you, and your sandal did not wear out from upon your foot.
-Deuteronomy 29:6 [8]. You have not eaten bread, and wine and strong drink you have not drunk; so that you might know that I am Yehvah your Gods.”[9]
+Deuteronomy 29:2 [1] And Moses called to all Israel and said to them, “You see all that Yehvah has done before your eyes in the land of Egypt, to Pharoah and to all his servants and to all his land,
+Deuteronomy 29:3 [1] the great trials that your eyes saw, the signs and those great wonders.
+Deuteronomy 29:4 [1] And Yehvah did not give to you a heart to know and eyes to see and ears to hear unto this day.[3]
+Deuteronomy 29:5 [1] And I have led you forty years in the wilderness. Your garments did not wear out from upon you, and your sandal did not wear out from upon your foot.
+Deuteronomy 29:6 [1]. You have not eaten bread, and wine and strong drink you have not drunk; so that you might know that I am Yehvah your Gods.”[4]
 
-Deuteronomy 29:7 [10] “And you came to this place, and Sihon king of Heshbon and Og[11] king of the Bashan came out to meet us to the battle; and we struck them.
-Deuteronomy 29:8 [12] And we took their land, and gave it for an inheritance to the Rubenites, and to the Danites, and to the half tribe of the Manassites.
-Deuteronomy 29:9 [13] So, keep the words of this covenant and do them, so that you may prosper in all that you do.”
+Deuteronomy 29:7 [1] “And you came to this place, and Sihon king of Heshbon and Og[5] king of the Bashan came out to meet us to the battle; and we struck them.
+Deuteronomy 29:8 [1] And we took their land, and gave it for an inheritance to the Rubenites, and to the Danites, and to the half tribe of the Manassites.
+Deuteronomy 29:9 [1] So, keep the words of this covenant and do them, so that you may prosper in all that you do.”
 
-Deuteronomy 29:10 [14] “You are standing today, all of you, before Yehvah your Gods, your heads, your tribes, your elders and your officers, every man of Israel,
-Deuteronomy 29:11 [15] your children, your women, and your stranger who is in the midst of your camps, from one who cuts your wood to one who draws your water,
-Deuteronomy 29:12 [16] for your passing into the covenant of Yehvah your Gods and in his oath which Yehvah your Gods cut with you today;
-Deuteronomy 29:13 [17] in order to raise you up today for himself for a people. And he will be for you for Gods, just as he spoke to you, and just as he swore to your fathers, to Abraham, to Isaac, and to Jacob.
-Deuteronomy 29:14 [18] And not with you, for you alone, do I cut this covenant and this oath,
-Deuteronomy 29:15 [19] but with him who stands here with us today before Yehvah our Gods and with him who is not here with us today.”
+Deuteronomy 29:10 [1] “You are standing today, all of you, before Yehvah your Gods, your heads, your tribes, your elders and your officers, every man of Israel,
+Deuteronomy 29:11 [1] your children, your women, and your stranger who is in the midst of your camps, from one who cuts your wood to one who draws your water,
+Deuteronomy 29:12 [1] for your passing into the covenant of Yehvah your Gods and in his oath which Yehvah your Gods cut with you today;
+Deuteronomy 29:13 [1] in order to raise you up today for himself for a people. And he will be for you for Gods, just as he spoke to you, and just as he swore to your fathers, to Abraham, to Isaac, and to Jacob.
+Deuteronomy 29:14 [1] And not with you, for you alone, do I cut this covenant and this oath,
+Deuteronomy 29:15 [1] but with him who stands here with us today before Yehvah our Gods and with him who is not here with us today.”
 
-Deuteronomy 29:16 [20] “For you know that we dwelt in the land of Egypt, and we passed through in the midst of the nations which you passed through.
-Deuteronomy 29:17 [21] And you saw their detestable things and their idols, wood and stone, silver and gold, which were with them.
-Deuteronomy 29:18 [22] Lest there be in you a man or a woman or a family or a tribe whose heart turns today from with Yehvah our Gods to go to serve the Gods of these nations. Lest there be in you a root bearing poison[23] and wormwood.[24]
-Deuteronomy 29:19 [25] And it shall be, in his hearing the words of this oath, so he shall bless himself in his heart saying, 'Peace shall be to me, for I walk in stubbornness of my heart,' in order to sweep away the watered with the thirsty.[26]
-Deuteronomy 29:20 [27] Yehvah will not be willing to forgive him, for then the anger of Yehvah and his jealousy will smoke[28] against that man. And it will settle on him, all the oath that is written in this book, and Yehvah will wipe out his name from under the heavens.
-Deuteronomy 29:21 [29] And Yehvah will separate him for bad from all the tribes of Israel according to all the oaths of the covenant that are written in this book of the law.”[30]
-Deuteronomy 29:22 [31] “And the generation after, your sons who rise up after you, and the foreigner who comes in from a distant land, and they see the plagues of that land and its sicknesses that Yehvah made sick in it, will say,
-Deuteronomy 29:23 [32] 'Her whole land is burning brimstone and salt. She is not sown nor caused to grow nor any herb go up in her. As the overthrow of Sodom and Gomorrah, Admah and Zeboim which Yehvah overthrew in his anger and in his fury.'”[33]
+Deuteronomy 29:16 [1] “For you know that we dwelt in the land of Egypt, and we passed through in the midst of the nations which you passed through.
+Deuteronomy 29:17 [1] And you saw their detestable things and their idols, wood and stone, silver and gold, which were with them.
+Deuteronomy 29:18 [1] Lest there be in you a man or a woman or a family or a tribe whose heart turns today from with Yehvah our Gods to go to serve the Gods of these nations. Lest there be in you a root bearing poison[6] and wormwood.[7]
+Deuteronomy 29:19 [1] And it shall be, in his hearing the words of this oath, so he shall bless himself in his heart saying, 'Peace shall be to me, for I walk in stubbornness of my heart,' in order to sweep away the watered with the thirsty.[8]
+Deuteronomy 29:20 [1] Yehvah will not be willing to forgive him, for then the anger of Yehvah and his jealousy will smoke[9] against that man. And it will settle on him, all the oath that is written in this book, and Yehvah will wipe out his name from under the heavens.
+Deuteronomy 29:21 [1] And Yehvah will separate him for bad from all the tribes of Israel according to all the oaths of the covenant that are written in this book of the law.”[10]
+Deuteronomy 29:22 [1] “And the generation after, your sons who rise up after you, and the foreigner who comes in from a distant land, and they see the plagues of that land and its sicknesses that Yehvah made sick in it, will say,
+Deuteronomy 29:23 [1] 'Her whole land is burning brimstone and salt. She is not sown nor caused to grow nor any herb go up in her. As the overthrow of Sodom and Gomorrah, Admah and Zeboim which Yehvah overthrew in his anger and in his fury.'”[11]
 
-Deuteronomy 29:24 [34] “All the nations will say, 'Why did Yehvah do thus to this land? Why this great burning anger?'
-Deuteronomy 29:25 [35] And they will say, 'Because they forsook the covenant of Yehvah the Gods of their fathers that he cut with them when he brought them from a land of Egypt.
-Deuteronomy 29:26 [36] And they went and served other Gods and bowed to them, Gods that they did not know them; and he did not allot to them.
-Deuteronomy 29:27 [37] And the anger of Yehvah burned against that land to bring upon her every curse that is written in this book.
-Deuteronomy 29:28 [38] And Yehvah uprooted them from upon their ground in anger and in fury and in great rage, and he cast them to another land as this day.'
-Deuteronomy 29:29 [39] The secret things[40] are Yehvah our Gods', and the uncovered things are ours and our sons forever to do all the words of this law.”
+Deuteronomy 29:24 [1] “All the nations will say, 'Why did Yehvah do thus to this land? Why this great burning anger?'
+Deuteronomy 29:25 [1] And they will say, 'Because they forsook the covenant of Yehvah the Gods of their fathers that he cut with them when he brought them from a land of Egypt.
+Deuteronomy 29:26 [1] And they went and served other Gods and bowed to them, Gods that they did not know them; and he did not allot to them.
+Deuteronomy 29:27 [1] And the anger of Yehvah burned against that land to bring upon her every curse that is written in this book.
+Deuteronomy 29:28 [1] And Yehvah uprooted them from upon their ground in anger and in fury and in great rage, and he cast them to another land as this day.'
+Deuteronomy 29:29 [1] The secret things[12] are Yehvah our Gods', and the uncovered things are ours and our sons forever to do all the words of this law.”
 
 Footnotes to Deuteronomy 29 (Darwin Fish):
-[1] (Deuteronomy 29:1) In the Hebrew manuscripts this is 28:69.
+[1] (Deuteronomy 29:1-29) The Hebrew text numbers 29:1 through 29:29 differently: 29:1 is 28:69, and 29:2-29 are 29:1-28. The numbers agree again at 30:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
 [2] (Deuteronomy 29:1) Deuteronomy 4:10, 15; 5:2 = Exodus 19 & 20
-[3] (Deuteronomy 29:2) In the Hebrew manuscripts this is verse 1.
-[4] (Deuteronomy 29:3) In the Hebrew manuscripts this is verse 2.
-[5] (Deuteronomy 29:4) In the Hebrew manuscripts this is verse 3.
-[6] (Deuteronomy 29:4) He didn't give them the very thing He longed for them to have. See Deuteronomy 5:29; 32:28-29. Yet, this generation going into the land He did end up giving it to them. See Joshua 24:31 (same Judges 2:7).
-[7] (Deuteronomy 29:5) In the Hebrew manuscripts this is verse 4.
-[8] (Deuteronomy 29:6) In the Hebrew manuscripts this is verse 5.
-[9] (Deuteronomy 29:6) During the 40 years they did NOT drink wine, *so that* they might know Yehvah is their God. Yet, once in the land, they are to drink wine in worship of Him to learn to fear Him (Deuteronomy 14:23).
-[10] (Deuteronomy 29:7) In the Hebrew manuscripts this is verse 6.
-[11] (Deuteronomy 29:7) Deuteronomy 3:11
-[12] (Deuteronomy 29:8) In the Hebrew manuscripts this is verse 7.
-[13] (Deuteronomy 29:9) In the Hebrew manuscripts this is verse 8.
-[14] (Deuteronomy 29:10) In the Hebrew manuscripts this is verse 9.
-[15] (Deuteronomy 29:11) In the Hebrew manuscripts this is verse 10.
-[16] (Deuteronomy 29:12) In the Hebrew manuscripts this is verse 11.
-[17] (Deuteronomy 29:13) In the Hebrew manuscripts this is verse 12.
-[18] (Deuteronomy 29:14) In the Hebrew manuscripts this is verse 13.
-[19] (Deuteronomy 29:15) In the Hebrew manuscripts this is verse 14.
-[20] (Deuteronomy 29:16) In the Hebrew manuscripts this is verse 15.
-[21] (Deuteronomy 29:17) In the Hebrew manuscripts this is verse 16.
-[22] (Deuteronomy 29:18) In the Hebrew manuscripts this is verse 17.
-[23] (Deuteronomy 29:18) רֹאשׁ (rosh) “poison” - this is the same word for “head” (e.g. [10H9] “heads”), but it is also used in this way also in
+[3] (Deuteronomy 29:4) He didn't give them the very thing He longed for them to have. See Deuteronomy 5:29; 32:28-29. Yet, this generation going into the land He did end up giving it to them. See Joshua 24:31 (same Judges 2:7).
+[4] (Deuteronomy 29:6) During the 40 years they did NOT drink wine, *so that* they might know Yehvah is their God. Yet, once in the land, they are to drink wine in worship of Him to learn to fear Him (Deuteronomy 14:23).
+[5] (Deuteronomy 29:7) Deuteronomy 3:11
+[6] (Deuteronomy 29:18) רֹאשׁ (rosh) “poison” - this is the same word for “head” (e.g. [10H9] “heads”), but it is also used in this way also in
     Deuteronomy 32:32 (רוֹשׁ [rosh] “gall” NKJV, KJV; “poison” NAS), 33 (“poison” of serpents); Job 20:16 (“poison” of cobras); Psalm 69:21(H22, “gall” NKJV, KJV, NAS); Jeremiah 9:15(H14, “gall” NKJV, KJV; “poisoned” NAS); 8:14 (“gall” NKJV, KJV; “poisoned” NAS); 23:15 (“gall” NKJV, KJV; “poisonous” NAS); Lamentations 3:5 (“bitterness” NKJV, NAS), 19 (“gall” NKJV, KJV; “bitterness” NAS); Amos 6:12 (“gall” NKJV, KJV; “poison” NAS); Hosea 10:4 (“hemlock” NKJV, KJV; “poisonous weeds” NAS).
-[24] (Deuteronomy 29:18) לַעֲנָה (la`anâh) “wormwood” - found also in Proverbs 5:4; Jeremiah. 9:15(H14); 23:15; Lamentations 3:15, 19; Amos 5:7; 6:12. “Wormwood” also found in Revelation 8:11 (2x, ἄψινθον [apsinthon] not found in LXX).
-[25] (Deuteronomy 29:19) In the Hebrew manuscripts this is verse 18.
-[26] (Deuteronomy 29:19) לְמַעַן סְפוֹת הָרָוָה אֶת־הַצְּמֵאָה (lema`an sephot hârâvâh 'et-hatstsemê'âh) “in order to sweep away the watered with the thirsty” - NKJV “as though the drunkard could be included with the sober”; KJV “to add drunkenness to thirst”; NAS “in order to destroy the watered *land *with the dry.” The adjectives “watered” and “thirsty” are both in the feminine. Both words for “ground” (אֲדָמָה) and “land” or “earth” (אֶרֶץ) are in the feminine, thus the NAS translation.
-[27] (Deuteronomy 29:20) In the Hebrew manuscripts this is verse 19.
-[28] (Deuteronomy 29:20) יֶעְשַׁן (ye`shan) “smoke” KJV - “burn” NKJV, NAS – this is the same verb as “smoke” e.g. in Genesis 15:17; Exodus 19:18 (2x + noun); 20:18.
-[29] (Deuteronomy 29:21) In the Hebrew manuscripts this is verse 20.
-[30] (Deuteronomy 29:21) It was law that such a rebellious man be killed, Numbers 15:30-31. Yet, God says here (as in Exodus 22:22-24), He's going to get him!
-[31] (Deuteronomy 29:22) In the Hebrew manuscripts this is verse 21.
-[32] (Deuteronomy 29:23) In the Hebrew manuscripts this is verse 22.
-[33] (Deuteronomy 29:23) Before the destruction of Sodom, that area was green and lush. See Genesis 13:10-13. South of the Dead Sea is salty and barren to this day.
-[34] (Deuteronomy 29:24) In the Hebrew manuscripts this is verse 23.
-[35] (Deuteronomy 29:25) In the Hebrew manuscripts this is verse 24.
-[36] (Deuteronomy 29:26) In the Hebrew manuscripts this is verse 25.
-[37] (Deuteronomy 29:27) In the Hebrew manuscripts this is verse 26.
-[38] (Deuteronomy 29:28) In the Hebrew manuscripts this is verse 27.
-[39] (Deuteronomy 29:29) In the Hebrew manuscripts this is verse 28.
-[40] (Deuteronomy 29:29) E.g. Matthew 13:35 “kept secret from the foundation of the world”; and kept secret via parables, Matthew 13:10-17. There is so little that we know (e.g. Genesis 11:6; Romans 11:33). We “know in part” (1 Corinthians 13:9), and know nothing “as we ought” (1 Corinthians 8:2). God keeps things hidden from men to fulfill His purposes (e.g. Genesis 11:6-7; 1 Corinthians 2:7-8[9-12]).
+[7] (Deuteronomy 29:18) לַעֲנָה (la`anâh) “wormwood” - found also in Proverbs 5:4; Jeremiah. 9:15(H14); 23:15; Lamentations 3:15, 19; Amos 5:7; 6:12. “Wormwood” also found in Revelation 8:11 (2x, ἄψινθον [apsinthon] not found in LXX).
+[8] (Deuteronomy 29:19) לְמַעַן סְפוֹת הָרָוָה אֶת־הַצְּמֵאָה (lema`an sephot hârâvâh 'et-hatstsemê'âh) “in order to sweep away the watered with the thirsty” - NKJV “as though the drunkard could be included with the sober”; KJV “to add drunkenness to thirst”; NAS “in order to destroy the watered *land *with the dry.” The adjectives “watered” and “thirsty” are both in the feminine. Both words for “ground” (אֲדָמָה) and “land” or “earth” (אֶרֶץ) are in the feminine, thus the NAS translation.
+[9] (Deuteronomy 29:20) יֶעְשַׁן (ye`shan) “smoke” KJV - “burn” NKJV, NAS – this is the same verb as “smoke” e.g. in Genesis 15:17; Exodus 19:18 (2x + noun); 20:18.
+[10] (Deuteronomy 29:21) It was law that such a rebellious man be killed, Numbers 15:30-31. Yet, God says here (as in Exodus 22:22-24), He's going to get him!
+[11] (Deuteronomy 29:23) Before the destruction of Sodom, that area was green and lush. See Genesis 13:10-13. South of the Dead Sea is salty and barren to this day.
+[12] (Deuteronomy 29:29) E.g. Matthew 13:35 “kept secret from the foundation of the world”; and kept secret via parables, Matthew 13:10-17. There is so little that we know (e.g. Genesis 11:6; Romans 11:33). We “know in part” (1 Corinthians 13:9), and know nothing “as we ought” (1 Corinthians 8:2). God keeps things hidden from men to fulfill His purposes (e.g. Genesis 11:6-7; 1 Corinthians 2:7-8[9-12]).
 
 === Deuteronomy 30 (Darwin Fish) ===
 Web page: https://holygods.org/deuteronomy/30/

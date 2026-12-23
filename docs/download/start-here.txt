@@ -27,7 +27,7 @@ WHAT IS AVAILABLE
          https://holygods.org/download/gods-holy-word-1-genesis-to-deuteronomy-darwin.txt
       2. Joshua to 2 Kings, Darwin Fish (1.2 MB, about 200,000 words)
          https://holygods.org/download/gods-holy-word-2-joshua-to-kings-darwin.txt
-      3. 1 Chronicles to Song of Songs, Claude (1.5 MB, about 250,000 words)
+      3. 1 Chronicles to Song of Songs, Claude (1.4 MB, about 240,000 words)
          https://holygods.org/download/gods-holy-word-3-chronicles-to-song-of-songs-claude.txt
       4. Isaiah to Malachi, Claude (1.6 MB, about 270,000 words)
          https://holygods.org/download/gods-holy-word-4-isaiah-to-malachi-claude.txt
@@ -41,13 +41,13 @@ WHAT IS AVAILABLE
       (18 books, about 720,000 words)
       https://holygods.org/download/gods-holy-word-darwin.txt   (4.3 MB)
       https://holygods.org/download/gods-holy-word-darwin.zip   (the same file zipped, 1.4 MB)
-      https://holygods.org/download/gods-holy-word-darwin-by-book.zip   (18 files, one per book, 1.5 MB)
+      https://holygods.org/download/gods-holy-word-darwin-by-book.zip   (18 files, one per book, 1.4 MB)
 
    c) All 66 books in one file: Darwin Fish's 18 books plus Claude's renderings of the other 48
-      (about 1,540,000 words)
-      https://holygods.org/download/gods-holy-word.txt   (9.3 MB)
-      https://holygods.org/download/gods-holy-word.zip   (the same file zipped, 3.1 MB)
-      https://holygods.org/download/gods-holy-word-by-book.zip   (66 files, one per book, 3.2 MB)
+      (about 1,520,000 words)
+      https://holygods.org/download/gods-holy-word.txt   (9.2 MB)
+      https://holygods.org/download/gods-holy-word.zip   (the same file zipped, 3.0 MB)
+      https://holygods.org/download/gods-holy-word-by-book.zip   (66 files, one per book, 3.1 MB)
 
 2. The articles
    The articles listed on https://holygods.org/atc/articles/ , grouped as on the site, each with its

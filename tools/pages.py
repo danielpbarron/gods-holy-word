@@ -15,7 +15,7 @@
 import glob, html, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import addresses, correction, hostmove, searchbox
+import addresses, correction, heb_shift, hostmove, searchbox
 
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs'))
 SITE = 'https://holygods.org/'
@@ -121,12 +121,16 @@ def chapter(b, d, ch, prev, next_):
     same, shown = once(ch['notes'])
     # Darwin numbers his notes through the whole book; the page shows them from i in each chapter (Daniel 2026-12-15)
     num = {k: roman(i + 1) for i, (k, _) in enumerate(shown)}
+    verse, shift = 0, ch.get('shift') or (0, {})   # shift: the note shared by the verses that the Hebrew numbers differently
     seen = {}   # note -> how many markers so far; the first is #r-<note>, then #r-<note>-2 ...
     def marker(k):
         k = same.get(k, k)
         seen[k] = seen.get(k, 0) + 1
         i = f'r-{k}' + (f'-{seen[k]}' if seen[k] > 1 else '')
-        return i, f'<a id="{i}" href="#fn-{k}" data-n="{k}">{num[k]}</a>'
+        more = ''
+        if k == shift[0]:   # app.js says in the popover what this verse is in the Hebrew, and lets the note go back to it
+            more = f' data-at="{f"{n}:{verse}" if verse else "title"}"' + (f' data-h="{shift[1][verse]}"' if shift[1][verse] else '')
+        return i, f'<a id="{i}" href="#fn-{k}" data-n="{k}"{more}>{num[k]}</a>'
     sups = lambda ks: ''.join(f'<sup class="fn">{marker(k)[1]}</sup>' for k in ks)
 
     if n == 1:
@@ -136,7 +140,7 @@ def chapter(b, d, ch, prev, next_):
         head = f'<h1 class="book">{esc(b["n"])} {n}</h1>'
 
     at = {}     # note -> [(verse its marker is in, the marker's id)]
-    verse, ids = 0, set()
+    ids = set()
     def text(h):
         def token(m):
             nonlocal verse
@@ -166,7 +170,10 @@ def chapter(b, d, ch, prev, next_):
         # "back to 2:16" at the end of each note (Daniel 2026-12-20): the verse of every marker that points to it. Two in
         # one verse are told apart by letter: "4:1a, 4:1b"
         ms = at.get(k)
-        if ms:
+        if ms and k == shift[0]:   # one link for all of them; it becomes the verse the reader came from (app.js)
+            h += (f' <span class="fnback">back to <a class="fb" href="#{ms[0][1]}" data-back="{k}" data-all>'
+                  f'{n}:{heb_shift.span([v for v, _ in ms if v])}</a></span>')
+        elif ms:
             vs = [v for v, _ in ms]; out = []
             for j, (v, i) in enumerate(ms):
                 lab = f'{n}:{v}' if v else 'title' if s == 'psalms' else 'text'
@@ -252,7 +259,7 @@ def build():
     order = [(b, n) for b in books for n in range(1, b['c'] + 1)]
     k = i = 0
     for b in books:
-        d = json.load(open(f'{D}/data/{b["s"]}.json', encoding='utf-8'))
+        d = heb_shift.shared(json.load(open(f'{D}/data/{b["s"]}.json', encoding='utf-8')), b['d'])
         assert [c['n'] for c in d['chapters']] == list(range(1, b['c'] + 1)), b['s']
         k += write(b['s'], book(b, d))
         for ch in d['chapters']:

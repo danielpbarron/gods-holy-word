@@ -28,6 +28,11 @@ Everything served is in `docs/` (a static site, no build step needed to host it)
 never in the pages**. Links in `data/` are short (`#john-3-16`), and `tools/pages.py` turns them into addresses. The tools
 that write articles use the short form too (`../../#john-3-16`), and `tools/addresses.py` changes those.
 
+Verses are numbered as in English Bibles. Where the Hebrew text has another number, `data/` gives it in a note on that verse
+(ids 700001 and up: "In the Hebrew manuscripts this is verse 5."). `tools/heb_shift.py` puts those together, so the pages and
+the files for AI show one note for the whole stretch of verses, saying where it starts and ends, on every verse of it. Change the
+numbers in `data/` and the words of the note in `heb_shift.py`; `python3 tools/heb_shift.py` lists every note.
+
 Until December 2026 every chapter was a `#` address on the home page (`https://holygods.org/#john-3-16`). Those still work:
 `refs.js` sends them to the chapter's page.
 

@@ -11,7 +11,7 @@
 import functools, html, json, os, re, sys, textwrap
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import addresses, pages
+import addresses, heb_shift, pages
 
 D, SITE = pages.D, pages.SITE
 FILES = SITE + 'download/'
@@ -72,6 +72,12 @@ def chapter(b, d, ch, short):
             at = where.setdefault(same.get(int(k), int(k)), [])
             if ref not in at: at.append(ref)
         return text(h, num)
+    def places(k):
+        ps = where[k]
+        if 'shift' in ch and k == ch['shift'][0]:   # shared by a whole stretch of verses (heb_shift.py)
+            vs = [p.split(':')[1] for p in ps if ':' in p]
+            ps = [p for p in ps if ':' not in p] + [f'{name} {n}:{heb_shift.span(vs)}']
+        return ', '.join(ps)
 
     out, verse = [], None
     for p in ch['paras']:
@@ -95,7 +101,7 @@ def chapter(b, d, ch, short):
         head = f'Title: {name}{marks(d.get("title_refs"))}'
         if sub: head += f'\nSubtitle: {text(sub)}{marks(subnotes)}'
         if title: head += f'\n\nFootnotes to the title of {name} ({short}):\n' + '\n'.join(note(f'[{num[k]}]', text(h)) for k, h in shown if k in title)
-    notes = [note(f'[{num[k]}] ({", ".join(where[k])})', text(h)) for k, h in shown if k not in title]
+    notes = [note(f'[{num[k]}] ({places(k)})', text(h)) for k, h in shown if k not in title]
     out = [f'=== {name} {n} ({short}) ===', f'Web page: {SITE}{b["s"]}/{n}/', ''] + out
     if notes: out += [f'Footnotes to {name} {n} ({short}):'] + notes
     return head, '\n'.join(out).rstrip()
@@ -109,7 +115,7 @@ def who_short(b):
 def book(slug):
     """A whole book as text."""
     b = next(b for b in BOOKS if b['s'] == slug)
-    d = json.load(open(f'{D}/data/{slug}.json', encoding='utf-8'))
+    d = heb_shift.shared(json.load(open(f'{D}/data/{slug}.json', encoding='utf-8')), b['d'])
     who = ("Darwin Fish (God's Holy Word, A Translation with Footnotes)" if b['d'] else
            "Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. "
            "NOT Darwin Fish's translation; not reviewed or approved by him")
@@ -181,6 +187,8 @@ def layout(books):
         f'notes come first), and the web page shows the same numbers as roman numerals. The footnotes follow each chapter under '
         f'"Footnotes to {name} 1" and so on, each with its number and the verse it belongs to: "[3] ({name} 1:1) ...". A note that '
         'belongs to several verses is listed once.',
+        any(heb_shift.WHO in book(b['s']) for b in books) and "In Darwin Fish's books, a note that ends \"(Note by Claude, ...)\" is not his. It puts together the "
+        'Hebrew verse numbers that his book prints beside each verse, where they differ from the English ones.',
         'Hebrew and Greek are Unicode text. Hebrew is stored in logical (reading) order.',
         '*Asterisks* mark italics and **double asterisks** mark bold, as in the printed footnotes.',
         'Scripture references in footnotes are plain text; the verses they name are in this translation.',

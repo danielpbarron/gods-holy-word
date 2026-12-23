@@ -159,7 +159,7 @@
     let ref = ch;
     if (notes) {
       const li = used.size === 1 ? [...used][0] : null;
-      const at = li ? [...new Set([...li.querySelectorAll('.fnback a')].map(a => (/^\d+:(\d+)/.exec(a.textContent) || [])[1]).filter(Boolean))] : [];
+      const at = li ? [...new Set([...li.querySelectorAll('.fnback a')].map(a => (/^\d+:(\d+(?:-\d+)?)/.exec(a.textContent) || [])[1]).filter(Boolean))] : [];
       ref = li ? 'footnote for ' + ch + (at.length ? ':' + at.join(', ') : '') : ch + ', footnotes';
     } else if (first) ref += ':' + first + (last !== first ? '-' + last : '');
     return out + ' (' + ref + ')';
