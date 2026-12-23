@@ -79,6 +79,9 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 /* chapter number beside an opening poem: 12px gap plus the poem's 1.4em left margin */
 .chapter .chnum.pc{margin-right:37px}
 .chnum{font-family:var(--title);font-weight:300;font-size:3.5em;line-height:.8;color:var(--acc);float:left;margin:.1em 12px 0 0}
+/* an opening line that leads into a poem is as tall as the chapter number, so the poem starts clear below the number and in
+   line with its other lines (Daniel 2026-12-22: verse 2 ran under the number, mostly in Job) */
+.chapter>.chnum+p:has(+.poem){min-height:2.6em}
 span.v{font-size:13px;font-weight:600;color:var(--acc);vertical-align:super;line-height:0;margin:0 2px 0 3px;font-family:var(--ui)}
 span.v.on{background:var(--hi);border-radius:3px;padding:0 2px}
 .vhi{background:var(--hi)}
