@@ -116,7 +116,8 @@ INTRO = ('<p>This page lists articles by Darwin Fish, mirrored from <a href="htt
 FS = '../claude/fallenstate/'
 # Daniel 2026-12-22: people known to lead an assembly go under False Teachers, everyone else under False Christians.
 # Not Christians by their own account, so under False Teachers though no assembly is known: the Gersons (she is a rabbi).
-CLAUDE_LIST = {'False Churches': [('../claude/api-bible/', 'American Bible Society')],
+CLAUDE_LIST = {'False Churches': [('../claude/api-bible/', 'American Bible Society'),
+                                  ('../claude/orthodoxy/', 'Eastern Orthodoxy'), ('../claude/greek-orthodoxy/', 'Greek Orthodoxy')],
                'False Teachers': [('../claude/piper/', 'John Piper'), ('../claude/charlie-kirk/', 'Charlie Kirk'),
                                   ('../claude/rob-mccoy/', 'Rob McCoy'),
                                   (FS + 'calvin-robinson/', 'Calvin Robinson'), (FS + 'curt-thomas/', 'Curt D. Thomas'),
