@@ -68,12 +68,12 @@ def build():
                 'Videos, Audio & Photos' if media.search(p + ' ' + titles[p]) else 'Letters & Other Pages')
         groups.setdefault(name, []).append(p)
     order = [c for c, _ in cats] + ['About A True Church', 'Blog', 'Videos, Audio & Photos']  # letters and other leftovers aren't listed (Daniel)
+    order.insert(order.index('False Teachers') + 1, 'False Christians')
+    groups.setdefault('False Christians', [])
     key = lambda p: re.sub(r'^(the|a)\s+', '', titles[p].lower().lstrip('"\'“'))
     blog_key = lambda p: (0 if p.startswith('blog') else 1, int(re.sub(r'\D', '', p) or 0))
     toc = ' · '.join(f'<a href="#{slug(c)}">{html.escape(c)}</a>' for c in order if c in groups)
-    parts = [f'<p>Articles by Darwin Fish from <a href="https://www.atruechurch.info">atruechurch.info</a>, mirrored here on December 15, 2026, '
-             f'grouped as Darwin groups them on his site. Start with <a href="savednot.html">You Think You\'re Saved, But You\'re Not!</a>, '
-             f'<a href="whatmustido.html">What Must I Do To Be Saved?</a> or <a href="heisholygods.html">He Is Holy Gods</a>.</p>',
+    parts = [INTRO.format('savednot.html', 'whatmustido.html', 'heisholygods.html'),
              f'<p class="toc">{toc}</p>']
     for c in order:
         if c not in groups: continue
@@ -106,11 +106,59 @@ def build():
             '<p><a href="articles.html">Articles by Darwin Fish</a></p>')
     return {c: len(v) for c, v in groups.items()}
 
+INTRO = ('<p>This page lists articles by Darwin Fish, mirrored from <a href="https://www.atruechurch.info">atruechurch.info</a>, '
+         'and articles written by Claude, an AI made by Anthropic. Claude\'s are marked <span class="by">(by Claude)</span>; '
+         'all the others are Darwin\'s. They are grouped as Darwin groups his articles on his site, with one section added here, '
+         '<a href="#false-christians">False Christians</a>. '
+         'Start with Darwin\'s <a href="{}">You Think You\'re Saved, But You\'re Not!</a>, '
+         '<a href="{}">What Must I Do To Be Saved?</a> or <a href="{}">He Is Holy Gods</a>.</p>')
+
+FS = '../claude/fallenstate/'
+# Daniel 2026-12-22: people known to lead an assembly go under False Teachers, everyone else under False Christians.
+# Not Christians by their own account, so under False Teachers though no assembly is known: the Gersons (she is a rabbi).
 CLAUDE_LIST = {'False Churches': [('../claude/api-bible/', 'American Bible Society')],
                'False Teachers': [('../claude/piper/', 'John Piper'), ('../claude/charlie-kirk/', 'Charlie Kirk'),
-                                  ('../claude/rob-mccoy/', 'Rob McCoy')]}
+                                  ('../claude/rob-mccoy/', 'Rob McCoy'),
+                                  (FS + 'calvin-robinson/', 'Calvin Robinson'), (FS + 'curt-thomas/', 'Curt D. Thomas'),
+                                  (FS + 'garland-hunt/', 'Garland Hunt'), (FS + 'gerald-johnson/', 'Gerald Johnson'),
+                                  (FS + 'gerson/', 'Mark & Erica Gerson'), (FS + 'gino-jennings/', 'Gino Jennings'),
+                                  (FS + 'hebrew-israelite/', 'Captain Tazaryach'), (FS + 'jesse-lee-peterson/', 'Jesse Lee Peterson'),
+                                  (FS + 'kirt-schneider/', 'Kirt Schneider'), (FS + 'krissy-miles/', 'Krissy Miles'),
+                                  (FS + 'miguel-martinez/', 'Miguel Martinez'), (FS + 'ray-comfort/', 'Ray Comfort'),
+                                  (FS + 'stephen-gadberry/', 'Stephen Gadberry'), (FS + 'tovia-singer/', 'Tovia Singer')],
+               'False Christians': [(FS + 'amanda-grace/', 'Amanda Grace'), (FS + 'arik-greenberg/', 'Arik Greenberg'),
+                                    (FS + 'catholic-nun/', 'Rose Pacatte'), (FS + 'christian-democrats/', 'Christina Forrester'),
+                                    (FS + 'damon-garcia/', 'Damon Garcia'), (FS + 'daniel-brandenburg/', 'Daniel Brandenburg'),
+                                    (FS + 'dinesh-dsouza/', "Dinesh D'Souza"), (FS + 'exorcist/', 'Carlos Oliveira'),
+                                    (FS + 'jay-dyer/', 'Jay Dyer'), (FS + 'john-west/', 'John G. West'),
+                                    (FS + 'jory-micah/', 'Jory Micah'), (FS + 'michael-lee/', 'Michael Lee'),
+                                    (FS + 'steve-wohlberg/', 'Steve Wohlberg'), (FS + 'theo-kousouli/', 'Theo Kousouli')]}
+
+def refresh():
+    """Bring the published list (docs/atc/articles/index.html) in line with INTRO and CLAUDE_LIST, leaving Darwin's
+    entries as they are. Needs no crawl of atruechurch.info, unlike build()."""
+    f = f'{OUT}/articles/index.html'
+    s = open(f, encoding='utf-8').read()
+    m = re.search(r'(<div class="body">)(.*)(</div>\n</div></main>)', s, re.S)
+    body = BeautifulSoup(m.group(2), 'html.parser')
+    for a in body.select('ul.list a[href^="../../claude/"]'): a.find_parent('li').decompose()
+    if not body.find(id='false-christians'):
+        body.find(id='false-teachers').find_next_sibling('ul').insert_after(BeautifulSoup(
+            '<h2 id="false-christians" class="sec">False Christians</h2><ul class="list"></ul>', 'html.parser'))
+    key = lambda li: re.sub(r'^(the|a)\s+', '', li.a.get_text().lower().lstrip('"\'\u201c'))
+    for c, arts in CLAUDE_LIST.items():
+        ul = body.find(id=slug(c)).find_next_sibling('ul')
+        lis = ul.find_all('li', recursive=False)
+        lis += [BeautifulSoup(f'<li><a href="../{u}">{html.escape(t, quote=False)}</a> <span class="by">(by Claude)</span></li>', 'html.parser').li for u, t in arts]
+        ul.clear()
+        for li in sorted(lis, key=key): ul.append(li)
+    body.p.replace_with(BeautifulSoup(INTRO.format('../savednot/', '../whatmustido/', '../heisholygods/'), 'html.parser'))
+    toc = ' · '.join(f'<a href="#{h["id"]}">{html.escape(h.get_text())}</a>' for h in body.select('h2.sec'))
+    body.select_one('p.toc').replace_with(BeautifulSoup(f'<p class="toc">{toc}</p>', 'html.parser'))
+    open(f, 'w', encoding='utf-8').write(s[:m.start(2)] + str(body) + s[m.end(2):])
 
 def slug(c): return re.sub(r'[^a-z]+', '-', c.lower()).strip('-')
 
 if __name__ == '__main__':
-    print(build())
+    import sys
+    print(refresh() if sys.argv[1:] == ['refresh'] else build())
