@@ -85,5 +85,18 @@ def build():
     return len(v['v']), len(a)
 
 
+def behind():
+    """How far the data from tools/search_alt.py and tools/search_near.py is behind the verses. Those two line up with
+    search-verses.json by position, and aren't run by cachebust.py because they need files that aren't in this repo."""
+    sys.path.insert(0, T)
+    from search_alt import fold
+    v, near, alt = (json.load(open(f'{D}/data/search-{n}.json', encoding='utf-8'))['v'] for n in ('verses', 'near', 'alt'))
+    if not len(v) == len(near) == len(alt):
+        return 'A VERSE WAS ADDED OR REMOVED: run tools/search_alt.py and tools/search_near.py before publishing'
+    n = sum(len(fold(x[3])) != int(y.split(' ', 1)[0]) for x, y in zip(v, near))
+    return f'{n} verses have more or fewer words than when tools/search_near.py ran (run it again when that gets to be many)'
+
+
 if __name__ == '__main__':
     print('verses, articles:', build())
+    print(behind())

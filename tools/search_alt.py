@@ -29,6 +29,9 @@ SRC = sys.argv[1] if len(sys.argv) > 1 else '/mnt/project-files/sources/english'
 # eBible one-verse-per-line files: line N is the verse on line N of ebible-vref.txt. (The eBible KJV file is
 # off by a verse in some psalms, e.g. its Psalm 46:10 is the KJV's 46:9, so the KJV comes from the OSIS file.)
 EBIBLE = [('BSB', 'bsb/eng-engbsb.txt'), ('YLT', 'ylt/eng-engylt.txt')]
+# Those two leave out 136 verses that the Hebrew Bible numbers otherwise (Joel 2:28-32 and 3:6-21, Malachi 4 ...), so these
+# come from complete copies, "Book C:V<TAB>text".
+COMPLETE = [('BSB', 'bsb/bsb-verses.tsv'), ('YLT', 'ylt/ylt-verses.tsv')]
 OSIS_KJV = 'kjv/eng-kjv.osis.xml'
 OSIS_BOOKS = ('Gen Exod Lev Num Deut Josh Judg Ruth 1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr Ezra Neh Esth Job Ps Prov Eccl Song '
               'Isa Jer Lam Ezek Dan Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal Matt Mark Luke John Acts Rom '
@@ -57,6 +60,13 @@ def load(books):
             if b in slug and t.strip():
                 c, v = cv.split(':')
                 m[(slug[b], int(c), int(v))] = t
+    by_name = {b['n']: b['s'] for b in books}
+    for name, path in COMPLETE:
+        for line in open(f'{SRC}/{path}', encoding='utf-8'):
+            ref, _, t = line.rstrip('\n').partition('\t')
+            b, _, cv = ref.rpartition(' ')
+            c, v = cv.split(':')
+            out[name].setdefault((by_name[b], int(c), int(v)), t)
     # KJV: OSIS milestones <verse sID .../> text <verse eID .../>; translators' notes left out
     x = re.sub(r'<note\b.*?</note>', '', open(f'{SRC}/{OSIS_KJV}', encoding='utf-8').read(), flags=re.S)
     oslug = dict(zip(OSIS_BOOKS, [b['s'] for b in books]))
