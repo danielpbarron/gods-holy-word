@@ -11,7 +11,7 @@
 import functools, html, json, os, re, sys, textwrap
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import addresses, heb_shift, pages
+import addresses, heb_shift, how_translated, pages
 
 D, SITE = pages.D, pages.SITE
 FILES = SITE + 'download/'
@@ -123,7 +123,7 @@ def book(slug):
     out = [f'{RULE}\nBOOK: {b["n"]}\nTRANSLATOR: {who}\nWeb page: {SITE}{slug}/\n{RULE}']
     chapters = [chapter(b, d, ch, short) for ch in d['chapters']]
     out.append(chapters[0][0])
-    if d.get('intro'): out.append(f"Introduction to Claude's rendering of {b['n']}:\n\n{text(d['intro'])}")
+    if not b['d']: out.append(f"Introduction to Claude's rendering of {b['n']}:\n\n{text(how_translated.note(b, d))}")
     return '\n\n'.join(out + [t for _, t in chapters])
 
 

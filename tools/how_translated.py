@@ -1,21 +1,25 @@
-"""The note "How this book was translated" at the bottom of each of Darwin's 18 book pages. tools/pages.py puts it there.
+"""The note at the bottom of every book's page on how the book was translated. tools/pages.py puts it there.
 
-The notes are by Claude, and the first line of each one says so. They put together what Darwin says in his preface and translation
-notes (docs/about/) and in his footnotes to the book. What stands in quotation marks is from his book, word for word. Beyond that they
-give only plain facts, such as which verses the Hebrew numbers differently. Keep to that when you change one.
+Claude's 48 books: "How this rendering was made". The text is "intro" in docs/data/<book>.json. The line on the verse numbers is added
+here, from the numbers in the data (heb_shift.py), so that it can't go out of date.
 
-The text is here, and not in docs/data, so that the data of Darwin's books holds nothing but his own work. (Claude's books have their
-note in docs/data, as "intro".)
+Darwin's 18 books: "How this book was translated". The text is below, and not in docs/data, so that the data of his books holds nothing
+but his own work. These notes are by Claude too, and the first line of each one says so. They put together what Darwin says in his
+preface and translation notes (docs/about/) and in his footnotes to the book. What stands in quotation marks is from his book, word for
+word. Beyond that they give only plain facts, such as which verses the Hebrew numbers differently. Keep to that when you change one.
 
-How the notes are written below:
+How the notes for Darwin's books are written below:
   {5:5}             a link to that verse of the same book, which opens the footnotes of the verse
   {5:5!}            a link to the verse itself, for a verse whose footnotes are about something else
   {Genesis 5:5}     the same for another book
   Hebrew and Greek  are found by their letters and marked by themselves
 
-`python3 tools/how_translated.py` prints every note as plain text, and `python3 tools/how_translated.py ruth` prints one of them.
+`python3 tools/how_translated.py` prints all 66 notes as plain text, and `python3 tools/how_translated.py ruth ezra` prints those two.
 """
-import html, re, sys
+import html, json, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import heb_shift
 
 ARTICLE = '<a class="art" href="atc/heisholygods/">He is Holy Gods</a>'
 
@@ -54,12 +58,22 @@ def words(more): return ('Words the footnotes explain.', more)
 def same(more): return ('One word, several English words.', SAME + ' ' + more)
 
 
-def numbers(*spans):
-    """The verses that the Hebrew text numbers differently: ('31:55', '32:32'), ..."""
-    s = [f'{{{a}}} through {{{b}}}' for a, b in spans]
-    s = s[0] if len(s) == 1 else ' and '.join(s) if len(s) == 2 else ', '.join(s[:-1]) + ', and ' + s[-1]
-    return ('Verse numbers.', f'Verses have the numbers of English Bibles. The Hebrew text numbers {s} differently, and a footnote on '
-                              'each of those verses says how.')
+NUMBERS = 'the line on the verse numbers'   # stands for numbers() of the book in the notes below
+
+
+def numbers(d):
+    """The verses that the Hebrew text numbers differently. d: the data of a book of the Old Testament"""
+    runs = heb_shift.stretches(d)
+    says = 'and a footnote on each of those verses says how.'
+    if d['slug'] == 'psalms':
+        more = (f'. In {len(runs)} psalms the Hebrew text counts the title as verse 1, or as verses 1 and 2, so the verses after it are '
+                f'numbered differently, {says}')
+    elif runs:
+        s = [f'{{{r[0][0]}:{r[0][1]}}} through {{{r[-1][0]}:{r[-1][1]}}}' for r in runs]
+        s = s[0] if len(s) == 1 else ' and '.join(s) if len(s) == 2 else ', '.join(s[:-1]) + ', and ' + s[-1]
+        more = f'. The {"Aramaic" if d["slug"] == "daniel" else "Hebrew"} text numbers {s} differently, {says}'
+    else: more = ', and the Hebrew text numbers them the same way.'
+    return 'Verse numbers.', 'Verses have the numbers of English Bibles' + more
 
 
 NOTES = {
@@ -76,7 +90,7 @@ NOTES = {
          'years (BCL). Creation is 4258 BCL ({1:1}), and the flood is 1656 SC ({7:11}). “Because there are no specifics in the text '
          'regarding what time of year is indicated, these numbers may not be accurate.”'),
         same('The word for “perfect” at {6:9}, for example, is “whole” in {Leviticus 3:9!}.'),
-        numbers(('31:55', '32:32')),
+        NUMBERS,
     ],
     'exodus': [
         hebrew('At {9:16}, for example, the Septuagint and {Romans 9:17} have “show my power in you,” and the Hebrew is more literally '
@@ -94,7 +108,7 @@ NOTES = {
          '(before Christ, in lunar years). “Because there are no specifics in the text regarding what time of year is indicated, these '
          'numbers may not be accurate.”'),
         same('The word for “destroyed” at {22:20}, for example, is “devotes” in {Leviticus 27:28}.'),
-        numbers(('8:1', '8:32'), ('22:1', '22:31')),
+        NUMBERS,
     ],
     'leviticus': [
         hebrew('At {11:21} the Hebrew has “not” written and “to him” read, and he follows the reading, because “context dictates” it. At '
@@ -104,7 +118,7 @@ NOTES = {
               '({5:6}), and “to smoke as incense” where others have “burn” ({1:9}). Hebrew has the same word for “sin” and “sin offering,” '
               'and the context shows which it is ({4:3}). The Hebrew for “scapegoat” is “Azazel” ({16:8}).'),
         same('The word for “perfect” at {1:3!}, for example, is “whole” at {3:9!} (see the footnote at {Genesis 6:9}).'),
-        numbers(('6:1', '6:30')),
+        NUMBERS,
     ],
     'numbers': [
         hebrew('The words at {25:19}, for example, are in the BHS but not in the WTT. The Septuagint and others have them in {26:1!}.'),
@@ -115,7 +129,7 @@ NOTES = {
               'for Rimmon Perez ({33:19}).'),
         same('At {29:1}, for example, others have “blowing the trumpets” or “shouting” for “blasting,” since “the word can mean these '
              'different things depending on context.”'),
-        numbers(('16:36', '17:13'), ('29:40', '30:16')),
+        NUMBERS,
     ],
     'deuteronomy': [
         hebrew('At {2:9}, for example, the “not” in “Do not harass Moab” is from the Ginsburg edition. The BHS and the WTT have “to.”'),
@@ -125,7 +139,7 @@ NOTES = {
               '({32:15}). At {6:5} “your strength” is more literally “your very” or “your exceedingly.”'),
         names('Some names are translated, like “White” for Laban, “Reeds” for Suph, and “Enough of Gold” for Dizahab, all in {1:1}.'),
         same('The word for “words” at {4:21}, for example, is the word for the ten “things” at {4:13}.'),
-        numbers(('12:32', '13:18'), ('22:30', '23:25'), ('29:1', '29:29')),
+        NUMBERS,
     ],
     'joshua': [
         hebrew('The Greek title is “Joshua Nun.”'),
@@ -170,7 +184,7 @@ NOTES = {
               'one man. Goliath\'s height, “six cubits and a span,” is “about 9ft., 8in.” ({17:4}).'),
         names('Some names are translated, like “Fool” for Nabal ({25:3}), “Winepress” for Gath ({5:8}), and “Tooth” for Shen ({7:12}).'),
         same('The word for “discretion” at {21:13}, for example, is “taste” in {Exodus 16:31!}.'),
-        numbers(('20:42', '21:15'), ('23:29', '24:22')),
+        NUMBERS,
     ],
     '2-samuel': [
         hebrew('The Greek title is “2 Kings.” The song in chapter 22 is also Psalm 18, and the footnotes compare the two ({22:1}, '
@@ -181,7 +195,7 @@ NOTES = {
         names('Some names are translated, like “Man of Shame” for Ishbosheth and “Two Camps” for Mahanaim, both in {2:8}, “Lord of '
               'Breakthroughs” for Baal Perazim ({5:20}), and “Serpent” for Nahash ({17:25}).'),
         same('The word for “gazelle” at {1:19}, for example, can also be “beauty” or “glory.”'),
-        numbers(('18:33', '19:43')),
+        NUMBERS,
     ],
     '1-kings': [
         hebrew('The Greek title is “3 Kings.” At {19:18}, for example, the Hebrew has “I left,” and the Septuagint has “I will leave.”'),
@@ -193,7 +207,7 @@ NOTES = {
         names('Some names keep their longer Hebrew form, like “Elijahu” ({17:1}) and “Obadiahu” ({18:3}), and some are translated, like '
               '“Huts” for Succoth ({7:46}).'),
         same('The word for “garrison” at {4:19}, for example, is “pillar” in {Genesis 19:26!}.'),
-        numbers(('4:21', '5:18'), ('22:43', '22:53')),
+        NUMBERS,
     ],
     '2-kings': [
         hebrew('The Greek title is “4 Kings.” Footnotes also compare Chronicles and Isaiah where they tell of the same things ({8:26}, '
@@ -206,7 +220,7 @@ NOTES = {
         names('Some names keep their longer Hebrew form, like “Hezekiahu” ({16:20}), and some are translated, like “Dove” for Jonah '
               '({14:25}) and “Rock Badger” for Shaphan ({22:3}).'),
         same('The word for “letter” at {5:5}, for example, is “book” at {1:18!}.'),
-        numbers(('11:21', '12:21')),
+        NUMBERS,
     ],
     'matthew': [
         greek('At {5:47}, for example, the Majority Text has “friends,” and the other two have “brothers.”'),
@@ -285,30 +299,44 @@ HEBREW_WORDS = re.compile(r'[\u0590-\u05FF]+(?: [\u0590-\u05FF]+)*')
 GREEK_WORDS = re.compile(r'[\u0370-\u03FF\u1F00-\u1FFF]+(?: [\u0370-\u03FF\u1F00-\u1FFF]+)*')
 
 
-def lines(s, name):
-    """The lines of book s as [(what it is about, its HTML), ...], with the links as docs/data writes them ("#ruth-2-1")."""
+def marked(text):
+    """Hebrew and Greek words get their font, and the Hebrew its direction."""
+    text = HEBREW_WORDS.sub(lambda m: f'<span class="he" lang="he" dir="rtl">{m.group()}</span>', text)
+    return GREEK_WORDS.sub(lambda m: f'<span class="gr" lang="grc">{m.group()}</span>', text)
+
+
+def lines(b, d, notes):
+    """The lines of a note as [(what it is about, its HTML), ...], with the links as docs/data writes them ("#ruth-2-1")."""
+    s = b['s']
     def link(m):
         book, c, v, plain = m.groups()
         to = {'Psalm ': 'psalms'}.get(book, book.strip().lower().replace(' ', '-')) if book else s
         return f'<a class="ref" href="#{to}-{c}-{v}{"" if plain else "~fn"}">{book if book and to != s else ""}{c}:{v}</a>'
     out = []
-    for about, text in NOTES[s]:
-        text = VERSE.sub(link, text.replace('{name}', name))
-        text = HEBREW_WORDS.sub(lambda m: f'<span class="he" lang="he" dir="rtl">{m.group()}</span>', text)
-        text = GREEK_WORDS.sub(lambda m: f'<span class="gr" lang="grc">{m.group()}</span>', text)
-        out.append((about, text))
+    for x in notes:
+        about, text = numbers(d) if x is NUMBERS else x
+        out.append((about, marked(VERSE.sub(link, text.replace('{name}', b['n'])))))
     return out
 
 
-def note(b):
-    """b: one of Darwin's books, as docs/data/books.json lists it"""
+def items(lines): return '\n'.join(f'<li><b>{about}</b> {text}</li>' for about, text in lines)
+
+
+def note(b, d):
+    """b: a book, as docs/data/books.json lists it; d: its data"""
+    if not b['d']:
+        start, ul, end = marked(d['intro']).rpartition('</ul>')
+        return start + (items(lines(b, d, [NUMBERS])) + '\n' if b['t'] == 'ot' else '') + ul + end
     return ('<h2>How this book was translated</h2>\n'
             '<p><b>This note is by Claude, not by Darwin Fish.</b> It puts together what he says in his '
             f'<a href="../about/">preface and translation notes</a> and in his footnotes to {b["n"]}. Words in quotation marks are from his '
-            'book.</p>\n<ul>\n' + '\n'.join(f'<li><b>{a}</b> {t}</li>' for a, t in lines(b['s'], b['n'])) + '\n</ul>')
+            'book.</p>\n<ul>\n' + items(lines(b, d, NOTES[b['s']])) + '\n</ul>')
 
 
 if __name__ == '__main__':
-    for s in sys.argv[1:] or NOTES:
-        name = s.replace('-', ' ').title()
-        print(f'\n{name}\n' + '\n'.join('- ' + html.unescape(re.sub(r'<[^>]+>', '', f'{a} {t}')) for a, t in lines(s, name)))
+    D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs', 'data')
+    for b in json.load(open(f'{D}/books.json', encoding='utf-8')):
+        if sys.argv[1:] and b['s'] not in sys.argv[1:]: continue
+        text = note(b, json.load(open(f'{D}/{b["s"]}.json', encoding='utf-8')))
+        text = html.unescape(re.sub(r'<[^>]+>', '', text.replace('<li>', '- ')))
+        print(f'\n{b["n"]}\n' + re.sub(r'\n+', '\n', text))

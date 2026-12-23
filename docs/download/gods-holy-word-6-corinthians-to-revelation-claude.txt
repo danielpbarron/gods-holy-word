@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
 Plain-text edition for loading into an AI or other software
-Generated 2026-12-22 from https://holygods.org
+Generated 2026-12-23 from https://holygods.org
 File 6 of 6: 1 Corinthians to Revelation, Claude's renderings
 
 WHO WROTE WHAT (read this first)
@@ -145,21 +145,18 @@ Footnotes to the title of 1 Corinthians (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of 1 Corinthians:
 
-This is not Darwin Fish's translation. Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 1 Corinthians. What follows is Claude's rendering of 1 Corinthians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 1 Corinthians. This is Claude's rendering of 1 Corinthians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments). Its readings were checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The two agree throughout this letter, and the footnotes say where HF notes that the Majority manuscripts are divided. Cross-references to Darwin's wording follow the October 2026 editions of both volumes. Where the Critical Text (CT) or Received Text (RT) differs in a way that matters, the footnotes say so, as Darwin does.
+How this rendering was made
 
-**Conventions carried over from *God's Holy Word*:**
-
-- **Literal wording.** The Greek word order and articles are kept where English allows. When the Greek has the article with God (ὁ θεός), it reads "the God," as in Darwin's Romans (e.g. Romans 3:25-26).
-- **Names.** Ἰησοῦς (iêsous) is "Joshua," and ἄγγελος (angelos) is "messenger," following his footnotes on Matthew 1:1 and Luke 1:11. χριστῷ Ἰησοῦ is "Christ Joshua" and Ἰησοῦ χριστοῦ is "Joshua Christ," in the Greek order, as in his Romans.
-- **Other set renderings.** ἐκκλησία (ekklêsia) is "assembly," εὐαγγέλιον (euangelion) is "good news," βαπτίζω (baptizô) is "immerse," and ἀδελφοί (adelphoi) is "brethren."
-- **No capitals for divine pronouns,** since the Greek makes no such distinction. In this, and in "the father" and "holy spirit," the rendering follows his Acts and Romans.
-- **Yehvah.** Elsewhere κύριος (kurios) is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans. In Old Testament quotations, κύριος (kurios) "Lord" stands for Yehvah, as Darwin notes on Matthew 22:44. The footnotes give the Hebrew, with Yehvah, and the Septuagint (LXX) where Paul follows it.
-- **Darwin's own Old Testament.** When a quotation comes from Genesis through 2 Kings, the footnote gives his translation of that verse.
-- **Footnotes.** Each gives the Greek word, its transliteration, a rendering, the NKJV and other versions where they differ, and where else it is found. "TT" (this translation) points to a footnote in Darwin's *God's Holy Word*.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments). Its readings were checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The two agree throughout this letter, and the footnotes say where HF notes that the Majority manuscripts are divided. Cross-references to Darwin's wording follow the October 2026 editions of both volumes. Where the Critical Text (CT) or Received Text (RT) differs in a way that matters, the footnotes say so, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows. When the Greek has the article with God (ὁ θεός), it reads “the God,” as in Darwin's Romans (e.g. Romans 3:25-26).
+**Names.** Ἰησοῦς (iêsous) is “Joshua,” and ἄγγελος (angelos) is “messenger,” following his footnotes on Matthew 1:1 and Luke 1:11. χριστῷ Ἰησοῦ is “Christ Joshua” and Ἰησοῦ χριστοῦ is “Joshua Christ,” in the Greek order, as in his Romans.
+**Other set renderings.** ἐκκλησία (ekklêsia) is “assembly,” εὐαγγέλιον (euangelion) is “good news,” βαπτίζω (baptizô) is “immerse,” and ἀδελφοί (adelphoi) is “brethren.”
+**No capitals for divine pronouns,** since the Greek makes no such distinction. In this, and in “the father” and “holy spirit,” the rendering follows his Acts and Romans.
+**Yehvah.** Elsewhere κύριος (kurios) is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans. In Old Testament quotations, κύριος (kurios) “Lord” stands for Yehvah, as Darwin notes on Matthew 22:44. The footnotes give the Hebrew, with Yehvah, and the Septuagint (LXX) where Paul follows it.
+**Darwin's own Old Testament.** When a quotation comes from Genesis through 2 Kings, the footnote gives his translation of that verse.
+**Footnotes.** Each gives the Greek word, its transliteration, a rendering, the NKJV and other versions where they differ, and where else it is found. “TT” (this translation) points to a footnote in Darwin's *God's Holy Word*.
 
 === 1 Corinthians 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-corinthians/1/
@@ -1146,13 +1143,15 @@ Footnotes to the title of 2 Corinthians (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of 2 Corinthians:
 
-This is not Darwin Fish's translation. Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 2 Corinthians. What follows is Claude's rendering of 2 Corinthians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 2 Corinthians. This is Claude's rendering of 2 Corinthians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-**Conventions carried over from *God's Holy Word*:** the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. Quotations from Genesis through 2 Kings are given in Darwin's translation (TT); other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in *God's Holy Word*.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT); other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*.
 
 === 2 Corinthians 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/2-corinthians/1/
@@ -1832,13 +1831,15 @@ Footnotes to the title of Galatians (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Galatians:
 
-This is not Darwin Fish's translation. Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include Galatians. What follows is Claude's rendering of Galatians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include Galatians. This is Claude's rendering of Galatians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-**Conventions carried over from *God's Holy Word*:** the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in *God's Holy Word*; "TT" alone points to his text of a verse. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God").
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === Galatians 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/galatians/1/
@@ -2209,13 +2210,15 @@ Footnotes to the title of Ephesians (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Ephesians:
 
-This is not Darwin Fish's translation. Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include Ephesians. What follows is Claude's rendering of Ephesians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include Ephesians. This is Claude's rendering of Ephesians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-**Conventions carried over from *God's Holy Word*:** the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in *God's Holy Word*; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === Ephesians 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ephesians/1/
@@ -2583,13 +2586,15 @@ Footnotes to the title of Philippians (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Philippians:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include Philippians. What follows is Claude's rendering of Philippians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include Philippians. This is Claude's rendering of Philippians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === Philippians 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/philippians/1/
@@ -2854,13 +2859,15 @@ Footnotes to the title of Colossians (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Colossians:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include Colossians. What follows is Claude's rendering of Colossians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include Colossians. This is Claude's rendering of Colossians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === Colossians 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/colossians/1/
@@ -3108,13 +3115,15 @@ Footnotes to the title of 1 Thessalonians (Claude's rendering, not Darwin Fish's
 
 Introduction to Claude's rendering of 1 Thessalonians:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include 1 Thessalonians. What follows is Claude's rendering of 1 Thessalonians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 1 Thessalonians. This is Claude's rendering of 1 Thessalonians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === 1 Thessalonians 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-thessalonians/1/
@@ -3351,13 +3360,15 @@ Footnotes to the title of 2 Thessalonians (Claude's rendering, not Darwin Fish's
 
 Introduction to Claude's rendering of 2 Thessalonians:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include 2 Thessalonians. What follows is Claude's rendering of 2 Thessalonians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 2 Thessalonians. This is Claude's rendering of 2 Thessalonians, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === 2 Thessalonians 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/2-thessalonians/1/
@@ -3494,13 +3505,15 @@ Footnotes to the title of 1 Timothy (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of 1 Timothy:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include 1 Timothy. What follows is Claude's rendering of 1 Timothy, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 1 Timothy. This is Claude's rendering of 1 Timothy, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === 1 Timothy 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-timothy/1/
@@ -3795,13 +3808,15 @@ Footnotes to the title of 2 Timothy (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of 2 Timothy:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include 2 Timothy. What follows is Claude's rendering of 2 Timothy, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 2 Timothy. This is Claude's rendering of 2 Timothy, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === 2 Timothy 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/2-timothy/1/
@@ -4020,13 +4035,15 @@ Footnotes to the title of Titus (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Titus:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include Titus. What follows is Claude's rendering of Titus, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include Titus. This is Claude's rendering of Titus, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === Titus 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/titus/1/
@@ -4161,13 +4178,15 @@ Footnotes to the title of Philemon (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Philemon:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include Philemon. What follows is Claude's rendering of Philemon, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include Philemon. This is Claude's rendering of Philemon, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === Philemon 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/philemon/1/
@@ -4246,21 +4265,18 @@ Footnotes to the title of Hebrews (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Hebrews:
 
-This is not Darwin Fish's translation. Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include Hebrews. What follows is Claude's rendering of Hebrews, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include Hebrews. This is Claude's rendering of Hebrews, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+
+How this rendering was made
 
 **Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text (2nd edition) and the Robinson-Pierpont Majority Text. This rendering follows the Hodges-Farstad text of Hebrews, checked word by word against the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments) and against both of Hodges-Farstad's apparatuses. The two Majority Text editions agree in Hebrews except in four places (5:4; 6:10; 10:17; 12:24). There the rendering follows Hodges-Farstad, and the footnote gives the Robinson-Pierpont reading. Where Hodges-Farstad's apparatus shows the Majority Text itself divided in a way that changes the English (2:7; 5:4; 6:3; 9:1; 10:9; 10:11; 11:11; 11:26; 12:7; 13:21), the footnote says so. Differences of spelling only (such as Δαβίδ for Δαυίδ, or ἄχρις for ἄχρι) are not noted. Cross-references to Darwin's wording follow the October 28, 2026 editions of both volumes. Where the Critical Text (CT) or Received Text (RT) differs in a way that matters, the footnotes say so, as Darwin does.
-
-**Conventions carried over from *God's Holy Word*:**
-
-- **Literal wording.** The Greek word order and articles are kept where English allows. When the Greek has the article with God (ὁ θεός), it reads "the God," as in Darwin's Romans (e.g. Romans 3:25-26).
-- **Names.** Ἰησοῦς (iêsous) is "Joshua," and ἄγγελος (angelos) is "messenger," following his footnotes on Matthew 1:1 and Luke 1:11.
-- **Other set renderings.** ἐκκλησία (ekklêsia) is "assembly," ἀρχιερεύς (archiereus) is "chief priest," and οἰκουμένη (oikoumenê) is "inhabited world."
-- **No capitals for divine pronouns,** since the Greek makes no such distinction. In this, and in "the father" and "holy spirit," the rendering follows his Acts and Romans.
-- **Yehvah.** Elsewhere κύριος (kurios) is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans. In Old Testament quotations, κύριος (kurios) "Lord" stands for Yehvah, as Darwin notes on Matthew 22:44. The footnotes give the Hebrew, with Yehvah, and the Septuagint (LXX) wherever the writer of Hebrews quotes it.
-- **Darwin's own Old Testament.** When a quotation comes from Genesis through 2 Kings, the footnote gives his translation of that verse, for example 2 Samuel 7:14 at Hebrews 1:5.
-- **Footnotes.** Each gives the Greek word, its transliteration, a rendering, and where else it is found in the New Testament, the LXX or *God's Holy Word*. Where Darwin already footnoted a word that appears in Hebrews, the note points to his footnote.
-
-Verse numbers are in brackets. Chapters 1 and 2 are first, and the rest of the letter follows.
+**Literal wording.** The Greek word order and articles are kept where English allows. When the Greek has the article with God (ὁ θεός), it reads “the God,” as in Darwin's Romans (e.g. Romans 3:25-26).
+**Names.** Ἰησοῦς (iêsous) is “Joshua,” and ἄγγελος (angelos) is “messenger,” following his footnotes on Matthew 1:1 and Luke 1:11.
+**Other set renderings.** ἐκκλησία (ekklêsia) is “assembly,” ἀρχιερεύς (archiereus) is “chief priest,” and οἰκουμένη (oikoumenê) is “inhabited world.”
+**No capitals for divine pronouns,** since the Greek makes no such distinction. In this, and in “the father” and “holy spirit,” the rendering follows his Acts and Romans.
+**Yehvah.** Elsewhere κύριος (kurios) is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans. In Old Testament quotations, κύριος (kurios) “Lord” stands for Yehvah, as Darwin notes on Matthew 22:44. The footnotes give the Hebrew, with Yehvah, and the Septuagint (LXX) wherever the writer of Hebrews quotes it.
+**Darwin's own Old Testament.** When a quotation comes from Genesis through 2 Kings, the footnote gives his translation of that verse, for example 2 Samuel 7:14 at Hebrews 1:5.
+**Footnotes.** Each gives the Greek word, its transliteration, a rendering, and where else it is found in the New Testament, the LXX or *God's Holy Word*. Where Darwin already footnoted a word that appears in Hebrews, the note points to his footnote.
 
 === Hebrews 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/hebrews/1/
@@ -5233,13 +5249,15 @@ Footnotes to the title of James (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of James:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include James. What follows is Claude's rendering of James, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include James. This is Claude's rendering of James, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === James 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/james/1/
@@ -5521,13 +5539,15 @@ Footnotes to the title of 1 Peter (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of 1 Peter:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include 1 Peter. What follows is Claude's rendering of 1 Peter, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 1 Peter. This is Claude's rendering of 1 Peter, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === 1 Peter 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-peter/1/
@@ -5801,13 +5821,15 @@ Footnotes to the title of 2 Peter (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of 2 Peter:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include 2 Peter. What follows is Claude's rendering of 2 Peter, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 2 Peter. This is Claude's rendering of 2 Peter, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === 2 Peter 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/2-peter/1/
@@ -5973,13 +5995,15 @@ Footnotes to the title of 1 John (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of 1 John:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include 1 John. What follows is Claude's rendering of 1 John, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 1 John. This is Claude's rendering of 1 John, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === 1 John 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-john/1/
@@ -6253,13 +6277,15 @@ Footnotes to the title of 2 John (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of 2 John:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include 2 John. What follows is Claude's rendering of 2 John, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 2 John. This is Claude's rendering of 2 John, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === 2 John 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/2-john/1/
@@ -6311,13 +6337,15 @@ Footnotes to the title of 3 John (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of 3 John:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include 3 John. What follows is Claude's rendering of 3 John, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 3 John. This is Claude's rendering of 3 John, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === 3 John 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/3-john/1/
@@ -6373,13 +6401,15 @@ Footnotes to the title of Jude (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Jude:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include Jude. What follows is Claude's rendering of Jude, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include Jude. This is Claude's rendering of Jude, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against an OCR of the Hodges-Farstad (HF) Majority Text in the project files. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. This rendering follows the Robinson-Pierpont Byzantine text (2018 edition with the 2023 adjustments), checked against a scanned copy of the Hodges-Farstad (HF) Majority Text. The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew.
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === Jude 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/jude/1/
@@ -6460,13 +6490,15 @@ Footnotes to the title of Revelation (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Revelation:
 
-**This is not Darwin Fish's translation.** Darwin's God's Holy Word covers Genesis through 2 Kings and Matthew through Romans, and does not include Revelation. What follows is Claude's rendering of Revelation, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include Revelation. This is Claude's rendering of Revelation, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
-Greek text. Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. In Revelation the Majority manuscripts fall into groups more often than elsewhere, and the two Majority editions differ in many places, so this rendering follows the printed Hodges-Farstad (HF) Majority Text (from an OCR in the project files), checked against the Robinson-Pierpont text (2018 edition with the 2023 adjustments). The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+How this rendering was made
 
-Conventions carried over from God's Holy Word: the Greek word order and articles are kept where English allows ("the God" for ὁ θεός); Ἰησοῦς is "Joshua," and "Joshua Christ" or "Christ Joshua" follows the Greek order; ἄγγελος is "messenger," ἐκκλησία "assembly," εὐαγγέλιον "good news," βαπτίζω "immerse"; there are no capitals for divine pronouns, "the father" or "holy spirit"; κύριος is lowercase "lord" ("our lord Joshua Christ," "in lord"), as in Darwin's Romans, except in Old Testament quotations, where "Lord" stands for Yehvah, and the footnotes give the Hebrew. In Revelation, κύριος (kurios) is also "Lord" where it names the God on the throne with an Old Testament title ("the Lord God the Almighty"), as Darwin has "the Lord God" in Luke 1:32 and 1:68; it stays "lord" for Joshua ("lord of lords," "come, lord Joshua"). As in Darwin's Romans, θεοῦ without the article is "God's" ("God's will," Romans 15:32), and τοῦ θεοῦ with it is "of the God" ("the will of the God," Romans 12:2); "of God" stays for persons ("son of God," "heirs of God"). Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. "TT footnote" points to a footnote in God's Holy Word; "TT" alone points to his text of a verse.
-
-Verse numbers are in brackets. A chapter's first verse is marked with the chapter number, as in Darwin's volumes.
+**Greek text.** Darwin translated the Gospels, Acts and Romans from the Hodges-Farstad Majority Text and the Robinson-Pierpont Majority Text. In Revelation the Majority manuscripts fall into groups more often than elsewhere, and the two Majority editions differ in many places, so this rendering follows the printed Hodges-Farstad (HF) Majority Text (from a scanned copy), checked against the Robinson-Pierpont text (2018 edition with the 2023 adjustments). The footnotes say where HF notes that the Majority manuscripts are divided, and where the Critical Text (CT) or Received Text (TR) differs in a way that matters, as Darwin does.
+**Literal wording.** The Greek word order and articles are kept where English allows (“the God” for ὁ θεός). As in Darwin's Romans, θεοῦ without the article is “God's” (“God's will,” Romans 15:32), and τοῦ θεοῦ with it is “of the God” (“the will of the God,” Romans 12:2); “of God” stays for persons (“son of God,” “heirs of God”).
+**Set renderings.** Ἰησοῦς is “Joshua,” and “Joshua Christ” or “Christ Joshua” follows the Greek order; ἄγγελος is “messenger,” ἐκκλησία “assembly,” εὐαγγέλιον “good news,” βαπτίζω “immerse.” There are no capitals for divine pronouns, “the father” or “holy spirit.”
+**“Lord.”** κύριος is lowercase “lord” (“our lord Joshua Christ,” “in lord”), as in Darwin's Romans, except in Old Testament quotations, where “Lord” stands for Yehvah, and the footnotes give the Hebrew. In Revelation, κύριος (kurios) is also “Lord” where it names the God on the throne with an Old Testament title (“the Lord God the Almighty”), as Darwin has “the Lord God” in Luke 1:32 and 1:68; it stays “lord” for Joshua (“lord of lords,” “come, lord Joshua”).
+**Quotations.** Quotations from Genesis through 2 Kings are given in Darwin's translation (TT), word for word from his volumes; other Old Testament passages are quoted from the NKJV. “TT footnote” points to a footnote in *God's Holy Word*; “TT” alone points to his text of a verse.
 
 === Revelation 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/revelation/1/

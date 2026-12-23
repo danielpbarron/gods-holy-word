@@ -33,10 +33,11 @@ Verses are numbered as in English Bibles. Where the Hebrew text has another numb
 the files for AI show one note for the whole stretch of verses, saying where it starts and ends, on every verse of it. Change the
 numbers in `data/` and the words of the note in `heb_shift.py`; `python3 tools/heb_shift.py` lists every note.
 
-Each book's page ends with a note on how it was translated. For Claude's books that is `intro` in `data/<book>.json`. For Darwin's 18
-books it is in `tools/how_translated.py`, so that their data holds nothing but his own work. Those notes are by Claude and say so in
-their first line. They only put together what Darwin says in his preface, translation notes and footnotes, with his words in quotation
-marks, and give plain facts, such as which verses the Hebrew numbers differently. `python3 tools/how_translated.py` prints them.
+Each book's page ends with a note on how it was translated, and `tools/how_translated.py` puts it there. For Claude's books the note is
+`intro` in `data/<book>.json`, and the files for AI have it too. For Darwin's 18 books it is in the tool, so that their data holds nothing
+but his own work. Those notes are by Claude and say so in their first line. They only put together what Darwin says in his preface,
+translation notes and footnotes, with his words in quotation marks, and give plain facts. The line on the verse numbers is never written
+by hand: the tool makes it from the Hebrew numbers in `data/`. `python3 tools/how_translated.py` prints all 66 notes.
 
 Until December 2026 every chapter was a `#` address on the home page (`https://holygods.org/#john-3-16`). Those still work:
 `refs.js` sends them to the chapter's page.
