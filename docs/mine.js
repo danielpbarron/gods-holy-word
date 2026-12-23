@@ -1,6 +1,7 @@
 // Personal bookmarks, highlights and notes (Daniel 2026-12-20). Everything a reader saves stays in their own
 // browser (localStorage "ghw-mine"); nothing is sent anywhere, and no one else can see it.
-// - Select words in Scripture or an article: highlight them (four colors), add a note, or bookmark that line.
+// - Select words in Scripture or an article: highlight them (four colors), add a note, or bookmark that line. The same
+//   bar copies the words ("Copy text") or a link to them.
 // - "Bookmark" beside a page's breadcrumbs saves the whole page.
 // - The My Notes button on the home page (any .mine-link) opens the list of everything saved, with a backup download and
 //   restore (Daniel 2026-12-20: no My Notes link in the header).
@@ -13,6 +14,7 @@
   const RIBBON = '<svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1h9v14L6 11.2 1.5 15z" fill="currentColor"/></svg>';
   const LINK = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.6 9.4a3 3 0 0 0 4.2 0l2.8-2.8a3 3 0 0 0-4.2-4.2L8.2 3.6M9.4 6.6a3 3 0 0 0-4.2 0L2.4 9.4a3 3 0 0 0 4.2 4.2l1.2-1.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
   const LINKTXT = () => matchMedia('(max-width:440px)').matches ? 'Link' : 'Copy link';
+  const PAGES = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 5.5h8v9h-8zM10.5 5.5v-4h-8v9h3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
   const PEN = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14h3l8.5-8.5-3-3L2 11v3zm9.9-12.3 3 3 .8-.8a1 1 0 0 0 0-1.4L14.1.9a1 1 0 0 0-1.4 0l-.8.8z" fill="currentColor"/></svg>';
 
   // ---------- storage ----------
@@ -113,6 +115,53 @@
     if (range.startContainer.parentElement && range.startContainer.parentElement.closest('.notes')) return title() + ', footnotes';
     const v = verseAt(range);
     return v ? title() + ':' + v : title();
+  }
+
+  // ---------- "Copy text" (Daniel 2026-12-23) ----------
+  // The selected words without verse numbers, footnote markers or anything else that is not the text, with poetry
+  // lines and paragraphs kept, and then where they are from: (John 3:16-17). Articles get the words alone.
+  const NOTTEXT = 'script, style, .toggles, .mine-x, .pop, sup.fn, span.v, .chnum, .fnback, .notes a.n';
+  const BLOCK = 'p, div, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, section, article';
+  function copyText(range, r) {
+    const start = range.startContainer.nodeType === 1 ? range.startContainer : range.startContainer.parentElement;
+    const chapter = r.querySelector('.chapter'), notes = !!(chapter && start.closest('.notes'));
+    // on a chapter page only the chapter itself, or only its footnotes when the selection starts in them
+    const part = chapter ? (notes ? start.closest('.notes') : chapter) : r;
+    const w = document.createTreeWalker(part, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+    let out = '', block = null, v = chapter ? verseAt(range) : null, first = null, last = null, n;
+    const used = new Set();
+    while ((n = w.nextNode())) {
+      if (!range.intersectsNode(n)) continue;
+      if (n.nodeType === 1) {
+        if (n.matches('.chapter span.v')) v = n.textContent;
+        else if (n.nodeName === 'BR') out += '\n';
+        continue;
+      }
+      const el = n.parentElement, sup = el.closest('sup');
+      // (some quoted works in the articles keep their own footnote numbers, which are plain raised numbers)
+      if (el.closest(NOTTEXT) || (sup && /^[\s\d,]*$/.test(sup.textContent))) continue;
+      const t = n.data.slice(n === range.startContainer ? range.startOffset : 0, n === range.endContainer ? range.endOffset : undefined).replace(/\s+/g, ' ');
+      if (!t.trim()) { out += t; continue; }
+      const b = el.closest(BLOCK);
+      if (block && b !== block) {
+        // lines of one poem, and a poem and the words that lead into it, are a line apart; the rest a blank line
+        const p = block.closest('.poem'), q = b.closest('.poem');
+        out += p === q ? (p ? '\n' : '\n\n') : p && q ? '\n\n' : '\n';
+      }
+      block = b; out += t;
+      if (notes) used.add(el.closest('li'));
+      else if (chapter && /[\p{L}\p{N}]/u.test(t) && !el.closest('p.h')) { if (first === null) first = v; last = v; }
+    }
+    out = out.replace(/ *\n */g, '\n').replace(/ +/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
+    if (!chapter || !out) return out;
+    const ch = title().replace(/^Psalms /, 'Psalm ');
+    let ref = ch;
+    if (notes) {
+      const li = used.size === 1 ? [...used][0] : null;
+      const at = li ? [...new Set([...li.querySelectorAll('.fnback a')].map(a => (/^\d+:(\d+)/.exec(a.textContent) || [])[1]).filter(Boolean))] : [];
+      ref = li ? 'footnote for ' + ch + (at.length ? ':' + at.join(', ') : '') : ch + ', footnotes';
+    } else if (first) ref += ':' + first + (last !== first ? '-' + last : '');
+    return out + ' (' + ref + ')';
   }
 
   // ---------- drawing saved things on the page ----------
@@ -262,11 +311,11 @@
     // the words as shown in My Notes: without verse numbers and footnote markers
     const cl = range.cloneContents(); cl.querySelectorAll('sup, span.v, .chnum, .mine-x').forEach(x => x.remove());
     const d = cl.textContent.replace(/\s+/g, ' ').trim();
-    sel = {q, d, ref: refLabel(st), v: r.querySelector('.chapter') ? verseAt(st) : null};
+    sel = {q, d, ref: refLabel(st), v: r.querySelector('.chapter') ? verseAt(st) : null, copy: copyText(range, r) || d};
     if (!bar) {
       bar = document.createElement('div'); bar.className = 'mine-bar mine-ui'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Save the selected words');
       bar.innerHTML = COLORS.map(([c, n]) => `<button type="button" class="sw mine-c-${c}" data-hl="${c}" title="Highlight ${n.toLowerCase()}" aria-label="Highlight ${n.toLowerCase()}"></button>`).join('') +
-        `<button type="button" class="tx" data-act="note">${PEN}<span>Note</span></button><button type="button" class="tx" data-act="bm">${RIBBON}<span>Bookmark</span></button><button type="button" class="tx" data-act="link">${LINK}<span>${LINKTXT()}</span></button>`;
+        `<button type="button" class="tx" data-act="note">${PEN}<span>Note</span></button><button type="button" class="tx" data-act="bm">${RIBBON}<span>Bookmark</span></button><button type="button" class="tx" data-act="copy">${PAGES}<span>Copy text</span></button><button type="button" class="tx" data-act="link">${LINK}<span>${LINKTXT()}</span></button>`;
     }
     if (touch) { dock(); return; }
     bar.classList.remove('dock');
@@ -326,6 +375,11 @@
     const it = all().find(x => x.id === card.dataset.id); if (!it) return;
     it.n = e.target.value; put(it);
   });
+  function copy(button, text, label) {
+    const done = ok => { const t = button.querySelector('span'); t.textContent = ok ? 'Copied' : 'Could not copy'; setTimeout(() => { t.textContent = label; }, 1600); };
+    const old = () => { const ta = document.createElement('textarea'); ta.value = text; ta.className = 'mine-ui'; ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (err) {} ta.remove(); done(ok); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => done(true), old); else old();
+  }
   function onTap(e) {
     const t = e.target;
     // selection bar
@@ -334,13 +388,9 @@
       const s = sel;
       if (bb.dataset.hl) { make('h', {q: s.q, d: s.d, c: bb.dataset.hl, ref: s.ref, v: s.v}); getSelection().removeAllRanges(); hideBar(); draw(); }
       else if (bb.dataset.act === 'note') { const it = make('h', {q: s.q, d: s.d, c: 'n', ref: s.ref, v: s.v, fresh: 1}); getSelection().removeAllRanges(); hideBar(); draw(); cardFor(it.id, true); }
-      else if (bb.dataset.act === 'link') {
-        // the link share.js has put in the address bar for this selection (#...~hl=...)
-        const url = location.href;
-        const done = ok => { const t = bb.querySelector('span'); t.textContent = ok ? 'Copied' : 'Could not copy'; setTimeout(() => { if (bar) t.textContent = LINKTXT(); }, 1600); };
-        const old = () => { const ta = document.createElement('textarea'); ta.value = url; ta.className = 'mine-ui'; ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (err) {} ta.remove(); done(ok); };
-        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(() => done(true), old); else old();
-      }
+      else if (bb.dataset.act === 'copy') copy(bb, s.copy, 'Copy text');
+      // the link share.js has put in the address bar for this selection (#...~hl=...)
+      else if (bb.dataset.act === 'link') copy(bb, location.href, LINKTXT());
       else if (bb.dataset.act === 'bm') { make('b', {q: s.q, d: s.d, ref: s.ref, v: s.v}); getSelection().removeAllRanges(); hideBar(); draw(); }
       return;
     }
@@ -455,7 +505,7 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-ui .sw{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.25);padding:0;cursor:pointer;flex:none}
 .mine-ui .sw.on{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--acc2)}
 .mine-bar .tx{gap:5px;padding:0 9px}
-.mine-bar .tx svg{width:12px;height:13px;color:var(--acc2)}.mine-bar .tx[data-act=link] svg{width:14px;height:14px}.mine-ui .sw:hover{border-color:var(--acc)}
+.mine-bar .tx svg{width:12px;height:13px;color:var(--acc2)}.mine-bar .tx[data-act=link] svg,.mine-bar .tx[data-act=copy] svg{width:14px;height:14px}.mine-ui .sw:hover{border-color:var(--acc)}
 .mine-bar.dock{position:fixed;width:max-content}
 .mine-card{width:min(340px,calc(100vw - 16px));padding:10px 12px}
 .mine-card .hd{display:flex;align-items:center;gap:4px;color:var(--mute)}.mine-card .hd b{color:var(--ink)}
@@ -486,7 +536,8 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-panel .ft .btn{min-height:36px;font-size:15px}.mine-panel .msg{font-size:14px;color:var(--mute)}
 html.mine-open{overflow:hidden}
 .mine-toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:40;max-width:min(480px,calc(100vw - 24px));background:var(--acc2);color:#fff;padding:10px 14px;border-radius:var(--r);font:15px/1.4 var(--ui);box-shadow:var(--shade)}
-@media(max-width:440px){.mine-bar{gap:4px;padding:6px;font-size:14px}.mine-bar .sw{width:22px;height:22px}.mine-bar .tx{padding:0 5px;gap:3px}}
+@media(max-width:440px){.mine-bar{gap:4px;padding:6px;font-size:14px}.mine-bar .sw{width:22px;height:22px}.mine-bar .tx{padding:0 6px}.mine-bar .tx svg{display:none}}
+@media(max-width:380px){.mine-bar{gap:3px;padding:6px 5px;font-size:13px}.mine-bar .sw{width:20px;height:20px}.mine-bar .tx{padding:0 4px}}
 @media(max-width:420px){.mine-panel .tabs{gap:0;padding:10px 10px 0}.mine-panel .tabs button{padding:7px 6px;font-size:15px}}
 @media print{.mine-x,.mine-ui{display:none!important}mark.mine-hl{background:none}}
 `;
