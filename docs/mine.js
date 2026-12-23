@@ -235,7 +235,7 @@
     bar.classList.add('dock');
     const vv = window.visualViewport || {offsetTop: 0, offsetLeft: 0, width: innerWidth, height: innerHeight};
     const rects = s.getRangeAt(0).getClientRects(); if (!rects.length) return;
-    const h = bar.offsetHeight, head = document.querySelector('header.top');
+    const h = bar.offsetHeight, head = document.querySelector('header.top .where.on') || document.querySelector('header.top');
     const start = rects[0].top, end = rects[rects.length - 1].bottom;
     const top = Math.max(vv.offsetTop, head ? head.getBoundingClientRect().bottom : 0) + 8;
     const bottom = vv.offsetTop + vv.height - h - 14;
