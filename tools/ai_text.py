@@ -1,262 +1,273 @@
-"""Build one plain-text file of all of God's Holy Word with its footnotes, for loading into an AI.
+# The translation as plain text for loading into an AI: every verse on its own line with its full reference, and each
+# chapter's footnotes after it. tools/ai_files.py writes the files; the text comes from docs/data and the About page.
+#
+#   whole()          all 66 books in one file
+#   whole(True)      Darwin's books only
+#   parts()          the six files, each by one translator and small enough for every AI tool (Daniel 2026-12-22)
+#   by_book()        one file per book; by_book(True) for Darwin's books only
+#
+# Darwin's wording is never changed: only the markup becomes plain text. The footnotes have the numbers that the site shows
+# as roman numerals, so a note can be found in both.
+import functools, html, json, os, re, sys, textwrap
 
-Usage: python3 -I tools/ai_text.py <website clone> <bible.json> <darwin-editions html dir> <out.txt> [--darwin-only]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import addresses, pages
 
-Source of text and notes: the website's docs/data/<book>.json.
-Hebrew that the website shows as images (sprites) in Darwin's notes is put back as Unicode
-from the Discord bot's bible.json (glyph-recovered Hebrew), aligned with darwin-editions' align.py.
-Darwin's wording is not changed: only markup is turned into plain text.
-"""
-import json, re, sys, html, os
-HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
-from ai_align import align, SPRITE
-import addresses
+D, SITE = pages.D, pages.SITE
+FILES = SITE + 'download/'
+BOOKS = json.load(open(f'{D}/data/books.json', encoding='utf-8'))
+RULE = '#' * 72
 
-SITE_URL = 'https://holygods.org/'
-args = [a for a in sys.argv[1:] if not a.startswith('--')]
-DARWIN_ONLY = '--darwin-only' in sys.argv
-REPO, BIBLE, EDHTML, OUT = args
-DATA = os.path.join(REPO, 'docs', 'data')
-BOOKS = json.load(open(os.path.join(DATA, 'books.json')))
-BJ = json.load(open(BIBLE))
-STATS = {'sprites_unicode': 0, 'sprites_left': 0, 'notes': 0, 'verses': 0}
-LEFT = []
+# The six files: first book, last book, file name. Each has one translator, so when Darwin finishes another book it moves
+# to one of his files. A file must stay well under 500,000 words, the most that Gemini Notebook takes.
+PARTS = [('genesis', 'deuteronomy', '1-genesis-to-deuteronomy-darwin'),
+         ('joshua', '2-kings', '2-joshua-to-kings-darwin'),
+         ('1-chronicles', 'song-of-songs', '3-chronicles-to-song-of-songs-claude'),
+         ('isaiah', 'malachi', '4-isaiah-to-malachi-claude'),
+         ('matthew', 'romans', '5-matthew-to-romans-darwin'),
+         ('1-corinthians', 'revelation', '6-corinthians-to-revelation-claude')]
 
-def edition_note(slug, n):
-    p = os.path.join(EDHTML, slug + '.html')
-    if not os.path.exists(p): return None
-    m = re.search(r'<li id="fn%d" value="%d">(.*?)</li>' % (n, n), open(p, encoding='utf-8').read(), re.S)
-    if not m: return None
-    t = re.sub(r'<a href="#r\d+" class="back">.*?</a>', '', m.group(1))
-    return html.unescape(re.sub(r'<[^>]+>', '', t))
+# Darwin's printed volumes give no number to these verses at the end of a chapter: the words are in the verse before.
+# (Those inside a chapter show as a gap in the numbers.)
+JOINED_LAST = {('leviticus', 10): 20, ('1-kings', 19): 21, ('luke', 19): 48, ('john', 7): 53}
 
-def unsprite(h, book, slug, n):
-    """Replace the sprite images in a Darwin note with Unicode Hebrew."""
-    if 'class="hx"' not in h: return h
-    cands = [BJ['notes'].get(book, {}).get(str(n)), edition_note(slug, n)]
-    mp = None
-    for mine in cands:
-        if mine is None: continue
-        mp = align(h, mine)
-        if mp is not None and all(re.search('[\u0590-\u05ff]', mp[i]) for i, s in enumerate(SPRITE.findall(h)) if 'class="hx"' in s):
-            break
-    k = iter(range(10 ** 6))
-    if mp is None or not all(re.search('[\u0590-\u05ff]', mp.get(i, '')) for i, s in enumerate(SPRITE.findall(h)) if 'class="hx"' in s):
-        whole = BJ['notes'].get(book, {}).get(str(n))
-        if whole is not None:
-            strip = lambda t: re.sub(r'[\W_]+', '', re.sub(r'[\u0590-\u05ff]+', '', t))
-            a = strip(re.sub(r'<[^>]+>', '', h)); bb = strip(re.sub(r'\]\([^)]*\)', '', whole))
-            import difflib
-            if difflib.SequenceMatcher(None, a, bb, autojunk=False).ratio() >= 0.97:
-                STATS['whole_note_from_bot'] = STATS.get('whole_note_from_bot', 0) + 1
-                STATS['sprites_unicode'] += h.count('class="hx"')
-                return '\x03' + whole
-    def sub(m):
-        i = next(k); s = m.group(0)
-        if 'class="hx"' not in s: return s
-        if mp is not None and re.search('[\u0590-\u05ff]', mp.get(i, '')):
-            STATS['sprites_unicode'] += 1
-            return mp[i]
-        STATS['sprites_left'] += 1; LEFT.append((book, n))
-        return '[Hebrew word printed as an image in the book]'
-    return SPRITE.sub(sub, h)
 
-def site_link(href):
-    if href.startswith('http'): return href
-    return SITE_URL + href.lstrip('/')
-
-def txt(h, fnmap=None):
-    """Website HTML -> plain text. fnmap renumbers footnote markers."""
-    if h.startswith('\x03'):   # a note taken whole from bible.json (markdown)
-        t = re.sub(r'\\([*_~|`\\\[\]])', r'\1', h[1:])
-        return re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', r'\1 <\2>', t).strip()
-    h = re.sub(r'<a class="back"[^>]*>.*?</a>', '', h)
-    if fnmap is not None:
-        h = re.sub(r'<sup class="fn"><a data-n="(\d+)">\d+</a></sup>', lambda m: '[%d]' % fnmap[int(m.group(1))], h)
-    h = re.sub(r'<span class="v"[^>]*>.*?</span>\s*', '', h)
-    h = re.sub(r'<sup>(.*?)</sup>', r'\1', h)
+def text(h, num=None):
+    """The data's markup as plain text; num gives the number to show for each footnote marker."""
+    if 'class="hx"' in h or re.search(r'[\0-\x08\x0e-\x1f]', h): sys.exit(f'ai_text.py: a picture or a control character stands for a word: {h[:200]!r}')
+    if num:
+        h = pages.MARKER.sub(lambda m: f'[{num[int(m.group(1))]}]', h)
+        h = re.sub(r'(\]</sup>)(?=(?:<[^/][^>]*>)*[^\W\d])', r'\1 ', h)   # a marker that touches the next word
     h = re.sub(r'<br\s*/?>', '\n', h)
-    h = re.sub(r'</?b>', '**', h)
+    h = re.sub(r'</?b>', '**', h).replace('****', '')
     h = re.sub(r'</?i>', '*', h)
-    h = h.replace('****', '')
     def link(m):
         href, inner = m.group(1), re.sub(r'<[^>]+>', '', m.group(2))
-        if href.startswith('../'): href = SITE_URL + href[3:]      # a link on the About page
-        if href.startswith('#') or addresses.is_scripture(href): return inner   # Scripture reference: the reference itself is the text
-        return '%s \x01%s\x02' % (inner, site_link(href))
+        if href.startswith('#'): return inner   # a verse: the reference itself is the text
+        if not href.startswith('http'): href = SITE + href.removeprefix('../')
+        return inner if addresses.is_scripture(href) else f'{inner} \x01{href}\x02'
     h = re.sub(r'<a [^>]*?href="([^"]*)"[^>]*>(.*?)</a>', link, h, flags=re.S)
-    h = re.sub(r'<dt>(.*?)</dt><dd>(.*?)</dd>', r'\n\1: \2', h)
+    h = re.sub(r'<dt>(.*?)</dt><dd>(.*?)</dd>', r'\n\1: \2', h).replace('</dl>', '\n\n')
     h = re.sub(r'</p>\s*<p>', '\n\n', h)
     h = re.sub(r'<h2[^>]*>(.*?)</h2>', r'\n\n\1\n', h)
-    h = re.sub(r'<[^>]+>', '', h)
-    h = html.unescape(h).replace('\x01', '<').replace('\x02', '>')
+    h = html.unescape(re.sub(r'<[^>]+>', '', h)).replace('\x01', '<').replace('\x02', '>')
     h = re.sub(r'[ \t]+', ' ', h)
-    h = re.sub(r' *\n *', '\n', h)
-    return h.strip()
+    return re.sub(r'\n{3,}', '\n\n', re.sub(r' *\n *', '\n', h)).strip()
 
-def wrap_note(label, t):
-    lines = t.split('\n')
-    return '\n'.join([label + ' ' + lines[0]] + ['    ' + l for l in lines[1:] if l.strip()])
 
-def about_text():
-    """Darwin's preface and translation notes, from the About page."""
-    page = open(os.path.join(REPO, 'docs', 'about', 'index.html'), encoding='utf-8').read()
-    m = re.search(r'<h1 class="book">About this site</h1>\s*(?:<p>The <a href="\.\./#welcome">.*?</p>)?(.*?)<h2 class="t">Appendix</h2>', page, re.S)
-    if not m: sys.exit('ai_text.py: the preface was not found in docs/about/index.html')
-    return txt(m.group(1))
+def note(label, t):
+    return label + ' ' + '\n    '.join(l for l in t.split('\n') if l.strip())
 
-def verses_of(h):
-    """Split paragraph/line HTML into [(verse or None, html)]; None = text before the first verse mark."""
-    parts = re.split(r'(<span class="v" id="v\d+">\d+</span>)', h)
-    out = [(None, parts[0])] if parts[0].strip() else []
-    for i in range(1, len(parts), 2):
-        out.append((int(re.search(r'>(\d+)<', parts[i]).group(1)), parts[i + 1]))
-    return out
 
-def render_book(b, out):
-    d = json.load(open(os.path.join(DATA, b['s'] + '.json'), encoding='utf-8'))
-    name, darwin = d['name'], d['src'] == 'darwin'
-    who = ("Darwin Fish (God's Holy Word, A Translation with Footnotes)" if darwin else
+def chapter(b, d, ch, short):
+    """(the title's notes, the chapter's text with its notes)"""
+    name, n = b['n'], ch['n']
+    same, shown = pages.once(ch['notes'])
+    num = {k: i + 1 for i, (k, _) in enumerate(shown)}
+    num.update({k: num[first] for k, first in same.items()})
+    where = {}   # note -> the verses its markers are in
+    def line(h, verse):
+        ref = f'{name} {n}:{verse}' if verse else 'title' if b['s'] == 'psalms' else 'heading'
+        for k in pages.MARKER.findall(h):
+            at = where.setdefault(same.get(int(k), int(k)), [])
+            if ref not in at: at.append(ref)
+        return text(h, num)
+
+    out, verse = [], None
+    for p in ch['paras']:
+        if p['t'] == 'h': out.append('Heading: ' + line(p['h'], None)); continue
+        for i, l in enumerate(p['l'] if p['t'] == 'poem' else [p['h']]):
+            # the words before the first number in a line go on with the verse before
+            before, *verses = re.split(r'<span class="v" id="v(\d+)">\d+</span>', l)
+            if text(before):
+                t = line(before, verse)
+                out.append(f'    {t}' if p['t'] == 'poem' and i else f'{name} {n}:{verse} (continued) {t}')
+            for v, words in zip(verses[::2], verses[1::2]):
+                verse = int(v)
+                out.append(f'{name} {n}:{v} {line(words, verse)}')
+        out.append('')
+
+    title, head = [], ''
+    if n == 1:
+        sub, subnotes = d.get('sub') or ('', [])
+        title = (d.get('title_refs') or []) + (subnotes or [])
+        marks = lambda ks: ''.join(f'[{num[k]}]' for k in ks or [])
+        head = f'Title: {name}{marks(d.get("title_refs"))}'
+        if sub: head += f'\nSubtitle: {text(sub)}{marks(subnotes)}'
+        if title: head += f'\n\nFootnotes to the title of {name} ({short}):\n' + '\n'.join(note(f'[{num[k]}]', text(h)) for k, h in shown if k in title)
+    notes = [note(f'[{num[k]}] ({", ".join(where[k])})', text(h)) for k, h in shown if k not in title]
+    out = [f'=== {name} {n} ({short}) ===', f'Web page: {SITE}{b["s"]}/{n}/', ''] + out
+    if notes: out += [f'Footnotes to {name} {n} ({short}):'] + notes
+    return head, '\n'.join(out).rstrip()
+
+
+def who_short(b):
+    return 'Darwin Fish' if b['d'] else "Claude's rendering, not Darwin Fish's"
+
+
+@functools.cache
+def book(slug):
+    """A whole book as text."""
+    b = next(b for b in BOOKS if b['s'] == slug)
+    d = json.load(open(f'{D}/data/{slug}.json', encoding='utf-8'))
+    who = ("Darwin Fish (God's Holy Word, A Translation with Footnotes)" if b['d'] else
            "Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. "
            "NOT Darwin Fish's translation; not reviewed or approved by him")
-    short = 'Darwin Fish' if darwin else "Claude's rendering, not Darwin Fish's"
-    out.append('\n\n' + '#' * 72)
-    out.append('BOOK: %s' % name)
-    out.append('TRANSLATOR: %s' % who)
-    out.append('#' * 72 + '\n')
-    allnotes = {}
-    for ch in d['chapters']:
-        for n, h in ch['notes']:
-            allnotes[n] = unsprite(h, name, b['s'], n) if darwin else h
-    # title and subtitle with their notes
-    title_refs = list(d.get('title_refs') or [])
-    sub = d.get('sub')
-    sub_refs = list(sub[1]) if sub else []
-    tnotes = title_refs + sub_refs
-    tmap = {n: i + 1 for i, n in enumerate(tnotes)}
-    line = 'Title: %s' % name + ''.join('[%d]' % tmap[n] for n in title_refs)
-    out.append(line)
-    if sub: out.append('Subtitle: %s' % txt(sub[0]) + ''.join('[%d]' % tmap[n] for n in sub_refs))
-    if tnotes:
-        out.append('\nFootnotes to the title of %s (%s):' % (name, short))
-        for n in tnotes:
-            out.append(wrap_note('[%d]' % tmap[n], txt(allnotes[n]))); STATS['notes'] += 1
-    if d.get('intro'):
-        out.append("\nIntroduction to Claude's rendering of %s:\n" % name)
-        out.append(txt(d['intro']))
-    for ch in d['chapters']:
-        c = ch['n']
-        notes = [n for n, _ in ch['notes'] if n not in tmap]
-        fmap = {n: i + 1 for i, n in enumerate(notes)}
-        fmap.update(tmap)
-        out.append('\n=== %s %d (%s) ===\n' % (name, c, short))
-        cur = None
-        for p in ch['paras']:
-            if p['t'] == 'h':
-                out.append('[Heading: %s]' % txt(p['h'], fmap)); continue
-            lines = p['l'] if p['t'] == 'poem' else [p['h']]
-            for li, lh in enumerate(lines):
-                for v, seg in verses_of(lh):
-                    t = txt(seg, fmap)
-                    if not t and v is None: continue
-                    if v is not None:
-                        cur = v; STATS['verses'] += 1
-                        out.append('%s %d:%d %s' % (name, c, v, t))
-                    elif p['t'] == 'poem' and li > 0:
-                        out.append('    ' + t)
-                    else:
-                        out.append('%s %d:%d (continued) %s' % (name, c, cur, t))
-            out.append('')
-        if notes:
-            out.append('Footnotes to %s %d (%s):' % (name, c, short))
-            for n in notes:
-                out.append(wrap_note('[%d]' % fmap[n], txt(allnotes[n]))); STATS['notes'] += 1
+    short = who_short(b)
+    out = [f'{RULE}\nBOOK: {b["n"]}\nTRANSLATOR: {who}\nWeb page: {SITE}{slug}/\n{RULE}']
+    chapters = [chapter(b, d, ch, short) for ch in d['chapters']]
+    out.append(chapters[0][0])
+    if d.get('intro'): out.append(f"Introduction to Claude's rendering of {b['n']}:\n\n{text(d['intro'])}")
+    return '\n\n'.join(out + [t for _, t in chapters])
 
-HEADER = """GOD'S HOLY WORD
-A Translation with Footnotes
-Plain-text edition for loading into an AI or other software
-Generated {date} from https://holygods.org
 
-WHO WROTE WHAT (read this first)
-- DARWIN FISH translated Genesis through 2 Kings (from the Hebrew) and Matthew through Romans
-  (from the Greek Majority Text), with all the footnotes in those books. This is his translation,
-  "God's Holy Word, A Translation with Footnotes" (Copyright (c) 2024 by Darwin Fish), from the
-  October 28, 2026 editions of both volumes.
-{claude_line}
-- Every book below starts with a "TRANSLATOR:" line, and every chapter heading and footnote list
-  names its translator again, so the author is never in doubt.
+def joined(books):
+    """The verses that Darwin's printed volumes leave without a number, and the numbers they print twice."""
+    gaps, twice = [], []
+    for b in books:
+        if not b['d']: continue
+        d = json.load(open(f'{D}/data/{b["s"]}.json', encoding='utf-8'))
+        for ch in d['chapters']:
+            last = 0
+            for v in map(int, pages.VERSE.findall(' '.join(pages.para(p) for p in ch['paras']))):
+                if v == last: twice.append(f'{b["n"]} {ch["n"]}:{v}')
+                gaps += [(b['n'], ch['n'], x, last) for x in range(last + 1, v)]
+                last = v
+            end = JOINED_LAST.get((b['s'], ch['n']))
+            if end == last + 1: gaps.append((b['n'], ch['n'], end, last))
+    out = ''
+    if gaps:
+        out += ("VERSES JOINED IN DARWIN FISH'S BOOK\nIn these places the printed book gives no separate number to a verse; its words are part of the\n"
+                'verse before it, and are kept that way here:\n' + '\n'.join(f'- {n} {c}:{v} is within {n} {c}:{w}' for n, c, v, w in gaps))
+    if twice:
+        out += '\n' * bool(out) + 'These verse numbers are printed twice in his book, and stand twice here: ' + ', '.join(twice) + '.'
+    return out
 
-Permission and contact (from Darwin Fish's book): "This book or parts thereof may be reproduced in
+
+def bullets(*items):
+    return '\n'.join(textwrap.fill(x, 100, initial_indent='- ', subsequent_indent='  ', break_long_words=False, break_on_hyphens=False)
+                     for x in items if x)
+
+
+DARWIN_BOOK = '"God\'s Holy Word, A Translation with Footnotes" (Copyright (c) 2024 by Darwin Fish)'
+DARWIN = (f'DARWIN FISH translated Genesis through 2 Kings (from the Hebrew) and Matthew through Romans (from the Greek Majority Text), '
+          f'with all the footnotes in those books. This is his translation, {DARWIN_BOOK}, from the October 28, 2026 editions of both volumes.')
+CLAUDE = ("CLAUDE (an AI made by Anthropic) wrote the renderings of the other books, 1 Chronicles through Malachi and 1 Corinthians through "
+          "Revelation, with their footnotes, following the conventions of Darwin Fish's translation as closely as possible. THESE ARE NOT "
+          'DARWIN FISH\'S TRANSLATION. He has not reviewed or approved them, and they must never be quoted or cited as his work.')
+EVERY = ('Every book below starts with a "TRANSLATOR:" line, and every chapter heading and footnote list names its translator again, '
+         'so the author is never in doubt.')
+PERMISSION = """Permission and contact (from Darwin Fish's book): "This book or parts thereof may be reproduced in
 any form so long as it is faithful to the text, and author and his contact information are included."
 Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA. 1-800-HOW-TRUE.
-www.atruechurch.info . www.800howtrue.com
+www.atruechurch.info . www.800howtrue.com"""
 
-HOW THIS FILE IS LAID OUT
-- Each book begins with a line of # signs, then "BOOK:", "TRANSLATOR:", the title and its footnotes.
-- Each chapter begins with a line like "=== Genesis 1 (Darwin Fish) ===".
-- Each verse is on its own line and starts with its full reference, e.g. "Genesis 1:2 And the earth was formless[6] ...".
-  A blank line marks a paragraph break. "(continued)" marks a verse that runs on into a new paragraph.
-  In poetry, each verse line after the first is indented by four spaces.
-- Footnote markers are numbers in square brackets, e.g. [3]. They start again at 1 in every chapter.
-  The footnotes follow each chapter under "Footnotes to <Book> <chapter>".
-- Hebrew and Greek are Unicode text. Hebrew is stored in logical (reading) order.
-- *Asterisks* mark italics and **double asterisks** mark bold, as in the printed footnotes.
-- Scripture references in footnotes are plain text; the verses they name are in this translation.
-- Links are written as <https://...>. Articles by Darwin Fish point to their copies on holygods.org
-  (originals at atruechurch.info).
 
-VERSES JOINED IN DARWIN FISH'S BOOK
-In these places the printed book gives no separate number to a verse; its words are part of the
-verse before it, and are kept that way here:
-{merged}
+def layout(books):
+    """How to read the file, with examples from its first book."""
+    b = books[0]
+    name, short = b['n'], who_short(b)
+    words = re.search(rf'^{name} 1:3 (.*)', book(b['s']), re.M).group(1)
+    words = ' '.join(re.sub(r'\[\d+\]', '', words).split()[:4]).rstrip(',.;:')
+    return 'HOW THIS FILE IS LAID OUT\n' + bullets(
+        'Each book begins with a line of # signs, then "BOOK:", "TRANSLATOR:", the title and its footnotes.',
+        f'Each chapter begins with a line like "=== {name} 1 ({short}) ===". The next line is the address of its web page, '
+        f'{SITE}{b["s"]}/1/. Add # and a number for one verse: {SITE}{b["s"]}/1/#3 is {name} 1:3. When you quote a verse, you can '
+        'link to it this way.',
+        f'Each verse is on its own line and starts with its full reference, e.g. "{name} 1:3 {words} ...". A blank line marks a '
+        'paragraph break. "(continued)" marks a verse that runs on into a new paragraph. In poetry, each verse line after the first '
+        'is indented by four spaces.',
+        'Footnote markers are numbers in square brackets, e.g. [3]. They start again at 1 in every chapter (in chapter 1 the title\'s '
+        f'notes come first), and the web page shows the same numbers as roman numerals. The footnotes follow each chapter under '
+        f'"Footnotes to {name} 1" and so on, each with its number and the verse it belongs to: "[3] ({name} 1:1) ...". A note that '
+        'belongs to several verses is listed once.',
+        'Hebrew and Greek are Unicode text. Hebrew is stored in logical (reading) order.',
+        '*Asterisks* mark italics and **double asterisks** mark bold, as in the printed footnotes.',
+        'Scripture references in footnotes are plain text; the verses they name are in this translation.',
+        'Links are written as <https://...>. Articles by Darwin Fish point to their copies on holygods.org (originals at atruechurch.info).',
+        any(not b['d'] for b in books) and '"TT" in the footnotes of Claude\'s renderings means Darwin Fish\'s translation.')
 
-ABOUT DARWIN FISH'S TRANSLATION (from holygods.org)
 
-{about}
+@functools.cache
+def about():
+    """Darwin's preface and translation notes, from the About page."""
+    page = open(f'{D}/about/index.html', encoding='utf-8').read()
+    m = re.search(r'<h1 class="book">About this site</h1>\s*(?:<p>The <a href="\.\./#welcome">.*?</p>)?(.*?)<h2 class="t">Appendix</h2>', page, re.S)
+    if not m: sys.exit('ai_text.py: the preface was not found in docs/about/index.html')
+    return "ABOUT DARWIN FISH'S TRANSLATION (from holygods.org)\n\n" + text(m.group(1))
 
-{claude_about}
-"""
 
-CLAUDE_LINE = """- CLAUDE (an AI made by Anthropic) wrote the renderings of the other books, 1 Chronicles through
-  Malachi and 1 Corinthians through Revelation, with their footnotes, following the conventions of
-  Darwin Fish's translation as closely as possible. THESE ARE NOT DARWIN FISH'S TRANSLATION. He has
-  not reviewed or approved them, and they must never be quoted or cited as his work."""
-CLAUDE_ABOUT = """ABOUT CLAUDE'S RENDERINGS
+def front(date, scope, who, books, more=''):
+    """The top of a file."""
+    whose = {b['d'] for b in books}
+    title = ('A Translation with Footnotes' if len(whose) == 2 else 'A Translation with Footnotes, by Darwin Fish' if whose == {True} else
+             "Claude's renderings in the style of Darwin Fish's translation")
+    return '\n\n'.join(x for x in (
+        f"GOD'S HOLY WORD\n{title}\nPlain-text edition for loading into an AI or other software\n"
+        f'Generated {date} from https://holygods.org\n{scope}',
+        'WHO WROTE WHAT (read this first)\n' + bullets(*who, EVERY), more, PERMISSION, layout(books), joined(books)) if x)
 
-The books Darwin has not yet translated (1 Chronicles through Malachi, and 1 Corinthians through
-Revelation) are Claude's renderings, written to follow the conventions of his translation as closely as
-possible: the Hebrew and Greek word order, "Gods" for אֱלֹהִים, "Yehvah," "Joshua," lowercase pronouns for
-God, and footnotes on the original words in his manner. Each book opens with a note on how it was made.
-They are not Darwin Fish's translation and should not be quoted as his work."""
 
-def main():
-    import datetime
-    out = []
-    books = [b for b in BOOKS if b.get('d') or not DARWIN_ONLY]
-    per = {}
-    for b in books:
-        mark = len(out); render_book(b, out); per[b['s']] = (b, out[mark:])
-    order = {b['n']: i for i, b in enumerate(BOOKS)}
-    def key(k):
-        bk, cv = k.rsplit(' ', 1); c, v = cv.split(':'); return (order[bk], int(c), int(v))
-    merged = '\n'.join('- %s is within %s %s' % (k, k.rsplit(' ', 1)[0], v) for k, v in sorted(BJ['merged'].items(), key=lambda kv: key(kv[0])))
-    head = HEADER.format(date=datetime.date.today().isoformat(),
-                         claude_line=CLAUDE_LINE if not DARWIN_ONLY else
-                         "- This file holds only Darwin Fish's books.",
-                         about=about_text(), merged=merged, claude_about=CLAUDE_ABOUT if not DARWIN_ONLY else '')
-    contents = 'CONTENTS\n' + '\n'.join('- %s (%s)' % (b['n'], 'Darwin Fish' if b.get('d') else "Claude's rendering") for b in books)
-    text = head.rstrip() + '\n\n' + contents + '\n' + '\n'.join(out).rstrip() + '\n\n[End of file]\n'
-    text = re.sub(r'\n{3,}', '\n\n', text)
-    open(OUT, 'w', encoding='utf-8').write(text)
-    # one file per book, each with the short header (who wrote what, permission, layout)
-    bydir = os.path.splitext(OUT)[0] + '-by-book'
-    os.makedirs(bydir, exist_ok=True)
-    short = head.split('ABOUT DARWIN FISH')[0].split('VERSES JOINED')[0].rstrip()
-    for i, b in enumerate(books):
-        _, lines = per[b['s']]
-        bt = short + '\n\nThis file holds one book: %s.\n' % b['n'] + '\n'.join(lines).rstrip() + '\n\n[End of file]\n'
-        open(os.path.join(bydir, '%02d-%s.txt' % (i + 1, b['s'])), 'w', encoding='utf-8').write(re.sub(r'\n{3,}', '\n\n', bt))
-    print(STATS, 'left:', LEFT[:20], 'bytes', len(text.encode()))
+def contents(books):
+    return 'CONTENTS\n' + '\n'.join(f'- {b["n"]} ' + ('(Darwin Fish)' if b['d'] else "(Claude's rendering)") for b in books)
 
-main()
+
+def body(books):
+    return '\n\n\n'.join(book(b['s']) for b in books) + '\n\n[End of file]\n'
+
+
+def whole(date, darwin_only=False):
+    books = [b for b in BOOKS if b['d'] or not darwin_only]
+    scope = ("This file holds Darwin Fish's 18 books: Genesis to 2 Kings and Matthew to Romans." if darwin_only else
+             "This file holds all 66 books: Darwin Fish's 18, and Claude's renderings of the other 48.")
+    who = [DARWIN, "This file holds only Darwin Fish's books." if darwin_only else CLAUDE]
+    return '\n\n'.join([front(date, scope, who, books), about(), contents(books)]) + '\n\n\n' + body(books)
+
+
+def by_book(date, darwin_only=False):
+    """{file name: text}"""
+    out = {}
+    for i, b in enumerate(b for b in BOOKS if b['d'] or not darwin_only):
+        who = [DARWIN, "This file holds only Darwin Fish's translation." if darwin_only else CLAUDE]
+        out[f'{i + 1:02}-{b["s"]}.txt'] = front(date, f'This file holds one book: {b["n"]}.', who, [b]) + '\n\n\n' + body([b])
+    return out
+
+
+def part_books(part):
+    slugs = [b['s'] for b in BOOKS]
+    books = BOOKS[slugs.index(part[0]):slugs.index(part[1]) + 1]
+    if len({b['d'] for b in books}) != 1 or books[0]['d'] != part[2].endswith('-darwin'):
+        sys.exit(f'ai_text.py: {part[2]} must have one translator; change PARTS')
+    return books
+
+
+def part_name(part):
+    books = part_books(part)
+    return f'{books[0]["n"]} to {books[-1]["n"]}'
+
+
+def parts(date):
+    """{file name: text}"""
+    n, word = len(PARTS), {5: 'five', 6: 'six', 7: 'seven', 8: 'eight'}[len(PARTS)]
+    his = [i + 1 for i, p in enumerate(PARTS) if part_books(p)[0]['d']]
+    his = ', '.join(map(str, his[:-1])) + f' and {his[-1]}'
+    out = {}
+    for i, part in enumerate(PARTS):
+        books = part_books(part)
+        listing = f'THE {word.upper()} FILES\nThe whole Bible comes in {word} files, each by one translator:\n' + '\n'.join(
+            f'{j + 1}. {part_name(p)} ({"Darwin Fish" if part_books(p)[0]["d"] else "Claude"})' + (', this file' if p is part else '')
+            + f'\n   {FILES}gods-holy-word-{p[2]}.txt' for j, p in enumerate(PARTS)
+        ) + f"\nOther sizes, and Darwin Fish's articles: {FILES}start-here.txt"
+        if books[0]['d']:
+            who = [f'DARWIN FISH translated every book in this file and wrote its footnotes. This is his translation, {DARWIN_BOOK}, '
+                   'from the October 28, 2026 editions.',
+                   'The books that Darwin Fish has not translated are in the files marked "Claude" below. Those are Claude\'s renderings. '
+                   'They are NOT his translation, and must never be quoted or cited as his.']
+        else:
+            who = ['CLAUDE (an AI made by Anthropic) wrote the renderings of every book in this file, with their footnotes, following the '
+                   "conventions of Darwin Fish's translation as closely as possible. THEY ARE NOT DARWIN FISH'S TRANSLATION. He has not "
+                   'reviewed or approved them, and they must never be quoted or cited as his work.',
+                   f'DARWIN FISH translated Genesis through 2 Kings and Matthew through Romans, in files {his} below: {DARWIN_BOOK}.']
+        scope = f'File {i + 1} of {n}: {part_name(part)}, ' + ("Darwin Fish's translation" if books[0]['d'] else "Claude's renderings")
+        out[f'gods-holy-word-{part[2]}.txt'] = '\n\n'.join([front(date, scope, who, books, listing), about(), contents(books)]) + '\n\n\n' + body(books)
+    return out
