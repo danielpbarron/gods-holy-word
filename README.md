@@ -22,6 +22,9 @@ into each page (change the markup or the menu's links there), `docs/header.js` o
 the styles are in `style.css`. After changing any page, style or script, run `python3 tools/cachebust.py`: it rewrites the
 shared parts of every page and refreshes the `?v=` stamps, so browsers load the new files.
 
+The fonts, colors, corners, buttons and note boxes are set once, at the top of `style.css`, and used by the reader, the
+articles (`docs/atc/article.css`) and My Notes (`docs/mine.js`). New styles should use those variables, not their own fonts or colors.
+
 On chapter pages, the bar with the book and chapter that stays under the header is `whereBar` in `app.js`.
 
 The site is live at https://holygods.org. Cloudflare Workers builds it from `main` on every push
