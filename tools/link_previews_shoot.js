@@ -11,7 +11,7 @@ const SHEET = { left: 90, top: 56, border: 22 };        // desk to the left/righ
 // wider, because its verse card starts below the picture's edge at 840.
 const pageW = p => p === '/index.html' ? 1000 : 840;
 const shotW = W - 2 * SHEET.left - 2 * SHEET.border, shotH = H - SHEET.top - SHEET.border;
-const FONTS = ['600 16px "Source Sans 3"', '400 16px Literata', '700 34px "Cormorant Garamond"', '300 40px "Josefin Sans"'];
+const FONTS = ['600 16px "Source Sans 3"', '400 16px Literata', '600 24px "Josefin Sans"', '300 40px "Josefin Sans"'];
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json',
   '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.gif': 'image/gif', '.webp': 'image/webp',

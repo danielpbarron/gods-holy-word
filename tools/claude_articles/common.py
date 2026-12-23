@@ -197,18 +197,9 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>{tab} · God's Holy Word</title>
 <link href="data:," rel="icon"/>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&amp;family=Noto+Serif+Hebrew:wght@400&amp;family=Noto+Serif:wght@400&amp;family=Source+Sans+3:wght@400;600&amp;family=Josefin+Sans:wght@300;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&amp;family=Noto+Serif+Hebrew:wght@400&amp;family=Noto+Serif:wght@400&amp;family=Source+Sans+3:wght@400;600&amp;family=Josefin+Sans:wght@300;600&amp;display=swap" rel="stylesheet"/>
 <link href="../../style.css" rel="stylesheet"/>
 <link href="../../atc/article.css" rel="stylesheet"/>
-<style>
-.art .body h2{{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;margin:32px 0 8px}}
-.art .body ol.qnotes{{list-style:none;margin:8px 0 0;padding:8px 0 0;border-top:1px solid var(--rule);font-size:14px;font-weight:400;text-align:left}}
-.art .body ol.qnotes li{{display:flex;gap:8px;margin:0 0 6px}}.art .body ol.qnotes li>a.n{{text-decoration:none;min-width:1.6em}}
-.art .body ol.qnotes p{{margin:0}}
-.art .body blockquote.tp p{{font-style:italic}}
-.art .note-box{{display:block;border:1px solid var(--rule);border-radius:6px;padding:10px 14px;font-size:15px;color:var(--mute)}}
-.art .byline{{font-size:14px;color:var(--mute);margin:-4px 0 16px}}
-</style>
 </head>
 <body>
 <header class="top"><div class="bar">

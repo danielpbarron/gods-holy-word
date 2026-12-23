@@ -105,7 +105,7 @@ TEMPLATE = '''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · A True Church · God's Holy Word</title>
 <link rel="icon" href="data:,">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Noto+Serif+Hebrew:wght@400&family=Noto+Serif:wght@400&family=Source+Sans+3:wght@400;600&family=Josefin+Sans:wght@300;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Noto+Serif+Hebrew:wght@400&family=Noto+Serif:wght@400&family=Source+Sans+3:wght@400;600&family=Josefin+Sans:wght@300;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="article.css">
 </head>
@@ -127,20 +127,20 @@ TEMPLATE = '''<!DOCTYPE html>
 </body>
 </html>
 '''
-CSS = '''.art .body p.endnote a.n{font-family:system-ui,sans-serif;font-size:14px;font-weight:600;color:var(--acc2);margin-right:4px;text-decoration:none}
+CSS = '''.art .body p.endnote a.n{font-family:var(--ui);font-size:14px;font-weight:600;color:var(--acc2);margin-right:4px;text-decoration:none}
 .art .notes li:target,.art .body p.endnote:target,.art .body sup.fn a:target{background:var(--hi);border-radius:4px}
 .art .body sup.fn a{text-decoration:none}\n.art .body p.endnote,.art .notes li,.art .body sup.fn a{scroll-margin-top:80px}\n.art .notes li>div>:first-child{margin-top:0}.art .notes li>div>:last-child{margin-bottom:0}.art .notes{font-size:15px;text-align:left}.art .body .notes .c,.art .body .notes p,.pop .c{text-align:left}.art .body .notes ol{padding:0;margin:0}.pop p{margin:0 0 8px}.pop p:last-child{margin:0}.pop blockquote{margin:0 0 8px 12px}.art .notes li>div p{margin:0 0 8px}\n.art .notes li>a.n{text-decoration:none}
 .art .body{font-size:17px;line-height:1.7}
 .art .body p{margin:0 0 14px}
 .art .body .c{text-align:center}
 .art .body .l{text-align:left}
-.art .body .big{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;line-height:1.15;font-weight:700;margin:24px 0 8px}
+.art .body .big{display:block;font-family:var(--title);font-size:30px;line-height:1.15;font-weight:700;margin:24px 0 8px}
 .art .body .big .he,.art .body .he.big{font-family:'SBL Hebrew web','SBL Hebrew','Noto Serif Hebrew',serif;font-weight:400}
 .art .body .mid{font-size:19px;font-weight:600}
-.art .body h1,.art .body h2,.art .body h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.15;margin:28px 0 10px}
+.art .body h1,.art .body h2,.art .body h3{font-family:var(--title);line-height:1.15;margin:28px 0 10px}
 .art .body h1{font-size:34px}.art .body h2{font-size:28px}.art .body h3{font-size:23px}
 .art h1.book a.ref{white-space:nowrap}
-.art .body .bigblock{font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;line-height:1.2;font-weight:700}.art .body .small{font-family:inherit;font-size:16px;font-weight:400}
+.art .body .bigblock{font-family:var(--title);font-size:30px;line-height:1.2;font-weight:700}.art .body .small{font-family:inherit;font-size:16px;font-weight:400}
 .art p.sub{text-align:left;font-size:22px;margin:-4px 0 16px;font-style:italic;color:var(--mute)}.art p.sub .he,.art p.sub .gr{font-style:normal}
 .art h1.book.img{text-align:center;margin-bottom:8px}.art h1.book.img img{max-width:100%;height:auto}
 .art .body blockquote{margin:12px 0 16px;padding:4px 0 4px 18px;border-left:3px solid var(--acc)}

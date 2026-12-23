@@ -1,38 +1,48 @@
+/* Shared style (Daniel 2026-12-22). Every page takes its fonts, colors, corners, buttons and note boxes from this block and
+   the "Buttons" and "Note box" rules below, so change them here, not page by page.
+   Fonts: --text Scripture and articles; --title every title, the site name, chapter numbers; --ui everything small.
+   Colors: --acc (navy) links and verse numbers; --acc2 (maroon) footnote markers and saved things; --hi (yellow)
+   highlighting only; --paper buttons and panels; --warn (tan) note boxes; --mute quieter text. */
+:root{--text:Literata,Georgia,serif;--title:'Josefin Sans',system-ui,sans-serif;--ui:'Source Sans 3',system-ui,sans-serif;
+--r:8px;--shade:0 10px 30px -10px rgba(0,0,0,.4)}
 :root{color-scheme:light;
 --bg:light-dark(#a6d396,#14110e);--paper:light-dark(#eef7e8,#1c1814);--ink:light-dark(#000000,#ece6dc);
 --mute:light-dark(#33472c,#a79e90);--acc:light-dark(#06114b,#e39a8a);--acc2:light-dark(#630000,#9fbbe0);
---rule:light-dark(#7fae6d,#352e27);--chip:light-dark(#c3e3b5,#26201b);--warn:light-dark(#f3e6d2,#2b2417);--hi:light-dark(#fff27a,#4a3f17);--tan:light-dark(#c79b67,#3a2e20)}
+--rule:light-dark(#7fae6d,#352e27);--chip:light-dark(#c3e3b5,#26201b);--warn:light-dark(#f3e6d3,#2b2417);--hi:light-dark(#fff27a,#4a3f17);--tan:light-dark(#c79b67,#3a2e20)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Literata,Georgia,serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 var(--text);overflow-x:clip}
 a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 button,input,select{font:inherit;color:inherit}
 /* Site header (Daniel 2026-12-22): one slim plain bar on every page and screen: name left, search and menu buttons right */
 header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
 .bar{position:relative;max-width:1100px;height:56px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:4px}
-.brand{margin-right:auto;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:28px;line-height:1;color:var(--ink);white-space:nowrap}
+.brand{margin-right:auto;padding-top:5px;font-family:var(--title);font-weight:600;font-size:24px;line-height:1;color:var(--ink);white-space:nowrap}
 .brand:hover{text-decoration:none}
-.hbtn{flex:none;width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;border-radius:8px;background:none;cursor:pointer}
+.hbtn{flex:none;width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;border-radius:var(--r);background:none;cursor:pointer}
 .hbtn:hover,.menu-open .hmenu{background:var(--chip)}
 .hmenu,.hclose{margin-right:-10px}
-.hlist{position:absolute;z-index:2;top:calc(100% + 5px);right:16px;min-width:190px;padding:6px;border:1px solid var(--rule);border-radius:10px;background:var(--paper);box-shadow:0 12px 40px -12px rgba(0,0,0,.35);visibility:hidden}
+.hlist{position:absolute;z-index:2;top:calc(100% + 5px);right:16px;min-width:190px;padding:6px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);box-shadow:var(--shade);visibility:hidden}
 .menu-open .hlist{visibility:visible}
-.hlist a{display:block;padding:9px 14px;border-radius:6px;font:600 17px/1.4 'Source Sans 3',system-ui,sans-serif;color:var(--ink)}
+.hlist a{display:block;padding:9px 14px;border-radius:6px;font:600 17px/1.4 var(--ui);color:var(--ink)}
 .hlist a:hover{background:var(--chip);text-decoration:none}
 .bar form{position:absolute;inset:0;padding:0 16px;display:flex;align-items:center;gap:6px;background:var(--bg);visibility:hidden}
 .searching .bar form{visibility:visible}
-.bar input{flex:1;height:40px;padding:0 12px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);font-size:16px}
-.bar [type=submit],.btn{height:40px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);cursor:pointer}
-.bar [type=submit]:hover,.btn:hover{border-color:var(--acc)}
+.bar input{flex:1;height:40px;padding:0 12px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);font-size:16px}
 @media print{header.top{position:static}.hbtn{display:none}}
+/* Buttons: one look everywhere; the second rule is the small size */
+.btn,.bar [type=submit],.pn a,.tg,.mine-pagebm,.mine-bar .tx{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink);font:600 16px/1.3 var(--ui);cursor:pointer}
+.tg,.mine-pagebm,.mine-bar .tx{min-height:30px;padding:0 11px;font-size:14px}
+.btn:hover,.bar [type=submit]:hover,.pn a:hover,.tg:hover,.mine-pagebm:hover,.mine-bar .tx:hover{border-color:var(--acc);text-decoration:none}
+/* Note box: Claude's-rendering label, notes, "did you mean", the correction line at the end of articles */
+.note-box,.claude-label,.dym,.correction{margin:16px 0;padding:12px 16px;border-radius:var(--r);background:var(--warn);color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.18);font:15px/1.55 var(--ui)}
+.claude-label,.correction{text-align:center;text-wrap:balance}
 :focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
 main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 .read{max-width:760px;margin:0 auto}
 /* home */
 .hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center;padding:56px 0 40px}
-.hero h1{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(48px,8vw,84px);line-height:1;margin:0 0 12px;font-weight:700}
-.hero .by{font-size:20px;color:var(--mute);margin:0 0 18px;font-style:italic}
 .hero p{margin:0 0 12px}
 .scroll{position:relative;aspect-ratio:4/3;border-radius:6px;background:var(--paper);border:1px solid var(--rule);box-shadow:0 20px 50px -30px rgba(60,30,10,.5);padding:28px 30px;overflow:hidden;font-size:16px}
 .scroll .he{font-size:34px;display:block;text-align:right;color:var(--acc);margin-bottom:6px}
@@ -42,13 +52,11 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 .legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px;color:var(--mute);margin:8px 0 0}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:1px}
 .dot.d{background:var(--acc)}.dot.c{background:transparent;border:2px solid var(--acc2)}
-h2.t{font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;margin:36px 0 12px;border-bottom:1px solid var(--rule);padding-bottom:6px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
-.bk{display:flex;flex-direction:column;justify-content:center;min-height:56px;padding:8px 12px;border-radius:8px;background:var(--paper);border:1px solid var(--rule);color:var(--ink);border-left:4px solid var(--acc);line-height:1.25}
+.bk{display:flex;flex-direction:column;justify-content:center;min-height:56px;padding:8px 12px;border-radius:var(--r);background:var(--paper);border:1px solid var(--rule);color:var(--ink);border-left:4px solid var(--acc);line-height:1.25}
 .bk.c{border-left:4px dashed var(--acc2)}
 .bk small{color:var(--mute);font-size:13px}
 .bk:hover{text-decoration:none;border-color:var(--acc)}
-.note-box{background:var(--warn);border-left:4px solid var(--acc2);padding:12px 16px;border-radius:6px;font-size:16px;line-height:1.55;margin:16px 0}
 /* book */
 /* Byline line: room under the header bar (22px was too tight, 38px too far: Daniel 2026-12-20) */
 .crumbs{font-size:15px;color:var(--mute);margin:28px 0 6px}
@@ -56,10 +64,8 @@ h2.t{font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;margin:36px 0
    (9px margin + the space above the letters in the line); it breaks between its parts, not inside one (Daniel 2026-12-22) */
 @media(max-width:792px){.read.art .crumbs{margin-top:9px}}
 .crumbs :is(.bp,.upd){display:inline-block}
-h1.book{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(40px,6vw,60px);line-height:1.05;margin:4px 0 6px}
-.sub{font-style:italic;color:var(--mute);font-size:20px;margin:0 0 10px}
 .chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px;margin:16px 0 24px}
-.chs a{display:flex;align-items:center;justify-content:center;height:48px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink)}
+.chs a{display:flex;align-items:center;justify-content:center;height:48px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink)}
 .chs a:hover{border-color:var(--acc);text-decoration:none}
 .intro{font-size:16px;line-height:1.6}.intro h2{font-size:22px;margin:24px 0 8px}
 /* chapter */
@@ -68,28 +74,27 @@ h1.book{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(40px,6vw,
 .chapter .poem{margin:6px 0 16px 1.4em}.chapter .poem div{padding-left:1.6em;text-indent:-1.6em}
 /* chapter number beside an opening poem: 12px gap plus the poem's 1.4em left margin */
 .chapter .chnum.pc{margin-right:37px}
-.chnum{font-family:Literata,Georgia,serif;font-weight:600;font-size:54px;line-height:1;color:var(--acc);float:left;margin:4px 12px 0 0}
-span.v{font-size:12px;font-weight:700;color:var(--acc);vertical-align:super;line-height:0;margin:0 2px 0 3px;font-family:system-ui,sans-serif}
+.chnum{font-family:var(--title);font-weight:300;font-size:3.5em;line-height:.8;color:var(--acc);float:left;margin:.1em 12px 0 0}
+span.v{font-size:13px;font-weight:600;color:var(--acc);vertical-align:super;line-height:0;margin:0 2px 0 3px;font-family:var(--ui)}
 span.v.on{background:var(--hi);border-radius:3px;padding:0 2px}
 .vhi{background:var(--hi)}
-sup.fn{line-height:0;font-size:11px;font-family:system-ui,sans-serif}
+sup.fn{line-height:0;font-size:12px;font-family:var(--ui)}
 sup.fn a{color:var(--acc2);cursor:pointer;padding:0 1px}
 .notes{border-top:1px solid var(--rule);margin-top:28px;padding-top:12px;font-size:15px;line-height:1.6}
-.notes h3{font-size:14px;color:var(--mute);font-weight:600;margin:0 0 8px;font-family:system-ui,sans-serif;text-transform:none}
+.notes h3{font-size:14px;color:var(--mute);font-weight:600;margin:0 0 8px;font-family:var(--ui);text-transform:none}
 .notes ol{list-style:none;padding:0;margin:0}
 .notes li{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:4px;padding:4px 6px;border-radius:6px;overflow-wrap:anywhere}
-.notes li>a.n{font-family:system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--acc2);cursor:pointer;text-align:right;padding-right:6px}
+.notes li>a.n{font-family:var(--ui);font-size:13px;font-weight:600;color:var(--acc2);cursor:pointer;text-align:right;padding-right:6px}
 .notes li.on{background:var(--hi)}
 .pn{display:flex;justify-content:space-between;gap:12px;margin:28px 0 0;flex-wrap:wrap}
-.pn a{padding:10px 16px;border:1px solid var(--rule);border-radius:8px;background:var(--paper)}
+.pn a{color:var(--acc);padding:6px 14px}
 @font-face{font-family:'SBL Hebrew web';src:url(fonts/SBL_Hbrw.ttf) format('truetype');font-display:swap}
 .he{font-family:'SBL Hebrew web','SBL Hebrew','Noto Serif Hebrew',serif;font-size:1.15em}
 .gr{font-family:'Noto Serif','Gentium Plus',serif}
 span.hx{display:inline-block;vertical-align:middle;background-repeat:no-repeat}
 :root[data-theme=dark] span.hx{filter:invert(1)}
-.claude-label{background:var(--warn);border-left:4px dashed var(--acc2);padding:10px 14px;font-size:15px;line-height:1.5;border-radius:6px;margin:12px 0}
-.pop{position:absolute;z-index:9;max-width:min(520px,92vw);background:var(--paper);border:1px solid var(--rule);border-radius:10px;box-shadow:0 12px 40px -12px rgba(0,0,0,.35);padding:12px 14px;font-size:15px;line-height:1.55;max-height:50vh;overflow:auto}
-.pop .n{font-weight:700;color:var(--acc2);margin-right:6px;font-family:system-ui,sans-serif;font-size:13px}
+.pop{position:absolute;z-index:9;max-width:min(520px,92vw);background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--shade);padding:12px 14px;font-size:15px;line-height:1.55;max-height:50vh;overflow:auto}
+.pop .n{font-weight:700;color:var(--acc2);margin-right:6px;font-family:var(--ui);font-size:13px}
 footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;color:var(--mute);font-size:14px;text-align:center}
 .loading{color:var(--mute);padding:40px 0}
 .about p{margin:0 0 14px}.about dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:16px}.about dt{font-weight:700}
@@ -98,10 +103,10 @@ footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;c
 
 .chapter>p:first-of-type{text-indent:0}
 
-.toggles{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 14px;font-family:system-ui,sans-serif}
-.toggles .tg{font:inherit;font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--rule);background:transparent;color:var(--mute);cursor:pointer}
-.toggles .tg[aria-pressed="true"]{background:var(--hi);color:var(--ink,inherit);border-color:var(--acc2)}
-.toggles .tg::before{content:"✓ ";opacity:0}.toggles .tg[aria-pressed="true"]::before{opacity:1}
+.toggles{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:4px 0 18px}
+/* off: no fill and no check mark */
+.tg[aria-pressed="false"]{background:none;color:var(--mute)}
+.tg::before{content:"✓";color:var(--acc);opacity:0}.tg[aria-pressed="true"]::before{opacity:1}
 .hide-v .chapter span.v:not(.on){font-size:0;margin:0;padding:0}
 .hide-fn .chapter sup.fn:not(.on),.hide-fn .chapter sup.fn:not(.on) a,.hide-fn h1.book sup.fn,.hide-fn p.sub sup.fn{font-size:0;margin:0;padding:0}
 .chapter sup.fn.on a{background:var(--hi);border-radius:3px;padding:0 2px}
@@ -110,47 +115,41 @@ span.v.vb{vertical-align:baseline;font-size:13px}
 .art .body a:hover,.art .notes a:hover{text-decoration-thickness:2px;text-decoration-color:var(--acc)}
 .art .body sup.fn a,.art .notes li>a.n,.art .body p.endnote a.n,.art .body a:has(img){text-decoration:none}
 .list .by{font-size:.85em;color:var(--mute);font-style:italic}
-.dcbtn{display:inline-flex;align-items:center;gap:8px;height:auto;min-height:40px;padding:7px 14px;line-height:1.3;text-align:left;color:var(--ink);text-decoration:none!important}.dcbtn .dc{width:20px;height:20px;color:#5865f2;flex:none}
+.dcbtn{gap:8px;padding:7px 14px;text-align:left;text-decoration:none!important}.dcbtn .dc{width:20px;height:20px;color:#5865f2;flex:none}
 
-.read>h1.book:first-child{margin-top:32px}
 /* UI font (Daniel 2026-12-19, sample 1c): byline line, category row, link lists */
-.crumbs,.toc,.list{font-family:'Source Sans 3',system-ui,sans-serif}
+.crumbs,.toc,.list{font-family:var(--ui)}
 .crumbs a,.toc a,.list a{font-weight:600}
 .art .body .toc a,.art .body .list a{text-decoration:none}.art .body .toc a:hover,.art .body .list a:hover{text-decoration:underline}
-/* Section headings (Daniel 2026-12-19, sample g1 with the line in the text's color): Josefin Sans spaced capitals, centered, short line under */
-.read.art .body .sec,.read.about h2.t,.read.books~h2.t,.hero~h2.t,.read.search h2.t{margin:30px 0 12px;font-family:'Josefin Sans',system-ui,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.12em;text-align:center;line-height:1.25;padding-bottom:12px;background:linear-gradient(currentColor,currentColor) center bottom/60px 2px no-repeat;font-size:clamp(24px,5.6vw,32px)}
+/* Section headings on every page (Daniel 2026-12-19, sample g1 with the line in the text's color): Josefin Sans spaced capitals, centered, short line under */
+.read.art .body .sec,h2.t{margin:30px 0 12px;font-family:var(--title);font-weight:600;text-transform:uppercase;letter-spacing:.12em;text-align:center;line-height:1.25;padding-bottom:12px;background:linear-gradient(currentColor,currentColor) center bottom/60px 2px no-repeat;font-size:clamp(24px,5.6vw,32px)}
 .read.art .body .sec :is(.big,.mid,b,strong){font:inherit;display:inline;margin:0;letter-spacing:inherit}
-/* Article titles (Daniel 2026-12-19, sample b2, replacing 6e): Josefin Sans light, centered, large, no lines */
-.read.art h1.book:not(.img),.read.about h1.book,.read.books h1.book,.read.bookpg h1.book,.hero h1,.read.search h1.book{font-family:'Josefin Sans',system-ui,sans-serif;font-weight:300;text-align:center;font-size:clamp(38px,9.4vw,58px);line-height:1.08;margin:12px 0 16px}
-.read.art h1.book:not(.img)+p.sub{text-align:center}
-/* Article subtitles (Daniel 2026-12-19): like the title, a bit smaller and lighter */
-.read.art p.sub,.read.bookpg p.sub,.hero p.by{font-family:'Josefin Sans',system-ui,sans-serif;font-weight:300;font-style:normal;text-align:center;font-size:clamp(28px,7vw,42px);line-height:1.12;color:#3c4f35;margin:-6px 0 18px}
-/* About and Books pages use the article title and heading styles (Daniel 2026-12-19) */
-.read.about h2.t,.read.books~h2.t,.hero~h2.t,.read.search h2.t{border-bottom:0}
+/* Page titles, chapters included (Daniel 2026-12-19, sample b2): Josefin Sans light, centered, large, no lines */
+h1.book:not(.img),.hero h1{font-family:var(--title);font-weight:300;text-align:center;font-size:clamp(38px,9.4vw,58px);line-height:1.08;margin:12px 0 16px}
+/* Subtitles (Daniel 2026-12-19): like the title, a bit smaller and lighter */
+.read p.sub,.hero p.by{font-family:var(--title);font-weight:300;font-style:normal;text-align:center;font-size:clamp(28px,7vw,42px);line-height:1.12;color:var(--mute);margin:-6px 0 18px}
 /* Title right under the header bar (no byline above it) gets more room (Daniel 2026-12-19) */
-:is(.read.art,.read.about,.read.books,.read.bookpg,.read.search)>h1.book:first-child{margin-top:40px}
+.read>h1.book:first-child{margin-top:40px}
 /* Search results (header search box, Daniel 2026-12-19) */
-.read.search .sum{text-align:center;color:var(--mute);font-family:'Source Sans 3',system-ui,sans-serif}
+.read.search .sum{text-align:center;color:var(--mute);font-family:var(--ui)}
 .read.search .go-ref{text-align:center;font-size:18px}
-.read.search .spell{text-align:center;font-family:'Source Sans 3',system-ui,sans-serif;font-size:17px}
+.read.search .spell{text-align:center;font-family:var(--ui);font-size:17px}
 .read.search .spell b{font-style:italic}
-.read.search h2.t{scroll-margin-top:80px}
+.read.search h2.t{scroll-margin-top:72px}
 .hits{list-style:none;margin:0 0 14px;padding:0}
 .hits li{padding:10px 0;border-bottom:1px solid var(--rule)}
-.hits a.vref,.hits a.at{display:block;font-family:'Source Sans 3',system-ui,sans-serif;font-weight:600}
+.hits a.vref,.hits a.at{display:block;font-family:var(--ui);font-weight:600}
 .hits a.vref .dot{margin-right:6px;vertical-align:1px}
 .hits .vt{display:block;margin-top:2px}
 .hits .by{font-size:14px;color:var(--mute)}
-.hits mark{background:#f0c96a80;color:inherit;padding:0 1px;border-radius:2px}
-.read.search .more{display:block;margin:0 auto 20px}
+.hits mark{background:var(--hi);color:inherit;padding:0 1px;border-radius:2px}
+.read.search .more{display:flex;margin:0 auto 20px}
 .read.search .none{color:var(--mute)}
-.read.search .dym{margin:6px 0 18px;padding:14px 16px 4px;background:#f3e6d3;border-radius:6px;box-shadow:0 1px 4px #0002}
-.read.search .dym h3{margin:0 0 4px;font-family:'Josefin Sans',system-ui,sans-serif;font-weight:600;font-size:20px;text-align:center}
-.read.search .dym .dsum{margin:0 0 6px;text-align:center;color:var(--mute);font-family:'Source Sans 3',system-ui,sans-serif;font-size:15px}
+.read.search .dym{margin:6px 0 18px;padding-bottom:4px;font:inherit}
+.read.search .dym h3{margin:0 0 4px;font-family:var(--title);font-weight:600;font-size:20px;text-align:center}
+.read.search .dym .dsum{margin:0 0 6px;text-align:center;color:var(--mute);font-family:var(--ui);font-size:15px}
 .read.search .dym .hits li:last-child{border-bottom:0}
-.hits .alt{display:block;margin-top:3px;font-family:'Source Sans 3',system-ui,sans-serif;font-size:14px;color:var(--mute);font-style:italic}
-[data-theme=dark] .read.search .dym{background:#2a2a22}
-.read.search h1.book{text-align:center}
+.hits .alt{display:block;margin-top:3px;font-family:var(--ui);font-size:14px;color:var(--mute);font-style:italic}
 .dcbtn{white-space:nowrap}.dcbtn .sm{display:none}
 @media(max-width:560px){.dcbtn .lg{display:none}.dcbtn .sm{display:inline}}
 .dcrow{text-align:right}
@@ -161,7 +160,7 @@ span.v.vb{vertical-align:baseline;font-size:13px}
 .blist a.bk{display:flex;flex-direction:row;align-items:baseline;gap:10px;padding:7px 2px;min-height:0;background:none;border:0;border-radius:0;color:var(--ink);line-height:1.4}
 .blist a.bk:hover{text-decoration:none;background:none}.blist a.bk:hover .n{text-decoration:underline}
 .blist a.bk .n{flex:none}.blist a.bk.c .n{font-style:italic}
-.blist a.bk em{font:300 16px 'Josefin Sans',system-ui,sans-serif;font-style:normal;color:var(--mute)}
+.blist a.bk em{font:300 16px var(--title);font-style:normal;color:var(--mute)}
 .blist a.bk i{flex:1;border-bottom:2px dotted var(--rule);transform:translateY(-4px);min-width:16px}
 .blist a.bk small{flex:none;font-size:13px;color:var(--mute)}
 @media(max-width:600px){.blist a.bk{flex-wrap:wrap;row-gap:0}.blist a.bk em{order:3;flex-basis:100%;line-height:1.3}}
@@ -169,9 +168,9 @@ span.v.vb{vertical-align:baseline;font-size:13px}
 /* Chapter list (Daniel 2026-12-19, d1 + e1): number, first words, verse count */
 .chs.chrows{display:block;margin:16px 0 24px}
 .chs.chrows a{display:flex;align-items:flex-start;gap:10px;height:auto;padding:6px 2px;border:0;border-radius:0;background:none;justify-content:flex-start;flex-direction:row;width:auto;min-width:0}
-.chs.chrows a span{flex:none;width:2em;text-align:right;font:300 22px/1.3 'Josefin Sans',system-ui,sans-serif;color:var(--acc)}
-.chs.chrows a em{flex:1;font:300 17px/1.4 'Josefin Sans',system-ui,sans-serif;font-style:normal;color:var(--mute);padding-top:3px}
-.chs.chrows a small{flex:none;padding-top:5px;font:13px 'Source Sans 3',system-ui,sans-serif;color:var(--mute)}
+.chs.chrows a span{flex:none;width:2em;text-align:right;font:300 22px/1.3 var(--title);color:var(--acc)}
+.chs.chrows a em{flex:1;font:300 17px/1.4 var(--title);font-style:normal;color:var(--mute);padding-top:3px}
+.chs.chrows a small{flex:none;padding-top:5px;font:13px var(--ui);color:var(--mute)}
 .chs.chrows a:hover{text-decoration:none}.chs.chrows a:hover em{color:var(--ink)}
 
 /* Legend matches the book list: upright = Darwin, italic = Claude (Daniel 2026-12-19) */
@@ -179,14 +178,14 @@ span.v.vb{vertical-align:baseline;font-size:13px}
 .hero p.aidl{font-size:14px;color:var(--mute)}
 
 /* footnote "↩ back to 2:16" links (Daniel 2026-12-20, mockup a; several markers listed, the one you came from bold) */
-.fnback{margin-left:.7em;vertical-align:middle;font-family:'Source Sans 3',system-ui,sans-serif;font-size:.85em;color:var(--acc);white-space:nowrap}
+.fnback{margin-left:.7em;vertical-align:middle;font-family:var(--ui);font-size:.85em;color:var(--acc);white-space:nowrap}
 .fnback a,.art .notes .fnback a{color:var(--acc);text-decoration:none;cursor:pointer}
 .fnback a:hover{text-decoration:underline}
 .fnback a.cur{font-weight:700}
 /* Book and chapter bar under the site header while a chapter is scrolled (Daniel 2026-12-22; whereBar in app.js) */
 .where{position:absolute;top:calc(100% + 1px);left:0;width:100%;padding:0 16px;border:0;border-bottom:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;visibility:hidden}
 .where.on{visibility:visible}
-.where span{display:block;max-width:760px;margin:0 auto;text-align:left;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:23px;line-height:36px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.where span{display:block;max-width:760px;margin:0 auto;text-align:left;padding-top:3px;font-family:var(--title);font-weight:600;font-size:18px;line-height:33px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .where:focus-visible{outline-offset:-3px}
 html.has-where{scroll-padding-top:108px}
 @media print{.where{display:none}}

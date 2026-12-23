@@ -70,7 +70,7 @@ function home() {
     <p>Darwin Fish translated Genesis through 2 Kings from the Hebrew and Matthew through Romans from the Greek Majority Text, with footnotes on the original words, names and passages. His translation is given here in full, with every footnote.</p>
     <p>The remaining books are Claude's renderings, made from the Hebrew and Greek to follow Darwin's conventions as closely as possible. They are marked on every page and are not Darwin Fish's translation.</p>
     <p class="legend"><span><b>Upright names</b>: Darwin Fish's translation</span><span><b><i>Italic names</i></b>: Claude's rendering in his style</span></p>
-    <p><a class="btn" href="#genesis-1" style="display:inline-flex;align-items:center">Begin at Genesis 1</a> &nbsp; <a href="#matthew-1">Matthew 1</a></p>
+    <p><a class="btn" href="#genesis-1">Begin at Genesis 1</a> &nbsp; <a href="#matthew-1">Matthew 1</a></p>
     <p><a class="btn dcbtn" href="${DISCORD_INVITE}" target="_blank" rel="noopener">${DISCORD_ICON}<span class="lg">Add this translation to your Discord server</span><span class="sm">Add to your Discord server</span></a></p>
     <p class="aidl">For AI: <a href="download/start-here.txt">start here</a>, or download the translation with its footnotes (<a href="download/gods-holy-word-darwin.txt" download>Darwin's books only</a> · <a href="download/gods-holy-word.txt" download>all 66 books</a>) or the articles (<a href="download/gods-holy-word-articles-darwin.txt" download>Darwin's only</a> · <a href="download/gods-holy-word-articles.txt" download>all</a>). <a href="#about">More about the files</a></p>
   </div>
