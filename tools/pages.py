@@ -2,7 +2,8 @@
 # tools can read them and they open without waiting for a script (Daniel 2026-12-22):
 #
 #   docs/<book>/<chapter>/index.html   a chapter, https://holygods.org/john/3/ (a verse is /john/3/#16, its footnotes #16~fn)
-#   docs/<book>/index.html             a book: its chapters, and for Claude's books the note on how it was made
+#   docs/<book>/index.html             a book: its chapters, and a note on how it was translated (tools/how_translated.py) or, for
+#                                      Claude's books, how it was made ("intro" in the data)
 #   docs/books/, docs/home/            only the list of books inside them (between <!--books--> marks); the rest is by hand
 #   docs/refs.js                       only its BOOKS line
 #
@@ -15,7 +16,7 @@
 import glob, html, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import addresses, correction, heb_shift, hostmove, searchbox
+import addresses, correction, heb_shift, hostmove, how_translated, searchbox
 
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs'))
 SITE = 'https://holygods.org/'
@@ -211,9 +212,10 @@ def book(b, d):
         words = re.sub(r'[,;:.]$', '', ' '.join(w[:16])) + '…' if len(w) > 16 else ' '.join(w)
         last = max([int(v) for p in ch['paras'] for v in VERSE.findall(para(p))], default=0)
         rows += f'<a href="{ch["n"]}/"><span>{ch["n"]}</span><em>{esc(words)}</em><small>{f"{last} v." if last else ""}</small></a>'
+    how = how_translated.note(b) if b['d'] else d.get('intro') or ''
     main = (f'<div class="read bookpg" data-page="{s}"><p class="crumbs"><a href="../home/">Home</a> / <a href="../books/">Books</a></p>'
             f'<h1 class="book">{esc(b["n"])}</h1>{sub}{"" if b["d"] else LABEL}'
-            f'<nav class="chs chrows" aria-label="Chapters">{rows}</nav><div class="intro">{links(d.get("intro") or "", (s,))}</div></div>')
+            f'<nav class="chs chrows" aria-label="Chapters">{rows}</nav><div class="intro">{links(how, (s,))}</div></div>')
     n = f'{b["c"]} chapter' + ('' if b['c'] == 1 else 's')
     about = (f"Darwin Fish's translation of {b['n']}, with footnotes. {n}." if b['d'] else
              f"Claude's rendering of {b['n']} in the style of Darwin Fish's translation, with footnotes. {n}. It is not Darwin Fish's translation.")
