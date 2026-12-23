@@ -55,7 +55,7 @@
     if (tk.length && tk[tk.length - 1].startsWith('-')) tk.pop();
     const start = dec(tk[0] || ''), end = tk[1] ? dec(tk[1]) : '';
     const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s*');
-    function locate() {
+    function locate(prefix) {
       const root = document.querySelector('main') || document.body;
       const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentNode.closest('script, style, .toggles') ? 2 : 1 });
       let full = '', map = [], n;
@@ -71,7 +71,8 @@
     }
     let tries = 0;
     (function look() {
-      const r = locate();
+      // the words just before may have changed since the link was made (the top of the page has): then go by the text alone
+      const r = locate(prefix) || (prefix && tries > 2 ? locate('') : null);
       if (!r) { if (++tries < 40) setTimeout(look, 150); return; }
       if (window.CSS && CSS.highlights && window.Highlight) {
         CSS.highlights.set('ghw-share', new Highlight(r));

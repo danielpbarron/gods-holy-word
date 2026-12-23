@@ -3,6 +3,7 @@
 // - As the page is scrolled the row comes to rest under the site header and stays there (position:sticky in style.css), so
 //   the icons never jump. It becomes the title bar: the title shows in it, left of the icons, once the big one has gone
 //   up behind it (Daniel 2026-12-22 and 2026-12-23). Tapping the title there goes back to the top.
+// - On a chapter page the row holds the "Home / Proverbs 3" line instead, and is in its place from the start.
 // Bookmark and Copy link are run by mine.js.
 (() => {
 const page = document.documentElement, bar = document.querySelector('.pagerow'), head = document.querySelector('header.top');
@@ -33,16 +34,18 @@ addEventListener('pageshow', e => {
 });
 
 // ---------- the title bar ----------
-const up = document.createElement('button'), under = document.createElement('div');
+const under = document.createElement('div');
 under.className = 'toggles underbar'; bar.after(under);
-up.className = 'where'; up.type = 'button'; up.title = 'Back to the top';
-const words = title.cloneNode(true); words.querySelectorAll('sup').forEach(x => x.remove());
-up.textContent = read.querySelector('.chapter') ? document.title.split(' · ')[0]
-  : words.textContent.replace(/\s+/g, ' ').trim() || title.querySelector('img')?.alt || document.title.split(' · ')[0];
-up.addEventListener('click', () => scrollTo({top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}));
-bar.prepend(up);
+if (!bar.querySelector('.crumbs')) {
+  const up = document.createElement('button');
+  up.className = 'where'; up.type = 'button'; up.title = 'Back to the top';
+  const words = title.cloneNode(true); words.querySelectorAll('sup').forEach(x => x.remove());
+  up.textContent = words.textContent.replace(/\s+/g, ' ').trim() || title.querySelector('img')?.alt || document.title.split(' · ')[0];
+  up.addEventListener('click', () => scrollTo({top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}));
+  bar.prepend(up);
+}
 function show() {
-  bar.classList.toggle('on', bar.getBoundingClientRect().top < head.getBoundingClientRect().bottom + 1);
+  bar.classList.toggle('on', scrollY > 0 && bar.getBoundingClientRect().top < head.getBoundingClientRect().bottom + 1);
   bar.classList.toggle('named', title.getBoundingClientRect().bottom < bar.getBoundingClientRect().bottom);
 }
 addEventListener('scroll', show, {passive: true});
