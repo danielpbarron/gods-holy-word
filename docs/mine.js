@@ -31,6 +31,7 @@
 
   // ---------- which page is this ----------
   // Chapters and books are kept as "#john-3" and "#john", their addresses when the first notes were saved; articles by their path
+  // (none on the home page, the book list and the search page, which are lists of links)
   function page() {
     const s = document.querySelector('main [data-page]');
     if (s) return '#' + s.dataset.page;
@@ -38,7 +39,7 @@
     const bp = decodeURI(BASE.pathname);
     path = path.startsWith(bp) ? path.slice(bp.length) : path.replace(/^\//, '');
     path = path.replace(/index\.html$/, '');
-    return path === '404.html' || /^((home|books|about|search)\/)?$/.test(path) ? null : path;
+    return path === '404.html' || /^((home|books|search)\/)?$/.test(path) ? null : path;
   }
   const root = () => document.querySelector('main .read');
   const title = () => document.title.replace(/ · (A True Church · )?God's Holy Word$/, '').replace(/^God's Holy Word$/, 'Home');
