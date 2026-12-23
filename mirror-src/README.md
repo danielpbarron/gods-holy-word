@@ -25,7 +25,7 @@ him decide (update the mirror, or keep it as it is).
    - **800howtrue.com**: its home page text or its PDFs (God's Holy Word 1 & 2, Not Taught!, False Teachers) changed.
      Tell Daniel (a new God's Holy Word PDF means the site's Bible text may need updating), then
      `python3 tools/mirror_sync.py accept800`.
-3. Commit docs/ and mirror-src/state.json changes (PR, merge = publish).
+3. Run `python3 tools/link_previews.py` (link preview images; see "Publishing" in the main README), then commit docs/ and mirror-src/state.json changes (PR, merge = publish).
 
 `python3 tools/mirror_sync.py build page.html` writes a preview of a page to /tmp/mirror-sync/build/ without changing docs/.
 
