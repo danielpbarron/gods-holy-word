@@ -18,6 +18,10 @@ XREF = re.compile(r'(\bsee (?:also )?(?:the )?(?:end|foot)notes? )(#?\d{1,3}(?:(
 XPH = re.compile(r'(?P<pre>\s*[;,]?\s*)(?P<open>\()?(?:see (?:also )?(?:the )?(?:end|foot)notes? )(?P<nums>#?\d{1,3}(?:\s*(?:,|&|and)\s*#?\d{1,3})*)(?:\s+(?:above|below))?(?P<close>\s*\))?(?P<dot>\.)?', re.I)
 STOP = re.compile(r'Moodys, OK|HOW-TRUE|^\s*For more on ', re.I)
 
+# pages whose "Endnotes" are only quoted inside an email, so they stay where Darwin put them (blog4: his answer to Anthony
+# Buzzard quotes the first endnote of He Is Holy Gods); taken as the page's own notes they cut the page in two
+QUOTED_NOTES = {'blog4.html'}
+
 def structure(body, soup, found):
     """Gather endnotes into a footnote list styled like the Bible chapters."""
     if not found: return
@@ -626,7 +630,7 @@ def process_file(f, report=None):
         lift_see_also(body)
         JOINED.append((name, join_split_bigs(body)))
         dedupe_title(soup, body, name)
-        got, mx = footnotes(body, soup)
+        got, mx = (0, 0) if name in QUOTED_NOTES else footnotes(body, soup)
         if name != 'contactus.html': drop_contact(body)
         if mx: report.append((name, got, min(mx, len([x for x in soup.select('sup.fn a[href^="#n-"]')]))))
         new = BeautifulSoup(verses(body), 'html.parser')
