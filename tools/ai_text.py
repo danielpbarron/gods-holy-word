@@ -11,6 +11,7 @@ import json, re, sys, html, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from ai_align import align, SPRITE
+import addresses
 
 SITE_URL = 'https://holygods.org/'
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
@@ -81,7 +82,8 @@ def txt(h, fnmap=None):
     h = h.replace('****', '')
     def link(m):
         href, inner = m.group(1), re.sub(r'<[^>]+>', '', m.group(2))
-        if href.startswith('#'): return inner          # Scripture reference: the reference itself is the text
+        if href.startswith('../'): href = SITE_URL + href[3:]      # a link on the About page
+        if href.startswith('#') or addresses.is_scripture(href): return inner   # Scripture reference: the reference itself is the text
         return '%s \x01%s\x02' % (inner, site_link(href))
     h = re.sub(r'<a [^>]*?href="([^"]*)"[^>]*>(.*?)</a>', link, h, flags=re.S)
     h = re.sub(r'<dt>(.*?)</dt><dd>(.*?)</dd>', r'\n\1: \2', h)
@@ -98,9 +100,11 @@ def wrap_note(label, t):
     return '\n'.join([label + ' ' + lines[0]] + ['    ' + l for l in lines[1:] if l.strip()])
 
 def about_text():
-    js = open(os.path.join(REPO, 'docs', 'app.js'), encoding='utf-8').read()
-    m = re.search(r'<h1 class="book">About this site</h1>(.*?)<h2 class="t">Appendix</h2>', js, re.S)
-    return txt(m.group(1)) if m else ''
+    """Darwin's preface and translation notes, from the About page."""
+    page = open(os.path.join(REPO, 'docs', 'about', 'index.html'), encoding='utf-8').read()
+    m = re.search(r'<h1 class="book">About this site</h1>\s*(?:<p>The <a href="\.\./#welcome">.*?</p>)?(.*?)<h2 class="t">Appendix</h2>', page, re.S)
+    if not m: sys.exit('ai_text.py: the preface was not found in docs/about/index.html')
+    return txt(m.group(1))
 
 def verses_of(h):
     """Split paragraph/line HTML into [(verse or None, html)]; None = text before the first verse mark."""
