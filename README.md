@@ -96,6 +96,8 @@ hand.
 - `darwin.py`, `build_darwin_json.py`, `post_darwin.py`: rebuild verses, paragraphs and footnotes.
 - `build_claude_json.py`: converts Claude's rendered books (HTML) into the same format.
 - `refs.py`: links every Scripture reference in the footnotes to its chapter and verse on the site.
+- `note_refs.py`: checks where those links go, reading each note as a whole ("Genesis 3:22; 11:7", "see verse 14", misprinted
+  book names), and with `--write` corrects them. Run it after footnotes are added or rebuilt, and read its list first.
 
 The scripts were run with working files under `/tmp/site`; adjust the paths to rebuild.
 
