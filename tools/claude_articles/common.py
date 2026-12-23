@@ -203,10 +203,7 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
 </head>
 <body>
 <header class="top"><div class="bar">
-<a class="brand" href="../../#home">God's Holy Word</a>
-<a href="../../#books">Books</a>
-<a href="../../#about">About</a>
-<a href="../../atc/articles/">Articles</a>
+<a class="brand" href="../../home/">God's Holy Word</a>
 </div></header>
 <main><div class="read art">
 <p class="crumbs"><a href="../../atc/articles/">Articles</a> · {crumbs}</p>
@@ -230,6 +227,8 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
     import sections as _sections
     page = _sections.mark(page)
     page = whole_range(page)
+    import addresses
+    page = addresses.fix(page)   # from here on "../../#john-3-16" is "../../john/3/#16"
     import byline_parts
     page = byline_parts.mark(page)
     import hostmove

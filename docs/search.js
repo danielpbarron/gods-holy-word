@@ -1,0 +1,266 @@
+// The search page, search/?q=... (Daniel 2026-12-19): the box in every page's header opens it. Every word typed must appear, whole
+// or partial, in any order, in Scripture and in the articles, like Bible Gateway. A reference ("John 3:16") never gets
+// here: refs.js, loaded first, goes to the passage.
+(() => {
+const app = document.getElementById('app');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fold = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ');
+// Text in quotes ("..." or “...”) is one fragment, words in that order (Daniel 2026-12-19), and whole words only
+// (Daniel 2026-12-20: "vessel" in quotes finds vessel, not vessels). Other words are separate and match partly.
+// A term is {t: folded text, w: whole words only}.
+const QUOTE = /["“”„]([^"“”„]*)["“”„]?/g;
+const terms = q => {
+  const out = new Map();
+  for (const m of q.matchAll(QUOTE)) { const t = fold(m[1]).trim(); if (t) out.set('w' + t, {t, w: true}); }
+  // words with an apostrophe (Daniel 2026-12-20: "God's love" matched "Gods"): a possessive finds the word itself,
+  // whole (God's -> God and God's, not Gods); other ones are found as typed (don't)
+  const rest = q.replace(QUOTE, ' ').replace(/[\p{L}\p{N}]+(?:['’‘][\p{L}\p{N}]+)+/gu, m => {
+    const pos = /['’‘]s$/i.test(m), t = fold(pos ? m.slice(0, -2) : m).trim();
+    if (t && !out.has('w' + t)) out.set('w' + t, {t, w: true});
+    return ' ';
+  });
+  for (const t of fold(rest).split(' ')) if (t && !out.has('w' + t)) out.set('p' + t, {t, w: false});
+  return [...out.values()];
+};
+// a search term as a regular expression on the original text (a quoted fragment allows any spaces or punctuation between its words)
+const termRe = ({t, w}) => (w ? '(?<![\\p{L}\\p{N}])' : '') + t.split(' ').map(reEsc).join('[^\\p{L}\\p{N}]+') + (w ? '(?![\\p{L}\\p{N}])' : '');
+// does folded text (padded with a space at each end) contain the term
+const has = (hay, {t, w}) => hay.includes(w ? ' ' + t + ' ' : t);
+let SV = null, SA = null;
+function loadSearch() {
+  if (!SV) SV = fetch(GHW.ROOT + 'data/search-verses.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => ({b: d.b, v: d.v.map(x => [...x, ' ' + fold(x[3]) + ' '])})).catch(e => { SV = null; throw e; });
+  if (!SA) SA = fetch(GHW.ROOT + 'data/search-articles.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => d.map(([u, t, x]) => ({u, t, x, ft: ' ' + fold(t) + ' ', fx: ' ' + fold(x) + ' '}))).catch(e => { SA = null; throw e; });
+  return Promise.all([SV, SA]);
+}
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+// <mark> every place a search word appears (case-insensitive; text is escaped first)
+function marks(text, ts) {
+  if (!ts.length) return esc(text);
+  const re = new RegExp(ts.slice().sort((a, b) => b.t.length - a.t.length).map(termRe).join('|'), 'giu');
+  let out = '', i = 0;
+  for (const m of text.matchAll(re)) { out += esc(text.slice(i, m.index)) + '<mark>' + esc(m[0]) + '</mark>'; i = m.index + m[0].length; }
+  return out + esc(text.slice(i));
+}
+function count(hay, {t, w}) { if (w) t = ' ' + t + ' '; let n = 0, i = 0; while ((i = hay.indexOf(t, i)) >= 0) { n++; i += t.length - (w ? 1 : 0); } return n; }
+// a piece of the article around the first place a search word appears, and that word for a #:~:text= link
+function snippet(x, ts) {
+  const re = new RegExp(ts.map(termRe).join('|'), 'iu');
+  const m = re.exec(x); const at = m ? m.index : 0;
+  let a = Math.max(0, at - 90), z = Math.min(x.length, at + 170);
+  if (a > 0) a = x.indexOf(' ', a) + 1; if (z < x.length) z = Math.max(x.lastIndexOf(' ', z), at + 1);
+  let word = '';
+  if (m) { let s = at, e = at + m[0].length; while (s > 0 && /[\p{L}\p{N}'’]/u.test(x[s - 1])) s--; while (e < x.length && /[\p{L}\p{N}'’]/u.test(x[e])) e++; word = x.slice(s, e); }
+  return {html: (a > 0 ? '… ' : '') + marks(x.slice(a, z), ts) + (z < x.length ? ' …' : ''), word};
+}
+// "Did you mean this verse?" (Daniel 2026-12-20): when this translation has fewer than ALT_UNDER verses with all the
+// words, look for verses that have them in another translation's wording (KJV, KJV in modern words, BSB, YLT, BLB; all public domain), and
+// show those verses in this translation's own text. data/search-alt.json holds, per verse and translation, only the
+// words that translation uses there and this one doesn't (tools/search_alt.py); the reader never sees its text.
+const ALT_UNDER = 5;
+let SALT = null;
+function loadAlt() {
+  if (!SALT) SALT = fetch(GHW.ROOT + 'data/search-alt.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => { const m = d.t.indexOf('KJV (in modern words)'), k = d.t.indexOf('KJV');
+      // the modern-words column holds only what it adds to the KJV's words
+      return {t: d.t, v: d.v.map(row => row.map((x, i) => i === m && row[k] ? row[k] + ' ' + x : x).map(x => x.trim() ? ' ' + x.trim() + ' ' : ''))}; }).catch(e => { SALT = null; throw e; });
+  return SALT;
+}
+// verses (not already found) where every word is in this translation's verse or in one other translation's words for it;
+// quoted phrases count as their separate whole words there, since the word order isn't kept.
+// Ranking (Daniel 2026-12-20, after "the Lord is a man" offered Isaiah 6:11 before Exodus 15:3): the other translations'
+// word order isn't kept, so closeness is judged on this translation's own wording: first the longest run of the search
+// words standing together in order in the verse ("is a man"), then how many search words the verse itself has, then how
+// many translations have them all, then shorter verses.
+// The KJV column holds the whole KJV verse in order, so quoted phrases are checked against it too, and the run counts
+// the longer of this translation's and the KJV's ("the Lord is a man" -> Exodus 15:3 first).
+function run(text, qw) {
+  const sw = text.trim().split(' '); let best = 0;
+  for (let j = 0; j < sw.length; j++) for (let i = 0; i < qw.length; i++) {
+    let k = 0; while (i + k < qw.length && j + k < sw.length && sw[j + k].startsWith(qw[i + k])) k++;
+    if (k > best) best = k;
+  }
+  return best;
+}
+function altHits(V, ALT, ts, skip, q) {
+  const ws = ts.flatMap(t => t.w ? t.t.split(' ').map(x => ({t: x, w: true})) : [t]);
+  const qw = fold(q.replace(/["“”„]/g, ' ')).trim().split(' ');
+  const phrases = ts.filter(t => t.w && t.t.includes(' ')), ki = ALT.t.indexOf('KJV');
+  const out = [];
+  V.v.forEach((x, i) => {
+    if (skip.has(i)) return;
+    const own = ws.map(t => has(x[4], t));
+    if (own.every(Boolean)) return;
+    const row = ALT.v[i], names = [];
+    row.forEach((bag, k) => { if (bag && ws.every((t, j) => own[j] || has(bag, t))) names.push(ALT.t[k]); });
+    // the KJV in modern words has every KJV word, so name it only when the KJV itself didn't match
+    if (names.includes('KJV')) names.splice(names.indexOf('KJV (in modern words)'), names.includes('KJV (in modern words)') ? 1 : 0);
+    if (!names.length) return;
+    const kjv = row[ki] || '';
+    const ph = phrases.filter(t => has(x[4], t) || has(kjv, t)).length;
+    out.push({i, names, ph, r: Math.max(run(x[4], qw), kjv ? run(kjv, qw) : 0), o: own.filter(Boolean).length});
+  });
+  return out.sort((a, b) => b.ph - a.ph || b.r - a.r || b.o - a.o || b.names.length - a.names.length || V.v[a.i][3].length - V.v[b.i][3].length || a.i - b.i);
+}
+// How closely an article matches (Daniel 2026-12-20), best first:
+//  ph   the words as typed, in that order (how many times)
+//  near the most of the words close together (within a stretch about as long as the search, so slightly different
+//       wording, like a verse quoted in another translation, still counts)
+//  ti   words in the title
+//  pos  where that close group first appears, in rough steps (an article that opens with the words is likely about them)
+//  w    the shortest stretch holding every word, in rough steps
+// and last, how often the words appear.
+function closeness(a, ts, q) {
+  const phrase = ts.length > 1 ? fold(q.replace(/["“”„]/g, ' ')).trim() : '';
+  let ph = 0;
+  if (phrase) for (let i = a.fx.indexOf(phrase); i >= 0; i = a.fx.indexOf(phrase, i + 1)) ph++;
+  const ti = ts.filter(t => a.ft.includes(' ' + t.t + (t.w ? ' ' : ''))).length; // words that start a word of the title
+  if (ts.length < 2) return {ph, near: 0, pos: 0, w: 0, ti};
+  // every place each word appears in the body, then the shortest stretch that has one of each
+  const at = [];
+  // here a word counts only where a word starts with it ("he" in "her", not in "the"), so short words don't match everywhere
+  ts.forEach((t, k) => { const n = ' ' + t.t + (t.w ? ' ' : ''); for (let i = a.fx.indexOf(n); i >= 0; i = a.fx.indexOf(n, i + 1)) at.push([i, k]); });
+  if (!at.length) return {ph, near: 0, pos: 0, w: 99, ti};
+  at.sort((x, y) => x[0] - y[0]);
+  const seen = new Array(ts.length).fill(0); let have = 0, best = Infinity;
+  for (let i = 0, j = 0; j < at.length; j++) {
+    if (!seen[at[j][1]]++) have++;
+    while (have === ts.length) { best = Math.min(best, at[j][0] - at[i][0]); if (!--seen[at[i][1]]) have--; i++; }
+  }
+  // the most of the words found together in a stretch about as long as the search (wording that's close but not the same)
+  const span = Math.round(phrase.length * 1.5) + 20; seen.fill(0); have = 0; let near = 0, pos = 0;
+  for (let i = 0, j = 0; j < at.length; j++) {
+    if (!seen[at[j][1]]++) have++;
+    while (at[j][0] - at[i][0] > span) { if (!--seen[at[i][1]]) have--; i++; }
+    if (have > near) { near = have; pos = at[i][0]; }
+  }
+  // pos: where that closest group first appears, in rough steps (an article that opens with the words is likely about them)
+  return {ph, near, pos: Math.ceil(Math.log2(pos / 200 + 1)), w: Math.ceil(Math.log2(best + 2) * 2), ti};
+}
+// Spelling: a typed word (not in quotes, 4+ letters) that's in no verse of this translation and in none of the other
+// translations' words is replaced by the nearest word of this translation (1 letter off, 2 for words of 7+ letters,
+// a swap of two letters counting as 1); see the order below. Returns the new query, the query to show with
+// the changed words in bold, and the original with those words in quotes (quoted words are never changed).
+let VOCAB = null;
+function vocab(V) {
+  if (!VOCAB) { const m = new Map(); for (const x of V.v) for (const w of x[4].trim().split(' ')) if (w) m.set(w, (m.get(w) || 0) + 1); VOCAB = {m, all: ' ' + [...m.keys()].join(' ') + ' '}; }
+  return VOCAB;
+}
+let ALTWORDS = null;
+function dist(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  const d = [...Array(a.length + 1)].map((_, i) => [i, ...Array(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) {
+    let low = Infinity;
+    for (let j = 1; j <= b.length; j++) {
+      const c = a[i - 1] === b[j - 1] ? 0 : 1;
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+      low = Math.min(low, d[i][j]);
+    }
+    if (low > max) return max + 1;
+  }
+  return d[a.length][b.length];
+}
+async function spellFix(V, ts, q) {
+  const vb = vocab(V);
+  let odd = ts.filter(t => !t.w && t.t.length >= 4 && !vb.all.includes(t.t));
+  if (!odd.length) return null;
+  try {
+    if (!ALTWORDS) { const ALT = await loadAlt(); ALTWORDS = ' ' + [...new Set(ALT.v.flatMap(r => r.join(' ').split(' ')))].join(' ') + ' '; }
+    odd = odd.filter(t => !ALTWORDS.includes(t.t));
+  } catch (e) {}
+  if (!odd.length) return null;
+  let nq = q, html = esc(q), orig = q, n = 0;
+  for (const t of odd) {
+    const max = t.t.length >= 7 ? 2 : 1;
+    // nearest first; then same first letter, length closest, and more common. Words used only once or twice (often a
+    // typo in the text itself, like "sheperd" in Mark 6:34) lose to any commoner candidate.
+    let cands = [];
+    for (const [w, c] of vb.m) {
+      const d = dist(t.t, w, max);
+      if (d <= max) cands.push({w, c, k: d * 10 + (w[0] !== t.t[0] ? 5 : 0) + 2 * Math.abs(w.length - t.t.length) - 2 * Math.log(c)});
+    }
+    if (cands.some(x => x.c >= 3)) cands = cands.filter(x => x.c >= 3);
+    if (!cands.length) continue;
+    const best = cands.sort((a, b) => a.k - b.k)[0].w;
+    const re = new RegExp(`(?<![\\p{L}\\p{N}])${reEsc(t.t)}(?![\\p{L}\\p{N}])`, 'giu');
+    if (!re.test(fold(q))) continue;
+    const wre = () => new RegExp(`(?<![\\p{L}\\p{N}])${reEsc(t.t)}(?![\\p{L}\\p{N}])`, 'giu');
+    const cased = m => m[0] !== m[0].toLowerCase() ? best[0].toUpperCase() + best.slice(1) : best;
+    nq = nq.replace(wre(), cased); html = html.replace(wre(), m => '<b>' + esc(cased(m)) + '</b>'); orig = orig.replace(wre(), m => '"' + m + '"'); n++;
+  }
+  return n ? {q: nq, html, orig} : null;
+}
+const SHOW = {v: 100, a: 25, d: 10};
+const asked = () => new URLSearchParams(location.search).get('q') || '';
+let shown = null;
+async function show() {
+  const q = shown = asked();
+  document.title = `${q ? q + ' · ' : ''}Search · God's Holy Word`;
+  const box = document.getElementById('q'); if (document.activeElement !== box) box.value = q;
+  let ts = terms(q), sq = q, spell = '';
+  const top = '<div class="read search"><h1 class="book">Search</h1>';
+  if (!ts.length) { app.innerHTML = top + '<p class="sum">Type words to find in Scripture and the articles, or a reference like Joshua 24:19. Words match partly (vessel also finds vessels); put a word or phrase in quotes to find exactly that ("vessel").</p></div>'; return; }
+  app.innerHTML = top + '<p class="loading">Searching…</p></div>';
+  window.scrollTo(0, 0);
+  let V, A;
+  try { [V, A] = await loadSearch(); } catch (e) { app.innerHTML = top + '<p class="loading">Could not load the search data.</p></div>'; return; }
+  if (asked() !== q) return; // a newer search has started
+  // a word found nowhere is likely misspelled: search the nearest word instead, and say so (Daniel 2026-12-20, "shepard")
+  const fx = await spellFix(V, ts, q);
+  if (asked() !== q) return;
+  if (fx) {
+    sq = fx.q; ts = terms(sq);
+    spell = `<p class="spell">Showing results for <a href="?q=${encodeURIComponent(sq)}">${fx.html}</a>. Search instead for <a href="?q=${encodeURIComponent(fx.orig)}">${esc(fx.orig)}</a>.</p>`;
+  }
+  // Scripture results, closest first (Daniel 2026-12-20): the words as typed, then the longest run of them standing
+  // together in order, then Bible order
+  const qw = fold(sq.replace(/["“”„]/g, ' ')).trim().split(' '), phr = ' ' + qw.join(' ') + ' ';
+  const vh = V.v.filter(x => ts.every(t => has(x[4], t)));
+  if (qw.length > 1) vh.splice(0, vh.length, ...vh.map((x, i) => ({x, i, p: x[4].includes(phr) ? 1 : 0, r: run(x[4], qw)}))
+    .sort((a, b) => b.p - a.p || b.r - a.r || a.i - b.i).map(o => o.x));
+  const ah = A.filter(a => ts.every(t => has(a.ft, t) || has(a.fx, t)))
+    .map(a => ({a, ...closeness(a, ts, sq), s: ts.reduce((n, t) => n + count(a.fx, t) + 20 * count(a.ft, t), 0)}))
+    .sort((p, q) => q.ph - p.ph || q.near - p.near || q.ti - p.ti || p.pos - q.pos || p.w - q.w || q.s - p.s).map(p => p.a);
+  const more = (k, n) => n > SHOW[k] ? `<button type="button" class="btn more" data-more="${k}">Show all ${n.toLocaleString()}</button>` : '';
+  let dh = [];
+  if (vh.length < ALT_UNDER) {
+    try { const ALT = await loadAlt(); if (asked() !== q) return; dh = altHits(V, ALT, ts, new Set(vh.map(x => V.v.indexOf(x))), sq); } catch (e) { dh = []; }
+  }
+  const list = n => n.length < 3 ? n.join(' and ') : n.slice(0, -1).join(', ') + ' and ' + n[n.length - 1];
+  const verse = (x, names) => { const s = V.b[x[0]], [name, , d] = GHW.BOOKS[s];
+    return `<li><a class="vref" href="${GHW.ROOT}${GHW.page(s, x[1], x[2])}"><span class="dot ${d ? 'd' : 'c'}" title="${d ? "Darwin Fish's translation" : "Claude's rendering"}"></span>${esc(name)} ${x[1]}:${x[2]}</a><span class="vt">${marks(x[3], ts)}</span>${names ? `<span class="alt">Your words match this verse in the ${list(names)}.</span>` : ''}</li>`; };
+  const dverse = h => verse(V.v[h.i], h.names);
+  const dym = dh.length ? `<div class="dym"><h3>Did you mean ${dh.length === 1 ? 'this verse' : 'one of these verses'}?</h3><p class="dsum">${vh.length ? 'Few verses' : 'No verses'} in this translation have ${ts.length > 1 ? 'all of ' : ''}those words, but ${dh.length === 1 ? 'this one has' : 'these have'} them in another translation's wording. Shown here as this translation reads.</p><ol class="hits" id="hd">${dh.slice(0, SHOW.d).map(dverse).join('')}</ol>${more('d', dh.length)}</div>` : '';
+  const art = a => { const sn = snippet(a.x, ts);
+    return `<li><a class="at" href="${GHW.ROOT}${a.u}${sn.word ? '#:~:text=' + encodeURIComponent(sn.word) : ''}">${marks(a.t, ts)}</a>${a.u.startsWith('claude/') ? ' <span class="by">(by Claude)</span>' : ''}<span class="vt">${sn.html}</span></li>`; };
+  const plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`;
+  app.innerHTML = top + spell + `<p class="sum"><a href="#" data-jump="s-scripture">${plural(vh.length, 'verse')}</a> and <a href="#" data-jump="s-articles">${plural(ah.length, 'article')}</a> with ${ts.length > 1 ? 'all of ' : ''}${ts.map(t => `“${esc(t.t)}”${t.w ? ' (whole word' + (t.t.includes(' ') ? 's' : '') + ')' : ''}`).join(', ')}</p>
+  <h2 class="t" id="s-scripture">Scripture</h2>${vh.length ? `<ol class="hits" id="hv">${vh.slice(0, SHOW.v).map(x => verse(x)).join('')}</ol>${more('v', vh.length)}` : `<p class="none">No verses found${dh.length ? ' in this translation' : ''}.</p>`}${dym}
+  <h2 class="t" id="s-articles">Articles</h2>${ah.length ? `<ol class="hits" id="ha">${ah.slice(0, SHOW.a).map(art).join('')}</ol>${more('a', ah.length)}` : '<p class="none">No articles found.</p>'}</div>`;
+  app.querySelectorAll('[data-jump]').forEach(l => l.addEventListener('click', e => { e.preventDefault(); document.getElementById(l.dataset.jump).scrollIntoView({block: 'start'}); }));
+  app.querySelectorAll('button[data-more]').forEach(btn => btn.addEventListener('click', () => {
+    const k = btn.dataset.more, all = {v: vh, a: ah, d: dh}[k];
+    document.getElementById('h' + k).insertAdjacentHTML('beforeend', all.slice(SHOW[k]).map({v: x => verse(x), a: art, d: dverse}[k]).join(''));
+    btn.remove();
+  }));
+}
+// A new search from this page's own box keeps the search data that is already loaded
+function find(q) {
+  q = q.trim(); if (!q) return;
+  const to = GHW.ref(q); if (to) { location.href = GHW.ROOT + to; return; }
+  document.getElementById('q').blur();
+  if (q !== asked()) history.pushState(null, '', '?q=' + encodeURIComponent(q));
+  show();
+}
+document.querySelector('header.top form').addEventListener('submit', e => { e.preventDefault(); find(document.getElementById('q').value); });
+app.addEventListener('click', e => {
+  const a = e.target.closest('.spell a'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault(); find(new URLSearchParams(a.search).get('q'));
+});
+addEventListener('popstate', () => { if (asked() !== shown) show(); });
+show();
+})();

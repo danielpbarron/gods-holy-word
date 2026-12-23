@@ -1,0 +1,5 @@
+# Search engines and AI tools are welcome to read everything here.
+User-agent: *
+Allow: /
+
+Sitemap: https://holygods.org/sitemap.xml

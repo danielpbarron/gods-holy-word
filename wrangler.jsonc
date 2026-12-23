@@ -10,9 +10,9 @@
     "binding": "ASSETS",
     // Only these paths go to the Worker; every other request is a plain file from docs/.
     "run_worker_first": ["/trackback/*", "/webmention", "/xmlrpc", "/xmlrpc.php", "/api/*", "/admin/*"],
-    // atc/<name>/ pages are folders with index.html; /atc/<name> redirects to /atc/<name>/
+    // Chapters (john/3/) and articles (atc/<name>/) are folders with index.html; /john/3 redirects to /john/3/
     "html_handling": "auto-trailing-slash",
-    // Missing files get docs/404.html (chapters use #hash routes, so no SPA fallback is needed)
+    // Missing files get docs/404.html, which also finds the passage for addresses like /john/3/16
     "not_found_handling": "404-page"
   },
   // Trackbacks are kept here. Wrangler creates the namespace on the first deploy.

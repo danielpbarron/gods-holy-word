@@ -1,6 +1,6 @@
 // Site header (Daniel 2026-12-22): the magnifying glass opens the search box across the bar, the menu button opens a
 // short list of pages. The markup is written into every page by tools/searchbox.py; the state is the classes
-// "searching" and "menu-open" on header.top (the reader also sets "searching" itself while results are shown).
+// "searching" and "menu-open" on header.top. On the search page the box is open from the start, with what was searched.
 (() => {
   const head = document.querySelector('header.top'); if (!head) return;
   const $ = s => head.querySelector(s), q = $('#q'), find = $('.hfind'), menu = $('.hmenu');
@@ -9,6 +9,9 @@
     setMenu(false);
     head.classList.toggle('searching', open);
     if (open) { q.focus({preventScroll: true}); q.select(); } else find.focus({preventScroll: true});
+  }
+  if (document.documentElement.classList.contains('search-page')) {
+    head.classList.add('searching'); q.value = new URLSearchParams(location.search).get('q') || '';
   }
   find.addEventListener('click', () => setSearch(true));
   $('.hclose').addEventListener('click', () => setSearch(false));
