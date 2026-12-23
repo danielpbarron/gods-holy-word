@@ -52,6 +52,10 @@ function booksGrid() {
   return `<h2 class="t" id="ot">Old Testament</h2><div class="blist">${ot.map(bookCard).join('')}</div>
   <h2 class="t" id="nt">New Testament</h2><div class="blist">${nt.map(bookCard).join('')}</div>`;
 }
+function books() {
+  document.title = "Books · God's Holy Word";
+  app.innerHTML = `<div class="read books"><h1 class="book">Books</h1><p class="legend"><span><b>Upright names</b>: Darwin Fish's translation</span><span><b><i>Italic names</i></b>: Claude's rendering in his style</span></p></div>${booksGrid()}`;
+}
 // Invite link for the God's Holy Word Discord bot. Permissions 274877991936 =
 // View Channels, Send Messages, Send Messages in Threads, Embed Links, Read Message History.
 const DISCORD_APP = '1582534907207483525';
@@ -179,10 +183,12 @@ document.addEventListener('click', e => {
 });
 applyPrefs();
 async function chapter(r) {
-  const b = r.b;
+  const b = r.b, at = location.hash;
   app.innerHTML = '<p class="loading">Loading…</p>';
   let d;
-  try { d = await load(b.s); } catch (e) { app.innerHTML = '<p class="loading">Could not load this book.</p>'; return; }
+  try { d = await load(b.s); } catch (e) {}
+  if (location.hash !== at) return; // the reader went to another page while the book was loading
+  if (!d) { app.innerHTML = '<p class="loading">Could not load this book.</p>'; return; }
   const ch = d.chapters.find(c => c.n === r.c);
   if (!ch) { location.hash = '#' + b.s; return; }
   try { localStorage.setItem('ghw-last', `#${b.s}-${ch.n}`); } catch (e) {}
@@ -605,16 +611,20 @@ function route() {
   document.querySelector('header.top').classList.toggle('searching', r.view === 'search');
   if (r.view === 'search') { searchView(r); return; }
   const box = document.getElementById('q'); if (box && document.activeElement !== box) box.value = '';
-  if (r.view === 'home' || r.view === 'welcome') {
-    const seen = history.state && history.state.view; // only on Back, Forward or refresh, when the browser puts the scroll back
-    (r.view === 'home' ? home : welcome)();
-    if (!seen) { history.replaceState({view: r.view}, ''); window.scrollTo(0, 0); }
+  const page = {home, welcome, books, about}[r.view];
+  if (page) {
+    page();
+    // A new page starts at the top. One reached by Back was marked here when it was new, and opens at the place where the
+    // reader followed a link (saved below); the browser's own try comes too early, before the page is drawn again.
+    const was = history.state || {};
+    if (!was.view || 'y' in was) { window.scrollTo(0, was.y || 0); history.replaceState({view: r.view}, ''); }
   }
-  else if (r.view === 'books') { document.title = "Books · God's Holy Word"; app.innerHTML = `<div class="read books"><h1 class="book">Books</h1><p class="legend"><span><b>Upright names</b>: Darwin Fish's translation</span><span><b><i>Italic names</i></b>: Claude's rendering in his style</span></p></div>${booksGrid()}`; window.scrollTo(0, 0); }
-  else if (r.view === 'about') { about(); window.scrollTo(0, 0); }
   else if (r.view === 'book') { book(r); window.scrollTo(0, 0); }
   else chapter(r);
 }
+document.addEventListener('click', e => {
+  if (history.state && history.state.view && e.target.closest('a[href]')) history.replaceState({...history.state, y: window.scrollY}, '');
+});
 fetch('data/books.json').then(r => r.json()).then(bs => {
   BOOKS = bs; bs.forEach(b => BY[b.s] = b);
   // the header box on other pages sends "?q=..." here
