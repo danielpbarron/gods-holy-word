@@ -47,3 +47,5 @@ for page in exact.skip(glob.glob(f'{D}/**/*.html', recursive=True)):
     if t != s:
         open(page, 'w', encoding='utf-8').write(t); n += 1
 print('pages updated:', n)
+import link_previews
+print('link previews:', link_previews.reminder())
