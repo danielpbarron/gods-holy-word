@@ -147,7 +147,7 @@ for _f in _glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'f
     if _m and _m.group(1) != 'jesse-lee-peterson':
         _who = _m.group(2).replace("\\'", "'").replace('? Pastor', '?: Pastor').split(': ', 1)[1].replace(' On The Fallen State', '')
         _g.append((_who, _m.group(1), _m.group(3).replace("\\'", "'")))
-assert len(_g) == 26, len(_g)
+assert len(_g) == 27, len(_g)
 P('What Peterson\'s guests said is answered in an article for each episode:')
 P('<br>'.join(w + ': ' + FS(n, t) for w, n, t in sorted(_g, key=lambda x: x[0].lower())))
 
