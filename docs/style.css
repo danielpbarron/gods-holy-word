@@ -181,3 +181,11 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 .fnback a,.art .notes .fnback a{color:var(--acc);text-decoration:none;cursor:pointer}
 .fnback a:hover{text-decoration:underline}
 .fnback a.cur{font-weight:700}
+/* Book and chapter bar under the site header while a chapter is scrolled (Daniel 2026-12-22; whereBar in app.js) */
+.where{position:absolute;top:calc(100% + 1px);left:0;width:100%;padding:0 16px;border:0;border-bottom:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;visibility:hidden}
+.where.on{visibility:visible}
+.where span{display:block;max-width:760px;margin:0 auto;text-align:left;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:23px;line-height:36px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.where:focus-visible{outline-offset:-3px}
+html.has-where{scroll-padding-top:112px}
+@media(max-width:760px){html.has-where{scroll-padding-top:160px}}
+@media print{.where{display:none}}
