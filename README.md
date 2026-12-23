@@ -32,8 +32,8 @@ Until December 2026 every chapter was a `#` address on the home page (`https://h
 `refs.js` sends them to the chapter's page.
 
 What the pages do in the browser: `app.js` runs a chapter (footnotes, marking the verse in the address, hiding numbers),
-`search.js` the search page, `refs.js` reads references and old addresses, `share.js` makes links to selected words, and
-`mine.js` is My Notes.
+`search.js` and `near.js` the search page (see "Search"), `refs.js` reads references and old addresses, `share.js` makes links
+to selected words, and `mine.js` is My Notes.
 
 The header is the same on every page: the site name, a search button and a menu button. `tools/searchbox.py` writes it
 into each page (change the markup or the menu's links there), `docs/header.js` opens the search box and the menu, and
@@ -79,6 +79,24 @@ not in the sitemap.
 search and 404 pages and the exact copies of Darwin's files: bookmark, copy link, and, where the page has them, show or hide verse
 numbers and footnote markers. When the page is scrolled the row stops under the site header and becomes the title bar
 (`docs/pagebar.js` and `.pagerow` in `docs/style.css`). `docs/mine.js` runs the first two icons.
+
+## Search (`search/`)
+
+All searching happens in the reader's browser (`docs/search.js`). It loads the text of all verses and articles
+(`data/search-verses.json` and `data/search-articles.json`, rebuilt by `tools/cachebust.py`) and lists those that have every
+word typed. When fewer than five verses do, the box "Did you mean one of these verses?" adds:
+
+- verses that have all the words in another translation's wording, shown as this translation reads. `tools/search_alt.py`
+  makes the data (`data/search-alt.json`) from the KJV, BSB, YLT and BLB.
+- the ten verses closest in meaning, and more behind a button (`docs/near.js`). `tools/search_near.py` makes the data: which
+  words are close in meaning (`data/near/`) and which words other translations have at each place of a verse
+  (`data/search-near.json`). It learns that by lining up how this translation and eight public domain ones (the four above, the
+  ASV, WEB, Darby and Webster) word the same verses. There are no rules for single words; the opening note of the script says
+  how it works.
+
+Both scripts need the source files from the project folder `sources/english`, which are not in this repository, so
+`tools/cachebust.py` doesn't run them. Run them, in that order, after many verses have changed or when a verse is added or
+removed. Use only public domain translations: never the NKJV, the ESV or the Jubilee 2000.
 
 ## Files for AI (`docs/download/`)
 
