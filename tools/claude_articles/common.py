@@ -237,6 +237,8 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
     page = searchbox.add(page)
     import minebox
     page = minebox.add(page)
+    import page_buttons
+    page = page_buttons.add(page)
     import trackbacks
     page = trackbacks.add(page, f'/claude/{slug}/')
     open(f'{OUT}/index.html', 'w', encoding='utf-8').write(page.replace('See als o', 'See also'))

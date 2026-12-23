@@ -33,9 +33,9 @@ header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1p
 .find input{height:44px}
 @media print{header.top{position:static}.hbtn{display:none}}
 /* Buttons: one look everywhere; the second rule is the small size */
-.btn,.bar [type=submit],.pn a,.tg,.mine-pagebm,.mine-bar .tx{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink);font:600 16px/1.3 var(--ui);cursor:pointer}
-.tg,.mine-pagebm,.mine-bar .tx{min-height:30px;padding:0 11px;font-size:14px}
-.btn:hover,.bar [type=submit]:hover,.pn a:hover,.tg:hover,.mine-pagebm:hover,.mine-bar .tx:hover{border-color:var(--acc);text-decoration:none}
+.btn,.bar [type=submit],.pn a,.mine-bar .tx{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink);font:600 16px/1.3 var(--ui);cursor:pointer}
+.mine-bar .tx{min-height:30px;padding:0 11px;font-size:14px}
+.btn:hover,.bar [type=submit]:hover,.pn a:hover,.mine-bar .tx:hover{border-color:var(--acc);text-decoration:none}
 /* Note box: Claude's-rendering label, notes, "did you mean", the correction line at the end of articles and chapters */
 .note-box,.claude-label,.dym,.correction{margin:16px 0;padding:12px 16px;border-radius:var(--r);background:var(--warn);color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.18);font:15px/1.55 var(--ui)}
 .claude-label,.correction{text-align:center;text-wrap:balance}
@@ -70,7 +70,7 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 .crumbs{font-size:15px;color:var(--mute);margin:28px 0 6px}
 /* Articles: where the text sits 16px from the screen's edge, the byline's letters also start 16px under the header bar
    (9px margin + the space above the letters in the line); it breaks between its parts, not inside one (Daniel 2026-12-22) */
-@media(max-width:792px){.read.art .crumbs{margin-top:9px}}
+@media(max-width:792px){.crumbs{margin-top:9px}}
 .crumbs :is(.bp,.upd){display:inline-block}
 .chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px;margin:16px 0 24px}
 .chs a{display:flex;align-items:center;justify-content:center;height:48px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink)}
@@ -115,13 +115,30 @@ footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;c
 
 .chapter>p:first-of-type{text-indent:0}
 
-.toggles{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:4px 0 18px}
-/* off: no fill and no check mark */
-.tg::before{content:"✓";color:var(--acc)}
-.hide-v .tg[data-pref=v],.hide-fn .tg[data-pref=fn]{background:none;color:var(--mute)}
-.hide-v .tg[data-pref=v]::before,.hide-fn .tg[data-pref=fn]::before{opacity:0}
+/* Icon buttons above the title (Daniel 2026-12-23; tools/page_buttons.py, pagebar.js). The row stops under the site header,
+   right where it is, and stays there as the title bar: .on = stopped (line under it), .named = the title shows in it.
+   .underbar is the bar's background from edge to edge. */
+.pagerow{position:sticky;top:57px;z-index:4;display:flex;align-items:center;height:40px;margin:8px 0 0;background:var(--bg)}
+.underbar{position:fixed;top:57px;left:0;right:0;z-index:3;height:41px;background:var(--bg);border-bottom:1px solid var(--rule);visibility:hidden}
+.pagerow.on+.underbar{visibility:visible}
+.read.books{display:contents} /* the row can stay in view down the whole list, not only beside the title */
+.where{flex:1;align-self:stretch;padding:3px 0 0;border:0;background:none;color:var(--ink);text-align:left;font:600 18px/37px var(--title);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;visibility:hidden}
+.named .where{visibility:visible}
+.pagebtns{flex:none;position:relative;display:flex;margin:0 -10px 0 auto;padding-left:8px}
+.pb{flex:none;position:relative;width:44px;height:40px;display:grid;place-items:center;padding:0;border:0;border-radius:var(--r);background:none;color:var(--ink);cursor:pointer}
+@media(hover:hover){.pb:hover{background:var(--chip)}}
+.pb-mark[aria-pressed=true]{color:var(--acc2)}.pb-mark[aria-pressed=true] svg{fill:currentColor}
+/* verses: a blue 1 before a letter; footnotes: a red iv after it, as they stand in the text (Daniel's pick) */
+.pb-v::before,.pb-fn::before{content:"A";font:600 19px/1 var(--ui);transform:translateX(3px)}.pb-fn::before{transform:translateX(-4px)}
+.pb i{position:absolute;top:9px;left:calc(50% - 12px);font:600 13px/1 var(--ui);color:var(--acc)}.pb i::before{content:"1"}
+.pb-fn i{left:calc(50% + 3px);color:var(--acc2)}.pb-fn i::before{content:"iv"}
+/* off: faded, with a line through it */
+.hide-v .pb-v::before,.hide-fn .pb-fn::before,.hide-v .pb-v i,.hide-fn .pb-fn i{opacity:.5}
+.hide-v .pb-v::after,.hide-fn .pb-fn::after{content:"";position:absolute;width:28px;border-top:2px solid currentColor;transform:rotate(-45deg)}
+.pb-tip{position:absolute;z-index:3;top:calc(100% + 6px);right:10px;padding:6px 12px;border-radius:var(--r);background:var(--ink);color:var(--paper);font:600 15px/1.3 var(--ui);white-space:nowrap;box-shadow:var(--shade)}
+.pb-tip:empty{display:none}
 .hide-v .chapter span.v:not(.on){font-size:0;margin:0;padding:0}
-.hide-fn .chapter sup.fn:not(.on),.hide-fn .chapter sup.fn:not(.on) a,.hide-fn h1.book sup.fn,.hide-fn p.sub sup.fn{font-size:0;margin:0;padding:0}
+.hide-fn .chapter sup.fn:not(.on),.hide-fn .chapter sup.fn:not(.on) a,.hide-fn .art sup.fn:not(:has(:target)),.hide-fn .art sup.fn:not(:has(:target)) a,.hide-fn h1.book sup.fn,.hide-fn p.sub sup.fn{font-size:0;margin:0;padding:0}
 .chapter sup.fn.on a{background:var(--hi);border-radius:3px;padding:0 2px}
 span.v.vb{vertical-align:baseline;font-size:13px}
 .art .body a,.art .notes a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;text-decoration-color:color-mix(in srgb,var(--acc) 55%,transparent)}
@@ -191,10 +208,7 @@ h1.book:not(.img){font-family:var(--title);font-weight:300;text-align:center;fon
 .fnback a,.art .notes .fnback a{color:var(--acc);text-decoration:none;cursor:pointer}
 .fnback a:hover{text-decoration:underline}
 .fnback a.cur{font-weight:700}
-/* Book and chapter bar under the site header while a chapter is scrolled (Daniel 2026-12-22; app.js) */
-.where{position:absolute;top:calc(100% + 1px);left:0;width:100%;padding:0 16px;border:0;border-bottom:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;visibility:hidden}
-.where.on{visibility:visible}
-.where span{display:block;max-width:760px;margin:0 auto;text-align:left;padding-top:3px;font-family:var(--title);font-weight:600;font-size:18px;line-height:33px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.where:focus-visible{outline-offset:-3px}
-html.has-where{scroll-padding-top:108px}
-@media print{.where{display:none}}
+@media(max-width:480px){.pb{width:38px}.pagebtns{margin-right:-7px}}
+@media(max-width:350px){.pb{width:34px}.where{font-size:16px}}
+html:has(.pagerow){scroll-padding-top:112px}
+@media print{.pagerow,.underbar{display:none}}

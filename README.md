@@ -73,6 +73,13 @@ Public pages are the welcome page, the Articles list and everything on that list
 redirects, the search page, the 404 page and the exact copies of Darwin's files (`tools/exact.py`) get no preview and are
 not in the sitemap.
 
+## Buttons above the title
+
+`tools/page_buttons.py` (run by `tools/cachebust.py`) writes a row of icons above the title of every page except the home, welcome,
+search and 404 pages and the exact copies of Darwin's files: bookmark, copy link, and, where the page has them, show or hide verse
+numbers and footnote markers. When the page is scrolled the row stops under the site header and becomes the title bar
+(`docs/pagebar.js` and `.pagerow` in `docs/style.css`). `docs/mine.js` runs the first two icons.
+
 ## Files for AI (`docs/download/`)
 
 The translation with its footnotes, and the articles, as plain text for a Claude Project, a ChatGPT Project, Gemini Notebook

@@ -2,7 +2,7 @@
 // browser (localStorage "ghw-mine"); nothing is sent anywhere, and no one else can see it.
 // - Select words in Scripture or an article: highlight them (four colors), add a note, or bookmark that line. The same
 //   bar copies the words ("Copy text") or a link to them.
-// - "Bookmark" beside a page's breadcrumbs saves the whole page.
+// - Two of the icons above a page's title (tools/page_buttons.py) bookmark the whole page and copy its address.
 // - The My Notes button on the home page (any .mine-link) opens the list of everything saved, with a backup download and
 //   restore (Daniel 2026-12-20: no My Notes link in the header).
 // Saved places are found again by their words (with the words around them), like share.js's links.
@@ -165,6 +165,26 @@
     return out + ' (' + ref + ')';
   }
 
+  // ---------- Bookmark and Copy link above the title ----------
+  // They work on every page that has them, also the book list, where nothing else can be saved (see page()).
+  const btns = document.querySelector('.pagebtns'), pbMark = btns && btns.querySelector('.pb-mark');
+  const key = () => page() || 'books/';
+  const marked = () => all().find(x => x.u === key() && x.k === 'p');
+  const showMark = () => { if (pbMark) pbMark.setAttribute('aria-pressed', String(!!marked())); };
+  if (pbMark) {
+    const tip = document.createElement('span'); tip.className = 'pb-tip'; tip.setAttribute('role', 'status'); btns.appendChild(tip);
+    let told = 0;
+    const tell = t => { tip.textContent = t; clearTimeout(told); told = setTimeout(() => { tip.textContent = ''; }, 1800); };
+    // the address without a verse, section or highlight; ' is written %27 so chat apps keep the whole link
+    btns.querySelector('.pb-link').addEventListener('click', () => toClipboard(new URL(href(key())).href.replace(/'/g, '%27'), ok => tell(ok ? 'Link copied' : 'Could not copy')));
+    pbMark.addEventListener('click', () => {
+      const had = marked();
+      if (had) drop(had.id); else put({id: newId(), k: 'p', u: key(), ti: title(), t: Date.now()});
+      showMark();
+      if (!!marked() === !had) tell(had ? 'Bookmark removed' : 'Bookmarked');   // if it could not be saved, save() has said so
+    });
+  }
+
   // ---------- drawing saved things on the page ----------
   let busy = false;
   function wrap(ix, s, e, make) {
@@ -190,21 +210,12 @@
     return `<li><a href="${esc(href(x.u, x.v))}" data-go="${esc(x.id)}">${icon}<span class="tx">${what ? `<span class="rf">${what}</span>` : ''}${x.q ? `<q>${esc(snippet(x.d || x.q.x, 160))}</q>` : ''}${x.n ? `<span class="nt">${esc(x.n)}</span>` : ''}<span class="dt">${new Date(x.t).toLocaleDateString(undefined, {month: 'short', day: 'numeric', year: 'numeric'})}</span></span></a><button type="button" class="x" data-drop="${esc(x.id)}" aria-label="Remove">×</button></li>`;
   }
   function draw() {
+    showMark();
     const r = root(); const u = page();
     if (!r || !u) { draw.n = (draw.n || 0) + 1; return; }
     busy = true; draw.n = (draw.n || 0) + 1;
     clear(r);
     const items = all().filter(x => x.u === u);
-    // page bookmark button beside the breadcrumbs
-    const cr = r.querySelector('.crumbs');
-    if (cr) {
-      const on = items.some(x => x.k === 'p');
-      const b = document.createElement('button');
-      b.type = 'button'; b.className = 'mine-x mine-pagebm'; b.setAttribute('aria-pressed', String(on));
-      b.innerHTML = RIBBON + `<span>${on ? 'Bookmarked' : 'Bookmark'}</span>`;
-      b.title = on ? 'Remove this page from your bookmarks' : 'Bookmark this page (saved only on this device)';
-      cr.appendChild(b);
-    }
     for (const it of items.filter(x => x.k !== 'p').sort((a, b) => (a.q.o || 0) - (b.q.o || 0))) {
       const ix = textIndex(r); let at = locate(it.q, ix);
       if (!at) {
@@ -241,7 +252,7 @@
     }, 60);
   }
   let pend = null;
-  const mo = new MutationObserver(() => { if (busy) return; clearTimeout(pend); pend = setTimeout(draw, 40); });
+  const mo = new MutationObserver(ms => { if (busy || ms.every(m => m.target.closest('.pagerow'))) return; clearTimeout(pend); pend = setTimeout(draw, 40); });
   function watch() { const m = document.querySelector('main'); if (m) mo.observe(m, {childList: true, subtree: true}); }
 
   // ---------- floating bits: selection bar and item popover ----------
@@ -268,7 +279,7 @@
     bar.classList.add('dock');
     const vv = window.visualViewport || {offsetTop: 0, offsetLeft: 0, width: innerWidth, height: innerHeight};
     const rects = s.getRangeAt(0).getClientRects(); if (!rects.length) return;
-    const h = bar.offsetHeight, head = document.querySelector('header.top .where.on') || document.querySelector('header.top');
+    const h = bar.offsetHeight, head = document.querySelector('.pagerow.on') || document.querySelector('header.top');
     const start = rects[0].top, end = rects[rects.length - 1].bottom;
     const top = Math.max(vv.offsetTop, head ? head.getBoundingClientRect().bottom : 0) + 8;
     const bottom = vv.offsetTop + vv.height - h - 14;
@@ -376,10 +387,12 @@
     const it = all().find(x => x.id === card.dataset.id); if (!it) return;
     it.n = e.target.value; put(it);
   });
-  function copy(button, text, label) {
-    const done = ok => { const t = button.querySelector('span'); t.textContent = ok ? 'Copied' : 'Could not copy'; setTimeout(() => { t.textContent = label; }, 1600); };
+  function toClipboard(text, done) {
     const old = () => { const ta = document.createElement('textarea'); ta.value = text; ta.className = 'mine-ui'; ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (err) {} ta.remove(); done(ok); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => done(true), old); else old();
+  }
+  function copy(button, text, label) {
+    toClipboard(text, ok => { const t = button.querySelector('span'); t.textContent = ok ? 'Copied' : 'Could not copy'; setTimeout(() => { t.textContent = label; }, 1600); });
   }
   function onTap(e) {
     const t = e.target;
@@ -395,9 +408,6 @@
       else if (bb.dataset.act === 'bm') { make('b', {q: s.q, d: s.d, ref: s.ref, v: s.v}); getSelection().removeAllRanges(); hideBar(); draw(); }
       return;
     }
-    // page bookmark
-    const pb = t.closest('.mine-pagebm');
-    if (pb) { const u = page(); const ex = all().find(x => x.u === u && x.k === 'p'); if (ex) drop(ex.id); else make('p', {}); draw(); return; }
     // a saved highlight, note pin or bookmark ribbon
     const hit = t.closest('mark.mine-hl, .mine-pin, .mine-bm');
     if (hit && !t.closest('a, sup.fn') && getSelection().isCollapsed) { e.preventDefault(); cardFor(hit.dataset.mine, false); return; }
@@ -439,7 +449,7 @@
     const cnt = k => items.filter(kinds[k]).length;
     const tabs = [['all', 'All'], ['bm', 'Bookmarks'], ['hl', 'Highlights'], ['nt', 'Notes']].map(([k, n]) => `<button type="button" role="tab" aria-selected="${tab === k}" data-tab="${k}">${n} <small>${cnt(k)}</small></button>`).join('');
     const list = groups.size ? [...groups].map(([u, xs]) => `<section><h3><a href="${esc(href(u))}">${esc(xs[0].ti || u)}</a></h3><ul>${xs.map(x => row(x)).join('')}</ul></section>`).join('')
-      : `<p class="empty">${items.length ? 'Nothing here yet.' : 'Select any words in Scripture or an article to highlight them, write a note on them, or bookmark that line. Use <b>Bookmark</b> beside a page\u2019s title to save the whole page.'}</p>`;
+      : `<p class="empty">${items.length ? 'Nothing here yet.' : 'Select any words in Scripture or an article to highlight them, write a note on them, or bookmark that line. Use the bookmark button above a page\u2019s title to save the whole page.'}</p>`;
     panel.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="My bookmarks, highlights and notes"><div class="hd"><h2>My Notes</h2><button type="button" class="x" data-act="close" aria-label="Close">×</button></div>
       <p class="priv">Your bookmarks, highlights and notes are saved only in this browser on this device. No one else can see them. To keep them safe or move them to another device, download a backup.</p>
       <div class="tabs" role="tablist">${tabs}</div><div class="list">${list}</div>
@@ -498,9 +508,6 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 @keyframes mineflash{0%,40%{box-shadow:0 0 0 4px var(--acc2)}100%{box-shadow:0 0 0 4px transparent}}
 .mine-pin,.mine-bm{display:inline-flex;align-items:center;justify-content:center;border:0;padding:0;margin:0 1px;background:none;color:var(--acc2);cursor:pointer;vertical-align:baseline;line-height:1}
 .mine-pin svg{width:.72em;height:.72em}.mine-bm svg{width:.6em;height:.85em;position:relative;top:.06em}
-.crumbs{display:flow-root}
-.mine-pagebm{float:right;margin-left:10px}
-.mine-pagebm svg{width:10px;height:13px}.mine-pagebm[aria-pressed="true"]{color:var(--acc2);border-color:var(--acc2)}
 .mine-bar,.mine-card{position:absolute;z-index:20;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--shade);font:15px/1.4 var(--ui)}
 .mine-bar{display:flex;flex-wrap:wrap;max-width:calc(100vw - 16px);align-items:center;gap:6px;padding:6px 8px;user-select:none;-webkit-user-select:none}
 .mine-ui .sw{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.25);padding:0;cursor:pointer;flex:none}
