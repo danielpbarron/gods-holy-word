@@ -17,7 +17,9 @@ text.querySelectorAll('sup.fn a').forEach(a => (marks[a.dataset.n] = marks[a.dat
 const noteOf = a => document.getElementById('fn-' + a.dataset.n);
 // bold the "back to" entry of the marker the reader came from (only when a note has more than one)
 function setCur(a) {
-  const ms = marks[a.dataset.n] || [];
+  const ms = marks[a.dataset.n] || [], all = noteOf(a).querySelector('a[data-all]');
+  // the note on the Hebrew verse numbers is on every verse of a long stretch: its one link goes to the one the reader came from
+  if (all) { all.setAttribute('href', '#' + a.id); all.textContent = a.dataset.at; all.classList.add('cur'); return; }
   noteOf(a).querySelectorAll('.fnback a').forEach(x => x.classList.toggle('cur', ms.length > 1 && ms[x.dataset.i] === a));
 }
 let pop = null, popFrom = null;
@@ -30,6 +32,8 @@ app.addEventListener('click', e => {
     closePop(); popFrom = a;
     const note = noteOf(a).querySelector('div').cloneNode(true);
     note.querySelectorAll('.fnback').forEach(x => x.remove());
+    // "This is 32:10 in the Hebrew text, which numbers ..."
+    if (a.dataset.h) note.innerHTML = note.innerHTML.replace(/^The (\w+ text) /, `${a.dataset.h.replace(/(verses? )?\d[\d:-]*/, '<b>$&</b>')} in the $1, which `);
     pop = document.createElement('div'); pop.className = 'pop';
     pop.innerHTML = `<span class="n">${a.textContent}</span>${note.innerHTML.replace(/\s+$/, '')} <a href="#fn-${a.dataset.n}" class="go">Show in notes</a>`;
     document.body.appendChild(pop);
@@ -72,7 +76,9 @@ function verse(scroll) {
     // the markers between this verse's number and the next
     const all = [...text.querySelectorAll('span.v, sup.fn a')], from = all.indexOf(v) + 1;
     let end = all.findIndex((x, i) => i >= from && x.matches('span.v')); if (end < 0) end = all.length;
-    all.slice(from, end).forEach((a, i) => { const li = noteOf(a); li.classList.add('on'); setCur(a); if (!i) to = li; });
+    const own = all.slice(from, end), first = own.find(a => !a.dataset.at) || own[0];   // a note of its own before a shared one
+    own.forEach(a => { noteOf(a).classList.add('on'); setCur(a); });
+    if (first) to = noteOf(first);
   }
   if (scroll) to.scrollIntoView({block: 'center'});
 }
