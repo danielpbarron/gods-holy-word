@@ -8,7 +8,7 @@ EPU = episode('483')
 
 Q(S('Jeremiah', 23, 16))
 
-P('In December 2026 Jesse Lee Peterson had Amanda Grace, founder of <a href="https://arkofgrace.org/">Ark of Grace Ministries</a>,' + site('https://arkofgrace.org/', 'The website\'s front page names Amanda Grace as the founder of Ark of Grace Ministries.') + ' on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 483</a>). '
+P('In December 2026 Jesse Lee Peterson had Amanda Grace, founder of <a href="https://arkofgrace.org/">Ark of Grace Ministries</a>,' + site('https://arkofgrace.org/', 'The website\'s front page names Amanda Grace and her husband Chris as the founders of Ark of Grace Ministries.') + ' on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 483</a>). '
   'Grace says the Lord reveals to her things to come, that He showed her the 2028 election in Genesis 37, that Christ\'s words about the days of Noah warn of the city of Ai rising again as "AI," that the Lord cannot override man\'s free will, and that a man receives the spirit by asking Him into his heart. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
@@ -22,6 +22,7 @@ P('Joseph\'s brothers, she says, are men in the Republican Party, and when Peter
 Q(fs('Now I\'m going to tell you something, before the midterm elections, the Lord gave me something very serious to say.', 'Amanda Grace'))
 P('Genesis 37 says nothing of an election. It tells how Joseph was sold: ' + sq('they sold Joseph to the Ishmaelites for twenty pieces of silver', 'Genesis', 37, 28) + '. And Scripture itself says what that was for. Joseph told his brothers,')
 Q(S('Genesis', 50, 20))
+P('This is her practice. Her ministry\'s website says of her and her husband, "We prophetically minister," and its <a href="https://ark-of-grace-ministries.myshopify.com/blogs/news">blog</a>' + site('https://ark-of-grace-ministries.myshopify.com/blogs/news', 'This is the same website at its other address: its front page names Amanda Grace and her husband Chris as the founders of Ark of Grace Ministries.') + ' is a list of dated entries titled "Word of the Lord," set beside news stories as their fulfillment. They are written as God speaking in His own person, for example, "I the Lord am dealing with those who thought they were untouchable" (dated July 7, 2021).')
 P('To say "the Lord showed me" and "the Lord gave me something to say" is to speak in His name. God is able to reveal whatever He pleases (' + r('Psalms', 115, 3, 'Psalm 115:3') + '). But He has also said what He thinks of those who speak in His name what He did not speak:')
 Q(S('Deuteronomy', 18, 20, 22))
 Q(S('Jeremiah', 23, 21))
@@ -59,4 +60,4 @@ H('IV', 'Conclusion')
 P('Grace says the Lord shows her things to come, and what she says He showed her is an election in Genesis 37 and a city in the days of Noah that Scripture does not put there. She says the Lord cannot override the will of man, that He allows what He says He does, and that a man receives the spirit by asking. ' + sq('I did not send these prophets, yet they ran. I did not speak to them, yet they prophesied', 'Jeremiah', 23, 21) + '.')
 
 finish('amanda-grace', 'As The Days Of Ai: Amanda Grace On The Fallen State', 'As The Days Of Ai',
-       'The False Teaching Of Amanda Grace')
+       'The False Prophecy Of Amanda Grace')
