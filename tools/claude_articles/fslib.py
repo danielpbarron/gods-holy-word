@@ -107,8 +107,19 @@ def linkify(html):
             if not skip: sl = None
     return ''.join(out)
 
+def updated():
+    """Date the article's text last changed, for the byline (Daniel 2026-12-22: these articles need a date; like
+    Piper's, it is the last update). Taken from the last commit of the article's own script, in Daniel's time zone;
+    today when the script has changes not yet committed."""
+    import subprocess, datetime, zoneinfo
+    f = os.path.abspath(sys.argv[0]); d = os.path.dirname(f); tz = zoneinfo.ZoneInfo('America/Chicago')
+    run = lambda *a: subprocess.run(['git', '-C', d, *a], capture_output=True, text=True).stdout.strip()
+    ts = '' if run('status', '--porcelain', '--', f) else run('log', '-1', '--format=%ct', '--', f)
+    t = datetime.datetime.fromtimestamp(int(ts), tz) if ts else datetime.datetime.now(tz)
+    return f'{t:%B} {t.day}, {t.year}'
+
 def finish(name, title, short, sub):
-    common.write('fallenstate/' + name, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish",
+    common.write('fallenstate/' + name, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · " + updated(),
                  short, f'''Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists, otherwise Claude's rendering; a footnote is kept only where it bears on the point. Quotations of the episode are from Claude\'s own transcription of <a href="{EP[0]}">its audio</a> (the show publishes no transcript), each linked to its moment in the audio.''', sub=sub)
     p = f'{common.ROOT}/claude/fallenstate/{name}/index.html'
     s = linkify(open(p, encoding='utf-8').read()).replace('"../../', '"../../../').replace('"@@C/', '"../../').replace('"@@FS/', '"../')
