@@ -8,8 +8,10 @@ EPU = episode('483')
 
 Q(S('Jeremiah', 23, 16))
 
-P('In December 2026 Jesse Lee Peterson had Amanda Grace, founder of <a href="https://arkofgrace.org/">Ark of Grace Ministries</a>,' + site('https://arkofgrace.org/', 'The website\'s front page names Amanda Grace and her husband Chris as the founders of Ark of Grace Ministries.') + ' on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 483</a>). '
-  'Grace says the Lord reveals to her things to come, that He showed her the 2028 election in Genesis 37, that Christ\'s words about the days of Noah warn of the city of Ai rising again as "AI," that the Lord cannot override man\'s free will, and that a man receives the spirit by asking Him into his heart. '
+GRACE_SITE = site('https://arkofgrace.org/', 'The website\'s front page names Amanda Grace and her husband Chris as the founders of Ark of Grace Ministries.')
+
+P('In December 2026 Jesse Lee Peterson had Amanda Grace, founder of <a href="https://arkofgrace.org/">Ark of Grace Ministries</a>,' + GRACE_SITE + ' on ' + SHOW_LINK + show_note() + ' (<a href="' + EPU + '">episode 483</a>). '
+  'Grace says the Lord reveals to her things to come, that He showed her the 2028 election in Genesis 37, that Christ\'s words about the days of Noah warn of the city of Ai rising again as "AI," that the Lord cannot override man\'s free will, that a man receives the spirit by asking Him into his heart, and that Deborah and Esther show God using women to lead. '
   'Peterson\'s own doctrines are answered in ' + FS('jesse-lee-peterson', 'A Word I Did Not Command') + '. '
   'The show publishes no transcript, so the quotations below are from Claude\'s own transcription of the episode\'s audio, and each one links to its moment in the audio.')
 
@@ -56,8 +58,22 @@ Q(S('John', 1, 12, 13))
 Q(S('John', 6, 44))
 P(sq('So then, it is not of the one who wills, nor of the one who runs, but of God who has mercy', 'Romans', 9, 16) + '. See ' + A('whatmustido', 'What Must I Do To Be Saved?') + ' and <a href="../../atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend">Calvinism &amp; Arminianism, section I</a>.')
 
-H('IV', 'Conclusion')
-P('Grace says the Lord shows her things to come, and what she says He showed her is an election in Genesis 37 and a city in the days of Noah that Scripture does not put there. She says the Lord cannot override the will of man, that He allows what He says He does, and that a man receives the spirit by asking. ' + sq('I did not send these prophets, yet they ran. I did not speak to them, yet they prophesied', 'Jeremiah', 23, 21) + '.')
+H('IV', '"Deborah Was Raised Up"')
+P('Peterson introduces Grace as ' + fq('a minister, author, geopolitical commentator', 'a minister, author, geopolitical commentator,') + ', and her ministry\'s website says of her and her husband, "We prophetically minister, as well as teach and break down the Word of God."' + again(GRACE_SITE) + ' She says of herself,')
+Q(fs('I am someone who the Lord has put on a mission and assigned to actually go and speak his word', 'Amanda Grace'))
+P('Peterson asks whether women were created to lead or to follow. Grace grants that ' + fq('Eve was created to submit to the headship of Adam') + ', and then says,')
+Q(fs('But if we look after the catastrophic fall of man, we see that God raised up Deborah as a judge in Israel among men to help lead at that time.', 'Amanda Grace'))
+Q(fs('Esther was made queen in the book of Esther to lead and help save her own people.', 'Amanda Grace'))
+P('and of Esther\'s husband, ' + fq('So the Lord actually allowed Esther to be married to a Persian pagan king who was giving her no leadership') + '.')
+P('It is true that God set Deborah over Israel:')
+Q(S('Judges', 4, 4, 5))
+P('But when women rule, Scripture counts it a reproach and not a pattern: ' + sq('My people, children are their oppressors, and women rule over them', 'Isaiah', 3, 12) + '. Deborah herself told Barak that going with a woman would cost him: ' + sq('it will not be your glory upon the way which you go, for in a hand of a woman Yehvah shall sell Sisera', 'Judges', 4, 9) + '. And Esther did not lead. She was under a man\'s command, as queen no less than before: ' + sq('Esther was doing the command of Mordecai as when she was brought up with him', 'Esther', 2, 20) + '. It was Mordecai who sent ' + sq('to command her to go in to the king', 'Esther', 4, 8) + '.')
+P('Neither woman is given as leave for a woman to teach men the word of God. For that there is a commandment:')
+Q(S('1 Timothy', 2, 12, 14))
+P('It is not wrong for a woman to proclaim the truth. But Grace is a minister who teaches the Scriptures to men and women alike, and what God says of that is, ' + sq('I do not permit a woman to teach, nor to have authority over a man', '1 Timothy', 2, 12) + '. See <a href="../../atc/women/#ii-authority">Scriptural View Of Women, section II</a>.')
+
+H('V', 'Conclusion')
+P('Grace says the Lord shows her things to come, and what she says He showed her is an election in Genesis 37 and a city in the days of Noah that Scripture does not put there. She says the Lord cannot override the will of man, that He allows what He says He does, and that a man receives the spirit by asking. She is a woman who ministers and teaches, and she answers the commandment with Deborah and Esther. ' + sq('I did not send these prophets, yet they ran. I did not speak to them, yet they prophesied', 'Jeremiah', 23, 21) + '.')
 
 finish('amanda-grace', 'As The Days Of Ai: Amanda Grace On The Fallen State', 'As The Days Of Ai',
        'The False Prophecy Of Amanda Grace')
