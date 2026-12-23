@@ -126,6 +126,9 @@ footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;c
 .read.books{display:contents} /* the row can stay in view down the whole list, not only beside the title */
 .where{flex:1;align-self:stretch;padding:3px 0 0;border:0;background:none;color:var(--ink);text-align:left;font:600 18px/37px var(--title);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;visibility:hidden}
 .named .where{visibility:visible}
+/* a chapter's "Home / Proverbs 3" stands in the row, in its place from the start */
+.pagerow:has(.crumbs){margin-top:0}
+.pagerow .crumbs{flex:1;margin:0;padding-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
 .pagebtns{flex:none;position:relative;display:flex;margin:0 -10px 0 auto;padding-left:8px}
 .pb{flex:none;position:relative;width:44px;height:40px;display:grid;place-items:center;padding:0;border:0;border-radius:var(--r);background:none;color:var(--ink);cursor:pointer}
 @media(hover:hover){.pb:hover{background:var(--chip)}}
@@ -211,6 +214,6 @@ h1.book:not(.img){font-family:var(--title);font-weight:300;text-align:center;fon
 .fnback a:hover{text-decoration:underline}
 .fnback a.cur{font-weight:700}
 @media(max-width:480px){.pb{width:38px}.pagebtns{margin-right:-7px}}
-@media(max-width:350px){.pb{width:34px}.where{font-size:16px}}
+@media(max-width:350px){.pb{width:34px}.where{font-size:16px}.pagerow .crumbs{font-size:13.5px}}
 html:has(.pagerow){scroll-padding-top:112px}
 @media print{.pagerow,.underbar{display:none}}
