@@ -230,6 +230,7 @@ async function chapter(r) {
       (last && last.matches('p') ? last : box).append(' ', bk);
     });
   }
+  whereBar(`${b.n} ${ch.n}`);
   if (r.v) {
     const v = app.querySelector(`.chapter #v${r.v}`);
     if (v) { v.classList.add('on'); v.scrollIntoView({block: 'center'}); }
@@ -316,7 +317,7 @@ function submitQuery(q) {
   q = q.trim(); if (!q) return;
   const ref = refFor(q);
   location.hash = ref || '#search=' + encodeURIComponent(q);
-  const box = document.getElementById('q'); box.blur(); if (ref) box.value = '';
+  const box = document.getElementById('q'); box.blur(); if (ref) { box.value = ''; document.querySelector('header.top').classList.remove('searching'); }
 }
 document.getElementById('go').addEventListener('submit', e => { e.preventDefault(); submitQuery(document.getElementById('q').value); });
 const fold = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ');
@@ -562,11 +563,34 @@ async function searchView(r) {
     btn.remove();
   }));
 }
+// Book and chapter bar (Daniel 2026-12-22): once a chapter's title has scrolled up behind the site header, a slim line
+// with the same words stays under the header; tapping it goes back to the top. It hangs from the header itself, so it
+// follows whatever height the header has.
+let where = null;
+function whereBar(text) {
+  if (where) { where.remove(); where = null; }
+  document.documentElement.classList.toggle('has-where', !!text);
+  if (!text) return;
+  where = document.createElement('button');
+  where.type = 'button'; where.className = 'where'; where.title = 'Back to the top of the chapter';
+  where.innerHTML = `<span>${esc(text)}</span>`;
+  where.addEventListener('click', () => window.scrollTo({top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}));
+  document.querySelector('header.top').appendChild(where);
+  whereShow();
+}
+function whereShow() {
+  const h = where && app.querySelector('h1.book'); if (!h) return;
+  where.classList.toggle('on', h.getBoundingClientRect().bottom < where.parentNode.getBoundingClientRect().bottom);
+}
+window.addEventListener('scroll', whereShow, {passive: true});
+window.addEventListener('resize', whereShow);
 function route() {
-  closePop();
+  closePop(); whereBar('');
   const h0 = location.hash.split("~hl=")[0];
   const r = parseRoute(h0.replace(/~fn$/, ''));
   r.fn = h0.endsWith('~fn');
+  // the search box stays open across the header while its results are shown
+  document.querySelector('header.top').classList.toggle('searching', r.view === 'search');
   if (r.view === 'search') { searchView(r); return; }
   const box = document.getElementById('q'); if (box && document.activeElement !== box) box.value = '';
   if (r.view === 'home') home();
