@@ -17,6 +17,13 @@ Everything served is in `docs/` (a static site, no build step needed to host it)
 - `sprites/<book>.webp`: Hebrew words from a few of Darwin's footnotes, cropped from the printed
   volumes because the PDF's text layer loses their vowel points.
 
+The header is the same on every page: the site name, a search button and a menu button. `tools/searchbox.py` writes it
+into each page (change the markup or the menu's links there), `docs/header.js` opens the search box and the menu, and
+the styles are in `style.css`. After changing any page, style or script, run `python3 tools/cachebust.py`: it rewrites the
+shared parts of every page and refreshes the `?v=` stamps, so browsers load the new files.
+
+On chapter pages, the bar with the book and chapter that stays under the header is `whereBar` in `app.js`.
+
 The site is live at https://holygods.org. Cloudflare Workers builds it from `main` on every push
 (settings in `wrangler.jsonc`), so merging publishes. The old GitHub Pages address forwards there.
 
