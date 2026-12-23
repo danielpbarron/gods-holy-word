@@ -4,21 +4,28 @@
 --rule:light-dark(#7fae6d,#352e27);--chip:light-dark(#c3e3b5,#26201b);--warn:light-dark(#f3e6d2,#2b2417);--hi:light-dark(#fff27a,#4a3f17);--tan:light-dark(#c79b67,#3a2e20)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:80px}
+html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Literata,Georgia,serif;overflow-x:clip}
 a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 button,input,select{font:inherit;color:inherit}
-header.top{--hh:clamp(170px,17vw,300px);position:sticky;top:calc(62px - var(--hh));z-index:5;min-height:var(--hh);display:flex;align-items:flex-end;background:linear-gradient(180deg,rgba(20,12,4,0) 30%,rgba(20,12,4,.35) 62%,rgba(20,12,4,.78)),url(img/titus.jpg) 0 calc(-1vw - 14px)/100% auto no-repeat #3a2c16;border-bottom:1px solid #2a1e0c}
-header.top .bar{width:100%}
-header.top .brand,header.top .bar>a{color:#f6e7bf;text-shadow:0 1px 6px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.6)}
-header.top .bar>a:hover{color:#fff}
-.bar{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 16px;flex-wrap:wrap}
-.brand{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:26px;color:var(--ink);white-space:nowrap}
+/* Site header (Daniel 2026-12-22): one slim plain bar on every page and screen: name left, search and menu buttons right */
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+.bar{position:relative;max-width:1100px;height:56px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:4px}
+.brand{margin-right:auto;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:28px;line-height:1;color:var(--ink);white-space:nowrap}
 .brand:hover{text-decoration:none}
-.bar form{margin-left:auto;display:flex;gap:6px}
-.bar input{width:min(230px,52vw);height:40px;padding:0 12px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);font-size:16px}
-.bar button,.btn{height:40px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);cursor:pointer}
-.bar button:hover,.btn:hover{border-color:var(--acc)}
+.hbtn{flex:none;width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;border-radius:8px;background:none;cursor:pointer}
+.hbtn:hover,.menu-open .hmenu{background:var(--chip)}
+.hmenu,.hclose{margin-right:-10px}
+.hlist{position:absolute;z-index:2;top:calc(100% + 5px);right:16px;min-width:190px;padding:6px;border:1px solid var(--rule);border-radius:10px;background:var(--paper);box-shadow:0 12px 40px -12px rgba(0,0,0,.35);visibility:hidden}
+.menu-open .hlist{visibility:visible}
+.hlist a{display:block;padding:9px 14px;border-radius:6px;font:600 17px/1.4 'Source Sans 3',system-ui,sans-serif;color:var(--ink)}
+.hlist a:hover{background:var(--chip);text-decoration:none}
+.bar form{position:absolute;inset:0;padding:0 16px;display:flex;align-items:center;gap:6px;background:var(--bg);visibility:hidden}
+.searching .bar form{visibility:visible}
+.bar input{flex:1;height:40px;padding:0 12px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);font-size:16px}
+.bar [type=submit],.btn{height:40px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);cursor:pointer}
+.bar [type=submit]:hover,.btn:hover{border-color:var(--acc)}
+@media print{header.top{position:static}.hbtn{display:none}}
 :focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
 main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 .read{max-width:760px;margin:0 auto}
@@ -86,7 +93,7 @@ span.hx{display:inline-block;vertical-align:middle;background-repeat:no-repeat}
 footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;color:var(--mute);font-size:14px;text-align:center}
 .loading{color:var(--mute);padding:40px 0}
 .about p{margin:0 0 14px}.about dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:16px}.about dt{font-weight:700}
-@media(max-width:760px){header.top{--hh:250px;top:-140px;background-size:100% 100%,250% auto;background-position:0 0,-34vw -9vw}.hero{grid-template-columns:1fr;padding:28px 0 16px;gap:20px}.scroll{aspect-ratio:auto}body{font-size:17px}.brand{font-size:22px}.bar form{margin-left:0;width:100%}.bar input{flex:1;width:auto}}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:28px 0 16px;gap:20px}.scroll{aspect-ratio:auto}body{font-size:17px}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
 .chapter>p:first-of-type{text-indent:0}
@@ -106,9 +113,9 @@ span.v.vb{vertical-align:baseline;font-size:13px}
 .dcbtn{display:inline-flex;align-items:center;gap:8px;height:auto;min-height:40px;padding:7px 14px;line-height:1.3;text-align:left;color:var(--ink);text-decoration:none!important}.dcbtn .dc{width:20px;height:20px;color:#5865f2;flex:none}
 
 .read>h1.book:first-child{margin-top:32px}
-/* UI font (Daniel 2026-12-19, sample 1c): menu, byline line, category row, link lists */
-header.top .bar>a:not(.brand),.crumbs,.toc,.list{font-family:'Source Sans 3',system-ui,sans-serif}
-header.top .bar>a:not(.brand),.crumbs a,.toc a,.list a{font-weight:600}
+/* UI font (Daniel 2026-12-19, sample 1c): byline line, category row, link lists */
+.crumbs,.toc,.list{font-family:'Source Sans 3',system-ui,sans-serif}
+.crumbs a,.toc a,.list a{font-weight:600}
 .art .body .toc a,.art .body .list a{text-decoration:none}.art .body .toc a:hover,.art .body .list a:hover{text-decoration:underline}
 /* Section headings (Daniel 2026-12-19, sample g1 with the line in the text's color): Josefin Sans spaced capitals, centered, short line under */
 .read.art .body .sec,.read.about h2.t,.read.books~h2.t,.hero~h2.t,.read.search h2.t{margin:30px 0 12px;font-family:'Josefin Sans',system-ui,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.12em;text-align:center;line-height:1.25;padding-bottom:12px;background:linear-gradient(currentColor,currentColor) center bottom/60px 2px no-repeat;font-size:clamp(24px,5.6vw,32px)}
@@ -116,11 +123,6 @@ header.top .bar>a:not(.brand),.crumbs a,.toc a,.list a{font-weight:600}
 /* Article titles (Daniel 2026-12-19, sample b2, replacing 6e): Josefin Sans light, centered, large, no lines */
 .read.art h1.book:not(.img),.read.about h1.book,.read.books h1.book,.read.bookpg h1.book,.hero h1,.read.search h1.book{font-family:'Josefin Sans',system-ui,sans-serif;font-weight:300;text-align:center;font-size:clamp(38px,9.4vw,58px);line-height:1.08;margin:12px 0 16px}
 .read.art h1.book:not(.img)+p.sub{text-align:center}
-/* Header (Daniel 2026-12-19): site name = sample 6.4 (Cormorant bold, gold, larger); menu links get 6.10's thin gold line under */
-header.top .bar>a.brand{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;color:#f0c96a;font-size:34px}
-header.top .bar>a:not(.brand){padding-bottom:2px;border-bottom:1px solid #f0c96a}
-header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#fff}
-@media(max-width:760px){header.top .bar>a.brand{font-size:26px}header.top .bar>a:not(.brand){font-size:16px}header.top .bar{gap:10px}}
 /* Article subtitles (Daniel 2026-12-19): like the title, a bit smaller and lighter */
 .read.art p.sub,.read.bookpg p.sub,.hero p.by{font-family:'Josefin Sans',system-ui,sans-serif;font-weight:300;font-style:normal;text-align:center;font-size:clamp(28px,7vw,42px);line-height:1.12;color:#3c4f35;margin:-6px 0 18px}
 /* About and Books pages use the article title and heading styles (Daniel 2026-12-19) */
@@ -186,6 +188,5 @@ header.top .bar>a:not(.brand):hover{text-decoration:none;border-bottom-color:#ff
 .where.on{visibility:visible}
 .where span{display:block;max-width:760px;margin:0 auto;text-align:left;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:23px;line-height:36px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .where:focus-visible{outline-offset:-3px}
-html.has-where{scroll-padding-top:112px}
-@media(max-width:760px){html.has-where{scroll-padding-top:160px}}
+html.has-where{scroll-padding-top:108px}
 @media print{.where{display:none}}

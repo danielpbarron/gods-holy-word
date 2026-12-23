@@ -317,7 +317,7 @@ function submitQuery(q) {
   q = q.trim(); if (!q) return;
   const ref = refFor(q);
   location.hash = ref || '#search=' + encodeURIComponent(q);
-  const box = document.getElementById('q'); box.blur(); if (ref) box.value = '';
+  const box = document.getElementById('q'); box.blur(); if (ref) { box.value = ''; document.querySelector('header.top').classList.remove('searching'); }
 }
 document.getElementById('go').addEventListener('submit', e => { e.preventDefault(); submitQuery(document.getElementById('q').value); });
 const fold = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ');
@@ -589,6 +589,8 @@ function route() {
   const h0 = location.hash.split("~hl=")[0];
   const r = parseRoute(h0.replace(/~fn$/, ''));
   r.fn = h0.endsWith('~fn');
+  // the search box stays open across the header while its results are shown
+  document.querySelector('header.top').classList.toggle('searching', r.view === 'search');
   if (r.view === 'search') { searchView(r); return; }
   const box = document.getElementById('q'); if (box && document.activeElement !== box) box.value = '';
   if (r.view === 'home') home();
