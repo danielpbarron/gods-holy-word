@@ -110,7 +110,7 @@ function about() {
   <p>Original language words are not always translated with the identical (same) English word. Context often weighs heavily on a proper translation for any particular word.</p>
   <h2 class="t">Appendix</h2>
   <p>Volume 1 closes with the appendix "He is Holy Gods." Darwin Fish publishes it on his site; read the <a href="atc/heisholygods/">mirrored copy here</a> or the original at <a href="https://www.atruechurch.info/heisholygods.html">atruechurch.info/heisholygods.html</a>.</p>
-  <p>The <a href="atc/articles/">articles from atruechurch.info</a> are mirrored on this site, and footnotes that name an article link to the mirrored copy.</p>
+  <p>The <a href="atc/articles/">articles from atruechurch.info</a> are mirrored on this site, and footnotes that name an article link to the mirrored copy. The list also has articles written by Claude, marked "(by Claude)".</p>
   <h2 class="t">Discord bot</h2>
   ${discordBox()}
   <h2 class="t">Download for AI</h2>
@@ -119,7 +119,7 @@ function about() {
   <p><b>The Scripture.</b> Each verse is on its own line with its full reference, the footnotes follow each chapter, and the Hebrew and Greek are real text. Each file opens with Darwin's preface and translation notes.</p>
   <ul class="dl"><li>Darwin Fish's translation only (18 books): <a href="download/gods-holy-word-darwin.txt" download>text file</a> (4 MB) · <a href="download/gods-holy-word-darwin.zip">zip</a> (1.4 MB) · <a href="download/gods-holy-word-darwin-by-book.zip">one file per book</a> (1.4 MB)</li><li>All 66 books, with Claude's renderings: <a href="download/gods-holy-word.txt" download>text file</a> (9 MB) · <a href="download/gods-holy-word.zip">zip</a> (3 MB) · <a href="download/gods-holy-word-by-book.zip">one file per book</a> (3 MB)</li></ul>
   <p><b>The articles.</b> Every article on the <a href="atc/articles/">Articles list</a>, grouped as on the list, each with its footnotes and web address.</p>
-  <ul class="dl"><li>Darwin Fish's 227 articles only: <a href="download/gods-holy-word-articles-darwin.txt" download>text file</a> (5 MB) · <a href="download/gods-holy-word-articles-darwin.zip">zip</a> (1.7 MB) · <a href="download/gods-holy-word-articles-darwin-by-section.zip">one file per section</a> (1.7 MB)</li><li>All the articles, with Claude's: <a href="download/gods-holy-word-articles.txt" download>text file</a> (5 MB) · <a href="download/gods-holy-word-articles.zip">zip</a> (1.7 MB) · <a href="download/gods-holy-word-articles-by-section.zip">one file per section</a> (1.7 MB)</li></ul>
+  <ul class="dl"><li>Darwin Fish's 227 articles only: <a href="download/gods-holy-word-articles-darwin.txt" download>text file</a> (5 MB) · <a href="download/gods-holy-word-articles-darwin.zip">zip</a> (1.7 MB) · <a href="download/gods-holy-word-articles-darwin-by-section.zip">one file per section</a> (1.7 MB)</li><li>All the articles, with Claude's: <a href="download/gods-holy-word-articles.txt" download>text file</a> (6 MB) · <a href="download/gods-holy-word-articles.zip">zip</a> (1.8 MB) · <a href="download/gods-holy-word-articles-by-section.zip">one file per section</a> (1.8 MB)</li></ul>
 </div>`;
 }
 function chapterGrid(b) {
