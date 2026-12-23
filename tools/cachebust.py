@@ -9,6 +9,8 @@ print('Scripture pages written:', pages.build())
 import empty_quotes
 import exact
 print('pages with empty quote boxes removed:', empty_quotes.apply_all())
+import end_rules
+print('pages with empty ruled lines at the end removed:', end_rules.apply_all())
 import correction
 print('pages with correction note updated:', correction.apply_all())
 import addresses
