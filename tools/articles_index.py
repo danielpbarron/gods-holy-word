@@ -39,7 +39,8 @@ def build():
         titles[p] = LIST_TITLE.get(p) or (' '.join(h1.get_text().split()) if h1 else p)
     skip = {'home.html', 'mischome.html', 'falseteachershome.html', 'falseteachers.html', 'passport.html', 'member.html', 'wordsforthefearofgod.html', 'falsewine1.html', 'stand2.html', 'stand3.html', 'macarthuronsuicide.html', 'macsonship.html', 'macstudybible.html', 'praiseshayford.html', 'macletter1.html', 'macshypocrisy.html', 'AndersonCorrectingtheKJVB.html', 'macresponse.html', "anderson'stwistedeternalsecurity.html", 'saulssuicide.html', 'hunt2.html', 'wolveswhoteachgoddoesnotsendpeopletohell.html', 'athanasian.creed.html'}  # from passport on: not listed (Daniel)
     placed = {}; groups = {}
-    force = {'pilgrimsprogress.html': 'False Books, Films & Doctrines', 'familybiblefilms.html': 'False Books, Films & Doctrines', 'fathersloveletter.html': 'False Books, Films & Doctrines', 'earlychurchfathers.html': 'Controversy', 'hermeneutics.html': 'About A True Church'}  # Daniel
+    force = {'pilgrimsprogress.html': 'False Books, Films & Doctrines', 'familybiblefilms.html': 'False Books, Films & Doctrines', 'fathersloveletter.html': 'False Books, Films & Doctrines', 'earlychurchfathers.html': 'Controversy', 'hermeneutics.html': 'About A True Church',
+             **{p: 'False Christians' for p in NOT_LEADERS}}  # Daniel
     for p, name in force.items():
         if p in titles: placed[p] = name; groups.setdefault(name, []).append(p)
     for name, pages in cats:
@@ -108,10 +109,13 @@ def build():
 
 INTRO = ('<p>This page lists articles by Darwin Fish, mirrored from <a href="https://www.atruechurch.info">atruechurch.info</a>, '
          'and articles written by Claude, an AI made by Anthropic. Claude\'s are marked <span class="by">(by Claude)</span>; '
-         'all the others are Darwin\'s. They are grouped as Darwin groups his articles on his site, with one section added here, '
+         'all the others are Darwin\'s. They are grouped much as Darwin groups his articles on his site, with one section added here, '
          '<a href="#false-christians">False Christians</a>. '
          'Start with Darwin\'s <a href="{}">You Think You\'re Saved, But You\'re Not!</a>, '
          '<a href="{}">What Must I Do To Be Saved?</a> or <a href="{}">He Is Holy Gods</a>.</p>')
+
+# Darwin's False Teachers who neither led an assembly nor were ministers (Daniel 2026-12-22)
+NOT_LEADERS = ['dobson.html', 'kenham.html', 'chicktracts.html']
 
 FS = '../claude/fallenstate/'
 # Daniel 2026-12-22: people who lead an assembly, or identify as a minister, go under False Teachers; everyone else
@@ -119,7 +123,7 @@ FS = '../claude/fallenstate/'
 # Not Christians by their own account, so under False Teachers though no assembly is known: the Gersons (she is a rabbi).
 CLAUDE_LIST = {'False Churches': [('../claude/api-bible/', 'American Bible Society'),
                                   ('../claude/orthodoxy/', 'Eastern Orthodoxy'), ('../claude/greek-orthodoxy/', 'Greek Orthodoxy')],
-               'False Teachers': [('../claude/piper/', 'John Piper'), ('../claude/charlie-kirk/', 'Charlie Kirk'),
+               'False Teachers': [('../claude/piper/', 'John Piper'),
                                   ('../claude/rob-mccoy/', 'Rob McCoy'),
                                   (FS + 'calvin-robinson/', 'Calvin Robinson'), (FS + 'curt-thomas/', 'Curt D. Thomas'),
                                   (FS + 'garland-hunt/', 'Garland Hunt'), (FS + 'gerald-johnson/', 'Gerald Johnson'),
@@ -133,7 +137,7 @@ CLAUDE_LIST = {'False Churches': [('../claude/api-bible/', 'American Bible Socie
                                   (FS + 'exorcist/', 'Carlos Oliveira'),
                                   (FS + 'jory-micah/', 'Jory Micah'),
                                   (FS + 'steve-wohlberg/', 'Steve Wohlberg')],
-               'False Christians': [(FS + 'arik-greenberg/', 'Arik Greenberg'),
+               'False Christians': [('../claude/charlie-kirk/', 'Charlie Kirk'), (FS + 'arik-greenberg/', 'Arik Greenberg'),
                                     (FS + 'catholic-nun/', 'Rose Pacatte'),
                                     (FS + 'christian-democrats/', 'Christina Forrester'),
                                     (FS + 'damon-garcia/', 'Damon Garcia'),
@@ -154,6 +158,9 @@ def refresh():
     if not body.find(id='false-christians'):
         body.find(id='false-teachers').find_next_sibling('ul').insert_after(BeautifulSoup(
             '<h2 id="false-christians" class="sec">False Christians</h2><ul class="list"></ul>', 'html.parser'))
+    for p in NOT_LEADERS:
+        li = body.select_one(f'ul.list a[href="../{p[:-5]}/"]').find_parent('li').extract()
+        body.find(id='false-christians').find_next_sibling('ul').append(li)
     key = lambda li: re.sub(r'^(the|a)\s+', '', li.a.get_text().lower().lstrip('"\'\u201c'))
     for c, arts in CLAUDE_LIST.items():
         ul = body.find(id=slug(c)).find_next_sibling('ul')
