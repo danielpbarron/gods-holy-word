@@ -137,7 +137,7 @@ Footnotes to the title of 1 Chronicles (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of 1 Chronicles:
 
-**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include 1 Chronicles. What follows is Claude's rendering of 1 Chronicles, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include 1 Chronicles. This is Claude's rendering of 1 Chronicles, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
 How this rendering was made
 
@@ -146,8 +146,7 @@ How this rendering was made
 **Set renderings from *God's Holy Word*.** אֱלֹהִים ('elohiym) is “Gods” when it refers to the true God and “gods” for false gods; יְהוָה is “Yehvah”; אֲדֹנָי יְהוִה is “Lords Yehvih”; יְהוָה צְבָאוֹת is “Yehvah of hosts”; חֶסֶד (chesed) is “kindness”; אִשָּׁה ('ishâh) is “woman” where others have “wife”; “begot” for the verb ילד (yâlad). Pronouns for God are not capitalized. The word order of the Hebrew is kept where English allows.
 **Names.** Names are spelled as they have been handed down in English Bibles, and as Darwin spells them (e.g. Noach, Hanoch, Hilkiahu where the Hebrew has the longer ‑yâhu ending). A name gets a footnote the first time it appears in Scripture, with the Hebrew, a transliteration, and where else it is found. Names already footnoted in Genesis through 2 Kings are not footnoted again, except where Chronicles spells them differently.
 **Lists of where a word is found** in the footnotes were generated from the whole Hebrew Old Testament, with English chapter and verse and the Hebrew verse given as (H…) where the two differ.
-
-Verse numbers are in brackets. Where the Hebrew numbering differs from the English, a footnote in that chapter gives the Hebrew numbers.
+**Verse numbers.** Verses have the numbers of English Bibles. The Hebrew text numbers 6:1 through 6:81 and 12:4 through 12:40 differently, and a footnote on each of those verses says how.
 
 === 1 Chronicles 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-chronicles/1/
@@ -2356,7 +2355,7 @@ Footnotes to the title of 2 Chronicles (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of 2 Chronicles:
 
-**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include 2 Chronicles. What follows is Claude's rendering of 2 Chronicles, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include 2 Chronicles. This is Claude's rendering of 2 Chronicles, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
 How this rendering was made
 
@@ -2365,8 +2364,7 @@ How this rendering was made
 **Set renderings from *God's Holy Word*.** אֱלֹהִים ('elohiym) is “Gods” when it refers to the true God and “gods” for false gods; יְהוָה is “Yehvah”; אֲדֹנָי יְהוִה is “Lords Yehvih”; יְהוָה צְבָאוֹת is “Yehvah of hosts”; חֶסֶד (chesed) is “kindness”; אִשָּׁה ('ishâh) is “woman” where others have “wife”; “begot” for the verb ילד (yâlad). Pronouns for God are not capitalized. The word order of the Hebrew is kept where English allows.
 **Names.** Names are spelled as they have been handed down in English Bibles, and as Darwin spells them (e.g. Hilkiahu, Hezekiahu, Josiahu where the Hebrew has the longer ‑yâhu ending). A name gets a footnote the first time it appears in Scripture, with the Hebrew, a transliteration, and where else it is found. Names already footnoted in Genesis through 2 Kings (Darwin) or in 1 Chronicles (this series) are not footnoted again, except where Chronicles spells them differently.
 **Lists of where a word is found** in the footnotes were generated from the whole Hebrew Old Testament, with English chapter and verse and the Hebrew verse given as (H…) where the two differ.
-
-Verse numbers are in brackets. Where the Hebrew numbering differs from the English, a footnote in that chapter gives the Hebrew numbers.
+**Verse numbers.** Verses have the numbers of English Bibles. The Hebrew text numbers 2:1 through 2:18 and 14:1 through 14:15 differently, and a footnote on each of those verses says how.
 
 === 2 Chronicles 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/2-chronicles/1/
@@ -3896,7 +3894,7 @@ Footnotes to the title of Ezra (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Ezra:
 
-**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Ezra. What follows is Claude's rendering of Ezra, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Ezra. This is Claude's rendering of Ezra, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
 How this rendering was made
 
@@ -3906,8 +3904,7 @@ How this rendering was made
 **Set renderings from *God's Holy Word*.** אֱלֹהִים ('elohiym) is “Gods” when it refers to the true God and “gods” for false gods; יְהוָה is “Yehvah”; אֲדֹנָי יְהוִה is “Lords Yehvih”; יְהוָה צְבָאוֹת is “Yehvah of hosts”; חֶסֶד (chesed) is “kindness”; אִשָּׁה ('ishâh) is “woman” where others have “wife”; “begot” for the verb ילד (yâlad). Pronouns for God are not capitalized. The word order of the Hebrew is kept where English allows.
 **Names.** Names are spelled as they have been handed down in English Bibles, and as Darwin spells them (e.g. Hilkiahu, Hezekiahu, Josiahu where the Hebrew has the longer ‑yâhu ending). A name gets a footnote the first time it appears in Scripture, with the Hebrew, a transliteration, and where else it is found. Names already footnoted in Genesis through 2 Kings (Darwin) or in 1 and 2 Chronicles (this series) are not footnoted again, except where Ezra spells them differently.
 **Lists of where a word is found** in the footnotes were generated from the whole Hebrew Old Testament, with English chapter and verse and the Hebrew verse given as (H…) where the two differ.
-
-Verse numbers are in brackets. Where the Hebrew numbering differs from the English, the Hebrew is shown beside the verse number as (H…).
+**Verse numbers.** Verses have the numbers of English Bibles, and the Hebrew text numbers them the same way.
 
 === Ezra 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ezra/1/
@@ -4506,7 +4503,7 @@ Footnotes to the title of Nehemiah (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Nehemiah:
 
-**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Nehemiah. What follows is Claude's rendering of Nehemiah, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Nehemiah. This is Claude's rendering of Nehemiah, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
 How this rendering was made
 
@@ -4515,8 +4512,7 @@ How this rendering was made
 **Set renderings from *God's Holy Word*.** אֱלֹהִים ('elohiym) is “Gods” when it refers to the true God and “gods” for false gods; יְהוָה is “Yehvah”; אֲדֹנָי יְהוִה is “Lords Yehvih”; יְהוָה צְבָאוֹת is “Yehvah of hosts”; חֶסֶד (chesed) is “kindness”; אִשָּׁה ('ishâh) is “woman” where others have “wife”; “begot” for the verb ילד (yâlad). Pronouns for God are not capitalized. The word order of the Hebrew is kept where English allows.
 **Names.** Names are spelled as they have been handed down in English Bibles, and as Darwin spells them (e.g. Hilkiahu, Hezekiahu, Josiahu where the Hebrew has the longer ‑yâhu ending). A name gets a footnote the first time it appears in Scripture, with the Hebrew, a transliteration, and where else it is found. Names already footnoted in Genesis through 2 Kings (Darwin) or in 1 and 2 Chronicles and Ezra (this series) are not footnoted again, except where Nehemiah spells them differently.
 **Lists of where a word is found** in the footnotes were generated from the whole Hebrew Old Testament, with English chapter and verse and the Hebrew verse given as (H…) where the two differ.
-
-Verse numbers are in brackets. Where the Hebrew numbering differs from the English, a footnote in that chapter gives the Hebrew numbers.
+**Verse numbers.** Verses have the numbers of English Bibles. The Hebrew text numbers 4:1 through 4:23, 7:68 through 7:73, and 9:38 through 10:39 differently, and a footnote on each of those verses says how.
 
 === Nehemiah 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/nehemiah/1/
@@ -5266,7 +5262,7 @@ Footnotes to the title of Esther (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Esther:
 
-**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Esther. What follows is Claude's rendering of Esther, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Esther. This is Claude's rendering of Esther, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
 How this rendering was made
 
@@ -5276,8 +5272,7 @@ How this rendering was made
 **Set renderings from *God's Holy Word*.** אֱלֹהִים ('elohiym) is “Gods” when it refers to the true God and “gods” for false gods; יְהוָה is “Yehvah”; אֲדֹנָי יְהוִה is “Lords Yehvih”; יְהוָה צְבָאוֹת is “Yehvah of hosts”; חֶסֶד (chesed) is “kindness”; אִשָּׁה ('ishâh) is “woman” where others have “wife”; “begot” for the verb ילד (yâlad). Pronouns for God are not capitalized. The word order of the Hebrew is kept where English allows.
 **Names.** Names are spelled as they have been handed down in English Bibles, and as Darwin spells them (e.g. Hilkiahu, Hezekiahu, Josiahu where the Hebrew has the longer ‑yâhu ending). A name gets a footnote the first time it appears in Scripture, with the Hebrew, a transliteration, and where else it is found. Names already footnoted in Genesis through 2 Kings (Darwin) or in 1 Chronicles through Nehemiah (this series) are not footnoted again, except where Esther spells them differently.
 **Lists of where a word is found** in the footnotes were generated from the whole Hebrew Old Testament, with English chapter and verse and the Hebrew verse given as (H…) where the two differ.
-
-Verse numbers are in brackets. Where the Hebrew numbering differs from the English, the Hebrew is shown beside the verse number as (H…).
+**Verse numbers.** Verses have the numbers of English Bibles, and the Hebrew text numbers them the same way.
 
 === Esther 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/esther/1/
@@ -5623,7 +5618,7 @@ Footnotes to the title of Job (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Job:
 
-**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Job. What follows is Claude's rendering of Job, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Job. This is Claude's rendering of Job, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
 How this rendering was made
 
@@ -5633,8 +5628,7 @@ How this rendering was made
 **Set renderings from *God's Holy Word*.** אֱלֹהִים ('elohiym) is “Gods” when it refers to the true God and “gods” for false gods; יְהוָה is “Yehvah”; אֲדֹנָי יְהוִה is “Lords Yehvih”; יְהוָה צְבָאוֹת is “Yehvah of hosts”; חֶסֶד (chesed) is “kindness”; אִשָּׁה ('ishâh) is “woman” where others have “wife”; “begot” for the verb ילד (yâlad). Pronouns for God are not capitalized. The word order of the Hebrew is kept where English allows.
 **Names.** Names are spelled as they have been handed down in English Bibles, and as Darwin spells them (e.g. Hilkiahu, Hezekiahu, Josiahu where the Hebrew has the longer ‑yâhu ending). A name gets a footnote the first time it appears in Scripture, with the Hebrew, a transliteration, and where else it is found. Names already footnoted in Genesis through 2 Kings (Darwin) or in 1 Chronicles through Esther (this series) are not footnoted again.
 **Lists of where a word is found** in the footnotes were generated from the whole Hebrew Old Testament, with English chapter and verse and the Hebrew verse given as (H…) where the two differ.
-
-Verse numbers are in brackets. Where the Hebrew numbering differs from the English, a footnote in that chapter gives the Hebrew numbers.
+**Verse numbers.** Verses have the numbers of English Bibles. The Hebrew text numbers 41:1 through 41:34 differently, and a footnote on each of those verses says how.
 
 === Job 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/job/1/
@@ -8395,19 +8389,18 @@ Footnotes to the title of Psalms (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Psalms:
 
-**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Psalms. What follows is Claude's rendering of Psalms, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Psalms. This is Claude's rendering of Psalms, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
 How this rendering was made
 
 **Hebrew text.** The Masoretic text as found in the Westminster Leningrad Codex (the Leningrad text that underlies the BHS), with the written (ketiv) and read (qere) forms noted in the footnotes as Darwin does (“Written … ; read …”). Darwin's Preface names the BHS, Leningrad and Ginsburg editions; the Ginsburg readings were not available to check here.
 **Darwin's own wording.** The Psalms are poetry and are set out in lines. Many psalms are quoted in Matthew through Romans, and there Darwin's own rendering of the quotation is given in the footnotes, so that the reader can compare (e.g. Psalm 2:7 with Acts 13:33). Where a psalm takes up the history or the words of Genesis through 2 Kings, Darwin's wording is followed and the footnotes point to it. The names of God are kept apart as in his translation: אֱלֹהִים ('elohiym) “Gods”; אֵל ('êl) and אֱלוֹהַּ ('elôah) “God”; יְהוָה “Yehvah”; יָהּ (yâh) “Yah” (as in Darwin's Exodus 15:2); אֲדֹנָי ('adonây) “my Lords”; עֶלְיוֹן (`elyôn) “Most High”; שַׁדַּי (shadday) “Almighty.”
-**Titles.** Most psalms have a title (superscription), which in the Hebrew is counted as the first verse (or the first two). The titles are printed in italics before verse 1. The verses follow the English numbering, and a footnote on the title gives the Hebrew numbers where they differ. Words in the titles whose meaning is not known (such as Selah, Miktam, Shiggaion) are transliterated and explained in a footnote the first time.
+**Titles.** Most psalms have a title (superscription). The titles are printed in italics before verse 1. Words in the titles whose meaning is not known (such as Selah, Miktam, Shiggaion) are transliterated and explained in a footnote the first time.
 **The five books.** The Hebrew Psalter is divided into five books (1-41, 42-72, 73-89, 90-106, 107-150), each closing with a blessing.
 **Set renderings from *God's Holy Word*.** אֱלֹהִים ('elohiym) is “Gods” when it refers to the true God and “gods” for false gods; יְהוָה is “Yehvah”; אֲדֹנָי יְהוִה is “Lords Yehvih”; יְהוָה צְבָאוֹת is “Yehvah of hosts”; חֶסֶד (chesed) is “kindness”; אִשָּׁה ('ishâh) is “woman” where others have “wife”; “begot” for the verb ילד (yâlad). Pronouns for God are not capitalized. The word order of the Hebrew is kept where English allows.
 **Names.** Names are spelled as they have been handed down in English Bibles, and as Darwin spells them (e.g. Hilkiahu, Hezekiahu, Josiahu where the Hebrew has the longer ‑yâhu ending). A name gets a footnote the first time it appears in Scripture, with the Hebrew, a transliteration, and where else it is found. Names already footnoted in Genesis through 2 Kings (Darwin) or in 1 Chronicles through Job (this series) are not footnoted again.
 **Lists of where a word is found** in the footnotes were generated from the whole Hebrew Old Testament, with English chapter and verse and the Hebrew verse given as (H…) where the two differ.
-
-Verse numbers are in brackets. Where the Hebrew numbering differs from the English, a footnote in that chapter gives the Hebrew numbers.
+**Verse numbers.** Verses have the numbers of English Bibles. In 63 psalms the Hebrew text counts the title as verse 1, or as verses 1 and 2, so the verses after it are numbered differently, and a footnote on each of those verses says how.
 
 === Psalms 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/psalms/1/
@@ -15561,7 +15554,7 @@ Footnotes to the title of Proverbs (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Proverbs:
 
-**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Proverbs. What follows is Claude's rendering of Proverbs, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Proverbs. This is Claude's rendering of Proverbs, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
 How this rendering was made
 
@@ -15571,8 +15564,7 @@ How this rendering was made
 **Set renderings from *God's Holy Word*.** אֱלֹהִים ('elohiym) is “Gods” when it refers to the true God and “gods” for false gods; יְהוָה is “Yehvah”; אֲדֹנָי יְהוִה is “Lords Yehvih”; יְהוָה צְבָאוֹת is “Yehvah of hosts”; חֶסֶד (chesed) is “kindness”; אִשָּׁה ('ishâh) is “woman” where others have “wife”; “begot” for the verb ילד (yâlad). Pronouns for God are not capitalized. The word order of the Hebrew is kept where English allows.
 **Names.** Names are spelled as they have been handed down in English Bibles, and as Darwin spells them (e.g. Hilkiahu, Hezekiahu, Josiahu where the Hebrew has the longer ‑yâhu ending). A name gets a footnote the first time it appears in Scripture, with the Hebrew, a transliteration, and where else it is found. Names already footnoted in Genesis through 2 Kings (Darwin) or in 1 Chronicles through Psalms (this series) are not footnoted again.
 **Lists of where a word is found** in the footnotes were generated from the whole Hebrew Old Testament, with English chapter and verse and the Hebrew verse given as (H…) where the two differ.
-
-Verse numbers are in brackets. Where the Hebrew numbering differs from the English, the Hebrew is shown beside the verse number as (H…).
+**Verse numbers.** Verses have the numbers of English Bibles, and the Hebrew text numbers them the same way.
 
 === Proverbs 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/proverbs/1/
@@ -17884,7 +17876,7 @@ Footnotes to the title of Ecclesiastes (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Ecclesiastes:
 
-**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Ecclesiastes. What follows is Claude's rendering of Ecclesiastes, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Ecclesiastes. This is Claude's rendering of Ecclesiastes, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
 How this rendering was made
 
@@ -17893,8 +17885,7 @@ How this rendering was made
 **Set renderings from *God's Holy Word*.** אֱלֹהִים ('elohiym) is “Gods” when it refers to the true God and “gods” for false gods; יְהוָה is “Yehvah”; אֲדֹנָי יְהוִה is “Lords Yehvih”; יְהוָה צְבָאוֹת is “Yehvah of hosts”; חֶסֶד (chesed) is “kindness”; אִשָּׁה ('ishâh) is “woman” where others have “wife”; “begot” for the verb ילד (yâlad). Pronouns for God are not capitalized. The word order of the Hebrew is kept where English allows.
 **Names.** Names are spelled as they have been handed down in English Bibles, and as Darwin spells them (e.g. Hilkiahu, Hezekiahu, Josiahu where the Hebrew has the longer ‑yâhu ending). A name gets a footnote the first time it appears in Scripture, with the Hebrew, a transliteration, and where else it is found. Names already footnoted in Genesis through 2 Kings (Darwin) or in 1 Chronicles through Proverbs (this series) are not footnoted again.
 **Lists of where a word is found** in the footnotes were generated from the whole Hebrew Old Testament, with English chapter and verse and the Hebrew verse given as (H…) where the two differ.
-
-Verse numbers are in brackets. Where the Hebrew numbering differs from the English, a footnote in that chapter gives the Hebrew numbers.
+**Verse numbers.** Verses have the numbers of English Bibles. The Hebrew text numbers 5:1 through 5:20 differently, and a footnote on each of those verses says how.
 
 === Ecclesiastes 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ecclesiastes/1/
@@ -18413,7 +18404,7 @@ Footnotes to the title of Song of Songs (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Song of Songs:
 
-**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include the Song of Songs. What follows is Claude's rendering of the Song of Songs, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include the Song of Songs. This is Claude's rendering of the Song of Songs, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
 How this rendering was made
 
@@ -18422,8 +18413,7 @@ How this rendering was made
 **Set renderings from *God's Holy Word*.** אֱלֹהִים ('elohiym) is “Gods” when it refers to the true God and “gods” for false gods; יְהוָה is “Yehvah”; אֲדֹנָי יְהוִה is “Lords Yehvih”; יְהוָה צְבָאוֹת is “Yehvah of hosts”; חֶסֶד (chesed) is “kindness”; אִשָּׁה ('ishâh) is “woman” where others have “wife”; “begot” for the verb ילד (yâlad). Pronouns for God are not capitalized. The word order of the Hebrew is kept where English allows.
 **Names.** Names are spelled as they have been handed down in English Bibles, and as Darwin spells them (e.g. Hilkiahu, Hezekiahu, Josiahu where the Hebrew has the longer ‑yâhu ending). A name gets a footnote the first time it appears in Scripture, with the Hebrew, a transliteration, and where else it is found. Names already footnoted in Genesis through 2 Kings (Darwin) or in 1 Chronicles through Ecclesiastes (this series) are not footnoted again.
 **Lists of where a word is found** in the footnotes were generated from the whole Hebrew Old Testament, with English chapter and verse and the Hebrew verse given as (H…) where the two differ.
-
-Verse numbers are in brackets. Where the Hebrew numbering differs from the English, a footnote in that chapter gives the Hebrew numbers.
+**Verse numbers.** Verses have the numbers of English Bibles. The Hebrew text numbers 6:13 through 7:13 differently, and a footnote on each of those verses says how.
 
 === Song of Songs 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/song-of-songs/1/
