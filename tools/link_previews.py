@@ -1,0 +1,235 @@
+# Link preview images: the picture chat apps show when a link to one of our pages is pasted (Daniel 2026-12-22).
+#
+#   python3 tools/link_previews.py                draw every missing or out-of-date image, delete the old ones, write the tags
+#   python3 tools/link_previews.py --all          draw every image again
+#   python3 tools/link_previews.py --only home,atc/lordisaman    just these pages
+#   python3 tools/link_previews.py --check        change nothing; list pages whose image or tags are missing or out of date
+#                                                 (exit code 1 if there are any). Needs no browser.
+#
+# Run it after tools/cachebust.py whenever a page was added or changed, and commit docs/img/previews/ in the same push
+# (README, "Publishing"). Drawing is done by tools/link_previews_shoot.js (needs node, Playwright and the network, for the fonts).
+#
+# Each image is docs/img/previews/<page>-<hash>.jpg. The hash covers the page's HTML (without these tags), its stylesheets
+# and the pictures they use, its own pictures, and for the home page also the script and data that draw it. So a change to
+# style.css renames and redraws every image. Most pictures that look the same come out as the same bytes, which git stores once.
+import glob, hashlib, html, json, os, re, subprocess, sys, urllib.parse
+from bs4 import BeautifulSoup
+import exact
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+D = os.path.normpath(os.path.join(HERE, '..', 'docs'))
+OUT = os.path.join(D, 'img', 'previews')
+SHOOT = os.path.join(HERE, 'link_previews_shoot.js')
+SITE = 'https://holygods.org/'
+W, H = 1200, 630
+ARTICLES = 'atc/articles/index.html'
+
+# Public pages that aren't on the Articles list, as glob patterns under docs/. Chapters are #hash addresses on the home
+# page today, and a chat app never sees the part after #. When chapters get pages of their own, add their pattern here.
+EXTRA = []
+
+# Files besides its HTML, CSS and pictures that decide what a page looks like
+DRAWN_BY = {'index.html': ['app.js', 'data/books.json', 'data/john.json']}
+
+BLOCK = re.compile(r'<!--lp-->.*?<!--/lp-->\n?', re.S)
+OLD_TAGS = re.compile(r'<meta (?:property="og:|name="twitter:)[^>]*>\n?')
+REFRESH = re.compile(r'http-equiv=["\']?refresh', re.I)
+
+
+def read(page):
+    return open(os.path.join(D, page), encoding='utf-8').read()
+
+
+def pages():
+    """The public pages: home, the Articles list, everything it links to on this site, and EXTRA. Redirects, the 404 page,
+    Darwin's exact copies and anything unlisted stay out."""
+    found = ['index.html', ARTICLES]
+    main = BeautifulSoup(read(ARTICLES), 'html.parser').select_one('main')
+    for a in main.select('a[href]'):
+        u = urllib.parse.urlparse(a['href'])
+        if u.scheme or u.netloc or not u.path: continue
+        p = os.path.normpath(os.path.join(os.path.dirname(ARTICLES), urllib.parse.unquote(u.path)))
+        if os.path.isdir(os.path.join(D, p)): p = os.path.join(p, 'index.html')
+        found.append(p)
+    for g in EXTRA:
+        found += sorted(os.path.relpath(p, D) for p in glob.glob(os.path.join(D, g), recursive=True))
+    out = []
+    for p in dict.fromkeys(found):
+        f = os.path.join(D, p)
+        if not p.endswith('.html') or p == '404.html' or exact.is_exact(f): continue
+        if not os.path.isfile(f):
+            print('linked from the Articles list but missing:', p); continue
+        if REFRESH.search(read(p)[:3000]): continue
+        out.append(p)
+    return out
+
+
+def name(page):
+    """atc/lordisaman/index.html -> atc/lordisaman; index.html -> home"""
+    return re.sub(r'(?:^|/)index\.html$', '', page) or 'home'
+
+
+def strip(s):
+    return BLOCK.sub('', s)
+
+
+_files = {}
+def file_hash(path):
+    """Hash of a file; for a stylesheet, of the pictures it uses too."""
+    if path not in _files:
+        if not os.path.isfile(path): return 'missing'
+        b = open(path, 'rb').read(); h = hashlib.md5(b)
+        if path.endswith('.css'):
+            for u in re.findall(r'url\(["\']?([^"\')]+)', b.decode('utf-8')):
+                if not re.match(r'data:|https?:|//', u):
+                    h.update(file_hash(os.path.normpath(os.path.join(os.path.dirname(path), u.split('?')[0]))).encode())
+        _files[path] = h.hexdigest()
+    return _files[path]
+
+
+def page_hash(page):
+    s = re.sub(r'\?v=[0-9a-f]+', '', strip(read(page)))
+    h = hashlib.md5(s.encode())
+    h.update(file_hash(SHOOT).encode())   # the drawing's own style
+    here = os.path.dirname(os.path.join(D, page))
+    refs = re.findall(r'<link[^>]*href="([^"]+\.css)"', s) + re.findall(r'<img[^>]*src="([^"]+)"', s)
+    deps = [os.path.normpath(os.path.join(here, urllib.parse.unquote(html.unescape(u)).split('?')[0])) for u in refs
+            if not re.match(r'data:|https?:|//', u)]
+    deps += [os.path.join(D, f) for f in DRAWN_BY.get(page, [])]
+    for f in deps: h.update(file_hash(f).encode())
+    return h.hexdigest()[:10]
+
+
+def slug(page):
+    return re.sub(r'[^A-Za-z0-9]+', '-', name(page)).strip('-')
+
+
+def image(page):
+    return f'{slug(page)}-{page_hash(page)}.jpg'
+
+
+def words(el):
+    return ' '.join(el.get_text().split())
+
+
+def describe(soup):
+    """The page's own description if it has one, else the start of its first real paragraph."""
+    m = soup.select_one('meta[name="description"]')
+    if m: return m['content']
+    body = soup.select_one('main .body') or soup.select_one('main')
+    for x in body.select('sup, .notes, .toc, .note-box, script, style'): x.decompose()
+    best = ''
+    for p in body.select('p, blockquote, li, div'):
+        if p.name == 'div' and p.find(['p', 'div', 'blockquote', 'ul', 'ol', 'table']): continue
+        t = words(p)
+        if '@' in t or re.match(r'[(\[]?see also|from:|sent:|to:|subject:', t, re.I): continue
+        if len(t) >= 60: best = t; break
+        if len(t) > len(best): best = t
+    if len(best) < 45:   # video and picture pages with hardly any text: say whose page it is instead
+        by = soup.select_one('main .crumbs')
+        by = re.search(r'· (by [^·]+)', words(by)) if by else None
+        if by: best = by.group(1).strip()[0].upper() + by.group(1).strip()[1:]
+    if len(best) > 200:
+        best = re.sub(r'\s+\S*$', '', best[:200])
+        if best.rfind('(') > best.rfind(')'): best = best[:best.rfind('(')]   # don't stop inside a reference
+        best = best.rstrip(' ,;:–—-') + '…'
+    return best
+
+
+def tags(page):
+    soup = BeautifulSoup(strip(read(page)), 'html.parser')
+    title = ' '.join(soup.title.get_text().split()).split(' · ')[0]
+    path = name(page) + '/' if page.endswith('/index.html') else '' if page == 'index.html' else page
+    rows = [('property', 'og:title', title), ('property', 'og:description', describe(soup)),
+            ('property', 'og:url', SITE + urllib.parse.quote(path)),
+            ('property', 'og:image', f'{SITE}img/previews/{image(page)}'),
+            ('property', 'og:image:width', W), ('property', 'og:image:height', H),
+            ('name', 'twitter:card', 'summary_large_image')]
+    return '<!--lp-->' + '\n'.join(f'<meta {k}="{n}" content="{html.escape(str(v))}">' for k, n, v in rows if v != '') + '<!--/lp-->\n'
+
+
+def with_tags(page):
+    s = strip(read(page))
+    return s.replace('</head>', tags(page) + '</head>', 1)
+
+
+def drop_old_tags(page):
+    """Preview tags written by hand before this script."""
+    s = read(page); t = strip(s)
+    if OLD_TAGS.search(t.split('</head>')[0]):
+        head, rest = t.split('</head>', 1)
+        write(page, OLD_TAGS.sub('', head) + '</head>' + rest)
+
+
+def write(page, s):
+    open(os.path.join(D, page), 'w', encoding='utf-8').write(s)
+
+
+def untag_others(public):
+    """Tags left on pages that are no longer public."""
+    n = 0
+    for f in exact.skip(glob.glob(f'{D}/**/*.html', recursive=True)):
+        p = os.path.relpath(f, D)
+        if p in public: continue
+        s = read(p); t = strip(s)
+        if t != s: write(p, t); n += 1
+    return n
+
+
+def check():
+    """[(page, what is wrong)] for every public page that isn't up to date, plus images no page uses."""
+    bad = []; used = set(); have = set(os.listdir(OUT)) if os.path.isdir(OUT) else set()
+    for p in pages():
+        img = image(p); used.add(img)
+        if img not in have:
+            old = any(re.fullmatch(re.escape(slug(p)) + r'-[0-9a-f]{10}\.jpg', x) for x in have)
+            bad.append((name(p), 'image out of date' if old else 'image missing'))
+        elif read(p) != with_tags(p):
+            bad.append((name(p), 'tags missing or out of date'))
+    return bad + [(x, 'image no page uses') for x in sorted(have - used)
+                  if not any(x.startswith(slug_ + '-') for slug_ in (slug_of(b) for b, _ in bad))]
+
+
+def slug_of(n):
+    return re.sub(r'[^A-Za-z0-9]+', '-', n).strip('-')
+
+
+def reminder():
+    """For cachebust.py: one line saying whether this script has to be run."""
+    n = len(check())
+    return f'{n} out of date: now run python3 tools/link_previews.py' if n else 'all up to date'
+
+
+def build(redraw=False, only=None):
+    public = pages()
+    slugs = [slug(p) for p in public]
+    assert len(set(s.lower() for s in slugs)) == len(slugs), 'two pages share an image name'
+    if only:
+        unknown = set(only) - {name(p) for p in public}
+        if unknown: sys.exit('not a public page: ' + ', '.join(sorted(unknown)))
+    chosen = [p for p in public if not only or name(p) in only]
+    os.makedirs(OUT, exist_ok=True)
+    for p in chosen: drop_old_tags(p)
+    jobs = [{'path': '/' + urllib.parse.quote(p), 'out': os.path.join(OUT, image(p))} for p in chosen
+            if redraw or not os.path.isfile(os.path.join(OUT, image(p)))]
+    print(f'{len(public)} public pages, {len(jobs)} images to draw')
+    if jobs:
+        subprocess.run(['node', SHOOT, D], input=json.dumps(jobs), text=True, check=True)
+    for p in chosen:
+        t = with_tags(p)
+        if t != read(p): write(p, t)
+    if not only:
+        print('tags removed from pages no longer public:', untag_others(set(public)))
+        keep = {image(p) for p in public}
+        for x in set(os.listdir(OUT)) - keep: os.remove(os.path.join(OUT, x))
+
+
+if __name__ == '__main__':
+    args = sys.argv[1:]
+    if '--check' in args:
+        bad = check()
+        for b in bad: print(f'{b[0]}: {b[1]}')
+        print(f'{len(bad)} to fix; run python3 tools/link_previews.py' if bad else 'Every public page has an up-to-date link preview.')
+        sys.exit(1 if bad else 0)
+    only = args[args.index('--only') + 1].split(',') if '--only' in args else None
+    build(redraw='--all' in args, only=only)
