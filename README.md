@@ -19,6 +19,9 @@ Everything served is in `docs/` (a static site, no build step needed to host it)
 - `data/books.json`: the list of books; `data/<book>.json`: each book's chapters and footnotes.
 - `sprites/<book>.webp`: Hebrew words from a few of Darwin's footnotes, cropped from the printed
   volumes because the PDF's text layer loses their vowel points.
+- `download/`: the whole translation and the articles as text files for loading into an AI (see "Files for AI"), and copies
+  of Darwin's two PDF volumes.
+- `_headers`: has Cloudflare send the text files as UTF-8, so browsers show their Hebrew and Greek.
 - `sitemap.xml`: the list of public pages for search engines, written by `tools/sitemap.py`; `robots.txt` points to it.
 
 `tools/pages.py` writes the book and chapter pages and the list of books from `data/`, so **change the text in `data/`,
@@ -55,12 +58,12 @@ to our own server.
 Whenever a page is added or changed, before pushing:
 
 1. Rebuild it with its own tool (not needed for a change to `docs/data/`), then run `python3 tools/cachebust.py`. It writes the
-   book and chapter pages and the sitemap. Its last line says how many link previews are out of date.
+   book and chapter pages, the files for AI and the sitemap. Its last line says how many link previews are out of date.
 2. Run `python3 tools/link_previews.py`. It redraws the link preview image (the picture chat apps show when a link is
    pasted) of every page that changed and updates the page's preview tags. The Articles list changes when something is
    added to it, so it is redrawn too.
 3. Run `python3 tools/link_previews.py --check`. It must say every public page is up to date.
-4. Commit the pages and `docs/img/previews/` (new images and deleted old ones) together, in the same push.
+4. Commit the pages, `docs/download/` and `docs/img/previews/` (new images and deleted old ones) together, in the same push.
 
 If `main` moved in the meantime, merge it first and do steps 1 to 3 again: a change to a shared file such as `style.css`
 puts every image out of date (a full redraw takes about five minutes).
@@ -69,6 +72,21 @@ Public pages are the welcome page, the Articles list and everything on that list
 `tools/link_previews.py`: home, Books, About, and every book and chapter. The sitemap lists the same pages. Unlisted pages,
 redirects, the search page, the 404 page and the exact copies of Darwin's files (`tools/exact.py`) get no preview and are
 not in the sitemap.
+
+## Files for AI (`docs/download/`)
+
+The translation with its footnotes, and the articles, as plain text for a Claude Project, a ChatGPT Project, Gemini Notebook
+and the like. `tools/cachebust.py` rebuilds them every time through `tools/ai_files.py`, so they always match the site: when a
+verse, a footnote or an article changes, the files that hold it change too, and the others stay as they are. Never edit them by
+hand.
+
+- `tools/ai_text.py` turns `docs/data/` into text, and `tools/ai_articles.py` the articles.
+- `tools/ai_files.py` writes the text files and zips, `start-here.txt` (what an AI or a person reads first) and the "Download for
+  AI" part of the About page. The wording of those two is in that file, and it fills in the sizes and counts.
+- The Scripture comes in six files, each by one translator (`PARTS` in `tools/ai_text.py`). When Darwin finishes another book,
+  move it to one of his files there. Gemini Notebook takes at most 500,000 words in a file, and the build stops if one of the six
+  files or a section of the articles gets near that. The limits of the AI tools are noted, with the date they were checked, in
+  `tools/ai_files.py`.
 
 ## How the data was made (`tools/`)
 

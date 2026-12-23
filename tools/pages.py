@@ -111,16 +111,21 @@ def page(path, title, description, main, scripts, head=''):
     return hostmove.add(s)
 
 
-def chapter(b, d, ch, prev, next_):
-    s, n = b['s'], ch['n']
-    here = (s, n)
-    # A note with the same text as an earlier one in the chapter is listed once and its markers point to the first
-    # (Daniel 2026-12-20; its "back to" then lists every verse that points to it)
+def once(notes):
+    """A note with the same text as an earlier one in the chapter is listed once and its markers point to the first
+    (Daniel 2026-12-20; its "back to" then lists every verse that points to it): {note: the earlier one}, [notes listed]"""
     same, first, shown = {}, {}, []
-    for k, h in ch['notes']:
+    for k, h in notes:
         t = ' '.join(re.sub(r'<[^>]+>', '', h).split())
         if t in first: same[k] = first[t]
         else: first[t] = k; shown.append((k, h))
+    return same, shown
+
+
+def chapter(b, d, ch, prev, next_):
+    s, n = b['s'], ch['n']
+    here = (s, n)
+    same, shown = once(ch['notes'])
     # Darwin numbers his notes through the whole book; the page shows them from i in each chapter (Daniel 2026-12-15)
     num = {k: roman(i + 1) for i, (k, _) in enumerate(shown)}
     seen = {}   # note -> how many markers so far; the first is #r-<note>, then #r-<note>-2 ...

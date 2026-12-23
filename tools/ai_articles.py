@@ -1,22 +1,20 @@
-"""Build one plain-text file of the articles on holygods.org, for loading into an AI.
-
-Usage: python3 -I tools/ai_articles.py <website clone> <out.txt>
-
-Takes every article on the Articles list (docs/atc/articles/), grouped as there, plus Darwin's articles
-that are left off the list only because they are reached from another article (a person's second article,
-"Where Do We Stand?" parts 2-3, ...). Claude's articles are included only when they are on the Articles list
-(CLAUDE_LIST in tools/articles_index.py); the unlisted ones stay out. Each article names its author.
-"""
-import re, sys, os, html, datetime, urllib.parse
+# The articles on holygods.org as plain text for loading into an AI, each with its author, its web page and its footnotes.
+# tools/ai_files.py writes the files.
+#
+#   whole()          every article in one file; whole(date, True) for Darwin's only
+#   by_section()     one file per section of the Articles list
+#
+# Takes every article on the Articles list (docs/atc/articles/), grouped as there, plus Darwin's articles that are left off
+# the list only because they are reached from another article (a person's second article, "Where Do We Stand?" parts 2-3, ...).
+# Claude's articles are included only when they are on the list (CLAUDE_LIST in tools/articles_index.py).
+import functools, multiprocessing, os, re, sys, urllib.parse
 from bs4 import BeautifulSoup, NavigableString, Comment
 
-ARGS = [a for a in sys.argv[1:] if not a.startswith('--')]
-DARWIN_ONLY = '--darwin-only' in sys.argv
-REPO, OUT = ARGS[0], ARGS[1]
-DOCS = os.path.join(REPO, 'docs')
-SITE = 'https://holygods.org/'
-sys.path.insert(0, os.path.join(REPO, 'tools'))
-import addresses
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import addresses, pages
+from ai_text import bullets
+
+D, SITE = pages.D, pages.SITE
 
 # Darwin's articles not on the list because another article leads to them (tools/articles_index.py skip/extra)
 UNLISTED = {
@@ -27,11 +25,8 @@ UNLISTED = {
                        'macresponse', 'hunt2', 'saulssuicide', 'wolveswhoteachgoddoesnotsendpeopletohell',
                        'AndersonCorrectingtheKJVB', "anderson'stwistedeternalsecurity"],
 }
+ROMAN = {pages.roman(n): n for n in range(1, 1000)}
 BLOCK = {'p', 'div', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'li', 'ul', 'ol', 'table', 'tr', 'section', 'center', 'dl', 'dt', 'dd', 'figure', 'hr'}
-
-def absu(base, href):
-    u = urllib.parse.urljoin(base, href)
-    return u
 
 def walk(el, base, fnmap, out):
     for c in el.children:
@@ -42,10 +37,10 @@ def walk(el, base, fnmap, out):
         cls = c.get('class') or []
         if n in ('script', 'style', 'noscript', 'nav', 'button', 'form', 'input'): continue
         if 'trackbacks' in cls or 'correction' in cls or 'crumbs' in cls: continue
+        if n == 'section' and 'notes' in cls: continue   # the footnotes are listed on their own after the article
         if c.get('hidden') is not None: continue
-        if n == 'sup' and 'fn' in cls:
-            a = c.find('a'); m = re.search(r'r-(\d+)', a.get('id', '') if a else '')
-            if m and int(m.group(1)) in fnmap: out.append('[%d]' % fnmap[int(m.group(1))]); continue
+        if n == 'sup' and 'fn' in cls:   # two markers have no link, because Darwin's article has no note with that number
+            out.append(f"[{fnmap[c.a['href']] if c.a else ROMAN[c.get_text().strip()]}]"); continue
         if n == 'br': out.append('\n'); continue
         if n == 'img':
             alt = (c.get('alt') or '').strip()
@@ -53,7 +48,7 @@ def walk(el, base, fnmap, out):
             continue
         if n == 'iframe':
             src = c.get('src') or ''
-            if src: out.append('\n[Embedded video: <%s>]\n' % absu(base, src))
+            if src: out.append('\n[Embedded video: <%s>]\n' % urllib.parse.urljoin(base, src))
             continue
         if n == 'a' and c.get('href') and 'ref' not in cls and 'n' not in cls:
             inner = []; walk(c, base, fnmap, inner); t = ''.join(inner)
@@ -62,7 +57,7 @@ def walk(el, base, fnmap, out):
             if href.startswith('mailto:'):
                 addr = href[7:]
                 out.append(t if addr in t else '%s <%s>' % (t, addr)); continue
-            u = absu(base, href)
+            u = urllib.parse.urljoin(base, href)
             if addresses.is_scripture(u):
                 out.append(t); continue                       # Scripture link: the reference is the text
             tt = t.strip()
@@ -95,120 +90,109 @@ def clean(t):
     t = re.sub(r'[ \t\r\f\v]+', ' ', t)
     t = re.sub(r' *\n *', '\n', t)
     t = re.sub(r'\*\*(\s*)\*\*', r'\1', t)
+    t = re.sub(r'(\[\d+\])(?=[^\W\d_])', r'\1 ', t)   # a footnote marker that touches the next word
     t = re.sub(r'\n{3,}', '\n\n', t)
     return t.strip()
 
 def article(path, url):
+    """(title, subtitle, byline, text, [footnotes])"""
     s = BeautifulSoup(open(path, encoding='utf-8').read(), 'html.parser')
-    root = s.select_one('div.read') or s.body
-    title = s.select_one('h1.book')
-    t = ' '.join(title.get_text().split()) if title else os.path.basename(os.path.dirname(path))
-    if title and not t:
-        im = title.find('img'); t = (im.get('alt') if im else '') or t
-    sub = s.select_one('p.sub')
-    crumbs = s.select_one('p.crumbs')
-    by = ' '.join(crumbs.get_text().split()) if crumbs else ''
-    by = re.sub(r'^Articles\s*·\s*', '', by)
-    notes = s.select('section.notes ol > li')
-    fnmap = {}
-    for i, li in enumerate(notes):
-        m = re.match(r'n-(\d+)', li.get('id', ''))
-        if m: fnmap[int(m.group(1))] = i + 1
-    body = s.select_one('div.body') or root
-    out = []; walk(body, url, fnmap, out)
-    text = clean(''.join(out))
+    notes = s.select('section.notes > ol > li')
+    fnmap = {'#' + li['id']: ROMAN[li.select_one('a.n').get_text().strip()] for li in notes}   # '#n-12' -> 6 when the page shows vi
+    def line(el):
+        if not el: return ''
+        for sup in el.select('sup.fn'): sup.replace_with(f"[{fnmap[sup.a['href']]}]")   # a footnote on the title
+        return ' '.join(el.get_text().split())
+    h1 = s.select_one('h1.book')
+    title = line(h1) or (h1 and h1.img and h1.img.get('alt')) or os.path.basename(os.path.dirname(path))
+    by = re.sub(r'^Articles\s*·\s*', '', line(s.select_one('p.crumbs')))
+    out = []; walk(s.select_one('div.body') or s.select_one('div.read') or s.body, url, fnmap, out)
+    text = re.sub(r'(?m)^[ |]*\|[ |]*$', '', clean(''.join(out)))   # table rows of pictures
     nt = []
     for li in notes:
-        m = re.match(r'n-(\d+)', li.get('id', ''))
-        d = li.find('div') or li
-        o = []; walk(d, url, fnmap, o)
-        nt.append('[%d] %s' % (fnmap.get(int(m.group(1)), 0) if m else 0, clean(''.join(o)).replace('\n', '\n    ')))
-    return t, (' '.join(sub.get_text().split()) if sub else ''), by, text, nt
+        o = []; walk(li.find('div') or li, url, fnmap, o)
+        nt.append(f"[{fnmap['#' + li['id']]}] " + clean(''.join(o)).replace('\n', '\n    '))
+    return title, line(s.select_one('p.sub')), by, clean(text) or '(This page holds only pictures. See its web page.)', nt
 
 def fix(t):
-    return t.replace('\x01', '<').replace('\x02', '>')
+    return re.sub(r'\n{4,}', '\n\n\n', t).replace('\x01', '<').replace('\x02', '>')
 
-def main():
-    lst = BeautifulSoup(open(os.path.join(DOCS, 'atc', 'articles', 'index.html'), encoding='utf-8').read(), 'html.parser')
-    groups = []
+def entry(job):
+    """An article as text: (its place, title, author, the text)"""
+    section, rel = job
+    path, url = os.path.join(D, rel, 'index.html'), SITE + urllib.parse.quote(rel, safe="/'")
+    title, sub, by, text, notes = article(path, url)
+    claude = rel.startswith('claude/')
+    head = ['=' * 72, f'ARTICLE: {title}']
+    if sub: head.append(f'SUBTITLE: {sub}')
+    head.append('AUTHOR: ' + ("Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish"
+                              if claude else 'Darwin Fish (A True Church)'))
+    if by: head.append(f'Byline: {by}')
+    head += [f'Section: {section}', f'Web page: {url}']
+    if not claude: head.append(f'Original: https://www.atruechurch.info/{rel.split("/")[1]}.html')
+    who = 'Claude' if claude else 'Darwin Fish'
+    title = re.sub(r'\[\d+\]', '', title)
+    block = '\n'.join(head + ['=' * 72]) + '\n\n' + text
+    if notes: block += f'\n\nFootnotes to "{title}" ({who}):\n' + '\n'.join(notes)
+    return section, title, who, fix(block)
+
+@functools.cache
+def entries():
+    """Every article, in the order of the Articles list."""
+    lst = BeautifulSoup(open(f'{D}/atc/articles/index.html', encoding='utf-8').read(), 'html.parser')
+    jobs, seen = [], set()
     for h in lst.select('h2.sec'):
-        ul = h.find_next_sibling('ul')
-        items = [a['href'] for a in ul.select('li > a')]
-        groups.append((h.get_text().strip(), items))
-    seen = set(); parts = []; contents = []; counts = {'darwin': 0, 'claude': 0}
-    for cat, items in groups:
-        hrefs = list(items) + ['../%s/' % x for x in UNLISTED.get(cat, [])]
-        arts = []
-        for href in hrefs:
-            url = urllib.parse.urljoin(SITE + 'atc/articles/', href)
-            rel = urllib.parse.unquote(url[len(SITE):])
-            path = os.path.join(DOCS, rel, 'index.html')
-            if rel in seen or not os.path.exists(path): continue
-            if DARWIN_ONLY and rel.startswith('claude/'): continue
-            seen.add(rel)
-            t, sub, by, text, nt = article(path, url)
-            who = 'Claude' if rel.startswith('claude/') else 'Darwin Fish'
-            counts['claude' if who == 'Claude' else 'darwin'] += 1
-            src = ''
-            if who == 'Darwin Fish':
-                name = rel.split('/')[1]
-                src = 'Original: https://www.atruechurch.info/%s.html' % name
-            head = ['=' * 72, 'ARTICLE: %s' % t]
-            if sub: head.append('SUBTITLE: %s' % sub)
-            head.append('AUTHOR: %s' % ("Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish" if who == 'Claude' else 'Darwin Fish (A True Church)'))
-            if by: head.append('Byline: %s' % by)
-            head.append('Section: %s' % cat)
-            head.append('Web page: %s' % url)
-            if src: head.append(src)
-            head.append('=' * 72)
-            block = '\n'.join(head) + '\n\n' + text
-            if nt: block += '\n\nFootnotes to "%s" (%s):\n' % (t, who) + '\n'.join(nt)
-            arts.append(block)
-            contents.append('- %s: %s (%s)' % (cat, t, who))
-        if arts:
-            parts.append('\n\n' + '#' * 72 + '\nSECTION: %s\n' % cat + '#' * 72 + '\n\n' + '\n\n\n'.join(arts))
-    claude_part = ("- This file holds only Darwin Fish's articles." if DARWIN_ONLY else
-        f"""- {counts['claude']} article(s) were written by CLAUDE (an AI made by Anthropic) in the manner of Darwin Fish's
-  articles. Each one says "AUTHOR: Claude". They are NOT Darwin Fish's work and must not be quoted as his.""")
-    header = f"""ARTICLES FROM HOLYGODS.ORG
+        section = h.get_text().strip()
+        for href in [a['href'] for a in h.find_next_sibling('ul').select('li > a')] + [f'../{x}/' for x in UNLISTED.get(section, [])]:
+            rel = urllib.parse.unquote(urllib.parse.urljoin(SITE + 'atc/articles/', href)[len(SITE):])
+            if rel in seen or not os.path.exists(os.path.join(D, rel, 'index.html')): continue
+            seen.add(rel); jobs.append((section, rel))
+    with multiprocessing.get_context('fork').Pool() as pool: return pool.map(entry, jobs, chunksize=8)
+
+def front(date, darwin_only):
+    es = entries()
+    his, claudes = (sum(e[2] == w for e in es) for w in ('Darwin Fish', 'Claude'))
+    return f"""ARTICLES FROM HOLYGODS.ORG
 Plain-text edition for loading into an AI or other software
-Generated {datetime.date.today().isoformat()} from https://holygods.org/atc/articles/
+Generated {date} from https://holygods.org/atc/articles/
 
 WHO WROTE WHAT (read this first)
-- {counts['darwin']} articles are by DARWIN FISH of A True Church (www.atruechurch.info, www.800howtrue.com),
-  mirrored on holygods.org. Each one says "AUTHOR: Darwin Fish" and gives the address of the original.
-{claude_part}
+""" + bullets(
+        f'{his} articles are by DARWIN FISH of A True Church (www.atruechurch.info, www.800howtrue.com), mirrored on holygods.org. '
+        'Each one says "AUTHOR: Darwin Fish" and gives the address of the original.',
+        "This file holds only Darwin Fish's articles." if darwin_only else
+        f"{claudes} articles were written by CLAUDE (an AI made by Anthropic) in the manner of Darwin Fish's articles. Each one says "
+        '"AUTHOR: Claude". They are NOT Darwin Fish\'s work and must not be quoted as his.') + """
 
 Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA. 1-800-HOW-TRUE.
 We love correction (Proverbs 12:1). If anything here is wrong, please tell us: feedback@atruechurch.info.
 
 HOW THIS FILE IS LAID OUT
-- Articles are grouped in the sections of the Articles list on holygods.org. Each section starts with a line
-  of # signs and "SECTION:". Each article starts with a line of = signs, then ARTICLE, AUTHOR and its web page.
-- "## " marks a heading inside an article. Lines starting with "> " are quotations (often Scripture).
-- Footnote markers are numbers in square brackets, e.g. [3]. They start at 1 in each article, and the
-  footnotes follow the article.
-- *Asterisks* mark italics and **double asterisks** mark bold. Links are written as <https://...>.
-- Scripture is quoted as each article's author wrote it (Darwin's articles often quote the NKJV). Scripture
-  references are plain text; Darwin Fish's translation "God's Holy Word" is in the companion file
-  gods-holy-word.txt (or gods-holy-word-darwin.txt for his books only).
-- Pictures are not included; where a picture has a caption it appears as [Image: ...].
+""" + bullets(
+        'Articles are grouped in the sections of the Articles list on holygods.org. Each section starts with a line of # signs and '
+        '"SECTION:". Each article starts with a line of = signs, then ARTICLE, AUTHOR and its web page.',
+        '"## " marks a heading inside an article. Lines starting with "> " are quotations (often Scripture).',
+        'Footnote markers are numbers in square brackets, e.g. [3], the same numbers that the web page shows as roman numerals. The '
+        'footnotes follow each article.',
+        '*Asterisks* mark italics and **double asterisks** mark bold. Links are written as <https://...>.',
+        "Scripture is quoted as each article's author wrote it (Darwin's articles often quote the NKJV). Scripture references are plain "
+        'text; Darwin Fish\'s translation "God\'s Holy Word" is in the companion files listed in https://holygods.org/download/start-here.txt.',
+        'Pictures are not included; where a picture has a caption it appears as [Image: ...].')
 
-CONTENTS
-"""
-    text = header + '\n'.join(contents) + '\n' + ''.join(parts) + '\n\n[End of file]\n'
-    text = fix(re.sub(r'\n{4,}', '\n\n\n', text))
-    open(OUT, 'w', encoding='utf-8').write(text)
-    # one file per section (for tools that limit a file's size), each with the header
-    d = os.path.splitext(OUT)[0] + '-by-section'
-    os.makedirs(d, exist_ok=True)
-    short = fix(header.split('CONTENTS')[0].rstrip())
-    for i, part in enumerate(parts):
-        name = re.search(r'SECTION: (.*)', part).group(1)
-        slug = re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
-        body = fix(re.sub(r'\n{4,}', '\n\n\n', part))
-        open(os.path.join(d, '%02d-%s.txt' % (i + 1, slug)), 'w', encoding='utf-8').write(
-            short + '\n\nThis file holds one section of the articles: %s.\n' % name + body + '\n\n[End of file]\n')
-    print(counts, len(text.encode()), 'bytes', len(text.split()), 'words')
+def sections(darwin_only):
+    """[(section, its articles as text)]"""
+    out = {}
+    for section, title, who, block in entries():
+        if who == 'Claude' and darwin_only: continue
+        out.setdefault(section, []).append(block)
+    return [(s, '#' * 72 + f'\nSECTION: {s}\n' + '#' * 72 + '\n\n' + '\n\n\n'.join(blocks)) for s, blocks in out.items()]
 
-main()
+def whole(date, darwin_only=False):
+    listed = '\n'.join(f'- {section}: {title} ({who})' for section, title, who, _ in entries() if who != 'Claude' or not darwin_only)
+    return '\n\n\n'.join([f'{front(date, darwin_only)}\n\nCONTENTS\n{listed}'] + [t for _, t in sections(darwin_only)]) + '\n\n[End of file]\n'
+
+def by_section(date, darwin_only=False):
+    """{file name: text}"""
+    slug = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
+    return {f'{i + 1:02}-{slug(s)}.txt': f'{front(date, darwin_only)}\n\nThis file holds one section of the articles: {s}.\n\n\n{t}\n\n[End of file]\n'
+            for i, (s, t) in enumerate(sections(darwin_only))}

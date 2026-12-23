@@ -49,6 +49,7 @@ def add(page, path):
     i = page.find('</head>')
     if i < 0:
         return page
+    i = page.find('<!--lp-->', 0, i) if '<!--lp-->' in page[:i] else i   # the link preview tags stay last (tools/link_previews.py)
     page = page[:i] + head(path, title) + page[i:]
     j = page.rfind('</div></main>')
     if j < 0:
