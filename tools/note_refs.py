@@ -59,6 +59,7 @@ FIX = {
     ('romans', 11, 168): {'psalms-68-24': 'psalms-69-23'},
     ('romans', 15, 218): {'matthew-18-49': 'psalms-18-49'},
     ('jeremiah', 33, 317): {'genesis-31-35': 'jeremiah-31-35'}, ('ezekiel', 9, 104): {'numbers-11-13': 'ezekiel-11-13'},
+    ('ezekiel', 10, 106): {'ezekiel-1-22': 'ezekiel-1-22~fn'},             # "see the footnote at 1:22"
     ('hebrews', 1, 25): {'psalms-96-7': None}, ('hebrews', 1, 27): {'psalms-103-4': None}, ('hebrews', 10, 306): {'psalms-39-7': None},
 }
 # Links that are on something that isn't a reference (a count, a number in a list), or in no book of the Bible.
