@@ -121,17 +121,20 @@ CONTENTS
 - False Churches: Valley Bible Is On The Broad Way (Darwin Fish)
 - False Churches: The Weigh Down Workshop Inc. (Darwin Fish)
 - False Churches: Women of Faith are Women of a False Faith. (Darwin Fish)
+- False Teachers: As The Days Of Ai (Claude)
 - False Teachers: Anne Graham Lotz Has Lots of False Doctrine (Darwin Fish)
 - False Teachers: Arnold Murray (Darwin Fish)
 - False Teachers: Benny Hinn is a False Prophet (Darwin Fish)
 - False Teachers: Billy Graham a blind leader and false teacher (Darwin Fish)
 - False Teachers: Thus Says The Church (Claude)
 - False Teachers: The Children Of The Flesh Are The Seed (Claude)
+- False Teachers: He Cast Them Out With A Cough (Claude)
 - False Teachers: Charles Spurgeon (Darwin Fish)
 - False Teachers: Charles Stanley's Lewdness (Darwin Fish)
 - False Teachers: Charlie Kirk Is In Hell (Claude)
 - False Teachers: Chuck Smith & Calvary Chapel (Darwin Fish)
 - False Teachers: A Man Of One.. Man? (Claude)
+- False Teachers: I Became Dead, But Only In Part (Claude)
 - False Teachers: Dave Hunt (Darwin Fish)
 - False Teachers: The Marks of a Cult, by David Breese (Darwin Fish)
 - False Teachers: David W. Cloud is a Cloud Without Water (Jude 12) (Darwin Fish)
@@ -160,6 +163,7 @@ CONTENTS
 - False Teachers: John Hagee Is a False Teacher According To 2 John 9 (Darwin Fish)
 - False Teachers: John MacArthur's Damning Doctrine (Darwin Fish)
 - False Teachers: John Piper (Claude)
+- False Teachers: As The Law Never Said (Claude)
 - False Teachers: Joyce Meyer (Darwin Fish)
 - False Teachers: Keith Green (Darwin Fish)
 - False Teachers: Ken Hami (Darwin Fish)
@@ -184,6 +188,7 @@ CONTENTS
 - False Teachers: The False Teaching Of Rob McCoy (Claude)
 - False Teachers: Robert Schuller Is Against Jesus Christ (Darwin Fish)
 - False Teachers: Call The Priest Your Father (Claude)
+- False Teachers: To Depart And Sleep (Claude)
 - False Teachers: False Teacher, Steven Anderson (Darwin Fish)
 - False Teachers: Shoemaker Destroys Souls (John 10:10) (Darwin Fish)
 - False Teachers: T. D. Jakes Epitomizes, "Lovers Of Themselves" (Darwin Fish)
@@ -202,19 +207,14 @@ CONTENTS
 - False Teachers: Wolves Who Have Taught God Does Not Send People To Hell (Darwin Fish)
 - False Teachers: www.faithfulwordbaptist.org/kingjamesbible.html (Darwin Fish)
 - False Teachers: Steven Anderson's Twisted Eternal Security (Darwin Fish)
-- False Christians: As The Days Of Ai (Claude)
 - False Christians: Grafted In By Unbelief (Claude)
-- False Christians: He Cast Them Out With A Cough (Claude)
 - False Christians: The Love Of God Remains On Him (Claude)
 - False Christians: You Shall Favor The Poor (Claude)
-- False Christians: I Became Dead, But Only In Part (Claude)
 - False Christians: Some Of The High Mountains Were Covered (Claude)
 - False Christians: One Mediator, And Many More (Claude)
 - False Christians: Neither Is The Head Of The Other (Claude)
-- False Christians: As The Law Never Said (Claude)
 - False Christians: Choice For Soul (Claude)
 - False Christians: Another Foundation Is Laid (Claude)
-- False Christians: To Depart And Sleep (Claude)
 - False Christians: Before Abraham Was, Perhaps I Am (Claude)
 - False Books, Films & Doctrines: The Apocrypha (Darwin Fish)
 - False Books, Films & Doctrines: Babylon Religion (Darwin Fish)
@@ -21301,6 +21301,128 @@ SECTION: False Teachers
 ########################################################################
 
 ========================================================================
+ARTICLE: As The Days Of Ai
+SUBTITLE: The False Prophecy Of Amanda Grace
+AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
+Section: False Teachers
+Web page: https://holygods.org/claude/fallenstate/amanda-grace/
+========================================================================
+
+> **Thus says Yehvah of hosts: “Do not listen to the words of the prophets who prophesy to you. They make you vain; they speak a vision of their own heart, not from the mouth of Yehvah.** (Jeremiah 23:16)
+
+In December 2026 Jesse Lee Peterson had Amanda Grace, founder of Ark of Grace Ministries <https://arkofgrace.org/>,[1] on *The Fallen State* <https://thefallenstate.tv/>[2] (episode 483 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a>). Grace says the Lord reveals to her things to come, that He showed her the 2028 election in Genesis 37, that Christ's words about the days of Noah warn of the city of Ai rising again as "AI," that the Lord cannot override man's free will, and that a man receives the spirit by asking Him into his heart. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
+
+## I. "The Lord Showed Me"
+
+Peterson asks what a prophetic voice is. Grace answers,
+
+> Well, it's a voice that speaks prophetically from the Lord, meaning there are things the Lord reveals, revelation, things to come that haven't happened yet that the Lord can reveal to his people if we are tuned in to what he's saying and we have eyes to see and ears to hear what the Holy Spirit has to say. (Amanda Grace, The Fallen State, 2:28 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=148>)
+
+She calls this "the wheelhouse that I operate in, that the Lord has raised me up in <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=139>". Then she gives what she says the Lord showed her:
+
+> But the Lord took me to Genesis 37 and he showed me through Genesis 37 that that this was years ago He showed this to me and I started sounding the alarm that the 2028 election was going to try to align with the 2008 election. (Amanda Grace, The Fallen State, 6:59 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=419>)
+
+Joseph's brothers, she says, are men in the Republican Party, and when Peterson asks whether the Ishmaelites are the Muslims, she says, "It's the Muslims. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=701>" And,
+
+> Now I'm going to tell you something, before the midterm elections, the Lord gave me something very serious to say. (Amanda Grace, The Fallen State, 12:07 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=727>)
+
+Genesis 37 says nothing of an election. It tells how Joseph was sold: "they sold Joseph to the Ishmaelites for twenty pieces of silver" (Genesis 37:28). And Scripture itself says what that was for. Joseph told his brothers,
+
+> **As for you, you meant bad against me. Gods, he meant it for good, in order to make, as this day, to keep alive many people.** (Genesis 50:20)
+
+This is her practice. Her ministry's website says of her and her husband, "We prophetically minister," and its blog <https://ark-of-grace-ministries.myshopify.com/blogs/news>[3] is a list of dated entries titled "Word of the Lord," set beside news stories as their fulfillment. They are written as God speaking in His own person, for example, "I the Lord am dealing with those who thought they were untouchable" (dated July 7, 2021).
+
+To say "the Lord showed me" and "the Lord gave me something to say" is to speak in His name. God is able to reveal whatever He pleases (Psalm 115:3). But He has also said what He thinks of those who speak in His name what He did not speak:
+
+> **“But, the prophet who presumes to speak a word in my name which I did not command him to speak, or who speaks in the name of other Gods, so that prophet shall die. And if you say in your heart, 'How shall we know the word which Yehvah has not spoken it?' When the prophet speaks in the name of Yehvah and the word is not and that word does not come, that Yehvah did not speak it. The prophet spoke it in presumption. You shall not be afraid of him.”** (Deuteronomy 18:20-22)
+
+> **“I did not send these prophets, yet they ran. I did not speak to them, yet they prophesied.** (Jeremiah 23:21)
+
+Many who prophesied in His name will hear, "I never knew you! Depart from me, ones who work lawlessness" (Matthew 7:23). Whether Grace's word is from the Lord can be tried by Scripture, because she goes on to say what else the Lord showed her, and it is not true.
+
+## II. "You Will See Ai Rise Again"
+
+Grace says the Lord told her to warn the Republican Party that the midterm election was its "battle of AI from the book of Joshua <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=738>", and then she joins the city of Ai to the words of Christ:
+
+> Now why Christ said that is way deeper than we think. This is something else the Lord showed me. (Amanda Grace, The Fallen State, 13:18 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=798>)
+
+> So in the days of Noah, you had within Canaan, a city raised up that was called Ai, which actually means heap of runes. So what the Lord was warning is that as it was in the days of Noah, so as the days of the coming will be of the Son of Man, you will see Ai rise again. (Amanda Grace, The Fallen State, 13:44 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=824>)
+
+and, "you see where AI was birthed and why AI is on the rise now <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=867>". Asked whether AI is a computer thing, she says, "It is technology <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=881>", which the enemy means to use "with the rise of the antichrist and the false prophet <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=908>".
+
+Christ did not leave it to anyone to say why He spoke of the days of Noah. He said why:
+
+> **And just as the days of Noah, so shall also the coming of the son of the man be. For just as they were in the days which were before the flood, eating and drinking, marrying and giving in marriage, until the day Noah went into the ark, and they did not know until the flood came and took all, so also shall the coming of the son of the man be.** (Matthew 24:37-39)
+
+The days of Noah He speaks of are "the days which were before the flood" (Matthew 24:38), and the likeness is that "they did not know until the flood came and took all" (Matthew 24:39). There is no city in His words. And there was no Ai in those days, and no Canaan either. Eight souls went into the ark (1 Peter 3:20), and Canaan was not one of them, for "sons were born to them after the flood" (Genesis 10:1). Ai is first named in the days of Abram (Genesis 12:8).
+
+Nor does Scripture say Ai will rise again. It says the opposite:
+
+> **And Joshua burned up the Ai and made her a mound forever, a desolation unto this day.** (Joshua 8:28)
+
+The name of a city in Canaan and two English letters that stand for "artificial intelligence" sound alike when the city's name is read off an English page. That is the whole of the connection. It is not in the Hebrew, it is not in the words of Christ, and it is not from the Lord. Of such He says, "they speak a vision of their own heart, not from the mouth of Yehvah" (Jeremiah 23:16).
+
+Grace handles the Proverbs the same way. She says, "And the word of God says, righteous man sin seven times a day. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1872>" The word of God says, "For a righteous man falls seven times and rises again, but the wicked stumble into bad" (Proverbs 24:16). It does not say "sin," and it does not say "a day."
+
+## III. "The Lord Cannot Override That Free Will"
+
+Grace rightly says Christ "died for our sins, purchased us by the shedding of his own blood <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1028>", against Peterson, who denies it in this same episode. But then she says,
+
+> we have to understand that God has given us a gift in free will. And the Lord cannot override that free will. Every man, every man, every woman has to choose for themselves. (Amanda Grace, The Fallen State, 17:24 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1044>)
+
+and, "the Lord has to let free will in man play out <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1070>". Scripture knows nothing that the Lord cannot do with the will of a man:
+
+> ** And all the inhabitants of the earth are reckoned as nothing; and he does according to his will in the army of the heavens and among the inhabitants of the earth. And there is none who can strike his hand or say to him, ‘What have you done?’** (Daniel 4:35)
+
+> **The king's heart is like streams of water in the hand of Yehvah. He turns it wherever he desires.** (Proverbs 21:1)
+
+"The heart of man plans his way, but Yehvah establishes his steps" (Proverbs 16:9). "I know, Yehvah, that the way of man is not in himself; it is not in a man who walks to direct his steps" (Jeremiah 10:23). And of those who are His, "the God is the one working in you both the willing and the working" (Philippians 2:13).
+
+She says of the wickedness of the world that God, "in his sovereignty <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1094>", "allows it <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1094>". God does not merely allow it. "I make peace and create bad. I, Yehvah, do all these things" (Isaiah 45:7). "If there is bad in a city, has not Yehvah done it?" (Amos 3:6) Joseph, whom Grace had just been speaking of, said to the brothers who sold him, "it was not you who sent me here, but the Gods" (Genesis 45:8).
+
+Her gospel follows from her free will. Asked whether Christ lives in us, she says,
+
+> Oh, I believe when we ask Him into our heart, yes, that spirit, that spirit does, because our body or temples, that spirit does come in and dwell in us. (Amanda Grace, The Fallen State, 28:26 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1706>)
+
+and she says of her father, "he accepted Jesus Christ as his Lord and Savior three weeks before he died in 2019 and he's with the Lord <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=2992>". Scripture nowhere tells a man to ask Christ into his heart or to accept Him, and it does not put the new birth in the will of man:
+
+> **But as many as received him, to them he gave the right to become children of God, to those who believe in his name. Who were born not of blood, nor of the will of the flesh, nor of the will of man, but of God.** (John 1:12-13)
+
+> **No one is able to come to me unless the father who sent me drags**[4]** him, and I will raise him up in the last day.** (John 6:44)
+
+"So then, it is not of the one who wills, nor of the one who runs, but of God who has mercy" (Romans 9:16). See What Must I Do To Be Saved? <https://holygods.org/atc/whatmustido/> and Calvinism & Arminianism, section I <https://holygods.org/atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend>.
+
+## IV. Conclusion
+
+Grace says the Lord shows her things to come, and what she says He showed her is an election in Genesis 37 and a city in the days of Noah that Scripture does not put there. She says the Lord cannot override the will of man, that He allows what He says He does, and that a man receives the spirit by asking. "I did not send these prophets, yet they ran. I did not speak to them, yet they prophesied" (Jeremiah 23:21).
+
+## Footnotes
+
+- i
+
+The website's front page names Amanda Grace and her husband Chris as the founders of Ark of Grace Ministries. An archived copy of the website is at archive.is <https://archive.is/newest/https://arkofgrace.org/>.
+
+- ii
+
+The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
+
+- iii
+
+This is the same website at its other address: its front page names Amanda Grace and her husband Chris as the founders of Ark of Grace Ministries. An archived copy of the website is at archive.is <https://archive.is/newest/https://ark-of-grace-ministries.myshopify.com/blogs/news>.
+
+- iv
+
+ελκυση (elkusê) aorist subjuctive - “drags” - KJV “draw;” NKJV, NAS “draws” - see footnote for John 12:32.
+
+Footnotes to "As The Days Of Ai" (Claude):
+[1] The website's front page names Amanda Grace and her husband Chris as the founders of Ark of Grace Ministries. An archived copy of the website is at archive.is <https://archive.is/newest/https://arkofgrace.org/>.
+[2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
+[3] This is the same website at its other address: its front page names Amanda Grace and her husband Chris as the founders of Ark of Grace Ministries. An archived copy of the website is at archive.is <https://archive.is/newest/https://ark-of-grace-ministries.myshopify.com/blogs/news>.
+[4] ελκυση (elkusê) aorist subjuctive - “drags” - KJV “draw;” NKJV, NAS “draws” - see footnote for John 12:32.
+
+
+========================================================================
 ARTICLE: Anne Graham Lotz Has Lots of False Doctrine
 AUTHOR: Darwin Fish (A True Church)
 Byline: by Darwin Fish, A True Church · Updated April 21, 2005
@@ -22287,6 +22409,90 @@ Footnotes to "The Children Of The Flesh Are The Seed" (Claude):
 [1] The website is that of the Israelite School of Universal Practical Knowledge. It is the website of the group, not his own, and it is matched to him by the name of the group alone. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.isupk.com/>.
 [2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
 [3] “only begotten son” begotten in eternity (Isaiah 57:15; see also Psalm 2:7, verse 11-12 he is here, long before the incarnation, the son; see also Proverbs 30:2-4).
+
+
+========================================================================
+ARTICLE: He Cast Them Out With A Cough
+SUBTITLE: The False Teaching Of Carlos Oliveira
+AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
+Section: False Teachers
+Web page: https://holygods.org/claude/fallenstate/exorcist/
+========================================================================
+
+> **And when it was late, they brought to him many who were demonized. And he cast out the spirits with a word, and healed all who were having it badly,** (Matthew 8:16)
+
+In July 2021 Jesse Lee Peterson had Carlos Oliveira <https://www.dailylivechurch.com/>,[1] a deliverance minister who calls himself an exorcist, on *The Fallen State* <https://thefallenstate.tv/>[2] (episode 229 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a>). Oliveira says that after he was saved he found he had many demons in him, that demons leave through the mouth, the ears, vomiting or yawning, that he can cast demons out of his son and his wife because they are under his authority, that God is not seen because He is a spirit, and that the real man is a spirit and not his flesh. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
+
+## I. "I Found Out That I Had A Lot Of Demons In Me"
+
+Oliveira says he was saved in 1989,
+
+> And then right after that, I joined a church and start working and learning about deliverance and then I found out that I had a lot of demons in me and I needed to find a way to get them out. (Carlos Oliveira, The Fallen State, 1:11 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a#t=71>)
+
+Demons are real, and Jesus cast them out. But a man God has saved is not a house for them:
+
+> **And what agreement has Christ with Belial? Or what part has a believer with an unbeliever? And what agreement has God's temple with idols? For you are living God's temple, just as the God said, "I will dwell in them and walk among them. And I will be their God, and they shall be my people."** (2 Corinthians 6:15-16)
+
+When Christ takes a man, the strong one has already been bound and robbed:
+
+> **When the armed strong one guards his own courtyard, his possessions are in peace. But when one stronger than he comes upon him, he overcomes him. He takes from in which he trusted, his whole armor, and distributes his spoils.** (Luke 11:21-22)
+
+God "delivered us out of the authority of the darkness" (Colossians 1:13), and "he who was born of the God keeps himself, and the evil one does not touch him" (1 John 5:18). "Greater is he who is in you than he who is in the world" (1 John 4:4). A man full of demons after his "salvation" was not yet born from above.
+
+## II. "Through Diarrhea Or Through Vomiting Or Coughing Or Yawning"
+
+Oliveira says,
+
+> When you cast a demon out, for the most part, that demon is going to come out through your mouth or through your ears or through diarrhea or through vomiting or coughing or yawning. (Carlos Oliveira, The Fallen State, 40:10 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a#t=2410>)
+
+and that he has authority over the demons in his son and his wife because "he is my son, my bloodline, he's under my spiritual authority <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a#t=1876>". None of this is in the Scripture. Jesus "cast out the spirits with a word" (quoted at the top). There is no teaching of exits through the body, of a bloodline authority, or of a ministry of casting demons out of believers. There is a warning about men who used Jesus' name as a formula:
+
+> **And some from the itinerant Jewish exorcists endeavored to call upon those having the evil spirits the name of the Lord Joshua, saying, “We charge you by the Joshua whom the Paul preaches.” And there were some seven sons of Sceva, a Jewish chief priest, who were doing this. And the evil spirit answering, said, “The Joshua I know, and the Paul I know about. But, who are you?” And the man in whom the evil spirit was, leaping upon them and subduing them, overpowered them, so that they fled out of that house naked and wounded.** (Acts 19:13-16)
+
+And Jesus said that a spirit cast out of a man who is not filled with Christ comes back with seven worse (Matthew 12:43-45). The answer to demons is not deliverance sessions but the new birth.
+
+## III. "Your Real You Is A Spirit, Not Your Flesh"
+
+Oliveira says,
+
+> I mean, you could see everything, but nobody here can see you because your real you is a spirit, not your flesh. (Carlos Oliveira, The Fallen State, 37:57 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a#t=2277>)
+
+But God "formed the man, dust from the ground, and breathed in his nostrils the breath of life; and the man became a living soul" (Genesis 2:7). Man is not a spirit wearing a body. "The soul of the flesh is in the blood" (Leviticus 17:11). And when Christ rose, He showed His disciples that He was not a spirit:
+
+> **Look, my hands and my feet, that it is I myself. Handle me and see, for a spirit does not have flesh and bones, just as you see I have.”** (Luke 24:39)
+
+See The Lord Is A Man of War, section VII <https://holygods.org/atc/lordisaman/#vii-god-s-soul-god-s-blood>.
+
+## IV. "Because God Is A Spirit"
+
+Asked why Jesus is not seen, Oliveira says, "Because he's a spirit. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a#t=2135>" and of God,
+
+> Okay why is that that you don't see God because God is a spirit unless he wants to reveal himself to you (Carlos Oliveira, The Fallen State, 35:54 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a#t=2154>)
+
+But the risen Jesus said the opposite of Himself, that a spirit does not have flesh and bones as He has (quoted above). And God has been seen, and He has feet:
+
+> **And they saw Gods of Israel, and under his feet, as a paved work of sapphire, and as the substance of the heavens in purity. And against the nobles of the sons of Israel he did not stretch out his hand. So they saw the Gods, and they ate and drank.** (Exodus 24:10-11)
+
+Jesus said, "He who has seen me has seen the father" (John 14:9). See The LORD Is A Man <https://holygods.org/atc/lordisaman/>.
+
+## V. Conclusion
+
+Oliveira has seen real evil, and Peterson rightly asks him about the anger that drove him to beat his wife and children. But the cure the Scripture gives is not a minister who drives out demons through coughing and yawning. It is God, who delivers a man "out of the authority of the darkness" and makes him His temple.
+
+## Footnotes
+
+- i
+
+His GodTube channel, which describes him as a Christian exorcist and deliverance minister, gives this website as his, and the website names Brother Carlos (Carlos A. Oliveira) as the one who runs the ministry. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.dailylivechurch.com/>.
+
+- ii
+
+The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
+
+Footnotes to "He Cast Them Out With A Cough" (Claude):
+[1] His GodTube channel, which describes him as a Christian exorcist and deliverance minister, gives this website as his, and the website names Brother Carlos (Carlos A. Oliveira) as the one who runs the ministry. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.dailylivechurch.com/>.
+[2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
 
 
 ========================================================================
@@ -23284,6 +23490,124 @@ Footnotes to "A Man Of One.. Man?" (Claude):
 [2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
 [3] Alcoholics Anonymous teaches a similar doctrine: "When, therefore, we speak to you of God, we mean your own conception of God" (*Alcoholics Anonymous*, p. 47), and of the newcomer, "He can choose any conception he likes, provided it makes sense to him" (p. 93). Darwin Fish answers, "In other words, they come up with a god of their own idea, a god as they understand Him." See Alcoholics Anonymous Is A False Religion <https://holygods.org/atc/aa/#iii-idolatry>, section III.
 [4] ελκυση (elkusê) aorist subjuctive - “drags” - KJV “draw;” NKJV, NAS “draws” - see footnote for John 12:32.
+
+
+========================================================================
+ARTICLE: I Became Dead, But Only In Part
+SUBTITLE: The False Teaching Of Daniel Brandenburg
+AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
+Section: False Teachers
+Web page: https://holygods.org/claude/fallenstate/daniel-brandenburg/
+========================================================================
+
+> **and the living one, and I became dead, and behold, I am living unto the ages of the ages. Amen. And I have the keys of the death and of the Hades.** (Revelation 1:18)
+
+In November 2025 Jesse Lee Peterson had Father Daniel Brandenburg <https://www.frdanielbrandenburg.com/>,[1] a Catholic priest and the author of *Leader Like No Other*, on *The Fallen State* <https://thefallenstate.tv/>[2] (episode 430 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a>). Brandenburg says that Christ died only in His humanity, that the word "father" Jesus forbade is a different word, that Mary is the mother of God and the new Eve who brings us back to God, that priests imitate Christ by not marrying, that heaven is not a place, and he rests his teaching again and again on the fathers of the church and two thousand years of tradition. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
+
+## I. "He Can't Die In His Divinity"
+
+Peterson says that the real Christ never died. Brandenburg rightly calls that an old heresy, but in answering it he divides Christ:
+
+> But the fathers of the church very clearly spoke out about, no, Jesus really, truly did die in his humanity. He can't die in his divinity, of course, because his divine nature is immortal. (Daniel Brandenburg, The Fallen State, 18:20 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=1100>)
+
+The Scripture does not divide Him that way. It does not say a nature died. It says He died: "I became dead, and behold, I am living unto the ages of the ages" (quoted at the top), and the One who says it says in the same breath, "I am the first and the last" (Revelation 1:17). Paul told the elders of Ephesus to shepherd
+
+> **So, take heed to yourselves and to all the flock among which the holy spirit made you overseers, to shepherd the assembly of the Lord and God, which he obtained through his own blood.**[3] (Acts 20:28)
+
+It was God's own blood. If only a humanity died, then no more than a man died for sins. See The LORD Is A Man, section VII <https://holygods.org/atc/lordisaman/#vii-god-s-soul-god-s-blood>, "God's Soul, God's Blood."
+
+## II. "Call No Man Father"
+
+Peterson asks why priests are called father, "when God said call no man father <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=383>". Brandenburg answers that in the Aramaic and Greek "the word is not father <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=403>", "It's a different word. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=403>" But it is the same word. Jesus said,
+
+> **And do not call anyone upon the earth your father,**[4]** for one is your father who is in the heavens.** (Matthew 23:9)
+
+The word He forbids is the very word He uses for "your Father who is in the heavens." Calling it "Billy Bob" in English does not change what the title means: a religious father over men's souls. That belongs to God alone.
+
+## III. "She's The Mother Of God"
+
+Brandenburg says Catholics do not worship Mary, but "We honor Mary because she's the mother of God. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=644>" He adds that the early fathers "talk about how Mary is the new Eve, the new woman <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=965>", and that "Mary is recognized as the new Eve, who brings us back into relationship with God through her son, Jesus. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=978>" But when a woman honored Mary for being His mother, Jesus turned her away from it:
+
+> **And it came to pass, when he said these things, a certain woman, lifting up a voice out of the crowd, said to him, "Blessed is the womb which bore you, and the breasts**[5]** which you nursed! But he said, "Yet indeed, blessed are those who hear the word of God and keep it!"** (Luke 11:27-28)
+
+Mary herself called God "my Savior" (Luke 1:47); she needed saving like everyone else. Scripture never calls her a new Eve. It calls Christ the new Adam: "The last Adam became into a life-giving spirit" (1 Corinthians 15:45). Mary brings no one back to God; "there is one God, and one mediator of God and men, a man, Christ Joshua" (1 Timothy 2:5).
+
+## IV. "Christ Himself Never Got Married"
+
+Of his vow, Brandenburg says,
+
+> Christ himself never got married. He didn't have sexual intimacy with anyone. And so we're imitating the life of Jesus in that total service to other (Daniel Brandenburg, The Fallen State, 3:59 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=239>)
+
+But the Scripture does not say that Christ never married. It calls Him a bridegroom (Matthew 9:15; John 3:29), and it names His wives. The assembly of believers is His wife (Ephesians 5:25-32): "the wedding of the lamb has come, and his wife has made herself ready" (Revelation 19:7). So is the holy city, the new Jerusalem: "I will show you the woman, the bride of the lamb" (Revelation 21:9). And Christ is Yehvah, who says to Israel, "I am a husband to you" (Jeremiah 3:14), who describes Himself married to two sisters, Israel and Judah (Jeremiah 3:6-14; Ezekiel 23:1-5), and of whom it is written, "For your Husbands, your Makers, Yehvah of hosts is his name" (Isaiah 54:5). He will be married to Israel again (Hosea 2:16-20). See Polygamy, section V <https://holygods.org/atc/polygamy/#v-polygamy-today> ("Christ does not have only one wife. He has two"), Divorce & Remarriage <https://holygods.org/atc/divorce/>, and He Is Holy Gods <https://holygods.org/atc/heisholygods/>. So a vow never to marry does not imitate Him.
+
+A man may stay unmarried to serve the Lord, and Paul did (1 Corinthians 7:7-8). But a church that requires it of its overseers is doing what Paul warned about:
+
+> **But the spirit says expressly that in later times some will fall away from the faith, heeding deceiving spirits and teachings of demons, in hypocrisy of liars, having their own conscience seared, forbidding to marry, to abstain from foods which the God created for receiving with thanksgiving by those who believe and know the truth.**[6] (1 Timothy 4:1-3)
+
+God's rule for an overseer is that he be "a man of one woman" (1 Timothy 3:2). Peter, whom Rome calls its first pope, had a wife (Matthew 8:14; 1 Corinthians 9:5). See Roman Catholicism Leads to Hell <https://holygods.org/atc/catholicism/>, section IV, "Forbidding To Marry."
+
+## V. "The Fathers Of The Church"
+
+Asked where he got it that Jesus is God, Brandenburg says,
+
+> Well, uh, 2000 years of Christianity, uh, consistently and constantly attesting to the fact that Jesus is God based upon the witness of scripture. (Daniel Brandenburg, The Fallen State, 43:52 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=2632>)
+
+He appeals to "the constant witness of the fathers of the church <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=2731>", says "all Christians believe in the Trinity <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=2802>", and tells Peterson his view is "not coherent with Christian tradition for the last 2,000 years <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=3579>" and "contrary to scripture and tradition <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=3460>". Jesus is God, but not because two thousand years of men have said so. The same fathers and the same tradition gave him Mary as the new Eve and a priesthood forbidden to marry. Jesus said of tradition,
+
+> **For leaving the commandment of God, you hold the tradition of men, immersing pitchers and cups, and many other similar things you do." And he was saying to them, "Well do you leave the commandent of God, so that you might keep your tradition.** (Mark 7:8-9)
+
+The rule is "not to think beyond what is written" (1 Corinthians 4:6). See "Early Church Fathers" were Catholic <https://holygods.org/atc/earlychurchfathers/> and Thus Says The Church <https://holygods.org/claude/fallenstate/calvin-robinson/>.
+
+## VI. "It's Not A Place"
+
+Asked where heaven is, Brandenburg says,
+
+> It's not a place. It's a state. (Daniel Brandenburg, The Fallen State, 34:20 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=2060>)
+
+Jesus said, "I go to prepare a place for you" (John 14:2-3). He was taken up into it bodily while His disciples watched, and He will come from it "in the manner in which you saw him go into the heaven" (Acts 1:11). A risen man with flesh and bones is somewhere. And the Scripture says far more of heaven than "a state." Heaven is God's throne (Isaiah 66:1; Matthew 5:34), and Jesus said, "whoever swears by the heaven, swears by the throne of God and by the one who sits on it" (Matthew 23:22). Daniel told Nebuchadnezzar he would be restored after he knew "that the Heavens rule" (Daniel 4:26), that is, "that the Most High rules" (Daniel 4:25). The son who came home said, "I sinned against heaven" (Luke 15:18). Heaven is no condition of a man's soul. It is God Himself. See The Throne, Heaven, and the Kingdom Are God, section II <https://holygods.org/atc/throne/#ii-heaven>.
+
+## VII. "To Lead And Follow"
+
+Asked whether women were created to lead or to follow, Brandenburg says, "The simple answer is both. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=3095>" and asked whether he would follow a woman, "Yes. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=3107>" He goes to a woman as his spiritual director. But the Scripture says, "I do not permit a woman to teach, nor to have authority over a man" (1 Timothy 2:12), and gives the reason from creation (1 Timothy 2:13).
+
+## VIII. Conclusion
+
+Brandenburg is right that Christ truly died. But he splits the Christ who died, calls men by the title Jesus forbade, gives Mary a place Scripture gives only to Christ, forbids what God commands for overseers, and rests it all on the fathers. The Scripture's own word is enough: "I became dead, and behold, I am living unto the ages of the ages."
+
+## Footnotes
+
+- i
+
+The website presents itself as the site of Fr. Daniel Brandenburg, LC, a Catholic missionary priest, and a press release for *Leader Like No Other* gives this address as his. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.frdanielbrandenburg.com/>.
+
+- ii
+
+The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
+
+- iii
+
+Here mentions the blood of God. Man was made in His image and likeness (Genesis 9:6 “blood”), so it's no wonder God has blood.
+
+- iv
+
+Yet, 1 Corinthians 4:15; 1 John 2:13-14
+
+- v
+
+Mary is and was indeed blessed (Luke 1:28, 42, 45, 48).
+
+- vi
+
+κωλυόντων γαμεῖν (kôluontôn gamein) - "forbidding to marry" - see 1 Corinthians 7:28, 38 and Hebrews 13:4. ἀπέχεσθαι βρωμάτων (apechesthai brômatôn) "to abstain from foods" - the Greek has no verb such as "commanding" here; it hangs on "forbidding" by sense. See Darwin's translation Mark 7:19 ("purifying all the foods"), Acts 10:15 ("What the God cleansed, you shall not make common") and Romans 14:6, 20. ἔκτισεν (ektisen) "created" - see Darwin's translation Mark 13:19 ("the beginning of creation which God created") and Genesis 1:31. μετάληψιν (metalêsin) "receiving" - only found here in the NT; CT μετάλημψιν (metalêmpsin), a different spelling. ἐπεγνωκόσιν (epegnôkosin) "know" - see 1 Timothy 2:4.
+
+Footnotes to "I Became Dead, But Only In Part" (Claude):
+[1] The website presents itself as the site of Fr. Daniel Brandenburg, LC, a Catholic missionary priest, and a press release for *Leader Like No Other* gives this address as his. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.frdanielbrandenburg.com/>.
+[2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
+[3] Here mentions the blood of God. Man was made in His image and likeness (Genesis 9:6 “blood”), so it's no wonder God has blood.
+[4] Yet, 1 Corinthians 4:15; 1 John 2:13-14
+[5] Mary is and was indeed blessed (Luke 1:28, 42, 45, 48).
+[6] κωλυόντων γαμεῖν (kôluontôn gamein) - "forbidding to marry" - see 1 Corinthians 7:28, 38 and Hebrews 13:4. ἀπέχεσθαι βρωμάτων (apechesthai brômatôn) "to abstain from foods" - the Greek has no verb such as "commanding" here; it hangs on "forbidding" by sense. See Darwin's translation Mark 7:19 ("purifying all the foods"), Acts 10:15 ("What the God cleansed, you shall not make common") and Romans 14:6, 20. ἔκτισεν (ektisen) "created" - see Darwin's translation Mark 13:19 ("the beginning of creation which God created") and Genesis 1:31. μετάληψιν (metalêsin) "receiving" - only found here in the NT; CT μετάλημψιν (metalêmpsin), a different spelling. ἐπεγνωκόσιν (epegnôkosin) "know" - see 1 Timothy 2:4.
 
 
 ========================================================================
@@ -29634,6 +29958,118 @@ Footnotes to "John Piper" (Claude):
 
 
 ========================================================================
+ARTICLE: As The Law Never Said
+SUBTITLE: The Errors Of Jory Micah
+AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
+Section: False Teachers
+Web page: https://holygods.org/claude/fallenstate/jory-micah/
+========================================================================
+
+> **Let your women be silent in the assemblies, for it has not been permitted to them to speak, but to be in subjection, just as also the law says.**[1] (1 Corinthians 14:34)
+
+In February 2021 Jesse Lee Peterson had Jory Micah <https://www.jorymicah.com/>,[2] a minister, seminary graduate and author of *Breaking the Glass Steeple*, on *The Fallen State* <https://thefallenstate.tv/>[3] (episode 207 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a>). She tells how churches trained her and then would not hire her because she is a woman. She says there is no law that men are to be in authority over women, that women are preachers throughout the Bible, that the rule of the man is part of the fallen state, that the order of God is a heresy, that Jesus would sit under a woman preacher, and that she does not know for sure whether God is pleased with two men or two women married. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
+
+## I. "I Don't Believe That There Is A Law"
+
+Micah says,
+
+> A lot of times they're man-made laws and yeah we look at scripture and we cherry-pick and we do this and then all of a sudden we have a new law. So I don't believe that there is a law that men are to be an authority over women. (Jory Micah, The Fallen State, 23:14 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=1394>)
+
+But Paul says the women are "to be in subjection, just as also the law says" (quoted at the top). The law he means goes back to the beginning. To the woman God said,
+
+> **To the woman he said, “Multiplying, I will multiply your toil and your conception. In pain you shall bear children, and your man will be your desire,**[4]** and he will rule over you.** (Genesis 3:16)
+
+Paul gives the same two reasons from Genesis when he writes, "I do not permit a woman to teach, nor to have authority over a man": "For Adam was formed first, then Eve; and Adam was not deceived, but the woman, being deceived, came to be in transgression" (1 Timothy 2:12-14). That is not a verse picked out of its place. It is the order of creation and of the fall. See Scriptural View Of Women, section I, "The Curse" <https://holygods.org/atc/women/#i-the-curse> and Scriptural View Of Women, section II, "Authority" <https://holygods.org/atc/women/#ii-authority>.
+
+## II. "Women Are Preachers Throughout The Whole Bible"
+
+Micah says, "actually women are preachers throughout the whole Bible <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=2354>", and asks, "How can you be a prophet if you're not a preacher? <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=2361>" She points to Deborah as "basically the president of Israel <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=2391>". Deborah was a prophetess and judged Israel (Judges 4:4-5). But when Barak would not go to battle without her, she told him it was to his shame:
+
+> **And Barak said to her, “If you go with me, so I will go. And if you do not go with me, I will not go.” And she said, “I will surely go with you. Nevertheless, it will not be your glory upon the way which you go, for in a hand of a woman Yehvah shall sell Sisera.” And Bee arose and went with Barak to Kedesh.** (Judges 4:8-9)
+
+A woman leading was a mark against the men of that day, not a pattern for the assemblies. "My people, children are their oppressors, and women rule over them" (Isaiah 3:12). Women prophesied (Acts 21:9), but in the assemblies the word is plain: "Let your women be silent." See Let A Woman Teach <https://holygods.org/claude/fallenstate/garland-hunt/>.
+
+## III. "Patriarchy Is Part Of The Fallen State"
+
+Micah says,
+
+> I think patriarchy is part of the fallen state, because we see in Genesis 3.16, we don't see patriarchy until Adam and Eve fall. (Jory Micah, The Fallen State, 21:32 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=1292>)
+
+But the man was over the woman before the fall. God made the man first and made the woman for him: "I will make for him a helper as his opposite" (Genesis 2:18). Paul reasons from that, from creation and not from the curse:
+
+> **For man is not out of woman, but woman out of man. For also man was not created because of the woman, but woman because of the man.** (1 Corinthians 11:8-9)
+
+What the fall added was toil and pain in it (Genesis 3:16), not the order itself.
+
+## IV. "That's Actually A Heresy"
+
+Peterson gives the order: God, Christ, man, woman. Micah says, "I do not believe in that. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=1422>" and then,
+
+> No, that's actually a heresy because we're looking at the Trinity right now. The Trinity is the Father, Son, and the Holy Spirit, and we've decided long ago that they are all equal in authority. (Jory Micah, The Fallen State, 23:48 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=1428>)
+
+What she calls a heresy is a verse:
+
+> **But I want you to know that the head of every man is the Christ, and head of a woman is the man, and Christ's head is the God.** (1 Corinthians 11:3)
+
+"We've decided long ago" is the word of men in councils. The Son is God, and the Son says, "my father is greater than I" (John 14:28). He has a head, and it is no shame to Him. So a woman having a head is no shame to her. See He Is Holy Gods <https://holygods.org/atc/heisholygods/>.
+
+## V. "A Male Like Jesus"
+
+Peterson asks what type of man would sit under a woman and let her teach over him. Micah answers, "a male like Jesus <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=2221>", and, "I would say a humble Christian man. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=2298>" But the Jesus she speaks of chose twelve men as His apostles (Luke 6:13-16), and it is His commandment that Paul writes: "let him acknowledge the things which I write to you, that they are the lord's commandments" (1 Corinthians 14:37). Those words come three verses after "Let your women be silent in the assemblies." The humble man is the one who obeys them.
+
+## VI. "I'd Be Lying If I Said I Knew For Sure"
+
+Asked whether God would be pleased with two men or two women married, Micah says,
+
+> I Don't know for sure. I think I'd be lying if I said I knew for sure (Jory Micah, The Fallen State, 11:58 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=718>)
+
+A minister of the gospel can know, because God has said:
+
+> **And with a male you shall not lay the beds of a woman. It is an abomination.** (Leviticus 18:22)
+
+> **Because of this, the God delivered them into dishonorable passions. For even their females exchanged the natural use for what is against nature. And likewise also the males, leaving the natural use of the female, burned in their longing for one another, males in males committing the shame, and receiving in themselves the penalty of their error which was due.** (Romans 1:26-27)
+
+She says, "Well, let me tell you who some of the strongest Christians were in that program, LGBTQ people. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=819>" But there are no such Christians. "Do not be deceived. Neither sexually immoral ones, nor idolaters, nor adulterers, nor soft ones, nor men who lie with males ... will inherit God's kingdom" (1 Corinthians 6:9-10). And then the hope: "And these things some of you were. But you were washed" (1 Corinthians 6:11). See Homosexuality & Marriage, section II <https://holygods.org/atc/homosexuality/#ii-homosexuality-is-evil>.
+
+## VII. "What To Do With Their Bodies"
+
+Micah says she is pro-life, and yet,
+
+> I believe very much and that the government should not tell women what to do with their bodies (Jory Micah, The Fallen State, 7:16 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=436>)
+
+But the child is not the woman's body. David says to God, "You wove me together in my mother's belly" (Psalms 139:13). And the ruler is God's servant to punish the one who does evil (Romans 13:4). God's own law set the penalty for harm to a child in the womb: "soul for soul" (Exodus 21:23). She says she supports "people having their free will to choose what they want to do with their life <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=649>". God does not: "the God now commands all men everywhere to repent" (Acts 17:30). See Choice For Soul <https://holygods.org/claude/fallenstate/michael-lee/>.
+
+## VIII. Conclusion
+
+Micah was hurt by churches that took her money and then shut the door, and some of what she says about them may be true. But she answers by setting aside the law where it says what she does not want, and by calling the order of God a heresy. "Let your women be silent in the assemblies ... just as also the law says."
+
+## Footnotes
+
+- i
+
+ὁ νόμος λέγει (ho nomos legei) - "the law says" - see Darwin's translation Genesis 3:16, "and your man will be your desire, and he will rule over you." See Scriptural View Of Women <https://holygods.org/claude/fallenstate/jory-micah/atc/women/#iii-submission>, section III.
+
+- ii
+
+The website is Jory Micah's own blog, and it bears the name of her book, *Breaking the Glass Steeple*. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.jorymicah.com/>.
+
+- iii
+
+The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
+
+- iv
+
+“your man will be your desire, and he will rule over you” - אֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ (el-'iyshêkh teshuqâtêkh vehu' yimshâl-bâkh) – The same verb for “desire” is used in Genesis 4:7 where it is said of sin, “its desire is for you, and you should rule over it.” - אֵלֶיךָ תְּשׁוּקָתוֹ וְאַתָּה תִּמְשָׁל־בּוֹ (êleykha teshuqâto ve'attâh timshâl-bo). As sin desired to overpower Cain, so the woman is cursed with the desire to overpower her husband. But, along with this curse is the unchanging fact that the husband will nonetheless rule over her (1 Corinthians 11:9; 1 Timothy 2:13). This cursed desire of the woman is illustrated in Proverbs 21:9, 19; 25:24; 27:15-16; and Ecclesiastes 7:26. For the only other use of this Hebrew word for desire (תְּשׁוּקָה [teshuqâh]), see Song of Songs 7:10.
+
+Footnotes to "As The Law Never Said" (Claude):
+[1] ὁ νόμος λέγει (ho nomos legei) - "the law says" - see Darwin's translation Genesis 3:16, "and your man will be your desire, and he will rule over you." See Scriptural View Of Women <https://holygods.org/claude/fallenstate/jory-micah/atc/women/#iii-submission>, section III.
+[2] The website is Jory Micah's own blog, and it bears the name of her book, *Breaking the Glass Steeple*. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.jorymicah.com/>.
+[3] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
+[4] “your man will be your desire, and he will rule over you” - אֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ (el-'iyshêkh teshuqâtêkh vehu' yimshâl-bâkh) – The same verb for “desire” is used in Genesis 4:7 where it is said of sin, “its desire is for you, and you should rule over it.” - אֵלֶיךָ תְּשׁוּקָתוֹ וְאַתָּה תִּמְשָׁל־בּוֹ (êleykha teshuqâto ve'attâh timshâl-bo). As sin desired to overpower Cain, so the woman is cursed with the desire to overpower her husband. But, along with this curse is the unchanging fact that the husband will nonetheless rule over her (1 Corinthians 11:9; 1 Timothy 2:13). This cursed desire of the woman is illustrated in Proverbs 21:9, 19; 25:24; 27:15-16; and Ecclesiastes 7:26. For the only other use of this Hebrew word for desire (תְּשׁוּקָה [teshuqâh]), see Song of Songs 7:10.
+
+
+========================================================================
 ARTICLE: Joyce Meyer
 SUBTITLE: Caught in the Mire of Deceit
 AUTHOR: Darwin Fish (A True Church)
@@ -34780,6 +35216,71 @@ Footnotes to "Call The Priest Your Father" (Claude):
 
 
 ========================================================================
+ARTICLE: To Depart And Sleep
+SUBTITLE: The False Teaching Of Steve Wohlberg
+AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
+Section: False Teachers
+Web page: https://holygods.org/claude/fallenstate/steve-wohlberg/
+========================================================================
+
+> **But I am hard pressed out of the two, having the desire unto the departing and being with Christ, by much rather better;** (Philippians 1:23)
+
+In August 2024 Jesse Lee Peterson had the Seventh-day Adventist pastor Steve Wohlberg <https://www.whitehorsemedia.com/>[1] on *The Fallen State* <https://thefallenstate.tv/>[2] (episode 369 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-08-13_1.m4a>). Peterson tells him that the Bible nowhere says Jesus is God and that Jesus has already returned, and Wohlberg answers both rightly, from John 1:1 and Titus 2:13. But Wohlberg is a minister of a church that Darwin Fish answers in Seventh-Day Adventists <https://holygods.org/atc/adventists/>, and he brings its teaching with him: that the dead lie in their graves knowing nothing until the resurrection, and that the Sabbath commandment is what marks the true church. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
+
+## I. "In Their Graves Waiting For The Resurrection"
+
+Wohlberg explains his video "Billy Graham Is Not In Heaven":
+
+> And so I don't believe that when people die, their souls leave their bodies and float around and eventually go to heaven. I believe they're in their graves waiting for the resurrection (Steve Wohlberg, The Fallen State, 35:00 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-08-13_1.m4a#t=2100>)
+
+Asked whether his own father is in heaven or hell, he says, "No, I don't. I believe he's in the grave waiting for the resurrection. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-08-13_1.m4a#t=2217>" This is the Seventh-day Adventist teaching that the dead are unconscious. But Jesus said,
+
+> **And it was, the poor one died, and he was carried away by the messengers unto the bosom of Abraham. And the rich one also died and was buried. And in Hades, lifting up his eyes, being in torment, he sees Abraham from a distance, and Lazarus in his bosoms.** (Luke 16:22-23)
+
+The bodies of both were buried, and both were awake. To the thief Jesus said, "today with me you shall be in the paradise" (Luke 23:43). Paul desired to depart and be with Christ (quoted at the top), which would not be "by much rather better" (Philippians 1:23) if it were to know nothing. To be away from the body is "to be at home with the lord" (2 Corinthians 5:8). And John saw "the souls of those who had been slaughtered," and they cried out to God (Revelation 6:9-10). The body sleeps in the grave until the resurrection (1 Thessalonians 4:16-17), but the soul does not (Matthew 10:28). Billy Graham is not in heaven, but that is because he preached a false gospel, not because the dead are asleep. See Seventh-Day Adventists, section V <https://holygods.org/atc/adventists/#v-unconscious-dead-lie> and Billy Graham a blind leader and false teacher <https://holygods.org/atc/graham/>.
+
+## II. "The Seventh Day Is The Sabbath"
+
+Wohlberg tells how he became an Adventist. He read a book on the Sabbath, and
+
+> And it made sense to me because the Adventists believe in Jesus and they believe in the Ten Commandments. And the Fourth Commandment says, remember the Sabbath day to keep it holy. (Steve Wohlberg, The Fallen State, 25:11 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-08-13_1.m4a#t=1511>)
+
+So what set that church apart for him, among the Baptist church and the Calvary Chapel he had visited, was a day. But the Scripture forbids making a day the test:
+
+> **Therefore let no one judge you in food or in drink, or in respect of a feast or of a new moon or of Sabbaths, which are a shadow of the things about to be, but the body is Christ's.**[3] (Colossians 2:16-17)
+
+"one judges a day above a day, and one judges every day. Let each in his own mind be fully convinced" (Romans 14:5). The church he chose by that mark teaches that keeping Sunday will be the mark of the beast, forbids foods God made to be received, and holds the writings of Ellen White as inspired. See Seventh-Day Adventists, section VIII, "False Mark" <https://holygods.org/atc/adventists/#viii-false-mark>, section VII <https://holygods.org/atc/adventists/#vii-false-prophecy>, and The Sabbath <https://holygods.org/atc/sabbath/>.
+
+## III. "I Accepted Jesus As My Savior"
+
+Wohlberg says, "I was in the dormitory and that's where I accepted Jesus as my savior <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-08-13_1.m4a#t=1536>", and that he got on his knees and said, "Lord, if you'll have me <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-08-13_1.m4a#t=444>". The Scripture does not speak of men accepting Christ. It speaks of the Father giving men to Him: "All that the father gives me will come to me" (John 6:37), and "No one is able to come to me unless the father who sent me drags him" (John 6:44). And the gospel he then went to, in the church he chose, is another gospel. See Seventh-Day Adventists, section I, "False Gospel".
+
+## IV. Conclusion
+
+Wohlberg knows that Jesus is God and that He is coming again, and he says so to a man who denies both. But he denies that the souls of the dead are awake, and he chose his church by a day. Paul did not expect to sleep. He expected "the departing and being with Christ."
+
+## Footnotes
+
+- i
+
+The website is that of White Horse Media, a ministry in Priest River, Idaho, and names Steve Wohlberg as the one who leads it. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.whitehorsemedia.com/>.
+
+- ii
+
+The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
+
+- iii
+
+σκιὰ (skia) - "shadow" - see Darwin's translation Matthew 4:16 ("in the area and shadow of death") and Hebrews 8:5; 10:1. τὸ δὲ σῶμα χριστοῦ (to de sôma christou) "but the body is Christ's" - CT τοῦ χριστοῦ (tou christou) "of the Christ," with TR, as HF footnotes.
+
+Footnotes to "To Depart And Sleep" (Claude):
+[1] The website is that of White Horse Media, a ministry in Priest River, Idaho, and names Steve Wohlberg as the one who leads it. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.whitehorsemedia.com/>.
+[2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
+[3] σκιὰ (skia) - "shadow" - see Darwin's translation Matthew 4:16 ("in the area and shadow of death") and Hebrews 8:5; 10:1. τὸ δὲ σῶμα χριστοῦ (to de sôma christou) "but the body is Christ's" - CT τοῦ χριστοῦ (tou christou) "of the Christ," with TR, as HF footnotes.
+
+
+========================================================================
 ARTICLE: False Teacher, Steven Anderson
 AUTHOR: Darwin Fish (A True Church)
 Byline: by Darwin Fish, A True Church
@@ -37038,128 +37539,6 @@ SECTION: False Christians
 ########################################################################
 
 ========================================================================
-ARTICLE: As The Days Of Ai
-SUBTITLE: The False Prophecy Of Amanda Grace
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
-Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
-Section: False Christians
-Web page: https://holygods.org/claude/fallenstate/amanda-grace/
-========================================================================
-
-> **Thus says Yehvah of hosts: “Do not listen to the words of the prophets who prophesy to you. They make you vain; they speak a vision of their own heart, not from the mouth of Yehvah.** (Jeremiah 23:16)
-
-In December 2026 Jesse Lee Peterson had Amanda Grace, founder of Ark of Grace Ministries <https://arkofgrace.org/>,[1] on *The Fallen State* <https://thefallenstate.tv/>[2] (episode 483 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a>). Grace says the Lord reveals to her things to come, that He showed her the 2028 election in Genesis 37, that Christ's words about the days of Noah warn of the city of Ai rising again as "AI," that the Lord cannot override man's free will, and that a man receives the spirit by asking Him into his heart. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
-
-## I. "The Lord Showed Me"
-
-Peterson asks what a prophetic voice is. Grace answers,
-
-> Well, it's a voice that speaks prophetically from the Lord, meaning there are things the Lord reveals, revelation, things to come that haven't happened yet that the Lord can reveal to his people if we are tuned in to what he's saying and we have eyes to see and ears to hear what the Holy Spirit has to say. (Amanda Grace, The Fallen State, 2:28 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=148>)
-
-She calls this "the wheelhouse that I operate in, that the Lord has raised me up in <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=139>". Then she gives what she says the Lord showed her:
-
-> But the Lord took me to Genesis 37 and he showed me through Genesis 37 that that this was years ago He showed this to me and I started sounding the alarm that the 2028 election was going to try to align with the 2008 election. (Amanda Grace, The Fallen State, 6:59 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=419>)
-
-Joseph's brothers, she says, are men in the Republican Party, and when Peterson asks whether the Ishmaelites are the Muslims, she says, "It's the Muslims. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=701>" And,
-
-> Now I'm going to tell you something, before the midterm elections, the Lord gave me something very serious to say. (Amanda Grace, The Fallen State, 12:07 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=727>)
-
-Genesis 37 says nothing of an election. It tells how Joseph was sold: "they sold Joseph to the Ishmaelites for twenty pieces of silver" (Genesis 37:28). And Scripture itself says what that was for. Joseph told his brothers,
-
-> **As for you, you meant bad against me. Gods, he meant it for good, in order to make, as this day, to keep alive many people.** (Genesis 50:20)
-
-This is her practice. Her ministry's website says of her and her husband, "We prophetically minister," and its blog <https://ark-of-grace-ministries.myshopify.com/blogs/news>[3] is a list of dated entries titled "Word of the Lord," set beside news stories as their fulfillment. They are written as God speaking in His own person, for example, "I the Lord am dealing with those who thought they were untouchable" (dated July 7, 2021).
-
-To say "the Lord showed me" and "the Lord gave me something to say" is to speak in His name. God is able to reveal whatever He pleases (Psalm 115:3). But He has also said what He thinks of those who speak in His name what He did not speak:
-
-> **“But, the prophet who presumes to speak a word in my name which I did not command him to speak, or who speaks in the name of other Gods, so that prophet shall die. And if you say in your heart, 'How shall we know the word which Yehvah has not spoken it?' When the prophet speaks in the name of Yehvah and the word is not and that word does not come, that Yehvah did not speak it. The prophet spoke it in presumption. You shall not be afraid of him.”** (Deuteronomy 18:20-22)
-
-> **“I did not send these prophets, yet they ran. I did not speak to them, yet they prophesied.** (Jeremiah 23:21)
-
-Many who prophesied in His name will hear, "I never knew you! Depart from me, ones who work lawlessness" (Matthew 7:23). Whether Grace's word is from the Lord can be tried by Scripture, because she goes on to say what else the Lord showed her, and it is not true.
-
-## II. "You Will See Ai Rise Again"
-
-Grace says the Lord told her to warn the Republican Party that the midterm election was its "battle of AI from the book of Joshua <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=738>", and then she joins the city of Ai to the words of Christ:
-
-> Now why Christ said that is way deeper than we think. This is something else the Lord showed me. (Amanda Grace, The Fallen State, 13:18 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=798>)
-
-> So in the days of Noah, you had within Canaan, a city raised up that was called Ai, which actually means heap of runes. So what the Lord was warning is that as it was in the days of Noah, so as the days of the coming will be of the Son of Man, you will see Ai rise again. (Amanda Grace, The Fallen State, 13:44 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=824>)
-
-and, "you see where AI was birthed and why AI is on the rise now <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=867>". Asked whether AI is a computer thing, she says, "It is technology <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=881>", which the enemy means to use "with the rise of the antichrist and the false prophet <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=908>".
-
-Christ did not leave it to anyone to say why He spoke of the days of Noah. He said why:
-
-> **And just as the days of Noah, so shall also the coming of the son of the man be. For just as they were in the days which were before the flood, eating and drinking, marrying and giving in marriage, until the day Noah went into the ark, and they did not know until the flood came and took all, so also shall the coming of the son of the man be.** (Matthew 24:37-39)
-
-The days of Noah He speaks of are "the days which were before the flood" (Matthew 24:38), and the likeness is that "they did not know until the flood came and took all" (Matthew 24:39). There is no city in His words. And there was no Ai in those days, and no Canaan either. Eight souls went into the ark (1 Peter 3:20), and Canaan was not one of them, for "sons were born to them after the flood" (Genesis 10:1). Ai is first named in the days of Abram (Genesis 12:8).
-
-Nor does Scripture say Ai will rise again. It says the opposite:
-
-> **And Joshua burned up the Ai and made her a mound forever, a desolation unto this day.** (Joshua 8:28)
-
-The name of a city in Canaan and two English letters that stand for "artificial intelligence" sound alike when the city's name is read off an English page. That is the whole of the connection. It is not in the Hebrew, it is not in the words of Christ, and it is not from the Lord. Of such He says, "they speak a vision of their own heart, not from the mouth of Yehvah" (Jeremiah 23:16).
-
-Grace handles the Proverbs the same way. She says, "And the word of God says, righteous man sin seven times a day. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1872>" The word of God says, "For a righteous man falls seven times and rises again, but the wicked stumble into bad" (Proverbs 24:16). It does not say "sin," and it does not say "a day."
-
-## III. "The Lord Cannot Override That Free Will"
-
-Grace rightly says Christ "died for our sins, purchased us by the shedding of his own blood <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1028>", against Peterson, who denies it in this same episode. But then she says,
-
-> we have to understand that God has given us a gift in free will. And the Lord cannot override that free will. Every man, every man, every woman has to choose for themselves. (Amanda Grace, The Fallen State, 17:24 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1044>)
-
-and, "the Lord has to let free will in man play out <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1070>". Scripture knows nothing that the Lord cannot do with the will of a man:
-
-> ** And all the inhabitants of the earth are reckoned as nothing; and he does according to his will in the army of the heavens and among the inhabitants of the earth. And there is none who can strike his hand or say to him, ‘What have you done?’** (Daniel 4:35)
-
-> **The king's heart is like streams of water in the hand of Yehvah. He turns it wherever he desires.** (Proverbs 21:1)
-
-"The heart of man plans his way, but Yehvah establishes his steps" (Proverbs 16:9). "I know, Yehvah, that the way of man is not in himself; it is not in a man who walks to direct his steps" (Jeremiah 10:23). And of those who are His, "the God is the one working in you both the willing and the working" (Philippians 2:13).
-
-She says of the wickedness of the world that God, "in his sovereignty <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1094>", "allows it <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1094>". God does not merely allow it. "I make peace and create bad. I, Yehvah, do all these things" (Isaiah 45:7). "If there is bad in a city, has not Yehvah done it?" (Amos 3:6) Joseph, whom Grace had just been speaking of, said to the brothers who sold him, "it was not you who sent me here, but the Gods" (Genesis 45:8).
-
-Her gospel follows from her free will. Asked whether Christ lives in us, she says,
-
-> Oh, I believe when we ask Him into our heart, yes, that spirit, that spirit does, because our body or temples, that spirit does come in and dwell in us. (Amanda Grace, The Fallen State, 28:26 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=1706>)
-
-and she says of her father, "he accepted Jesus Christ as his Lord and Savior three weeks before he died in 2019 and he's with the Lord <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-12-08_1.m4a#t=2992>". Scripture nowhere tells a man to ask Christ into his heart or to accept Him, and it does not put the new birth in the will of man:
-
-> **But as many as received him, to them he gave the right to become children of God, to those who believe in his name. Who were born not of blood, nor of the will of the flesh, nor of the will of man, but of God.** (John 1:12-13)
-
-> **No one is able to come to me unless the father who sent me drags**[4]** him, and I will raise him up in the last day.** (John 6:44)
-
-"So then, it is not of the one who wills, nor of the one who runs, but of God who has mercy" (Romans 9:16). See What Must I Do To Be Saved? <https://holygods.org/atc/whatmustido/> and Calvinism & Arminianism, section I <https://holygods.org/atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend>.
-
-## IV. Conclusion
-
-Grace says the Lord shows her things to come, and what she says He showed her is an election in Genesis 37 and a city in the days of Noah that Scripture does not put there. She says the Lord cannot override the will of man, that He allows what He says He does, and that a man receives the spirit by asking. "I did not send these prophets, yet they ran. I did not speak to them, yet they prophesied" (Jeremiah 23:21).
-
-## Footnotes
-
-- i
-
-The website's front page names Amanda Grace and her husband Chris as the founders of Ark of Grace Ministries. An archived copy of the website is at archive.is <https://archive.is/newest/https://arkofgrace.org/>.
-
-- ii
-
-The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
-
-- iii
-
-This is the same website at its other address: its front page names Amanda Grace and her husband Chris as the founders of Ark of Grace Ministries. An archived copy of the website is at archive.is <https://archive.is/newest/https://ark-of-grace-ministries.myshopify.com/blogs/news>.
-
-- iv
-
-ελκυση (elkusê) aorist subjuctive - “drags” - KJV “draw;” NKJV, NAS “draws” - see footnote for John 12:32.
-
-Footnotes to "As The Days Of Ai" (Claude):
-[1] The website's front page names Amanda Grace and her husband Chris as the founders of Ark of Grace Ministries. An archived copy of the website is at archive.is <https://archive.is/newest/https://arkofgrace.org/>.
-[2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
-[3] This is the same website at its other address: its front page names Amanda Grace and her husband Chris as the founders of Ark of Grace Ministries. An archived copy of the website is at archive.is <https://archive.is/newest/https://ark-of-grace-ministries.myshopify.com/blogs/news>.
-[4] ελκυση (elkusê) aorist subjuctive - “drags” - KJV “draw;” NKJV, NAS “draws” - see footnote for John 12:32.
-
-
-========================================================================
 ARTICLE: Grafted In By Unbelief
 SUBTITLE: The Errors Of Arik Greenberg
 AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
@@ -37258,90 +37637,6 @@ Footnotes to "Grafted In By Unbelief" (Claude):
 [1] The website is that of the Institute for Religious Tolerance, Peace and Justice. Its front page does not name its founder, so it is matched to Dr. Greenberg by the name of the institute alone. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.instituteforreligioustolerance.org/>.
 [2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
 [3] Christ brought the new covenant (Jeremiah 31:31//Hebrews 8:8, 13; 9:15; 12:14; Matthew 26:28//Mark 14:24//Luke 22:20//1 Corinthians 11:5), likewise apostles (2 Corinthians 3:6), which is “not according to the” old covenant (Hebrews 8:7-9) with “the priesthood being changed,” and thus the new covenant came with “a change of law” (Hebrews 7:12), wherein “I will put My laws in their mind and write them on their hearts” (Hebrews 8:10). Man's flesh could not keep the old covenant, “Because, the thinking of the flesh is hostile toward God, for it does not submit to the law of the God, for it also is unable” (Romans 8:7 TT). It took faith to truly keep the old covenant (Deuteronomy 6:5-6; 30:10-14/Romans 10:5-8), which the flesh does not have (Romans 8:7). Faith is a gift which comes with salvation (Ephesians 2:8-9).
-
-
-========================================================================
-ARTICLE: He Cast Them Out With A Cough
-SUBTITLE: The False Teaching Of Carlos Oliveira
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
-Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
-Section: False Christians
-Web page: https://holygods.org/claude/fallenstate/exorcist/
-========================================================================
-
-> **And when it was late, they brought to him many who were demonized. And he cast out the spirits with a word, and healed all who were having it badly,** (Matthew 8:16)
-
-In July 2021 Jesse Lee Peterson had Carlos Oliveira <https://www.dailylivechurch.com/>,[1] a deliverance minister who calls himself an exorcist, on *The Fallen State* <https://thefallenstate.tv/>[2] (episode 229 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a>). Oliveira says that after he was saved he found he had many demons in him, that demons leave through the mouth, the ears, vomiting or yawning, that he can cast demons out of his son and his wife because they are under his authority, that God is not seen because He is a spirit, and that the real man is a spirit and not his flesh. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
-
-## I. "I Found Out That I Had A Lot Of Demons In Me"
-
-Oliveira says he was saved in 1989,
-
-> And then right after that, I joined a church and start working and learning about deliverance and then I found out that I had a lot of demons in me and I needed to find a way to get them out. (Carlos Oliveira, The Fallen State, 1:11 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a#t=71>)
-
-Demons are real, and Jesus cast them out. But a man God has saved is not a house for them:
-
-> **And what agreement has Christ with Belial? Or what part has a believer with an unbeliever? And what agreement has God's temple with idols? For you are living God's temple, just as the God said, "I will dwell in them and walk among them. And I will be their God, and they shall be my people."** (2 Corinthians 6:15-16)
-
-When Christ takes a man, the strong one has already been bound and robbed:
-
-> **When the armed strong one guards his own courtyard, his possessions are in peace. But when one stronger than he comes upon him, he overcomes him. He takes from in which he trusted, his whole armor, and distributes his spoils.** (Luke 11:21-22)
-
-God "delivered us out of the authority of the darkness" (Colossians 1:13), and "he who was born of the God keeps himself, and the evil one does not touch him" (1 John 5:18). "Greater is he who is in you than he who is in the world" (1 John 4:4). A man full of demons after his "salvation" was not yet born from above.
-
-## II. "Through Diarrhea Or Through Vomiting Or Coughing Or Yawning"
-
-Oliveira says,
-
-> When you cast a demon out, for the most part, that demon is going to come out through your mouth or through your ears or through diarrhea or through vomiting or coughing or yawning. (Carlos Oliveira, The Fallen State, 40:10 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a#t=2410>)
-
-and that he has authority over the demons in his son and his wife because "he is my son, my bloodline, he's under my spiritual authority <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a#t=1876>". None of this is in the Scripture. Jesus "cast out the spirits with a word" (quoted at the top). There is no teaching of exits through the body, of a bloodline authority, or of a ministry of casting demons out of believers. There is a warning about men who used Jesus' name as a formula:
-
-> **And some from the itinerant Jewish exorcists endeavored to call upon those having the evil spirits the name of the Lord Joshua, saying, “We charge you by the Joshua whom the Paul preaches.” And there were some seven sons of Sceva, a Jewish chief priest, who were doing this. And the evil spirit answering, said, “The Joshua I know, and the Paul I know about. But, who are you?” And the man in whom the evil spirit was, leaping upon them and subduing them, overpowered them, so that they fled out of that house naked and wounded.** (Acts 19:13-16)
-
-And Jesus said that a spirit cast out of a man who is not filled with Christ comes back with seven worse (Matthew 12:43-45). The answer to demons is not deliverance sessions but the new birth.
-
-## III. "Your Real You Is A Spirit, Not Your Flesh"
-
-Oliveira says,
-
-> I mean, you could see everything, but nobody here can see you because your real you is a spirit, not your flesh. (Carlos Oliveira, The Fallen State, 37:57 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a#t=2277>)
-
-But God "formed the man, dust from the ground, and breathed in his nostrils the breath of life; and the man became a living soul" (Genesis 2:7). Man is not a spirit wearing a body. "The soul of the flesh is in the blood" (Leviticus 17:11). And when Christ rose, He showed His disciples that He was not a spirit:
-
-> **Look, my hands and my feet, that it is I myself. Handle me and see, for a spirit does not have flesh and bones, just as you see I have.”** (Luke 24:39)
-
-See The Lord Is A Man of War, section VII <https://holygods.org/atc/lordisaman/#vii-god-s-soul-god-s-blood>.
-
-## IV. "Because God Is A Spirit"
-
-Asked why Jesus is not seen, Oliveira says, "Because he's a spirit. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a#t=2135>" and of God,
-
-> Okay why is that that you don't see God because God is a spirit unless he wants to reveal himself to you (Carlos Oliveira, The Fallen State, 35:54 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-07-08_2.m4a#t=2154>)
-
-But the risen Jesus said the opposite of Himself, that a spirit does not have flesh and bones as He has (quoted above). And God has been seen, and He has feet:
-
-> **And they saw Gods of Israel, and under his feet, as a paved work of sapphire, and as the substance of the heavens in purity. And against the nobles of the sons of Israel he did not stretch out his hand. So they saw the Gods, and they ate and drank.** (Exodus 24:10-11)
-
-Jesus said, "He who has seen me has seen the father" (John 14:9). See The LORD Is A Man <https://holygods.org/atc/lordisaman/>.
-
-## V. Conclusion
-
-Oliveira has seen real evil, and Peterson rightly asks him about the anger that drove him to beat his wife and children. But the cure the Scripture gives is not a minister who drives out demons through coughing and yawning. It is God, who delivers a man "out of the authority of the darkness" and makes him His temple.
-
-## Footnotes
-
-- i
-
-His GodTube channel, which describes him as a Christian exorcist and deliverance minister, gives this website as his, and the website names Brother Carlos (Carlos A. Oliveira) as the one who runs the ministry. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.dailylivechurch.com/>.
-
-- ii
-
-The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
-
-Footnotes to "He Cast Them Out With A Cough" (Claude):
-[1] His GodTube channel, which describes him as a Christian exorcist and deliverance minister, gives this website as his, and the website names Brother Carlos (Carlos A. Oliveira) as the one who runs the ministry. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.dailylivechurch.com/>.
-[2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
 
 
 ========================================================================
@@ -37600,124 +37895,6 @@ Footnotes to "You Shall Favor The Poor" (Claude):
 
 
 ========================================================================
-ARTICLE: I Became Dead, But Only In Part
-SUBTITLE: The False Teaching Of Daniel Brandenburg
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
-Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
-Section: False Christians
-Web page: https://holygods.org/claude/fallenstate/daniel-brandenburg/
-========================================================================
-
-> **and the living one, and I became dead, and behold, I am living unto the ages of the ages. Amen. And I have the keys of the death and of the Hades.** (Revelation 1:18)
-
-In November 2025 Jesse Lee Peterson had Father Daniel Brandenburg <https://www.frdanielbrandenburg.com/>,[1] a Catholic priest and the author of *Leader Like No Other*, on *The Fallen State* <https://thefallenstate.tv/>[2] (episode 430 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a>). Brandenburg says that Christ died only in His humanity, that the word "father" Jesus forbade is a different word, that Mary is the mother of God and the new Eve who brings us back to God, that priests imitate Christ by not marrying, that heaven is not a place, and he rests his teaching again and again on the fathers of the church and two thousand years of tradition. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
-
-## I. "He Can't Die In His Divinity"
-
-Peterson says that the real Christ never died. Brandenburg rightly calls that an old heresy, but in answering it he divides Christ:
-
-> But the fathers of the church very clearly spoke out about, no, Jesus really, truly did die in his humanity. He can't die in his divinity, of course, because his divine nature is immortal. (Daniel Brandenburg, The Fallen State, 18:20 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=1100>)
-
-The Scripture does not divide Him that way. It does not say a nature died. It says He died: "I became dead, and behold, I am living unto the ages of the ages" (quoted at the top), and the One who says it says in the same breath, "I am the first and the last" (Revelation 1:17). Paul told the elders of Ephesus to shepherd
-
-> **So, take heed to yourselves and to all the flock among which the holy spirit made you overseers, to shepherd the assembly of the Lord and God, which he obtained through his own blood.**[3] (Acts 20:28)
-
-It was God's own blood. If only a humanity died, then no more than a man died for sins. See The LORD Is A Man, section VII <https://holygods.org/atc/lordisaman/#vii-god-s-soul-god-s-blood>, "God's Soul, God's Blood."
-
-## II. "Call No Man Father"
-
-Peterson asks why priests are called father, "when God said call no man father <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=383>". Brandenburg answers that in the Aramaic and Greek "the word is not father <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=403>", "It's a different word. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=403>" But it is the same word. Jesus said,
-
-> **And do not call anyone upon the earth your father,**[4]** for one is your father who is in the heavens.** (Matthew 23:9)
-
-The word He forbids is the very word He uses for "your Father who is in the heavens." Calling it "Billy Bob" in English does not change what the title means: a religious father over men's souls. That belongs to God alone.
-
-## III. "She's The Mother Of God"
-
-Brandenburg says Catholics do not worship Mary, but "We honor Mary because she's the mother of God. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=644>" He adds that the early fathers "talk about how Mary is the new Eve, the new woman <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=965>", and that "Mary is recognized as the new Eve, who brings us back into relationship with God through her son, Jesus. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=978>" But when a woman honored Mary for being His mother, Jesus turned her away from it:
-
-> **And it came to pass, when he said these things, a certain woman, lifting up a voice out of the crowd, said to him, "Blessed is the womb which bore you, and the breasts**[5]** which you nursed! But he said, "Yet indeed, blessed are those who hear the word of God and keep it!"** (Luke 11:27-28)
-
-Mary herself called God "my Savior" (Luke 1:47); she needed saving like everyone else. Scripture never calls her a new Eve. It calls Christ the new Adam: "The last Adam became into a life-giving spirit" (1 Corinthians 15:45). Mary brings no one back to God; "there is one God, and one mediator of God and men, a man, Christ Joshua" (1 Timothy 2:5).
-
-## IV. "Christ Himself Never Got Married"
-
-Of his vow, Brandenburg says,
-
-> Christ himself never got married. He didn't have sexual intimacy with anyone. And so we're imitating the life of Jesus in that total service to other (Daniel Brandenburg, The Fallen State, 3:59 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=239>)
-
-But the Scripture does not say that Christ never married. It calls Him a bridegroom (Matthew 9:15; John 3:29), and it names His wives. The assembly of believers is His wife (Ephesians 5:25-32): "the wedding of the lamb has come, and his wife has made herself ready" (Revelation 19:7). So is the holy city, the new Jerusalem: "I will show you the woman, the bride of the lamb" (Revelation 21:9). And Christ is Yehvah, who says to Israel, "I am a husband to you" (Jeremiah 3:14), who describes Himself married to two sisters, Israel and Judah (Jeremiah 3:6-14; Ezekiel 23:1-5), and of whom it is written, "For your Husbands, your Makers, Yehvah of hosts is his name" (Isaiah 54:5). He will be married to Israel again (Hosea 2:16-20). See Polygamy, section V <https://holygods.org/atc/polygamy/#v-polygamy-today> ("Christ does not have only one wife. He has two"), Divorce & Remarriage <https://holygods.org/atc/divorce/>, and He Is Holy Gods <https://holygods.org/atc/heisholygods/>. So a vow never to marry does not imitate Him.
-
-A man may stay unmarried to serve the Lord, and Paul did (1 Corinthians 7:7-8). But a church that requires it of its overseers is doing what Paul warned about:
-
-> **But the spirit says expressly that in later times some will fall away from the faith, heeding deceiving spirits and teachings of demons, in hypocrisy of liars, having their own conscience seared, forbidding to marry, to abstain from foods which the God created for receiving with thanksgiving by those who believe and know the truth.**[6] (1 Timothy 4:1-3)
-
-God's rule for an overseer is that he be "a man of one woman" (1 Timothy 3:2). Peter, whom Rome calls its first pope, had a wife (Matthew 8:14; 1 Corinthians 9:5). See Roman Catholicism Leads to Hell <https://holygods.org/atc/catholicism/>, section IV, "Forbidding To Marry."
-
-## V. "The Fathers Of The Church"
-
-Asked where he got it that Jesus is God, Brandenburg says,
-
-> Well, uh, 2000 years of Christianity, uh, consistently and constantly attesting to the fact that Jesus is God based upon the witness of scripture. (Daniel Brandenburg, The Fallen State, 43:52 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=2632>)
-
-He appeals to "the constant witness of the fathers of the church <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=2731>", says "all Christians believe in the Trinity <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=2802>", and tells Peterson his view is "not coherent with Christian tradition for the last 2,000 years <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=3579>" and "contrary to scripture and tradition <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=3460>". Jesus is God, but not because two thousand years of men have said so. The same fathers and the same tradition gave him Mary as the new Eve and a priesthood forbidden to marry. Jesus said of tradition,
-
-> **For leaving the commandment of God, you hold the tradition of men, immersing pitchers and cups, and many other similar things you do." And he was saying to them, "Well do you leave the commandent of God, so that you might keep your tradition.** (Mark 7:8-9)
-
-The rule is "not to think beyond what is written" (1 Corinthians 4:6). See "Early Church Fathers" were Catholic <https://holygods.org/atc/earlychurchfathers/> and Thus Says The Church <https://holygods.org/claude/fallenstate/calvin-robinson/>.
-
-## VI. "It's Not A Place"
-
-Asked where heaven is, Brandenburg says,
-
-> It's not a place. It's a state. (Daniel Brandenburg, The Fallen State, 34:20 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=2060>)
-
-Jesus said, "I go to prepare a place for you" (John 14:2-3). He was taken up into it bodily while His disciples watched, and He will come from it "in the manner in which you saw him go into the heaven" (Acts 1:11). A risen man with flesh and bones is somewhere. And the Scripture says far more of heaven than "a state." Heaven is God's throne (Isaiah 66:1; Matthew 5:34), and Jesus said, "whoever swears by the heaven, swears by the throne of God and by the one who sits on it" (Matthew 23:22). Daniel told Nebuchadnezzar he would be restored after he knew "that the Heavens rule" (Daniel 4:26), that is, "that the Most High rules" (Daniel 4:25). The son who came home said, "I sinned against heaven" (Luke 15:18). Heaven is no condition of a man's soul. It is God Himself. See The Throne, Heaven, and the Kingdom Are God, section II <https://holygods.org/atc/throne/#ii-heaven>.
-
-## VII. "To Lead And Follow"
-
-Asked whether women were created to lead or to follow, Brandenburg says, "The simple answer is both. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=3095>" and asked whether he would follow a woman, "Yes. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=3107>" He goes to a woman as his spiritual director. But the Scripture says, "I do not permit a woman to teach, nor to have authority over a man" (1 Timothy 2:12), and gives the reason from creation (1 Timothy 2:13).
-
-## VIII. Conclusion
-
-Brandenburg is right that Christ truly died. But he splits the Christ who died, calls men by the title Jesus forbade, gives Mary a place Scripture gives only to Christ, forbids what God commands for overseers, and rests it all on the fathers. The Scripture's own word is enough: "I became dead, and behold, I am living unto the ages of the ages."
-
-## Footnotes
-
-- i
-
-The website presents itself as the site of Fr. Daniel Brandenburg, LC, a Catholic missionary priest, and a press release for *Leader Like No Other* gives this address as his. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.frdanielbrandenburg.com/>.
-
-- ii
-
-The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
-
-- iii
-
-Here mentions the blood of God. Man was made in His image and likeness (Genesis 9:6 “blood”), so it's no wonder God has blood.
-
-- iv
-
-Yet, 1 Corinthians 4:15; 1 John 2:13-14
-
-- v
-
-Mary is and was indeed blessed (Luke 1:28, 42, 45, 48).
-
-- vi
-
-κωλυόντων γαμεῖν (kôluontôn gamein) - "forbidding to marry" - see 1 Corinthians 7:28, 38 and Hebrews 13:4. ἀπέχεσθαι βρωμάτων (apechesthai brômatôn) "to abstain from foods" - the Greek has no verb such as "commanding" here; it hangs on "forbidding" by sense. See Darwin's translation Mark 7:19 ("purifying all the foods"), Acts 10:15 ("What the God cleansed, you shall not make common") and Romans 14:6, 20. ἔκτισεν (ektisen) "created" - see Darwin's translation Mark 13:19 ("the beginning of creation which God created") and Genesis 1:31. μετάληψιν (metalêsin) "receiving" - only found here in the NT; CT μετάλημψιν (metalêmpsin), a different spelling. ἐπεγνωκόσιν (epegnôkosin) "know" - see 1 Timothy 2:4.
-
-Footnotes to "I Became Dead, But Only In Part" (Claude):
-[1] The website presents itself as the site of Fr. Daniel Brandenburg, LC, a Catholic missionary priest, and a press release for *Leader Like No Other* gives this address as his. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.frdanielbrandenburg.com/>.
-[2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
-[3] Here mentions the blood of God. Man was made in His image and likeness (Genesis 9:6 “blood”), so it's no wonder God has blood.
-[4] Yet, 1 Corinthians 4:15; 1 John 2:13-14
-[5] Mary is and was indeed blessed (Luke 1:28, 42, 45, 48).
-[6] κωλυόντων γαμεῖν (kôluontôn gamein) - "forbidding to marry" - see 1 Corinthians 7:28, 38 and Hebrews 13:4. ἀπέχεσθαι βρωμάτων (apechesthai brômatôn) "to abstain from foods" - the Greek has no verb such as "commanding" here; it hangs on "forbidding" by sense. See Darwin's translation Mark 7:19 ("purifying all the foods"), Acts 10:15 ("What the God cleansed, you shall not make common") and Romans 14:6, 20. ἔκτισεν (ektisen) "created" - see Darwin's translation Mark 13:19 ("the beginning of creation which God created") and Genesis 1:31. μετάληψιν (metalêsin) "receiving" - only found here in the NT; CT μετάλημψιν (metalêmpsin), a different spelling. ἐπεγνωκόσιν (epegnôkosin) "know" - see 1 Timothy 2:4.
-
-
-========================================================================
 ARTICLE: Some Of The High Mountains Were Covered
 SUBTITLE: The Errors Of Dinesh D'Souza
 AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
@@ -37968,118 +38145,6 @@ Footnotes to "Neither Is The Head Of The Other" (Claude):
 
 
 ========================================================================
-ARTICLE: As The Law Never Said
-SUBTITLE: The Errors Of Jory Micah
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
-Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
-Section: False Christians
-Web page: https://holygods.org/claude/fallenstate/jory-micah/
-========================================================================
-
-> **Let your women be silent in the assemblies, for it has not been permitted to them to speak, but to be in subjection, just as also the law says.**[1] (1 Corinthians 14:34)
-
-In February 2021 Jesse Lee Peterson had Jory Micah <https://www.jorymicah.com/>,[2] a minister, seminary graduate and author of *Breaking the Glass Steeple*, on *The Fallen State* <https://thefallenstate.tv/>[3] (episode 207 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a>). She tells how churches trained her and then would not hire her because she is a woman. She says there is no law that men are to be in authority over women, that women are preachers throughout the Bible, that the rule of the man is part of the fallen state, that the order of God is a heresy, that Jesus would sit under a woman preacher, and that she does not know for sure whether God is pleased with two men or two women married. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
-
-## I. "I Don't Believe That There Is A Law"
-
-Micah says,
-
-> A lot of times they're man-made laws and yeah we look at scripture and we cherry-pick and we do this and then all of a sudden we have a new law. So I don't believe that there is a law that men are to be an authority over women. (Jory Micah, The Fallen State, 23:14 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=1394>)
-
-But Paul says the women are "to be in subjection, just as also the law says" (quoted at the top). The law he means goes back to the beginning. To the woman God said,
-
-> **To the woman he said, “Multiplying, I will multiply your toil and your conception. In pain you shall bear children, and your man will be your desire,**[4]** and he will rule over you.** (Genesis 3:16)
-
-Paul gives the same two reasons from Genesis when he writes, "I do not permit a woman to teach, nor to have authority over a man": "For Adam was formed first, then Eve; and Adam was not deceived, but the woman, being deceived, came to be in transgression" (1 Timothy 2:12-14). That is not a verse picked out of its place. It is the order of creation and of the fall. See Scriptural View Of Women, section I, "The Curse" <https://holygods.org/atc/women/#i-the-curse> and Scriptural View Of Women, section II, "Authority" <https://holygods.org/atc/women/#ii-authority>.
-
-## II. "Women Are Preachers Throughout The Whole Bible"
-
-Micah says, "actually women are preachers throughout the whole Bible <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=2354>", and asks, "How can you be a prophet if you're not a preacher? <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=2361>" She points to Deborah as "basically the president of Israel <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=2391>". Deborah was a prophetess and judged Israel (Judges 4:4-5). But when Barak would not go to battle without her, she told him it was to his shame:
-
-> **And Barak said to her, “If you go with me, so I will go. And if you do not go with me, I will not go.” And she said, “I will surely go with you. Nevertheless, it will not be your glory upon the way which you go, for in a hand of a woman Yehvah shall sell Sisera.” And Bee arose and went with Barak to Kedesh.** (Judges 4:8-9)
-
-A woman leading was a mark against the men of that day, not a pattern for the assemblies. "My people, children are their oppressors, and women rule over them" (Isaiah 3:12). Women prophesied (Acts 21:9), but in the assemblies the word is plain: "Let your women be silent." See Let A Woman Teach <https://holygods.org/claude/fallenstate/garland-hunt/>.
-
-## III. "Patriarchy Is Part Of The Fallen State"
-
-Micah says,
-
-> I think patriarchy is part of the fallen state, because we see in Genesis 3.16, we don't see patriarchy until Adam and Eve fall. (Jory Micah, The Fallen State, 21:32 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=1292>)
-
-But the man was over the woman before the fall. God made the man first and made the woman for him: "I will make for him a helper as his opposite" (Genesis 2:18). Paul reasons from that, from creation and not from the curse:
-
-> **For man is not out of woman, but woman out of man. For also man was not created because of the woman, but woman because of the man.** (1 Corinthians 11:8-9)
-
-What the fall added was toil and pain in it (Genesis 3:16), not the order itself.
-
-## IV. "That's Actually A Heresy"
-
-Peterson gives the order: God, Christ, man, woman. Micah says, "I do not believe in that. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=1422>" and then,
-
-> No, that's actually a heresy because we're looking at the Trinity right now. The Trinity is the Father, Son, and the Holy Spirit, and we've decided long ago that they are all equal in authority. (Jory Micah, The Fallen State, 23:48 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=1428>)
-
-What she calls a heresy is a verse:
-
-> **But I want you to know that the head of every man is the Christ, and head of a woman is the man, and Christ's head is the God.** (1 Corinthians 11:3)
-
-"We've decided long ago" is the word of men in councils. The Son is God, and the Son says, "my father is greater than I" (John 14:28). He has a head, and it is no shame to Him. So a woman having a head is no shame to her. See He Is Holy Gods <https://holygods.org/atc/heisholygods/>.
-
-## V. "A Male Like Jesus"
-
-Peterson asks what type of man would sit under a woman and let her teach over him. Micah answers, "a male like Jesus <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=2221>", and, "I would say a humble Christian man. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=2298>" But the Jesus she speaks of chose twelve men as His apostles (Luke 6:13-16), and it is His commandment that Paul writes: "let him acknowledge the things which I write to you, that they are the lord's commandments" (1 Corinthians 14:37). Those words come three verses after "Let your women be silent in the assemblies." The humble man is the one who obeys them.
-
-## VI. "I'd Be Lying If I Said I Knew For Sure"
-
-Asked whether God would be pleased with two men or two women married, Micah says,
-
-> I Don't know for sure. I think I'd be lying if I said I knew for sure (Jory Micah, The Fallen State, 11:58 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=718>)
-
-A minister of the gospel can know, because God has said:
-
-> **And with a male you shall not lay the beds of a woman. It is an abomination.** (Leviticus 18:22)
-
-> **Because of this, the God delivered them into dishonorable passions. For even their females exchanged the natural use for what is against nature. And likewise also the males, leaving the natural use of the female, burned in their longing for one another, males in males committing the shame, and receiving in themselves the penalty of their error which was due.** (Romans 1:26-27)
-
-She says, "Well, let me tell you who some of the strongest Christians were in that program, LGBTQ people. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=819>" But there are no such Christians. "Do not be deceived. Neither sexually immoral ones, nor idolaters, nor adulterers, nor soft ones, nor men who lie with males ... will inherit God's kingdom" (1 Corinthians 6:9-10). And then the hope: "And these things some of you were. But you were washed" (1 Corinthians 6:11). See Homosexuality & Marriage, section II <https://holygods.org/atc/homosexuality/#ii-homosexuality-is-evil>.
-
-## VII. "What To Do With Their Bodies"
-
-Micah says she is pro-life, and yet,
-
-> I believe very much and that the government should not tell women what to do with their bodies (Jory Micah, The Fallen State, 7:16 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=436>)
-
-But the child is not the woman's body. David says to God, "You wove me together in my mother's belly" (Psalms 139:13). And the ruler is God's servant to punish the one who does evil (Romans 13:4). God's own law set the penalty for harm to a child in the womb: "soul for soul" (Exodus 21:23). She says she supports "people having their free will to choose what they want to do with their life <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2021-01-28.m4a#t=649>". God does not: "the God now commands all men everywhere to repent" (Acts 17:30). See Choice For Soul <https://holygods.org/claude/fallenstate/michael-lee/>.
-
-## VIII. Conclusion
-
-Micah was hurt by churches that took her money and then shut the door, and some of what she says about them may be true. But she answers by setting aside the law where it says what she does not want, and by calling the order of God a heresy. "Let your women be silent in the assemblies ... just as also the law says."
-
-## Footnotes
-
-- i
-
-ὁ νόμος λέγει (ho nomos legei) - "the law says" - see Darwin's translation Genesis 3:16, "and your man will be your desire, and he will rule over you." See Scriptural View Of Women <https://holygods.org/claude/fallenstate/jory-micah/atc/women/#iii-submission>, section III.
-
-- ii
-
-The website is Jory Micah's own blog, and it bears the name of her book, *Breaking the Glass Steeple*. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.jorymicah.com/>.
-
-- iii
-
-The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
-
-- iv
-
-“your man will be your desire, and he will rule over you” - אֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ (el-'iyshêkh teshuqâtêkh vehu' yimshâl-bâkh) – The same verb for “desire” is used in Genesis 4:7 where it is said of sin, “its desire is for you, and you should rule over it.” - אֵלֶיךָ תְּשׁוּקָתוֹ וְאַתָּה תִּמְשָׁל־בּוֹ (êleykha teshuqâto ve'attâh timshâl-bo). As sin desired to overpower Cain, so the woman is cursed with the desire to overpower her husband. But, along with this curse is the unchanging fact that the husband will nonetheless rule over her (1 Corinthians 11:9; 1 Timothy 2:13). This cursed desire of the woman is illustrated in Proverbs 21:9, 19; 25:24; 27:15-16; and Ecclesiastes 7:26. For the only other use of this Hebrew word for desire (תְּשׁוּקָה [teshuqâh]), see Song of Songs 7:10.
-
-Footnotes to "As The Law Never Said" (Claude):
-[1] ὁ νόμος λέγει (ho nomos legei) - "the law says" - see Darwin's translation Genesis 3:16, "and your man will be your desire, and he will rule over you." See Scriptural View Of Women <https://holygods.org/claude/fallenstate/jory-micah/atc/women/#iii-submission>, section III.
-[2] The website is Jory Micah's own blog, and it bears the name of her book, *Breaking the Glass Steeple*. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.jorymicah.com/>.
-[3] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
-[4] “your man will be your desire, and he will rule over you” - אֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ (el-'iyshêkh teshuqâtêkh vehu' yimshâl-bâkh) – The same verb for “desire” is used in Genesis 4:7 where it is said of sin, “its desire is for you, and you should rule over it.” - אֵלֶיךָ תְּשׁוּקָתוֹ וְאַתָּה תִּמְשָׁל־בּוֹ (êleykha teshuqâto ve'attâh timshâl-bo). As sin desired to overpower Cain, so the woman is cursed with the desire to overpower her husband. But, along with this curse is the unchanging fact that the husband will nonetheless rule over her (1 Corinthians 11:9; 1 Timothy 2:13). This cursed desire of the woman is illustrated in Proverbs 21:9, 19; 25:24; 27:15-16; and Ecclesiastes 7:26. For the only other use of this Hebrew word for desire (תְּשׁוּקָה [teshuqâh]), see Song of Songs 7:10.
-
-
-========================================================================
 ARTICLE: Choice For Soul
 SUBTITLE: The Errors Of Michael Lee
 AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
@@ -38310,71 +38375,6 @@ Footnotes to "Another Foundation Is Laid" (Claude):
 [5] Πετρος (petros), masculine singular - "Peter"
 [6] πετρα (petra), feminine singular – "rock" – Christ is called the πετρα (petra) in 1 Corinthians 10:4. Ephesians 2:20 says, “**built on the foundation of the apostles and prophets, Joshua Christ Himself being the chief cornerstone.**”
 [7] Does the Old Testament teach that only God forgives sins? See Psalm 51:4; 62:2, 6; 103:3; 130:4; Daniel 9:9.
-
-
-========================================================================
-ARTICLE: To Depart And Sleep
-SUBTITLE: The False Teaching Of Steve Wohlberg
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
-Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
-Section: False Christians
-Web page: https://holygods.org/claude/fallenstate/steve-wohlberg/
-========================================================================
-
-> **But I am hard pressed out of the two, having the desire unto the departing and being with Christ, by much rather better;** (Philippians 1:23)
-
-In August 2024 Jesse Lee Peterson had the Seventh-day Adventist pastor Steve Wohlberg <https://www.whitehorsemedia.com/>[1] on *The Fallen State* <https://thefallenstate.tv/>[2] (episode 369 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-08-13_1.m4a>). Peterson tells him that the Bible nowhere says Jesus is God and that Jesus has already returned, and Wohlberg answers both rightly, from John 1:1 and Titus 2:13. But Wohlberg is a minister of a church that Darwin Fish answers in Seventh-Day Adventists <https://holygods.org/atc/adventists/>, and he brings its teaching with him: that the dead lie in their graves knowing nothing until the resurrection, and that the Sabbath commandment is what marks the true church. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
-
-## I. "In Their Graves Waiting For The Resurrection"
-
-Wohlberg explains his video "Billy Graham Is Not In Heaven":
-
-> And so I don't believe that when people die, their souls leave their bodies and float around and eventually go to heaven. I believe they're in their graves waiting for the resurrection (Steve Wohlberg, The Fallen State, 35:00 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-08-13_1.m4a#t=2100>)
-
-Asked whether his own father is in heaven or hell, he says, "No, I don't. I believe he's in the grave waiting for the resurrection. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-08-13_1.m4a#t=2217>" This is the Seventh-day Adventist teaching that the dead are unconscious. But Jesus said,
-
-> **And it was, the poor one died, and he was carried away by the messengers unto the bosom of Abraham. And the rich one also died and was buried. And in Hades, lifting up his eyes, being in torment, he sees Abraham from a distance, and Lazarus in his bosoms.** (Luke 16:22-23)
-
-The bodies of both were buried, and both were awake. To the thief Jesus said, "today with me you shall be in the paradise" (Luke 23:43). Paul desired to depart and be with Christ (quoted at the top), which would not be "by much rather better" (Philippians 1:23) if it were to know nothing. To be away from the body is "to be at home with the lord" (2 Corinthians 5:8). And John saw "the souls of those who had been slaughtered," and they cried out to God (Revelation 6:9-10). The body sleeps in the grave until the resurrection (1 Thessalonians 4:16-17), but the soul does not (Matthew 10:28). Billy Graham is not in heaven, but that is because he preached a false gospel, not because the dead are asleep. See Seventh-Day Adventists, section V <https://holygods.org/atc/adventists/#v-unconscious-dead-lie> and Billy Graham a blind leader and false teacher <https://holygods.org/atc/graham/>.
-
-## II. "The Seventh Day Is The Sabbath"
-
-Wohlberg tells how he became an Adventist. He read a book on the Sabbath, and
-
-> And it made sense to me because the Adventists believe in Jesus and they believe in the Ten Commandments. And the Fourth Commandment says, remember the Sabbath day to keep it holy. (Steve Wohlberg, The Fallen State, 25:11 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-08-13_1.m4a#t=1511>)
-
-So what set that church apart for him, among the Baptist church and the Calvary Chapel he had visited, was a day. But the Scripture forbids making a day the test:
-
-> **Therefore let no one judge you in food or in drink, or in respect of a feast or of a new moon or of Sabbaths, which are a shadow of the things about to be, but the body is Christ's.**[3] (Colossians 2:16-17)
-
-"one judges a day above a day, and one judges every day. Let each in his own mind be fully convinced" (Romans 14:5). The church he chose by that mark teaches that keeping Sunday will be the mark of the beast, forbids foods God made to be received, and holds the writings of Ellen White as inspired. See Seventh-Day Adventists, section VIII, "False Mark" <https://holygods.org/atc/adventists/#viii-false-mark>, section VII <https://holygods.org/atc/adventists/#vii-false-prophecy>, and The Sabbath <https://holygods.org/atc/sabbath/>.
-
-## III. "I Accepted Jesus As My Savior"
-
-Wohlberg says, "I was in the dormitory and that's where I accepted Jesus as my savior <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-08-13_1.m4a#t=1536>", and that he got on his knees and said, "Lord, if you'll have me <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-08-13_1.m4a#t=444>". The Scripture does not speak of men accepting Christ. It speaks of the Father giving men to Him: "All that the father gives me will come to me" (John 6:37), and "No one is able to come to me unless the father who sent me drags him" (John 6:44). And the gospel he then went to, in the church he chose, is another gospel. See Seventh-Day Adventists, section I, "False Gospel".
-
-## IV. Conclusion
-
-Wohlberg knows that Jesus is God and that He is coming again, and he says so to a man who denies both. But he denies that the souls of the dead are awake, and he chose his church by a day. Paul did not expect to sleep. He expected "the departing and being with Christ."
-
-## Footnotes
-
-- i
-
-The website is that of White Horse Media, a ministry in Priest River, Idaho, and names Steve Wohlberg as the one who leads it. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.whitehorsemedia.com/>.
-
-- ii
-
-The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
-
-- iii
-
-σκιὰ (skia) - "shadow" - see Darwin's translation Matthew 4:16 ("in the area and shadow of death") and Hebrews 8:5; 10:1. τὸ δὲ σῶμα χριστοῦ (to de sôma christou) "but the body is Christ's" - CT τοῦ χριστοῦ (tou christou) "of the Christ," with TR, as HF footnotes.
-
-Footnotes to "To Depart And Sleep" (Claude):
-[1] The website is that of White Horse Media, a ministry in Priest River, Idaho, and names Steve Wohlberg as the one who leads it. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.whitehorsemedia.com/>.
-[2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
-[3] σκιὰ (skia) - "shadow" - see Darwin's translation Matthew 4:16 ("in the area and shadow of death") and Hebrews 8:5; 10:1. τὸ δὲ σῶμα χριστοῦ (to de sôma christou) "but the body is Christ's" - CT τοῦ χριστοῦ (tou christou) "of the Christ," with TR, as HF footnotes.
 
 
 ========================================================================
