@@ -1,29 +1,14 @@
 // Chapter pages (john/3/). The text and its footnotes are in the page itself, written by tools/pages.py; this is what
-// happens as a chapter is read: the verse an address names is marked, a footnote opens beside its marker, and verse
-// numbers and footnote markers can be hidden.
+// happens as a chapter is read: the verse an address names is marked, and a footnote opens beside its marker. The buttons
+// above the title and the title bar are in pagebar.js.
 (() => {
 const app = document.getElementById('app'), text = app.querySelector('.chapter');
 // "Continue at" on the home page (refs.js) opens the last chapter that was read on this device
 const reading = () => { try { localStorage.setItem('ghw-last', '#' + text.dataset.page); } catch (e) {} };
 reading();
 
-// ---------- settings: show or hide verse numbers and footnote markers, remembered on this device ----------
-// (a line in the page's head hides them before the text is drawn)
-const page = document.documentElement, buttons = app.querySelectorAll('.tg'), hidden = b => page.classList.contains('hide-' + b.dataset.pref);
-function set(b, hide) { page.classList.toggle('hide-' + b.dataset.pref, hide); b.setAttribute('aria-pressed', String(!hide)); }
-buttons.forEach(b => {
-  set(b, hidden(b));
-  b.addEventListener('click', () => {
-    set(b, !hidden(b));
-    try { localStorage.setItem('ghw-hide-' + b.dataset.pref, hidden(b) ? '1' : '0'); } catch (e) {}
-  });
-});
-// Back can show a page just as the browser kept it: bring it up to date
-addEventListener('pageshow', e => {
-  if (!e.persisted) return;
-  reading();
-  try { buttons.forEach(b => set(b, localStorage.getItem('ghw-hide-' + b.dataset.pref) === '1')); } catch (err) {}
-});
+// Back can show a page just as the browser kept it
+addEventListener('pageshow', e => { if (e.persisted) reading(); });
 
 // ---------- footnotes ----------
 // every marker of a note, in the order of the text (several markers can point to one note)
@@ -103,18 +88,4 @@ document.addEventListener('keydown', e => {
   const to = {ArrowLeft: 'prev', ArrowRight: 'next'}[e.key], l = to && document.querySelector(`link[rel=${to}]`);
   if (l) location.href = l.href;
 });
-
-// Book and chapter bar (Daniel 2026-12-22): once the chapter's title has scrolled up behind the site header, a slim line with
-// the book and chapter stays under the header; tapping it goes back to the top. It hangs from the header itself, so it
-// follows whatever height the header has.
-const head = document.querySelector('header.top'), title = app.querySelector('h1.book'), where = document.createElement('button');
-where.type = 'button'; where.className = 'where'; where.title = 'Back to the top of the chapter';
-where.append(document.createElement('span')); where.firstChild.textContent = document.title.split(' · ')[0];
-where.addEventListener('click', () => scrollTo({top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}));
-page.classList.add('has-where');
-head.appendChild(where);
-const whereShow = () => where.classList.toggle('on', title.getBoundingClientRect().bottom < head.getBoundingClientRect().bottom);
-addEventListener('scroll', whereShow, {passive: true});
-addEventListener('resize', whereShow);
-whereShow();
 })();

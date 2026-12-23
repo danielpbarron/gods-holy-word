@@ -32,6 +32,8 @@ print('pages with search box updated:', searchbox.apply_all())
 import search_index
 import minebox
 print('pages with My Notes script added:', minebox.apply_all())
+import page_buttons
+print('pages with the button row updated:', page_buttons.apply_all())
 print('search data (verses, articles):', search_index.build())
 import ai_files
 print('files for AI written:', ai_files.build())

@@ -2,8 +2,7 @@
 // browser (localStorage "ghw-mine"); nothing is sent anywhere, and no one else can see it.
 // - Select words in Scripture or an article: highlight them (four colors), add a note, or bookmark that line. The same
 //   bar copies the words ("Copy text") or a link to them.
-// - Two icons in the site header copy the page's address and bookmark the whole page (Daniel 2026-12-23). They are on every
-//   page notes can be kept on (see page()) and on the book list; not on the welcome, home and search pages.
+// - Two of the icons above a page's title (tools/page_buttons.py) bookmark the whole page and copy its address.
 // - The My Notes button on the home page (any .mine-link) opens the list of everything saved, with a backup download and
 //   restore (Daniel 2026-12-20: no My Notes link in the header).
 // Saved places are found again by their words (with the words around them), like share.js's links.
@@ -165,6 +164,26 @@
     return out + ' (' + ref + ')';
   }
 
+  // ---------- Bookmark and Copy link above the title ----------
+  // They work on every page that has them, also the book list, where nothing else can be saved (see page()).
+  const btns = document.querySelector('.pagebtns'), pbMark = btns && btns.querySelector('.pb-mark');
+  const key = () => page() || 'books/';
+  const marked = () => all().find(x => x.u === key() && x.k === 'p');
+  const showMark = () => { if (pbMark) pbMark.setAttribute('aria-pressed', String(!!marked())); };
+  if (pbMark) {
+    const tip = document.createElement('span'); tip.className = 'pb-tip'; tip.setAttribute('role', 'status'); btns.appendChild(tip);
+    let told = 0;
+    const tell = t => { tip.textContent = t; clearTimeout(told); told = setTimeout(() => { tip.textContent = ''; }, 1800); };
+    // the address without a verse, section or highlight; ' is written %27 so chat apps keep the whole link
+    btns.querySelector('.pb-link').addEventListener('click', () => toClipboard(new URL(href(key())).href.replace(/'/g, '%27'), ok => tell(ok ? 'Link copied' : 'Could not copy')));
+    pbMark.addEventListener('click', () => {
+      const had = marked();
+      if (had) drop(had.id); else put({id: newId(), k: 'p', u: key(), ti: title(), t: Date.now()});
+      showMark();
+      if (!!marked() === !had) tell(had ? 'Bookmark removed' : 'Bookmarked');   // if it could not be saved, save() has said so
+    });
+  }
+
   // ---------- drawing saved things on the page ----------
   let busy = false;
   function wrap(ix, s, e, make) {
@@ -179,31 +198,6 @@
       const m = make(); t.parentNode.insertBefore(m, t); m.appendChild(t); out.push(m);
     }
     return out;
-  }
-  // the header icons, left of the search icon; a few words under them say what a tap did
-  const headKey = () => page() || (/\/books\/$/.test(location.pathname.replace(/index\.html$/, '')) ? 'books/' : null);
-  let hbm = null, told = 0;
-  const marked = u => all().find(x => x.u === u && x.k === 'p');
-  const showMark = () => { if (hbm) hbm.setAttribute('aria-pressed', String(!!marked(headKey()))); };
-  function headIcons() {
-    const find = document.querySelector('header.top .hfind'), u = headKey(); if (!find || !u) return;
-    const icon = (cls, name, path) => {
-      const b = document.createElement('button'); b.type = 'button'; b.className = 'hbtn ' + cls; b.title = name; b.setAttribute('aria-label', name);
-      b.innerHTML = `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>`;
-      find.before(b); return b;
-    };
-    const link = icon('hlink', 'Copy link', 'M10 13.5a4 4 0 0 0 5.7 0l3.6-3.6a4 4 0 0 0-5.7-5.7l-1.4 1.4M14 10.5a4 4 0 0 0-5.7 0l-3.6 3.6a4 4 0 0 0 5.7 5.7l1.4-1.4');
-    hbm = icon('hbm', 'Bookmark this page', 'M6.5 4h11v16L12 15.8 6.5 20z'); showMark();
-    const tip = document.createElement('span'); tip.className = 'htip'; tip.setAttribute('role', 'status'); find.before(tip);
-    const tell = t => { tip.textContent = t; clearTimeout(told); told = setTimeout(() => { tip.textContent = ''; }, 1800); };
-    // the address without a verse, section or highlight; ' is written %27 so chat apps keep the whole link
-    link.addEventListener('click', () => toClipboard(new URL(href(u)).href.replace(/'/g, '%27'), ok => tell(ok ? 'Link copied' : 'Could not copy')));
-    hbm.addEventListener('click', () => {
-      const had = marked(u);
-      if (had) drop(had.id); else put({id: newId(), k: 'p', u, ti: title(), t: Date.now()});
-      showMark();
-      if (!!marked(u) === !had) tell(had ? 'Bookmark removed' : 'Bookmarked');   // if it could not be saved, save() has said so
-    });
   }
   function clear(r) {
     r.querySelectorAll('.mine-x').forEach(x => x.remove());
@@ -257,7 +251,7 @@
     }, 60);
   }
   let pend = null;
-  const mo = new MutationObserver(() => { if (busy) return; clearTimeout(pend); pend = setTimeout(draw, 40); });
+  const mo = new MutationObserver(ms => { if (busy || ms.every(m => m.target.closest('.pagerow'))) return; clearTimeout(pend); pend = setTimeout(draw, 40); });
   function watch() { const m = document.querySelector('main'); if (m) mo.observe(m, {childList: true, subtree: true}); }
 
   // ---------- floating bits: selection bar and item popover ----------
@@ -454,7 +448,7 @@
     const cnt = k => items.filter(kinds[k]).length;
     const tabs = [['all', 'All'], ['bm', 'Bookmarks'], ['hl', 'Highlights'], ['nt', 'Notes']].map(([k, n]) => `<button type="button" role="tab" aria-selected="${tab === k}" data-tab="${k}">${n} <small>${cnt(k)}</small></button>`).join('');
     const list = groups.size ? [...groups].map(([u, xs]) => `<section><h3><a href="${esc(href(u))}">${esc(xs[0].ti || u)}</a></h3><ul>${xs.map(x => row(x)).join('')}</ul></section>`).join('')
-      : `<p class="empty">${items.length ? 'Nothing here yet.' : 'Select any words in Scripture or an article to highlight them, write a note on them, or bookmark that line. Use the bookmark button at the top of a page to save the whole page.'}</p>`;
+      : `<p class="empty">${items.length ? 'Nothing here yet.' : 'Select any words in Scripture or an article to highlight them, write a note on them, or bookmark that line. Use the bookmark button above a page\u2019s title to save the whole page.'}</p>`;
     panel.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="My bookmarks, highlights and notes"><div class="hd"><h2>My Notes</h2><button type="button" class="x" data-act="close" aria-label="Close">×</button></div>
       <p class="priv">Your bookmarks, highlights and notes are saved only in this browser on this device. No one else can see them. To keep them safe or move them to another device, download a backup.</p>
       <div class="tabs" role="tablist">${tabs}</div><div class="list">${list}</div>
@@ -556,6 +550,5 @@ html.mine-open{overflow:hidden}
 `;
   document.head.appendChild(css);
   watch();
-  headIcons();
   draw();
 })();

@@ -32,13 +32,6 @@ FOOTER = ('<footer class="site">God\'s Holy Word, a translation with footnotes, 
           "Books marked as Claude's renderings are not Darwin Fish's translation.</footer>")
 LABEL = ('<div class="claude-label">Claude\'s rendering in the style of Darwin Fish\'s <i>God\'s Holy Word</i>. '
          "This is not Darwin Fish's translation.</div>")
-# The reader's settings (hide verse numbers or footnote markers) take effect before the text is drawn; app.js changes them
-SETTINGS = ("<script>try{for(const k of['v','fn'])if(localStorage.getItem('ghw-hide-'+k)==='1')"
-            "document.documentElement.classList.add('hide-'+k)}catch(e){}</script>")
-TOGGLES = ('<div class="toggles" role="group" aria-label="Show in text">'
-           '<button type="button" class="tg" data-pref="v" aria-pressed="true">Verse numbers</button>'
-           '<button type="button" class="tg" data-pref="fn" aria-pressed="true">Footnote markers</button></div>')
-
 esc = lambda s: html.escape(str(s), quote=False)
 VERSE = re.compile(r'<span class="v" id="v(\d+)">')
 MARKER = re.compile(r'<a data-n="(\d+)">[^<]*</a>')
@@ -192,10 +185,10 @@ def chapter(b, d, ch, prev, next_):
            + '<a href="../">All chapters</a>'
            + (f'<a href="{to(next_)}">{esc(next_[0]["n"])} {next_[1]} →</a>' if next_ else '<span></span>') + '</nav>')
     main = (f'<div class="read"><p class="crumbs"><a href="../../home/">Home</a> / <a href="../">{esc(b["n"])}</a></p>{head}'
-            f'{"" if b["d"] else LABEL}{TOGGLES}<article class="chapter" data-page="{s}-{n}">{body}</article>{nav}{notes}</div>')
+            f'{"" if b["d"] else LABEL}<article class="chapter" data-page="{s}-{n}">{body}</article>{nav}{notes}</div>')
     whose = "Darwin Fish's translation, with footnotes" if b['d'] else "Claude's rendering in the style of Darwin Fish's translation, with footnotes"
     rel = ''.join(f'<link rel="{r}" href="{to(x)}">\n' for r, x in (('prev', prev), ('next', next_)) if x)
-    return page(f'{s}/{n}', f'{b["n"]} {n}', f'{whose}: {cut(opening(ch), 190)}', main, ('app.js', 'share.js', 'mine.js'), rel + SETTINGS + '\n')
+    return page(f'{s}/{n}', f'{b["n"]} {n}', f'{whose}: {cut(opening(ch), 190)}', main, ('app.js', 'share.js', 'mine.js'), rel)
 
 
 def book(b, d):
