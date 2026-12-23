@@ -72,6 +72,13 @@ def openoffice(body, soup):
     key = lambda a: re.search(r'\d+', a['href']).group()
     order = {}
     ancs = [a for a in body.select('a[href]') if re.fullmatch(r'#sdfootnote\d+sym', a['href'])]
+    # a note whose link carries another note's number (DoesGodHaveFaith note 3 says 5): the box around it has the right one
+    taken = [key(a) for a in syms]
+    for a in syms:
+        box = a.find_parent('div', id=re.compile(r'^sdfootnote\d+$'))
+        k = box and box['id'][len('sdfootnote'):]
+        if k and k != key(a) and taken.count(key(a)) > 1 and k not in taken and any(key(x) == k for x in ancs):
+            a['href'] = f'#sdfootnote{k}anc'
     for a in ancs: order.setdefault(key(a), len(order) + 1)
     for a in syms: order.setdefault(key(a), len(order) + 1)
     found = {}
