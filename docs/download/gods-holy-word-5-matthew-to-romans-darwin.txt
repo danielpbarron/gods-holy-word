@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into an AI or other software
-Generated 2026-12-23 from https://holygods.org
+Generated 2026-12-24 from https://holygods.org
 File 5 of 6: Matthew to Romans, Darwin Fish's translation
 
 WHO WROTE WHAT (read this first)
@@ -57,19 +57,9 @@ HOW THIS FILE IS LAID OUT
 VERSES JOINED IN DARWIN FISH'S BOOK
 In these places the printed book gives no separate number to a verse; its words are part of the
 verse before it, and are kept that way here:
-- Matthew 22:13 is within Matthew 22:12
-- Matthew 27:42 is within Matthew 27:41
-- Mark 11:10 is within Mark 11:9
-- Mark 12:27 is within Mark 12:26
-- Mark 13:36 is within Mark 13:35
-- Mark 14:52 is within Mark 14:51
 - Mark 15:36 is within Mark 15:35
-- Luke 8:5 is within Luke 8:4
-- Luke 10:34 is within Luke 10:33
 - Luke 19:48 is within Luke 19:47
-- Luke 20:43 is within Luke 20:42
 - John 7:53 is within John 7:52
-- John 21:22 is within John 21:21
 These verse numbers are printed twice in his book, and stand twice here: Matthew 21:26, Mark 15:34, John 18:32.
 
 ABOUT DARWIN FISH'S TRANSLATION (from holygods.org)
@@ -1880,7 +1870,7 @@ Matthew 22:10 And those slaves going out into the roads, gathered together all w
 Matthew 22:11 And the king, coming in to see the guests, saw there a man not wearing a wedding garment.[8]
 Matthew 22:12 And he says to him, 'Friend,[9] how did you enter here not having a wedding garment?' And he was speechless.”[10]
 
-Matthew 22:12 (continued) “Then the king said to the servants, 'Binding him foot and hand, take him and cast him into the outer darkness.[11] There shall be there the weeping and the gnashing[12] of the teeth.'[13]
+Matthew 22:13 “Then the king said to the servants, 'Binding him foot and hand, take him and cast him into the outer darkness.[11] There shall be there the weeping and the gnashing[12] of the teeth.'[13]
 Matthew 22:14 For many are called, but few are chosen.”
 
 Matthew 22:15 Then, the Pharisees departing, took counsel how they might entrap him in word.[14]
@@ -1939,9 +1929,9 @@ Footnotes to Matthew 22 (Darwin Fish):
 [8] (Matthew 22:11) Revelation 19:8
 [9] (Matthew 22:12) εταιρε (etaire) - “Friend” - found also only in Matthew 11:16 (Received Text); 20:13; 26:50.
 [10] (Matthew 22:12) εφιμωθη (ephimôthê) - “speechless” - see footnote for Matthew 22:34.
-[11] (Matthew 22:12) “outer darkness” mentioned also in Matthew 8:12; 25:30. This is the “outside” of Revelation 22:15. Darkness can be felt (e.g. Exodus 10:21; Revelation 16:10), and even though He dwells in unapproachable light (1 Timothy 6:16), God also surrounds Himself with darkness (e.g. Exodus 20:21; Deuteronomy 5:22-23; 2 Samuel 22:10-12; Psalm 97:1-3).
-[12] (Matthew 22:12) Matthew 13:42, 50; 22:13; 24:51; 25:30; Luke 13:28; see also Job 16:9; Psalm 35:16; 112:10; Lamentations 2:16; Acts 7:54; see also Mark 9:18.
-[13] (Matthew 22:12) Hell is very physical (e.g. Luke 16:24). Those in hell have teeth.
+[11] (Matthew 22:13) “outer darkness” mentioned also in Matthew 8:12; 25:30. This is the “outside” of Revelation 22:15. Darkness can be felt (e.g. Exodus 10:21; Revelation 16:10), and even though He dwells in unapproachable light (1 Timothy 6:16), God also surrounds Himself with darkness (e.g. Exodus 20:21; Deuteronomy 5:22-23; 2 Samuel 22:10-12; Psalm 97:1-3).
+[12] (Matthew 22:13) Matthew 13:42, 50; 22:13; 24:51; 25:30; Luke 13:28; see also Job 16:9; Psalm 35:16; 112:10; Lamentations 2:16; Acts 7:54; see also Mark 9:18.
+[13] (Matthew 22:13) Hell is very physical (e.g. Luke 16:24). Those in hell have teeth.
 [14] (Matthew 22:15) λογω (logô) - “word”
 [15] (Matthew 22:16) ου μελει σοι (ou melei soi) - “it does not matter to you” - ου (ou) is “not,” σοι (soi) is “to you,” and μελει (melei) is “matter.” With μελει (melei) the idea is “care about.” It is found also in Mark 4:38; 12:14; Luke 10:40; John 10:13; 12:16; Acts 18:17; 1 Corinthians 7:21; 9:9; 1 Peter 5:7.
 [16] (Matthew 22:17) κηνσον (kênson) - “tax” - singular – found in the NT always in the singular also only in Matthew 17:25; 22:19; Mark 12:14.
@@ -2467,7 +2457,8 @@ Matthew 27:38 Then they crucify with him two robbers, one on the right and one o
 Matthew 27:39 And those passing by were blaspheming him, shaking their heads
 Matthew 27:40 and saying, “He who destroying the temple and in three days build it, save yourself! If you are son of God, come down from the cross.”
 
-Matthew 27:41 And also likewise, the chief priests ridiculing with the scribes and elders and Pharisees,[25] were saying, “He saved others, himself he is not able to save. If he is the king of Israel, let him come down now from the cross and we will believe upon him.
+Matthew 27:41 And also likewise, the chief priests ridiculing with the scribes and elders and Pharisees,[25] were saying,
+Matthew 27:42 “He saved others, himself he is not able to save. If he is the king of Israel, let him come down now from the cross and we will believe upon him.
 Matthew 27:43 He had trusted upon God, let him now save him, if he desires him. For he said that, “I am God's son.”
 Matthew 27:44 And the same also, the robbers, those crucified with him, were reviling him.
 
@@ -3420,7 +3411,8 @@ Mark 11:5 And some of those standing there were saying to them, “What are you 
 Mark 11:6 And they spoke to them just as Joshua commanded, and they let them be.
 Mark 11:7 And they brought the colt to[5] Joshua, and they put their garments on it, and he sat upon it.
 Mark 11:8 And many spread their garments on the road, and others were cutting leafy branches from the trees[6] and spreading them on the road.
-Mark 11:9 And those going before and those following were crying out, saying, “Hosanna![7] Blessed is he who comes in the name of the Lord. Blessed is the kingdom of our father David that comes in the name of the Lord.[8] Hosanna in the highest!”
+Mark 11:9 And those going before and those following were crying out, saying, “Hosanna![7] Blessed is he who comes in the name of the Lord.
+Mark 11:10 Blessed is the kingdom of our father David that comes in the name of the Lord.[8] Hosanna in the highest!”
 
 Mark 11:11 And Joshua went into Jerusalem and into the temple. And looking around, seeing the hour was already late, he went out to Bethany with the twelve.
 
@@ -3462,7 +3454,7 @@ Footnotes to Mark 11 (Darwin Fish):
 [5] (Mark 11:7) προς (pros) “to”
 [6] (Mark 11:8) δενδρων (dendrôn) - “trees” - Critical Text has αγρων (agrôn) “fields.”
 [7] (Mark 11:9) See footnote for John 12:13.
-[8] (Mark 11:9) “that comes in the name of the Lord” - not in Critical Text
+[8] (Mark 11:10) “that comes in the name of the Lord” - not in Critical Text
 [9] (Mark 11:13) αρα (ara) - “perhaps”
 [10] (Mark 11:16) σκευος (skeuos) - “object” - singular noun, KJV “vessel,” NKJV “wares,” NAS “goods” with footnote “Lit., *a vessel*.” This word is found also only in Matthew 12:29 (goods); Mark 3:27 (goods); Luke 8:16 (vessel); 17:31 (goods); John 19:29 (vessel); Acts 9:15 (vessel); 10:11 (object), 16 (object); 11:5 (object); 27:17 (sail); Romans 9:21-23 (vessels); 2 Corinthians 4:7 (vessels); 1 Thessalonians 4:4 (vessel); 2 Timothy 2:20-21; Hebrews 9:21; 1 Peter 3:7; Revelation 2:27 (vessels); 18:12(2x) (object) all NKJV.
 [11] (Mark 11:17) Isaiah 56:7b
@@ -3514,7 +3506,8 @@ Mark 12:23 In the resurrection, when they arise, whose[12] wife will she be? For
 
 Mark 12:24 And answering, Joshua said to them, “Because of this, are you not deceived, not knowing the writings nor the power of God?
 Mark 12:25 For when they are raised out of the dead, neither do they marry nor are they given in marriage, but are like the messengers in the heavens.
-Mark 12:26 But concerning the dead, that they raise, did you not read in the book of Moses, at the bush, as God spoke to him, saying, 'I am the God of Abraham and the God of Isaac and the God of Jacob'? God is not of the dead, but of the living. You, then, are much deceived.”
+Mark 12:26 But concerning the dead, that they raise, did you not read in the book of Moses, at the bush, as God spoke to him, saying, 'I am the God of Abraham and the God of Isaac and the God of Jacob'?
+Mark 12:27 God is not of the dead, but of the living. You, then, are much deceived.”
 
 Mark 12:28 And one of the scribes, hearing them arguing, seeing that he answered them well, questioned him, “What is the first commandment of all?”
 
@@ -3613,7 +3606,8 @@ Mark 13:31 The heaven and the earth will pass away, but my words will by no mean
 Mark 13:32 “And concerning that day or hour, no one knows, not even the messengers which are in heaven nor the son, except the father.
 Mark 13:33 Watch, be awake[13] and pray, for you do not know when the time is,
 Mark 13:34 like a journeying man who left his house and gave his slaves the authority and to each his work, and to the doorkeeper he commanded that he should be awake.[14]
-Mark 13:35 Be awake, therefore, for you do not know when the Lord of the house is coming, late[15] or midnight or cock crowing or early, lest coming suddenly he find you sleeping.[16]
+Mark 13:35 Be awake, therefore, for you do not know when the Lord of the house is coming, late[15] or midnight or cock crowing or early,
+Mark 13:36 lest coming suddenly he find you sleeping.[16]
 Mark 13:37 And what I say to you, I say to all. Be awake!”
 
 Footnotes to Mark 13 (Darwin Fish):
@@ -3632,7 +3626,7 @@ Footnotes to Mark 13 (Darwin Fish):
 [13] (Mark 13:33) αγρυπνειτε (agrupneite) – "be awake" – found also only in Luke 21:36 (watch); Ephesians 6:18 (watchful); Hebrews 13:17 (watch out) NKJV. The noun akin to this is αγρυπνιαις (agrupniais) found only in 2 Corinthians 6:5 (sleeplessness) & 11:27 (sleeplessness) NKJV.
 [14] (Mark 13:34) γρηγορη (grêgorê) - “he should be awake” - present active subjunctive third singular – the end of verse 36 dictates he is speaking of staying awake. See also footnote for verse 36 and also the footnote for Luke 12:37.
 [15] (Mark 13:35) οψε (opse) - “late” - KJV “even;” NKJV, NAS “evening” - This is the same word for “late” in Mark 11:11, 19. See also footnote for Matthew 28:1.
-[16] (Mark 13:35) καθευδοντας (katheudontas) - “sleeping” - found also only in Matthew 8:24; 9:24; 13:25; 25:5; 26:40, 43, 45; Mark 4:27, 38; 5:39; 13:36; 14:37, 40-41; Luke 8:52; 22:46; Ephesians 5:14; 1 Thessalonians 5:6-7, 10. Spiritual sleeping? See Proverbs 1:32; Zephaniah 1:12; Revelation 3:15-16.
+[16] (Mark 13:36) καθευδοντας (katheudontas) - “sleeping” - found also only in Matthew 8:24; 9:24; 13:25; 25:5; 26:40, 43, 45; Mark 4:27, 38; 5:39; 13:36; 14:37, 40-41; Luke 8:52; 22:46; Ephesians 5:14; 1 Thessalonians 5:6-7, 10. Spiritual sleeping? See Proverbs 1:32; Zephaniah 1:12; Revelation 3:15-16.
 
 === Mark 14 (Darwin Fish) ===
 Web page: https://holygods.org/mark/14/
@@ -3700,7 +3694,8 @@ Mark 14:48 And answering Joshua said to them, “As upon a robber you came out w
 Mark 14:49 I was daily to you in the temple teaching and you did not seize me, but, that the writings might be fulfilled.”
 Mark 14:50 And leaving him, they all fled.
 
-Mark 14:51 And a certain one, a youth, followed him having a linen cloth[26] thrown around the naked one.[27] And the young men seized him, but leaving the linen cloth, the naked one fled from them.
+Mark 14:51 And a certain one, a youth, followed him having a linen cloth[26] thrown around the naked one.[27] And the young men seized him,
+Mark 14:52 but leaving the linen cloth, the naked one fled from them.
 
 Mark 14:53 And they lead Joshua to the chief priest, and all the chief priests and the elders and the scribes came together to him.
 Mark 14:54 And Peter followed him from a distance until inside into the courtyard of the chief priest, and he was sitting together with the officers[28] and warming himself at the light.[29]
@@ -4725,7 +4720,8 @@ Luke 8:1 And it was afterwards that he was traveling through each city and villa
 Luke 8:2 and some women who had been healed of evil spirits and sicknesses, Mary, the one called Magdalene,[1] from which came out seven demons,
 Luke 8:3 and Joanna, wife of Chuza,[2] Herod's steward, and Susanna,[3] and many others,[4] who were supporting them[5] from their possessions.
 
-Luke 8:4 And when many crowds gathered together and came to him from each city, he spoke by a parable: "The sower went out to sow his seed. And when he sowed, some fell by the road, and was trampled, and the birds of the heaven devoured it.
+Luke 8:4 And when many crowds gathered together and came to him from each city, he spoke by a parable:
+Luke 8:5 "The sower went out to sow his seed. And when he sowed, some fell by the road, and was trampled, and the birds of the heaven devoured it.
 Luke 8:6 And another fell upon the rock, and growing up it withered, because it had no moisture.
 Luke 8:7 And another fell in the midst of thorns, and the thorns grew up with it choking it.
 Luke 8:8 And another fell into the good earth, and growing it produced fruit a hundredfold." These things he was calling out saying, "He who has ears to hear let him hear."
@@ -4970,7 +4966,8 @@ Luke 10:29 But wanting to justify himself he said to Joshua, "And who is my neig
 Luke 10:30 And Joshua replying said, "A certain man went down from Jerusalem to Jericho, and fell among robbers, who also stripped him and after inflicting blows, departed leaving him being[30] half dead.
 Luke 10:31 And by chance, a certain priest came down on that road. And seeing him, passed by on the other side.
 Luke 10:32 And likewise also a Levite coming, happened by the place, and seeing, passed by on the other side.
-Luke 10:33 And a certain Samaritan[31] traveling, came by him and when he saw him he felt compassion, and coming, he bandaged his wounds,[32] pouring on olive oil[33] and wine. And mounting him on his own animal, he brought him into an inn, and took care of him.
+Luke 10:33 And a certain Samaritan[31] traveling, came by him and when he saw him he felt compassion,
+Luke 10:34 and coming, he bandaged his wounds,[32] pouring on olive oil[33] and wine. And mounting him on his own animal, he brought him into an inn, and took care of him.
 Luke 10:35 And on the next day, when he was departing, taking out two denarii, he gave them to the inn-keeper and said to him, 'Take care of him, and whatever more you spend, when I return, I will repay you.'
 Luke 10:36 Who, therefore, of these three is considered to you[34] to be a neighbor of the one who fell into the robbers?"
 
@@ -5015,8 +5012,8 @@ Footnotes to Luke 10 (Darwin Fish):
 [29] (Luke 10:28) Love fulfills the law (Matthew 7:12; Romans 12:8-12; Galatians 5:13-14). Also, if you love God, you have stopped your rebellion against Him (Proverbs 17:11; Romans 10:9-10; Colossians 1:21).
 [30] (Luke 10:30) τυγχανοντα (tugchanonta) - "being" - Critical Text omits this word. Context weighs heavily upon the translation of this word. It is from τυγχανω (tugchanô) which is found also in Luke 20:35 (to attain); Acts 19:11 (unusual); 24:2 (enjoy); 26:22 (obtained); 27:3 (to receive); 28:2 (unusual); 1 Corinthians 14:10 (may be); 15:37 (perhaps); 16:6 (it may be); 2 Timothy 2:10 (might obtain); Hebrews 8:6 (he has obtained); 11:35 (might obtain) NKJV.
 [31] (Luke 10:33) John 4:9; 8:48
-[32] (Luke 10:33) τραυματα (traumata) - "wounds"
-[33] (Luke 10:33) ελαιον (elaion) - "olive oil" - found also in Matthew 25:3-4, 8; Mark 6:13; Luke 7:46; 16:6; Hebrews 1:9; James 5:14; Revelation 6:6; 18:13. The word for olive tree or olive is ελαια (elaia) found e.g. in Luke 22:39; Romans 11:17, 24; James 3:12; Revelation 11:4. See Luke 7:46 for "fragrant oil," μυρω (murô).
+[32] (Luke 10:34) τραυματα (traumata) - "wounds"
+[33] (Luke 10:34) ελαιον (elaion) - "olive oil" - found also in Matthew 25:3-4, 8; Mark 6:13; Luke 7:46; 16:6; Hebrews 1:9; James 5:14; Revelation 6:6; 18:13. The word for olive tree or olive is ελαια (elaia) found e.g. in Luke 22:39; Romans 11:17, 24; James 3:12; Revelation 11:4. See Luke 7:46 for "fragrant oil," μυρω (murô).
 [34] (Luke 10:36) δοκει σοι (dokei soi) - "is considered to you"
 [35] (Luke 10:39) τηδε (têde) - "to this one" - dative demonstative feminine pronoun from οδε (ode).
 [36] (Luke 10:40) ου μελει σοι (ou melei soi) - "is it no concern to you"
@@ -6009,7 +6006,8 @@ Luke 20:39 And some of the scribes answering said, “Teacher, you spoke well.�
 Luke 20:40 And no longer did anyone dare question him.
 
 Luke 20:41 And he said to them, “How do they say the Christ is to be the son of David?
-Luke 20:42 And David himself says in the book of Psalms, 'The Lord said to my Lord, sit at my right, until I place your enemies as a footstool for your feet.'[29]
+Luke 20:42 And David himself says in the book of Psalms, 'The Lord said to my Lord, sit at my right,
+Luke 20:43 until I place your enemies as a footstool for your feet.'[29]
 Luke 20:44 David, therefore, calls him Lord, and how is he his son?”
 
 Luke 20:45 And in the hearing of all the people, he said to his disciples,
@@ -6046,7 +6044,7 @@ Footnotes to Luke 20 (Darwin Fish):
 [26] (Luke 20:38) νεκρῶν (nekrôn) - “dead ones” - plural noun
 [27] (Luke 20:38) ζώντων (zôvtôn) - “living ones” - plural noun
 [28] (Luke 20:38) All live to Him. See John 5:28-29 for “all live,” and for “to Him” see e.g. Psalm 22:27-29; Isaiah 45:23; Philippians 2:9-11; Revelation 5:13 (“creature” is κτισμα, from the same word as is in James 1:18 for human “creatures,” κτισματων, indicating “every creature” includes humans in Revelation 5:13. Also, κτισις, “creature,” is used for or includes humans in Mark 16:15; 2 Corinthians 5:17; Colossians 1:23; Hebrews 4:13).
-[29] (Luke 20:42) ποδων (podôn) “feet”
+[29] (Luke 20:43) ποδων (podôn) “feet”
 [30] (Luke 20:46) προσεχετε (prosechete) - “Beware” or “Be on the alert” (προσεχετε απο των γραμματεων)
 [31] (Luke 20:47) κατεσθιουσι (katesthiousi) - “devour” - more literally, “eat down”
 [32] (Luke 20:47) See footnote for Mark 12:40.
@@ -8315,7 +8313,7 @@ John 21:19 And this he spoke, signifying by what death[13] he would glorify God.
 John 21:20 And Peter turning around sees the disciple whom Joshua was loving[2] following, whom also reclined in the supper upon his chest and said, “Lord, who is the one betraying you?”[14]
 John 21:21 Peter, seeing this one, says to Joshua, “Lord, and this one what?”
 
-John 21:21 (continued) Joshua says to him, “If I desire him to remain until I come, what is it to you?[15] You follow me.”
+John 21:22 Joshua says to him, “If I desire him to remain until I come, what is it to you?[15] You follow me.”
 John 21:23 Then this word went out unto the brethren that that disciple would not die. And Joshua did not say to him that he will not die, but, “If I desire him to remain until I come, what is it to you?”
 
 John 21:24 This is the disciple who testifies about these things and writes these things. And we know that his testimony is true.
@@ -8337,7 +8335,7 @@ Footnotes to John 21 (Darwin Fish):
 [12] (John 21:17) φιλεις (phiô) “you love”
 [13] (John 21:19) 21:18-19 – The Lord basically told Peter that he would die before His return (John 21:18-19). 1 Thessalonians 4:15-17 & 1 Corinthians 15:51-54 reveal that when the Lord comes back (which is what Matthew 24:15-51 describes) those who are alive when he comes back will never taste death. Peter is an example of the "you" in Matthew 24:21, 23, & 33 did not include, at the very least, one of the "you"s who were listening to him, that is, Peter. Scripture also testifies it did not include James as well (Acts 12:2). Also, as Joshua says "you" in Matthew 24:21, 23, 33, yet the "you" is not actually those who He is presently speaking with, so it is with Paul when he says "we" in 1 Thessalonians 4:17. There, Paul himself is not included in the we (2 Timothy 4:6-7). 1 Thessalonians 4:17 defines the "we" with "who are alive and remain," i.e. remain until His coming.
 [14] (John 21:20) John 13:23-25 – in verse 25 it records him saying, “Lord, who is it?” (Κύριε, τίς ἐστιν;). Here, “Lord, who is the one betraying you?” (Κύριε, τίς ἐστιν ὁ παραδιδούς σε;).
-[15] (John 21:21) τί πρός σε; (ti pros se) - “what is it to you?” - see Matthew 27:4 footnote.
+[15] (John 21:22) τί πρός σε; (ti pros se) - “what is it to you?” - see Matthew 27:4 footnote.
 [16] (John 21:25) οιμαι (oimai) “I suppose” - found also only in Philippians 1:16 (“supposing”; vs. 17 Critical Text); James 1:7 (“suppose”).
 
 

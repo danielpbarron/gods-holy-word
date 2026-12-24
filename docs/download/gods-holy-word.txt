@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes
 Plain-text edition for loading into an AI or other software
-Generated 2026-12-23 from https://holygods.org
+Generated 2026-12-24 from https://holygods.org
 This file holds all 66 books: Darwin Fish's 18, and Claude's renderings of the other 48.
 
 WHO WROTE WHAT (read this first)
@@ -48,30 +48,13 @@ HOW THIS FILE IS LAID OUT
 VERSES JOINED IN DARWIN FISH'S BOOK
 In these places the printed book gives no separate number to a verse; its words are part of the
 verse before it, and are kept that way here:
-- Genesis 5:6 is within Genesis 5:5
-- Genesis 8:19 is within Genesis 8:18
-- Genesis 22:22 is within Genesis 22:21
-- Genesis 41:10 is within Genesis 41:9
-- Genesis 45:18 is within Genesis 45:17
 - Leviticus 10:20 is within Leviticus 10:19
 - Leviticus 16:6 is within Leviticus 16:5
 - Judges 21:12 is within Judges 21:11
-- 1 Samuel 1:16 is within 1 Samuel 1:15
-- 2 Samuel 21:14 is within 2 Samuel 21:13
 - 1 Kings 19:21 is within 1 Kings 19:20
-- Matthew 22:13 is within Matthew 22:12
-- Matthew 27:42 is within Matthew 27:41
-- Mark 11:10 is within Mark 11:9
-- Mark 12:27 is within Mark 12:26
-- Mark 13:36 is within Mark 13:35
-- Mark 14:52 is within Mark 14:51
 - Mark 15:36 is within Mark 15:35
-- Luke 8:5 is within Luke 8:4
-- Luke 10:34 is within Luke 10:33
 - Luke 19:48 is within Luke 19:47
-- Luke 20:43 is within Luke 20:42
 - John 7:53 is within John 7:52
-- John 21:22 is within John 21:21
 These verse numbers are printed twice in his book, and stand twice here: Matthew 21:26, Mark 15:34, John 18:32.
 
 ABOUT DARWIN FISH'S TRANSLATION (from holygods.org)
@@ -531,7 +514,7 @@ Genesis 5:3 And Adam lived 130 years and begot in his own likeness, as his own i
 Genesis 5:4 And after begetting him (Seth), the days of Adam were 800 years, and he begot sons and daughters.
 Genesis 5:5 So all the days of Adam which he lived were 930 years, and he died.[4]
 
-Genesis 5:5 (continued) And Seth lived 105 years and begot Enosh.
+Genesis 5:6 And Seth lived 105 years and begot Enosh.
 Genesis 5:7 And after begetting him (Enosh), Seth lived 807 years, and begot sons and daughters.
 Genesis 5:8 So all the days of Seth were 912 years, and he died.[5]
 Genesis 5:9 And Enosh lived 90 years and begot Cainan.[6]
@@ -737,7 +720,8 @@ Genesis 8:14 In the 2nd month in the 27th day of the month the earth was dry.[6]
 Genesis 8:15 And Gods, he spoke to Noach saying,
 Genesis 8:16 “Go out from the ark, you and your woman and your sons and the women of your sons with you.
 Genesis 8:17 Every living creature that is with you, from all flesh, the flying creature, the beast, and every creeping creature that creeps upon the earth, bring out with you; so they may swarm in the earth, and be fruitful and multiply upon the earth.”[7]
-Genesis 8:18 And Noach went out (and his sons and his woman and his sons women with him), every living creature, every creeping creature, and every flying creature, all that crept upon the earth according to their families,[8] went out from the ark.
+Genesis 8:18 And Noach went out (and his sons and his woman and his sons women with him),
+Genesis 8:19 every living creature, every creeping creature, and every flying creature, all that crept upon the earth according to their families,[8] went out from the ark.
 
 Genesis 8:20 And Noach built an alter to Yehvah and he took from every clean beast and from every clean flying creature and offered up burnt offerings on the altar.[9]
 Genesis 8:21 And Yehvah smelled[10] the soothing[11] aroma, and Yehvah said to[12] his heart, “Never again to curse again the ground on account of the Adam[13]. For the form of the Adam’s[13] heart is bad from his youth. So, never again[14] to destroy again all life which I have made.
@@ -751,7 +735,7 @@ Footnotes to Genesis 8 (Darwin Fish):
 [5] (Genesis 8:13) “1st” - רִאשׁוֹן (ri'shon) – i.e. 1st month - there is no word for “month” here. It is simply the word for “first” (e.g. Genesis 25:25; 41:20; Exodus 40:2, 17; 1 Samuel 14:14).
 [6] (Genesis 8:14) See Genesis 7:11-14 & 8:13-18. Noach, his family, and the animals came out of the ark on the 370th day after they entered. 12 (one year) x 30 (lunar months) + 10 (days) = 370.
 [7] (Genesis 8:17) “so they may abound in the earth, be fruitful and multiply upon the earth” - וְשָׁרְצוּ בָאָרֶץ וּפָרוּ וְרָבוּ עַל־הָאָרֶץ (veshârtsu bâ'ârets upâru verâvu `al-hâ'ârets) - The Hebrew wording is uncertain here as to whether it would be better to translate it, “and let them ...” (as Jay P. Green translates it) or as is (“so they may ...”).
-[8] (Genesis 8:18) “according to their families” - לְמִשְׁפְּחֹתֵיהֶם (lemishpehotêyhem) - the Hebrew word for “families” (מִשְׁפָּחָה, mishpâhâh) is used here (used elsewhere, e.g. in Genesis 24:38, 40; etc.; Jeremiah 15:3 “forms” NKJV). It is not the same Hebrew word that has been used thus far to describe the animal “according to its kind” (e.g. Genesis לְמִינָהּ, lemiynâh; see also Genesis 1:21).
+[8] (Genesis 8:19) “according to their families” - לְמִשְׁפְּחֹתֵיהֶם (lemishpehotêyhem) - the Hebrew word for “families” (מִשְׁפָּחָה, mishpâhâh) is used here (used elsewhere, e.g. in Genesis 24:38, 40; etc.; Jeremiah 15:3 “forms” NKJV). It is not the same Hebrew word that has been used thus far to describe the animal “according to its kind” (e.g. Genesis לְמִינָהּ, lemiynâh; see also Genesis 1:21).
 [9] (Genesis 8:20) This is a massive sacrifice and act of worship by Noach!
 [10] (Genesis 8:21) See Deuteronomy 4:28 & Psalm 115:6. Idols cannot smell, but the Lord God can.
 [11] (Genesis 8:21) נִיחֹחַ (niychoach) - "soothing" - This word is akin to the verb for "rest," נוּחַ (nuach), and Noach's name, נֹחַ (noach).
@@ -1689,7 +1673,8 @@ Genesis 22:18 In your seed all the nations of the earth shall be blessed, becaus
 Genesis 22:19 And Abraham returned to his lads, and they rose and went together to Beer Sheba, and Abraham dwelt at Beer Sheba.
 
 Genesis 22:20 And it came to pass, after these things that it was told to Abraham saying, “Look, Milcah, she has also bore children to Nahor your brother.”
-Genesis 22:21 Uz his firstborn, Buz[13] his brother, and Kemuel[14] the father of Aram, and Chesed,[15] and Hazo,[16] and Pildash,[17] and Jidlaph,[18] and Bethuel.[19]
+Genesis 22:21 Uz his firstborn, Buz[13] his brother, and Kemuel[14] the father of Aram,
+Genesis 22:22 and Chesed,[15] and Hazo,[16] and Pildash,[17] and Jidlaph,[18] and Bethuel.[19]
 Genesis 22:23 And Bethuel begot Rebekah.[20] These eight Milcah bore to Nahor, Abraham’s brother.
 Genesis 22:24 And his concubine,[21] her name was Reumah,[22] and she also bore Tebah,[23] and Gaham,[24] and Thahash,[25] and Maachah.[26]
 
@@ -1708,11 +1693,11 @@ Footnotes to Genesis 22 (Darwin Fish):
 [12] (Genesis 22:18) Here Abraham has the gospel preached to him (Galatians 3:8). Also, Abraham was justified by works (James 2:21-24).
 [13] (Genesis 22:21) בּוּז (buz) - “Buz” - This word means “shamed” (e.g. Genesis 38:23) or “contempt” (e.g. Job 12:21; Psalm 107:40; 123:3; Proverbs 18:3). This name is used two other times, 1 Chronicles 5:14 (father of Jahdo), and Jeremiah 25:23 (a people/location). Also, Elihu’s father was a Buzite (Job 32:2, 6).
 [14] (Genesis 22:21) קְמוּאֵל (qemu'êl) - “Kenuel” - There is also a son of Shiphtan (Numbers 34:24) and a Levite during the time of David (1 Chronicles 27:17) with this name.
-[15] (Genesis 22:21) כֶּשֶׂד (kesed) - “Chesed” - found only here.
-[16] (Genesis 22:21) חֲזוֹ (chazo) - “Hazo” - only found here.
-[17] (Genesis 22:21) פִּלְדָּשׁ (pildâsh) - “Pildash” - only found here.
-[18] (Genesis 22:21) יִדְלָף (yidhlâph) - “Yidlaph” - only found here.
-[19] (Genesis 22:21) בְּתוּאֵל (bethu'êl) - “Bethuel” - This same person is also mentioned in Genesis 22:23; 24:15, 24, 47, 50; 25:20; 28:2, 5. This name is used for a location as well, 1 Chronicles 4:30-31.
+[15] (Genesis 22:22) כֶּשֶׂד (kesed) - “Chesed” - found only here.
+[16] (Genesis 22:22) חֲזוֹ (chazo) - “Hazo” - only found here.
+[17] (Genesis 22:22) פִּלְדָּשׁ (pildâsh) - “Pildash” - only found here.
+[18] (Genesis 22:22) יִדְלָף (yidhlâph) - “Yidlaph” - only found here.
+[19] (Genesis 22:22) בְּתוּאֵל (bethu'êl) - “Bethuel” - This same person is also mentioned in Genesis 22:23; 24:15, 24, 47, 50; 25:20; 28:2, 5. This name is used for a location as well, 1 Chronicles 4:30-31.
 [20] (Genesis 22:23) רִבְקָה (ribhqâh) - “Rebekah” - There is only one Rebekah recorded in Scripture (e.g. Genesis 24-29; 35:8; 49:31; Romans 9:10).
 [21] (Genesis 22:24) "concubine” פִּילֶגֶשׁ (piylegesh) is a slave wife. Every time “concubine” is used for a female, it is used for a woman who is married to a man. Keturah is called Abraham's concubine in 1 Chronicles 1:32. But, in Genesis 25:1 she is called Abraham's woman, אִשָּׁה ('ishâh, NKJV "wife"). David's ten concubines are also called his women by the Lord Himself (נָשֶׁיךָ NKJV "your wives" 2 Samuel 12:11; 16:21-22). In Judges 19 & 20 the Levite's concubine "**played the harlot**" (Judges 19:2) and left "**her man**" (Judges 19:3, אִישָׁהּ, NKJV "her husband"). She is called a concubine in Judges 19:1, 2, 9, 24, 25, 29; 20:4 and 5, yet at the same time, her male partner, the Levite, is called her "man" in Judges 19:3 and 20:4 (NKJV "the husband of the woman" אִישׁ הָאִשָּׁה). Moreover, the concubine's father is called the "**father-in-law**" (Judges 19:4, 7, 9), and the Levite is called the "**son-in-law**" (Judges 19:5).
 [22] (Genesis 22:24) רְאוּמָה (re'umâh) - “Reumah” - only found here.
@@ -3085,7 +3070,8 @@ Genesis 41:7 And the thin heads of grain swallowed up the seven fat and full hea
 
 Genesis 41:8 And it came to pass, in the morning that his spirit was troubled, and he sent and called for all the magicians of Egypt[8] and all its wise men. And Pharaoh recounted to them his dream, but there was no interpreter among them for Pharaoh.
 
-Genesis 41:9 Then the captain of the cup-bearers spoke to Pharaoh saying, “I remember my sin[9] today. Pharaoh was angry with his servants and put me in custody in the house of the captain of the guard, me and the captain of the bakers.
+Genesis 41:9 Then the captain of the cup-bearers spoke to Pharaoh saying, “I remember my sin[9] today.
+Genesis 41:10 Pharaoh was angry with his servants and put me in custody in the house of the captain of the guard, me and the captain of the bakers.
 Genesis 41:11 And we each dreamed a dream one night, he and I. Each of us dreamed according to the interpretation of his own dream.
 Genesis 41:12 And there with us was a Hebrew lad, a servant to the captain of the guard. We recounted to him, and he interpreted for us our dreams. He interpreted each one according to his dream.
 Genesis 41:13 And it came to pass, just as he interpreted for us, so it happened. He restored me to my office, and he hung him.”
@@ -3433,7 +3419,8 @@ Genesis 45:13 And you shall tell my father of all my honor in Egypt and all that
 Genesis 45:14 And he fell upon his brother Benjamin’s neck and wept, and Benjamin wept upon his neck.
 Genesis 45:15 And he kissed all his brothers and wept upon them, and afterwards his brothers talked with him.
 Genesis 45:16 And Pharaoh’s house heard the report saying, “Joseph’s brothers have come,” and it was good in the eyes of Pharaoh and in the eyes of his servants.
-Genesis 45:17 And Pharaoh said to Joseph, “Say to your brothers, ‘Do this. Load your animals[10] and depart. Go to the land of Canaan. Take your father and your houses and come to me, and I will give you good things[11] of the land of Egypt; and you shall eat the fat of the land.
+Genesis 45:17 And Pharaoh said to Joseph, “Say to your brothers, ‘Do this. Load your animals[10] and depart. Go to the land of Canaan.
+Genesis 45:18 Take your father and your houses and come to me, and I will give you good things[11] of the land of Egypt; and you shall eat the fat of the land.
 Genesis 45:19 And you are commanded - do this: Take for yourselves from the land of Egypt carts for your children and your women, and bring your father, and come.
 Genesis 45:20 And do not let your eyes pity[12] your stuff,[13] for the good things of all the land of Egypt are yours.”
 Genesis 45:21 So the sons of Israel did so, and Pharaoh gave them carts according to the command[14] of Pharaoh; and he gave them provisions for the journey.
@@ -3458,7 +3445,7 @@ Footnotes to Genesis 45 (Darwin Fish):
 [8] (Genesis 45:8) This sentence is completely true, and what Joseph says in Genesis 50:20 is also completely true. We have here another example of God causing all things (Hebrews 2:10), even evil.
 [9] (Genesis 45:10) גֹּשֶׁן (goshen) - an area in the land of Egypt (Genesis 46:28-29, 34; 47:1, 4, 6, 27; 50:8) that was clearly distinguishable from the area in which the Egyptians dwelt (Exodus 8:22 [Hebrew 8:18]; 9:26). Goshen is also the name for an area (Joshua 10:41; 11:16) and a city (Joshua 15:51) in the southern part of Judah.
 [10] (Genesis 45:17) בְּעִירְכֶם (be`iyrchem) - “animals” - found also only in Exodus 22:5 (H4); Numbers 20:4, 8, 11.
-[11] (Genesis 45:17) אֶת־טוּב אֶרֶץ מִצְרַיִם ('et-tuv 'erets mitsrayim) - more literally, “goods of the land of Egypt.” Here the NKJV translates this “the best of the land of Egypt” whereas in verse 23 of this same chapter they translate a similiar phrase, “the good things of Egypt” (מִטּוּב מִצְרָיִם, mituv mitsrâyim).
+[11] (Genesis 45:18) אֶת־טוּב אֶרֶץ מִצְרַיִם ('et-tuv 'erets mitsrayim) - more literally, “goods of the land of Egypt.” Here the NKJV translates this “the best of the land of Egypt” whereas in verse 23 of this same chapter they translate a similiar phrase, “the good things of Egypt” (מִטּוּב מִצְרָיִם, mituv mitsrâyim).
 [12] (Genesis 45:20) תָּחֹס (tâchos) - “pity” or to “look upon with compassion” is the basic idea of the word. This same exact form can be found in Deuteronomy 7:16 (“pity” NKJV) and Ezekiel 9:5 (“pity” NKJV).
 [13] (Genesis 45:20) כּלֵיכֶם (kelêykhem) - NKJV translates this same word “stuff” in Joshua 7:11.
 [14] (Genesis 45:21) פִּי (piy) - more literally, “mouth.”
@@ -15474,7 +15461,8 @@ Web page: https://holygods.org/1-samuel/1/
 1 Samuel 1:13 And Hannah, she was speaking in her heart, only her lips were quivering,[20] and her voice was not heard. And Eli thought she was drunk.
 1 Samuel 1:14 And Eli said to her, “How long will you be drunk? Put your wine away from you.”
 
-1 Samuel 1:15 And Hannah answered and said, “No my lord, I am a woman of difficult spirit, and wine and strong drink I have not drank. And I have poured out my soul before Yehvah. Do not put your maidservant with a daughter of Belial, for from the abundance of my complaint and my grief I have spoken unto here.”
+1 Samuel 1:15 And Hannah answered and said, “No my lord, I am a woman of difficult spirit, and wine and strong drink I have not drank. And I have poured out my soul before Yehvah.
+1 Samuel 1:16 Do not put your maidservant with a daughter of Belial, for from the abundance of my complaint and my grief I have spoken unto here.”
 1 Samuel 1:17 And Eli answered and said, “Go in peace, and Gods of Israel give your request that you have asked from him.”
 1 Samuel 1:18 And she said, “Let your maidservant find grace in your eyes.” And the woman went her way and ate, and her face was no longer sad.[21]
 
@@ -18116,7 +18104,8 @@ Web page: https://holygods.org/2-samuel/21/
 2 Samuel 21:10 And Rizpah, daughter of Ajah, took the sackcloth and stretched it out for herself to the rock from harvest's beginning until water was poured upon them from the heavens. And she did not allow the birds of the heavens to rest upon them by day nor the beast of the field by night.
 2 Samuel 21:11 And it was told to David what Rizpah, daughter of Ajah, Saul's concubine, did.
 2 Samuel 21:12 And David went and took Saul's bones and his son Jonathan's bones from Jabesh Gilead's lords who stole them from House of Tooth's open square where the Philistines had hung them there on the day Philistines struck Saul at the Gilboa.
-2 Samuel 21:13 And he brought up from there Saul's bones and Jonathan his son's bones and gathered the bones of those hung, and they buried the bones of Saul and Jonathan his son in Benjamin's land in Zelah in the grave of Kish his father. And they did all that the king had commanded. And after this, Gods, he heeded prayer for the land.
+2 Samuel 21:13 And he brought up from there Saul's bones and Jonathan his son's bones and gathered the bones of those hung,
+2 Samuel 21:14 and they buried the bones of Saul and Jonathan his son in Benjamin's land in Zelah in the grave of Kish his father. And they did all that the king had commanded. And after this, Gods, he heeded prayer for the land.
 
 2 Samuel 21:15 And there was war again against the Philistines with Israel. And David, and his servants with him, went down and they fought with Philistines; and David became weary.
 2 Samuel 21:16 And Ishbo-Benob[8] who was among those born of the giant,[9] and the weight of his spear was three hundred by weight of bronze, and he was girded with a new one. And he spoke of striking David.
@@ -61080,7 +61069,7 @@ Matthew 22:10 And those slaves going out into the roads, gathered together all w
 Matthew 22:11 And the king, coming in to see the guests, saw there a man not wearing a wedding garment.[8]
 Matthew 22:12 And he says to him, 'Friend,[9] how did you enter here not having a wedding garment?' And he was speechless.”[10]
 
-Matthew 22:12 (continued) “Then the king said to the servants, 'Binding him foot and hand, take him and cast him into the outer darkness.[11] There shall be there the weeping and the gnashing[12] of the teeth.'[13]
+Matthew 22:13 “Then the king said to the servants, 'Binding him foot and hand, take him and cast him into the outer darkness.[11] There shall be there the weeping and the gnashing[12] of the teeth.'[13]
 Matthew 22:14 For many are called, but few are chosen.”
 
 Matthew 22:15 Then, the Pharisees departing, took counsel how they might entrap him in word.[14]
@@ -61139,9 +61128,9 @@ Footnotes to Matthew 22 (Darwin Fish):
 [8] (Matthew 22:11) Revelation 19:8
 [9] (Matthew 22:12) εταιρε (etaire) - “Friend” - found also only in Matthew 11:16 (Received Text); 20:13; 26:50.
 [10] (Matthew 22:12) εφιμωθη (ephimôthê) - “speechless” - see footnote for Matthew 22:34.
-[11] (Matthew 22:12) “outer darkness” mentioned also in Matthew 8:12; 25:30. This is the “outside” of Revelation 22:15. Darkness can be felt (e.g. Exodus 10:21; Revelation 16:10), and even though He dwells in unapproachable light (1 Timothy 6:16), God also surrounds Himself with darkness (e.g. Exodus 20:21; Deuteronomy 5:22-23; 2 Samuel 22:10-12; Psalm 97:1-3).
-[12] (Matthew 22:12) Matthew 13:42, 50; 22:13; 24:51; 25:30; Luke 13:28; see also Job 16:9; Psalm 35:16; 112:10; Lamentations 2:16; Acts 7:54; see also Mark 9:18.
-[13] (Matthew 22:12) Hell is very physical (e.g. Luke 16:24). Those in hell have teeth.
+[11] (Matthew 22:13) “outer darkness” mentioned also in Matthew 8:12; 25:30. This is the “outside” of Revelation 22:15. Darkness can be felt (e.g. Exodus 10:21; Revelation 16:10), and even though He dwells in unapproachable light (1 Timothy 6:16), God also surrounds Himself with darkness (e.g. Exodus 20:21; Deuteronomy 5:22-23; 2 Samuel 22:10-12; Psalm 97:1-3).
+[12] (Matthew 22:13) Matthew 13:42, 50; 22:13; 24:51; 25:30; Luke 13:28; see also Job 16:9; Psalm 35:16; 112:10; Lamentations 2:16; Acts 7:54; see also Mark 9:18.
+[13] (Matthew 22:13) Hell is very physical (e.g. Luke 16:24). Those in hell have teeth.
 [14] (Matthew 22:15) λογω (logô) - “word”
 [15] (Matthew 22:16) ου μελει σοι (ou melei soi) - “it does not matter to you” - ου (ou) is “not,” σοι (soi) is “to you,” and μελει (melei) is “matter.” With μελει (melei) the idea is “care about.” It is found also in Mark 4:38; 12:14; Luke 10:40; John 10:13; 12:16; Acts 18:17; 1 Corinthians 7:21; 9:9; 1 Peter 5:7.
 [16] (Matthew 22:17) κηνσον (kênson) - “tax” - singular – found in the NT always in the singular also only in Matthew 17:25; 22:19; Mark 12:14.
@@ -61667,7 +61656,8 @@ Matthew 27:38 Then they crucify with him two robbers, one on the right and one o
 Matthew 27:39 And those passing by were blaspheming him, shaking their heads
 Matthew 27:40 and saying, “He who destroying the temple and in three days build it, save yourself! If you are son of God, come down from the cross.”
 
-Matthew 27:41 And also likewise, the chief priests ridiculing with the scribes and elders and Pharisees,[25] were saying, “He saved others, himself he is not able to save. If he is the king of Israel, let him come down now from the cross and we will believe upon him.
+Matthew 27:41 And also likewise, the chief priests ridiculing with the scribes and elders and Pharisees,[25] were saying,
+Matthew 27:42 “He saved others, himself he is not able to save. If he is the king of Israel, let him come down now from the cross and we will believe upon him.
 Matthew 27:43 He had trusted upon God, let him now save him, if he desires him. For he said that, “I am God's son.”
 Matthew 27:44 And the same also, the robbers, those crucified with him, were reviling him.
 
@@ -62620,7 +62610,8 @@ Mark 11:5 And some of those standing there were saying to them, “What are you 
 Mark 11:6 And they spoke to them just as Joshua commanded, and they let them be.
 Mark 11:7 And they brought the colt to[5] Joshua, and they put their garments on it, and he sat upon it.
 Mark 11:8 And many spread their garments on the road, and others were cutting leafy branches from the trees[6] and spreading them on the road.
-Mark 11:9 And those going before and those following were crying out, saying, “Hosanna![7] Blessed is he who comes in the name of the Lord. Blessed is the kingdom of our father David that comes in the name of the Lord.[8] Hosanna in the highest!”
+Mark 11:9 And those going before and those following were crying out, saying, “Hosanna![7] Blessed is he who comes in the name of the Lord.
+Mark 11:10 Blessed is the kingdom of our father David that comes in the name of the Lord.[8] Hosanna in the highest!”
 
 Mark 11:11 And Joshua went into Jerusalem and into the temple. And looking around, seeing the hour was already late, he went out to Bethany with the twelve.
 
@@ -62662,7 +62653,7 @@ Footnotes to Mark 11 (Darwin Fish):
 [5] (Mark 11:7) προς (pros) “to”
 [6] (Mark 11:8) δενδρων (dendrôn) - “trees” - Critical Text has αγρων (agrôn) “fields.”
 [7] (Mark 11:9) See footnote for John 12:13.
-[8] (Mark 11:9) “that comes in the name of the Lord” - not in Critical Text
+[8] (Mark 11:10) “that comes in the name of the Lord” - not in Critical Text
 [9] (Mark 11:13) αρα (ara) - “perhaps”
 [10] (Mark 11:16) σκευος (skeuos) - “object” - singular noun, KJV “vessel,” NKJV “wares,” NAS “goods” with footnote “Lit., *a vessel*.” This word is found also only in Matthew 12:29 (goods); Mark 3:27 (goods); Luke 8:16 (vessel); 17:31 (goods); John 19:29 (vessel); Acts 9:15 (vessel); 10:11 (object), 16 (object); 11:5 (object); 27:17 (sail); Romans 9:21-23 (vessels); 2 Corinthians 4:7 (vessels); 1 Thessalonians 4:4 (vessel); 2 Timothy 2:20-21; Hebrews 9:21; 1 Peter 3:7; Revelation 2:27 (vessels); 18:12(2x) (object) all NKJV.
 [11] (Mark 11:17) Isaiah 56:7b
@@ -62714,7 +62705,8 @@ Mark 12:23 In the resurrection, when they arise, whose[12] wife will she be? For
 
 Mark 12:24 And answering, Joshua said to them, “Because of this, are you not deceived, not knowing the writings nor the power of God?
 Mark 12:25 For when they are raised out of the dead, neither do they marry nor are they given in marriage, but are like the messengers in the heavens.
-Mark 12:26 But concerning the dead, that they raise, did you not read in the book of Moses, at the bush, as God spoke to him, saying, 'I am the God of Abraham and the God of Isaac and the God of Jacob'? God is not of the dead, but of the living. You, then, are much deceived.”
+Mark 12:26 But concerning the dead, that they raise, did you not read in the book of Moses, at the bush, as God spoke to him, saying, 'I am the God of Abraham and the God of Isaac and the God of Jacob'?
+Mark 12:27 God is not of the dead, but of the living. You, then, are much deceived.”
 
 Mark 12:28 And one of the scribes, hearing them arguing, seeing that he answered them well, questioned him, “What is the first commandment of all?”
 
@@ -62813,7 +62805,8 @@ Mark 13:31 The heaven and the earth will pass away, but my words will by no mean
 Mark 13:32 “And concerning that day or hour, no one knows, not even the messengers which are in heaven nor the son, except the father.
 Mark 13:33 Watch, be awake[13] and pray, for you do not know when the time is,
 Mark 13:34 like a journeying man who left his house and gave his slaves the authority and to each his work, and to the doorkeeper he commanded that he should be awake.[14]
-Mark 13:35 Be awake, therefore, for you do not know when the Lord of the house is coming, late[15] or midnight or cock crowing or early, lest coming suddenly he find you sleeping.[16]
+Mark 13:35 Be awake, therefore, for you do not know when the Lord of the house is coming, late[15] or midnight or cock crowing or early,
+Mark 13:36 lest coming suddenly he find you sleeping.[16]
 Mark 13:37 And what I say to you, I say to all. Be awake!”
 
 Footnotes to Mark 13 (Darwin Fish):
@@ -62832,7 +62825,7 @@ Footnotes to Mark 13 (Darwin Fish):
 [13] (Mark 13:33) αγρυπνειτε (agrupneite) – "be awake" – found also only in Luke 21:36 (watch); Ephesians 6:18 (watchful); Hebrews 13:17 (watch out) NKJV. The noun akin to this is αγρυπνιαις (agrupniais) found only in 2 Corinthians 6:5 (sleeplessness) & 11:27 (sleeplessness) NKJV.
 [14] (Mark 13:34) γρηγορη (grêgorê) - “he should be awake” - present active subjunctive third singular – the end of verse 36 dictates he is speaking of staying awake. See also footnote for verse 36 and also the footnote for Luke 12:37.
 [15] (Mark 13:35) οψε (opse) - “late” - KJV “even;” NKJV, NAS “evening” - This is the same word for “late” in Mark 11:11, 19. See also footnote for Matthew 28:1.
-[16] (Mark 13:35) καθευδοντας (katheudontas) - “sleeping” - found also only in Matthew 8:24; 9:24; 13:25; 25:5; 26:40, 43, 45; Mark 4:27, 38; 5:39; 13:36; 14:37, 40-41; Luke 8:52; 22:46; Ephesians 5:14; 1 Thessalonians 5:6-7, 10. Spiritual sleeping? See Proverbs 1:32; Zephaniah 1:12; Revelation 3:15-16.
+[16] (Mark 13:36) καθευδοντας (katheudontas) - “sleeping” - found also only in Matthew 8:24; 9:24; 13:25; 25:5; 26:40, 43, 45; Mark 4:27, 38; 5:39; 13:36; 14:37, 40-41; Luke 8:52; 22:46; Ephesians 5:14; 1 Thessalonians 5:6-7, 10. Spiritual sleeping? See Proverbs 1:32; Zephaniah 1:12; Revelation 3:15-16.
 
 === Mark 14 (Darwin Fish) ===
 Web page: https://holygods.org/mark/14/
@@ -62900,7 +62893,8 @@ Mark 14:48 And answering Joshua said to them, “As upon a robber you came out w
 Mark 14:49 I was daily to you in the temple teaching and you did not seize me, but, that the writings might be fulfilled.”
 Mark 14:50 And leaving him, they all fled.
 
-Mark 14:51 And a certain one, a youth, followed him having a linen cloth[26] thrown around the naked one.[27] And the young men seized him, but leaving the linen cloth, the naked one fled from them.
+Mark 14:51 And a certain one, a youth, followed him having a linen cloth[26] thrown around the naked one.[27] And the young men seized him,
+Mark 14:52 but leaving the linen cloth, the naked one fled from them.
 
 Mark 14:53 And they lead Joshua to the chief priest, and all the chief priests and the elders and the scribes came together to him.
 Mark 14:54 And Peter followed him from a distance until inside into the courtyard of the chief priest, and he was sitting together with the officers[28] and warming himself at the light.[29]
@@ -63925,7 +63919,8 @@ Luke 8:1 And it was afterwards that he was traveling through each city and villa
 Luke 8:2 and some women who had been healed of evil spirits and sicknesses, Mary, the one called Magdalene,[1] from which came out seven demons,
 Luke 8:3 and Joanna, wife of Chuza,[2] Herod's steward, and Susanna,[3] and many others,[4] who were supporting them[5] from their possessions.
 
-Luke 8:4 And when many crowds gathered together and came to him from each city, he spoke by a parable: "The sower went out to sow his seed. And when he sowed, some fell by the road, and was trampled, and the birds of the heaven devoured it.
+Luke 8:4 And when many crowds gathered together and came to him from each city, he spoke by a parable:
+Luke 8:5 "The sower went out to sow his seed. And when he sowed, some fell by the road, and was trampled, and the birds of the heaven devoured it.
 Luke 8:6 And another fell upon the rock, and growing up it withered, because it had no moisture.
 Luke 8:7 And another fell in the midst of thorns, and the thorns grew up with it choking it.
 Luke 8:8 And another fell into the good earth, and growing it produced fruit a hundredfold." These things he was calling out saying, "He who has ears to hear let him hear."
@@ -64170,7 +64165,8 @@ Luke 10:29 But wanting to justify himself he said to Joshua, "And who is my neig
 Luke 10:30 And Joshua replying said, "A certain man went down from Jerusalem to Jericho, and fell among robbers, who also stripped him and after inflicting blows, departed leaving him being[30] half dead.
 Luke 10:31 And by chance, a certain priest came down on that road. And seeing him, passed by on the other side.
 Luke 10:32 And likewise also a Levite coming, happened by the place, and seeing, passed by on the other side.
-Luke 10:33 And a certain Samaritan[31] traveling, came by him and when he saw him he felt compassion, and coming, he bandaged his wounds,[32] pouring on olive oil[33] and wine. And mounting him on his own animal, he brought him into an inn, and took care of him.
+Luke 10:33 And a certain Samaritan[31] traveling, came by him and when he saw him he felt compassion,
+Luke 10:34 and coming, he bandaged his wounds,[32] pouring on olive oil[33] and wine. And mounting him on his own animal, he brought him into an inn, and took care of him.
 Luke 10:35 And on the next day, when he was departing, taking out two denarii, he gave them to the inn-keeper and said to him, 'Take care of him, and whatever more you spend, when I return, I will repay you.'
 Luke 10:36 Who, therefore, of these three is considered to you[34] to be a neighbor of the one who fell into the robbers?"
 
@@ -64215,8 +64211,8 @@ Footnotes to Luke 10 (Darwin Fish):
 [29] (Luke 10:28) Love fulfills the law (Matthew 7:12; Romans 12:8-12; Galatians 5:13-14). Also, if you love God, you have stopped your rebellion against Him (Proverbs 17:11; Romans 10:9-10; Colossians 1:21).
 [30] (Luke 10:30) τυγχανοντα (tugchanonta) - "being" - Critical Text omits this word. Context weighs heavily upon the translation of this word. It is from τυγχανω (tugchanô) which is found also in Luke 20:35 (to attain); Acts 19:11 (unusual); 24:2 (enjoy); 26:22 (obtained); 27:3 (to receive); 28:2 (unusual); 1 Corinthians 14:10 (may be); 15:37 (perhaps); 16:6 (it may be); 2 Timothy 2:10 (might obtain); Hebrews 8:6 (he has obtained); 11:35 (might obtain) NKJV.
 [31] (Luke 10:33) John 4:9; 8:48
-[32] (Luke 10:33) τραυματα (traumata) - "wounds"
-[33] (Luke 10:33) ελαιον (elaion) - "olive oil" - found also in Matthew 25:3-4, 8; Mark 6:13; Luke 7:46; 16:6; Hebrews 1:9; James 5:14; Revelation 6:6; 18:13. The word for olive tree or olive is ελαια (elaia) found e.g. in Luke 22:39; Romans 11:17, 24; James 3:12; Revelation 11:4. See Luke 7:46 for "fragrant oil," μυρω (murô).
+[32] (Luke 10:34) τραυματα (traumata) - "wounds"
+[33] (Luke 10:34) ελαιον (elaion) - "olive oil" - found also in Matthew 25:3-4, 8; Mark 6:13; Luke 7:46; 16:6; Hebrews 1:9; James 5:14; Revelation 6:6; 18:13. The word for olive tree or olive is ελαια (elaia) found e.g. in Luke 22:39; Romans 11:17, 24; James 3:12; Revelation 11:4. See Luke 7:46 for "fragrant oil," μυρω (murô).
 [34] (Luke 10:36) δοκει σοι (dokei soi) - "is considered to you"
 [35] (Luke 10:39) τηδε (têde) - "to this one" - dative demonstative feminine pronoun from οδε (ode).
 [36] (Luke 10:40) ου μελει σοι (ou melei soi) - "is it no concern to you"
@@ -65209,7 +65205,8 @@ Luke 20:39 And some of the scribes answering said, “Teacher, you spoke well.�
 Luke 20:40 And no longer did anyone dare question him.
 
 Luke 20:41 And he said to them, “How do they say the Christ is to be the son of David?
-Luke 20:42 And David himself says in the book of Psalms, 'The Lord said to my Lord, sit at my right, until I place your enemies as a footstool for your feet.'[29]
+Luke 20:42 And David himself says in the book of Psalms, 'The Lord said to my Lord, sit at my right,
+Luke 20:43 until I place your enemies as a footstool for your feet.'[29]
 Luke 20:44 David, therefore, calls him Lord, and how is he his son?”
 
 Luke 20:45 And in the hearing of all the people, he said to his disciples,
@@ -65246,7 +65243,7 @@ Footnotes to Luke 20 (Darwin Fish):
 [26] (Luke 20:38) νεκρῶν (nekrôn) - “dead ones” - plural noun
 [27] (Luke 20:38) ζώντων (zôvtôn) - “living ones” - plural noun
 [28] (Luke 20:38) All live to Him. See John 5:28-29 for “all live,” and for “to Him” see e.g. Psalm 22:27-29; Isaiah 45:23; Philippians 2:9-11; Revelation 5:13 (“creature” is κτισμα, from the same word as is in James 1:18 for human “creatures,” κτισματων, indicating “every creature” includes humans in Revelation 5:13. Also, κτισις, “creature,” is used for or includes humans in Mark 16:15; 2 Corinthians 5:17; Colossians 1:23; Hebrews 4:13).
-[29] (Luke 20:42) ποδων (podôn) “feet”
+[29] (Luke 20:43) ποδων (podôn) “feet”
 [30] (Luke 20:46) προσεχετε (prosechete) - “Beware” or “Be on the alert” (προσεχετε απο των γραμματεων)
 [31] (Luke 20:47) κατεσθιουσι (katesthiousi) - “devour” - more literally, “eat down”
 [32] (Luke 20:47) See footnote for Mark 12:40.
@@ -67515,7 +67512,7 @@ John 21:19 And this he spoke, signifying by what death[13] he would glorify God.
 John 21:20 And Peter turning around sees the disciple whom Joshua was loving[2] following, whom also reclined in the supper upon his chest and said, “Lord, who is the one betraying you?”[14]
 John 21:21 Peter, seeing this one, says to Joshua, “Lord, and this one what?”
 
-John 21:21 (continued) Joshua says to him, “If I desire him to remain until I come, what is it to you?[15] You follow me.”
+John 21:22 Joshua says to him, “If I desire him to remain until I come, what is it to you?[15] You follow me.”
 John 21:23 Then this word went out unto the brethren that that disciple would not die. And Joshua did not say to him that he will not die, but, “If I desire him to remain until I come, what is it to you?”
 
 John 21:24 This is the disciple who testifies about these things and writes these things. And we know that his testimony is true.
@@ -67537,7 +67534,7 @@ Footnotes to John 21 (Darwin Fish):
 [12] (John 21:17) φιλεις (phiô) “you love”
 [13] (John 21:19) 21:18-19 – The Lord basically told Peter that he would die before His return (John 21:18-19). 1 Thessalonians 4:15-17 & 1 Corinthians 15:51-54 reveal that when the Lord comes back (which is what Matthew 24:15-51 describes) those who are alive when he comes back will never taste death. Peter is an example of the "you" in Matthew 24:21, 23, & 33 did not include, at the very least, one of the "you"s who were listening to him, that is, Peter. Scripture also testifies it did not include James as well (Acts 12:2). Also, as Joshua says "you" in Matthew 24:21, 23, 33, yet the "you" is not actually those who He is presently speaking with, so it is with Paul when he says "we" in 1 Thessalonians 4:17. There, Paul himself is not included in the we (2 Timothy 4:6-7). 1 Thessalonians 4:17 defines the "we" with "who are alive and remain," i.e. remain until His coming.
 [14] (John 21:20) John 13:23-25 – in verse 25 it records him saying, “Lord, who is it?” (Κύριε, τίς ἐστιν;). Here, “Lord, who is the one betraying you?” (Κύριε, τίς ἐστιν ὁ παραδιδούς σε;).
-[15] (John 21:21) τί πρός σε; (ti pros se) - “what is it to you?” - see Matthew 27:4 footnote.
+[15] (John 21:22) τί πρός σε; (ti pros se) - “what is it to you?” - see Matthew 27:4 footnote.
 [16] (John 21:25) οιμαι (oimai) “I suppose” - found also only in Philippians 1:16 (“supposing”; vs. 17 Critical Text); James 1:7 (“suppose”).
 
 

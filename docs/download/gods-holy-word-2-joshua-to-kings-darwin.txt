@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into an AI or other software
-Generated 2026-12-23 from https://holygods.org
+Generated 2026-12-24 from https://holygods.org
 File 2 of 6: Joshua to 2 Kings, Darwin Fish's translation
 
 WHO WROTE WHAT (read this first)
@@ -61,8 +61,6 @@ VERSES JOINED IN DARWIN FISH'S BOOK
 In these places the printed book gives no separate number to a verse; its words are part of the
 verse before it, and are kept that way here:
 - Judges 21:12 is within Judges 21:11
-- 1 Samuel 1:16 is within 1 Samuel 1:15
-- 2 Samuel 21:14 is within 2 Samuel 21:13
 - 1 Kings 19:21 is within 1 Kings 19:20
 
 ABOUT DARWIN FISH'S TRANSLATION (from holygods.org)
@@ -3120,7 +3118,8 @@ Web page: https://holygods.org/1-samuel/1/
 1 Samuel 1:13 And Hannah, she was speaking in her heart, only her lips were quivering,[20] and her voice was not heard. And Eli thought she was drunk.
 1 Samuel 1:14 And Eli said to her, “How long will you be drunk? Put your wine away from you.”
 
-1 Samuel 1:15 And Hannah answered and said, “No my lord, I am a woman of difficult spirit, and wine and strong drink I have not drank. And I have poured out my soul before Yehvah. Do not put your maidservant with a daughter of Belial, for from the abundance of my complaint and my grief I have spoken unto here.”
+1 Samuel 1:15 And Hannah answered and said, “No my lord, I am a woman of difficult spirit, and wine and strong drink I have not drank. And I have poured out my soul before Yehvah.
+1 Samuel 1:16 Do not put your maidservant with a daughter of Belial, for from the abundance of my complaint and my grief I have spoken unto here.”
 1 Samuel 1:17 And Eli answered and said, “Go in peace, and Gods of Israel give your request that you have asked from him.”
 1 Samuel 1:18 And she said, “Let your maidservant find grace in your eyes.” And the woman went her way and ate, and her face was no longer sad.[21]
 
@@ -5762,7 +5761,8 @@ Web page: https://holygods.org/2-samuel/21/
 2 Samuel 21:10 And Rizpah, daughter of Ajah, took the sackcloth and stretched it out for herself to the rock from harvest's beginning until water was poured upon them from the heavens. And she did not allow the birds of the heavens to rest upon them by day nor the beast of the field by night.
 2 Samuel 21:11 And it was told to David what Rizpah, daughter of Ajah, Saul's concubine, did.
 2 Samuel 21:12 And David went and took Saul's bones and his son Jonathan's bones from Jabesh Gilead's lords who stole them from House of Tooth's open square where the Philistines had hung them there on the day Philistines struck Saul at the Gilboa.
-2 Samuel 21:13 And he brought up from there Saul's bones and Jonathan his son's bones and gathered the bones of those hung, and they buried the bones of Saul and Jonathan his son in Benjamin's land in Zelah in the grave of Kish his father. And they did all that the king had commanded. And after this, Gods, he heeded prayer for the land.
+2 Samuel 21:13 And he brought up from there Saul's bones and Jonathan his son's bones and gathered the bones of those hung,
+2 Samuel 21:14 and they buried the bones of Saul and Jonathan his son in Benjamin's land in Zelah in the grave of Kish his father. And they did all that the king had commanded. And after this, Gods, he heeded prayer for the land.
 
 2 Samuel 21:15 And there was war again against the Philistines with Israel. And David, and his servants with him, went down and they fought with Philistines; and David became weary.
 2 Samuel 21:16 And Ishbo-Benob[8] who was among those born of the giant,[9] and the weight of his spear was three hundred by weight of bronze, and he was girded with a new one. And he spoke of striking David.
