@@ -61,7 +61,6 @@ VERSES JOINED IN DARWIN FISH'S BOOK
 In these places the printed book gives no separate number to a verse; its words are part of the
 verse before it, and are kept that way here:
 - Judges 21:12 is within Judges 21:11
-- 1 Kings 19:21 is within 1 Kings 19:20
 
 ABOUT DARWIN FISH'S TRANSLATION (from holygods.org)
 
@@ -7328,7 +7327,8 @@ Web page: https://holygods.org/1-kings/19/
 1 Kings 19:18 And I left[11] in Israel seven thousand, all the knees that did not bow to the Baal, and every mouth that did not kiss him.”
 
 1 Kings 19:19 And he went from there and found Elisha, son of Shaphat, and he was plowing with twelve pairs before him; and he was with the twelfth. And Elijahu passed by him and threw his cloak to him.
-1 Kings 19:20 And he left the cattle and ran after Elijahu. And he said to him, “Please, let me kiss my father and my mother, and I will go after you.” And he said to him, “Go, return. What have I done to you?” And he returned and took a pair of the cattle and slaughtered them. And with the cattle equipment boiled them, the flesh. And he gave to the people, and they ate. And he arose and went after Elijahu and served him.
+1 Kings 19:20 And he left the cattle and ran after Elijahu. And he said to him, “Please, let me kiss my father and my mother, and I will go after you.” And he said to him, “Go, return. What have I done to you?”
+1 Kings 19:21 And he returned and took a pair of the cattle and slaughtered them. And with the cattle equipment boiled them, the flesh. And he gave to the people, and they ate. And he arose and went after Elijahu and served him.
 
 Footnotes to 1 Kings 19 (Darwin Fish):
 [1] (1 Kings 19:2) אֱלֹהִים ('elohiym) “gods” NKJV, etc. or “Gods” WYC; “elohim” OJB - Jezebel being wicked, probably not speaking of the true Gods. But, there's no certainty on that either way in the context.

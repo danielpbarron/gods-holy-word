@@ -44,13 +44,9 @@ HOW THIS FILE IS LAID OUT
 VERSES JOINED IN DARWIN FISH'S BOOK
 In these places the printed book gives no separate number to a verse; its words are part of the
 verse before it, and are kept that way here:
-- Leviticus 10:20 is within Leviticus 10:19
 - Leviticus 16:6 is within Leviticus 16:5
 - Judges 21:12 is within Judges 21:11
-- 1 Kings 19:21 is within 1 Kings 19:20
 - Mark 15:36 is within Mark 15:35
-- Luke 19:48 is within Luke 19:47
-- John 7:53 is within John 7:52
 These verse numbers are printed twice in his book, and stand twice here: Matthew 21:26, Mark 15:34, John 18:32.
 
 ABOUT DARWIN FISH'S TRANSLATION (from holygods.org)
@@ -6874,7 +6870,8 @@ Leviticus 10:16 And the buck of the sin offering Moses sought diligently,[17] an
 Leviticus 10:17 “Why did you not eat the sin offering in a holy place, for it is holy of holies, and he gave it to you to bear the iniquity of the congregation to atone for them before Yehvah.
 Leviticus 10:18 Behold, its blood was not brought within the holy place. You surely should have eaten it in the holy place just as I commanded!”
 
-Leviticus 10:19 And Aaron spoke to Moses, “Behold, today they brought their sin offering and their burnt offering before Yehvah, and such things have happened to me, and I eat the sin offering today. Would it be good[18] in the eyes of Yehvah?” And Moses heard and it was good in his eyes.[19]
+Leviticus 10:19 And Aaron spoke to Moses, “Behold, today they brought their sin offering and their burnt offering before Yehvah, and such things have happened to me, and I eat the sin offering today. Would it be good[18] in the eyes of Yehvah?”
+Leviticus 10:20 And Moses heard and it was good in his eyes.[19]
 
 Footnotes to Leviticus 10 (Darwin Fish):
 [1] (Leviticus 10:1) Aaron had two other sons, Eleazar and Ithamar (Exodus 6:23; Numbers 3:2). Nadab and Abihu had special privilege. See Exodus 24:9-11. Nadab and Abihu died without children (Numbers 3:4; 1 Chronicles 24:1-2).
@@ -6895,7 +6892,7 @@ Footnotes to Leviticus 10 (Darwin Fish):
 [16] (Leviticus 10:13) צֻוֵּיתִיּ (tsuvvêytiy) - “I have commanded” - KJV “I am commanded;” NKJV, NAS “I have been commanded” - This Piel form is the normal active form for this word. There is no reason to understand it being passive (“have been”), except because of context. But, context is not so overbearing that it cannot be taken literally as it is said.
 [17] (Leviticus 10:16) דָּרֹשׁ דָּרַשׁ (dârosh dârash) - “sought diligently”
 [18] (Leviticus 10:19) הַיִּיטַב (hayyiytav) - “Would it be good”
-[19] (Leviticus 10:19) Here Aaron disobeys both Moses and the Lord's command, and it is good, as David said in Psalm 51:16, and Jesus in Matthew 12:3-7 (see also John 4:24).
+[19] (Leviticus 10:20) Here Aaron disobeys both Moses and the Lord's command, and it is good, as David said in Psalm 51:16, and Jesus in Matthew 12:3-7 (see also John 4:24).
 
 === Leviticus 11 (Darwin Fish) ===
 Web page: https://holygods.org/leviticus/11/
@@ -19619,7 +19616,8 @@ Web page: https://holygods.org/1-kings/19/
 1 Kings 19:18 And I left[11] in Israel seven thousand, all the knees that did not bow to the Baal, and every mouth that did not kiss him.”
 
 1 Kings 19:19 And he went from there and found Elisha, son of Shaphat, and he was plowing with twelve pairs before him; and he was with the twelfth. And Elijahu passed by him and threw his cloak to him.
-1 Kings 19:20 And he left the cattle and ran after Elijahu. And he said to him, “Please, let me kiss my father and my mother, and I will go after you.” And he said to him, “Go, return. What have I done to you?” And he returned and took a pair of the cattle and slaughtered them. And with the cattle equipment boiled them, the flesh. And he gave to the people, and they ate. And he arose and went after Elijahu and served him.
+1 Kings 19:20 And he left the cattle and ran after Elijahu. And he said to him, “Please, let me kiss my father and my mother, and I will go after you.” And he said to him, “Go, return. What have I done to you?”
+1 Kings 19:21 And he returned and took a pair of the cattle and slaughtered them. And with the cattle equipment boiled them, the flesh. And he gave to the people, and they ate. And he arose and went after Elijahu and served him.
 
 Footnotes to 1 Kings 19 (Darwin Fish):
 [1] (1 Kings 19:2) אֱלֹהִים ('elohiym) “gods” NKJV, etc. or “Gods” WYC; “elohim” OJB - Jezebel being wicked, probably not speaking of the true Gods. But, there's no certainty on that either way in the context.
@@ -27013,7 +27011,8 @@ Luke 19:44 and level you and your children to the ground; and there shall not be
 Luke 19:45 And coming into the temple, he began to throw out those who were selling in it and those buying,
 Luke 19:46 saying to them, “It is written, 'My house is a house of prayer,' but you made it a cave[28] of robbers.”[29]
 
-Luke 19:47 And he was teaching daily in the temple. But the chief priests and the scribes and the leaders of the people were seeking to destroy him, and they were not finding what they might do, for all the people were hanging[30] on hearing him.
+Luke 19:47 And he was teaching daily in the temple. But the chief priests and the scribes and the leaders of the people were seeking to destroy him,
+Luke 19:48 and they were not finding what they might do, for all the people were hanging[30] on hearing him.
 
 Footnotes to Luke 19 (Darwin Fish):
 [1] (Luke 19:2) ζακχαιος (zakchaios) - "Zacchaeus" - only found in this chapter
@@ -27045,7 +27044,7 @@ Footnotes to Luke 19 (Darwin Fish):
 [27] (Luke 19:44) επισκοπης (episkopês) - “visitation” - found also only in Acts 1:20 (office); 1 Timothy 3:1 (bishop); 1 Peter 2:12 (visitation). The verb akin to this is επισκοπεω (episkopeô) found only in Hebrews 12:15 (looking carefully) and 1 Peter 5:2 (serving as overseers). The visitation is one of God's grace in Christ (John 1:17; 3:17), which the Jews failed to heed (John 1:11), thus God's judgment came (Luke 21:20-24).
 [28] (Luke 19:46) σπηλαιον (spêlaion) - “cave” - found also only in Matthew 21:13; Mark 11:17; John 11:38; Hebrew 11:38; Revelation 6:15.
 [29] (Luke 19:46) ληστων (lêstôn) - “robbers” - found also only in Matthew 21:13; 26:55; 27:38, 44; Mark 11:17; 14:48; 15:27; Luke 10:30, 36; 22:52; John 10:1, 8; 18:40; 2 Corinthians 11:26. The word for theif is κλεπτης (kleptês), e.g. in John 10:1 both words are found.
-[30] (Luke 19:47) εξεκρεματο (exekremato) - “hanging” - only found here
+[30] (Luke 19:48) εξεκρεματο (exekremato) - “hanging” - only found here
 
 === Luke 20 (Darwin Fish) ===
 Web page: https://holygods.org/luke/20/
@@ -28261,7 +28260,8 @@ John 7:49 But this crowd who does not know the law is cursed.”
 
 John 7:50 Nicodemus said to them (the one who came at night to him, being one of them),
 John 7:51 “Our law does not[33] condemn the man unless it hears from him first and knows what he does, does it?”
-John 7:52 They answered and said to him, “You also are not[32] from Galilee, are you? Search and see, that a prophet has not arisen[34] out of Galilee.” And they went each to his house.[35]
+John 7:52 They answered and said to him, “You also are not[32] from Galilee, are you? Search and see, that a prophet has not arisen[34] out of Galilee.”
+John 7:53 And they went each to his house.[35]
 
 Footnotes to John 7 (Darwin Fish):
 [1] (John 7:1) Joshua's prudence (Proverbs 22:3; 27:12) is an excellent example. Fleeing danger *is* consistant with trusting God. Joshua's time to die was set (John 7:6, 30; 8:20; Romans 5:6). He was even supernaturally spared death (e.g. Luke 4:28-30). Yet, Joshua protects himself nonetheless (see also John 8:59; 10:39). David’s life is another good example. God clearly declared that he is and would be king, yet David repeatedly fled from before Saul (1 Samuel 13:14; 16:12-13 [16:1-5]; 18:10-11; 19:9-12; 21:10-15/Psalm 34; 23:26-29; 24:1-22; 26:21-27:1-4).
@@ -28298,7 +28298,7 @@ Footnotes to John 7 (Darwin Fish):
 [32] (John 7:47, John 7:52) The negative particle is used (μη, mê) and “are you” is added to express the idea.
 [33] (John 7:51) The negative particle is used (μη, mê) and “does it” is added to express the idea.
 [34] (John 7:52) εγηγερται (egêgertai) - This is in the perfect form. Critical Text has it in the present tense (εγειρεται, egeiretai). Also, see footnote for verse 41 in regards to a prophet from Galilee.
-[35] (John 7:52) The Critical Text brackets John 7:53 through John 8:11 noting that these verses are not found in several Greek manuscripts. Received and Majority Texts include these verses.
+[35] (John 7:53) The Critical Text brackets John 7:53 through John 8:11 noting that these verses are not found in several Greek manuscripts. Received and Majority Texts include these verses.
 
 === John 8 (Darwin Fish) ===
 Web page: https://holygods.org/john/8/
