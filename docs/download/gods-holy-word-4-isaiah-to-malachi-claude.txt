@@ -4414,7 +4414,7 @@ Footnotes to Isaiah 52 (Claude's rendering, not Darwin Fish's):
 [3] (Isaiah 52:5) Paul quotes this from the LXX in Romans 2:24 (Darwin), “For the name of the God, because of you, is blasphemed among the nations, just as it is written.” Written מי; read מַה (ma). The written text joins the two words “what to me.” Written לי; read מַה (ma). The written text has “his rulers,” the read text “those who rule over them.”
 [4] (Isaiah 52:7) Paul quotes this in Romans 10:15 (Darwin), “How beautiful are the feet of those who proclaim good news, peace, who proclaim good news, the good things.”
 [5] (Isaiah 52:11) Paul quotes this in 2 Corinthians 6:17, “Come out from their midst and be separated, says the Lord. And do not touch what is unclean.”
-[6] (Isaiah 52:15) יַזֶּה (yazzeh) “he will splatter,” the verb of the priest's sprinkling of blood, Leviticus 4:6 (Darwin), “and splatter from the blood seven times before Yehvah.” The LXX has “so many nations will marvel at him.” Paul quotes the last lines in Romans 15:21 (Darwin), “To whom it was not announced concerning him, they will see. And those who had not heard, they will understand.”
+[6] (Isaiah 52:15) יַזֶּה (yazzeh) “he will splatter,” the verb of the priest's sprinkling of blood, Leviticus 4:6 (Darwin), “and splatter from the blood seven times before Yehvah.” The LXX has “so will many nations marvel at him.” Paul quotes the last lines in Romans 15:21 (Darwin), “To whom it was not announced concerning him, they will see. And those who had not heard, they will understand.”
 
 === Isaiah 53 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/isaiah/53/
@@ -7736,7 +7736,7 @@ Footnotes to Jeremiah 23 (Claude's rendering, not Darwin Fish's):
 [10] (Jeremiah 23:32) The penalty of Deuteronomy 18:20 (Darwin), “But, the prophet who presumes to speak a word in my name which I did not command him to speak ... so that prophet shall die.” Compare 28:15-17.
 [11] (Jeremiah 23:33) מַשָּׂא (massā') means both “burden” and “oracle.” The LXX divides the words differently, “You are the burden.”
 [12] (Jeremiah 23:36) “The living Gods,” אֱלֹהִים ('elohiym) חַיִּים (ĕlōhîm chayyîm), as 10:10.
-[13] (Jeremiah 23:39) וְנָשִׁיתִי (venâshiytiy) ... נָשֹׁא (wenāshîtî ... nāshō') “I will utterly forget,” sounding like מַשָּׂא (massā'); some manuscripts and the LXX read “I will lift you up,” from the same root as “burden.”
+[13] (Jeremiah 23:39) וְנָשִׁיתִי (venâshiytiy) ... נָשֹׁא (wenāshîtî ... nāshō') “I will utterly forget,” sounding like מַשָּׂא (massā'); some manuscripts read “I will lift you up,” from the same root as “burden,” and the LXX has “I take.”
 
 === Jeremiah 24 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/jeremiah/24/
@@ -10735,7 +10735,7 @@ Lamentations 5:22 Unless you have utterly rejected us,
     you are very angry against us.[10]
 
 Footnotes to Lamentations 5 (Claude's rendering, not Darwin Fish's):
-[1] (Lamentations 5:1) This last poem has twenty-two verses, as many as the letters of the alphabet, but it is not an acrostic. Its lines are of even length rather than the dirge measure. The LXX and Vulgate head it “A prayer of Jeremiah.” Written הביט (habbêyt) “look”; read הַבִּיטָה (habbîytâh), the longer form with the same meaning.
+[1] (Lamentations 5:1) This last poem has twenty-two verses, as many as the letters of the alphabet, but it is not an acrostic. Its lines are of even length rather than the dirge measure. The Vulgate and some copies of the LXX head it “The prayer of Jeremiah.” Written הביט (habbêyt) “look”; read הַבִּיטָה (habbîytâh), the longer form with the same meaning.
 [2] (Lamentations 5:3) Written אין ('êyn) “there is no”; read וְאֵין (ve'êyn) “and there is no.”
 [3] (Lamentations 5:5) Written לא (lô') “not”; read וְלֹא (velô') “and not.” Deuteronomy 28:65 (Darwin), “And in those nations you will have no rest.”
 [4] (Lamentations 5:6) To give the hand is to make a pact or to submit, as Jeremiah 50:15.
@@ -10995,8 +10995,8 @@ Footnotes to Ezekiel 6 (Claude's rendering, not Darwin Fish's):
 [1] (Ezekiel 6:3) Written ולגאית (velaggê'âyt); read וְלַגֵּאָיוֹת (velaggê'âyôt). Both mean “and to the valleys.” The mountains were the place of the high places, as Deuteronomy 12:2 (Darwin), “upon the high mountains and upon the hills and under every green tree.”
 [2] (Ezekiel 6:4) Leviticus 26:30 (Darwin), “And I will exterminate your high places and cut down your incense altars and set your carcasses upon the carcasses of your idols.” גִּלּוּלִים (gillûlîym) “idols,” a word found thirty-nine times in Ezekiel, perhaps formed in scorn from גֵּל (gêl) “dung.”
 [3] (Ezekiel 6:5) Compare 2 Kings 23:14, 16, 20.
-[4] (Ezekiel 6:6) וְיֶאְשְׁמוּ (veye'shemû), word for word “and they will be guilty,” probably for וְיֵשַׁמּוּ (veyêshammû) “and they will be desolate,” as the LXX, Syriac and Vulgate read. וְנִמְחוּ (venimchû) “wiped out,” Darwin's word for מָחָה, as Genesis 7:23 (Darwin), “So he wiped out all that existed which was upon the face of the ground.”
-[5] (Ezekiel 6:9) נִשְׁבַּרְתִּי (nishbartîy) “I was broken,” Yehvah's grief at their whoring. The LXX, Targum and Vulgate read שָׁבַרְתִּי (shâvartîy) “I broke (their heart).” Compare 20:43; 36:31.
+[4] (Ezekiel 6:6) וְיֶאְשְׁמוּ (veye'shemû), word for word “and they will be guilty,” probably for וְיֵשַׁמּוּ (veyêshammû) “and they will be desolate,” as the Syriac reads. The LXX has one verb for the two, “may be destroyed.” וְנִמְחוּ (venimchû) “wiped out,” Darwin's word for מָחָה, as Genesis 7:23 (Darwin), “So he wiped out all that existed which was upon the face of the ground.”
+[5] (Ezekiel 6:9) נִשְׁבַּרְתִּי (nishbartîy) “I was broken,” Yehvah's grief at their whoring. The Syriac and the Vulgate read שָׁבַרְתִּי (shâvartîy) “I broke (their heart)”; the LXX has “I have sworn to their heart,” as if from נִשְׁבַּעְתִּי (nishba`tîy). Compare 20:43; 36:31.
 [6] (Ezekiel 6:11) אָח ('âch) “Alas!”, a cry found only here and in 21:15 (H21:20).
 [7] (Ezekiel 6:13) Leviticus 1:9 (Darwin), “a soothing aroma to Yehvah.” Compare Leviticus 26:31 (Darwin), “and I will not smell the scent of your soothing aroma.”
 [8] (Ezekiel 6:14) דִּבְלָתָה (diblâtâh) “toward Diblah,” found only here, perhaps the same as Almon Diblathaim of Numbers 33:46 (Darwin), “and camped in Almon Diblathaim.” A few Hebrew manuscripts read רִבְלָתָה (riblâtâh) “toward Riblah,” on the northern border (2 Kings 25:6), the letters ד and ר being alike: “from the wilderness to Riblah,” that is, from south to north.
@@ -12048,7 +12048,7 @@ Footnotes to Ezekiel 22 (Claude's rendering, not Darwin Fish's):
 [5] (Ezekiel 22:10) Leviticus 18:7-8 (Darwin), “The nakedness of your father and the nakedness of your mother you shall not uncover.” Leviticus 18:19. See Sex During Menstruation <https://holygods.org/atc/sexduringmenstruation/>.
 [6] (Ezekiel 22:11) Leviticus 18:15 (Darwin), “The nakedness of your daughter-in-law you shall not uncover.” Leviticus 20:17 (Darwin), “And a man who takes his sister, the daughter of his father or the daughter of his mother.”
 [7] (Ezekiel 22:12) Exodus 23:8 (Darwin), “And you shall not receive a bribe, for the bribe blinds perceptions.” Leviticus 25:36.
-[8] (Ezekiel 22:16) וְנִחַלְתְּ (venichalt) “and you shall be profaned,” from חָלַל (châlal). The LXX, Syriac and Vulgate read “and I will take you as an inheritance,” from נָחַל (nâchal).
+[8] (Ezekiel 22:16) וְנִחַלְתְּ (venichalt) “and you shall be profaned,” from חָלַל (châlal). The LXX (“and I will take an inheritance in you”) and the Vulgate (“and I will possess you”) read it from נָחַל (nâchal) “to inherit.”
 [9] (Ezekiel 22:18) Written לסוג (lesûg); read לְסִיג (lesîyg). Both mean “dross.” Compare Isaiah 1:22, 25; Jeremiah 6:28-30 and Malachi 3:3.
 [10] (Ezekiel 22:24) The LXX reads “not rained upon” as a play on “not cleansed”: a land on which no rain has fallen to wash it.
 [11] (Ezekiel 22:25) The LXX reads “of her princes” (נְשִׂיאֶיהָ) for “of her prophets” (נְבִיאֶיהָ). Compare Zephaniah 3:3-4 and Matthew 23:13 (Darwin), “Because you devour widows' houses.”
@@ -12207,7 +12207,7 @@ Footnotes to Ezekiel 24 (Claude's rendering, not Darwin Fish's):
 [4] (Ezekiel 24:5) “Pile the bones under it” is perhaps “pile the wood,” reading הָעֵצִים (hâ‘êtsîym) for הָעֲצָמִים (hâ‘atsâmîym), as verse 10.
 [5] (Ezekiel 24:6) חֶלְאָתָהּ (chel'âtâh) “its rust” or “its scum,” only in this chapter. “No lot” means that none will be chosen to be spared; all are taken out.
 [6] (Ezekiel 24:7) The law required blood to be covered, Leviticus 17:13 (Darwin), “so he shall pour out its blood and cover it in the dust.” Blood left uncovered cries out for vengeance, Genesis 4:10 and Job 16:18. Compare Isaiah 26:21.
-[7] (Ezekiel 24:12) תְּאֻנִים (te'uniym) הֶלְאָת (te'unîym hel'ât), of uncertain meaning, perhaps “she has wearied (me) with toils,” a play on חֶלְאָה (chel'âh) “rust.” The LXX lacks most of this verse.
+[7] (Ezekiel 24:12) תְּאֻנִים (te'uniym) הֶלְאָת (te'unîym hel'ât), of uncertain meaning, perhaps “she has wearied (me) with toils,” a play on חֶלְאָה (chel'âh) “rust.” The LXX lacks these words.
 [8] (Ezekiel 24:17) The signs of mourning were to go bareheaded and barefoot, to cover the lip, as Leviticus 13:45 (Darwin), “and upon the mustache he shall wrap,” and to eat the bread brought by comforters, Jeremiah 16:7. לֶחֶם (lechem) אֲנָשִׁים (lechem 'anâshîym) “bread of men”; many read לֶחֶם אוֹנִים (lechem 'ônîym) “bread of mourners,” as Hosea 9:4.
 [9] (Ezekiel 24:21) Compare Jeremiah 7:14 and Matthew 24:2.
 [10] (Ezekiel 24:23) Leviticus 26:39 (Darwin), “And those left among you will rot in their iniquity.” Compare 4:17.
@@ -12299,7 +12299,7 @@ Footnotes to Ezekiel 26 (Claude's rendering, not Darwin Fish's):
 [7] (Ezekiel 26:12) About 332 BC Alexander the Great took the island city by building a causeway from the mainland with the stones and timber of the ruined shore city.
 [8] (Ezekiel 26:13) Compare Isaiah 24:8 and Revelation 18:22, “the voice of harpists and musicians and flute players and trumpeters shall by no means be heard in you any longer.”
 [9] (Ezekiel 26:14) Compare Matthew 11:22 (Darwin), “it will be more tolerable for Tyre and Sidon on the day of judgment than for you,” and Matthew 15:21 (Darwin), “Joshua withdrew into the parts of Tyre and Sidon.” Later towns were built near the site, but the ancient city was not restored to its former glory.
-[10] (Ezekiel 26:17) “From the seas,” the LXX reads “and destroyed from the sea.” חִתִּיתָם (chittîytâm) “their terror,” also in chapter 32. Compare Revelation 18:9-19.
+[10] (Ezekiel 26:17) “From the seas,” the LXX reads “destroyed from the sea.” חִתִּיתָם (chittîytâm) “their terror,” also in chapter 32. Compare Revelation 18:9-19.
 [11] (Ezekiel 26:18) הָאִיִּן (hâ'iyyin) “the coastlands,” with the Aramaic plural ending, and then הָאִיִּים (hâ'iyyîym), the Hebrew.
 [12] (Ezekiel 26:19) תְּהוֹם (tehôm) “the deep,” the word of Genesis 1:2.
 [13] (Ezekiel 26:20) בּוֹר (bôr) “the pit,” the grave and the realm of the dead, as 31:14-18 and 32:18-32. The LXX reads “nor stand” for “and I will set glory,” that is, “so that you will not be inhabited nor stand in the land of the living.”
@@ -12513,7 +12513,7 @@ Footnotes to Ezekiel 28 (Claude's rendering, not Darwin Fish's):
 [6] (Ezekiel 28:14) אַתְּ ('at) “you,” here with a feminine form; the LXX reads “with,” אֶת ('et): “With the cherub I set you.” “Who covers,” as the cherubs over the ark, Exodus 25:20 (Darwin), “and the wings of the cherubs shall be spread out above covering with their wings over the propitiatory.”
 [7] (Ezekiel 28:16) Compare Genesis 3:24 (Darwin), “So he cast out the man and caused cherubs, and the flaming turning sword, to dwell east of the garden of Eden.”
 [8] (Ezekiel 28:17) Compare 1 Timothy 3:6, “so that having been puffed up he not fall into the judgment of the devil.”
-[9] (Ezekiel 28:18) Many Hebrew manuscripts and the Syriac read “my sanctuary,” singular.
+[9] (Ezekiel 28:18) Many Hebrew manuscripts and the Syriac read “your sanctuary,” singular.
 [10] (Ezekiel 28:19) The refrain of 26:21 and 27:36.
 [11] (Ezekiel 28:21) Sidon, the elder city of Phoenicia, north of Tyre, the birthplace of Jezebel, 1 Kings 16:31.
 [12] (Ezekiel 28:22) Compare Exodus 14:4, 17 and Leviticus 10:3.
@@ -12673,7 +12673,7 @@ Footnotes to Ezekiel 30 (Claude's rendering, not Darwin Fish's):
 [3] (Ezekiel 30:5) Lud and Put, as 27:10. Cub is unknown; the LXX reads “Libyans” (לוּב, lûv). הָעֶרֶב (hâ‘erev) “the mixed people,” foreign soldiers in Egypt's pay, as Jeremiah 25:20, 24, or, with other vowels, “Arabia.” “The sons of the land of the covenant” may be Jews who had fled to Egypt, Jeremiah 44.
 [4] (Ezekiel 30:9) Compare Isaiah 18:1-2.
 [5] (Ezekiel 30:12) Compare Isaiah 19:4-6.
-[6] (Ezekiel 30:13) Noph is Memphis, as Jeremiah 2:16; 44:1. אֱלִילִים ('elîylîym) “worthless gods,” “nothings,” which Darwin renders “idols” in Leviticus 19:4 (Darwin), “You shall not turn to the idols.” Here it stands beside גִּלּוּלִים, so it is kept apart. The LXX reads “princes” for the first word.
+[6] (Ezekiel 30:13) Noph is Memphis, as Jeremiah 2:16; 44:1. אֱלִילִים ('elîylîym) “worthless gods,” “nothings,” which Darwin renders “idols” in Leviticus 19:4 (Darwin), “You shall not turn to the idols.” Here it stands beside גִּלּוּלִים, so it is kept apart. The LXX has “great men” (μεγιστᾶνας (megistanas)) for it.
 [7] (Ezekiel 30:14) Zoan (Tanis) in the delta, Numbers 13:22 (Darwin), “And Hebron was built seven years before Zoan in Egypt.” No is Thebes, the capital of upper Egypt, Jeremiah 46:25.
 [8] (Ezekiel 30:15) Sin is Pelusium, the fortress on Egypt's eastern border. It is not the wilderness of Sin of Exodus 16:1.
 [9] (Ezekiel 30:16) Written תחיל; read תָּחוּל (tâchul). “Adversaries by day,” enemies in broad daylight; the text is uncertain.
@@ -12899,7 +12899,7 @@ Footnotes to Ezekiel 33 (Claude's rendering, not Darwin Fish's):
 [8] (Ezekiel 33:15) Leviticus 18:5. “The statutes of life” are the statutes that give life, Romans 7:10.
 [9] (Ezekiel 33:16) Written חטאתו; read חַטֹּאתָיו (chatto'tâyv), “his sin” and “his sins.” Compare Isaiah 43:25 and Hebrews 8:12.
 [10] (Ezekiel 33:17) 18:25-29.
-[11] (Ezekiel 33:21) January 585 BC, about five months after the city fell (2 Kings 25:8). Some Hebrew manuscripts, the LXX and the Syriac read “the eleventh year,” which would make it a few weeks after. The one who escaped was foretold in 24:26-27.
+[11] (Ezekiel 33:21) January 585 BC, about five months after the city fell (2 Kings 25:8). Some Hebrew manuscripts and the Syriac read “the eleventh year”; the LXX has “twelfth” in some copies and “tenth” in others. The one who escaped was foretold in 24:26-27.
 [12] (Ezekiel 33:22) 3:26-27; 24:27.
 [13] (Ezekiel 33:24) Compare 11:15 and Matthew 3:9 (Darwin), “And do not think to say to yourselves, ‘We have father Abraham.’” Isaiah 51:2.
 [14] (Ezekiel 33:25) Leviticus 19:26 (Darwin), “You shall not eat upon the blood.” Genesis 9:4 (Darwin), “Yet, you shall not eat flesh in his soul, his blood.”
@@ -12992,7 +12992,7 @@ Footnotes to Ezekiel 35 (Claude's rendering, not Darwin Fish's):
 [3] (Ezekiel 35:6) A play on sounds: דָּם (dâm) “blood,” and אֱדוֹם ('edôm) “Edom,” the red, Genesis 25:30 (Darwin), “Please feed me from the red, this red ... Therefore, his name was called Edom.” “You have not hated blood” is, word for word, “if you have not hated blood,” an oath form.
 [4] (Ezekiel 35:9) Written תישבנה (tîyshavnâh) “shall be inhabited”; read תָשֹׁבְנָה (tâshovnâh) “shall return,” that is, be restored.
 [5] (Ezekiel 35:10) Israel and Judah. Edom took over the south of Judah after 586 BC; it was later called Idumea, Mark 3:8.
-[6] (Ezekiel 35:11) The LXX reads “among you.”
+[6] (Ezekiel 35:11) The LXX reads “to you.”
 [7] (Ezekiel 35:12) Written שממה (shemâmâh) “a desolation”; read שָׁמֵמוּ (shâmêmû) “they are laid desolate.”
 [8] (Ezekiel 35:15) Compare Obadiah 15, “As you have done, it shall be done to you.”
 
@@ -13108,7 +13108,7 @@ Footnotes to Ezekiel 37 (Claude's rendering, not Darwin Fish's):
 [7] (Ezekiel 37:16) Written חברו (chavêrô) “his companion”; read חֲבֵרָיו (chavêrâyv) “his companions.” So also in the second half of the verse and in verse 19. עֵץ (‘êts) is wood, a tree, or a stick.
 [8] (Ezekiel 37:19) Written חברו (chavêrô) “his companion”; read חֲבֵרָיו (chavêrâyv) “his companions.” Genesis 48:19 (Darwin), “his younger brother will be greater than him and his seed will become a multitude of the nations.” The LXX has “the tribe of Judah” for “the stick of Judah.”
 [9] (Ezekiel 37:22) Written יהיה; read יִהְיוּ (yihyu). The division came in 1 Kings 12:16-20.
-[10] (Ezekiel 37:23) Many manuscripts and the LXX read “from all their turnings away” (מְשׁוּבֹתֵיהֶם (meshûvôthêhem)), for “their dwelling places” (מוֹשְׁבֹתֵיהֶם (môshevôthêhem)), a difference of one letter's place.
+[10] (Ezekiel 37:23) Many manuscripts read “from all their turnings away” (מְשׁוּבֹתֵיהֶם (meshûvôthêhem)), for “their dwelling places” (מוֹשְׁבֹתֵיהֶם (môshevôthêhem)), a difference of one letter's place. The LXX has “from all their lawless deeds.”
 [11] (Ezekiel 37:24) Compare 34:23-24. John 10:16 (Darwin), “And there shall be one flock, one shepherd.” John 10:11 (Darwin), “I am the good shepherd. The good shepherd lays down his soul for the sheep.” Luke 1:32 (Darwin), “and the Lord God shall give him the throne of his father David.”
 [12] (Ezekiel 37:26) “Establish them” is literally “give them.” Compare 34:25 and Isaiah 54:10.
 [13] (Ezekiel 37:27) Leviticus 26:11-12 (Darwin), “And I will give my dwelling place in your midst, and my soul will not abhor you. And I will walk in your midst and be your Gods, and you will be my people.” John 1:14 (Darwin), “And the word became flesh and dwelt among us.” Compare Revelation 21:3.
@@ -13283,7 +13283,7 @@ Footnotes to Ezekiel 40 (Claude's rendering, not Darwin Fish's):
 [7] (Ezekiel 40:7) “Guard chamber”: תָּא (tâ'), as in 1 Kings 14:28 (Darwin), “the runners' chamber.”
 [8] (Ezekiel 40:8) Many manuscripts and the LXX lack verse 8, which may repeat the end of verse 7.
 [9] (Ezekiel 40:9) Written ואילו; read וְאֵילָיו (ve'êlâyv). “Jambs”: אַיִל ('ayil), a projecting post or pilaster. 1 Kings 6:31 (Darwin), “lintel, doorposts.”
-[10] (Ezekiel 40:14) The Hebrew is hard. The LXX has “And he measured the porch, twenty cubits, and the jambs of the court of the gate roundabout.”
+[10] (Ezekiel 40:14) The Hebrew is hard. The LXX has “And the open court of the porch of the gate outside, twenty cubits, chambers of the gate roundabout.”
 [11] (Ezekiel 40:15) Written היאתון; read הָאִיתוֹן (hâ'iyton).
 [12] (Ezekiel 40:16) “Closed windows”: חַלֹּנוֹת (challonot) אֲטֻמוֹת (challônôth 'atumôth), narrowed or latticed. 1 Kings 6:4 (Darwin), “framed shuttered windows.” 1 Kings 6:29 (Darwin), “carvings of cherubs, and palm trees.”
 [13] (Ezekiel 40:17) “Chambers”: לִשְׁכָּה (lishkâh), as in 2 Kings 23:11 (Darwin), “the chamber of Nathan-Melech.”
@@ -13293,7 +13293,7 @@ Footnotes to Ezekiel 40 (Claude's rendering, not Darwin Fish's):
 [17] (Ezekiel 40:37) The LXX reads “its porches,” as in verses 31 and 34.
 [18] (Ezekiel 40:38) Leviticus 1:9, the inner parts and the legs of the burnt offering are washed with water.
 [19] (Ezekiel 40:42) “Hewn stone”: גָזִית (gâzîyth), as 1 Kings 6:36 (Darwin), “three rows of hewn stone.”
-[20] (Ezekiel 40:43) “Hooks”: שְׁפַתַּיִם (shephattayim), found only here and perhaps Psalm 68:13; the LXX has “ledges.” “Offering” is קָרְבָּן (qorbân), as Leviticus 1:2 (Darwin), “you shall bring your offering.”
+[20] (Ezekiel 40:43) “Hooks”: שְׁפַתַּיִם (shephattayim), found only here and perhaps Psalm 68:13; the LXX has “a ledge.” “Offering” is קָרְבָּן (qorbân), as Leviticus 1:2 (Darwin), “you shall bring your offering.”
 [21] (Ezekiel 40:44) “For the singers” (שָׁרִים (shârîym)). The LXX has “two chambers” (שְׁתַּיִם (shettayim)), and “the south gate” for “the east gate,” which fits verses 45-46.
 [22] (Ezekiel 40:46) Numbers 18:5 (Darwin), “And you shall keep the charge of the holy place and the charge of the altar.” Compare 44:15. Zadok was high priest under Solomon, 1 Kings 2:35.
 [23] (Ezekiel 40:48) The LXX adds “and the width of the gate was fourteen cubits.”
@@ -14432,7 +14432,7 @@ Footnotes to Daniel 9 (Claude's rendering, not Darwin Fish's):
 [18] (Daniel 9:24) “Sevens”: שָׁבֻעִים (shâvu‘îym), periods of seven, here years: seventy times seven years is 490. Written ולחתם (velachtôm) “and to seal up”; read וּלְהָתֵם (ûlehâthêm) “and to make an end of.” Written חטאות (chattâ'ôth) “sins”; read חַטָּאת (chattâ'th) “sin.” “Determined” is נֶחְתַּךְ (nechtakh), “cut off,” found only here. Darwin lists “holy of holies” here in his footnote on Exodus 29:37. Matthew 26:28 (Darwin), “for this is my blood which is the new covenant which is shed for many for forgiveness of sins.” Romans 3:25 (Darwin), “whom the God set forth a propitiation, through the faith, in his blood, unto a demonstration of his righteousness.”
 [19] (Daniel 9:25) “Messiah” is מָשִׁיחַ (mâshîyach), “anointed.” John 1:41 (Darwin), “We have found the Messiah” (which is translated, Christ). Sixty-nine sevens are 483 years; Darwin counts “the 483 years of Daniel 9:25 (69x7)” in his footnote on Genesis 47:11, and in his footnote on Matthew 2:2 he asks how the magicians from the east knew of Joshua's birth: “A hint is found in Daniel 9:24-25.” The word to restore may be the decree of Cyrus (Ezra 1:1-4) or of Artaxerxes (Ezra 7; Nehemiah 2:1-8).
 [20] (Daniel 9:26) “Cut off” is יִכָּרֵת (yikkârêth), the word Darwin notes in his footnote on Genesis 41:36 is used “for being cut off from life (e.g. Genesis 9:11; Exodus 31:14; Daniel 9;26).” “And shall have nothing” is literally “and there is not to him.” Luke 19:43 (Darwin), “For the days will come upon you, and your enemies will put a rampart around you.” Matthew 24:2 (Darwin), “there will by no means be left here a stone upon a stone which will not be torn down.”
-[21] (Daniel 9:27) Matthew 24:15 (Darwin), “Therefore, when you see the abomination of the desolation spoken of through Daniel the prophet standing in the holy place (let the reader understand).” Compare 11:31 and 12:11. Matthew 27:51 (Darwin), “And behold, the curtain of the temple was split into two from above until below.” “The wing” may be the pinnacle of the temple (Matthew 4:5, the same Greek word in the LXX).
+[21] (Daniel 9:27) Matthew 24:15 (Darwin), “Therefore, when you see the abomination of the desolation spoken of through Daniel the prophet standing in the holy place (let the reader understand).” Compare 11:31 and 12:11. Matthew 27:51 (Darwin), “And behold, the curtain of the temple was split into two from above until below.” “The wing” may be the pinnacle of the temple (Matthew 4:5, πτερύγιον (pterugion), the word the LXX has for “wing” in Ruth 3:9).
 
 === Daniel 10 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/daniel/10/
@@ -14937,7 +14937,7 @@ Footnotes to Hosea 5 (Claude's rendering, not Darwin Fish's):
 [4] (Hosea 5:6) Compare Amos 8:12 and John 7:34.
 [5] (Hosea 5:8) “Hill” is גִּבְעָה (giv‘âh), Gibeah, and “Height” רָמָה (râmâh), Ramah, as Darwin renders these towns. “House of Iniquity,” as 4:15. Numbers 10:9 (Darwin), “so you shall shout with the trumpets.” The alarm sounds from the south, from Benjamin, against Ephraim.
 [6] (Hosea 5:10) Deuteronomy 19:14 (Darwin), “You shall not displace the border of your neighbor.”
-[7] (Hosea 5:11) “The command”: צָו (tsâv), perhaps the command of man (compare Isaiah 28:10, 13); the LXX has “vanity.”
+[7] (Hosea 5:11) “The command”: צָו (tsâv), perhaps the command of man (compare Isaiah 28:10, 13); the LXX has “the vain things.”
 [8] (Hosea 5:13) יָרֵב (yârêv) “Jareb” (= he will contend) - found also in Hosea 10:6.
 [9] (Hosea 5:13) Menahem paid tribute to Assyria (2 Kings 15:19-20), and Hoshea son of Elah (2 Kings 17:3). “King Jareb” may be a name for the king of Assyria, “a king who contends”; some divide the words “the great king.” Also in 10:6.
 [10] (Hosea 5:14) Deuteronomy 32:39 (Darwin), “and there is none who delivers from my hand.”
@@ -15296,7 +15296,7 @@ Footnotes to Hosea 10 (Claude's rendering, not Darwin Fish's):
 [4] (Hosea 10:6) King Jareb, see 5:13.
 [5] (Hosea 10:8) “Iniquity” is אָוֶן ('âven), Beth-aven. Genesis 3:18 (Darwin), “And thorn and thistles it shall sprout forth for you.” Luke 23:30 (Darwin), “Then they will begin to say to the mountains, ‘Fall on us!’ And to the hills, ‘Cover us!’” Revelation 6:16 (this series), “and they say to the mountains and to the rocks, ‘Fall on us and hide us from the face of the one sitting upon the throne, and from the anger of the lamb!’”
 [6] (Hosea 10:9) Judges 20:48 (Darwin), “And men of Israel turned to sons of Benjamin and struck them by a sword's mouth from every city unto beast unto all who were found.” See 9:9. “Iniquity” here is עַלְוָה (‘alvâh), a reversed form of עַוְלָה (‘avlâh).
-[7] (Hosea 10:10) Written עינתם; read עוֹנֹתָם (`onotâm). “Their two iniquities,” perhaps the two calves of Dan and Bethel (1 Kings 12:29), or their forsaking of Yehvah and of the house of David (3:5). The LXX reads “their two eyes.”
+[7] (Hosea 10:10) Written עינתם; read עוֹנֹתָם (`onotâm). “Their two iniquities,” perhaps the two calves of Dan and Bethel (1 Kings 12:29), or their forsaking of Yehvah and of the house of David (3:5). The LXX too has “their two iniquities.” As written, the word could be “their eyes.”
 [8] (Hosea 10:11) Deuteronomy 25:4 (Darwin), “You shall not muzzle an ox in his treading.” The heifer that threshes eats freely; now a yoke is laid on her neck.
 [9] (Hosea 10:12) Jeremiah 4:3 (this series). “Rains righteousness” may also be read “teaches righteousness”; יֹרֶה (yôreh) means both “rain” and “teach,” as Joel 2:23.
 [10] (Hosea 10:13) Galatians 6:7-8. Job 4:8 (this series), “As I have seen, those who plow iniquity and sow trouble reap it.”
@@ -16021,7 +16021,7 @@ Footnotes to Amos 1 (Claude's rendering, not Darwin Fish's):
 [10] (Amos 1:11) Genesis 27:41 (Darwin), “And Esau bore a grudge against Jacob… Then I will kill Jacob my brother.” Numbers 20:14 (Darwin), “Thus says your brother Israel.” Obadiah 10.
 [11] (Amos 1:13) 2 Kings 8:12 (Darwin), “and their pregnant you will rip open.”
 [12] (Amos 1:14) Rabbah, Deuteronomy 3:11 (Darwin), “Is she not in Rabbah of the sons of Ammon?”
-[13] (Amos 1:15) “Their king” is מַלְכָּם (malkâm), which may also be read “Milcom,” the god of Ammon, as Jeremiah 49:3 (this series); the LXX has “their kings.”
+[13] (Amos 1:15) “Their king” is מַלְכָּם (malkâm), which may also be read “Milcom,” the god of Ammon, as Jeremiah 49:3 (this series); the LXX has “her kings.”
 
 === Amos 2 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/amos/2/
@@ -17416,7 +17416,7 @@ Footnotes to Micah 6 (Claude's rendering, not Darwin Fish's):
 [3] (Micah 6:5) Numbers 22:5 (Darwin), “And he sent messengers to Balaam son of Beor.” Numbers 24:10 (Darwin), “I called you to curse my enemy, and behold, blessing you bless this three times.” “From the Acacias to Gilgal,” the last camp before the Jordan and the first camp after it, Numbers 25:1 (Darwin), “And Israel dwelt in the Acacias,” Joshua 4:19 (Darwin), “and they camped in the Gilgal at an east end of Jericho.”
 [4] (Micah 6:7) 2 Kings 16:3 (Darwin), “and also, he caused his son to pass through in the fire according to the abominations of the nations.” Leviticus 18:21.
 [5] (Micah 6:8) “Man” is אָדָם ('âdâm). Deuteronomy 10:12 (Darwin), “And now, Israel, what does Yehvah your Gods ask from you, but to fear Yehvah your Gods, to walk in all his ways, and to love him.” 1 Samuel 15:22 (Darwin), “Behold, listening is better than sacrifice.” Matthew 23:23 (Darwin), “and leave the weightier things of the law, the justice and the mercy and the faith.” “Walk humbly with your Gods,” Darwin's footnote on Genesis 5:22 (“walked with the Gods”) names Micah 6:8: “Israel is told this is what they have been instructed to do (Micah 6:8).”
-[6] (Micah 6:9) “Sees your name,” or as the LXX, “fears your name.” “The rod,” the rod of punishment, Isaiah 10:5 (this series).
+[6] (Micah 6:9) “Sees your name,” or, with other vowels, “fears your name”; the LXX has “those who fear his name.” “The rod,” the rod of punishment, Isaiah 10:5 (this series).
 [7] (Micah 6:11) Leviticus 19:35-36 (Darwin), “And you shall not do injustice in the judgment, in the size and in the weight and in the volume. Righteous scales, righteous stones, a righteous ephah.” Deuteronomy 25:13 (Darwin), “You shall not have in your bag a stone and a great and small stone.” Amos 8:5 (this series).
 [8] (Micah 6:14) Leviticus 26:26 (Darwin), “and you shall eat and not be satisfied.” “Your hunger” is וְיֶשְׁחֲךָ (veyeshchakhâ), a word found only here.
 [9] (Micah 6:15) Deuteronomy 28:38-40 (Darwin), “Much seed you will bring out to the field and little will you gather… You will have olive trees in all your border and not anoint with oil.” Amos 5:11 (this series).
@@ -18611,7 +18611,7 @@ Footnotes to Zechariah 1 (Claude's rendering, not Darwin Fish's):
 [6] (Zechariah 1:6) “Overtake” is הִשִּׂיגוּ (hissîygû), the word of the curses, Deuteronomy 28:15 (Darwin), “so all these curses shall come upon you and overtake you.” Lamentations 2:17 (this series).
 [7] (Zechariah 1:7) שְׁבָט (shevât) “Shebat” (= staff) - only here.
 [8] (Zechariah 1:7) Three months after Haggai's last message, Haggai 2:20 (this series). Shebat is one of the Babylonian month names used after the captivity; see Darwin's footnote on the months at Genesis 7:11. Here the father's name has the longer form, בֶּרֶכְיָהוּ (berekhyâhû).
-[9] (Zechariah 1:8) “The hollow” is מְּצֻלָה (metsulâh), a low place, from the word for “the depths” of the sea in Exodus 15:5 (Darwin), “they went down in the depths like a stone.” “Sorrel” is שְׂרֻקִּים (seruqqîym), a reddish brown. Darwin's footnote on John 1:26 points to 1:8, 10-11 for the Lord standing in the midst. The LXX has “dappled and white.”
+[9] (Zechariah 1:8) “The hollow” is מְּצֻלָה (metsulâh), a low place, from the word for “the depths” of the sea in Exodus 15:5 (Darwin), “they went down in the depths like a stone.” “Sorrel” is שְׂרֻקִּים (seruqqîym), a reddish brown. Darwin's footnote on John 1:26 points to 1:8, 10-11 for the Lord standing in the midst. The LXX has “gray and spotted and white.”
 [10] (Zechariah 1:9) “My Lord” is אֲדֹנִי ('adônîy), here spoken to God, as in 4:4-5, 13 and 6:4. “The messenger who talked with me” is הַמַּלְאָךְ הַדֹּבֵר בִּי (hammal'âkh haddôvêr bîy), literally “the messenger speaking in me,” and is his name throughout the visions. Compare 1:12-13; 3:1-2; 12:8 (this series), “and the house of David shall be like Gods, like the messenger of Yehvah before them.” See the Appendix He Is Holy Gods <https://holygods.org/atc/heisholygods/#n-24>, endnote 24.
 [11] (Zechariah 1:10) “These” are the horses of verse 8. “To walk to and fro” is לְהִתְהַלֵּךְ (lehithallêkh), as the Satan in Job 1:7 (this series), and as Yehvah in Genesis 3:8 (Darwin), “walking in the garden.” Compare 4:10 (this series), the seven eyes of Yehvah “which run to and fro through all the earth,” and 2 Chronicles 16:9. See The Horses of Zechariah 1 Are God! <https://holygods.org/atc/horses/>
 [12] (Zechariah 1:11) The man among the myrtles is the messenger of Yehvah. Darwin lists the appearances of the messenger of Yehvah in his footnote on Exodus 3:2, among them Zechariah 12:8, and says on Genesis 16:7, “The messenger of the Lord is often the Lord Himself.”
@@ -19055,7 +19055,7 @@ Footnotes to Zechariah 11 (Claude's rendering, not Darwin Fish's):
 [7] (Zechariah 11:8) The three shepherds are not named; many have been suggested. “Was impatient” is literally “was short.”
 [8] (Zechariah 11:9) Deuteronomy 28:53 (Darwin), “And you will eat the fruit of your belly, flesh of your sons and your daughters.” Jeremiah 15:2 (this series).
 [9] (Zechariah 11:10) The covenant that held back the nations from the flock, Hosea 2:18 (this series).
-[10] (Zechariah 11:11) The LXX again has “the Canaanites of the flock.”
+[10] (Zechariah 11:11) The LXX again has “the Canaanites.”
 [11] (Zechariah 11:12) The price of a slave gored by an ox, Exodus 21:32 (Darwin), “thirty shekels of silver shall be given to his lords.” Matthew 26:15 (Darwin), “And they weighed to him thirty pieces of silver,” where Darwin's footnote gives “weighed” for the Greek and lists the KJV's “covenanted” and the NKJV's “counted.”
 [12] (Zechariah 11:13) “That glorious price” is said in scorn. The one priced is Yehvah himself, “at which I was priced.” Matthew 27:9-10 (Darwin), “And they took the thirty pieces of silver, the price of the one who was priced, which they priced from the sons of Israel, and they gave these for the field of the potter, just as the Lord directed me.” Darwin's footnote there says, “It says this was spoken by Jeremiah. It does not say it was written. Jeremiah 18:2-3; 19:1-2, 11; 32:8-9 brush on similar subjects. Likewise, Zechariah 11:12-13.” Judas did so, Matthew 27:5 (Darwin), “And throwing the silver in the temple, he departed.” The Syriac reads “into the treasury” for “to the potter.”
 [13] (Zechariah 11:15) “Foolish” is אֱוִלִי ('evilîy), the fool of Proverbs who despises wisdom, Proverbs 1:7 (this series).
@@ -19262,7 +19262,7 @@ Malachi 2:17 You have wearied Yehvah with your words. Yet you say, In what have 
 
 Footnotes to Malachi 2 (Claude's rendering, not Darwin Fish's):
 [1] (Malachi 2:2) Deuteronomy 28:20 (Darwin), “Yehvah will send on you the curse and the confusion and the rebuke in everything you send your hand that you do.” “Your blessings,” the priests' blessing on the people, Numbers 6:24 (Darwin), “Yehvah bless you and keep you,” or their own portions.
-[2] (Malachi 2:3) “The seed,” the crops; the LXX reads “I will cut off the shoulder,” the priest's portion of the sacrifice, הַזְּרֹעַ (hazzerôa‘) for הַזֶּרַע (hazzera‘). “Dung” is פֶרֶשׁ (feresh), the dung of the sacrifice, which was burned outside the camp, Exodus 29:14 (Darwin), “And the flesh of the bull, and its skin, and its dung shall be burned in fire outside the camp.” Darwin's footnote there says the word is found in “Leviticus 4:11; 8:17; 16:27; Numbers 19:5; and *Malachi 2:3 (2x).” “Your feasts” are your sacrifices at the feasts.
+[2] (Malachi 2:3) “The seed,” the crops; the LXX reads “I set apart the shoulder to you,” the priest's portion of the sacrifice, הַזְּרֹעַ (hazzerôa‘) for הַזֶּרַע (hazzera‘). “Dung” is פֶרֶשׁ (feresh), the dung of the sacrifice, which was burned outside the camp, Exodus 29:14 (Darwin), “And the flesh of the bull, and its skin, and its dung shall be burned in fire outside the camp.” Darwin's footnote there says the word is found in “Leviticus 4:11; 8:17; 16:27; Numbers 19:5; and *Malachi 2:3 (2x).” “Your feasts” are your sacrifices at the feasts.
 [3] (Malachi 2:5) Numbers 25:12-13 (Darwin), “I give to him my covenant of peace. And it will be to him and to his seed hereafter a covenant of an everlasting priesthood, because he was jealous for his Gods.”
 [4] (Malachi 2:6) “He walked with me,” as Hanoch and Noach walked with the Gods, Genesis 6:9 (Darwin), “Noach walked with the Gods.” Darwin's footnote at Genesis 5:22 says this “is not a common expression” and that it is said “of Levi (Malachi 2:6).”
 [5] (Malachi 2:7) Darwin's footnote at Exodus 19:6, “And you shall be for me a kingdom of priests and a holy nation,” says, “See Malachi 2:7 for the function of a priest (see also Revelation 1:6).” Deuteronomy 33:10 (Darwin), “They teach your judgments to Jacob and your law to Israel.” Leviticus 10:11 (Darwin), “and to instruct the sons of Israel with all the statutes.” “Messenger” is מַלְאַךְ (mal'akh), as Haggai 1:13 (this series).

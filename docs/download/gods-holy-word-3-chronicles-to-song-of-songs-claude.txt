@@ -238,7 +238,7 @@ Footnotes to 1 Chronicles 1 (Claude's rendering, not Darwin Fish's):
 [20] (1 Chronicles 1:19) פֶּלֶג (peleg) “Peleg” (= division).
 [21] (1 Chronicles 1:19) נִפְלְגָה (niphlegâh) “was divided,” the verb from which “Peleg” comes. This verb is found also in Genesis 10:25; Job 38:25 (“divided a channel”); Psalm 55:9(H10) (“Divide their tongue”). See Genesis 10:25 and footnote; 11:1-9.
 [22] (1 Chronicles 1:22) עֵיבָל (`êvâl) “Ebal.” Genesis 10:28 has עוֹבָל (`ovâl) “Obal.”
-[23] (1 Chronicles 1:24) 1 Chronicles 1:24-27 is a summary of Genesis 11:10-26. The Hebrew Masoretic text has no Cainan between Arpachshad and Shelah here or in Genesis 11:12, as the LXX has (see Genesis 11:12 and footnote; Luke 3:36).
+[23] (1 Chronicles 1:24) 1 Chronicles 1:24-27 is a summary of Genesis 11:10-26. The Hebrew Masoretic text has no Cainan between Arpachshad and Shelah here or in Genesis 11:12, where the LXX has him (see Genesis 11:12 and footnote; Luke 3:36).
 [24] (1 Chronicles 1:27) See Genesis 17:5.
 [25] (1 Chronicles 1:28) Isaac is named first, though Ishmael was born first (Genesis 16:15-16; 21:5). See Genesis 21:12; Romans 9:7; Galatians 4:22-31.
 [26] (1 Chronicles 1:29) “generations” - תֹּלְדוֹתָם (toledotâm) “their generations.” See Genesis 2:4 and footnote.
@@ -457,7 +457,7 @@ Web page: https://holygods.org/1-chronicles/3/
 
 Footnotes to 1 Chronicles 3 (Claude's rendering, not Darwin Fish's):
 [1] (1 Chronicles 3:1) 1 Chronicles 3:1-4 follows 2 Samuel 3:2-5.
-[2] (1 Chronicles 3:1) 2 Samuel 3:3 calls him כִלְאָב (khil'âv) “Chileab.” The LXX of 2 Samuel 3:3 has Δαλουια (Dalouia), and here Δανιηλ (Daniêl) “Daniel.”
+[2] (1 Chronicles 3:1) 2 Samuel 3:3 calls him כִלְאָב (khil'âv) “Chileab.” The LXX of 2 Samuel 3:3 has Δαλουια (Dalouia), and here Δαμνιηλ (Damniêl) for “Daniel.”
 [3] (1 Chronicles 3:1) Abigail was the woman of Fool (Nabal) the Carmelite (1 Samuel 25:2-3, 39-42; 2 Samuel 3:3).
 [4] (1 Chronicles 3:2) לְאַבְשָׁלוֹם (le'avshâlom) “to Absalom.” The Hebrew has “to” (לְ (l)) before Absalom, as before the mothers in this list.
 [5] (1 Chronicles 3:3) עֶגְלָה (`eglâh) “Heifer,” as Darwin translates it in 2 Samuel 3:5 (see footnote there). NKJV “Eglah.”
@@ -2042,7 +2042,7 @@ Footnotes to 1 Chronicles 24 (Claude's rendering, not Darwin Fish's):
 [18] (1 Chronicles 24:18) מַעַזְיָה (ma`azyâh) “Maaziahu” - found also in Nehemiah 10:8(H9).
 [19] (1 Chronicles 24:20) יֶחְדִּיָּהוּ (yechdiyyâhu) “Jehdeiahu” - found also in 1 Chronicles 27:30.
 [20] (1 Chronicles 24:22) שְׁלֹמוֹת (shelomot) “Shelomoth” - found also in 1 Chronicles 26:25-26.
-[21] (1 Chronicles 24:23) “Of Hebron” is not in the Hebrew text, but see 23:19. The LXX has υἱοὶ Ιεδιου “sons of Jediu.”
+[21] (1 Chronicles 24:23) “Of Hebron” is not in the Hebrew text, but see 23:19. The LXX does not have it either: υἱοὶ Ἰηδειμού (huioi Iêdeimou) “sons of Iêdeimou” in Swete’s edition, υἱοὶ Ἐκδιού (huioi Ekdiou) “sons of Ekdiou” in Brenton’s.
 [22] (1 Chronicles 24:24) Written שמור; read שָׁמִיר (shâmiyr).
 [23] (1 Chronicles 24:26) יַעֲזִיָּהוּ (ya`aziyyâhu) “Jaaziahu” - found also in 1 Chronicles 24:27.
 [24] (1 Chronicles 24:27) שֹׁהַם (shoham) “Shoham” (= onyx) - only here.
@@ -2272,7 +2272,7 @@ Footnotes to 1 Chronicles 28 (Claude's rendering, not Darwin Fish's):
 [5] (1 Chronicles 28:9) יֵצֶר מַחֲשָׁבוֹת (yêtser machashâvot) “form of the thoughts,” as Darwin has it in Genesis 6:5 (“every form of the thoughts of his heart”). On “he will cast you off forever,” see Solomon Is In Hell <https://holygods.org/atc/solomon/>.
 [6] (1 Chronicles 28:11) תַּבְנִית (tavniyt) “pattern,” as Darwin has it in Exodus 25:9, 40 (“see and do according to the pattern which you saw on the mountain”). Found also in verses 12, 18, 19.
 [7] (1 Chronicles 28:11) גַּנְזַכָּיו (ganzakkâyv) “its treasure rooms,” only here.
-[8] (1 Chronicles 28:11) הַכַּפֹּרֶת (hakkapporet) “the propitiatory,” as Darwin has it in Exodus 25:17 and footnote (KJV, NKJV “mercy seat”; LXX “propitiatory”).
+[8] (1 Chronicles 28:11) הַכַּפֹּרֶת (hakkapporet) “the propitiatory,” as Darwin has it in Exodus 25:17 and footnote (KJV, NKJV “mercy seat”; LXX there “propitiatory”).
 [9] (1 Chronicles 28:17) כְּפוֹרֵי (kephorê) “basins,” found also in Ezra 1:10 (2x); 8:27 (the same word as “frost” in Exodus 16:14).
 [10] (1 Chronicles 28:18) הַמֶּרְכָּבָה (hammerkâvâh) “the chariot.” The cherubs are called the chariot of Gods. See Psalm 18:10(H11); Ezekiel 1; 10.
 [11] (1 Chronicles 28:20) Compare Deuteronomy 31:6, 8 and Joshua 1:5-6, 9 (Darwin: “Be strong and courageous… He will not forsake you nor leave you”).
@@ -2478,7 +2478,7 @@ Footnotes to 2 Chronicles 3 (Claude's rendering, not Darwin Fish's):
 [4] (2 Chronicles 3:2) The second “on the second” is lacking in the LXX and some Hebrew manuscripts.
 [5] (2 Chronicles 3:2) Compare 1 Kings 6:1 (Darwin): “in the fourth year of Solomon being king over Israel, in the month of Ziv, which is the second month, so he built the house to Yehvah.”
 [6] (2 Chronicles 3:3) That is, the older, longer cubit. See Ezekiel 40:5; 43:13.
-[7] (2 Chronicles 3:4) Some Greek manuscripts and the Syriac have “twenty” cubits for the height (the LXX of Rahlfs has 120, with the Hebrew). 1 Kings 6:2-3 does not give the porch a height.
+[7] (2 Chronicles 3:4) Some Greek manuscripts and the Syriac have “twenty” cubits for the height (the LXX of Swete and of Brenton has 120, with the Hebrew). 1 Kings 6:2-3 does not give the porch a height.
 [8] (2 Chronicles 3:6) פַּרְוָיִם (parvâyim) “Parvaim,” a land of gold, only here.
 [9] (2 Chronicles 3:10) צַעֲצֻעִים (tsa`atsu`iym) “images,” only here.
 [10] (2 Chronicles 3:13) Compare 1 Kings 6:23-28 (Darwin).
@@ -2971,7 +2971,7 @@ Footnotes to 2 Chronicles 15 (Claude's rendering, not Darwin Fish's):
 [2] (2 Chronicles 15:2) See 1 Chronicles 28:9; Jeremiah 29:13-14; James 4:8.
 [3] (2 Chronicles 15:3) לְלֹא אֱלֹהֵי אֱמֶת (lelo' 'elohê 'emet) (lelo' 'elohêy 'emet) “without Gods of truth.” “Gods of truth” is found also in Jeremiah 10:10 (“Yehvah, he is true Gods”).
 [4] (2 Chronicles 15:4) See Judges 2:11-18; 3:9, 15; 10:10-16.
-[5] (2 Chronicles 15:8) The LXX and the Vulgate read “of Azariah son of Oded the prophet,” as in verse 1.
+[5] (2 Chronicles 15:8) The Vulgate reads “of Azariah son of Oded the prophet,” as in verse 1. The LXX has “of Adad the prophet,” with the Hebrew.
 [6] (2 Chronicles 15:13) See Deuteronomy 13:6-10(H7-11); 17:2-7.
 [7] (2 Chronicles 15:16) Compare 1 Kings 15:13 (Darwin): “because she made a horrid thing to the Asherah. And Asa cut down and burned her horrid thing in the Kidron valley.”
 
@@ -3110,7 +3110,7 @@ Web page: https://holygods.org/2-chronicles/19/
 Footnotes to 2 Chronicles 19 (Claude's rendering, not Darwin Fish's):
 [1] (2 Chronicles 19:2) See 16:7 (Hanani his father) and 1 Kings 16:1, 7 (Jehu son of Hanani).
 [2] (2 Chronicles 19:7) Compare Deuteronomy 10:17 (Darwin): “who does not receive a face and does not take a bribe.” See also Deuteronomy 16:18-20.
-[3] (2 Chronicles 19:8) The LXX and Vulgate read “and they dwelt in Jerusalem” (וַיֵּשְׁבוּ (vayyêshevu)), for וַיָּשֻׁבוּ (vayyâshuvu) “and they returned.”
+[3] (2 Chronicles 19:8) The LXX reads “and to judge those who dwell in Jerusalem,” and the Vulgate “for its inhabitants,” from יָשַׁב (yâshav) “to dwell,” for וַיָּשֻׁבוּ (vayyâshuvu) “and they returned.”
 
 === 2 Chronicles 20 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/2-chronicles/20/
@@ -3476,7 +3476,7 @@ Web page: https://holygods.org/2-chronicles/28/
 Footnotes to 2 Chronicles 28 (Claude's rendering, not Darwin Fish's):
 [1] (2 Chronicles 28:1) “Ahaz was a son of twenty years when he reigned, and he reigned sixteen years in Jerusalem. And he did not do the right in Yehvah his Gods' eyes as his father David.” (2 Kings 16:2, Darwin Fish)
 [2] (2 Chronicles 28:3) Darwin, “valley of son of Hinnom” (Joshua 15:8), and in his footnote there, “This is where Ahaz ‘burned his children in the fire’ (2 Chronicles 28:3).”
-[3] (2 Chronicles 28:3) וַיַּבְעֵר (vayyav`er) “and he burned.” 2 Kings 16:3 has הֶעֱבִיר (he`eviyr), Darwin, “he caused his son to pass through in the fire.” The LXX here has διήγαγεν (diêgagen) “he led through,” as Kings.
+[3] (2 Chronicles 28:3) וַיַּבְעֵר (vayyav`er) “and he burned.” 2 Kings 16:3 has הֶעֱבִיר (he`eviyr), Darwin, “he caused his son to pass through in the fire.” The LXX here has διῆγεν (diêgen) “he led through,” as Kings.
 [4] (2 Chronicles 28:5) 2 Kings 16:5 tells only that Rezin and Pekah “besieged Ahaz and were not able to prevail” (Darwin). See also Isaiah 7:1.
 [5] (2 Chronicles 28:10) אֲשָׁמוֹת (ashâmot) “guilt offences,” plural of אַשְׁמָה (ashmâh) “guilt,” found three times in verse 13.
 [6] (2 Chronicles 28:15) Darwin, “Jericho, city of the palm trees” (Deuteronomy 34:3); compare “the city of the Palm Trees” (Judges 1:16; 3:13).
@@ -3588,7 +3588,7 @@ Footnotes to 2 Chronicles 30 (Claude's rendering, not Darwin Fish's):
 [5] (2 Chronicles 30:9) חַנּוּן וְרַחוּם (channun verachum) “gracious and merciful.” Exodus 34:6 has the two words in the other order, Darwin, “merciful and gracious.”
 [6] (2 Chronicles 30:13) Darwin, “the feast of unleavened bread” (Exodus 23:15).
 [7] (2 Chronicles 30:14) הַמְקַטְּרוֹת (hamqatterot) “the incense burners” (= things for making incense smoke), found only here. Not the word Darwin renders “incense altars” (Leviticus 26:30).
-[8] (2 Chronicles 30:19) The Hebrew sentence runs across the verse division. The LXX joins it the same way: ἐξιλασάσθω ὑπὲρ πάσης καρδίας κατευθυνούσης (exilasasthô huper pasês kardias kateuthunousês) “let him atone for every heart set right.” Compare 1 Samuel 16:7, Darwin, “and Yehvah sees to the heart.”
+[8] (2 Chronicles 30:19) The Hebrew sentence runs across the verse division. The LXX joins it the same way: ἐξιλάσθω ὑπὲρ πάσης καρδίας κατευθυνούσης (exilasthô huper pasês kardias kateuthunousês) “let him atone for every heart set right.” Compare 1 Samuel 16:7, Darwin, “and Yehvah sees to the heart.”
 [9] (2 Chronicles 30:27) Darwin, “Look down from your holy dwelling from the heavens” (Deuteronomy 26:15).
 
 === 2 Chronicles 31 (Claude's rendering, not Darwin Fish's) ===
@@ -3870,7 +3870,7 @@ Footnotes to 2 Chronicles 36 (Claude's rendering, not Darwin Fish's):
 [3] (2 Chronicles 36:3) 2 Kings 23:33 (Darwin), “And Pharaoh Nechoh imprisoned him in Riblah in the land of Hamath … And he put a penalty upon the land, one hundred talents of silver and a talent of gold.”
 [4] (2 Chronicles 36:6) 2 Kings 24:1 (Darwin), “In his days Nebuchadnezzar king of Babel went up, and Jehoiakim was to him a servant three years.” See also Daniel 1:1-2.
 [5] (2 Chronicles 36:7) Daniel 1:2, “he brought them to the land of Shinar, to the house of his gods.” See Ezra 1:7.
-[6] (2 Chronicles 36:9) 2 Kings 24:8 (Darwin), “the son of eighteen years.” The LXX here has ὀκτωκαίδεκα (oktôkaideka) “eighteen,” as Kings.
+[6] (2 Chronicles 36:9) 2 Kings 24:8 (Darwin), “the son of eighteen years.” The LXX here has ὀκτώ (oktô) “eight,” with the Hebrew; some copies of it, and the Syriac, have “eighteen,” as Kings.
 [7] (2 Chronicles 36:10) 2 Kings 24:17 (Darwin), “Mattaniah his uncle.” אָחִיו (âchiyv) “his brother” is used here in the wider sense of a kinsman.
 [8] (2 Chronicles 36:13) See Ezekiel 17:13-19, “he despised the oath by breaking the covenant.”
 [9] (2 Chronicles 36:16) Compare Matthew 23:37 (Darwin), “Jerusalem, Jerusalem, the one who kills the prophets and stones those sent to her!”
@@ -15358,7 +15358,7 @@ Psalms 145:21 My mouth will speak the praise of Yehvah,
     and let all flesh bless his holy name forever and ever.
 
 Footnotes to Psalms 145 (Claude's rendering, not Darwin Fish's):
-[1] (title) תְּהִלָּה (tehillâh) “praise,” the only psalm with this word in its title; the book’s Hebrew name, Tehillim, is its plural. The psalm is an acrostic, each verse beginning with the next letter of the Hebrew alphabet. The letter nun (between verses 13 and 14) is missing in the Masoretic text. One Hebrew manuscript from Qumran (11QPsa), the LXX and the Syriac supply it: “Faithful is Gods in his words, and holy in all his works.”
+[1] (title) תְּהִלָּה (tehillâh) “praise,” the only psalm with this word in its title; the book’s Hebrew name, Tehillim, is its plural. The psalm is an acrostic, each verse beginning with the next letter of the Hebrew alphabet. The letter nun (between verses 13 and 14) is missing in the Masoretic text. One Hebrew manuscript from Qumran (11QPsa) supplies it: “Faithful is Gods in his words, and holy in all his works.” The LXX and the Syriac have it too, with “the Lord” for “Gods.”
 [2] (Psalms 145:1) אֱלוֹהַי (’elôhay) “my God,” singular Eloah.
 [3] (Psalms 145:6) Written וגדולתיך; read וּגְדוּלָּתְךָ (ugedullâtkhâ). The Kethiv reads “your great deeds” (plural); the Qere, “your greatness.”
 [4] (Psalms 145:8) Compare Exodus 34:6 (Darwin), “Yehvah, Yehvah God, merciful and gracious, slow to anger, and abounding in kindness and truth.”
@@ -16164,7 +16164,7 @@ Proverbs 8:36 But he who sins against me does violence to his own soul.
 
 Footnotes to Proverbs 8 (Claude's rendering, not Darwin Fish's):
 [1] (Proverbs 8:15) יְחֹקְקוּ (yechoqeqûw) “decree,” the verb of Darwin's “the one who decrees” at Genesis 49:10, “nor the one who decrees from between his feet.”
-[2] (Proverbs 8:16) Many Hebrew manuscripts read “all the judges of the earth,” as the LXX also has.
+[2] (Proverbs 8:16) Many Hebrew manuscripts read “all the judges of the earth”; the LXX has “and rulers by me hold the earth.”
 [3] (Proverbs 8:17) Written אהביה; read אֹהֲבַי ('ohavay). The Kethiv reads “those who love her”; the Qere, “those who love me.”
 [4] (Proverbs 8:22) קָנָנִי (qânânîy) “acquired me,” the verb of Genesis 4:1 (Darwin), “I have acquired a man from Yehvah,” and of Genesis 14:19, “God Most High Possessor of heaven and earth.” Wisdom is God, 1 Corinthians 1:24 (this series), “Christ, power of God and wisdom of God,” and was not created: “From everlasting I was set up” (verse 23). So the LXX ἔκτισέν με (ektisen me) “created me” is not the sense. Compare John 1:1-3 (Darwin), “In the beginning was the word, and the word was with the God, and God was the word. He was in the beginning with God. All things were made through him.” See God In The Feminine <https://holygods.org/atc/GodFemale/> and Jehovah's Witnesses <https://holygods.org/atc/jw/#i-jehovah>, section I.
 [5] (Proverbs 8:24) חוֹלָלְתִּי (chôwlâltîy) “I was brought forth,” as in birth, also in verse 25.
@@ -16219,7 +16219,7 @@ Footnotes to Proverbs 9 (Claude's rendering, not Darwin Fish's):
 [1] (Proverbs 9:1) חָכְמוֹת (chokmôt) “Wisdom,” plural, as 1:20. Wisdom, a “she,” is God, as 1 Corinthians 1:24 (this series), “Christ, power of God and wisdom of God.” See God In The Feminine <https://holygods.org/atc/GodFemale/>.
 [2] (Proverbs 9:10) וְדַעַת קְדֹשִׁים (veda`at qedoshîym) “and knowledge of Holy Ones,” a plural adjective used of God, as in Joshua 24:19 (Darwin), “for he is holy Gods.” Darwin gives this line in his Appendix, “He Is Holy Gods <https://holygods.org/atc/heisholygods/>,” as “Knowledge of Holy Ones is Understanding,” calling it “a more literal translation of Proverbs 9:10b.” His footnote there adds, “Proverbs 9:10b reads in the LXX, βουλη αγιων συνεσις (boulê hagiôn sunesis) ‘counsel of Holy Ones is understanding.’” Compare 30:3.
 [3] (Proverbs 9:13) אֵשֶׁת כְּסִילוּת ('êshet kesîylûwt) “the woman of folly,” set against Wisdom and her house in verses 1-6.
-[4] (Proverbs 9:18) רְפָאִים (refâ'îym) “the Rephaim,” the dead, as in 2:18. The LXX adds four lines after this verse.
+[4] (Proverbs 9:18) רְפָאִים (refâ'îym) “the Rephaim,” the dead, as in 2:18. The LXX adds several lines after this verse.
 
 === Proverbs 10 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/proverbs/10/
@@ -16846,7 +16846,7 @@ Footnotes to Proverbs 18 (Claude's rendering, not Darwin Fish's):
 [1] (Proverbs 18:8) Repeated in 26:22.
 [2] (Proverbs 18:17) Written יבא; read וּבָא (uvâ'). The Kethiv reads “comes”; the Qere, “and comes.”
 [3] (Proverbs 18:19) Written ומדונים; read וּמִדְיָנִים (umidyâniym). Two forms of “strifes.”
-[4] (Proverbs 18:22) Compare Genesis 2:18 (Darwin), “It is not good, the man being alone. I will make for him a helper as his opposite.” The LXX adds four lines.
+[4] (Proverbs 18:22) Compare Genesis 2:18 (Darwin), “It is not good, the man being alone. I will make for him a helper as his opposite.” The LXX adds two lines.
 [5] (Proverbs 18:24) דָּבֵק (dâvêq) “clings,” the verb of Genesis 2:24 (Darwin), “and cling to his woman.”
 
 === Proverbs 19 (Claude's rendering, not Darwin Fish's) ===
