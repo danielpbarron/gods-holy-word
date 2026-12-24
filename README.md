@@ -84,6 +84,11 @@ Public pages are the welcome page, the Articles list and everything on that list
 redirects, the search page, the 404 page and the exact copies of Darwin's files (`tools/exact.py`) get no preview and are
 not in the sitemap.
 
+## Translations in progress (`translations/`)
+
+An unlisted page for Daniel with every translation into another language: what is done, links, and what is still to be decided.
+Edit `docs/translations/index.html` by hand when a translation is started, finished or changed. Nothing on the site links to it.
+
 ## Buttons above the title
 
 `tools/page_buttons.py` (run by `tools/cachebust.py`) writes a row of icons above the title of every page except the home, welcome,
