@@ -3,7 +3,7 @@
 // - Select words in Scripture or an article: highlight them (four colors), add a note, or bookmark that line. The same
 //   bar copies the words ("Copy text") or a link to them.
 // - Two of the icons above a page's title (tools/page_buttons.py) bookmark the whole page and copy its address.
-// - The My Notes button on the home page (any .mine-link) opens the list of everything saved, with a backup download and
+// - The home page lists everything saved (.mine-home, Daniel 2026-12-24), with a backup download and
 //   restore (Daniel 2026-12-20: no My Notes link in the header).
 // Saved places are found again by their words (with the words around them), like share.js's links.
 (() => {
@@ -431,18 +431,19 @@
   document.addEventListener('keydown', e => {
     if (e.target.closest && e.target.closest('.mine-ui')) {
       e.stopPropagation();
-      if (e.key === 'Escape') { if (panel) closePanel(); else closeCard(); }
+      if (e.key === 'Escape') closeCard();
       if (e.key === 'Enter' && (e.metaKey || e.ctrlKey) && card) { const b = card.querySelector('[data-act="savenote"]'); if (b) b.click(); }
       return;
     }
-    if (e.key === 'Escape') { closeCard(); hideBar(); if (panel) closePanel(); }
+    if (e.key === 'Escape') { closeCard(); hideBar(); }
   }, true);
 
-  // ---------- "My Notes": the list of everything saved ----------
-  let panel = null, tab = 'all';
-  function closePanel() { if (panel) { panel.remove(); panel = null; document.documentElement.classList.remove('mine-open'); } }
+  // ---------- "My Notes": the list of everything saved, on the home page ----------
+  const panel = document.querySelector('.mine-home');   // null on every other page
+  let tab = 'all';
   function snippet(s, n) { s = s.replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n).replace(/\s\S*$/, '') + '…' : s; }
   function renderPanel() {
+    if (!panel) return;
     const items = all();
     const kinds = {all: () => true, bm: x => x.k === 'p' || x.k === 'b', hl: x => x.k === 'h' && x.c !== 'n', nt: x => !!x.n};
     const shown = items.filter(kinds[tab]);
@@ -452,33 +453,21 @@
     const tabs = [['all', 'All'], ['bm', 'Bookmarks'], ['hl', 'Highlights'], ['nt', 'Notes']].map(([k, n]) => `<button type="button" role="tab" aria-selected="${tab === k}" data-tab="${k}">${n} <small>${cnt(k)}</small></button>`).join('');
     const list = groups.size ? [...groups].map(([u, xs]) => `<section><h3><a href="${esc(href(u))}">${esc(xs[0].ti || u)}</a></h3><ul>${xs.map(x => row(x)).join('')}</ul></section>`).join('')
       : `<p class="empty">${items.length ? 'Nothing here yet.' : 'Select any words in Scripture or an article to highlight them, write a note on them, or bookmark that line. Use the bookmark button above a page\u2019s title to save the whole page.'}</p>`;
-    panel.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="My bookmarks, highlights and notes"><div class="hd"><h2>My Notes</h2><button type="button" class="x" data-act="close" aria-label="Close">×</button></div>
-      <p class="priv">Your bookmarks, highlights and notes are saved only in this browser on this device. No one else can see them. To keep them safe or move them to another device, download a backup.</p>
+    panel.innerHTML = `<h2>My Notes</h2>
       <div class="tabs" role="tablist">${tabs}</div><div class="list">${list}</div>
-      <div class="ft"><button type="button" class="btn" data-act="export"${items.length ? '' : ' disabled'}>Download backup</button><label class="btn">Restore backup<input type="file" accept="application/json,.json" hidden></label><span class="msg" aria-live="polite"></span></div></div>`;
-  }
-  function openPanel() {
-    closeCard(); hideBar();
-    if (!panel) { panel = document.createElement('div'); panel.className = 'mine-panel mine-ui'; document.body.appendChild(panel); document.documentElement.classList.add('mine-open'); }
-    renderPanel();
-    const x = panel.querySelector('.hd .x'); if (x) x.focus();
+      <div class="ft"><button type="button" class="btn" data-act="export"${items.length ? '' : ' disabled'}>Download backup</button><label class="btn">Restore backup<input type="file" accept="application/json,.json" hidden></label><span class="msg" aria-live="polite"></span></div>
+      <p class="priv">Your bookmarks, highlights and notes are saved only in this browser on this device. No one else can see them. To keep them safe or move them to another device, download a backup.</p>`;
   }
   document.addEventListener('click', e => {
-    const lk = e.target.closest('.mine-link'); if (lk) { e.preventDefault(); openPanel(); return; }
     if (!panel || !panel.contains(e.target)) return;
     const t = e.target;
-    if (t === panel || t.closest('[data-act="close"]')) { closePanel(); return; }
     const tb = t.closest('[data-tab]'); if (tb) { tab = tb.dataset.tab; renderPanel(); return; }
     const dr = t.closest('[data-drop]'); if (dr) { drop(dr.dataset.drop); renderPanel(); draw(); return; }
     const go = t.closest('a[data-go]');
     if (go) {
       try { sessionStorage.setItem('ghw-mine-go', go.dataset.go); } catch (err) {}
-      closePanel();
-      const it = all().find(x => x.id === go.dataset.go);
-      if (it && it.u === page()) { e.preventDefault(); goPending(); }
       return;
     }
-    if (t.closest('section h3 a')) { closePanel(); return; }
     if (t.closest('[data-act="export"]')) {
       const blob = new Blob([JSON.stringify({site: 'holygods.org', saved: new Date().toISOString(), items: all()}, null, 1)], {type: 'application/json'});
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'holygods-my-notes-' + new Date().toISOString().slice(0, 10) + '.json';
@@ -486,7 +475,7 @@
     }
   });
   document.addEventListener('change', e => {
-    if (!panel || !e.target.matches('.mine-panel input[type=file]')) return;
+    if (!panel || !e.target.matches('.mine-home input[type=file]')) return;
     const f = e.target.files[0]; if (!f) return;
     f.text().then(s => {
       const d = JSON.parse(s); const inc = (Array.isArray(d) ? d : d.items || []).filter(x => x && x.id && x.k && x.u);
@@ -496,7 +485,7 @@
     }).catch(() => { panel.querySelector('.msg').textContent = 'That file is not a backup from this site.'; });
   });
   window.addEventListener('hashchange', () => { closeCard(); hideBar(); });
-  const redraw = () => { draw(); if (panel) renderPanel(); };
+  const redraw = () => { draw(); renderPanel(); };
   window.addEventListener('storage', e => { if (e.key === KEY) redraw(); });
   window.addEventListener('pageshow', e => { if (e.persisted) redraw(); });   // Back can show a page as it was before a change
 
@@ -525,33 +514,31 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-card .row{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:6px}.mine-card .btn{min-height:32px;padding:0 11px;font-size:15px}
 .mine-card .btn.sv{background:var(--acc);color:#fff;border-color:var(--acc)}.mine-card .del{color:var(--acc2)}
 .mine-ui .priv{margin:8px 0 0;font-size:13px;color:var(--mute)}
-.mine-panel{position:fixed;inset:0;z-index:30;background:rgba(20,12,4,.35)}
-.mine-panel .sheet{position:absolute;top:0;right:0;bottom:0;width:min(460px,100vw);background:var(--paper);box-shadow:-10px 0 40px -10px rgba(0,0,0,.4);display:flex;flex-direction:column;font:16px/1.45 var(--ui)}
-.mine-panel .hd{display:flex;align-items:center;padding:14px 18px 0}.mine-panel h2{margin:0;font:300 30px/1.2 var(--title);letter-spacing:.02em}
-.mine-panel .priv{padding:0 18px}
-.mine-panel .tabs{display:flex;gap:4px;padding:12px 18px 0;border-bottom:1px solid var(--rule)}
-.mine-panel .tabs button{white-space:nowrap;border:0;background:none;padding:7px 9px;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;cursor:pointer}
-.mine-panel .tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--acc2)}.mine-panel .tabs small{font-weight:400}
-.mine-panel .list{flex:1;overflow:auto;padding:4px 18px 18px}
-.mine-panel section h3{margin:16px 0 4px;font:600 13px/1.3 var(--ui);text-transform:uppercase;letter-spacing:.08em}
-.mine-panel ul{list-style:none;margin:0;padding:0}.mine-panel li{display:flex;align-items:flex-start;border-bottom:1px solid var(--chip)}
-.mine-panel li>a{flex:1;display:flex;gap:10px;padding:9px 0;color:var(--ink)}.mine-panel li>a:hover{text-decoration:none;background:var(--chip)}
-.mine-panel .ic{flex:none;width:16px;height:16px;margin-top:3px;color:var(--acc2);display:inline-flex;justify-content:center}.mine-panel .ic svg{height:15px;width:12px}
-.mine-panel .ic.sw{width:14px;height:14px;border-radius:50%}
-.mine-panel .tx{display:flex;flex-direction:column;gap:2px}.mine-panel .rf{font-weight:600}
-.mine-panel q{font:15px/1.5 var(--text);color:var(--mute)}.mine-panel li .nt{white-space:pre-wrap;font-style:italic}
-.mine-panel .dt{font-size:12px;color:var(--mute)}.mine-panel li .x{margin:6px 0 0 4px}
-.mine-panel .empty{color:var(--mute);margin-top:18px}
-.mine-panel .ft{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 18px;border-top:1px solid var(--rule)}
-.mine-panel .ft .btn{min-height:36px;font-size:15px}.mine-panel .msg{font-size:14px;color:var(--mute)}
-html.mine-open{overflow:hidden}
+.mine-home{margin:34px 0 24px;font:16px/1.45 var(--ui)}
+.mine-home h2{margin:0;text-align:center;font:300 30px/1.2 var(--title);letter-spacing:.02em}
+.mine-home .tabs{display:flex;justify-content:center;gap:4px;margin-top:8px;border-bottom:1px solid var(--rule)}
+.mine-home .tabs button{white-space:nowrap;border:0;background:none;padding:7px 9px;color:var(--mute);font:600 16px/1.45 var(--ui);border-bottom:3px solid transparent;cursor:pointer}
+.mine-home .tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--acc2)}.mine-home .tabs small{font-weight:400}
+.mine-home section h3{margin:16px 0 4px;font:600 13px/1.3 var(--ui);text-transform:uppercase;letter-spacing:.08em}
+.mine-home ul{list-style:none;margin:0;padding:0}.mine-home li{display:flex;align-items:flex-start;border-bottom:1px solid var(--chip)}
+.mine-home li>a{flex:1;min-width:0;display:flex;gap:10px;padding:9px 0;color:var(--ink)}.mine-home li>a:hover{text-decoration:none;background:var(--chip)}
+.mine-home .ic{flex:none;width:16px;height:16px;margin-top:3px;color:var(--acc2);display:inline-flex;justify-content:center}.mine-home .ic svg{height:15px;width:12px}
+.mine-home .ic.sw{width:14px;height:14px;border-radius:50%}
+.mine-home .tx{display:flex;flex-direction:column;gap:2px;min-width:0;overflow-wrap:anywhere}.mine-home .rf{font-weight:600}
+.mine-home q{font:15px/1.5 var(--text);color:var(--mute)}.mine-home li .nt{white-space:pre-wrap;font-style:italic}
+.mine-home .dt{font-size:12px;color:var(--mute)}.mine-home li .x{margin:6px 0 0 4px}
+.mine-home .empty{color:var(--mute);margin-top:18px;text-align:center}
+.mine-home .ft{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:16px}
+.mine-home .ft .btn{min-height:36px;font-size:15px}.mine-home .msg{font-size:14px;color:var(--mute)}
+.mine-home .priv{margin-top:12px;text-align:center}
 .mine-toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:40;max-width:min(480px,calc(100vw - 24px));background:var(--acc2);color:#fff;padding:10px 14px;border-radius:var(--r);font:15px/1.4 var(--ui);box-shadow:var(--shade)}
 @media(max-width:440px){.mine-bar{gap:4px;padding:6px;font-size:14px}.mine-bar .sw{width:22px;height:22px}.mine-bar .tx{padding:0 6px}.mine-bar .tx svg{display:none}}
 @media(max-width:380px){.mine-bar{gap:3px;padding:6px 5px;font-size:13px}.mine-bar .sw{width:20px;height:20px}.mine-bar .tx{padding:0 4px}}
-@media(max-width:420px){.mine-panel .tabs{gap:0;padding:10px 10px 0}.mine-panel .tabs button{padding:7px 6px;font-size:15px}}
+@media(max-width:420px){.mine-home .tabs{gap:0}.mine-home .tabs button{padding:7px 6px;font-size:15px}}
 @media print{.mine-x,.mine-ui{display:none!important}mark.mine-hl{background:none}}
 `;
   document.head.appendChild(css);
   watch();
   draw();
+  renderPanel();
 })();
