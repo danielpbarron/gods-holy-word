@@ -5,7 +5,7 @@ here, from the numbers in the data (heb_shift.py), so that it can't go out of da
 
 Darwin's 18 books: "How this book was translated". The text is below, and not in docs/data, so that the data of his books holds nothing
 but his own work. These notes are by Claude too, and the first line of each one says so. They put together what Darwin says in his
-preface and translation notes (docs/about/) and in his footnotes to the book. What stands in quotation marks is from his book, word for
+preface (docs/about/), translation notes (docs/english/) and in his footnotes to the book. What stands in quotation marks is from his book, word for
 word. Beyond that they give only plain facts, such as which verses the Hebrew numbers differently. Keep to that when you change one.
 
 How the notes for Darwin's books are written below:
@@ -329,7 +329,7 @@ def note(b, d):
         return start + (items(lines(b, d, [NUMBERS])) + '\n' if b['t'] == 'ot' else '') + ul + end
     return ('<h2>How this book was translated</h2>\n'
             '<p><b>This note is by Claude, not by Darwin Fish.</b> It puts together what he says in his '
-            f'<a href="../about/">preface and translation notes</a> and in his footnotes to {b["n"]}. Words in quotation marks are from his '
+            f'<a href="../about/">preface</a> and <a href="../english/#notes">translation notes</a> and in his footnotes to {b["n"]}. Words in quotation marks are from his '
             'book.</p>\n<ul>\n' + items(lines(b, d, NOTES[b['s']])) + '\n</ul>')
 
 
