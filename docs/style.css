@@ -58,6 +58,12 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 @media(max-width:600px){.home .btns .btn:not(.wide){flex-basis:96px}}
 .home{max-width:820px;margin:0 auto;padding-top:34px}
 .home .btns{margin:16px 0 0}
+/* the five newest articles, under the buttons (tools/newest.py) */
+.newest{margin:34px 0 0;text-align:center}
+.newest h2{margin:0;padding-bottom:6px;border-bottom:1px solid var(--rule);font:300 30px/1.2 var(--title);letter-spacing:.02em}
+.newest ul{list-style:none;margin:0;padding:0;font-family:var(--ui)}
+.newest li{padding:7px 0;border-bottom:1px solid var(--chip)}.newest li a{font-weight:600}
+.newest .by{font-size:14px;color:var(--mute)}
 .find{display:flex;gap:6px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px;color:var(--mute);margin:8px 0 0}
