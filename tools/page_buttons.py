@@ -2,9 +2,10 @@
 # hide verse numbers and footnote markers; on a chapter page also the Hebrew or Greek beside the English (docs/orig.js runs it). Every page with a title gets it except the home, welcome, search and 404 pages and
 # the exact copies of Darwin's files (tools/exact.py). docs/pagebar.js runs the last two buttons and carries the row into the
 # title bar when the page is scrolled; docs/mine.js runs the first two. The icons that look like text are drawn by style.css,
-# so the row adds no words to the page. On a chapter page the "Books / Proverbs 3" line is part of the row, left of the icons, and
-# stays in the bar with them (Daniel 2026-12-23). Safe to run again. Run by tools/cachebust.py and tools/claude_articles/common.py;
-# tools/pages.py runs before it and writes its pages without the row.
+# so the row adds no words to the page. The way back stands in the row too, left of the icons, from the start, and stays in the bar
+# with them: "Books / Proverbs 3" on a chapter, "Books" on a book, "Articles / <its title>" on an article (Daniel 2026-12-23 and
+# 2026-12-24). Safe to run again. Run by tools/cachebust.py and tools/claude_articles/common.py; tools/pages.py runs before it and
+# writes its pages without the row.
 import glob, os, re
 import exact
 
@@ -40,6 +41,15 @@ def original(html):
     return f'<button type="button" class="pb pb-o{" gk" if lang == "Greek" else ""}" aria-pressed="false" aria-label="{lang} beside the English" title="{lang} beside the English"></button>'
 
 
+def path(html, root):
+    """An article's "Articles / Title", for the row. The title is a button: it goes back to the top (docs/pagebar.js)."""
+    h1 = re.search(r'<h1 class="book[^>]*>(.*?)</h1>', html, re.S)[1]
+    alt = re.search(r'<img[^>]*\balt="([^"]*)"', h1)
+    title = ' '.join(re.sub(r'<[^>]+>', '', re.sub(r'<sup\b.*?</sup>', '', re.sub(r'<br\s*/?>', ' ', h1), flags=re.S)).split()) or (alt[1] if alt else '')
+    here = f'<span>/</span><button type="button" class="here" title="Back to the top">{title}</button>' if title else ''
+    return f'<p class="path"><a href="{root}atc/articles/">Articles</a>{here}</p>'
+
+
 def row(verses, notes, crumb='', orig=''):
     return (f'<div class="pagerow toggles">{crumb}<div class="pagebtns" role="group" aria-label="This page">'
             + button('pb-mark', 'Bookmark this page', MARK) + button('pb-link', 'Copy link', LINK)
@@ -47,14 +57,18 @@ def row(verses, notes, crumb='', orig=''):
             + (button('pb-fn', 'Footnote markers', '<i></i>', 'fn') if notes else '') + orig + '</div></div>')
 
 
-def add(html):
+def add(html, listing=False):
+    """listing: this is the Articles list itself"""
     html = ROW.sub(lambda r: ''.join(CRUMB.findall(r[0])), html)
     m = MINE.search(html)
     if not m or not TITLE.search(html):
         return html
     verses, notes, orig = '<span class="v" id=' in html, '<sup class="fn' in html, original(html)
     def put(t):
-        crumb = CRUMB.search(t[1]) if '<article class="chapter"' in html else None
+        if '<div class="read art">' in t[1] and not listing:   # its byline (p.crumbs) comes after the row
+            div = re.match(r'<div[^>]*>\s*', t[1])[0]
+            return div + row(verses, notes, path(html, m[1])) + t[1][len(div):] + t[2]
+        crumb = CRUMB.search(t[1])
         if crumb:
             return t[1].replace(crumb[0], '') + row(verses, notes, crumb[0], orig) + t[2]
         return t[1] + row(verses, notes) + t[2]
@@ -78,7 +92,7 @@ def apply_all():
         if os.path.relpath(page, D) in NONE:
             continue
         s = open(page, encoding='utf-8').read()
-        t = add(s)
+        t = add(s, os.path.relpath(page, D) == 'atc/articles/index.html')
         if t != s:
             open(page, 'w', encoding='utf-8').write(t)
             k += 1

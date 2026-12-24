@@ -41,7 +41,7 @@
     const bp = decodeURI(BASE.pathname);
     path = path.startsWith(bp) ? path.slice(bp.length) : path.replace(/^\//, '');
     path = path.replace(/index\.html$/, '');
-    return path === '404.html' || /^((home|books|search)\/)?$/.test(path) ? null : path;
+    return path === '404.html' || /^((home|english|search)\/)?$/.test(path) ? null : path;
   }
   const root = () => document.querySelector('main .read');
   const title = () => document.title.replace(/ · (A True Church · )?God's Holy Word$/, '').replace(/^God's Holy Word$/, 'Home');
@@ -169,8 +169,9 @@
   // ---------- Bookmark and Copy link above the title ----------
   // They work on every page that has them, also the book list, where nothing else can be saved (see page()).
   const btns = document.querySelector('.pagebtns'), pbMark = btns && btns.querySelector('.pb-mark');
-  const key = () => page() || 'books/';
-  const marked = () => all().find(x => x.u === key() && x.k === 'p');
+  const key = () => page() || 'english/';
+  // the book list was at books/ until December 24, 2026
+  const marked = () => all().find(x => (x.u === 'books/' ? 'english/' : x.u) === key() && x.k === 'p');
   const showMark = () => { if (pbMark) pbMark.setAttribute('aria-pressed', String(!!marked())); };
   if (pbMark) {
     const tip = document.createElement('span'); tip.className = 'pb-tip'; tip.setAttribute('role', 'status'); btns.appendChild(tip);

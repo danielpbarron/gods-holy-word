@@ -25,7 +25,7 @@ W, H = 1200, 630
 ARTICLES = 'atc/articles/index.html'
 
 # Public pages that aren't on the Articles list: the home page, the book list, About, and every book and chapter
-EXTRA = ['home/index.html', 'books/index.html', 'about/index.html'] + [
+EXTRA = ['home/index.html', 'english/index.html', 'about/index.html'] + [
     f'{book}/{c}index.html' for book, n in addresses.CHAPTERS.items() for c in ['', *(f'{i}/' for i in range(1, n + 1))]]
 
 BLOCK = re.compile(r'<!--lp-->.*?<!--/lp-->\n?', re.S)
@@ -131,7 +131,7 @@ def describe(soup):
         if len(t) > len(best): best = t
     if len(best) < 45:   # video and picture pages with hardly any text: say whose page it is instead
         by = soup.select_one('main .crumbs')
-        by = re.search(r'· (by [^·]+)', words(by)) if by else None
+        by = re.search(r'(?:^|· )(by [^·]+)', words(by)) if by else None
         if by: best = by.group(1).strip()[0].upper() + by.group(1).strip()[1:]
     if len(best) > 200:
         best = re.sub(r'\s+\S*$', '', best[:200])

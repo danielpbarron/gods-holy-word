@@ -206,7 +206,7 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
 <a class="brand" href="../../home/">God's Holy Word</a>
 </div></header>
 <main><div class="read art">
-<p class="crumbs"><a href="../../atc/articles/">Articles</a> · {crumbs}</p>
+<p class="crumbs">{crumbs}</p>
 <h1 class="book">{title_html}</h1>
 {sub_html}
 <div class="body">
