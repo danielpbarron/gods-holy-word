@@ -1,4 +1,4 @@
-import pickle, json, re, sys, os
+import html, json, os, pickle, re, sys
 sys.path.insert(0, '/tmp/site/scripts')
 from darwin import join_runs, run_html, esc
 import refs
@@ -13,17 +13,42 @@ def body_html(tokens, chn):
     s = re.sub(r' +(<sup class="fn">)', r'\1', s)
     return s
 
-# Darwin's own corrections to his printed PDF (tools/author_corrections.json)
+# Darwin's own corrections to his printed PDF (tools/author_corrections.json). A verse: "from" and "to" ({12} = the mark of
+# footnote 12), "new" (a verse that is missing), "renumber", or "split" (the words where the verse "as" begins). A footnote:
+# "note" with "from" and "to" as they are read.
 CORR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'author_corrections.json'), encoding='utf-8'))
+MARK = lambda n: f'<span class="v" id="v{n}">{n}</span>'
 
 def apply_corrections(sl, chapters):
     for c in CORR:
-        if c['book'] != sl: continue
-        for ch in chapters:
-            if ch['n'] != c['chapter']: continue
-            hits = [i for i, p in enumerate(ch['paras']) if c['from'] in p]
-            assert len(hits) == 1, ('author correction not found once', c)
-            ch['paras'][hits[0]] = ch['paras'][hits[0]].replace(c['from'], c['to'], 1)
+        if c['book'] != sl or 'note' in c: continue
+        ch = next(x for x in chapters if x['n'] == c['chapter'])
+        v = c['verse']; s = '\n'.join(ch['paras'])
+        if 'new' in c:
+            i = s.index(MARK(v + 1)); s = f"{s[:i]}{MARK(v)} {c['new']} {s[i:]}"
+        elif 'renumber' in c:
+            assert s.count(MARK(v)) == 1, c
+            s = s.replace(MARK(v), MARK(c['renumber']))
+        elif 'split' in c and f"{MARK(v)} {c['split']}" in s:      # printed with the number of the verse before
+            s = s.replace(f"{MARK(v)} {c['split']}", f"{MARK(c['as'])} {c['split']}")
+        else:
+            i = s.index(MARK(v)) + len(MARK(v)); j = s.find('<span class="v"', i); j = len(s) if j < 0 else j
+            verse = re.sub(r'<sup class="fn"><a data-n="(\d+)">\d+</a></sup>', r'{\1}', s[i:j])
+            if 'split' in c: x, y = c['split'], f"{MARK(c['as'])} {c['split']}"
+            else: x, y = c['from'], c['to']
+            assert len(re.findall(re.escape(x).replace(r'\ ', r'\s+'), verse)) == 1, ('author correction not found once', c)
+            verse = re.sub(re.escape(x).replace(r'\ ', r'\s+'), lambda m: y, verse)
+            s = s[:i] + re.sub(r'\{(\d+)\}', r'<sup class="fn"><a data-n="\1">\1</a></sup>', verse) + s[j:]
+        ch['paras'] = s.split('\n')
+
+def apply_note_corrections(sl, n, h):
+    for c in CORR:
+        if c['book'] == sl and c.get('note') == n:
+            gap = r'(?:<[^>]+>)*'      # the words can stand in several pieces
+            m = re.findall(gap.join(re.escape(html.escape(x, quote=False)) for x in c['from']), h)
+            assert len(m) == 1, ('author correction not found once', c)
+            h = h.replace(m[0], html.escape(c['to'], quote=False))
+    return h
 
 frag_used = {}
 for name, b in D.items():
@@ -53,7 +78,7 @@ for name, b in D.items():
             if toks is None: continue
             h = join_runs(toks)
             h = re.sub(r'\x00(\d+)\x00', r'<sup>\1</sup>', h)
-            h = refs.link(h, name, c['n'])
+            h = refs.link(apply_note_corrections(sl, n, h), name, c['n'])
             notes.append([n, h])
         c['notes'] = notes
         del c['refs']

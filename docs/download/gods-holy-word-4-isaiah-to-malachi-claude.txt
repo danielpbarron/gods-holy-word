@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
 Plain-text edition for loading into an AI or other software
-Generated 2026-12-23 from https://holygods.org
+Generated 2026-12-24 from https://holygods.org
 File 4 of 6: Isaiah to Malachi, Claude's renderings
 
 WHO WROTE WHAT (read this first)
@@ -5564,7 +5564,7 @@ Web page: https://holygods.org/jeremiah/
 Title: Jeremiah[1]
 
 Footnotes to the title of Jeremiah (Claude's rendering, not Darwin Fish's):
-[1] This is the English title. The Hebrew name is יִרְמְיָהוּ (yirmeyâhu) “Jeremiahu,” “Yah lifts up” or “Yah establishes,” spelled as Darwin spells it in 2 Kings 23:31, “Hamutal daugher of Jeremiahu from Libnah.” The shorter form יִרְמְיָה (yirmeyâh) “Jeremiah” is used in chapters 27-29. In Matthew Darwin writes the Greek form, “Jeremiah the prophet” (Matthew 2:17).
+[1] This is the English title. The Hebrew name is יִרְמְיָהוּ (yirmeyâhu) “Jeremiahu,” “Yah lifts up” or “Yah establishes,” spelled as Darwin spells it in 2 Kings 23:31, “Hamutal daughter of Jeremiahu from Libnah.” The shorter form יִרְמְיָה (yirmeyâh) “Jeremiah” is used in chapters 27-29. In Matthew Darwin writes the Greek form, “Jeremiah the prophet” (Matthew 2:17).
 
 Introduction to Claude's rendering of Jeremiah:
 
@@ -7353,7 +7353,7 @@ Jeremiah 18:23 Yet you, Yehvah, know
 
 Footnotes to Jeremiah 18 (Claude's rendering, not Darwin Fish's):
 [1] (Jeremiah 18:3) Written והנהו; read וְהִנֵּה (vehinnê). The written form reads “and behold him,” the reading “and behold, he.” הָאָבְנָיִם (hâ'ovnâyim) “the two stones,” the potter's wheel.
-[2] (Jeremiah 18:6) הַיּוֹצֵר (hayyotsêr) “the potter,” the “former,” the verb of Genesis 2:7 (Darwin), “And Yehvah Gods formed the man.” Compare Isaiah 64:8 and Romans 9:21 (Darwin), “does not the potter have authority over the clay, out of the same lump, to make the one indeed for honor, and the one for dishonor?”
+[2] (Jeremiah 18:6) הַיּוֹצֵר (hayyotsêr) “the potter,” the “former,” the verb of Genesis 2:7 (Darwin), “And Yehvah Gods formed the man.” Compare Isaiah 64:8 and Romans 9:21 (Darwin), “does not the potter have authority over the clay, out of the same lump, to make the one indeed a vessel for honor, and the one for dishonor?”
 [3] (Jeremiah 18:8) Compare Jonah 3:10.
 [4] (Jeremiah 18:10) Written הרעה; read הָרַע (hâra`), “the bad” against “bad.”
 [5] (Jeremiah 18:11) “I am forming” (KJV “I frame”), יוֹצֵר (yotsêr), the same word as “potter.”
@@ -7386,7 +7386,7 @@ Jeremiah 19:15 “Thus says Yehvah of hosts, Gods of Israel: ‘Behold, I am bri
 
 Footnotes to Jeremiah 19 (Claude's rendering, not Darwin Fish's):
 [1] (Jeremiah 19:2) Written החרסות; read הַחַרְסִית (hacharsiyt), two spellings of “the Potsherd Gate” (so NAS; KJV “the east gate”; YLT “the gate of the pottery”).
-[2] (Jeremiah 19:3) 2 Kings 21:12 (Darwin), “Behold, I am bringing bad upon Jerusalem and Judah, that whoever hears of it his ears will tingle.” Compare 1 Samuel 3:11.
+[2] (Jeremiah 19:3) 2 Kings 21:12 (Darwin), “Behold, I am bringing bad upon Jerusalem and Judah, that whoever hears of it both his ears will tingle.” Compare 1 Samuel 3:11.
 [3] (Jeremiah 19:6) Repeating 7:31-32.
 [4] (Jeremiah 19:7) וּבַקֹּתִי (uvaqqotiy) “and I will make void,” a play on בַקְבֻּק (vaqbuq) “flask” in verse 1, the sound of pouring out.
 [5] (Jeremiah 19:9) The curse of Deuteronomy 28:53 (Darwin), “And you will eat the fruit of your belly, flesh of your sons and your daughters ... in the siege and in the distress which your enemy distresses you.” Compare Lamentations 4:10.
@@ -7897,7 +7897,7 @@ Footnotes to Jeremiah 26 (Claude's rendering, not Darwin Fish's):
 [5] (Jeremiah 26:15) Compare Matthew 23:35 (Darwin), “so that it may come upon you, all righteous blood shed upon the earth,” and Matthew 27:25.
 [6] (Jeremiah 26:18) Written מיכיה; read מִיכָה (miykhâh), the longer form Michaiah. The words are Micah 3:12, the only place where one prophet quotes another by name. Morasheth Gath was a town in the lowland of Judah (Micah 1:14).
 [7] (Jeremiah 26:20) Town of Forests, Darwin's rendering of Kiriath Jearim, Joshua 9:17 (Darwin), “Gibeon, and the Chephirah and Beeroth and Town of Forests.”
-[8] (Jeremiah 26:22) Elnathan was likely Jehoiakim's father-in-law, 2 Kings 24:8 (Darwin), “And his mother's name was Nehushta daugher of Elnathan from Jerusalem.” Compare 36:12, 25. Achbor is in 2 Kings 22:12.
+[8] (Jeremiah 26:22) Elnathan was likely Jehoiakim's father-in-law, 2 Kings 24:8 (Darwin), “And his mother's name was Nehushta daughter of Elnathan from Jerusalem.” Compare 36:12, 25. Achbor is in 2 Kings 22:12.
 [9] (Jeremiah 26:23) Compare Matthew 23:37 (Darwin), “Jerusalem, Jerusalem, the one who kills the prophets and stones those sent to her!”
 [10] (Jeremiah 26:24) 2 Kings 22:12 (Darwin), “and Ahikam son of Rock Badger.” Rock Badger is Darwin's rendering of Shaphan, Josiahu's scribe. Ahikam's son Gedaliahu later protected Jeremiahu too (39:14, 40:5).
 
@@ -8298,7 +8298,7 @@ Jeremiah 31:40 And the whole valley of the dead bodies and of the ashes, and all
 Footnotes to Jeremiah 31 (Claude's rendering, not Darwin Fish's):
 [1] (Jeremiah 31:3) Compare John 6:44 and Hosea 11:4.
 [2] (Jeremiah 31:5) וְחִלֵּלוּ (vechillêlu) “and treat as common” (KJV “shall eat them as common things”), eating the fruit after the years of the law (Leviticus 19:23-25).
-[3] (Jeremiah 31:9) Exodus 4:22 (Darwin), “Israel is my firstborn.” Ephraim was set before Manasseh (Genesis 48:19-20).
+[3] (Jeremiah 31:9) Exodus 4:22 (Darwin), “Israel is my son, my firstborn.” Ephraim was set before Manasseh (Genesis 48:19-20).
 [4] (Jeremiah 31:12) Compare Isaiah 58:11 and Revelation 7:16-17.
 [5] (Jeremiah 31:15) Matthew 2:17-18 (Darwin), “Then was fulfilled what was spoken by Jeremiah the prophet saying, ‘A voice was heard in Ramah, lamentation and weeping and great mourning, Rachel weeping for her children, and not wanting to be comforted, because they are not.’” Rachel was buried near Bethlehem, Genesis 35:19 (Darwin), “So Rachel died, and she was buried on the way to Ephrath, that is House of Bread.” Ramah is where the captives were gathered (40:1).
 [6] (Jeremiah 31:20) Compare Hosea 11:8 and Luke 15:20.
@@ -9969,7 +9969,7 @@ Footnotes to Jeremiah 52 (Claude's rendering, not Darwin Fish's):
 [1] (Jeremiah 52:1) This chapter follows 2 Kings 24:18-25:30, and Darwin's wording is used wherever the Hebrew is the same, as 2 Kings 24:18 (Darwin), “Zedekiahu was a son of twenty one years when he reigned, and he reigned eleven years in Jerusalem.” Verses 28-30 are not in Kings, and verses 22-26 of 2 Kings 25 (the account of Gedaliahu) are not here; that account is told at length in chapters 40-41. The LXX lacks verses 2-3 and 28-30. Written חמיטל; read חֲמוּטַל (chamutal).
 [2] (Jeremiah 52:2) 2 Kings 24:19 (Darwin), “And he did the bad in Yehvah's eyes according to all that Jehoiakim did.”
 [3] (Jeremiah 52:3) 2 Kings 24:20 (Darwin), “Because of Yehvah's anger it was in Jerusalem and in Judah until he cast them out from before his face. And Zedekiahu rebelled against Babel's king.”
-[4] (Jeremiah 52:4) 2 Kings 25:1 (Darwin), “Nebuchadnezzar Babel's king came, he and all his army, against Jerusalem. And he built a siege wall around her.” Here the Hebrew adds “and they encamped against her.” Compare 39:1.
+[4] (Jeremiah 52:4) 2 Kings 25:1 (Darwin), “Nebuchadnezzar Babel's king came, he and all his army, against Jerusalem and encamped against her. And he built a siege wall around her.” Here the Hebrew has “and they encamped against her.” Compare 39:1.
 [5] (Jeremiah 52:5) 2 Kings 25:2 (Darwin), “So, the city came under siege until the eleventh year to king Zedekiahu.”
 [6] (Jeremiah 52:6) 2 Kings 25:3 (Darwin), “On the ninth of the month, and the famine was severe in the city, and the people of the land had no food.” Jeremiah supplies “in the fourth month,” as 39:2.
 [7] (Jeremiah 52:7) עֲרָבָה (aravah), the Arabah, the rift valley of the Jordan. 2 Kings 25:4 (Darwin), “the gate between the walls that were by the king's garden, and the Chaldeans by the city roundabout, and he went the way of the plain.”
@@ -12203,7 +12203,7 @@ Ezekiel 24:26 that on that day one who escapes will come to you to cause you to 
 Ezekiel 24:27 On that day your mouth will be opened to the one who escaped, and you shall speak and no longer be mute. Thus you shall be a sign to them, and they shall know that I am Yehvah.”[12]
 
 Footnotes to Ezekiel 24 (Claude's rendering, not Darwin Fish's):
-[1] (Ezekiel 24:1) January 588 BC, the day the siege of Jerusalem began, 2 Kings 25:1 (Darwin), “in the nineth year to his reign in the tenth month on the tenth of the month, Nebuchadnezzar Babel's king came, he and all his army, against Jerusalem.” Also Jeremiah 52:4.
+[1] (Ezekiel 24:1) January 588 BC, the day the siege of Jerusalem began, 2 Kings 25:1 (Darwin), “in the ninth year to his reign in the tenth month on the tenth of the month, Nebuchadnezzar Babel's king came, he and all his army, against Jerusalem.” Also Jeremiah 52:4.
 [2] (Ezekiel 24:2) Written כתוב (kâtôv), the infinitive; read כְּתָב (ketâv) “write!” סָמַךְ (sâmakh) “laid siege,” word for word “leaned upon.”
 [3] (Ezekiel 24:3) Verses 3-5 are a work song of the cook, set in lines. The pot is Jerusalem, as 11:3, 7.
 [4] (Ezekiel 24:5) “Pile the bones under it” (KJV “burn also the bones under it”; NAS “pile wood under the pot”) is perhaps “pile the wood,” reading הָעֵצִים (hâ`êtsîym) for הָעֲצָמִים (hâ`atsâmîym), as verse 10.
@@ -12510,7 +12510,7 @@ Footnotes to Ezekiel 28 (Claude's rendering, not Darwin Fish's):
 [1] (Ezekiel 28:2) אֵל ('êl) “God,” singular, and אֱלֹהִים ('elohîym) “Gods,” plural, set side by side. Compare Acts 12:22-23 (Darwin), “‘Voice of a God and not a man!’ And Immediately a messenger of Lord struck him, because he did not give glory to the God,” and 2 Thessalonians 2:4. The ruler in 587 BC was Ithobaal III.
 [2] (Ezekiel 28:3) Written מדנאל (midân'êl) “than Danel”; read מִדָּנִיֵּאל (midânîyyê'l) “than Daniel,” as 14:14. Daniel's wisdom was known in Babel, Daniel 1:20; 2:48.
 [3] (Ezekiel 28:10) To die uncircumcised was to die in disgrace. The Phoenicians practiced circumcision, so this was a shame to them. Compare 31:18; 32:19-32.
-[4] (Ezekiel 28:12) The lament speaks to the king of Tyre in words that go beyond any man: he was in Eden, an anointed cherub, perfect until iniquity was found in him, and cast out from the mountain of Gods. He was “in Eden, the garden of Gods” (verse 13), which Yehvah planted on the earth after making it (Genesis 2:8, Darwin, “And Yehvah Gods planted a garden in Eden”), so his iniquity was found after the six days of creation, not before them. Compare Luke 10:18 (Darwin), “I was watching Satan fall as lightening out of the heaven.” See Fred Price <https://holygods.org/atc/fredprice/#ii-fables-2-timothy-4-4>, section II, and The Pearls <https://holygods.org/atc/pearls/#i-lies-about-lucifer>, section I. חוֹתֵם תָּכְנִית (chotêm tokhniyt) “the seal of perfection,” or “the signet of the pattern.”
+[4] (Ezekiel 28:12) The lament speaks to the king of Tyre in words that go beyond any man: he was in Eden, an anointed cherub, perfect until iniquity was found in him, and cast out from the mountain of Gods. He was “in Eden, the garden of Gods” (verse 13), which Yehvah planted on the earth after making it (Genesis 2:8, Darwin, “And Yehvah Gods planted a garden in Eden”), so his iniquity was found after the six days of creation, not before them. Compare Luke 10:18 (Darwin), “I was watching Satan fall as lightning out of the heaven.” See Fred Price <https://holygods.org/atc/fredprice/#ii-fables-2-timothy-4-4>, section II, and The Pearls <https://holygods.org/atc/pearls/#i-lies-about-lucifer>, section I. חוֹתֵם תָּכְנִית (chotêm tokhniyt) “the seal of perfection,” or “the signet of the pattern.”
 [5] (Ezekiel 28:13) Genesis 2:8 (Darwin), “And Yehvah Gods planted a garden in Eden.” The nine stones are nine of the twelve stones of the high priest's breastpiece, named as Darwin names them in Exodus 28:17-20 (Darwin), “a row of sardius, topaz, and emerald ... turquoise, sapphire, and a diamond ... beryl, and onyx, and jasper.” The LXX lists all twelve. תֻּפֶּיךָ וּנְקָבֶיךָ (tuppeykhâ uneqâveykhâ) “your timbrels and your settings” (KJV “thy tabrets and of thy pipes”), of uncertain meaning; or “your settings and your sockets.”
 [6] (Ezekiel 28:14) אַתְּ ('at) “you,” here with a feminine form; the LXX reads “with,” אֶת ('et): “With the cherub I set you.” “Who covers,” as the cherubs over the ark, Exodus 25:20 (Darwin), “and the wings of the cherubs shall be spread out above covering with their wings over the propitiatory.”
 [7] (Ezekiel 28:16) Compare Genesis 3:24 (Darwin), “So he cast out the man and caused cherubs, and the flaming turning sword, to dwell east of the garden of Eden.”
@@ -13345,7 +13345,7 @@ Footnotes to Ezekiel 41 (Claude's rendering, not Darwin Fish's):
 [9] (Ezekiel 41:12) “The separate place”: גִּזְרָה (gizrâh), a yard cut off behind the temple. “Toward the west” is literally “the way of the sea.”
 [10] (Ezekiel 41:15) Written ואתוקיהא; read וְאַתִּיקֶיהָא (ve'attîyqêyhâ'), “and its galleries.” The meaning of אַתִּיק ('attîyq) is uncertain: terraces, galleries, or recesses.
 [11] (Ezekiel 41:17) “By measure”: perhaps “measured spaces,” the panels of carving in verse 18.
-[12] (Ezekiel 41:18) 1 Kings 6:29 (Darwin), “And he carved all the walls with engravings, carvings of cherubs, and palm trees, and blossoming flowers within and without.” The cherubs of chapters 1 and 10 had four faces; here two are seen.
+[12] (Ezekiel 41:18) 1 Kings 6:29 (Darwin), “And he carved all the walls of the house with engravings, carvings of cherubs, and palm trees, and blossoming flowers within and without.” The cherubs of chapters 1 and 10 had four faces; here two are seen.
 [13] (Ezekiel 41:20) The word “the temple” has dots over its letters in the Hebrew, a scribal mark of doubt.
 [14] (Ezekiel 41:21) “Doorposts”: מְזוּזָה (mezûzâh), Darwin's “doorposts,” 1 Kings 6:33.
 [15] (Ezekiel 41:22) The LXX adds “and two cubits wide,” and reads “its base” for the second “its length.” Exodus 30:1 (Darwin), “And you shall make an incense altar for incense. You shall make it of acacia wood.” Exodus 25:30 (Darwin), “And you shall put upon the table the presence bread before me always.” Compare Malachi 1:7, 12, “The table of Yehvah,” “The table of my Lords.”
@@ -13487,7 +13487,7 @@ Footnotes to Ezekiel 44 (Claude's rendering, not Darwin Fish's):
 [2] (Ezekiel 44:3) “Prince”: נָשִׂיא (nâsîy'). Compare 34:24; 37:25; 46:2, 8.
 [3] (Ezekiel 44:5) Written תורתו; read תּוֹרֹתָיו (torotâyv).
 [4] (Ezekiel 44:6) “The rebellious” is מֶרִי (merîy), “rebellion,” as in 2:7. The LXX has “the rebellious house.”
-[5] (Ezekiel 44:7) Genesis 17:14 (Darwin), “And a forskinned male who is not circumcised in the flesh of his foreskin, that soul will be cut off from his people. He has broken my covenant.” Deuteronomy 10:16 (Darwin), “So, circumcise the foreskin of your heart.” Compare Romans 2:28-29. The LXX and others read “you broke.”
+[5] (Ezekiel 44:7) Genesis 17:14 (Darwin), “And a foreskinned male who is not circumcised in the flesh of his foreskin, that soul will be cut off from his people. He has broken my covenant.” Deuteronomy 10:16 (Darwin), “So, circumcise the foreskin of your heart.” Compare Romans 2:28-29. The LXX and others read “you broke.”
 [6] (Ezekiel 44:10) The Levites who went astray will bear their iniquity and their shame in the house to come (verses 10-13). See Once In Hell, Always In Hell? <https://holygods.org/atc/hell2/#ii-temple-shame-service>, section II.
 [7] (Ezekiel 44:11) Numbers 18:3 (Darwin), “And they shall keep your charge and the charge of all of the tent, indeed to the utensils of the holy place, and to the altar they shall not come near.”
 [8] (Ezekiel 44:12) “Lifted my hand” is the gesture of an oath, as 20:5-6.
@@ -14417,7 +14417,7 @@ Footnotes to Daniel 9 (Claude's rendering, not Darwin Fish's):
 [1] (Daniel 9:1) About 539-538 B.C. This Ahasuerus is not the king of Esther. Compare 5:31.
 [2] (Daniel 9:2) Jeremiah 25:11-12; 29:10 (this series). 2 Chronicles 36:21 (this series) joins them to the land's sabbaths, Leviticus 26:34 (Darwin), “Then the land will enjoy its sabbaths all the days of its desolation.” Chapter 9 is the only chapter of Daniel that uses the name יְהוָה (yehvâh), “Yehvah.”
 [3] (Daniel 9:3) “My Lords the Gods”: אֲדֹנָי הָאֱלֹהִים ('adonây hâ'elohiym). Darwin's Appendix: “the most common and often used word in the OT for ‘Lord’ in reference to God is literally in the Hebrew, ‘my Lords,’ … It is a plural noun with the singular pronominal suffix ‘my’ at the end of it.” He names Daniel 9:7, 15-16, and 19 among its places.
-[4] (Daniel 9:4) “O” is אָנָּא ('ânnâ'), as Exodus 32:31 (Darwin), “Oh this people have sinned a great sin.” Deuteronomy 7:9 (Darwin), “the faithful God, keeping the covenant and the lovingkindess to those who love him and keep his commandments.” Deuteronomy 7:21 (Darwin), “a great and fearful God.” Compare Nehemiah 1:5 (this series).
+[4] (Daniel 9:4) “O” is אָנָּא ('ânnâ'), as Exodus 32:31 (Darwin), “Oh this people have sinned a great sin.” Deuteronomy 7:9 (Darwin), “the faithful God, keeping the covenant and the lovingkindness to those who love him and keep his commandments.” Deuteronomy 7:21 (Darwin), “a great and fearful God.” Compare Nehemiah 1:5 (this series).
 [5] (Daniel 9:5) Written והרשענו (vehirsha`nû) “and we have done wickedly”; read הִרְשַׁעְנוּ (hirsha`nû) “we have done wickedly.” 1 Kings 8:47 (Darwin), “We have sinned and committed iniquity. We have committed wickedness.”
 [6] (Daniel 9:7) Leviticus 26:40 (Darwin), “And they will confess their iniquity, and the iniquity of their fathers in their unfaithfulness which they were unfaithful against me.”
 [7] (Daniel 9:11) Deuteronomy 29:20 (Darwin), “all the oath that is written in this book.” Deuteronomy 28:15 (Darwin), “so all these curses shall come upon you and overtake you.”
@@ -14468,7 +14468,7 @@ Footnotes to Daniel 10 (Claude's rendering, not Darwin Fish's):
 [2] (Daniel 10:2) Literally “three sevens of days,” as against the sevens of years in 9:24.
 [3] (Daniel 10:4) חִדָּקֶל (chiddeqel), “Tigris” (so NAS; KJV, YLT “Hiddekel”), Genesis 2:14 (Darwin), “And the name of the third river is Tigris.” Darwin's footnote there notes that it “is also mentioned in Daniel 10:4.” The Passover month; compare Exodus 12:18.
 [4] (Daniel 10:5) Compare Ezekiel 9:2 (this series), “one man in their midst was clothed in linen,” and Revelation 1:13 (this series), “one like son of man, clothed with a robe reaching to the feet, and girded about the breasts with a golden belt.” Uphaz, as Jeremiah 10:9 (this series).
-[5] (Daniel 10:6) “Beryl”: תַּרְשִׁישׁ (tarshîysh), as the stone of Exodus 28:20 (Darwin), “The forth row shall be beryl, and onyx, and jasper.” Compare Ezekiel 1:16, 27 and Revelation 1:14-15 (this series), “his eyes as a flame of fire, and his feet like fine bronze, as having been refined in a furnace, and his voice as a voice of many waters.”
+[5] (Daniel 10:6) “Beryl”: תַּרְשִׁישׁ (tarshîysh), as the stone of Exodus 28:20 (Darwin), “The fourth row shall be beryl, and onyx, and jasper.” Compare Ezekiel 1:16, 27 and Revelation 1:14-15 (this series), “his eyes as a flame of fire, and his feet like fine bronze, as having been refined in a furnace, and his voice as a voice of many waters.”
 [6] (Daniel 10:7) Compare Acts 9:7 (Darwin), “And the men who were traveling with him stood speechless, hearing indeed the voice and seeing no one.”
 [7] (Daniel 10:9) Matthew 17:6 (Darwin), “And when the disciples heard, they fell on their face and were greatly afraid.” Compare 8:18.
 [8] (Daniel 10:11) “Greatly loved,” as 9:23.
@@ -15358,7 +15358,7 @@ Hosea 11:12 [10] Ephraim has surrounded me with lies,
     and with the Holy Ones Who is faithful.[11]
 
 Footnotes to Hosea 11 (Claude's rendering, not Darwin Fish's):
-[1] (Hosea 11:1) Matthew 2:15 (Darwin), “And he was there until the end of Herod, that it might be fulfilled what was spoken by the Lord through the prophet, saying, “Out of Egypt I called my son.”” Exodus 4:22 (Darwin), “Thus says Yehvah, “Israel is my firstborn.” The LXX reads “I called his children.” See Two Virgin Births <https://holygods.org/atc/twovirginbirths/>.
+[1] (Hosea 11:1) Matthew 2:15 (Darwin), “And he was there until the end of Herod, that it might be fulfilled what was spoken by the Lord through the prophet, saying, “Out of Egypt I called my son.”” Exodus 4:22 (Darwin), “Thus says Yehvah, “Israel is my son, my firstborn.” The LXX reads “I called his children.” See Two Virgin Births <https://holygods.org/atc/twovirginbirths/>.
 [2] (Hosea 11:2) “As they called them,” the prophets called them (verse 7; 2 Kings 17:13). The LXX reads “As I called them, so they went from my face.”
 [3] (Hosea 11:3) Deuteronomy 1:31 (Darwin), “just as a man carries his son.” Exodus 15:26 (Darwin), “for I am Yehvah who heals you.”
 [4] (Hosea 11:4) “Cords of a man,” such as a man leads with, and not as cattle are driven. Compare John 12:32 (Darwin), “And I, if I am lifted up from the earth, I will drag all to myself.”
@@ -15435,7 +15435,7 @@ Footnotes to Hosea 12 (Claude's rendering, not Darwin Fish's):
 [10] (Hosea 12:9) Exodus 20:2 (Darwin), “I am Yehvah your Gods who brought you out from the land of Egypt from the house slavery.” The appointed feast is the feast of huts, Leviticus 23:42 (Darwin), “In huts you shall dwell seven days.”
 [11] (Hosea 12:10) “Give parables” (KJV “used similitudes”) is אֲדַמֶּה ('adammeh), “I liken,” “I use likenesses.” Compare Hebrews 1:1 (this series), “In many portions and in many ways long ago the God, having spoken to the fathers in the prophets.”
 [12] (Hosea 12:11) “Heaps” is גַּלִּים (gallîym), a play on Gilgal and on Galeed in Gilead, Genesis 31:48 (Darwin), “This heap is a witness between me and you today.” Therefore, its name was called Galeed.”
-[13] (Hosea 12:12) Genesis 28:5 (Darwin), “and he went to Padan Aram.” Genesis 29:20 (Darwin), “So Jacob served seven years for Rachel, and in his love for her, they were in his eyes as a few days.” Genesis 31:41 (Darwin), “I served you 14 years fo[r] your daughters and six years for your flock.”
+[13] (Hosea 12:12) Genesis 28:5 (Darwin), “and he went to Padan Aram.” Genesis 29:20 (Darwin), “So Jacob served seven years for Rachel, and in his love for her, they were in his eyes as a few days.” Genesis 31:41 (Darwin), “I served you 14 years for your daughters and six years for your flock.”
 [14] (Hosea 12:13) The prophet is Moses, Deuteronomy 18:15 (Darwin), “Yehvah your Gods shall raise up a prophet from your midst from your brethren like me. You shall listen to him.” “Kept” (KJV “was he preserved”; YLT “watched”) is נִשְׁמָר (nishmâr), the verb of verse 12, “he kept sheep.” Compare Deuteronomy 34:10.
 [15] (Hosea 12:14) “His Lords” (KJV “his Lord”) is אֲדֹנָיו ('adônâyv), the plural of majesty, as in Darwin's “my Lords” (Judges 6:22).
 
@@ -16164,7 +16164,7 @@ Amos 3:15 And I will strike the winter house with the summer house;
     says Yehvah.[9]
 
 Footnotes to Amos 3 (Claude's rendering, not Darwin Fish's):
-[1] (Amos 3:2) “Known,” chosen and cared for, as Genesis 18:19 (Darwin), “For I have known him in order that he might command his sons and daughters after him,” and Deuteronomy 7:6 (Darwin), “Yehvah your Gods has chosen in you to be for him for a people a special treasure from all the peoples who are upon the face of the ground.” “All the families of the ground,” as in Genesis 12:3 and in Genesis 28:14 (Darwin), “and in you and in your seed all the families of the earth shall be blessed.” Luke 12:48 (Darwin), “And to everyone to whom much was given, much shall be sought from him.”
+[1] (Amos 3:2) “Known,” chosen and cared for, as Genesis 18:19 (Darwin), “For I have known him in order that he might command his sons and his house after him,” and Deuteronomy 7:6 (Darwin), “Yehvah your Gods has chosen in you to be for him for a people a special treasure from all the peoples who are upon the face of the ground.” “All the families of the ground,” as in Genesis 12:3 and in Genesis 28:14 (Darwin), “and in you and in your seed all the families of the earth shall be blessed.” Luke 12:48 (Darwin), “And to everyone to whom much was given, much shall be sought from him.”
 [2] (Amos 3:3) “Agreed to meet” (KJV “agreed”; NAS “have made an appointment”; YLT “have not met”) is נוֹעָדוּ (nô`âdû), “met by appointment.” The LXX reads “unless they know each other.”
 [3] (Amos 3:6) רָעָה (râ`âh) “bad” (KJV “evil”; NAS “a calamity”), the common word for evil, as Isaiah 45:7 (this series), “I make peace and create bad,” and Lamentations 3:38, “Is it not from the mouth of the Most High that the bad and the good go out?” Compare Deuteronomy 32:39 (Darwin), “I kill and I make alive. I strike and I heal.” See MacArthur Wars Against The Truth <https://holygods.org/atc/macwars/#i-the-cause-of-evil>, section I, and Calvinism & Arminianism, Neither Are In The Truth <https://holygods.org/atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend>, section I.
 [4] (Amos 3:7) Genesis 18:17 (Darwin), “And Yehvah said, “Shall I hide from Abraham what I am doing.” John 15:15 (Darwin), “but I have called you friends, because all things that I heard from my father I made known to you.” “Secret” is סוֹד (sôd), the counsel of a close circle, as Jeremiah 23:18, 22 (this series).
@@ -17629,7 +17629,7 @@ Footnotes to Nahum 1 (Claude's rendering, not Darwin Fish's):
 [2] (Nahum 1:1) נַחוּם (nachum) “Nahum” (= comfort) - only here.
 [3] (Nahum 1:1) “Burden” is מַשָּׂא (massâ'), the word lifted up against a nation, as Isaiah 13:1 (this series). Nineveh, Genesis 10:11 (Darwin), “From that land he went to Assyria and built Nineveh.” A hundred years and more after Dove preached there (Jonah 3:5, this series), Nineveh had returned to its evil. “The Elkoshite,” from Elkosh, a place not known for certain.
 [4] (Nahum 1:2) Exodus 20:5 (Darwin), “because I am Yehvah your Gods, a jealous God.” Deuteronomy 32:41 (Darwin), “I will return vengeance to my foes and recompense to those who hate me.” Romans 12:19 (Darwin), “For it has been written, “Vengeance is mine. I will repay,” says Lord.” “An owner of wrath” is בַּעַל חֵמָה (ba`al chêmâh), one who has wrath at his command. Verses 2-8 follow, in part, the order of the Hebrew alphabet, from א to כ.
-[5] (Nahum 1:3) Written וגדול; read וּגְדָל (ugedâl). Exodus 34:6-7 (Darwin), “slow to anger, and abounding in kindness and truth, keeping kindness for thousands, forgiving iniquity and transgression and sin, and by no means acquiting.” Compare Jonah 4:2 (this series), where the same words are spoken of his mercy to Nineveh.
+[5] (Nahum 1:3) Written וגדול; read וּגְדָל (ugedâl). Exodus 34:6-7 (Darwin), “slow to anger, and abounding in kindness and truth, keeping kindness for thousands, forgiving iniquity and transgression and sin, and by no means acquitting.” Compare Jonah 4:2 (this series), where the same words are spoken of his mercy to Nineveh.
 [6] (Nahum 1:4) Exodus 14:21 (Darwin), “and he made the sea into dry ground and the waters were divided.” Matthew 8:26 (Darwin), “he rebuked the winds and the sea, and there was a great calm.”
 [7] (Nahum 1:5) Exodus 19:18 (Darwin), “And the whole mountain trembled exceedingly!” Micah 1:4 (this series).
 [8] (Nahum 1:6) Joel 2:11 (this series). Revelation 6:17 (this series), “Because the great day of his anger has come, and who is able to stand?” Deuteronomy 4:24 (Darwin), “For Yehvah your Gods is a consuming fire, a jealous God.”
@@ -18442,7 +18442,7 @@ Footnotes to Zephaniah 3 (Claude's rendering, not Darwin Fish's):
 [9] (Zephaniah 3:12) Luke 1:52 (Darwin), “He has brought down rulers from thrones, and exalted the lowly.” Matthew 5:3 (Darwin), “Blessed are the poor in spirit.”
 [10] (Zephaniah 3:13) Revelation 14:5 (this series), “And no lie was found in their mouth, for they are blameless.” Romans 11:5 (Darwin), “So then, also in the now time has a remnant been according to election.” Micah 4:4 (this series), “and none shall make them afraid.”
 [11] (Zephaniah 3:15) John 1:49 (Darwin), “Rabbi, you are the son of God! You are the king of Israel!” Zechariah 9:9.
-[12] (Zephaniah 3:17) Deuteronomy 30:9 (Darwin), “For Yehvah will return to rejoice over you for good, just as he rejoiced over your fathers.” “He will be silent in his love” (KJV “he will rest in his love”; NAS “He will be quiet in His love”; YLT “He doth work in His love”) is יַחֲרִישׁ בְּאַהֲבָתוֹ (yachariysh be'ahavâto), resting in his love; the LXX reads “he will renew you in his love.” Luke 15:10 (Darwin), “there is joy in the presense of the messengers of God upon one sinner who repents.”
+[12] (Zephaniah 3:17) Deuteronomy 30:9 (Darwin), “For Yehvah will return to rejoice over you for good, just as he rejoiced over your fathers.” “He will be silent in his love” (KJV “he will rest in his love”; NAS “He will be quiet in His love”; YLT “He doth work in His love”) is יַחֲרִישׁ בְּאַהֲבָתוֹ (yachariysh be'ahavâto), resting in his love; the LXX reads “he will renew you in his love.” Luke 15:10 (Darwin), “there is joy in the presence of the messengers of God upon one sinner who repents.”
 [13] (Zephaniah 3:18) The verse is hard; “those who grieve for the appointed feast” (KJV “them that are sorrowful for the solemn assembly”) are those cut off from the feasts in exile, Lamentations 1:4 (this series).
 [14] (Zephaniah 3:19) Micah 4:6-7 (this series), “I will gather the lame, and I will assemble the outcast.” Deuteronomy 26:19 (Darwin), “And to set you most high above all the nations which he made, for praise, for a name, for beauty.”
 [15] (Zephaniah 3:20) Deuteronomy 30:3-4 (Darwin), “so Yehvah your Gods will return your captives and have mercy on you… If there be one of your banished at the end of the heavens, from there Yehvah your Gods will gather you.”
