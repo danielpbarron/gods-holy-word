@@ -40,6 +40,8 @@ import page_buttons
 print('pages with the button row updated:', page_buttons.apply_all())
 print('search data (verses, articles):', search_index.build())
 print('closest-in-meaning search:', search_index.behind())
+import newest
+print('articles new to the Articles list:', newest.apply())
 import ai_files
 print('files for AI written:', ai_files.build())
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs')
