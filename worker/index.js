@@ -27,6 +27,7 @@ export default {
     const p = url.pathname;
     try {
       if (p.startsWith('/img/previews/')) return await preview(req, url, env);
+      if (p.startsWith('/claude/') && p.endsWith('.mp3')) return await sound(req, env);
       if (p === '/api/trackbacks') return await apiList(url, env);
       if (p.startsWith('/trackback/')) return await trackback(req, url, env);
       if (p === '/webmention') return await webmention(req, url, env);
@@ -48,6 +49,32 @@ async function preview(req, url, env) {
   const old = url.pathname.match(/^(.+)-[0-9a-f]{10}\.jpg$/);
   if (res.status !== 404 || !old) return res;
   return env.ASSETS.fetch(new Request(new URL(old[1] + '.jpg', url), req));
+}
+
+// ---------- clips of quotes ----------
+
+// iPhones, iPads and Safari play sound only from a server that answers requests for a part of the file ("Range"), and
+// Cloudflare's plain files don't: they always come whole. The clips are short, so the part is cut out here.
+async function sound(req, env) {
+  const whole = new Headers(req.headers);
+  whole.delete('range');
+  const res = await env.ASSETS.fetch(new Request(req.url, { method: req.method, headers: whole }));
+  if (res.status !== 200) return res;
+  const headers = new Headers(res.headers);
+  headers.set('accept-ranges', 'bytes');
+  const want = /^bytes=(\d*)-(\d*)$/.exec(req.headers.get('range') || '');
+  if (req.method !== 'GET' || !want || (!want[1] && !want[2])) return new Response(res.body, { status: 200, headers });
+  const all = await res.arrayBuffer(), size = all.byteLength;
+  let from = want[1] ? Number(want[1]) : Math.max(0, size - Number(want[2]));      // "-500" is the last 500 bytes
+  let to = want[1] && want[2] ? Math.min(Number(want[2]), size - 1) : size - 1;
+  headers.delete('content-encoding');
+  if (from >= size || to < from) {
+    headers.set('content-range', `bytes */${size}`); headers.delete('content-length');
+    return new Response(null, { status: 416, headers });
+  }
+  headers.set('content-range', `bytes ${from}-${to}/${size}`);
+  headers.set('content-length', String(to - from + 1));
+  return new Response(all.slice(from, to + 1), { status: 206, headers });
 }
 
 // ---------- the article a ping is about ----------

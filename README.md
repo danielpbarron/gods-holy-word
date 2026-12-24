@@ -113,6 +113,17 @@ it on, and the files for it (`docs/data/orig/`) are loaded only then.
 - The matching of the words is Claude's, not Darwin Fish's, and the page says so. The counts in the word box ("how his books put
   it") are from the day the files were made.
 
+## Clips of quotes in the articles
+
+Quotes from shows in Claude's articles have a play button (`docs/play.js`), so a reader hears the words without leaving the page.
+The page itself only has a plain link with `data-clip="audio/<name>.mp3"`; the script puts the button there when the browser says it
+can play the clip, and follows the link when a clip doesn't start. So nobody sees a button that doesn't work.
+
+- `tools/play_clips.py` (run by `tools/cachebust.py`) marks the links. Links to a clip itself (`href="audio/..."`) are marked as they
+  are. Links to the show are looked up in `tools/claude_articles/play_clips.json` by address and by the words quoted, so **a changed or
+  new quote needs a line there and a clip in the article's `audio/` folder**; until then it keeps its plain link, and the tool prints it.
+- `sound` in `worker/index.js` serves the clips in parts, which iPhones and Safari need to play them.
+
 ## Search (`search/`)
 
 All searching happens in the reader's browser (`docs/search.js`). It loads the text of all verses and articles
