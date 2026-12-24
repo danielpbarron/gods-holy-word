@@ -55,6 +55,7 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .welcome .btns{margin:28px 0 0}
 @media(max-width:600px){.btns .btn{flex:1 1 130px;min-width:max-content}.btns .wide{flex-basis:100%}}
+@media(max-width:600px){.home .btns .btn:not(.wide){flex-basis:96px}}
 .home{max-width:820px;margin:0 auto;padding-top:34px}
 .home .btns{margin:16px 0 0}
 .find{display:flex;gap:6px}

@@ -2,7 +2,7 @@
 # hide verse numbers and footnote markers; on a chapter page also the Hebrew or Greek beside the English (docs/orig.js runs it). Every page with a title gets it except the home, welcome, search and 404 pages and
 # the exact copies of Darwin's files (tools/exact.py). docs/pagebar.js runs the last two buttons and carries the row into the
 # title bar when the page is scrolled; docs/mine.js runs the first two. The icons that look like text are drawn by style.css,
-# so the row adds no words to the page. On a chapter page the "Home / Proverbs 3" line is part of the row, left of the icons, and
+# so the row adds no words to the page. On a chapter page the "Books / Proverbs 3" line is part of the row, left of the icons, and
 # stays in the bar with them (Daniel 2026-12-23). Safe to run again. Run by tools/cachebust.py and tools/claude_articles/common.py;
 # tools/pages.py runs before it and writes its pages without the row.
 import glob, os, re
