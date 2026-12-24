@@ -5,9 +5,10 @@
 import os, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
+from bc_times import timed
 
 EP = 'https://basedcamppodcast.substack.com/p/does-genesis-argue-npcs-are-real'
-def at(words): return EP + '#:~:text=' + urllib.parse.quote(words, safe='')
+def at(words): return timed(EP + '#:~:text=' + urllib.parse.quote(words, safe=''))
 def bc(text, time, words=None):
     """A block quotation of the episode, linked to the place in its transcript."""
     return f'<blockquote class="tp"><p>{text} (<a href="{at(words or text)}">Based Camp, {time}</a>)</p></blockquote>'
