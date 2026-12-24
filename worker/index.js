@@ -26,6 +26,7 @@ export default {
     const url = new URL(req.url);
     const p = url.pathname;
     try {
+      if (p.startsWith('/img/previews/')) return await preview(req, url, env);
       if (p === '/api/trackbacks') return await apiList(url, env);
       if (p.startsWith('/trackback/')) return await trackback(req, url, env);
       if (p === '/webmention') return await webmention(req, url, env);
@@ -37,6 +38,17 @@ export default {
     return env.ASSETS.fetch(req);
   },
 };
+
+// ---------- link preview pictures ----------
+
+// Until December 24, 2026 a picture's name changed with its page (john-3-0123456789.jpg), and chat apps still hold those
+// addresses: they get the page's picture as it is today (tools/link_previews.py).
+async function preview(req, url, env) {
+  const res = await env.ASSETS.fetch(req);
+  const old = url.pathname.match(/^(.+)-[0-9a-f]{10}\.jpg$/);
+  if (res.status !== 404 || !old) return res;
+  return env.ASSETS.fetch(new Request(new URL(old[1] + '.jpg', url), req));
+}
 
 // ---------- the article a ping is about ----------
 
