@@ -1,5 +1,5 @@
 # The row of icon buttons above a page's title (Daniel 2026-12-23): bookmark, copy link, and, where the page has them, show or
-# hide verse numbers and footnote markers. Every page with a title gets it except the home, welcome, search and 404 pages and
+# hide verse numbers and footnote markers; on a chapter page also the Hebrew or Greek beside the English (docs/orig.js runs it). Every page with a title gets it except the home, welcome, search and 404 pages and
 # the exact copies of Darwin's files (tools/exact.py). docs/pagebar.js runs the last two buttons and carries the row into the
 # title bar when the page is scrolled; docs/mine.js runs the first two. The icons that look like text are drawn by style.css,
 # so the row adds no words to the page. On a chapter page the "Home / Proverbs 3" line is part of the row, left of the icons, and
@@ -13,6 +13,8 @@ NONE = {'index.html', 'home/index.html', 'search/index.html', '404.html'}
 # The reader's settings take effect before the text is drawn
 SETTINGS = ("<script>try{for(const k of['v','fn'])if(localStorage.getItem('ghw-hide-'+k)==='1')"
             "document.documentElement.classList.add('hide-'+k)}catch(e){}</script>\n")
+# the same for the original beside the English: the chapter isn't shown alone first (style.css, .wait-orig)
+WAIT = "<script>try{if(localStorage.getItem('ghw-orig')==='1')document.documentElement.classList.add('wait-orig')}catch(e){}</script>\n"
 SVG = ('<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" '
        'stroke-linejoin="round" aria-hidden="true"><path d="{}"/></svg>')
 MARK = SVG.format('M6.5 4h11v16L12 15.8 6.5 20z')
@@ -28,11 +30,21 @@ def button(cls, name, icon='', pref=''):
     return f'<button type="button" class="pb {cls}"{p} aria-label="{name}" title="{name}">{icon}</button>'
 
 
-def row(verses, notes, crumb=''):
+def original(html):
+    """The button for the Hebrew or Greek beside the English (docs/orig.js), on the chapters that have a file for it."""
+    m = re.search(r'<article class="chapter" data-page="([^"]+)-(\d+)"', html)
+    f = m and f'{D}/data/orig/{m[1]}/{m[2]}.json'
+    if not f or not os.path.exists(f):
+        return ''
+    lang = {'el': 'Greek', 'he': 'Hebrew', 'arc': 'Aramaic', 'both': 'Hebrew and Aramaic'}[re.match(r'\{"l":"(\w+)"', open(f, encoding='utf-8').read(20))[1]]
+    return f'<button type="button" class="pb pb-o{" gk" if lang == "Greek" else ""}" aria-pressed="false" aria-label="{lang} beside the English" title="{lang} beside the English"></button>'
+
+
+def row(verses, notes, crumb='', orig=''):
     return (f'<div class="pagerow toggles">{crumb}<div class="pagebtns" role="group" aria-label="This page">'
             + button('pb-mark', 'Bookmark this page', MARK) + button('pb-link', 'Copy link', LINK)
             + (button('pb-v', 'Verse numbers', '<i></i>', 'v') if verses else '')
-            + (button('pb-fn', 'Footnote markers', '<i></i>', 'fn') if notes else '') + '</div></div>')
+            + (button('pb-fn', 'Footnote markers', '<i></i>', 'fn') if notes else '') + orig + '</div></div>')
 
 
 def add(html):
@@ -40,15 +52,20 @@ def add(html):
     m = MINE.search(html)
     if not m or not TITLE.search(html):
         return html
-    verses, notes = '<span class="v" id=' in html, '<sup class="fn' in html
+    verses, notes, orig = '<span class="v" id=' in html, '<sup class="fn' in html, original(html)
     def put(t):
         crumb = CRUMB.search(t[1]) if '<article class="chapter"' in html else None
         if crumb:
-            return t[1].replace(crumb[0], '') + row(verses, notes, crumb[0]) + t[2]
+            return t[1].replace(crumb[0], '') + row(verses, notes, crumb[0], orig) + t[2]
         return t[1] + row(verses, notes) + t[2]
     html = TITLE.sub(put, html, count=1)
     if (verses or notes) and SETTINGS not in html:
         html = html.replace('<title>', SETTINGS + '<title>', 1)
+    if orig and WAIT not in html:
+        html = html.replace('<title>', WAIT + '<title>', 1)
+    if orig and 'orig.js' not in html:
+        m = MINE.search(html)
+        html = html[:m.start()] + f'<script src="{m[1]}orig.js"></script>\n' + html[m.start():]
     if 'pagebar.js' not in html:
         m = MINE.search(html)
         html = html[:m.start()] + f'<script src="{m[1]}pagebar.js"></script>\n' + html[m.start():]

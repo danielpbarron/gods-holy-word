@@ -22,6 +22,10 @@ function setCur(a) {
   if (all) { all.setAttribute('href', '#' + a.id); all.textContent = a.dataset.at; all.classList.add('cur'); return; }
   noteOf(a).querySelectorAll('.fnback a').forEach(x => x.classList.toggle('cur', ms.length > 1 && ms[x.dataset.i] === a));
 }
+// with the Hebrew or Greek beside the English (orig.js) the reader sees a copy of the text: the copy of a verse number or marker, and
+// the one that a copy is from
+const seen = x => (text.offsetParent ? null : app.querySelector(`.pairs [data-twin="${x.id}"]`)) || x;
+const real = x => x.dataset.twin ? document.getElementById(x.dataset.twin) : x;
 let pop = null, popFrom = null;
 function closePop() { if (pop) { pop.remove(); pop = null; } }
 app.addEventListener('click', e => {
@@ -29,7 +33,7 @@ app.addEventListener('click', e => {
   const a = e.target.closest('sup.fn a');
   if (a) {
     e.preventDefault();
-    closePop(); popFrom = a;
+    closePop(); popFrom = real(a);
     const note = noteOf(a).querySelector('div').cloneNode(true);
     note.querySelectorAll('.fnback').forEach(x => x.remove());
     // "This is 32:10 in the Hebrew text, which numbers ..."
@@ -46,7 +50,7 @@ app.addEventListener('click', e => {
   const back = e.target.closest('.notes a[data-back]');
   if (back) {
     e.preventDefault();
-    const s = document.getElementById(back.hash.slice(1));
+    const s = seen(document.getElementById(back.hash.slice(1)));
     app.querySelectorAll('sup.fn.on').forEach(x => x.classList.remove('on'));
     s.parentNode.classList.add('on');
     s.scrollIntoView({block: 'center'});
@@ -70,8 +74,8 @@ function verse(scroll) {
   app.querySelectorAll('span.v.on, .notes li.on').forEach(x => x.classList.remove('on'));
   const m = location.hash.split('~hl=')[0].match(/^#(\d+)(~fn)?$/), v = m && document.getElementById(m[1]);
   if (!v) return;
-  v.classList.add('on');
-  let to = v;
+  v.classList.add('on'); seen(v).classList.add('on');
+  let to = seen(v);
   if (m[2]) {
     // the markers between this verse's number and the next
     const all = [...text.querySelectorAll('span.v, sup.fn a')], from = all.indexOf(v) + 1;

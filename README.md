@@ -94,7 +94,23 @@ Edit `docs/translations/index.html` by hand when a translation is started, finis
 `tools/page_buttons.py` (run by `tools/cachebust.py`) writes a row of icons above the title of every page except the home, welcome,
 search and 404 pages and the exact copies of Darwin's files: bookmark, copy link, and, where the page has them, show or hide verse
 numbers and footnote markers. When the page is scrolled the row stops under the site header and becomes the title bar
-(`docs/pagebar.js` and `.pagerow` in `docs/style.css`). `docs/mine.js` runs the first two icons.
+(`docs/pagebar.js` and `.pagerow` in `docs/style.css`). `docs/mine.js` runs the first two icons. Chapter pages have a fifth one:
+
+## Hebrew and Greek beside the English
+
+The א or α button above a chapter (`docs/orig.js`, `.sbs` and the rules after it in `docs/style.css`) puts every verse beside its
+Hebrew, Aramaic or Greek; tapping a word shows which words belong together and a box about the word. It is off until a reader turns
+it on, and the files for it (`docs/data/orig/`) are loaded only then.
+
+- When a verse's text changes, `tools/orig.py` (run by `tools/cachebust.py`) keeps the matches of the words that stayed; new words
+  have none. It says "TO MATCH AGAIN" for what it can't carry over, such as a verse that got a number of its own. The opening note
+  of the script says what is in the files.
+- They were made from the Westminster Leningrad text with the word information of the Open Scriptures Hebrew Bible (CC BY 4.0, so
+  the credit line under the chapter must stay) and the Robinson-Pierpont Greek text of 2018. The scripts and the corrections made by
+  eye are in the project folder `website-changes/item-13`. Never add the Greek of Hodges and Farstad, Nestle-Aland (NA28) or the
+  Hebrew of the BHS: those are not free.
+- The matching of the words is Claude's, not Darwin Fish's, and the page says so. The counts in the word box ("how his books put
+  it") are from the day the files were made.
 
 ## Search (`search/`)
 

@@ -13,7 +13,7 @@
     if (sel.isCollapsed || !sel.rangeCount) return null;
     const r = sel.getRangeAt(0).cloneRange();
     const host = r.commonAncestorContainer.nodeType === 1 ? r.commonAncestorContainer : r.commonAncestorContainer.parentNode;
-    if (host.closest('input, textarea, header, .toggles, .pop')) return null;
+    if (host.closest('input, textarea, header, .toggles, .pop, .pairs')) return null;
     // text fragments match whole words: drop a word cut at either end of the selection
     let text = textOf(r);
     const sc = r.startContainer, ec = r.endContainer;
@@ -57,7 +57,7 @@
     const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s*');
     function locate(prefix) {
       const root = document.querySelector('main') || document.body;
-      const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentNode.closest('script, style, .toggles') ? 2 : 1 });
+      const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentNode.closest('script, style, .toggles, .pairs') ? 2 : 1 });
       let full = '', map = [], n;
       while ((n = w.nextNode())) { for (let i = 0; i < n.data.length; i++) { full += n.data[i]; map.push([n, i]); } }
       const re = new RegExp((prefix ? esc(prefix) + '\\s*' : '') + '(' + esc(start) + ')' + (end ? '[\\s\\S]*?(' + esc(end) + ')' : ''), 'i');
