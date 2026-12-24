@@ -49,7 +49,7 @@ REPORT = 'https://godreports.com/2024/07/god-logic-in-the-hunt-for-dawahs-in-eng
 def quran(s, a, z=None): return f'<a href="https://quran.com/{s}/{a}{"-" + str(z) if z else ""}">S. {s}:{a}{"-" + str(z) if z else ""}</a>'
 
 Q(S('Romans', 9, 18, 20))
-P('GodLogic is the name used by Avery Austin Jr., who debates Muslims, Jehovah\'s Witnesses, Mormons, Unitarians and Hebrew Israelites on his <a href="' + YT + '">YouTube channel</a>,'
+P('GodLogic is the name used by Avery Austin Jr., who debates Muslims, ' + A('jw', 'Jehovah\'s Witnesses') + ', ' + A('mormonism', 'Mormons') + ', Unitarians and <a href="../fallenstate/hebrew-israelite/">Hebrew Israelites</a> on his <a href="' + YT + '">YouTube channel</a>,'
   + own_note('The channel is GodLogic Apologetics; the same man posts on TikTok as god_logic. His name is given in "<a href="' + REPORT + '">God Logic, in the hunt for \'dawah-gandists\' in England and elsewhere</a>" (GodReports, July 2024), which says he grew up in a church where his father was the pastor. '
              'An archived copy of the channel page is at <a href="https://archive.is/newest/' + YT + '">archive.is</a>.')
   + ' on TikTok, and as a guest on other people\'s podcasts. He also preaches in churches. He is known most of all for arguing against Islam.')
@@ -91,9 +91,9 @@ SUB('F', 'Man\'s Decision (8 times)')
 P(il('You believe in him and who he truly is, make him your Lord in your heart and your life, and boom', 'make-him-lord') + ', he says of how a man is saved. No man makes Him Lord. ' + sq('God has made him both Lord and Christ', 'Acts', 2, 36) + ', and those who receive Him are born ' + sq('not of blood, nor of the will of the flesh, nor of the will of man, but of God', 'John', 1, 13) + '. '
   'See <a href="../charlie-kirk/#ii-a-gospel-of-man-s-decision">Charlie Kirk Is In Hell</a>, II. A Gospel Of Man\'s Decision.')
 SUB('G', 'One Faith With Catholics And The Orthodox (7 times)')
-P('On a stream with Jay Dyer, who is Eastern Orthodox, he said in September 2024,')
+P('On a stream with <a href="../fallenstate/jay-dyer/">Jay Dyer</a>, who is Eastern Orthodox, he said in September 2024,')
 Q(gq('So, this is where we don\'t have denominational battles. You have Orthodox, Catholics, Protestants joining together to spread the gospel with one mission: that\'s spreading the kingdom of Jesus Christ.', 'no-battles'))
-P('The Roman Catholic and the Orthodox preach another gospel (see ' + A('catholicism', 'Roman Catholicism Leads to Hell', '#vi-false-gospel') + ' and <a href="../greek-orthodoxy/">Eastern Orthodoxy Leads To Hell</a>), and Paul does not join with those who do:')
+P('The Roman Catholic and the Orthodox preach another gospel (see ' + A('catholicism', 'Roman Catholicism Leads to Hell', '#vi-false-gospel') + ' and <a href="../orthodoxy/">Eastern Orthodoxy Leads To Hell</a>), and Paul does not join with those who do:')
 Q(S('Galatians', 1, 8, 9))
 
 H('II', 'The Right God To Refuse')
