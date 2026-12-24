@@ -75,7 +75,7 @@ Whenever a page is added or changed, before pushing:
    pasted) of every page that changed and updates the page's preview tags. The Articles list changes when something is
    added to it, so it is redrawn too.
 3. Run `python3 tools/link_previews.py --check`. It must say every public page is up to date.
-4. Commit the pages, `docs/download/` and `docs/img/previews/` (new images and deleted old ones) together, in the same push.
+4. Commit the pages, `docs/download/` and `docs/img/previews/` (new and changed images) together, in the same push.
 
 If `main` moved in the meantime, merge it first and do steps 1 to 3 again: a change to a shared file such as `style.css`
 puts every image out of date (a full redraw takes about five minutes).
