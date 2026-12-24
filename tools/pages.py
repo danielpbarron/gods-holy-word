@@ -3,7 +3,7 @@
 #
 #   docs/<book>/<chapter>/index.html   a chapter, https://holygods.org/john/3/ (a verse is /john/3/#16, its footnotes #16~fn)
 #   docs/<book>/index.html             a book: its chapters, and a note on how it was translated (tools/how_translated.py)
-#   docs/books/                        only the list of books inside it (between <!--books--> marks); the rest is by hand
+#   docs/english/                      only the list of books inside it (between <!--books--> marks); the rest is by hand
 #   docs/refs.js                       only its BOOKS line
 #
 # The text comes from docs/data/<book>.json, so change the text there, never in the pages. Run through tools/cachebust.py
@@ -195,7 +195,7 @@ def chapter(b, d, ch, prev, next_):
            + (f'<a href="{to(next_)}">{esc(next_[0]["n"])} {next_[1]} →</a>' if next_ else '<span></span>') + '</nav>')
     # "We love correction", as at the end of the articles (Daniel 2026-12-23); My Notes leaves it out of the page's text
     love = correction.note('../../', addresses.near('proverbs-12-1', here), 'in this ' + ('translation' if b['d'] else 'rendering')).strip()
-    main = (f'<div class="read"><p class="crumbs"><a href="../../books/">Books</a> / <a href="../">{esc(b["n"])}</a> {n}</p>'
+    main = (f'<div class="read"><p class="crumbs"><a href="../../english/">Books</a> / <a href="../">{esc(b["n"])}</a> {n}</p>'
             f'{"" if b["d"] else LABEL}{head}<article class="chapter" data-page="{s}-{n}">{body}</article>{nav}{love}{notes}</div>')
     whose = "Darwin Fish's translation, with footnotes" if b['d'] else "Claude's rendering in the style of Darwin Fish's translation, with footnotes"
     rel = ''.join(f'<link rel="{r}" href="{to(x)}">\n' for r, x in (('prev', prev), ('next', next_)) if x)
@@ -213,7 +213,7 @@ def book(b, d):
         words = re.sub(r'[,;:.]$', '', ' '.join(w[:16])) + '…' if len(w) > 16 else ' '.join(w)
         last = max([int(v) for p in ch['paras'] for v in VERSE.findall(para(p))], default=0)
         rows += f'<a href="{ch["n"]}/"><span>{ch["n"]}</span><em>{esc(words)}</em><small>{f"{last} v." if last else ""}</small></a>'
-    main = (f'<div class="read bookpg" data-page="{s}"><p class="crumbs"><a href="../books/">Books</a></p>'
+    main = (f'<div class="read bookpg" data-page="{s}"><p class="crumbs"><a href="../english/">Books</a></p>'
             f'<h1 class="book">{esc(b["n"])}</h1>{sub}{"" if b["d"] else LABEL}'
             f'<nav class="chs chrows" aria-label="Chapters">{rows}</nav><div class="intro">{links(how_translated.note(b, d), (s,))}</div></div>')
     n = f'{b["c"]} chapter' + ('' if b['c'] == 1 else 's')
@@ -267,7 +267,7 @@ def build():
         for ch in d['chapters']:
             k += write(f'{b["s"]}/{ch["n"]}', chapter(b, d, ch, order[i - 1] if i else None, order[i + 1] if i + 1 < len(order) else None))
             i += 1
-    k += fill('books/index.html', r'<!--books-->.*?<!--/books-->', f'<!--books-->{book_list(books)}<!--/books-->')
+    k += fill('english/index.html', r'<!--books-->.*?<!--/books-->', f'<!--books-->{book_list(books)}<!--/books-->')
     names = json.dumps({b['s']: [b['n'], b['c'], int(b['d'])] for b in books}, ensure_ascii=False, separators=(',', ':'))
     k += fill('refs.js', r'const BOOKS = \{.*?\};', f'const BOOKS = {names};')
     return k

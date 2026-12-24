@@ -15,7 +15,8 @@ Everything served is in `docs/` (a static site, no build step needed to host it)
 - `<book>/<chapter>/index.html`: a page for each chapter, with its text and footnotes in it, at an address like
   https://holygods.org/john/3/. A verse is `/john/3/#16`, and its footnotes are `/john/3/#16~fn`.
 - `<book>/index.html`: a page for each book, with its chapters.
-- `index.html`: the welcome page. `home/`, `books/`, `about/`, `search/`: the other pages.
+- `index.html`: the welcome page. `home/`, `english/` (the list of books, "Books" in the menu;
+  `books/` forwards to it), `about/`, `search/`: the other pages.
 - `data/books.json`: the list of books; `data/<book>.json`: each book's chapters and footnotes.
 - `sprites/<book>.webp`: Hebrew words from a few of Darwin's footnotes, cropped from the printed
   volumes because the PDF's text layer loses their vowel points.

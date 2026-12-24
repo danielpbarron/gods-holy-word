@@ -139,7 +139,7 @@ def page_words(page_html):
     soup = BeautifulSoup(page_html, 'html.parser')
     r = soup.select_one('div.read')
     if r is None: return None
-    for t in r.select('aside.correction, p.crumbs, section.trackbacks'): t.decompose()  # parts the site adds
+    for t in r.select('aside.correction, .pagerow, p.crumbs, section.trackbacks'): t.decompose()  # parts the site adds
     return r.get_text(' ').split()
 
 def _key(w):
@@ -152,7 +152,7 @@ def mirror_text_words(p):
     soup = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser')
     r = soup.select_one('div.read')
     if r is None: return None
-    for t in r.select('aside.correction, p.crumbs, section.trackbacks'): t.decompose()  # parts the site adds
+    for t in r.select('aside.correction, .pagerow, p.crumbs, section.trackbacks'): t.decompose()  # parts the site adds
     return clean_words(words(r.get_text(' ')))
 
 def hunks(old, new, ctx=10):

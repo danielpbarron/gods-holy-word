@@ -31,7 +31,7 @@ def header(root, v=''):
 <a class="brand" href="{root}home/">God's Holy Word</a>
 <button type="button" class="hbtn hfind" aria-label="Search" title="Search">{FIND}</button>
 <button type="button" class="hbtn hmenu" aria-label="Menu" title="Menu" aria-expanded="false" aria-controls="hlist">{MENU}</button>
-<nav class="hlist" id="hlist" aria-label="Site"><a href="{root}books/">Books</a><a href="{root}atc/articles/">Articles</a><a href="{root}about/">About</a></nav>
+<nav class="hlist" id="hlist" aria-label="Site"><a href="{root}english/">Books</a><a href="{root}atc/articles/">Articles</a><a href="{root}about/">About</a></nav>
 <form class="sf" role="search" action="{root}search/" method="get"><input id="q" name="q" type="search" placeholder="{PLACEHOLDER}" aria-label="Search Scripture and articles" autocomplete="off" enterkeyhint="search"><button type="submit">Search</button><button type="button" class="hbtn hclose" aria-label="Close search" title="Close search">{CLOSE}</button></form>
 </div></header>
 <script src="{root}header.js{v}"></script>'''

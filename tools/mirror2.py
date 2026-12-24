@@ -117,7 +117,7 @@ TEMPLATE = '''<!DOCTYPE html>
   <a href="articles.html">Articles</a>
 </div></header>
 <main><div class="read art">
-<p class="crumbs"><a href="articles.html">Articles</a> · by <a href="darwin.html">Darwin Fish</a>, <a href="{orig}">A True Church</a></p>
+<p class="crumbs">by <a href="darwin.html">Darwin Fish</a>, <a href="{orig}">A True Church</a></p>
 <h1 class="book">{title}</h1>
 <div class="body">{body}</div>
 </div></main>

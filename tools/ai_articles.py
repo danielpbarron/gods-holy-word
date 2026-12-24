@@ -105,7 +105,7 @@ def article(path, url):
         return ' '.join(el.get_text().split())
     h1 = s.select_one('h1.book')
     title = line(h1) or (h1 and h1.img and h1.img.get('alt')) or os.path.basename(os.path.dirname(path))
-    by = re.sub(r'^Articles\s*·\s*', '', line(s.select_one('p.crumbs')))
+    by = line(s.select_one('p.crumbs'))
     out = []; walk(s.select_one('div.body') or s.select_one('div.read') or s.body, url, fnmap, out)
     text = re.sub(r'(?m)^[ |]*\|[ |]*$', '', clean(''.join(out)))   # table rows of pictures
     nt = []

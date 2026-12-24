@@ -24,7 +24,7 @@ const GHW = (() => {
   function old(h) {
     const [at, hl] = h.split(/(?=~hl=)/);
     const add = (p, x) => p + (x || hl ? '#' + (x || '') + (hl || '') : '');
-    if (/^(home|books|about)$/.test(at)) return add(at + '/');
+    if (/^(home|books|about)$/.test(at)) return add(at === 'books' ? 'english/' : at + '/');
     if (at.startsWith('search=')) return add('search/?q=' + at.slice(7));
     const m = at.toLowerCase().match(/^((?:[1-3]-)?[a-z]+(?:-[a-z]+)*?)(?:-(\d+))?(?:-(\d+))?(?:-\d+)*(~fn)?$/);
     if (!m || !BOOKS[m[1]]) return null;
@@ -70,7 +70,7 @@ const GHW = (() => {
     let p = location.pathname; try { p = decodeURIComponent(p); } catch (e) {}
     p = p.toLowerCase().split('/').filter(Boolean);
     const to = p.length && (ref(p.join(' ')) || old(p.join('-')));
-    if (to && !/^(home|books|about)\//.test(to) && ROOT + to.split('#')[0] !== location.origin + location.pathname) go(to);
+    if (to && !/^(home|english|about)\//.test(to) && ROOT + to.split('#')[0] !== location.origin + location.pathname) go(to);
   }
   // The last chapter opened on this device (saved by app.js as "#john-3")
   function last() {
