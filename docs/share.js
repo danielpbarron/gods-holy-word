@@ -13,7 +13,7 @@
     if (sel.isCollapsed || !sel.rangeCount) return null;
     const r = sel.getRangeAt(0).cloneRange();
     const host = r.commonAncestorContainer.nodeType === 1 ? r.commonAncestorContainer : r.commonAncestorContainer.parentNode;
-    if (host.closest('input, textarea, header, .toggles, .pop, .pairs')) return null;
+    if (host.closest('input, textarea, header, .toggles, .pop, .pairs, .wb')) return null;
     // text fragments match whole words: drop a word cut at either end of the selection
     let text = textOf(r);
     const sc = r.startContainer, ec = r.endContainer;

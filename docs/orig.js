@@ -174,7 +174,7 @@ function about(t) {      // the box for a word, without its place
         const all = refs(l.f[1]), others = all.filter(([a, c, n]) => !(slug(a) === book && c === +chapter && n === v.v)), few = others.slice(0, 5), left = l.f[0] - (all.length - others.length) - few.length;
         if (few.length) {
           const q = el('p'), say = at => q.replaceChildren(el('span', 'wb-t', 'Footnotes on this word: '), list(at, at === few ? at.length : l.f[0] - (all.length - others.length), true)); say(few);
-          if (left > 0) { const m = el('button', 'rd', `and ${left.toLocaleString('en-US')} more`); m.type = 'button'; m.addEventListener('click', () => say(others)); q.append(' ', m); }
+          if (left > 0) { const m = el('button', 'rd', `and ${left.toLocaleString('en-US')} more`); m.type = 'button'; m.addEventListener('click', () => { say(others); q.querySelectorAll('a')[few.length]?.focus({preventScroll: true}); }); q.append(' ', m); }
           d.append(q);
         }
       }
@@ -206,7 +206,7 @@ async function open(t) {
 document.addEventListener('click', e => {
   const t = e.target.closest('.pairs .w, .pairs .o');
   if (t && !e.target.closest('sup.fn') && getSelection().isCollapsed) { if (t === from) shut(); else open(t); }
-  else if (from && !e.target.closest('.wb')) shut();
+  else if (from && !e.composedPath().includes(box)) shut();      // not closest(): a tapped button may have left the box since ("and 34 more")
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
 if (matchMedia('(hover:hover)').matches) {      // with a mouse the words light up before they are clicked
