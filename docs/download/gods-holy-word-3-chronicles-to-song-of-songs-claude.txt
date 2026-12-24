@@ -133,7 +133,7 @@ Subtitle: Matters of the Days2
 
 Footnotes to the title of 1 Chronicles (Claude's rendering, not Darwin Fish's):
 [1] This is the English title, which comes from the Latin *Chronicon* (Jerome). The Greek (LXX) title is Παραλειπομένων Αʹ (paraleipomenôn A) “Of Things Left Out, 1,” since it gives much that Samuel and Kings leave out. In the Hebrew, 1 and 2 Chronicles are one book, the last book of the Hebrew canon.
-[2] This is the Hebrew title, דִּבְרֵי הַיָּמִים (divrê hayyâmiym) “Matters of the Days,” the same phrase as in “the book of the matters of the days to Judah's kings” (e.g. 1 Kings 14:29; 15:7; 2 Kings 24:5).
+[2] This is the Hebrew title, דִּבְרֵי הַיָּמִים (divrê hayyâmiym) “Matters of the Days,” the same phrase as in “the book of the matters of the days to Judah's kings” (e.g. 1 Kings 15:7, 23; 2 Kings 24:5).
 
 Introduction to Claude's rendering of 1 Chronicles:
 
@@ -236,7 +236,7 @@ Footnotes to 1 Chronicles 1 (Claude's rendering, not Darwin Fish's):
 [18] (1 Chronicles 1:16) Genesis 10:18-20 is not given here.
 [19] (1 Chronicles 1:17) Genesis 10:22-23 gives Uz, Hul, Gether and Mash as “the sons of Aram.” Here they are listed without “the sons of Aram,” and Mash, מַשׁ (mash), is “Meshech,” מֶשֶׁךְ (meshekh), the same name as in verse 5. The LXX of Genesis 10:23 has Μοσοχ (Mosoch) “Meshech.”
 [20] (1 Chronicles 1:19) פֶּלֶג (peleg) “Peleg” (= division).
-[21] (1 Chronicles 1:19) נִפְלְגָה (niphlegâh) “was divided,” the verb from which “Peleg” comes. This verb is found also in Genesis 10:25; Job 38:25 (“divided a channel”); Psalm 55:9(H10) (“divide their tongues”). See Genesis 10:25 and footnote; 11:1-9.
+[21] (1 Chronicles 1:19) נִפְלְגָה (niphlegâh) “was divided,” the verb from which “Peleg” comes. This verb is found also in Genesis 10:25; Job 38:25 (“divided a channel”); Psalm 55:9(H10) (“Divide their tongue”). See Genesis 10:25 and footnote; 11:1-9.
 [22] (1 Chronicles 1:22) עֵיבָל (`êvâl) “Ebal.” Genesis 10:28 has עוֹבָל (`ovâl) “Obal.”
 [23] (1 Chronicles 1:24) 1 Chronicles 1:24-27 is a summary of Genesis 11:10-26. The Hebrew Masoretic text has no Cainan between Arpachshad and Shelah here or in Genesis 11:12, as the LXX has (see Genesis 11:12 and footnote; Luke 3:36).
 [24] (1 Chronicles 1:27) See Genesis 17:5.
@@ -1196,7 +1196,7 @@ Web page: https://holygods.org/1-chronicles/9/
 1 Chronicles 9:44 And Azel had six sons, and these are their names: Azrikam, Bocheru, and Ishmael, and Sheariah, and Obadiah, and Hanan. These were the sons of Azel.
 
 Footnotes to 1 Chronicles 9 (Claude's rendering, not Darwin Fish's):
-[1] (1 Chronicles 9:1) “the book of the kings of Israel and Judah,” found also in 2 Chronicles 16:11; 25:26; 27:7; 28:26; 32:32; 35:27; 36:8. Compare “the book of the matters of the days to Israel's kings” (e.g. 1 Kings 14:19; 15:31).
+[1] (1 Chronicles 9:1) “the book of the kings of Israel and Judah,” found also in 2 Chronicles 16:11; 25:26; 27:7; 28:26; 32:32; 35:27; 36:8. Compare “the book of the matters of the days to Israel's kings” (e.g. 1 Kings 15:31; 16:5).
 [2] (1 Chronicles 9:2) הַנְּתִינִים (hannetiyniym) “the Nethinim” (= the given ones), the temple servants, found also in Ezra 2:43, 58, 70; 7:7, 24; 8:17, 20(2x); Nehemiah 3:26, 31; 7:46, 60, 73; 10:28(H29); 11:3, 21(2x). See Joshua 9:23, 27 and Ezra 8:20 (“whom David and the rulers had given”). 1 Chronicles 9:2-17 is much like Nehemiah 11:3-19.
 [3] (1 Chronicles 9:4) עוּתַי (`utay) “Uthai” - found also in Ezra 8:14.
 [4] (1 Chronicles 9:4) אִמְרִי ('imriy) “Imri” - found also in Nehemiah 3:2.
@@ -1524,7 +1524,7 @@ Footnotes to 1 Chronicles 14 (Claude's rendering, not Darwin Fish's):
 [3] (1 Chronicles 14:3) See Deuteronomy 17:17.
 [4] (1 Chronicles 14:5) אֶלְפָּלֶט ('elpâlet) “Elpelet,” called “Eliphelet” in 1 Chronicles 3:6. See footnote there.
 [5] (1 Chronicles 14:7) בְּעֶלְיָדָע (be`elyâdâ`) “Beeliada” - only here. 2 Samuel 5:16 and 1 Chronicles 3:8 have אֶלְיָדָע ('elyâdâ`) “Eliada” (= God knows). Compare the changing of “Baal” and “God” in the names in 1 Chronicles 8:33-34 and footnotes.
-[6] (1 Chronicles 14:11) בַּעַל פְּרָצִים (ba`al perâtsiym) “Lord of Breakthroughs,” as Darwin translates it in 2 Samuel 5:20 (NKJV “Baal Perazim”). See also Isaiah 28:21 (“Mount Perazim”).
+[6] (1 Chronicles 14:11) בַּעַל פְּרָצִים (ba`al perâtsiym) “Lord of Breakthroughs,” as Darwin translates it in 2 Samuel 5:20 (NKJV “Baal Perazim”). See also Isaiah 28:21 (“Mount Breakthroughs”).
 [7] (1 Chronicles 14:12) See Deuteronomy 7:5, 25. 2 Samuel 5:21 says “David and his men carried them away” (Darwin).
 [8] (1 Chronicles 14:14) הַבְּכָאִים (habbekhâ'iym) “the balsam trees” (NKJV “mulberry trees”), found also in 2 Samuel 5:23-24. The same letters are in “valley of Baca” (= weeping), Psalm 84:6(H7).
 [9] (1 Chronicles 14:16) 2 Samuel 5:25 has “from Geba.” Isaiah 28:21 speaks of “the valley of Gibeon” together with “Mount Perazim.”
@@ -1779,7 +1779,7 @@ Footnotes to 1 Chronicles 18 (Claude's rendering, not Darwin Fish's):
 [10] (1 Chronicles 18:10) Written לשאול; read לִשְׁאָל (lish'âl).
 [11] (1 Chronicles 18:12) 2 Samuel 8:13 says David made a name there. Abshai, under David, struck them. The title of Psalm 60 says Joab struck twelve thousand of Edom in the Valley of Salt.
 [12] (1 Chronicles 18:16) שַׁוְשָׁא (shavshâ') “Shavsha” - only here.
-[13] (1 Chronicles 18:16) 2 Samuel 8:17 has “Ahimelech” and “Seraiah.” “Shavsha” is called “Sheva” in 2 Samuel 20:25 and “Shisha” in 1 Kings 4:3.
+[13] (1 Chronicles 18:16) 2 Samuel 8:17 has “Ahimelech” and “Seraiah.” “Shavsha” is called “Sheya” in 2 Samuel 20:25 and “Shisha” in 1 Kings 4:3.
 [14] (1 Chronicles 18:17) The king's guard. See 2 Samuel 8:18 and footnote; 15:18; 20:7, 23; 1 Kings 1:38, 44.
 [15] (1 Chronicles 18:17) 2 Samuel 8:18 has “and David's sons were priests” (כֹּהֲנִים (kohaniym), kohaniym). Here it is “the first (or chief ones) at the king's hand.” The word כֹּהֵן (kohên) can mean a chief officer (see 2 Samuel 20:26; 1 Kings 4:5).
 
@@ -2351,7 +2351,7 @@ Subtitle: Matters of the Days2
 
 Footnotes to the title of 2 Chronicles (Claude's rendering, not Darwin Fish's):
 [1] This is the English title, which comes from the Latin *Chronicon* (Jerome). The Greek (LXX) title is Παραλειπομένων Βʹ (paraleipomenôn B) “Of Things Left Out, 2,” since it gives much that Samuel and Kings leave out. In the Hebrew, 1 and 2 Chronicles are one book, the last book of the Hebrew canon.
-[2] This is the Hebrew title, דִּבְרֵי הַיָּמִים (divrê hayyâmiym) “Matters of the Days,” the same phrase as in “the book of the matters of the days to Judah's kings” (e.g. 1 Kings 14:29; 15:7; 2 Kings 24:5).
+[2] This is the Hebrew title, דִּבְרֵי הַיָּמִים (divrê hayyâmiym) “Matters of the Days,” the same phrase as in “the book of the matters of the days to Judah's kings” (e.g. 1 Kings 15:7, 23; 2 Kings 24:5).
 
 Introduction to Claude's rendering of 2 Chronicles:
 
