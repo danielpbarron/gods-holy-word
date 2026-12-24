@@ -58,7 +58,7 @@ FIX = {
     ('romans', 3, 54): {'psalms-13-1': 'psalms-14-1', 'psalms-13-3': 'psalms-14-3', 'psalms-52-1': 'psalms-53-1', 'psalms-52-4': 'psalms-53-3'},  # LXX numbers
     ('romans', 11, 168): {'psalms-68-24': 'psalms-69-23'},
     ('romans', 15, 218): {'matthew-18-49': 'psalms-18-49'},
-    ('jeremiah', 33, 317): {'genesis-31-35': 'jeremiah-31-35'}, ('ezekiel', 9, 104): {'numbers-11-13': 'ezekiel-11-13'},
+    ('jeremiah', 33, 318): {'genesis-31-35': 'jeremiah-31-35'}, ('ezekiel', 9, 104): {'numbers-11-13': 'ezekiel-11-13'},
     ('ezekiel', 10, 106): {'ezekiel-1-22': 'ezekiel-1-22~fn'},             # "see the footnote at 1:22"
     ('hebrews', 1, 25): {'psalms-96-7': None}, ('hebrews', 1, 27): {'psalms-103-4': None}, ('hebrews', 10, 306): {'psalms-39-7': None},
 }
@@ -92,7 +92,7 @@ HERE = {
 }
 # Notes in Claude's books whose "verse N" is another chapter: {(book, chapter, note): {verse: address}}
 THERE = {
-    ('2-chronicles', 26, 235): {v: f'2-kings-15-{v}' for v in (13, 30, 32, 34)}, ('jeremiah', 52, 486): {22: '2-kings-25-22'},
+    ('2-chronicles', 26, 235): {v: f'2-kings-15-{v}' for v in (13, 30, 32, 34)}, ('jeremiah', 52, 487): {22: '2-kings-25-22'},
     ('zechariah', 6, 56): {12: 'genesis-31-12'}, ('malachi', 3, 28): {2: 'mark-1-2'}, ('hebrews', 9, 268): {10: 'numbers-17-10'},
 }
 
