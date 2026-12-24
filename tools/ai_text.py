@@ -198,11 +198,14 @@ def layout(books):
 
 @functools.cache
 def about():
-    """Darwin's preface and translation notes, from the About page."""
+    """Darwin's preface, from the About page, and his translation notes, from under the book list."""
     page = open(f'{D}/about/index.html', encoding='utf-8').read()
     m = re.search(r'<h1 class="book">About this site</h1>\s*(?:<p>The <a href="\.\./#welcome">.*?</p>)?(.*?)<h2 class="t">Appendix</h2>', page, re.S)
     if not m: sys.exit('ai_text.py: the preface was not found in docs/about/index.html')
-    return "ABOUT DARWIN FISH'S TRANSLATION (from holygods.org)\n\n" + text(m.group(1))
+    english = open(f'{D}/english/index.html', encoding='utf-8').read()
+    n = re.search(r'<!--notes--><div class="read about">(.*?)</div><!--/notes-->', english, re.S)
+    if not n: sys.exit('ai_text.py: the translation notes were not found in docs/english/index.html')
+    return "ABOUT DARWIN FISH'S TRANSLATION (from holygods.org)\n\n" + text(m.group(1) + n.group(1))
 
 
 def front(date, scope, who, books, more=''):
