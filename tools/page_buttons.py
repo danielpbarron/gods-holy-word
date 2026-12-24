@@ -3,7 +3,7 @@
 # the exact copies of Darwin's files (tools/exact.py). docs/pagebar.js runs the last two buttons and carries the row into the
 # title bar when the page is scrolled; docs/mine.js runs the first two. The icons that look like text are drawn by style.css,
 # so the row adds no words to the page. The way back stands in the row too, left of the icons, from the start, and stays in the bar
-# with them: "Books / Proverbs 3" on a chapter, "Books" on a book, "Articles / <its title>" on an article (Daniel 2026-12-23 and
+# with them: "Books / Proverbs 3" on a chapter, "Books / Proverbs" on a book, "Articles / <its title>" on an article (Daniel 2026-12-23 and
 # 2026-12-24). Safe to run again. Run by tools/cachebust.py and tools/claude_articles/common.py; tools/pages.py runs before it and
 # writes its pages without the row.
 import glob, os, re
