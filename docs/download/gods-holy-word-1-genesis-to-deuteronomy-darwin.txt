@@ -60,7 +60,6 @@ HOW THIS FILE IS LAID OUT
 VERSES JOINED IN DARWIN FISH'S BOOK
 In these places the printed book gives no separate number to a verse; its words are part of the
 verse before it, and are kept that way here:
-- Leviticus 10:20 is within Leviticus 10:19
 - Leviticus 16:6 is within Leviticus 16:5
 
 ABOUT DARWIN FISH'S TRANSLATION (from holygods.org)
@@ -6871,7 +6870,8 @@ Leviticus 10:16 And the buck of the sin offering Moses sought diligently,[17] an
 Leviticus 10:17 “Why did you not eat the sin offering in a holy place, for it is holy of holies, and he gave it to you to bear the iniquity of the congregation to atone for them before Yehvah.
 Leviticus 10:18 Behold, its blood was not brought within the holy place. You surely should have eaten it in the holy place just as I commanded!”
 
-Leviticus 10:19 And Aaron spoke to Moses, “Behold, today they brought their sin offering and their burnt offering before Yehvah, and such things have happened to me, and I eat the sin offering today. Would it be good[18] in the eyes of Yehvah?” And Moses heard and it was good in his eyes.[19]
+Leviticus 10:19 And Aaron spoke to Moses, “Behold, today they brought their sin offering and their burnt offering before Yehvah, and such things have happened to me, and I eat the sin offering today. Would it be good[18] in the eyes of Yehvah?”
+Leviticus 10:20 And Moses heard and it was good in his eyes.[19]
 
 Footnotes to Leviticus 10 (Darwin Fish):
 [1] (Leviticus 10:1) Aaron had two other sons, Eleazar and Ithamar (Exodus 6:23; Numbers 3:2). Nadab and Abihu had special privilege. See Exodus 24:9-11. Nadab and Abihu died without children (Numbers 3:4; 1 Chronicles 24:1-2).
@@ -6892,7 +6892,7 @@ Footnotes to Leviticus 10 (Darwin Fish):
 [16] (Leviticus 10:13) צֻוֵּיתִיּ (tsuvvêytiy) - “I have commanded” - KJV “I am commanded;” NKJV, NAS “I have been commanded” - This Piel form is the normal active form for this word. There is no reason to understand it being passive (“have been”), except because of context. But, context is not so overbearing that it cannot be taken literally as it is said.
 [17] (Leviticus 10:16) דָּרֹשׁ דָּרַשׁ (dârosh dârash) - “sought diligently”
 [18] (Leviticus 10:19) הַיִּיטַב (hayyiytav) - “Would it be good”
-[19] (Leviticus 10:19) Here Aaron disobeys both Moses and the Lord's command, and it is good, as David said in Psalm 51:16, and Jesus in Matthew 12:3-7 (see also John 4:24).
+[19] (Leviticus 10:20) Here Aaron disobeys both Moses and the Lord's command, and it is good, as David said in Psalm 51:16, and Jesus in Matthew 12:3-7 (see also John 4:24).
 
 === Leviticus 11 (Darwin Fish) ===
 Web page: https://holygods.org/leviticus/11/
