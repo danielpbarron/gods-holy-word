@@ -219,7 +219,8 @@ h1.book:not(.img){font-family:var(--title);font-weight:300;text-align:center;fon
 .fnback a:hover{text-decoration:underline}
 .fnback a.cur{font-weight:700}
 @media(max-width:480px){.pb{width:38px}.pagebtns{margin-right:-7px}}
-@media(max-width:350px){.pb{width:34px}.where{font-size:16px}.pagerow :is(.crumbs,.path){font-size:13.5px}}
+@media(max-width:400px){.pb{width:34px}}
+@media(max-width:365px){.where{font-size:16px}.pagerow :is(.crumbs,.path){font-size:13.5px}}
 html:has(.pagerow){scroll-padding-top:112px}
 @media print{.pagerow,.underbar{display:none}}
 /* The original beside the English: the א or α button in the icon row (orig.js). .wait-orig: the reader has it turned on and
