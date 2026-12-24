@@ -101,6 +101,11 @@ sections = []
 def H(roman_n, title):
     sid = re.sub(r'[^a-z0-9]+', '-', f'{roman_n} {title}'.lower()).strip('-')
     sections.append(f'<h2 id="{sid}">{roman_n}. {title}</h2>')
+def SUB(letter, title):
+    """A sub section's heading. The id has no letter in front, since "c-..." or "i-..." would be styled as a section."""
+    sid = re.sub(r'[^a-z0-9]+', '-', re.sub(r'\s*\(\d+ times\)$', '', title).lower()).strip('-')
+    assert not re.match(r'[ivxlc]+-', sid), sid
+    sections.append(f'<h3 id="{sid}" class="sub">{letter}. {title}</h3>')
 def P(t): sections.append(f'<p>{t}</p>')
 def Q(t): sections.append(t)
 
