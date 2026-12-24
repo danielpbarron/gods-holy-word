@@ -115,7 +115,7 @@ def once(notes):
     return same, shown
 
 
-# The path above the title: "Books / Genesis 1" on a chapter, "Books / Genesis" on a book; it ends with the page one is on. The site name in
+# The path above the title: "English / Genesis 1" on a chapter, "English / Genesis" on a book; it ends with the page one is on. The site name in
 # the header is the way to the home page (Daniel 2026-12-24).
 def chapter(b, d, ch, prev, next_):
     s, n = b['s'], ch['n']
@@ -195,7 +195,7 @@ def chapter(b, d, ch, prev, next_):
            + (f'<a href="{to(next_)}">{esc(next_[0]["n"])} {next_[1]} →</a>' if next_ else '<span></span>') + '</nav>')
     # "We love correction", as at the end of the articles (Daniel 2026-12-23); My Notes leaves it out of the page's text
     love = correction.note('../../', addresses.near('proverbs-12-1', here), 'in this ' + ('translation' if b['d'] else 'rendering')).strip()
-    main = (f'<div class="read"><p class="crumbs"><a href="../../english/">Books</a> / <a href="../">{esc(b["n"])}</a> {n}</p>'
+    main = (f'<div class="read"><p class="crumbs"><a href="../../english/">English</a> / <a href="../">{esc(b["n"])}</a> {n}</p>'
             f'{"" if b["d"] else LABEL}{head}<article class="chapter" data-page="{s}-{n}">{body}</article>{nav}{love}{notes}</div>')
     whose = "Darwin Fish's translation, with footnotes" if b['d'] else "Claude's rendering in the style of Darwin Fish's translation, with footnotes"
     rel = ''.join(f'<link rel="{r}" href="{to(x)}">\n' for r, x in (('prev', prev), ('next', next_)) if x)
@@ -213,7 +213,7 @@ def book(b, d):
         words = re.sub(r'[,;:.]$', '', ' '.join(w[:16])) + '…' if len(w) > 16 else ' '.join(w)
         last = max([int(v) for p in ch['paras'] for v in VERSE.findall(para(p))], default=0)
         rows += f'<a href="{ch["n"]}/"><span>{ch["n"]}</span><em>{esc(words)}</em><small>{f"{last} v." if last else ""}</small></a>'
-    main = (f'<div class="read bookpg" data-page="{s}"><p class="crumbs"><a href="../english/">Books</a> / {esc(b["n"])}</p>'
+    main = (f'<div class="read bookpg" data-page="{s}"><p class="crumbs"><a href="../english/">English</a> / {esc(b["n"])}</p>'
             f'<h1 class="book">{esc(b["n"])}</h1>{sub}{"" if b["d"] else LABEL}'
             f'<nav class="chs chrows" aria-label="Chapters">{rows}</nav><div class="intro">{links(how_translated.note(b, d), (s,))}</div></div>')
     n = f'{b["c"]} chapter' + ('' if b['c'] == 1 else 's')
