@@ -6,12 +6,13 @@ import os, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
 import common
+from bc_times import timed
 
 EP = [None]
 def episode(slug): EP[0] = 'https://basedcamppodcast.substack.com/p/' + slug; return EP[0]
 def at(words):
-    if isinstance(words, tuple): return EP[0] + '#:~:text=' + ','.join(urllib.parse.quote(w, safe='') for w in words)
-    return EP[0] + '#:~:text=' + urllib.parse.quote(words, safe='')
+    if isinstance(words, tuple): return timed(EP[0] + '#:~:text=' + ','.join(urllib.parse.quote(w, safe='') for w in words))
+    return timed(EP[0] + '#:~:text=' + urllib.parse.quote(words, safe=''))
 def bc(text, who=None, words=None):
     """A block quotation of the episode (who = the speaker, if named), linked to the place in its transcript."""
     label = f'{who}, Based Camp' if who else 'Based Camp'
