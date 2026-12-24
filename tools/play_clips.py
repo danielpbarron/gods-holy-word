@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 D = os.path.normpath(os.path.join(HERE, '..', 'docs'))
 LIST = os.path.join(HERE, 'claude_articles', 'play_clips.json')
 SHARE = re.compile(r'<script src="((?:\.\./)*)share\.js(?:\?v=[0-9a-f]*)?"></script>')
-SHOW = re.compile(r'AudioPodcast/[^"#]*#t=\d|basedcamppodcast\.substack\.com/p/[^"]*#:~:text=')
+SHOW = re.compile(r'buzzsprout\.com/6238/episodes/[^"]*\?t=\d|AudioPodcast/[^"#]*#t=\d|basedcamppodcast\.substack\.com/p/[^"]*#:~:text=')
 
 
 def clean(x):
@@ -19,11 +19,14 @@ def clean(x):
 
 
 def quote(s, m):
-    """The words a link belongs to: the block quotation it closes, or its own words."""
+    """The words a link belongs to: the block quotation it closes (or, in one with several links, what stands after the
+    last of them), the quoted words before a link like "(at 28:09)", or its own words."""
     label = clean(m[2])
     b, e = s.rfind('<blockquote', 0, m.start()), s.rfind('</blockquote>', 0, m.start())
-    if b > e and re.search(r'^(.*, )?(Based Camp|The Fallen State)(, [\d:]+)?$', label):
-        return clean(s[b:m.start()]).rstrip('( ').strip()
+    if b > e and re.search(r'^(.*, )?(Based Camp|The Fallen State)(, [\d:]+)?$|^Rob McCoy, .*, at [\d:]+$', label):
+        return clean(s[b:m.start()].split('</a>)')[-1]).rstrip('( ').strip()
+    if re.match(r'at [\d:]+$', label):
+        return re.search(r'"([^"]*)"\W*$', clean(s[max(0, m.start() - 2000):m.start()]))[1]
     return label
 
 
