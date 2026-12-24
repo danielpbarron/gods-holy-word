@@ -3,7 +3,7 @@
 // - As the page is scrolled the row comes to rest under the site header and stays there (position:sticky in style.css), so
 //   the icons never jump. It becomes the title bar: the title shows in it, left of the icons, once the big one has gone
 //   up behind it (Daniel 2026-12-22 and 2026-12-23). Tapping the title there goes back to the top.
-// - On a chapter page the row holds the "Home / Proverbs 3" line instead, and is in its place from the start.
+// - On a chapter page the row holds the "Books / Proverbs 3" line instead, and is in its place from the start.
 // Bookmark and Copy link are run by mine.js.
 (() => {
 const page = document.documentElement, bar = document.querySelector('.pagerow'), head = document.querySelector('header.top');
