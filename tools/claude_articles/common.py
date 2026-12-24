@@ -227,6 +227,8 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
     import sections as _sections
     page = _sections.mark(page)
     page = whole_range(page)
+    # the renderings' own notes link the articles from the site's root (href="atc/...")
+    page = page.replace('href="atc/', 'href="' + '../' * (slug.count('/') + 2) + 'atc/')
     import addresses
     page = addresses.fix(page)   # from here on "../../#john-3-16" is "../../john/3/#16"
     import byline_parts
