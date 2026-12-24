@@ -32,6 +32,8 @@ print('pages with search box updated:', searchbox.apply_all())
 import search_index
 import minebox
 print('pages with My Notes script added:', minebox.apply_all())
+import play_clips
+print('quotes with a play button:', play_clips.apply_all())
 import orig
 print('Hebrew and Greek beside the English:', orig.apply_all())
 import page_buttons
