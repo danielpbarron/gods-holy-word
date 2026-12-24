@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into an AI or other software
-Generated 2026-12-23 from https://holygods.org
+Generated 2026-12-24 from https://holygods.org
 File 1 of 6: Genesis to Deuteronomy, Darwin Fish's translation
 
 WHO WROTE WHAT (read this first)
@@ -60,11 +60,6 @@ HOW THIS FILE IS LAID OUT
 VERSES JOINED IN DARWIN FISH'S BOOK
 In these places the printed book gives no separate number to a verse; its words are part of the
 verse before it, and are kept that way here:
-- Genesis 5:6 is within Genesis 5:5
-- Genesis 8:19 is within Genesis 8:18
-- Genesis 22:22 is within Genesis 22:21
-- Genesis 41:10 is within Genesis 41:9
-- Genesis 45:18 is within Genesis 45:17
 - Leviticus 10:20 is within Leviticus 10:19
 - Leviticus 16:6 is within Leviticus 16:5
 
@@ -464,7 +459,7 @@ Genesis 5:3 And Adam lived 130 years and begot in his own likeness, as his own i
 Genesis 5:4 And after begetting him (Seth), the days of Adam were 800 years, and he begot sons and daughters.
 Genesis 5:5 So all the days of Adam which he lived were 930 years, and he died.[4]
 
-Genesis 5:5 (continued) And Seth lived 105 years and begot Enosh.
+Genesis 5:6 And Seth lived 105 years and begot Enosh.
 Genesis 5:7 And after begetting him (Enosh), Seth lived 807 years, and begot sons and daughters.
 Genesis 5:8 So all the days of Seth were 912 years, and he died.[5]
 Genesis 5:9 And Enosh lived 90 years and begot Cainan.[6]
@@ -670,7 +665,8 @@ Genesis 8:14 In the 2nd month in the 27th day of the month the earth was dry.[6]
 Genesis 8:15 And Gods, he spoke to Noach saying,
 Genesis 8:16 “Go out from the ark, you and your woman and your sons and the women of your sons with you.
 Genesis 8:17 Every living creature that is with you, from all flesh, the flying creature, the beast, and every creeping creature that creeps upon the earth, bring out with you; so they may swarm in the earth, and be fruitful and multiply upon the earth.”[7]
-Genesis 8:18 And Noach went out (and his sons and his woman and his sons women with him), every living creature, every creeping creature, and every flying creature, all that crept upon the earth according to their families,[8] went out from the ark.
+Genesis 8:18 And Noach went out (and his sons and his woman and his sons women with him),
+Genesis 8:19 every living creature, every creeping creature, and every flying creature, all that crept upon the earth according to their families,[8] went out from the ark.
 
 Genesis 8:20 And Noach built an alter to Yehvah and he took from every clean beast and from every clean flying creature and offered up burnt offerings on the altar.[9]
 Genesis 8:21 And Yehvah smelled[10] the soothing[11] aroma, and Yehvah said to[12] his heart, “Never again to curse again the ground on account of the Adam[13]. For the form of the Adam’s[13] heart is bad from his youth. So, never again[14] to destroy again all life which I have made.
@@ -684,7 +680,7 @@ Footnotes to Genesis 8 (Darwin Fish):
 [5] (Genesis 8:13) “1st” - רִאשׁוֹן (ri'shon) – i.e. 1st month - there is no word for “month” here. It is simply the word for “first” (e.g. Genesis 25:25; 41:20; Exodus 40:2, 17; 1 Samuel 14:14).
 [6] (Genesis 8:14) See Genesis 7:11-14 & 8:13-18. Noach, his family, and the animals came out of the ark on the 370th day after they entered. 12 (one year) x 30 (lunar months) + 10 (days) = 370.
 [7] (Genesis 8:17) “so they may abound in the earth, be fruitful and multiply upon the earth” - וְשָׁרְצוּ בָאָרֶץ וּפָרוּ וְרָבוּ עַל־הָאָרֶץ (veshârtsu bâ'ârets upâru verâvu `al-hâ'ârets) - The Hebrew wording is uncertain here as to whether it would be better to translate it, “and let them ...” (as Jay P. Green translates it) or as is (“so they may ...”).
-[8] (Genesis 8:18) “according to their families” - לְמִשְׁפְּחֹתֵיהֶם (lemishpehotêyhem) - the Hebrew word for “families” (מִשְׁפָּחָה, mishpâhâh) is used here (used elsewhere, e.g. in Genesis 24:38, 40; etc.; Jeremiah 15:3 “forms” NKJV). It is not the same Hebrew word that has been used thus far to describe the animal “according to its kind” (e.g. Genesis לְמִינָהּ, lemiynâh; see also Genesis 1:21).
+[8] (Genesis 8:19) “according to their families” - לְמִשְׁפְּחֹתֵיהֶם (lemishpehotêyhem) - the Hebrew word for “families” (מִשְׁפָּחָה, mishpâhâh) is used here (used elsewhere, e.g. in Genesis 24:38, 40; etc.; Jeremiah 15:3 “forms” NKJV). It is not the same Hebrew word that has been used thus far to describe the animal “according to its kind” (e.g. Genesis לְמִינָהּ, lemiynâh; see also Genesis 1:21).
 [9] (Genesis 8:20) This is a massive sacrifice and act of worship by Noach!
 [10] (Genesis 8:21) See Deuteronomy 4:28 & Psalm 115:6. Idols cannot smell, but the Lord God can.
 [11] (Genesis 8:21) נִיחֹחַ (niychoach) - "soothing" - This word is akin to the verb for "rest," נוּחַ (nuach), and Noach's name, נֹחַ (noach).
@@ -1622,7 +1618,8 @@ Genesis 22:18 In your seed all the nations of the earth shall be blessed, becaus
 Genesis 22:19 And Abraham returned to his lads, and they rose and went together to Beer Sheba, and Abraham dwelt at Beer Sheba.
 
 Genesis 22:20 And it came to pass, after these things that it was told to Abraham saying, “Look, Milcah, she has also bore children to Nahor your brother.”
-Genesis 22:21 Uz his firstborn, Buz[13] his brother, and Kemuel[14] the father of Aram, and Chesed,[15] and Hazo,[16] and Pildash,[17] and Jidlaph,[18] and Bethuel.[19]
+Genesis 22:21 Uz his firstborn, Buz[13] his brother, and Kemuel[14] the father of Aram,
+Genesis 22:22 and Chesed,[15] and Hazo,[16] and Pildash,[17] and Jidlaph,[18] and Bethuel.[19]
 Genesis 22:23 And Bethuel begot Rebekah.[20] These eight Milcah bore to Nahor, Abraham’s brother.
 Genesis 22:24 And his concubine,[21] her name was Reumah,[22] and she also bore Tebah,[23] and Gaham,[24] and Thahash,[25] and Maachah.[26]
 
@@ -1641,11 +1638,11 @@ Footnotes to Genesis 22 (Darwin Fish):
 [12] (Genesis 22:18) Here Abraham has the gospel preached to him (Galatians 3:8). Also, Abraham was justified by works (James 2:21-24).
 [13] (Genesis 22:21) בּוּז (buz) - “Buz” - This word means “shamed” (e.g. Genesis 38:23) or “contempt” (e.g. Job 12:21; Psalm 107:40; 123:3; Proverbs 18:3). This name is used two other times, 1 Chronicles 5:14 (father of Jahdo), and Jeremiah 25:23 (a people/location). Also, Elihu’s father was a Buzite (Job 32:2, 6).
 [14] (Genesis 22:21) קְמוּאֵל (qemu'êl) - “Kenuel” - There is also a son of Shiphtan (Numbers 34:24) and a Levite during the time of David (1 Chronicles 27:17) with this name.
-[15] (Genesis 22:21) כֶּשֶׂד (kesed) - “Chesed” - found only here.
-[16] (Genesis 22:21) חֲזוֹ (chazo) - “Hazo” - only found here.
-[17] (Genesis 22:21) פִּלְדָּשׁ (pildâsh) - “Pildash” - only found here.
-[18] (Genesis 22:21) יִדְלָף (yidhlâph) - “Yidlaph” - only found here.
-[19] (Genesis 22:21) בְּתוּאֵל (bethu'êl) - “Bethuel” - This same person is also mentioned in Genesis 22:23; 24:15, 24, 47, 50; 25:20; 28:2, 5. This name is used for a location as well, 1 Chronicles 4:30-31.
+[15] (Genesis 22:22) כֶּשֶׂד (kesed) - “Chesed” - found only here.
+[16] (Genesis 22:22) חֲזוֹ (chazo) - “Hazo” - only found here.
+[17] (Genesis 22:22) פִּלְדָּשׁ (pildâsh) - “Pildash” - only found here.
+[18] (Genesis 22:22) יִדְלָף (yidhlâph) - “Yidlaph” - only found here.
+[19] (Genesis 22:22) בְּתוּאֵל (bethu'êl) - “Bethuel” - This same person is also mentioned in Genesis 22:23; 24:15, 24, 47, 50; 25:20; 28:2, 5. This name is used for a location as well, 1 Chronicles 4:30-31.
 [20] (Genesis 22:23) רִבְקָה (ribhqâh) - “Rebekah” - There is only one Rebekah recorded in Scripture (e.g. Genesis 24-29; 35:8; 49:31; Romans 9:10).
 [21] (Genesis 22:24) "concubine” פִּילֶגֶשׁ (piylegesh) is a slave wife. Every time “concubine” is used for a female, it is used for a woman who is married to a man. Keturah is called Abraham's concubine in 1 Chronicles 1:32. But, in Genesis 25:1 she is called Abraham's woman, אִשָּׁה ('ishâh, NKJV "wife"). David's ten concubines are also called his women by the Lord Himself (נָשֶׁיךָ NKJV "your wives" 2 Samuel 12:11; 16:21-22). In Judges 19 & 20 the Levite's concubine "**played the harlot**" (Judges 19:2) and left "**her man**" (Judges 19:3, אִישָׁהּ, NKJV "her husband"). She is called a concubine in Judges 19:1, 2, 9, 24, 25, 29; 20:4 and 5, yet at the same time, her male partner, the Levite, is called her "man" in Judges 19:3 and 20:4 (NKJV "the husband of the woman" אִישׁ הָאִשָּׁה). Moreover, the concubine's father is called the "**father-in-law**" (Judges 19:4, 7, 9), and the Levite is called the "**son-in-law**" (Judges 19:5).
 [22] (Genesis 22:24) רְאוּמָה (re'umâh) - “Reumah” - only found here.
@@ -3018,7 +3015,8 @@ Genesis 41:7 And the thin heads of grain swallowed up the seven fat and full hea
 
 Genesis 41:8 And it came to pass, in the morning that his spirit was troubled, and he sent and called for all the magicians of Egypt[8] and all its wise men. And Pharaoh recounted to them his dream, but there was no interpreter among them for Pharaoh.
 
-Genesis 41:9 Then the captain of the cup-bearers spoke to Pharaoh saying, “I remember my sin[9] today. Pharaoh was angry with his servants and put me in custody in the house of the captain of the guard, me and the captain of the bakers.
+Genesis 41:9 Then the captain of the cup-bearers spoke to Pharaoh saying, “I remember my sin[9] today.
+Genesis 41:10 Pharaoh was angry with his servants and put me in custody in the house of the captain of the guard, me and the captain of the bakers.
 Genesis 41:11 And we each dreamed a dream one night, he and I. Each of us dreamed according to the interpretation of his own dream.
 Genesis 41:12 And there with us was a Hebrew lad, a servant to the captain of the guard. We recounted to him, and he interpreted for us our dreams. He interpreted each one according to his dream.
 Genesis 41:13 And it came to pass, just as he interpreted for us, so it happened. He restored me to my office, and he hung him.”
@@ -3366,7 +3364,8 @@ Genesis 45:13 And you shall tell my father of all my honor in Egypt and all that
 Genesis 45:14 And he fell upon his brother Benjamin’s neck and wept, and Benjamin wept upon his neck.
 Genesis 45:15 And he kissed all his brothers and wept upon them, and afterwards his brothers talked with him.
 Genesis 45:16 And Pharaoh’s house heard the report saying, “Joseph’s brothers have come,” and it was good in the eyes of Pharaoh and in the eyes of his servants.
-Genesis 45:17 And Pharaoh said to Joseph, “Say to your brothers, ‘Do this. Load your animals[10] and depart. Go to the land of Canaan. Take your father and your houses and come to me, and I will give you good things[11] of the land of Egypt; and you shall eat the fat of the land.
+Genesis 45:17 And Pharaoh said to Joseph, “Say to your brothers, ‘Do this. Load your animals[10] and depart. Go to the land of Canaan.
+Genesis 45:18 Take your father and your houses and come to me, and I will give you good things[11] of the land of Egypt; and you shall eat the fat of the land.
 Genesis 45:19 And you are commanded - do this: Take for yourselves from the land of Egypt carts for your children and your women, and bring your father, and come.
 Genesis 45:20 And do not let your eyes pity[12] your stuff,[13] for the good things of all the land of Egypt are yours.”
 Genesis 45:21 So the sons of Israel did so, and Pharaoh gave them carts according to the command[14] of Pharaoh; and he gave them provisions for the journey.
@@ -3391,7 +3390,7 @@ Footnotes to Genesis 45 (Darwin Fish):
 [8] (Genesis 45:8) This sentence is completely true, and what Joseph says in Genesis 50:20 is also completely true. We have here another example of God causing all things (Hebrews 2:10), even evil.
 [9] (Genesis 45:10) גֹּשֶׁן (goshen) - an area in the land of Egypt (Genesis 46:28-29, 34; 47:1, 4, 6, 27; 50:8) that was clearly distinguishable from the area in which the Egyptians dwelt (Exodus 8:22 [Hebrew 8:18]; 9:26). Goshen is also the name for an area (Joshua 10:41; 11:16) and a city (Joshua 15:51) in the southern part of Judah.
 [10] (Genesis 45:17) בְּעִירְכֶם (be`iyrchem) - “animals” - found also only in Exodus 22:5 (H4); Numbers 20:4, 8, 11.
-[11] (Genesis 45:17) אֶת־טוּב אֶרֶץ מִצְרַיִם ('et-tuv 'erets mitsrayim) - more literally, “goods of the land of Egypt.” Here the NKJV translates this “the best of the land of Egypt” whereas in verse 23 of this same chapter they translate a similiar phrase, “the good things of Egypt” (מִטּוּב מִצְרָיִם, mituv mitsrâyim).
+[11] (Genesis 45:18) אֶת־טוּב אֶרֶץ מִצְרַיִם ('et-tuv 'erets mitsrayim) - more literally, “goods of the land of Egypt.” Here the NKJV translates this “the best of the land of Egypt” whereas in verse 23 of this same chapter they translate a similiar phrase, “the good things of Egypt” (מִטּוּב מִצְרָיִם, mituv mitsrâyim).
 [12] (Genesis 45:20) תָּחֹס (tâchos) - “pity” or to “look upon with compassion” is the basic idea of the word. This same exact form can be found in Deuteronomy 7:16 (“pity” NKJV) and Ezekiel 9:5 (“pity” NKJV).
 [13] (Genesis 45:20) כּלֵיכֶם (kelêykhem) - NKJV translates this same word “stuff” in Joshua 7:11.
 [14] (Genesis 45:21) פִּי (piy) - more literally, “mouth.”
