@@ -44,6 +44,8 @@ def darwin(book, ch, v1, v2=None, ref=None, fix=None):
     """A quote from Darwin's translation, its footnotes go in the list at the end."""
     soup, ns = ed.passage(book, ch, v1, v2)
     html = str(soup).strip()
+    # Darwin prints the Hebrew verse number where it differs, "(H2)"; a quote leaves it out (Daniel 2026-12-24)
+    html = re.sub(r'<span class="h">\(H[\d:]+\)</span>\s*', '', html)
     if fix:
         for a, b in fix: html = html.replace(a, b)
     for n in ns:
