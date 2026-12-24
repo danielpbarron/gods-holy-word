@@ -51,7 +51,8 @@
   // Footnote markers (sup) are left out of the text that saved places are found by: they are renumbered
   // whenever a chapter's notes change, which would lose every highlight that crossed one.
   // The "We love correction" box on chapter pages is left out too: it isn't part of the text.
-  const SKIP = 'script, style, .toggles, .mine-x, .pop, sup, .chapter ~ .correction';
+  // So is the chapter's copy beside the Hebrew or Greek (orig.js).
+  const SKIP = 'script, style, .toggles, .mine-x, .pop, sup, .chapter ~ .correction, .pairs';
   function textIndex(r) {
     const w = document.createTreeWalker(r, NodeFilter.SHOW_TEXT, {acceptNode: n => n.parentNode.closest(SKIP) ? 2 : 1});
     const nodes = []; let full = '', n;
