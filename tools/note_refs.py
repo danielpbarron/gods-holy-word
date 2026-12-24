@@ -39,6 +39,7 @@ S1 = lambda *vs: {f'judges-{v}': f'1-samuel-{v}' for v in vs}
 FIX = {
     ('exodus', 22, 465): {'exodus-22-1': None},                            # "verse 1 ... in the Hebrew"
     ('leviticus', 5, 89): {'numbers-30-7': 'numbers-30-6', 'numbers-30-9': 'numbers-30-8'},
+    ('leviticus', 1, 9): {'psalms-89-4': 'psalms-106-4'},                  # "106; 4", the chapter and then its verse
     ('deuteronomy', 4, 94): {'ezekiel-8-10': 'ezekiel-10'},                # a chapter in a list of verses
     ('deuteronomy', 10, 186): {'psalms-81-6': None},                       # LXX number
     ('deuteronomy', 24, 341): {'ezekiel-24-16': 'deuteronomy-24-16'},
@@ -47,6 +48,7 @@ FIX = {
     ('joshua', 13, 169): S1('5-8', '5-11', '6-4', '6-12', '6-16', '6-18', '7-7', '29-2', '29-6'),
     ('judges', 8, 179): {'jeremiah-18-15': '1-kings-18-15'},               # "in Kings 18:15"
     ('matthew', 3, 65): {'acts-7-19': 'hebrews-7-19', 'acts-10-25': 'hebrews-10-25'},  # printed without "Hebrews"
+    ('matthew', 6, 214): {'psalms-39-9': 'psalms-52-9'},                   # "52 (verse 9 ...)"
     ('matthew', 15, 493): {'galatians-6-11': '1-timothy-6-11', 'galatians-6-20': '1-timothy-6-20'},  # "Timothy 6:11"
     ('matthew', 27, 884): {'matthew-24-10': None},
     ('luke', 1, 23): {'1-kings-2-11': '2-kings-2-11'},                     # "1 Kings 17:1-2 Kings 2:11"
