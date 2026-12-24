@@ -49,7 +49,7 @@ Q(fs('Well, Mary is going on and she\'s deified.', 'Jay Dyer'))
 P('Scripture says nothing of the kind about Mary. She called God her Savior, as quoted above, and Yehvah says, ' + sq('my glory I will not give to another', 'Isaiah', 42, 8) + '.')
 
 H('V', 'Conclusion')
-P('Dyer looked for the oldest church and found one that calls Mary "Queen of Heaven," a name the Bible gives only to an idol, that prays to the dead, and that rests on fathers and traditions instead of what is written. ' + sq('Well do you leave the commandent of God, so that you might keep your tradition', 'Mark', 7, 9) + '.')
+P('Dyer looked for the oldest church and found one that calls Mary "Queen of Heaven," a name the Bible gives only to an idol, that prays to the dead, and that rests on fathers and traditions instead of what is written. ' + sq('Well do you leave the commandment of God, so that you might keep your tradition', 'Mark', 7, 9) + '.')
 
 finish('jay-dyer', 'One Mediator, And Many More: Jay Dyer On The Fallen State', 'One Mediator, And Many More',
        'The Errors Of Jay Dyer')

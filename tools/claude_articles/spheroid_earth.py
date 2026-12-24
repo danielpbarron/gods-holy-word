@@ -33,7 +33,7 @@ Q(darwin('Luke', 17, 30, 31))
 P('And in the very same coming,')
 Q(darwin('Luke', 17, 34, 35))
 P('The same coming is "that day" for the man on the housetop and the one in the field, and "this night" for the two upon one bed. '
-  'And it is not slow: "just as the lightening comes out from the east and shines unto the west, so shall the coming of the son of the man be" (Matthew 24:27). '
+  'And it is not slow: "just as the lightning comes out from the east and shines unto the west, so shall the coming of the son of the man be" (Matthew 24:27). '
   'Day for some and night for others at the same moment is how it is on a round world turning under the sun. '
   'The Lord was not teaching the shape of the earth here, but what He said agrees with it.')
 

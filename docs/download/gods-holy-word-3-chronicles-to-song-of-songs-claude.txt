@@ -4536,7 +4536,7 @@ Footnotes to Nehemiah 1 (Claude's rendering, not Darwin Fish's):
 [5] (Nehemiah 1:1) שׁוּשַׁן (shushan) “Shushan” - found also in Esther 1:2, 5; 2:3, 5, 8; 3:15(2x); 4:8, 16; 8:14-15; 9:6, 11-14, 15(2x), 18; Daniel 8:2.
 [6] (Nehemiah 1:1) שׁוּשַׁן הַבִּירָה (shushan habbiyrâh) “Shushan the fortress” (Susa; KJV “Shushan the palace”; NAS “Susa the capitol”), as in Esther 1:2; Daniel 8:2. Compare Ezra 4:9.
 [7] (Nehemiah 1:5) Darwin, “a great and fearful God” (Deuteronomy 7:21). הָאֵל (hâ'êl) “the God” is the singular, which Darwin renders “God.”
-[8] (Nehemiah 1:5) Compare Deuteronomy 7:9 (Darwin), “the faithful God, keeping the covenant and the lovingkindess to those who love him and keep his commandments.” Elsewhere Darwin's word for חֶסֶד (chesed) is “kindness” (so YLT; KJV “mercy”; NAS “lovingkindness”).
+[8] (Nehemiah 1:5) Compare Deuteronomy 7:9 (Darwin), “the faithful God, keeping the covenant and the lovingkindness to those who love him and keep his commandments.” Elsewhere Darwin's word for חֶסֶד (chesed) is “kindness” (so YLT; KJV “mercy”; NAS “lovingkindness”).
 [9] (Nehemiah 1:6) Compare 1 Kings 8:29 (Darwin), “your eyes to be open to this house night and day … to listen to the prayer that your servant has prayed.”
 [10] (Nehemiah 1:8) Darwin, “And I will scatter you among the nations” (Leviticus 26:33).
 [11] (Nehemiah 1:9) Written והבואתים; read וַהֲבִיאוֹתִים (vahaviy'otiym).
@@ -4652,7 +4652,7 @@ Footnotes to Nehemiah 3 (Claude's rendering, not Darwin Fish's):
 [31] (Nehemiah 3:25) פָּלָל (pâlâl) “Palal” - only here.
 [32] (Nehemiah 3:25) אוּזַי ('uzay) “Uzai” - only here.
 [33] (Nehemiah 3:26) See 2 Chronicles 27:3, “the Ophel.”
-[34] (Nehemiah 3:28) Compare 2 Kings 11:16 (Darwin), “the way of the horses of the king's house,” where Athaliah was put to death.
+[34] (Nehemiah 3:28) Compare 2 Kings 11:16 (Darwin), “the way of the entrance of the horses of the king's house,” where Athaliah was put to death.
 [35] (Nehemiah 3:30, Nehemiah 3:31) Written אחרי; read אַחֲרָיו ('acharâyv).
 [36] (Nehemiah 3:30) צָלָף (tsâlâph) “Zalaph” - only here.
 [37] (Nehemiah 3:31) הָרֹכְלִים (hârochliym) “the traders” (KJV, NAS, YLT “the merchants”), as Darwin has “the merchandise of the traders” (1 Kings 10:15).
@@ -17420,7 +17420,7 @@ Proverbs 25:28 Like a city broken into, without a wall,
 
 Footnotes to Proverbs 25 (Claude's rendering, not Darwin Fish's):
 [1] (Proverbs 25:1) הֶעְתִּיקוּ (he`tîyqûw) “copied out,” literally “moved forward,” transferred from one writing to another.
-[2] (Proverbs 25:7) Compare Luke 14:10 (Darwin), “But when you are invited, recline at the last place, so that when the one who invited you comes, he might say to you, ‘Friend, move up higher.’”
+[2] (Proverbs 25:7) Compare Luke 14:10 (Darwin), “But when you are invited, go, recline at the last place, so that when the one who invited you comes, he might say to you, ‘Friend, move up higher.’”
 [3] (Proverbs 25:13) אֲדֹנָיו ('adonâyv) “his lords,” plural, as Darwin renders the plural of a human master at Genesis 39:2, “in the house of his lords the Egyptian.”
 [4] (Proverbs 25:18) As in Exodus 20:16 (Darwin), “You shall not answer against your neighbor as a witness of falsehood.”
 [5] (Proverbs 25:22) Quoted in Romans 12:20 (Darwin), “Therefore, if your enemy is hungry, feed him. If he is thirsty, give him a drink. For by doing this you will heap coals of fire upon his head.”

@@ -151,6 +151,8 @@ hand.
 - `conv.py`: converts Darwin's legacy fonts (HebraicaII Hebrew, OLBGRK/GraecaII Greek) to Unicode.
 - `hebfrag.py`, `renderfrag.py`, `sprites.py`: crop the Unicode-font Hebrew fragments as images.
 - `darwin.py`, `build_darwin_json.py`, `post_darwin.py`: rebuild verses, paragraphs and footnotes.
+- `author_corrections.json`: every correction Darwin has made to his translation, which `build_darwin_json.py` applies to what it
+  reads from his PDFs. `from`/`to` change words, `new` adds a verse, `renumber` and `split` move a verse number, `note` is a footnote.
 - `build_claude_json.py`: converts Claude's rendered books (HTML) into the same format.
 - `refs.py`: links every Scripture reference in the footnotes to its chapter and verse on the site.
 - `note_refs.py`: checks where those links go, reading each note as a whole ("Genesis 3:22; 11:7", "see verse 14", misprinted
