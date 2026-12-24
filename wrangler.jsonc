@@ -9,7 +9,8 @@
     "directory": "./docs",
     "binding": "ASSETS",
     // Only these paths go to the Worker; every other request is a plain file from docs/.
-    "run_worker_first": ["/trackback/*", "/webmention", "/xmlrpc", "/xmlrpc.php", "/api/*", "/admin/*"],
+    // (/img/previews/: old picture addresses, which changed with each version of a page)
+    "run_worker_first": ["/trackback/*", "/webmention", "/xmlrpc", "/xmlrpc.php", "/api/*", "/admin/*", "/img/previews/*"],
     // Chapters (john/3/) and articles (atc/<name>/) are folders with index.html; /john/3 redirects to /john/3/
     "html_handling": "auto-trailing-slash",
     // Missing files get docs/404.html, which also finds the passage for addresses like /john/3/16

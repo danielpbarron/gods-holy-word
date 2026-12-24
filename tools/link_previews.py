@@ -9,8 +9,11 @@
 # Run it after tools/cachebust.py whenever a page was added or changed, and commit docs/img/previews/ in the same push
 # (README, "Publishing"). Drawing is done by tools/link_previews_shoot.js (needs node, Playwright and the network, for the fonts).
 #
-# Each image is docs/img/previews/<page>-<hash>.jpg. The hash covers the page's HTML (without these tags), its stylesheets
-# and the pictures they use, and its own pictures. So a change to style.css renames and redraws every image. Most pictures
+# Each image is docs/img/previews/<page>.jpg, and the page names it <page>.jpg?v=<hash>. The name stays the same, so that
+# a preview a chat app made or kept before a change still finds its picture (Daniel 2026-12-24: one posted just after a change
+# had none). Until then the hash was part of the name; worker/index.js answers those addresses with today's picture.
+# The hash covers the page's HTML (without these tags), its stylesheets
+# and the pictures they use, and its own pictures. So a change to style.css redraws every image. Most pictures
 # that look the same come out as the same bytes, which git stores once.
 import glob, hashlib, html, json, os, re, subprocess, sys, urllib.parse
 from bs4 import BeautifulSoup
@@ -104,12 +107,7 @@ def slug(page):
 
 
 def image(page):
-    return f'{slug(page)}-{page_hash(page)}.jpg'
-
-
-def image_slug(x):
-    """john-3-0123456789.jpg -> john-3"""
-    return re.sub(r'-[0-9a-f]{10}\.jpg$', '', x)
+    return f'{slug(page)}.jpg'
 
 
 def words(el):
@@ -146,7 +144,7 @@ def tags(page):
     title = ' '.join(soup.title.get_text().split()).split(' · ')[0]
     rows = [('property', 'og:title', title), ('property', 'og:description', describe(soup)),
             ('property', 'og:url', address(page)),
-            ('property', 'og:image', f'{SITE}img/previews/{image(page)}'),
+            ('property', 'og:image', f'{SITE}img/previews/{image(page)}?v={page_hash(page)}'),
             ('property', 'og:image:width', W), ('property', 'og:image:height', H),
             ('name', 'twitter:card', 'summary_large_image')]
     return '<!--lp-->' + '\n'.join(f'<meta {k}="{n}" content="{html.escape(str(v))}">' for k, n, v in rows if v != '') + '<!--/lp-->\n'
@@ -183,14 +181,13 @@ def untag_others(public):
 def check():
     """[(page, what is wrong)] for every public page that isn't up to date, plus images no page uses."""
     bad = []; used = set(); have = set(os.listdir(OUT)) if os.path.isdir(OUT) else set()
-    drawn = set(map(image_slug, have)); redo = set()
     for p in pages():
         img = image(p); used.add(img)
         if img not in have:
-            bad.append((name(p), 'image out of date' if slug(p) in drawn else 'image missing')); redo.add(slug(p))
+            bad.append((name(p), 'image missing'))
         elif read(p) != with_tags(p):
-            bad.append((name(p), 'tags missing or out of date'))
-    return bad + [(x, 'image no page uses') for x in sorted(have - used) if image_slug(x) not in redo]
+            bad.append((name(p), 'image or tags out of date'))
+    return bad + [(x, 'image no page uses') for x in sorted(have - used)]
 
 
 def reminder():
@@ -209,9 +206,10 @@ def build(redraw=False, only=None):
     chosen = [p for p in public if not only or name(p) in only]
     os.makedirs(OUT, exist_ok=True)
     for p in chosen: drop_old_tags(p)
-    last = {image_slug(x): os.path.join(OUT, x) for x in os.listdir(OUT)}
-    jobs = [{'path': '/' + urllib.parse.quote(p), 'out': os.path.join(OUT, image(p)), 'was': last.get(slug(p))} for p in chosen
-            if redraw or not os.path.isfile(os.path.join(OUT, image(p)))]
+    have = lambda p: os.path.join(OUT, image(p)) if os.path.isfile(os.path.join(OUT, image(p))) else None
+    # a page whose tags don't name today's hash gets its picture drawn again
+    jobs = [{'path': '/' + urllib.parse.quote(p), 'out': os.path.join(OUT, image(p)), 'was': have(p)} for p in chosen
+            if redraw or not have(p) or read(p) != with_tags(p)]
     print(f'{len(public)} public pages, {len(jobs)} images to draw')
     if jobs:
         subprocess.run(['node', SHOOT, D], input=json.dumps(jobs), text=True, check=True)
