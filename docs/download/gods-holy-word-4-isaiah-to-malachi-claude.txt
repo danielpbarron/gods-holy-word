@@ -1,14 +1,15 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
 Plain-text edition for loading into an AI or other software
-Generated 2026-12-24 from https://holygods.org
+Generated 2026-12-25 from https://holygods.org
 File 4 of 6: Isaiah to Malachi, Claude's renderings
 
 WHO WROTE WHAT (read this first)
 - CLAUDE (an AI made by Anthropic) wrote the renderings of every book in this file, with their
   footnotes, following the conventions of Darwin Fish's translation as closely as possible. THEY ARE
   NOT DARWIN FISH'S TRANSLATION. He has not reviewed or approved them, and they must never be quoted
-  or cited as his work.
+  or cited as his work. The exception is Jeremiah 42:20, which is Darwin Fish's own translation; a
+  footnote there says so.
 - DARWIN FISH translated Genesis through 2 Kings and Matthew through Romans, in files 1, 2 and 5
   below: "God's Holy Word, A Translation with Footnotes" (Copyright (c) 2024 by Darwin Fish).
 - Every book below starts with a "TRANSLATOR:" line, and every chapter heading and footnote list
@@ -5557,7 +5558,7 @@ Footnotes to Isaiah 66 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Jeremiah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him. EXCEPT Jeremiah 42:20, translated by Darwin Fish
 Web page: https://holygods.org/jeremiah/
 ########################################################################
 
@@ -5568,7 +5569,7 @@ Footnotes to the title of Jeremiah (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Jeremiah:
 
-**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Jeremiah. This is Claude's rendering of Jeremiah, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation, except 42:20, which is his.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Jeremiah. This is Claude's rendering of Jeremiah, written to follow the conventions of his translation as closely as possible. Apart from that verse, it has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
 How this rendering was made
 
@@ -8743,7 +8744,7 @@ Footnotes to Jeremiah 41 (Claude's rendering, not Darwin Fish's):
 [5] (Jeremiah 41:17) Written כמוהם; read כִּמְהָם (kimhâm), two spellings of “Chimham,” the son of Barzillai, 2 Samuel 19:37 (Darwin), “And behold, your servant Chimham shall cross over with my lord the king.” House of Bread is Darwin's rendering of Bethlehem (Genesis 35:19).
 [6] (Jeremiah 41:18) 2 Kings 25:26 (Darwin), “and they went into Egypt; for they were afraid of the Chaldeans.”
 
-=== Jeremiah 42 (Claude's rendering, not Darwin Fish's) ===
+=== Jeremiah 42 (Claude's rendering, not Darwin Fish's, except verse 20, by Darwin Fish) ===
 Web page: https://holygods.org/jeremiah/42/
 
 Jeremiah 42:1 Then all the captains of the armies, Johanan son of Kareah, Jezaniah son of Hoshaiah, and all the people, from the least to the greatest, came near
@@ -8768,15 +8769,16 @@ Jeremiah 42:17 So it will be with all the men who set their faces to go to Egypt
 Jeremiah 42:18 For thus says Yehvah of hosts, Gods of Israel: ‘As my anger and my fury have been poured out upon the inhabitants of Jerusalem, so will my fury be poured out upon you when you enter Egypt. And you will be an oath, an astonishment, a curse, and a reproach; and you will see this place no more.’
 
 Jeremiah 42:19 “Yehvah has said concerning you, remnant of Judah, ‘Do not go to Egypt!’ Know certainly that I have warned you this day.
-Jeremiah 42:20 For you were deceitful in your souls when you sent me to Yehvah your Gods, saying, ‘Pray for us to Yehvah our Gods, and according to all that Yehvah our Gods says, so declare to us and we will do it.’[4]
+Jeremiah 42:20 For you were deceitful in your souls when you sent me to Yehvah your Gods, saying, ‘Pray for us to Yehvah our Gods, and according to all that Yehvah our Gods, he says, so declare to us and we will do.’[4][5]
 Jeremiah 42:21 And I have this day declared it to you, but you have not obeyed the voice of Yehvah your Gods, or anything which he has sent you by me.
 Jeremiah 42:22 Now therefore, know certainly that you will die by the sword, by famine, and by pestilence in the place where you desire to go to sojourn.”
 
-Footnotes to Jeremiah 42 (Claude's rendering, not Darwin Fish's):
+Footnotes to Jeremiah 42 (Claude's rendering, not Darwin Fish's, except verse 20, by Darwin Fish):
 [1] (Jeremiah 42:6) Written אנו; read אֲנַחְנוּ ('anachnu), two forms of “we.”
 [2] (Jeremiah 42:10) The words of 1:10 and 24:6.
 [3] (Jeremiah 42:15) Against Deuteronomy 17:16 (Darwin), “And Yehvah said to you, 'You are not again to return again in this way,'” and the curse of Deuteronomy 28:68.
 [4] (Jeremiah 42:20) Written התעתים; read הִתְעֵיתֶם (hit`êtem), two spellings of “you have deceived.”
+[5] (Jeremiah 42:20) This verse is Darwin Fish's translation. The rest of Jeremiah is Claude's rendering.
 
 === Jeremiah 43 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/jeremiah/43/

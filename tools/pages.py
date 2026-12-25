@@ -31,8 +31,16 @@ FOOTER = ('<footer class="site">God\'s Holy Word, a translation with footnotes, 
           '<a href="https://www.atruechurch.info">atruechurch.info</a> · <a href="https://www.800howtrue.com">800howtrue.com</a><br>'
           "Books marked as Claude's renderings are not Darwin Fish's translation.</footer>")
 LABEL = ('<div class="claude-label">Claude\'s rendering in the style of Darwin Fish\'s <i>God\'s Holy Word</i>. '
-         "This is not Darwin Fish's translation.</div>")
+         "This is not Darwin Fish's translation%s.</div>")
 esc = lambda s: html.escape(str(s), quote=False)
+
+
+def label(b, d, n=None):
+    """The label on Claude's books. "his" in a book's data lists the verses that Darwin Fish has translated in it himself
+    (the first was Jeremiah 42:20, 2026-12-25); each also has a footnote that says so. n: only those of this chapter"""
+    if b['d']: return ''
+    his = [v if n is None else f'verse {v.split(":")[1]}' for v in d.get('his', []) if n is None or v.split(':')[0] == str(n)]
+    return LABEL % (f', except {" and ".join(his)}, which {"is" if len(his) == 1 else "are"} his' if his else '')
 VERSE = re.compile(r'<span class="v" id="v(\d+)">')
 MARKER = re.compile(r'<a data-n="(\d+)">[^<]*</a>')
 FOOTNOTE_WORD = re.compile(r'\b(footnotes?)((?:\s+(?:for|on|in|at|to))?\s+(?:<b>\s*)?(?:(?:[1-3] )?[A-Z][a-z]+ )?'
@@ -196,7 +204,7 @@ def chapter(b, d, ch, prev, next_):
     # "We love correction", as at the end of the articles (Daniel 2026-12-23); My Notes leaves it out of the page's text
     love = correction.note('../../', addresses.near('proverbs-12-1', here), 'in this ' + ('translation' if b['d'] else 'rendering')).strip()
     main = (f'<div class="read"><p class="crumbs"><a href="../../english/">English</a> / <a href="../">{esc(b["n"])}</a> {n}</p>'
-            f'{"" if b["d"] else LABEL}{head}<article class="chapter" data-page="{s}-{n}">{body}</article>{nav}{love}{notes}</div>')
+            f'{label(b, d, n)}{head}<article class="chapter" data-page="{s}-{n}">{body}</article>{nav}{love}{notes}</div>')
     whose = "Darwin Fish's translation, with footnotes" if b['d'] else "Claude's rendering in the style of Darwin Fish's translation, with footnotes"
     rel = ''.join(f'<link rel="{r}" href="{to(x)}">\n' for r, x in (('prev', prev), ('next', next_)) if x)
     return page(f'{s}/{n}', f'{b["n"]} {n}', f'{whose}: {cut(opening(ch), 190)}', main, ('app.js', 'share.js', 'mine.js'), rel)
@@ -214,7 +222,7 @@ def book(b, d):
         last = max([int(v) for p in ch['paras'] for v in VERSE.findall(para(p))], default=0)
         rows += f'<a href="{ch["n"]}/"><span>{ch["n"]}</span><em>{esc(words)}</em><small>{f"{last} v." if last else ""}</small></a>'
     main = (f'<div class="read bookpg" data-page="{s}"><p class="crumbs"><a href="../english/">English</a> / {esc(b["n"])}</p>'
-            f'<h1 class="book">{esc(b["n"])}</h1>{sub}{"" if b["d"] else LABEL}'
+            f'<h1 class="book">{esc(b["n"])}</h1>{sub}{label(b, d)}'
             f'<nav class="chs chrows" aria-label="Chapters">{rows}</nav><div class="intro">{links(how_translated.note(b, d), (s,))}</div></div>')
     n = f'{b["c"]} chapter' + ('' if b['c'] == 1 else 's')
     about = (f"Darwin Fish's translation of {b['n']}, with footnotes. {n}." if b['d'] else

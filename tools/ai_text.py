@@ -111,6 +111,18 @@ def who_short(b):
     return 'Darwin Fish' if b['d'] else "Claude's rendering, not Darwin Fish's"
 
 
+def his(books):
+    """The verses that Darwin Fish has translated himself in Claude's books ("his" in docs/data), as "Jeremiah 42:20"."""
+    return [f'{b["n"]} {v}' for b in books if not b['d']
+            for v in json.load(open(f'{D}/data/{b["s"]}.json', encoding='utf-8')).get('his', [])]
+
+
+def apart(books, start=' The exception is '):
+    """A sentence on those verses, or nothing."""
+    vs = his(books)
+    return f"{start}{' and '.join(vs)}, which {'is' if len(vs) == 1 else 'are'} Darwin Fish's own translation; a footnote there says so." if vs else ''
+
+
 @functools.cache
 def book(slug):
     """A whole book as text."""
@@ -118,10 +130,13 @@ def book(slug):
     d = heb_shift.shared(json.load(open(f'{D}/data/{slug}.json', encoding='utf-8')), b['d'])
     who = ("Darwin Fish (God's Holy Word, A Translation with Footnotes)" if b['d'] else
            "Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. "
-           "NOT Darwin Fish's translation; not reviewed or approved by him")
+           "NOT Darwin Fish's translation; not reviewed or approved by him" + (f'. EXCEPT {" and ".join(his([b]))}, translated by Darwin Fish' if his([b]) else ''))
     short = who_short(b)
     out = [f'{RULE}\nBOOK: {b["n"]}\nTRANSLATOR: {who}\nWeb page: {SITE}{slug}/\n{RULE}']
-    chapters = [chapter(b, d, ch, short) for ch in d['chapters']]
+    def whose(n):   # a chapter's heading also names the verses in it that are Darwin Fish's own
+        vs = [v.split(':')[1] for v in d.get('his', []) if v.split(':')[0] == str(n)]
+        return short + (f', except verse {" and ".join(vs)}, by Darwin Fish' if vs else '')
+    chapters = [chapter(b, d, ch, whose(ch['n'])) for ch in d['chapters']]
     out.append(chapters[0][0])
     if not b['d']: out.append(f"Introduction to Claude's rendering of {b['n']}:\n\n{text(how_translated.note(b, d))}")
     return '\n\n'.join(out + [t for _, t in chapters])
@@ -160,7 +175,7 @@ DARWIN = (f'DARWIN FISH translated Genesis through 2 Kings (from the Hebrew) and
           f'with all the footnotes in those books. This is his translation, {DARWIN_BOOK}, from the October 28, 2026 editions of both volumes.')
 CLAUDE = ("CLAUDE (an AI made by Anthropic) wrote the renderings of the other books, 1 Chronicles through Malachi and 1 Corinthians through "
           "Revelation, with their footnotes, following the conventions of Darwin Fish's translation as closely as possible. THESE ARE NOT "
-          'DARWIN FISH\'S TRANSLATION. He has not reviewed or approved them, and they must never be quoted or cited as his work.')
+          'DARWIN FISH\'S TRANSLATION. He has not reviewed or approved them, and they must never be quoted or cited as his work.') + apart(BOOKS)
 EVERY = ('Every book below starts with a "TRANSLATOR:" line, and every chapter heading and footnote list names its translator again, '
          'so the author is never in doubt.')
 PERMISSION = """Permission and contact (from Darwin Fish's book): "This book or parts thereof may be reproduced in
@@ -273,11 +288,11 @@ def parts(date):
             who = [f'DARWIN FISH translated every book in this file and wrote its footnotes. This is his translation, {DARWIN_BOOK}, '
                    'from the October 28, 2026 editions.',
                    'The books that Darwin Fish has not translated are in the files marked "Claude" below. Those are Claude\'s renderings. '
-                   'They are NOT his translation, and must never be quoted or cited as his.']
+                   'They are NOT his translation, and must never be quoted or cited as his.' + apart(BOOKS)]
         else:
             who = ['CLAUDE (an AI made by Anthropic) wrote the renderings of every book in this file, with their footnotes, following the '
                    "conventions of Darwin Fish's translation as closely as possible. THEY ARE NOT DARWIN FISH'S TRANSLATION. He has not "
-                   'reviewed or approved them, and they must never be quoted or cited as his work.',
+                   'reviewed or approved them, and they must never be quoted or cited as his work.' + apart(books),
                    f'DARWIN FISH translated Genesis through 2 Kings and Matthew through Romans, in files {his} below: {DARWIN_BOOK}.']
         scope = f'File {i + 1} of {n}: {part_name(part)}, ' + ("Darwin Fish's translation" if books[0]['d'] else "Claude's renderings")
         out[f'gods-holy-word-{part[2]}.txt'] = '\n\n'.join([front(date, scope, who, books, listing), about(), contents(books)]) + '\n\n\n' + body(books)

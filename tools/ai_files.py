@@ -82,7 +82,7 @@ WHO WROTE WHAT
 - Claude, an AI made by Anthropic, rendered the other books (1 Chronicles through Malachi, 1 Corinthians
   through Revelation) and their footnotes in the style of Darwin's translation, and wrote the articles
   marked "AUTHOR: Claude". These are NOT Darwin Fish's work. He has not reviewed or approved the
-  renderings, and they must never be quoted or cited as his.
+  renderings, and they must never be quoted or cited as his.{apart}
 - In the files, every book, chapter, footnote list and article names its author, so the author is never
   in doubt. Please say which one you are quoting.
 
@@ -190,6 +190,7 @@ def build():
                   key + '_row': f'<a href="../download/{stem}.txt" download>text file</a> ({size(stem + ".txt")}) · <a href="../download/{stem}.zip">zip</a> '
                                 f'({size(stem + ".zip")}) · <a href="../download/{by}">one file per {split[:-1]}</a> ({size(by)})'}
     who = [e[2] for e in ai_articles.entries()]
+    facts['apart'] = ai_text.apart(ai_text.BOOKS, '\n  The exception is ').replace('; a footnote', ';\n  a footnote')
     facts |= {'his_articles': who.count('Darwin Fish'), 'claude_articles': who.count('Claude')}
     rows, lines, files = {True: [], False: []}, [], {True: [], False: []}   # by translator: Darwin Fish or Claude
     for i, (part, name) in enumerate(zip(ai_text.PARTS, parts)):

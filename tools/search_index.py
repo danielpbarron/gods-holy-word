@@ -25,9 +25,10 @@ def plain(h):
 
 def verses():
     books = json.load(open(f'{D}/data/books.json', encoding='utf-8'))
-    out = []
+    out, his = [], []   # his: verses in Claude's books that are Darwin Fish's own translation
     for bi, b in enumerate(books):
         d = json.load(open(f'{D}/data/{b["s"]}.json', encoding='utf-8'))
+        his += [f'{b["s"]} {v}' for v in d.get('his', [])]
         for ch in d['chapters']:
             # whole chapter as one string, verse numbers marked, so verses that run across
             # paragraphs or poem lines stay together
@@ -49,7 +50,7 @@ def verses():
                     out[-1][3] += ' ' + t  # a verse number printed twice in the source
                 elif t:
                     out.append([bi, ch['n'], v, t])
-    return {'b': [b['s'] for b in books], 'v': out}
+    return {'b': [b['s'] for b in books], 'his': his, 'v': out}
 
 
 def articles():

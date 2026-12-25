@@ -9,7 +9,8 @@ WHO WROTE WHAT (read this first)
   "God's Holy Word, A Translation with Footnotes" (Copyright (c) 2024 by Darwin Fish), from the
   October 28, 2026 editions.
 - The books that Darwin Fish has not translated are in the files marked "Claude" below. Those are
-  Claude's renderings. They are NOT his translation, and must never be quoted or cited as his.
+  Claude's renderings. They are NOT his translation, and must never be quoted or cited as his. The
+  exception is Jeremiah 42:20, which is Darwin Fish's own translation; a footnote there says so.
 - Every book below starts with a "TRANSLATOR:" line, and every chapter heading and footnote list
   names its translator again, so the author is never in doubt.
 
