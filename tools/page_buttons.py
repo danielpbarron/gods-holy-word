@@ -26,19 +26,27 @@ CRUMB = re.compile(r'<p class="crumbs">.*?</p>', re.S)
 MINE = re.compile(r'<script src="((?:\.\./)*)mine\.js')
 
 
+# the labels on the pages of another language (tools/spanish.py)
+SPANISH = {'This page': 'Esta página', 'Bookmark this page': 'Marcar esta página', 'Copy link': 'Copiar el enlace', 'Verse numbers': 'Números de versículo',
+           'Footnote markers': 'Marcas de las notas', 'Greek': 'Griego', 'Hebrew': 'Hebreo', 'Aramaic': 'Arameo', 'Hebrew and Aramaic': 'Hebreo y arameo',
+           '{} beside the English': '{} junto al español'}
+
+
 def button(cls, name, icon='', pref=''):
     p = f' data-pref="{pref}" aria-pressed="true"' if pref else ''
     return f'<button type="button" class="pb {cls}"{p} aria-label="{name}" title="{name}">{icon}</button>'
 
 
-def original(html):
-    """The button for the Hebrew or Greek beside the English (docs/orig.js), on the chapters that have a file for it."""
-    m = re.search(r'<article class="chapter" data-page="([^"]+)-(\d+)"', html)
+def original(html, say=lambda s: s):
+    """The button for the Hebrew or Greek beside the English (docs/orig.js), on the chapters that have a file for it.
+    A chapter in another language (data-page "spanish/john-3") has the file of the English one."""
+    m = re.search(r'<article class="chapter" data-page="(?:[^"/]+/)?([^"/]+)-(\d+)"', html)
     f = m and f'{D}/data/orig/{m[1]}/{m[2]}.json'
     if not f or not os.path.exists(f):
         return ''
     lang = {'el': 'Greek', 'he': 'Hebrew', 'arc': 'Aramaic', 'both': 'Hebrew and Aramaic'}[re.match(r'\{"l":"(\w+)"', open(f, encoding='utf-8').read(20))[1]]
-    return f'<button type="button" class="pb pb-o{" gk" if lang == "Greek" else ""}" aria-pressed="false" aria-label="{lang} beside the English" title="{lang} beside the English"></button>'
+    name = say('{} beside the English').format(say(lang))
+    return f'<button type="button" class="pb pb-o{" gk" if lang == "Greek" else ""}" aria-pressed="false" aria-label="{name}" title="{name}"></button>'
 
 
 def path(html, root):
@@ -50,11 +58,11 @@ def path(html, root):
     return f'<p class="path"><a href="{root}atc/articles/">Articles</a>{here}</p>'
 
 
-def row(verses, notes, crumb='', orig=''):
-    return (f'<div class="pagerow toggles">{crumb}<div class="pagebtns" role="group" aria-label="This page">'
-            + button('pb-mark', 'Bookmark this page', MARK) + button('pb-link', 'Copy link', LINK)
-            + (button('pb-v', 'Verse numbers', '<i></i>', 'v') if verses else '')
-            + (button('pb-fn', 'Footnote markers', '<i></i>', 'fn') if notes else '') + orig + '</div></div>')
+def row(verses, notes, crumb='', orig='', say=lambda s: s):
+    return (f'<div class="pagerow toggles">{crumb}<div class="pagebtns" role="group" aria-label="{say("This page")}">'
+            + button('pb-mark', say('Bookmark this page'), MARK) + button('pb-link', say('Copy link'), LINK)
+            + (button('pb-v', say('Verse numbers'), '<i></i>', 'v') if verses else '')
+            + (button('pb-fn', say('Footnote markers'), '<i></i>', 'fn') if notes else '') + orig + '</div></div>')
 
 
 def add(html, listing=False):
@@ -63,15 +71,16 @@ def add(html, listing=False):
     m = MINE.search(html)
     if not m or not TITLE.search(html):
         return html
-    verses, notes, orig = '<span class="v" id=' in html, '<sup class="fn' in html, original(html)
+    say = (lambda s: SPANISH[s]) if '<html lang="es">' in html else (lambda s: s)
+    verses, notes, orig = '<span class="v" id=' in html, '<sup class="fn' in html, original(html, say)
     def put(t):
         if '<div class="read art">' in t[1] and not listing:   # its byline (p.crumbs) comes after the row
             div = re.match(r'<div[^>]*>\s*', t[1])[0]
-            return div + row(verses, notes, path(html, m[1])) + t[1][len(div):] + t[2]
+            return div + row(verses, notes, path(html, m[1]), say=say) + t[1][len(div):] + t[2]
         crumb = CRUMB.search(t[1])
         if crumb:
-            return t[1].replace(crumb[0], '') + row(verses, notes, crumb[0], orig) + t[2]
-        return t[1] + row(verses, notes) + t[2]
+            return t[1].replace(crumb[0], '') + row(verses, notes, crumb[0], orig, say) + t[2]
+        return t[1] + row(verses, notes, say=say) + t[2]
     html = TITLE.sub(put, html, count=1)
     if (verses or notes) and SETTINGS not in html:
         html = html.replace('<title>', SETTINGS + '<title>', 1)

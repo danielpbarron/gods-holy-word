@@ -6,6 +6,8 @@ import heb_tidy
 print("Darwin's footnote Hebrew tidied:", heb_tidy.apply_all())
 import pages
 print('Scripture pages written:', pages.build())
+import spanish
+print('Spanish pages written:', spanish.build())
 import empty_quotes
 import exact
 print('pages with empty quote boxes removed:', empty_quotes.apply_all())

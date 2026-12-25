@@ -12,6 +12,9 @@
 #
 # My Notes finds saved words again by the text of the page, so there must be no spaces or line breaks between the elements
 # of <div class="read">, and the order of its parts must stay as it is.
+#
+# The pages of another language are written by the same functions (Daniel 2026-12-25: Spanish at /spanish/, tools/spanish.py).
+# What differs is in Lang below: the words around the text, the folder, and where a link to a verse goes.
 import glob, html, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -47,8 +50,42 @@ def label(b, d, n=None):
     return LABEL % (f', except {" and ".join(his)}, which {"is" if len(his) == 1 else "are"} his' if his else '')
 VERSE = re.compile(r'<span class="v" id="v(\d+)">')
 MARKER = re.compile(r'<a data-n="(\d+)">[^<]*</a>')
+# a note of the translator into another language, told from Darwin's by its letter: <sup class="fn tn"><a data-t="a">a</a></sup>
+LETTERED = re.compile(r'<sup class="fn tn"><a data-t="([a-z])">[^<]*</a></sup>')
 FOOTNOTE_WORD = re.compile(r'\b(footnotes?)((?:\s+(?:for|on|in|at|to))?\s+(?:<b>\s*)?(?:(?:[1-3] )?[A-Z][a-z]+ )?'
                            r'<a class="ref" href="#([a-z0-9-]+-\d+-\d+)")', re.I)
+
+
+class Lang:
+    """What the pages of a language say around the text. This one is English; tools/spanish.py has the Spanish one."""
+    code = 'en'
+    folder = ''                 # where its pages are under docs/: '' or 'spanish/'
+    head = ''                   # more lines for <head>
+    first = ()                  # scripts loaded before the others
+    footer = FOOTER
+    books = ('english/', 'English')     # the book list: its folder under docs/, and its name in the path above the title
+    back, title, text = 'back to', 'title', 'text'
+    footnotes, all_chapters, chapters = 'Footnotes', 'All chapters', 'Chapters'
+    footnote_word = FOOTNOTE_WORD
+    numbers = False             # whether each marker also carries Darwin's own number (data-k): docs/orig.js puts a verse's markers in his order by it
+
+    def near(self, short, here): return addresses.near(short, here)
+    def label(self, b, d, n=None): return label(b, d, n)
+    def notes_title(self, b, n): return f'Footnotes to {esc(b["n"])} {n}' + ('' if b['d'] else " (Claude's notes)")
+    def lettered_title(self, b, n): return ''
+    def correction(self, root, verse, b): return correction.note(root, verse, 'in this ' + ('translation' if b['d'] else 'rendering'))
+    def about_chapter(self, b, words):
+        whose = "Darwin Fish's translation, with footnotes" if b['d'] else "Claude's rendering in the style of Darwin Fish's translation, with footnotes"
+        return f'{whose}: {words}'
+    def about_book(self, b):
+        n = f'{b["c"]} chapter' + ('' if b['c'] == 1 else 's')
+        return (f"Darwin Fish's translation of {b['n']}, with footnotes. {n}." if b['d'] else
+                f"Claude's rendering of {b['n']} in the style of Darwin Fish's translation, with footnotes. {n}. It is not Darwin Fish's translation.")
+    def how(self, b, d): return how_translated.note(b, d)
+    def verses(self, n): return f'{n} v.'
+
+
+EN = Lang()
 
 
 def roman(n):
@@ -80,35 +117,35 @@ def cut(s, n):
     return s if len(s) <= n else re.sub(r'\s+\S*$', '', s[:n + 1]).rstrip(' ,;:.–—-“‘(') + '…'
 
 
-def links(h, here):
+def links(h, here, L=EN):
     """The data writes a link to a verse as "#john-3-16" and to an article as "atc/lordisaman/"; here: (book, chapter) or (book,)."""
-    root = '../' * len(here)
+    root = '../' * (len(here) + L.folder.count('/'))
     def one(m):
         if m.group(1) != '#': return f'href="{root}{m.group(2)}"'
-        return f'href="{addresses.near(m.group(2), here)}"'
+        return f'href="{L.near(m.group(2), here)}"'
     return re.sub(r'href="(#|(?=atc/))([^"]*)"', one, h)
 
 
-def page(path, title, description, main, scripts, head=''):
+def page(path, title, description, main, scripts, head='', L=EN):
     """A whole page. path: its folder under docs/, like "john/3"."""
     root = '../' * (path.count('/') + 1)
-    tail = '\n'.join(f'<script src="{root}{x}"></script>' for x in scripts)
+    tail = '\n'.join(f'<script src="{root}{x}"></script>' for x in (*L.first, *scripts))
     s = f'''<!DOCTYPE html>
-<html lang="en">
+<html lang="{L.code}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} · {NAME}</title>
 <meta name="description" content="{html.escape(description)}">
 <link rel="canonical" href="{SITE}{path}/">
-{head}<link rel="icon" href="data:,">
+{head}{L.head}<link rel="icon" href="data:,">
 {FONTS}
 <link rel="stylesheet" href="{root}style.css">
 </head>
 <body>
 {searchbox.header(root)}
 <main id="app">{main}</main>
-{FOOTER}
+{L.footer}
 {tail}
 </body>
 </html>
@@ -129,7 +166,7 @@ def once(notes):
 
 # The path above the title: "English / Genesis 1" on a chapter, "English / Genesis" on a book; it ends with the page one is on. The site name in
 # the header is the way to the home page (Daniel 2026-12-24).
-def chapter(b, d, ch, prev, next_):
+def chapter(b, d, ch, prev, next_, L=EN):
     s, n = b['s'], ch['n']
     here = (s, n)
     same, shown = once(ch['notes'])
@@ -138,13 +175,14 @@ def chapter(b, d, ch, prev, next_):
     verse, shift = 0, ch.get('shift') or (0, {})   # shift: the note shared by the verses that the Hebrew numbers differently
     seen = {}   # note -> how many markers so far; the first is #r-<note>, then #r-<note>-2 ...
     def marker(k):
+        own = f' data-k="{k}"' if L.numbers else ''
         k = same.get(k, k)
         seen[k] = seen.get(k, 0) + 1
         i = f'r-{k}' + (f'-{seen[k]}' if seen[k] > 1 else '')
         more = ''
         if k == shift[0]:   # app.js says in the popover what this verse is in the Hebrew, and lets the note go back to it
             more = f' data-at="{f"{n}:{verse}" if verse else "title"}"' + (f' data-h="{shift[1][verse]}"' if shift[1][verse] else '')
-        return i, f'<a id="{i}" href="#fn-{k}" data-n="{k}"{more}>{num[k]}</a>'
+        return i, f'<a id="{i}" href="#fn-{k}" data-n="{k}"{own}{more}>{num[k]}</a>'
     sups = lambda ks: ''.join(f'<sup class="fn">{marker(k)[1]}</sup>' for k in ks)
 
     if n == 1:
@@ -158,6 +196,10 @@ def chapter(b, d, ch, prev, next_):
     def text(h):
         def token(m):
             nonlocal verse
+            if m.group(3):      # a lettered note: its marker is #r-t<letter>, its note #fn-t<letter>
+                k = 't' + m.group(3)
+                at.setdefault(k, []).append((verse, f'r-{k}'))
+                return f'<sup class="fn tn"><a id="r-{k}" href="#fn-{k}" data-n="{k}">{m.group(3)}</a></sup>'
             if m.group(1):
                 verse = int(m.group(1))
                 # a few verse numbers stand twice in Darwin's printed text (Matthew 21:26); the first is the one links go to
@@ -167,7 +209,7 @@ def chapter(b, d, ch, prev, next_):
             i, a = marker(int(m.group(2)))
             at.setdefault(same.get(int(m.group(2)), int(m.group(2))), []).append((verse, i))
             return a
-        return re.sub(f'{VERSE.pattern}|{MARKER.pattern}', token, h)
+        return re.sub(f'{VERSE.pattern}|{MARKER.pattern}|{LETTERED.pattern}', token, h)
     body, big = '', False
     for p in ch['paras']:
         if p['t'] == 'h': body += f'<p class="h">{text(p["h"])}</p>'; continue
@@ -177,44 +219,48 @@ def chapter(b, d, ch, prev, next_):
         if p['t'] == 'poem': body += '<div class="poem">' + ''.join(f'<div>{text(l)}</div>' for l in p['l']) + '</div>'
         else: body += f'<p>{text(p["h"])}</p>'
 
-    def note(k, h):
+    def note(k, h, mark=None):
         # "footnote for <Leviticus 17:7>": the word "footnote" links to that verse's footnotes, the reference to the verse
-        h = FOOTNOTE_WORD.sub(lambda m: f'<a class="ref" href="#{m.group(3)}~fn">{m.group(1)}</a>{m.group(2)}', h)
-        h = links(h, here)
+        h = L.footnote_word.sub(lambda m: f'<a class="ref" href="#{m.group(3)}~fn">{m.group(1)}</a>{m.group(2)}', h)
+        h = links(h, here, L)
         # "back to 2:16" at the end of each note (Daniel 2026-12-20): the verse of every marker that points to it. Two in
         # one verse are told apart by letter: "4:1a, 4:1b"
         ms = at.get(k)
         if ms and k == shift[0]:   # one link for all of them; it becomes the verse the reader came from (app.js)
-            h += (f' <span class="fnback">back to <a class="fb" href="#{ms[0][1]}" data-back="{k}" data-all>'
+            h += (f' <span class="fnback">{L.back} <a class="fb" href="#{ms[0][1]}" data-back="{k}" data-all>'
                   f'{n}:{heb_shift.span([v for v, _ in ms if v])}</a></span>')
         elif ms:
             vs = [v for v, _ in ms]; out = []
             for j, (v, i) in enumerate(ms):
-                lab = f'{n}:{v}' if v else 'title' if s == 'psalms' else 'text'
+                lab = f'{n}:{v}' if v else L.title if s == 'psalms' else L.text
                 if vs.count(v) > 1: lab += 'abcdefghij'[vs[:j].count(v)]
                 out.append(f'<a class="fb" href="#{i}" data-back="{k}" data-i="{j}">{lab}</a>')
-            h += f' <span class="fnback">back to {", ".join(out)}</span>'
-        return f'<li id="fn-{k}"><a class="n" href="#r-{k}" data-back="{k}">{num[k]}</a><div>{h}</div></li>'
+            h += f' <span class="fnback">{L.back} {", ".join(out)}</span>'
+        return f'<li id="fn-{k}"><a class="n" href="#r-{k}" data-back="{k}">{mark or num[k]}</a><div>{h}</div></li>'
     notes = ''
-    if shown:
-        whose = '' if b['d'] else " (Claude's notes)"
-        notes = (f'<section class="notes" aria-label="Footnotes"><h3>Footnotes to {esc(b["n"])} {n}{whose}</h3><ol>'
-                 + ''.join(note(k, h) for k, h in shown) + '</ol></section>')
+    if shown or ch.get('tnotes'):
+        notes = f'<section class="notes" aria-label="{L.footnotes}">'
+        if shown: notes += f'<h3>{L.notes_title(b, n)}</h3><ol>' + ''.join(note(k, h) for k, h in shown) + '</ol>'
+        # the translator's own notes, under their letters, after Darwin's
+        if ch.get('tnotes'):
+            notes += (f'<h3 class="tn">{L.lettered_title(b, n)}</h3><ol class="tn">'
+                      + ''.join(note('t' + k, h, k) for k, h in ch['tnotes']) + '</ol>')
+        notes += '</section>'
 
-    to = lambda x: addresses.near(f'{x[0]["s"]}-{x[1]}', here)
+    to = lambda x: L.near(f'{x[0]["s"]}-{x[1]}', here)
     nav = ('<nav class="pn">' + (f'<a href="{to(prev)}">← {esc(prev[0]["n"])} {prev[1]}</a>' if prev else '<span></span>')
-           + '<a href="../">All chapters</a>'
+           + f'<a href="../">{L.all_chapters}</a>'
            + (f'<a href="{to(next_)}">{esc(next_[0]["n"])} {next_[1]} →</a>' if next_ else '<span></span>') + '</nav>')
     # "We love correction", as at the end of the articles (Daniel 2026-12-23); My Notes leaves it out of the page's text
-    love = correction.note('../../', addresses.near('proverbs-12-1', here), 'in this ' + ('translation' if b['d'] else 'rendering')).strip()
-    main = (f'<div class="read"><p class="crumbs"><a href="../../english/">English</a> / <a href="../">{esc(b["n"])}</a> {n}</p>'
-            f'{label(b, d, n)}{head}<article class="chapter" data-page="{s}-{n}">{body}</article>{nav}{love}{notes}</div>')
-    whose = "Darwin Fish's translation, with footnotes" if b['d'] else "Claude's rendering in the style of Darwin Fish's translation, with footnotes"
+    root = '../../' + '../' * L.folder.count('/')
+    love = L.correction(root, L.near('proverbs-12-1', here), b).strip()
+    main = (f'<div class="read"><p class="crumbs"><a href="{root}{L.books[0]}">{L.books[1]}</a> / <a href="../">{esc(b["n"])}</a> {n}</p>'
+            f'{L.label(b, d, n)}{head}<article class="chapter" data-page="{L.folder}{s}-{n}">{body}</article>{nav}{love}{notes}</div>')
     rel = ''.join(f'<link rel="{r}" href="{to(x)}">\n' for r, x in (('prev', prev), ('next', next_)) if x)
-    return page(f'{s}/{n}', f'{b["n"]} {n}', f'{whose}: {cut(opening(ch), 190)}', main, ('app.js', 'share.js', 'mine.js'), rel)
+    return page(f'{L.folder}{s}/{n}', f'{b["n"]} {n}', L.about_chapter(b, cut(opening(ch), 190)), main, ('app.js', 'share.js', 'mine.js'), rel, L)
 
 
-def book(b, d):
+def book(b, d, L=EN):
     s = b['s']
     sub = re.sub(r'\d+$', '', b.get('sub') or '')
     if sub: sub = f'<p class="sub">{esc(sub)}</p>'
@@ -224,14 +270,12 @@ def book(b, d):
         w = opening(ch).split(' ')
         words = re.sub(r'[,;:.]$', '', ' '.join(w[:16])) + '…' if len(w) > 16 else ' '.join(w)
         last = max([int(v) for p in ch['paras'] for v in VERSE.findall(para(p))], default=0)
-        rows += f'<a href="{ch["n"]}/"><span>{ch["n"]}</span><em>{esc(words)}</em><small>{f"{last} v." if last else ""}</small></a>'
-    main = (f'<div class="read bookpg" data-page="{s}"><p class="crumbs"><a href="../english/">English</a> / {esc(b["n"])}</p>'
-            f'<h1 class="book">{esc(b["n"])}</h1>{sub}{label(b, d)}'
-            f'<nav class="chs chrows" aria-label="Chapters">{rows}</nav><div class="intro">{links(how_translated.note(b, d), (s,))}</div></div>')
-    n = f'{b["c"]} chapter' + ('' if b['c'] == 1 else 's')
-    about = (f"Darwin Fish's translation of {b['n']}, with footnotes. {n}." if b['d'] else
-             f"Claude's rendering of {b['n']} in the style of Darwin Fish's translation, with footnotes. {n}. It is not Darwin Fish's translation.")
-    return page(s, b['n'], about, main, ('share.js', 'mine.js'))
+        rows += f'<a href="{ch["n"]}/"><span>{ch["n"]}</span><em>{esc(words)}</em><small>{L.verses(last) if last else ""}</small></a>'
+    root = '../' + '../' * L.folder.count('/')
+    main = (f'<div class="read bookpg" data-page="{L.folder}{s}"><p class="crumbs"><a href="{root}{L.books[0]}">{L.books[1]}</a> / {esc(b["n"])}</p>'
+            f'<h1 class="book">{esc(b["n"])}</h1>{sub}{L.label(b, d)}'
+            f'<nav class="chs chrows" aria-label="{L.chapters}">{rows}</nav><div class="intro">{links(L.how(b, d), (s,), L)}</div></div>')
+    return page(f'{L.folder}{s}', b['n'], L.about_book(b), main, ('share.js', 'mine.js'), L=L)
 
 
 def book_list(books):

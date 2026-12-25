@@ -3,6 +3,7 @@
 // above the title and the title bar are in pagebar.js.
 (() => {
 const app = document.getElementById('app'), text = app.querySelector('.chapter');
+const t = (s, ...x) => ((window.GHW_T || {})[s] || s).replace(/\{(\d)\}/g, (m, i) => x[i]);      // the phrase in the page's language (docs/es.js)
 // "Continue at" on the home page (refs.js) opens the last chapter that was read on this device
 const reading = () => { try { localStorage.setItem('ghw-last', '#' + text.dataset.page); } catch (e) {} };
 reading();
@@ -37,9 +38,11 @@ app.addEventListener('click', e => {
     const note = noteOf(a).querySelector('div').cloneNode(true);
     note.querySelectorAll('.fnback').forEach(x => x.remove());
     // "This is 32:10 in the Hebrew text, which numbers ..."
-    if (a.dataset.h) note.innerHTML = note.innerHTML.replace(/^The (\w+ text) /, `${a.dataset.h.replace(/(verses? )?\d[\d:-]*/, '<b>$&</b>')} in the $1, which `);
+    // (Spanish: "Este es 32:10 en el texto hebreo, que numera ...")
+    if (a.dataset.h) note.innerHTML = note.innerHTML.replace(/^The (\w+ text) /, `${a.dataset.h.replace(/(verses? )?\d[\d:-]*/, '<b>$&</b>')} in the $1, which `)
+      .replace(/^El (texto \w+) /, `${a.dataset.h.replace(/\d[\d:-]*/, '<b>$&</b>')} en el $1, que `);
     pop = document.createElement('div'); pop.className = 'pop';
-    pop.innerHTML = `<span class="n">${a.textContent}</span>${note.innerHTML.replace(/\s+$/, '')} <a href="#fn-${a.dataset.n}" class="go">Show in notes</a>`;
+    pop.innerHTML = `<span class="n">${a.textContent}</span>${note.innerHTML.replace(/\s+$/, '')} <a href="#fn-${a.dataset.n}" class="go">${t('Show in notes')}</a>`;
     document.body.appendChild(pop);
     const r = a.getBoundingClientRect(), w = pop.offsetWidth;
     pop.style.left = Math.max(8, Math.min(scrollX + r.left - w / 2, scrollX + document.documentElement.clientWidth - w - 8)) + 'px';
