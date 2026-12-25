@@ -257,6 +257,9 @@ html:has(.pagerow){scroll-padding-top:112px}
 .pr .o{white-space:nowrap}
 .pr .op{border-radius:4px}
 .pr .hit{background:var(--hi);box-shadow:0 0 0 2px var(--hi)}
+.pairs.pick-en .og,.pairs.pick-og .en{-webkit-user-select:none;user-select:none}
+.pr :is(.hit,.near) mark.mine-hl{background:none}
+.wb-mine{margin-top:10px!important}
 .pr .near{background:color-mix(in srgb,var(--hi) 45%,transparent);box-shadow:0 0 0 2px color-mix(in srgb,var(--hi) 45%,transparent)}
 @media(max-width:719px){
  .pr{display:block;padding:11px 0 13px;border-top:1px solid color-mix(in srgb,var(--rule) 60%,transparent)}

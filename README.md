@@ -107,7 +107,9 @@ numbers and footnote markers. When the page is scrolled the row stops under the 
 
 The א or α button above a chapter (`docs/orig.js`, `.sbs` and the rules after it in `docs/style.css`) puts every verse beside its
 Hebrew, Aramaic or Greek; tapping a word shows which words belong together and a box about the word. It is off until a reader turns
-it on, and the files for it (`docs/data/orig/`) are loaded only then.
+it on, and the files for it (`docs/data/orig/`) are loaded only then. Selected words can be highlighted, bookmarked, copied and
+linked there as anywhere else (`docs/mine.js`), in either language; a link to words of the original has `~hl=og:` and opens this
+view, and what is saved on them has `og: 1` and is seen only in this view.
 
 - When a verse's text changes, `tools/orig.py` (run by `tools/cachebust.py`) keeps the matches of the words that stayed; new words
   have none. It says "TO MATCH AGAIN" for what it can't carry over, such as a verse that got a number of its own. The opening note

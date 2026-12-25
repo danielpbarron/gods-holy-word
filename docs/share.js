@@ -11,11 +11,15 @@
   function textOf(range) { return range.toString().replace(/\s+/g, ' ').trim(); }
   function frag(sel) {
     if (sel.isCollapsed || !sel.rangeCount) return null;
-    const r = sel.getRangeAt(0).cloneRange();
+    let r = sel.getRangeAt(0).cloneRange();
+    // beside the Hebrew or Greek: the same words in the chapter itself, or the original's own ("~hl=og:", docs/orig.js)
+    const side = window.beside && window.beside.pick(r);
+    if (side) { if (!side.range) return null; r = side.range; }
+    const og = side && side.og;
     const host = r.commonAncestorContainer.nodeType === 1 ? r.commonAncestorContainer : r.commonAncestorContainer.parentNode;
-    if (host.closest('input, textarea, header, .toggles, .pop, .pairs, .wb')) return null;
+    if (host.closest('input, textarea, header, .toggles, .pop, .wb')) return null;
     // text fragments match whole words: drop a word cut at either end of the selection
-    let text = textOf(r);
+    let text = og ? side.full.slice(side.s, side.e).replace(/\s+/g, ' ').trim() : textOf(r);
     const sc = r.startContainer, ec = r.endContainer;
     if (sc.nodeType === 3 && r.startOffset > 0 && isWord(sc.data[r.startOffset - 1]) && isWord(sc.data[r.startOffset])) text = text.replace(/^\S+\s*/, '');
     if (ec.nodeType === 3 && r.endOffset < ec.data.length && isWord(ec.data[r.endOffset]) && isWord(ec.data[r.endOffset - 1])) text = text.replace(/\s*\S+$/, '');
@@ -25,17 +29,17 @@
     const start = long ? words.slice(0, 5).join(' ') : text;
     let d = enc(start) + (long ? ',' + enc(words.slice(-5).join(' ')) : '');
     // when the start text also occurs earlier on the page, name the words just before it
-    const page = (document.querySelector('main') || document.body).innerText.replace(/\s+/g, ' ');
+    const page = (og ? side.full : side ? document.querySelector('.chapter').textContent : (document.querySelector('main') || document.body).innerText).replace(/\s+/g, ' ');
     if (page.indexOf(start) !== page.lastIndexOf(start)) {
       const before = document.createRange();
       before.setStart(document.querySelector('main') || document.body, 0);
       before.setEnd(r.startContainer, r.startOffset);
-      const pw = textOf(before).split(' ');
+      const pw = (og ? side.full.slice(0, side.s).replace(/\s+/g, ' ').trim() : textOf(before)).split(' ');
       if (r.startOffset > 0 && sc.nodeType === 3 && isWord(sc.data[r.startOffset - 1])) pw.pop();
       const pre = pw.slice(-3).join(' ');
       if (pre) d = enc(pre) + '-,' + d;
     }
-    return '#' + location.hash.split(M)[0].slice(1) + M + d;
+    return '#' + location.hash.split(M)[0].slice(1) + M + (og ? 'og:' : '') + d;
   }
   document.addEventListener('selectionchange', () => {
     clearTimeout(timer);
@@ -47,8 +51,9 @@
   });
   // Opening such a link: find the text, highlight it and scroll to it (search results are drawn after the page loads,
   // so keep looking for a few seconds).
-  const dir = location.hash.split(M)[1];
+  let dir = location.hash.split(M)[1];
   if (dir) {
+    const og = dir.startsWith('og:'); if (og) dir = dir.slice(3);
     const dec = x => decodeURIComponent(x);
     const tk = dir.split(',');
     const prefix = tk[0].endsWith('-') ? dec(tk.shift().slice(0, -1)) : '';
@@ -57,7 +62,7 @@
     const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s*');
     function locate(prefix) {
       const root = document.querySelector('main') || document.body;
-      const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentNode.closest('script, style, .toggles, .pairs') ? 2 : 1 });
+      const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentNode.closest(og ? '.mine-x' : 'script, style, .toggles, .pairs') || (og && !n.parentNode.closest('.sbs .og')) ? 2 : 1 });
       let full = '', map = [], n;
       while ((n = w.nextNode())) { for (let i = 0; i < n.data.length; i++) { full += n.data[i]; map.push([n, i]); } }
       const re = new RegExp((prefix ? esc(prefix) + '\\s*' : '') + '(' + esc(start) + ')' + (end ? '[\\s\\S]*?(' + esc(end) + ')' : ''), 'i');

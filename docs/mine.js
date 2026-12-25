@@ -57,16 +57,17 @@
   // Footnote markers (sup) are left out of the text that saved places are found by: they are renumbered
   // whenever a chapter's notes change, which would lose every highlight that crossed one.
   // The "We love correction" box on chapter pages is left out too: it isn't part of the text.
-  // So is the chapter's copy beside the Hebrew or Greek (orig.js).
+  // So is the chapter's copy beside the Hebrew or Greek (orig.js), which gets what is drawn on the chapter. With og, the text
+  // is that of the Hebrew or Greek alone: items saved there have og: 1.
   const SKIP = 'script, style, .toggles, .mine-x, .pop, sup, .chapter ~ .correction, .pairs';
-  function textIndex(r) {
-    const w = document.createTreeWalker(r, NodeFilter.SHOW_TEXT, {acceptNode: n => n.parentNode.closest(SKIP) ? 2 : 1});
+  function textIndex(r, og) {
+    const w = document.createTreeWalker(r, NodeFilter.SHOW_TEXT, {acceptNode: n => (og ? !n.parentNode.closest('.og:not(.none)') || n.parentNode.closest('.mine-x') : n.parentNode.closest(SKIP)) ? 2 : 1});
     const nodes = []; let full = '', n;
     while ((n = w.nextNode())) { nodes.push([n, full.length]); full += n.data; }
     return {full, nodes};
   }
-  function rangeOffsets(range, r) {
-    const ix = textIndex(r); let s = null, e = null;
+  function rangeOffsets(range, r, og) {
+    const ix = textIndex(r, og); let s = null, e = null;
     for (const [n, at] of ix.nodes) {
       if (!range.intersectsNode(n)) continue;
       const a = n === range.startContainer ? range.startOffset : 0;
@@ -81,8 +82,8 @@
     if (e - s < 1) return null;
     return {s, e, ix};
   }
-  function anchorOf(range, r) {
-    const o = rangeOffsets(range, r); if (!o) return null;
+  function anchorOf(range, r, og) {
+    const o = rangeOffsets(range, r, og); if (!o) return null;
     const f = o.ix.full;
     return {x: f.slice(o.s, o.e), pre: f.slice(Math.max(0, o.s - 40), o.s), suf: f.slice(o.e, o.e + 40), o: o.s};
   }
@@ -225,7 +226,8 @@
     clear(r);
     const items = all().filter(x => x.u === u);
     for (const it of items.filter(x => x.k !== 'p').sort((a, b) => (a.q.o || 0) - (b.q.o || 0))) {
-      const ix = textIndex(r); let at = locate(it.q, ix);
+      if (it.og && !r.querySelector('.pairs')) continue;
+      const ix = textIndex(r, it.og); let at = locate(it.q, ix);
       if (!at) {
         at = loose(it.d, ix, it.q.o) || loose(it.q.x, ix, it.q.o);
         if (!at) continue;
@@ -236,22 +238,26 @@
         const ms = wrap(ix, at.s, at.e, () => { const m = document.createElement('mark'); m.className = 'mine-hl mine-c-' + (it.c || 'y'); m.dataset.mine = it.id; return m; });
         if (ms.length && it.n) {
           const pin = document.createElement('button'); pin.type = 'button'; pin.className = 'mine-x mine-pin'; pin.dataset.mine = it.id;
-          pin.setAttribute('aria-label', 'Your note'); pin.innerHTML = PEN; ms[ms.length - 1].after(pin);
+          pin.setAttribute('aria-label', 'Your note'); pin.innerHTML = PEN; const m = ms[ms.length - 1]; (m.closest('.pr .o') || m).after(pin);
         }
       } else if (it.k === 'b') {
         const rib = document.createElement('button'); rib.type = 'button'; rib.className = 'mine-x mine-bm'; rib.dataset.mine = it.id;
         rib.setAttribute('aria-label', 'Your bookmark' + (it.n ? ' with a note' : '')); rib.innerHTML = RIBBON;
         const node = ix.nodes.find(([n, p]) => p <= at.s && at.s < p + n.data.length);
-        if (node) { let t = node[0]; if (at.s - node[1] > 0) t = t.splitText(at.s - node[1]); t.parentNode.insertBefore(rib, t); }
+        if (node && it.og) node[0].parentNode.closest('.o, .og > *').before(rib);
+        else if (node) { let t = node[0]; if (at.s - node[1] > 0) t = t.splitText(at.s - node[1]); t.parentNode.insertBefore(rib, t); }
       }
     }
+    if (window.beside) window.beside.mirror();
     mo.takeRecords(); busy = false;
     goPending();
   }
+  // an item as it is seen: the chapter is hidden while its copy stands beside the Hebrew or Greek
+  const drawn = id => [...document.querySelectorAll(`[data-mine="${CSS.escape(id)}"]`)].filter(x => x.getClientRects().length);
   function goPending() {
     let id = null; try { id = sessionStorage.getItem('ghw-mine-go'); } catch (e) {}
     if (!id) return;
-    const el = document.querySelector(`[data-mine="${CSS.escape(id)}"]`) || (all().some(x => x.id === id && x.k === 'p') ? root() : null);
+    const el = drawn(id)[0] || (all().some(x => x.id === id && x.k === 'p') ? root() : null);
     if (!el) return;
     try { sessionStorage.removeItem('ghw-mine-go'); } catch (e) {}
     if (el !== root()) setTimeout(() => {
@@ -320,18 +326,27 @@
     if (press) return;
     const s = getSelection();
     if (!s.rangeCount || s.isCollapsed) { if (!(bar && bar.matches(':hover'))) hideBar(); return; }
-    const range = s.getRangeAt(0); const r = root(); const u = page();
+    const chosen = s.getRangeAt(0); let range = chosen; const r = root(); const u = page();
     if (!r || !u || !r.contains(range.commonAncestorContainer)) { hideBar(); return; }
     const host = range.commonAncestorContainer.nodeType === 1 ? range.commonAncestorContainer : range.commonAncestorContainer.parentNode;
     if (host.closest('input, textarea, .toggles, .mine-x')) return;
-    const q = anchorOf(range, r); if (!q) { hideBar(); return; }
+    // beside the Hebrew or Greek: the same words in the chapter itself, or those of the original
+    const side = window.beside && window.beside.pick(range), og = side && side.og ? 1 : 0;
+    if (side) { if (!side.range) { hideBar(); return; } range = side.range; }
+    const q = anchorOf(range, r, og); if (!q) { hideBar(); return; }
     // the verse is found from the first selected letter (a selection can start in the space before a verse number)
-    const ix = textIndex(r); const nd = ix.nodes.find(([n, p]) => p <= q.o && q.o < p + n.data.length);
+    const ix = textIndex(r, og); const nd = ix.nodes.find(([n, p]) => p <= q.o && q.o < p + n.data.length);
     const st = document.createRange(); if (nd) st.setStart(nd[0], q.o - nd[1]); else st.setStart(range.startContainer, range.startOffset);
     // the words as shown in My Notes: without verse numbers and footnote markers
     const cl = range.cloneContents(); cl.querySelectorAll('sup, span.v, .chnum, .mine-x').forEach(x => x.remove());
     const d = cl.textContent.replace(/\s+/g, ' ').trim();
-    sel = {q, d, ref: refLabel(st), v: r.querySelector('.chapter') ? verseAt(st) : null, copy: copyText(range, r) || d};
+    sel = {q, d, ref: refLabel(st), v: r.querySelector('.chapter') ? verseAt(st) : null, copy: og ? '' : copyText(range, r) || d, range: chosen.cloneRange(),
+      link: location.href};      // share.js has put the link to this selection in the address bar (#...~hl=...)
+    if (og) {
+      const ch = title(), v = side.v || null;      // 0 is a psalm's title
+      Object.assign(sel, {og, v, d: q.x.replace(/\s+/g, ' '), ref: ch + (v ? ':' + v : '') + ', ' + side.lang});
+      sel.copy = sel.d + ' (' + ch.replace(/^Psalms /, 'Psalm ') + (v ? ':' + v + (side.to > v ? '-' + side.to : '') : '') + ')';
+    }
     if (!bar) {
       bar = document.createElement('div'); bar.className = 'mine-bar mine-ui'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Save the selected words');
       bar.innerHTML = COLORS.map(([c, n]) => `<button type="button" class="sw mine-c-${c}" data-hl="${c}" title="Highlight ${n.toLowerCase()}" aria-label="Highlight ${n.toLowerCase()}"></button>`).join('') +
@@ -339,17 +354,17 @@
     }
     if (touch) { dock(); return; }
     bar.classList.remove('dock');
-    const rects = range.getClientRects(); const last = rects[rects.length - 1] || range.getBoundingClientRect();
+    const rects = chosen.getClientRects(); const last = rects[rects.length - 1] || chosen.getBoundingClientRect();
     place(bar, last);
   }
   function make(k, extra) {
-    const it = Object.assign({id: newId(), k, u: page(), ti: title(), t: Date.now()}, extra);
+    const it = Object.assign({id: newId(), k, u: page(), ti: title(), t: Date.now()}, extra, sel && sel.og ? {og: 1} : {});
     put(it); return it;
   }
   function cardFor(id, edit) {
     const it = all().find(x => x.id === id); if (!it) return;
     closeCard(); hideBar();
-    const anchorEl = document.querySelector(`.mine-pin[data-mine="${CSS.escape(id)}"], .mine-bm[data-mine="${CSS.escape(id)}"]`) || document.querySelector(`[data-mine="${CSS.escape(id)}"]`);
+    const at = drawn(id), anchorEl = at.find(x => x.matches('.mine-pin, .mine-bm')) || at[0];
     if (!anchorEl) return;
     card = document.createElement('div'); card.className = 'mine-card mine-ui'; card.dataset.id = id; card.dataset.orig = it.n || '';
     const head = it.k === 'b' ? 'Bookmark' : it.c === 'n' ? 'Note' : 'Highlight';
@@ -362,13 +377,15 @@
     const rects = anchorEl.getClientRects(); place(card, rects[rects.length - 1] || anchorEl.getBoundingClientRect());
     if (edit) { const ta = card.querySelector('textarea'); ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); }
   }
+  // what was saved at a tapped place. A tap on a word beside the Hebrew or Greek tells about the word, highlighted or not (orig.js)
+  const saved = t => t.closest('.mine-pin, .mine-bm') || (t.closest('.pr .w, .pr .o') ? null : t.closest('mark.mine-hl'));
   document.addEventListener('selectionchange', () => { clearTimeout(showBar.t); showBar.t = setTimeout(showBar, 300); });
   document.addEventListener('pointerdown', e => {
     touch = e.pointerType ? e.pointerType !== 'mouse' : touch;
     const b = e.target.closest('.mine-bar button, .mine-card button');
     if (b) { press = b; pressSel = sel; e.preventDefault(); return; }
     if (e.target.closest('.mine-bar')) { e.preventDefault(); return; }
-    if (card && !e.target.closest('.mine-card') && !e.target.closest('.mine-x, mark.mine-hl')) closeCard();
+    if (card && !e.target.closest('.mine-card') && !saved(e.target)) closeCard();
   });
   document.addEventListener('pointerup', e => {
     const b = press; press = null;
@@ -399,8 +416,19 @@
     const old = () => { const ta = document.createElement('textarea'); ta.value = text; ta.className = 'mine-ui'; ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (err) {} ta.remove(); done(ok); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => done(true), old); else old();
   }
-  function copy(text, done) {
+  // Copying leaves the words selected (Daniel 2026-12-25). Safari drops the selection, or makes another one, when a button is
+  // pressed, and the older way to copy needs a selection of its own: so what was selected is selected again.
+  let downs = 0;      // the reader has pressed somewhere since: leave the selection alone
+  document.addEventListener('pointerdown', () => { downs++; }, true);
+  function keep(range) {
+    const s = getSelection(), now = s.rangeCount ? s.getRangeAt(0) : null;
+    if (!bar || !range || !range.startContainer.isConnected || !range.endContainer.isConnected || (now && ['startContainer', 'startOffset', 'endContainer', 'endOffset'].every(k => now[k] === range[k]))) return;
+    s.removeAllRanges(); s.addRange(range.cloneRange());
+  }
+  for (const t of ['mousedown', 'touchstart']) document.addEventListener(t, e => { if (e.target.closest('.mine-bar') && e.cancelable) e.preventDefault(); }, {passive: false});
+  function copy(text, done, range) {
     toClipboard(text, ok => {
+      keep(range); const at = downs; [60, 350].forEach(ms => setTimeout(() => { if (at === downs) keep(range); }, ms));
       if (!bar) return;
       const tip = bar.querySelector('.pb-tip');
       tip.classList.toggle('up', bar.getBoundingClientRect().bottom + 50 > innerHeight);
@@ -416,14 +444,15 @@
       const s = sel;
       if (bb.dataset.hl) { make('h', {q: s.q, d: s.d, c: bb.dataset.hl, ref: s.ref, v: s.v}); getSelection().removeAllRanges(); hideBar(); draw(); }
       else if (bb.dataset.act === 'note') { const it = make('h', {q: s.q, d: s.d, c: 'n', ref: s.ref, v: s.v, fresh: 1}); getSelection().removeAllRanges(); hideBar(); draw(); cardFor(it.id, true); }
-      else if (bb.dataset.act === 'copy') copy(s.copy, 'Text copied');
-      // the link share.js has put in the address bar for this selection (#...~hl=...)
-      else if (bb.dataset.act === 'link') copy(location.href, 'Link copied');
+      else if (bb.dataset.act === 'copy') copy(s.copy, 'Text copied', s.range);
+      else if (bb.dataset.act === 'link') copy(s.link, 'Link copied', s.range);
       else if (bb.dataset.act === 'bm') { make('b', {q: s.q, d: s.d, ref: s.ref, v: s.v}); getSelection().removeAllRanges(); hideBar(); draw(); }
       return;
     }
     // a saved highlight, note pin or bookmark ribbon
-    const hit = t.closest('mark.mine-hl, .mine-pin, .mine-bm');
+    const op = t.closest('.wb [data-open]');
+    if (op) { window.beside.shut(); cardFor(op.dataset.open, false); return; }
+    const hit = saved(t);
     if (hit && !t.closest('a, sup.fn') && getSelection().isCollapsed) { e.preventDefault(); cardFor(hit.dataset.mine, false); return; }
     // the popover's buttons
     const cb = t.closest('.mine-card button');
