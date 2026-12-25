@@ -41,8 +41,6 @@ P('The days of Noah He speaks of are ' + sq('the days which were before the floo
 P('Nor does Scripture say Ai will rise again. It says the opposite:')
 Q(S('Joshua', 8, 28))
 P('The name of a city in Canaan and two English letters that stand for "artificial intelligence" sound alike when the city\'s name is read off an English page. That is the whole of the connection. It is not in the Hebrew, it is not in the words of Christ, and it is not from the Lord. Of such He says, ' + sq('they speak a vision of their own heart, not from the mouth of Yehvah', 'Jeremiah', 23, 16) + '.')
-P('Grace handles the Proverbs the same way. She says, ' + fq('And the word of God says, righteous man sin seven times a day.') + ' The word of God says, ' + sq('For a righteous man falls seven times and rises again, but the wicked stumble into bad', 'Proverbs', 24, 16) + '. It does not say "sin," and it does not say "a day."')
-
 H('III', '"The Lord Cannot Override That Free Will"')
 P('Grace rightly says Christ ' + fq('died for our sins, purchased us by the shedding of his own blood') + ', against Peterson, who denies it in this same episode. But then she says,')
 Q(fs('we have to understand that God has given us a gift in free will. And the Lord cannot override that free will. Every man, every man, every woman has to choose for themselves.', 'Amanda Grace'))
