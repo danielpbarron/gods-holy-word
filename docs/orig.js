@@ -4,6 +4,9 @@
 //   what is shown (.pairs) is a copy of it. data-twin names the element that a copied verse number or footnote marker is from.
 // - A word that is tapped, in either language, lights up with the words that belong to it, and a box tells about it: how it is
 //   read, its form, its dictionary form, how it is translated elsewhere, and the footnotes on it.
+// - Selected words get the same bar as anywhere else (docs/mine.js, Daniel 2026-12-25). What is selected in the English copy is
+//   looked up in the chapter itself (window.beside.pick), and what is saved on the chapter is shown in the copy too (.mirror);
+//   every text node of the copy knows its place in the chapter's text (.at). The original's words are saved by their own text.
 // The files are data/orig/<book>/<chapter>.json, loaded when the button is on, and data/orig/words/, loaded when a box opens;
 // what is in them, and how they are made, is in tools/orig.py. The matching of the words is Claude's, not Darwin Fish's.
 (() => {
@@ -42,14 +45,18 @@ function build(d) {
     if (!v.words.length) { og.removeAttribute('dir'); og.lang = 'en'; og.className = 'og none'; og.textContent = `This verse isn’t in the ${he ? 'Hebrew' : 'Greek'} text used here.`; }
     rows[v.v] = r;
   }
+  const from = text.cloneNode(true); from.querySelectorAll('.mine-x').forEach(x => x.remove()); from.querySelectorAll('mark').forEach(x => x.replaceWith(...x.childNodes)); from.normalize();
+  for (const [n, at] of textOf(from)) n.at = at;
+  const piece = (node, a, b) => { const t = document.createTextNode(node.data.slice(a, b)); if (node.at != null) t.at = node.at + a; return t; };
+  const whole = x => { const c = x.cloneNode(true), a = textOf(x), b = textOf(c); a.forEach(([n], i) => { b[i][0].at = n.at; }); return c; };
   // a copy of the verses' words, each in an element of its own, in the order in which the file counts them
   const copy = (node, to) => {
     if (node.nodeType === 3) {
       let at = 0;
       for (const m of node.data.matchAll(WORD)) {
-        to.append(node.data.slice(at, m.index)); const w = el('span', 'w', m[0]); w.dataset.e = row.n++; to.append(w); at = m.index + m[0].length;
+        to.append(piece(node, at, m.index)); const w = el('span', 'w'); w.append(piece(node, m.index, m.index + m[0].length)); w.dataset.e = row.n++; to.append(w); at = m.index + m[0].length;
       }
-      return to.append(node.data.slice(at));
+      return to.append(piece(node, at));
     }
     if (node.nodeType !== 1) return;
     if (node.matches('sup:not(.fn)') && row.n) return [...row.querySelectorAll('.w')].pop().append(node.cloneNode(true));      // the "th" of "15th"
@@ -57,12 +64,11 @@ function build(d) {
     (c.id ? c : c.firstElementChild || c).removeAttribute('id'); if (id) (c.matches('sup') ? c.firstElementChild : c).dataset.twin = id;
     to.append(c); if (!node.matches('sup.fn')) node.childNodes.forEach(x => copy(x, c));
   };
-  const from = text.cloneNode(true); from.querySelectorAll('.mine-x').forEach(x => x.remove()); from.querySelectorAll('mark').forEach(x => x.replaceWith(...x.childNodes)); from.normalize();
   const start = (n, first) => { row = rows[n] ||= el('div', 'pr'); V[n] ||= {words: [], parts: [], e: []}; row.n ??= 0; if (!row.isConnected && row.parentNode !== pairs) { pairs.append(row); row.classList.toggle('par', first); } };
   for (const p of from.children) {
     if (p.matches('.chnum')) continue;
     if (p.matches('.h')) {
-      if (row && !titled || !V[0] || /^Book /.test(p.textContent)) { pairs.append(p.cloneNode(true)); continue; }      // a heading, not a verse
+      if (row && !titled || !V[0] || /^Book /.test(p.textContent)) { pairs.append(whole(p)); continue; }      // a heading, not a verse
       titled = true; start(0, true); const h = el('p', 'h'); p.childNodes.forEach(x => copy(x, h)); row.firstChild.append(h); continue;
     }
     titled = false;
@@ -72,7 +78,7 @@ function build(d) {
         if (x.nodeType === 1 && x.matches('span.v')) { start(x.textContent, !k && !i); to = null; }
         if (!row) return;
         if (!to) row.firstChild.append(to = el('p', p.matches('.poem') ? 'line' : ''));
-        if (x.nodeType === 1 && x.matches('span.v')) { const c = x.cloneNode(true); if (x.id) c.dataset.twin = x.id; c.removeAttribute('id'); to.append(c); } else copy(x, to);
+        if (x.nodeType === 1 && x.matches('span.v')) { const c = whole(x); if (x.id) c.dataset.twin = x.id; c.removeAttribute('id'); to.append(c); } else copy(x, to);
       });
     });
   }
@@ -84,6 +90,71 @@ function build(d) {
   src.append('The matching of the words is by Claude, not by Darwin Fish.'); pairs.append(src);
   text.after(pairs);
 }
+
+// ---------- selected words, highlights, notes and bookmarks (docs/mine.js, docs/share.js) ----------
+// the text nodes in x (footnote markers and what a reader saved are not text), each with its place in the text as a whole
+function textOf(x, only) {
+  const w = document.createTreeWalker(x, NodeFilter.SHOW_TEXT, {acceptNode: n => n.parentNode.closest('sup, .mine-x') || (only && !n.parentNode.closest(only)) ? 2 : 1}), out = []; let at = 0, n;
+  while ((n = w.nextNode())) { out.push([n, at]); at += n.data.length; }
+  return out;
+}
+const original = () => textOf(pairs, '.og:not(.none)'), copied = () => textOf(pairs).filter(([n]) => n.at != null).map(([n]) => [n, n.at]);
+// from where to where a selection goes in those nodes
+function span(range, nodes) {
+  let s = Infinity, e = -1;
+  for (const [n, at] of nodes) {
+    if (!range.intersectsNode(n)) continue;
+    const a = n === range.startContainer ? range.startOffset : 0, b = n === range.endContainer ? range.endOffset : n.data.length;
+    if (b > a) { s = Math.min(s, at + a); e = Math.max(e, at + b); }
+  }
+  return e < 0 ? null : [s, e];
+}
+function rangeAt([s, e], nodes) {
+  const r = document.createRange(), a = nodes.find(([n, at]) => s >= at && s < at + n.data.length), b = nodes.find(([n, at]) => e > at && e <= at + n.data.length);
+  if (!a || !b) return null; r.setStart(a[0], s - a[1]); r.setEnd(b[0], e - b[1]); return r;
+}
+// What a selection in the side by side view stands for: null when it isn't in it, {range} in the chapter itself for the English, or
+// {og: true, range, ...} for the original. The verses follow each other in both languages, so a selection over several verses
+// has both in it: the language it starts in counts.
+function pick(range) {
+  if (!pairs || !on() || !range.intersectsNode(pairs)) return null;
+  const c = range.startContainer, og = (c.nodeType === 1 ? c : c.parentNode).closest('.pairs .og');
+  if (og && span(range, textOf(og, '.og:not(.none)'))) {
+    const nodes = original(), at = span(range, nodes), r = rangeAt(at, nodes), full = nodes.map(([n]) => n.data).join('');
+    const verse = n => +n.parentNode.closest('.pr').dataset.v, v = verse(r.startContainer);
+    return {og: true, range: r, full, s: at[0], e: at[1], v, to: verse(r.endContainer), lang: langOf(V[v])};
+  }
+  const at = span(range, copied()); return {range: at && rangeAt(at, textOf(text))};
+}
+// what docs/mine.js has drawn on the chapter, drawn on the copy too
+function mirror() {
+  if (!pairs) return;
+  const w = document.createTreeWalker(text, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT), marks = [], pins = []; let at = 0, n;
+  while ((n = w.nextNode())) {
+    if (n.nodeType === 1) { if (n.matches('.mine-x')) pins.push([at, n]); continue; }
+    if (n.parentNode.closest('sup, .mine-x')) continue;
+    const over = []; for (let p = n.parentNode; p !== text; p = p.parentNode) if (p.matches('mark.mine-hl')) over.unshift(p);
+    over.forEach(m => marks.push([at, at + n.data.length, m])); at += n.data.length;
+  }
+  for (const [s, e, m] of marks) for (const [node, from] of copied()) {
+    const a = Math.max(s, from) - from, b = Math.min(e, from + node.data.length) - from; if (b <= a) continue;
+    let t = node; if (a) { t = t.splitText(a); t.at = from + a; }
+    if (b - a < t.data.length) t.splitText(b - a).at = from + b;
+    const c = m.cloneNode(false); t.replaceWith(c); c.append(t);
+  }
+  for (const [p, x] of pins) {      // a bookmark stands before its word, a note's pencil after it
+    const first = x.matches('.mine-bm'), hit = copied().find(([t, from]) => first ? p >= from && p < from + t.data.length : p > from && p <= from + t.data.length); if (!hit) continue;
+    let t = hit[0]; const word = t.parentNode.closest('.w'), k = p - hit[1];
+    if (!word && k > 0 && k < t.data.length) { const rest = t.splitText(k); rest.at = p; if (first) t = rest; }
+    const by = word || t.parentNode.closest('mark.mine-hl') || t; by[first ? 'before' : 'after'](x.cloneNode(true));
+  }
+}
+window.beside = {pick, mirror, shut: () => shut()};
+// with a mouse, the other language stays out of a selection
+document.addEventListener('pointerdown', e => {
+  if (!pairs || e.pointerType !== 'mouse' || e.button) return; const t = e.target.closest('.en, .og');
+  pairs.classList.toggle('pick-en', !!t && t.matches('.en')); pairs.classList.toggle('pick-og', !!t && t.matches('.og'));
+});
 
 // ---------- which words belong together ----------
 const verseOf = t => V[t.closest('.pr').dataset.v], langOf = v => !he ? 'Greek' : v.a ? 'Aramaic' : 'Hebrew';
@@ -195,17 +266,22 @@ function place(t, move) {
     const by = low > 0 ? Math.min(low, high) : high < 0 ? high : 0; if (by) scrollBy({top: by, behavior: smooth});
   }
 }
+// a tap on a highlighted word opens this box, so the way to the highlight or note is in it
+function mine(t) {
+  const m = t.querySelector('mark.mine-hl'); if (!m) return;
+  const p = el('p', 'wb-mine'), b = el('button', 'rd', m.matches('.mine-c-n') ? 'Your note' : 'Your highlight'); b.type = 'button'; b.dataset.open = m.dataset.mine; p.append(b); box.append(p);
+}
 async function open(t) {
   shut(); from = t; const parts = partsOf(t), v = verseOf(t);
   if (parts.length) mark(t.closest('.pr'), parts); else t.classList.add('near');
   const need = words(parts.flatMap(p => v.words[v.parts[p].w].parts.map(x => x.key))); let whole = false; need.then(() => { whole = true; });
-  const put = first => { if (from !== t) return; const at = box?.scrollTop; box?.remove(); document.body.append(box = about(t)); if (at) box.scrollTop = at; place(t, first); };
+  const put = first => { if (from !== t) return; const at = box?.scrollTop; box?.remove(); document.body.append(box = about(t)); mine(t); if (at) box.scrollTop = at; place(t, first); };
   await Promise.race([need, new Promise(r => setTimeout(r, 300))]); put(true);      // a slow connection: what is known at once, then the rest
   if (!whole) { await need; put(false); }
 }
 document.addEventListener('click', e => {
   const t = e.target.closest('.pairs .w, .pairs .o');
-  if (t && !e.target.closest('sup.fn') && getSelection().isCollapsed) { if (t === from) shut(); else open(t); }
+  if (t && !e.target.closest('sup.fn, .mine-x') && getSelection().isCollapsed) { if (t === from) shut(); else open(t); }
   else if (from && !e.composedPath().includes(box)) shut();      // not closest(): a tapped button may have left the box since ("and 34 more")
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
@@ -242,9 +318,12 @@ addEventListener('pagehide', () => {
     if (v) sessionStorage.setItem(PLACE, JSON.stringify([text.dataset.page, v.dataset.twin, v.getBoundingClientRect().top])); else sessionStorage.removeItem(PLACE);
   } catch (e) {}
 });
-// a link to certain words, and My Notes, go to a place in the chapter itself
-let go = location.hash.includes('~hl='), back = null; try { go ||= !!sessionStorage.getItem('ghw-mine-go'); back = JSON.parse(sessionStorage.getItem(PLACE)); } catch (e) {}
-if (memory.get('ghw-orig') === '1' && !go) turn(true).then(ok => {
+// a link to certain words, and My Notes, go to a place in the chapter itself, or, for words of the original, open it beside
+let go = location.hash.includes('~hl='), back = null, og = location.hash.includes('~hl=og:');
+try { const id = sessionStorage.getItem('ghw-mine-go'); if (id) { go = true; og = !!JSON.parse(localStorage.getItem('ghw-mine')).find(x => x.id === id)?.og; } } catch (e) {}
+try { back = JSON.parse(sessionStorage.getItem(PLACE)); } catch (e) {}
+if (og) turn(true).then(wait);
+else if (memory.get('ghw-orig') === '1' && !go) turn(true).then(ok => {
   wait(); const nav = performance.getEntriesByType('navigation')[0];
   if (ok && back && back[0] === text.dataset.page && /reload|back/.test(nav?.type)) { const v = pairs.querySelector(`[data-twin="${back[1]}"]`); if (v) scrollBy({top: v.getBoundingClientRect().top - back[2], behavior: 'instant'}); }
 }); else wait();
