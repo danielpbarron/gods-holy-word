@@ -686,5 +686,7 @@
   {"book": "john", "note": 582, "from": "Mark 15:36; and", "to": "Mark 15:38; and", "date": "2026-12-24"},
   {"book": "acts", "note": 142, "from": "2 Chronciles 26:11;", "to": "2 Chronicles 26:11;", "date": "2026-12-24"},
   {"book": "acts", "note": 257, "from": "2 Chronciles 33:6", "to": "2 Chronicles 33:6", "date": "2026-12-24"},
-  {"book": "acts", "note": 278, "from": "in Johsua 15:46.", "to": "in Joshua 15:46.", "date": "2026-12-24"}
+  {"book": "acts", "note": 278, "from": "in Johsua 15:46.", "to": "in Joshua 15:46.", "date": "2026-12-24"},
+  {"book": "deuteronomy", "chapter": 5, "verse": 27, "from": "Gods says, and you", "to": "Gods, he says, and you", "date": "2026-12-25"},
+  {"book": "deuteronomy", "chapter": 5, "verse": 27, "from": "Gods speaks to you", "to": "Gods, he speaks to you", "date": "2026-12-25"}
 ]
