@@ -41,7 +41,7 @@ const toTop = () => scrollTo({top: 0, behavior: matchMedia('(prefers-reduced-mot
 bar.querySelector('.here')?.addEventListener('click', toTop);
 if (!bar.querySelector('.crumbs, .path')) {
   const up = document.createElement('button');
-  up.className = 'where'; up.type = 'button'; up.title = 'Back to the top';
+  up.className = 'where'; up.type = 'button'; up.title = (window.GHW_T || {})['Back to the top'] || 'Back to the top';      // docs/es.js
   const words = title.cloneNode(true); words.querySelectorAll('sup').forEach(x => x.remove());
   up.textContent = words.textContent.replace(/\s+/g, ' ').trim() || title.querySelector('img')?.alt || document.title.split(' · ')[0];
   up.addEventListener('click', toTop);

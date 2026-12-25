@@ -93,6 +93,28 @@ not in the sitemap.
 An unlisted page for Daniel with every translation into another language: what is done, links, and what is still to be decided.
 Edit `docs/translations/index.html` by hand when a translation is started, finished or changed. Nothing on the site links to it.
 
+## Spanish (`spanish/`)
+
+Genesis and John in Spanish (Daniel 2026-12-25), Claude's translation following Darwin's, with his footnotes translated:
+`spanish/` is the list of books, `spanish/john/` a book and `spanish/john/3/` a chapter. They work like the English pages
+and are written by the same functions (`tools/pages.py`, with the Spanish words in `tools/spanish.py`); `tools/cachebust.py`
+runs both.
+
+- **Nothing links to them yet** (Daniel 2026-12-25). They say `noindex`, and they are not in the sitemap, the link previews,
+  the search data or the files for AI. When Daniel says to make them public: add them to `EXTRA` in `tools/link_previews.py`,
+  take the `noindex` line out of `tools/spanish.py`, and link them.
+- **The text** is `docs/data/spanish/<book>.json`, in the form of `docs/data/<book>.json`. A chapter can also have `tnotes`:
+  the translator's own notes, which have letters (a, b, c) where Darwin's have numbers. Those files are written from the
+  translation's working files (the project's `spanish/full/` folder, `tools/site.py` there), so a change to the Spanish is
+  made there and the files are written again.
+- **What the buttons and boxes say** in Spanish: `docs/es.js` for the scripts (they ask it for each English phrase),
+  `SPANISH` in `tools/page_buttons.py` for the row above the title.
+- **Hebrew and Greek**: a Spanish chapter uses the English chapter's file in `docs/data/orig/`. The words of the original
+  open their box; the Spanish words are not matched to them (the matching in those files is to Darwin's English words).
+- **Reader's own notes**: a Spanish chapter is saved as `#spanish/john-3` (the English one is `#john-3`), so highlights,
+  notes, bookmarks and "Continue at" keep the two apart.
+- Links in the notes to Genesis and John stay in Spanish; links to any other book go to the English page.
+
 ## The tract (`atc/tract/`)
 
 A True Church's printed tract, `docs/atc/TRACT.pdf`, as a web page: the front cover, the inside, the two back panels, then the back

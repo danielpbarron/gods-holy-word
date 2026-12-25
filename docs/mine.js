@@ -8,8 +8,9 @@
 // Saved places are found again by their words (with the words around them), like share.js's links.
 (() => {
   const KEY = 'ghw-mine';
+  const t = (s, ...x) => ((window.GHW_T || {})[s] || s).replace(/\{(\d)\}/g, (m, i) => x[i]);      // the phrase in the page's language (docs/es.js)
   const BASE = new URL('.', document.currentScript ? document.currentScript.src : location.href);
-  const COLORS = [['y', 'Yellow'], ['p', 'Pink'], ['b', 'Blue'], ['o', 'Orange']];
+  const COLORS = [['y', t('Yellow')], ['p', t('Pink')], ['b', t('Blue')], ['o', t('Orange')]];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const RIBBON = '<svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1h9v14L6 11.2 1.5 15z" fill="currentColor"/></svg>';
   const PEN = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14h3l8.5-8.5-3-3L2 11v3zm9.9-12.3 3 3 .8-.8a1 1 0 0 0 0-1.4L14.1.9a1 1 0 0 0-1.4 0l-.8.8z" fill="currentColor"/></svg>';
@@ -18,16 +19,16 @@
   // the note a pencil and the copy one page over another (Daniel 2026-12-25)
   const svgOf = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
   const ACTS = [
-    ['note', 'Add a note', svgOf('M4 20l1-4.5L16.2 4.3a1.8 1.8 0 0 1 2.5 0l1 1a1.8 1.8 0 0 1 0 2.5L8.5 19zM14 6.5l3.5 3.5')],
-    ['bm', 'Bookmark', svgOf('M6.5 4h11v16L12 15.8 6.5 20z')],
-    ['copy', 'Copy text', svgOf('M9 8.5h10.5V21H9zM15 8.5V3.5H4.5V16H9')],
-    ['link', 'Copy link', svgOf('M10 13.5a4 4 0 0 0 5.7 0l3.6-3.6a4 4 0 0 0-5.7-5.7l-1.4 1.4M14 10.5a4 4 0 0 0-5.7 0l-3.6 3.6a4 4 0 0 0 5.7 5.7l1.4-1.4')]];
+    ['note', t('Add a note'), svgOf('M4 20l1-4.5L16.2 4.3a1.8 1.8 0 0 1 2.5 0l1 1a1.8 1.8 0 0 1 0 2.5L8.5 19zM14 6.5l3.5 3.5')],
+    ['bm', t('Bookmark'), svgOf('M6.5 4h11v16L12 15.8 6.5 20z')],
+    ['copy', t('Copy text'), svgOf('M9 8.5h10.5V21H9zM15 8.5V3.5H4.5V16H9')],
+    ['link', t('Copy link'), svgOf('M10 13.5a4 4 0 0 0 5.7 0l3.6-3.6a4 4 0 0 0-5.7-5.7l-1.4 1.4M14 10.5a4 4 0 0 0-5.7 0l-3.6 3.6a4 4 0 0 0 5.7 5.7l1.4-1.4')]];
 
   // ---------- storage ----------
   function all() { try { const a = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
   function save(a) {
     try { localStorage.setItem(KEY, JSON.stringify(a)); if (localStorage.getItem(KEY) !== null) return true; } catch (e) {}
-    toast('This browser did not let the site save it. Private browsing or a storage setting may be blocking it.'); return false;
+    toast(t('This browser did not let the site save it. Private browsing or a storage setting may be blocking it.')); return false;
   }
   function toast(msg) {
     const t = document.createElement('div'); t.className = 'mine-toast mine-ui'; t.setAttribute('role', 'alert'); t.textContent = msg;
@@ -121,7 +122,7 @@
   function refLabel(range) {
     const r = root(); if (!r) return '';
     if (!r.querySelector('.chapter')) return '';
-    if (range.startContainer.parentElement && range.startContainer.parentElement.closest('.notes')) return title() + ', footnotes';
+    if (range.startContainer.parentElement && range.startContainer.parentElement.closest('.notes')) return title() + t(', footnotes');
     const v = verseAt(range);
     return v ? title() + ':' + v : title();
   }
@@ -185,12 +186,12 @@
     let told = 0;
     const tell = t => { tip.textContent = t; clearTimeout(told); told = setTimeout(() => { tip.textContent = ''; }, 1800); };
     // the address without a verse, section or highlight; ' is written %27 so chat apps keep the whole link
-    btns.querySelector('.pb-link').addEventListener('click', () => toClipboard(new URL(href(key())).href.replace(/'/g, '%27'), ok => tell(ok ? 'Link copied' : 'Could not copy')));
+    btns.querySelector('.pb-link').addEventListener('click', () => toClipboard(new URL(href(key())).href.replace(/'/g, '%27'), ok => tell(t(ok ? 'Link copied' : 'Could not copy'))));
     pbMark.addEventListener('click', () => {
       const had = marked();
       if (had) drop(had.id); else put({id: newId(), k: 'p', u: key(), ti: title(), t: Date.now()});
       showMark();
-      if (!!marked() === !had) tell(had ? 'Bookmark removed' : 'Bookmarked');   // if it could not be saved, save() has said so
+      if (!!marked() === !had) tell(t(had ? 'Bookmark removed' : 'Bookmarked'));   // if it could not be saved, save() has said so
     });
   }
 
@@ -238,11 +239,11 @@
         const ms = wrap(ix, at.s, at.e, () => { const m = document.createElement('mark'); m.className = 'mine-hl mine-c-' + (it.c || 'y'); m.dataset.mine = it.id; return m; });
         if (ms.length && it.n) {
           const pin = document.createElement('button'); pin.type = 'button'; pin.className = 'mine-x mine-pin'; pin.dataset.mine = it.id;
-          pin.setAttribute('aria-label', 'Your note'); pin.innerHTML = PEN; const m = ms[ms.length - 1]; (m.closest('.pr .o') || m).after(pin);
+          pin.setAttribute('aria-label', t('Your note')); pin.innerHTML = PEN; const m = ms[ms.length - 1]; (m.closest('.pr .o') || m).after(pin);
         }
       } else if (it.k === 'b') {
         const rib = document.createElement('button'); rib.type = 'button'; rib.className = 'mine-x mine-bm'; rib.dataset.mine = it.id;
-        rib.setAttribute('aria-label', 'Your bookmark' + (it.n ? ' with a note' : '')); rib.innerHTML = RIBBON;
+        rib.setAttribute('aria-label', t('Your bookmark') + (it.n ? t(' with a note') : '')); rib.innerHTML = RIBBON;
         const node = ix.nodes.find(([n, p]) => p <= at.s && at.s < p + n.data.length);
         if (node && it.og) node[0].parentNode.closest('.o, .og > *').before(rib);
         else if (node) { let t = node[0]; if (at.s - node[1] > 0) t = t.splitText(at.s - node[1]); t.parentNode.insertBefore(rib, t); }
@@ -348,8 +349,8 @@
       sel.copy = sel.d + ' (' + ch.replace(/^Psalms /, 'Psalm ') + (v ? ':' + v + (side.to > v ? '-' + side.to : '') : '') + ')';
     }
     if (!bar) {
-      bar = document.createElement('div'); bar.className = 'mine-bar mine-ui'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Save the selected words');
-      bar.innerHTML = COLORS.map(([c, n]) => `<button type="button" class="sw mine-c-${c}" data-hl="${c}" title="Highlight ${n.toLowerCase()}" aria-label="Highlight ${n.toLowerCase()}"></button>`).join('') +
+      bar = document.createElement('div'); bar.className = 'mine-bar mine-ui'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', t('Save the selected words'));
+      bar.innerHTML = COLORS.map(([c, n]) => `<button type="button" class="sw mine-c-${c}" data-hl="${c}" title="${t('Highlight {0}', n.toLowerCase())}" aria-label="${t('Highlight {0}', n.toLowerCase())}"></button>`).join('') +
         ACTS.map(([a, n, svg]) => `<button type="button" class="ib" data-act="${a}" title="${n}" aria-label="${n}">${svg}</button>`).join('') + '<span class="pb-tip" role="status"></span>';
     }
     if (touch) { dock(); return; }
@@ -367,18 +368,18 @@
     const at = drawn(id), anchorEl = at.find(x => x.matches('.mine-pin, .mine-bm')) || at[0];
     if (!anchorEl) return;
     card = document.createElement('div'); card.className = 'mine-card mine-ui'; card.dataset.id = id; card.dataset.orig = it.n || '';
-    const head = it.k === 'b' ? 'Bookmark' : it.c === 'n' ? 'Note' : 'Highlight';
-    card.innerHTML = `<div class="hd"><b>${head}</b>${it.ref ? ` · ${esc(it.ref)}` : ''}<button type="button" class="x" data-act="close" aria-label="Close">×</button></div>` +
-      (edit ? `<textarea rows="4" placeholder="Your note (only you can see it)">${esc(it.n || '')}</textarea><div class="row"><button type="button" class="btn sv" data-act="savenote">Save note</button><button type="button" class="btn" data-act="cancel">Cancel</button></div>`
+    const head = t(it.k === 'b' ? 'Bookmark' : it.c === 'n' ? 'Note' : 'Highlight');
+    card.innerHTML = `<div class="hd"><b>${head}</b>${it.ref ? ` · ${esc(it.ref)}` : ''}<button type="button" class="x" data-act="close" aria-label="${t('Close')}">×</button></div>` +
+      (edit ? `<textarea rows="4" placeholder="${t('Your note (only you can see it)')}">${esc(it.n || '')}</textarea><div class="row"><button type="button" class="btn sv" data-act="savenote">${t('Save note')}</button><button type="button" class="btn" data-act="cancel">${t('Cancel')}</button></div>`
         : (it.n ? `<p class="nt">${esc(it.n)}</p>` : '') +
           `<div class="row">${it.k === 'h' ? COLORS.map(([c, n]) => `<button type="button" class="sw mine-c-${c}${it.c === c ? ' on' : ''}" data-color="${c}" aria-label="${n}"></button>`).join('') : ''}` +
-          `<button type="button" class="btn" data-act="edit">${it.n ? 'Edit note' : 'Add note'}</button><button type="button" class="btn del" data-act="del">Remove</button></div>`) +
-      `<p class="priv">Saved only in this browser. No one else can see it.</p>`;
+          `<button type="button" class="btn" data-act="edit">${t(it.n ? 'Edit note' : 'Add note')}</button><button type="button" class="btn del" data-act="del">${t('Remove')}</button></div>`) +
+      `<p class="priv">${t('Saved only in this browser. No one else can see it.')}</p>`;
     const rects = anchorEl.getClientRects(); place(card, rects[rects.length - 1] || anchorEl.getBoundingClientRect());
     if (edit) { const ta = card.querySelector('textarea'); ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); }
   }
   // what was saved at a tapped place. A tap on a word beside the Hebrew or Greek tells about the word, highlighted or not (orig.js)
-  const saved = t => t.closest('.mine-pin, .mine-bm') || (t.closest('.pr .w, .pr .o') ? null : t.closest('mark.mine-hl'));
+  const saved = t => t.closest('.mine-pin, .mine-bm') || (t.closest('.pairs:not(.unmatched) .pr .w, .pr .o') ? null : t.closest('mark.mine-hl'));
   document.addEventListener('selectionchange', () => { clearTimeout(showBar.t); showBar.t = setTimeout(showBar, 300); });
   document.addEventListener('pointerdown', e => {
     touch = e.pointerType ? e.pointerType !== 'mouse' : touch;
@@ -432,7 +433,7 @@
       if (!bar) return;
       const tip = bar.querySelector('.pb-tip');
       tip.classList.toggle('up', bar.getBoundingClientRect().bottom + 50 > innerHeight);
-      tip.textContent = ok ? done : 'Could not copy';
+      tip.textContent = t(ok ? done : 'Could not copy');
       clearTimeout(copy.t); copy.t = setTimeout(() => { tip.textContent = ''; }, 1600);
     });
   }
