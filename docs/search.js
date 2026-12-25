@@ -31,7 +31,7 @@ function loadSearch() {
   if (!SV) SV = fetch(GHW.ROOT + 'data/search-verses.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(d => ({b: d.b, his: d.his, v: d.v.map(x => [...x, ' ' + fold(x[3]) + ' '])})).catch(e => { SV = null; throw e; });
   if (!SA) SA = fetch(GHW.ROOT + 'data/search-articles.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(d => d.map(([u, t, x]) => ({u, t, x, ft: ' ' + fold(t) + ' ', fx: ' ' + fold(x) + ' '}))).catch(e => { SA = null; throw e; });
+    .then(d => d.map(([u, t, x, n = '']) => ({u, t, x, fn: ' ' + fold(n).trim() + ' ', ft: ' ' + fold(t).trim() + ' ', fx: ' ' + fold(x) + ' '}))).catch(e => { SA = null; throw e; });
   return Promise.all([SV, SA]);
 }
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -127,24 +127,28 @@ async function nearHits(V, ts, q, skip) {
   return all.filter(h => h.p >= enough && !skip.has(h.i) && exact.every(t => has(V.v[h.i][4], t) || has(ALT.v[h.i][k], t))).slice(0, NEAR_MOST);
 }
 // How closely an article matches (Daniel 2026-12-20), best first:
+//  is   the search is the article's whole title, its title up to the first comma, colon or question mark, or its whole name
+//       on the Articles list ("christmas" -> Christmas, A Biblical Perspective; Daniel 2026-12-25)
 //  ph   the words as typed, in that order (how many times)
 //  near the most of the words close together (within a stretch about as long as the search, so slightly different
 //       wording, like a verse quoted in another translation, still counts)
-//  ti   words in the title
+//  ti   words in the title or in the name on the Articles list
 //  pos  where that close group first appears, in rough steps (an article that opens with the words is likely about them)
 //  w    the shortest stretch holding every word, in rough steps
 // and last, how often the words appear.
+const bare = s => s.trim().replace(/^(?:the|an?) /, '');
 function closeness(a, ts, q) {
-  const phrase = ts.length > 1 ? fold(q.replace(/["“”„]/g, ' ')).trim() : '';
+  const typed = fold(q.replace(/["“”„]/g, ' ')).trim(), phrase = ts.length > 1 ? typed : '';
+  const is = [a.t, a.t.split(/[,:?]/)[0], a.fn].some(n => bare(fold(n)) === bare(typed)) ? 1 : 0;
   let ph = 0;
   if (phrase) for (let i = a.fx.indexOf(phrase); i >= 0; i = a.fx.indexOf(phrase, i + 1)) ph++;
-  const ti = ts.filter(t => a.ft.includes(' ' + t.t + (t.w ? ' ' : ''))).length; // words that start a word of the title
-  if (ts.length < 2) return {ph, near: 0, pos: 0, w: 0, ti};
+  const ti = ts.filter(t => (a.ft + a.fn).includes(' ' + t.t + (t.w ? ' ' : ''))).length; // words that start a word of the title
+  if (ts.length < 2) return {is, ph, near: 0, pos: 0, w: 0, ti};
   // every place each word appears in the body, then the shortest stretch that has one of each
   const at = [];
   // here a word counts only where a word starts with it ("he" in "her", not in "the"), so short words don't match everywhere
   ts.forEach((t, k) => { const n = ' ' + t.t + (t.w ? ' ' : ''); for (let i = a.fx.indexOf(n); i >= 0; i = a.fx.indexOf(n, i + 1)) at.push([i, k]); });
-  if (!at.length) return {ph, near: 0, pos: 0, w: 99, ti};
+  if (!at.length) return {is, ph, near: 0, pos: 0, w: 99, ti};
   at.sort((x, y) => x[0] - y[0]);
   const seen = new Array(ts.length).fill(0); let have = 0, best = Infinity;
   for (let i = 0, j = 0; j < at.length; j++) {
@@ -159,17 +163,41 @@ function closeness(a, ts, q) {
     if (have > near) { near = have; pos = at[i][0]; }
   }
   // pos: where that closest group first appears, in rough steps (an article that opens with the words is likely about them)
-  return {ph, near, pos: Math.ceil(Math.log2(pos / 200 + 1)), w: Math.ceil(Math.log2(best + 2) * 2), ti};
+  return {is, ph, near, pos: Math.ceil(Math.log2(pos / 200 + 1)), w: Math.ceil(Math.log2(best + 2) * 2), ti};
 }
 // Spelling: a typed word (not in quotes, 4+ letters) that's in no verse of this translation, in none of the other
-// translations' words and isn't an English word that near.js knows ("cremation" isn't a misspelled "creation") is
-// replaced by the nearest word of this translation (1 letter off, 2 for words of 7+ letters,
-// a swap of two letters counting as 1); see the order below. Returns the new query, the query to show with
+// translations' words, isn't an English word that near.js knows ("cremation" isn't a misspelled "creation") and isn't a
+// word of the articles ("christmas" isn't a misspelled "christian", Daniel 2026-12-25) is
+// replaced by the nearest word of this translation or of an article's title (1 letter off, 2 for words of 7+ letters,
+// a swap of two letters counting as 1). A name (data/search-names.json) is only replaced by a word that
+// sounds like it, with the same consonants and last letter: "shepard" is likely "shepherd", but "ramadan" isn't "baladan". See the order below. Returns the new query, the query to show with
 // the changed words in bold, and the original with those words in quotes (quoted words are never changed).
 let VOCAB = null;
 function vocab(V) {
   if (!VOCAB) { const m = new Map(); for (const x of V.v) for (const w of x[4].trim().split(' ')) if (w) m.set(w, (m.get(w) || 0) + 1); VOCAB = {m, all: ' ' + [...m.keys()].join(' ') + ' '}; }
   return VOCAB;
+}
+// The articles' words: every word of a title, and those in ART_LEAST or more articles (one or two may share a typo)
+const ART_LEAST = 3;
+let ARTWORDS = null;
+function artWords(A) {
+  if (!ARTWORDS) {
+    const n = new Map(), title = new Set();
+    for (const a of A) {
+      const t = (a.ft + a.fn).split(' ').filter(Boolean);
+      for (const w of t) title.add(w);
+      for (const w of new Set([...t, ...a.fx.split(' ')])) if (w) n.set(w, (n.get(w) || 0) + 1);
+    }
+    ARTWORDS = {n, title, has: w => title.has(w) || n.get(w) >= ART_LEAST};
+  }
+  return ARTWORDS;
+}
+const sound = w => w[0] + w[w.length - 1] + w.slice(1).replace(/[aeiouyh]/g, '').replace(/(.)\1+/g, '$1');
+let NAMES = null;
+function names() {
+  if (!NAMES) NAMES = fetch(GHW.ROOT + 'data/search-names.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => new Set(d.w.split(' '))).catch(e => { NAMES = null; throw e; });
+  return NAMES;
 }
 let ALTWORDS = null;
 function dist(a, b, max) {
@@ -188,9 +216,9 @@ function dist(a, b, max) {
   }
   return d[a.length][b.length];
 }
-async function spellFix(V, ts, q) {
-  const vb = vocab(V);
-  let odd = ts.filter(t => !t.w && t.t.length >= 4 && !vb.all.includes(t.t));
+async function spellFix(V, A, ts, q) {
+  const vb = vocab(V), art = artWords(A);
+  let odd = ts.filter(t => !t.w && t.t.length >= 4 && !vb.all.includes(t.t) && !art.has(t.t));
   if (!odd.length) return null;
   try {
     if (!ALTWORDS) { const ALT = await loadAlt(); ALTWORDS = ' ' + [...new Set(ALT.v.flatMap(r => r.join(' ').split(' ')))].join(' ') + ' '; }
@@ -199,15 +227,16 @@ async function spellFix(V, ts, q) {
     odd = odd.filter((t, i) => !known[i]);
   } catch (e) {}
   if (!odd.length) return null;
+  const real = await names().catch(() => new Set());
   let nq = q, html = esc(q), orig = q, n = 0;
   for (const t of odd) {
-    const max = t.t.length >= 7 ? 2 : 1;
+    const max = t.t.length >= 7 ? 2 : 1, name = real.has(t.t);
     // nearest first; then same first letter, length closest, and more common. Words used only once or twice (often a
     // typo in the text itself, like "sheperd" in Mark 6:34) lose to any commoner candidate.
     let cands = [];
-    for (const [w, c] of vb.m) {
+    for (const [w, c] of [...vb.m, ...[...art.title].filter(w => !vb.m.has(w)).map(w => [w, art.n.get(w)])]) {
       const d = dist(t.t, w, max);
-      if (d <= max) cands.push({w, c, k: d * 10 + (w[0] !== t.t[0] ? 5 : 0) + 2 * Math.abs(w.length - t.t.length) - 2 * Math.log(c)});
+      if (d <= max && (!name || sound(w) === sound(t.t))) cands.push({w, c, k: d * 10 + (w[0] !== t.t[0] ? 5 : 0) + 2 * Math.abs(w.length - t.t.length) - 2 * Math.log(c)});
     }
     if (cands.some(x => x.c >= 3)) cands = cands.filter(x => x.c >= 3);
     if (!cands.length) continue;
@@ -237,7 +266,7 @@ async function show() {
   try { [V, A] = await loadSearch(); } catch (e) { app.innerHTML = top + '<p class="loading">Could not load the search data.</p></div>'; return; }
   if (asked() !== q) return; // a newer search has started
   // a word found nowhere is likely misspelled: search the nearest word instead, and say so (Daniel 2026-12-20, "shepard")
-  const fx = await spellFix(V, ts, q);
+  const fx = await spellFix(V, A, ts, q);
   if (asked() !== q) return;
   if (fx) {
     sq = fx.q; ts = terms(sq);
@@ -251,7 +280,7 @@ async function show() {
     .sort((a, b) => b.p - a.p || b.r - a.r || a.i - b.i).map(o => o.x));
   const ah = A.filter(a => ts.every(t => has(a.ft, t) || has(a.fx, t)))
     .map(a => ({a, ...closeness(a, ts, sq), s: ts.reduce((n, t) => n + count(a.fx, t) + 20 * count(a.ft, t), 0)}))
-    .sort((p, q) => q.ph - p.ph || q.near - p.near || q.ti - p.ti || p.pos - q.pos || p.w - q.w || q.s - p.s).map(p => p.a);
+    .sort((p, q) => q.is - p.is || q.ph - p.ph || q.near - p.near || q.ti - p.ti || p.pos - q.pos || p.w - q.w || q.s - p.s).map(p => p.a);
   const skip = new Set(vh.map(x => V.v.indexOf(x)));
   let dh = [], near = null;
   if (vh.length < ALT_UNDER) {

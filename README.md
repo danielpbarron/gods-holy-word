@@ -137,7 +137,9 @@ can play the clip, and follows the link when a clip doesn't start. So nobody see
 
 All searching happens in the reader's browser (`docs/search.js`). It loads the text of all verses and articles
 (`data/search-verses.json` and `data/search-articles.json`, rebuilt by `tools/cachebust.py`) and lists those that have every
-word typed. When fewer than five verses do, the box "Did you mean one of these verses?" adds:
+word typed. An article whose title, or name on the Articles list, is what was typed comes first among the articles. A word
+found in no verse is taken for a misspelling only when the articles don't use it either, and
+a name (`data/search-names.json`, from `tools/search_names.py`) only for a word that sounds like it. When fewer than five verses do, the box "Did you mean one of these verses?" adds:
 
 - verses that have all the words in another translation's wording, shown as this translation reads. `tools/search_alt.py`
   makes the data (`data/search-alt.json`) from the KJV, BSB, YLT and BLB.

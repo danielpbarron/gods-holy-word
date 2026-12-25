@@ -1,12 +1,13 @@
 # Builds the data for the site search (Daniel 2026-12-19: search box in the header of every page,
 # searching both Scripture and articles).
 #   docs/data/search-verses.json   {"b": [book slugs], "v": [[book index, chapter, verse, plain text], ...]}
-#   docs/data/search-articles.json [[url from docs/, title, plain text of the article body], ...]
+#   docs/data/search-articles.json [[url from docs/, title, plain text of the article body, name on the Articles
+#                                   list (left out when it is the title or the article isn't listed)], ...]
 # Articles: every mirrored atruechurch.info article (docs/atc/<name>/index.html) and the Claude
 # articles that are on the Articles list (CLAUDE_LIST in tools/articles_index.py). Unlisted Claude
 # articles stay out, since Daniel wants those unlinked.
 # Safe to run again. Run on its own or through tools/cachebust.py, which calls it.
-import glob, html, json, os, re, sys
+import glob, html, json, os, re, sys, urllib.parse
 
 T = os.path.dirname(os.path.abspath(__file__))
 D = os.path.normpath(os.path.join(T, '..', 'docs'))
@@ -58,6 +59,11 @@ def articles():
     from articles_index import CLAUDE_LIST
     claude = [os.path.normpath(os.path.join('atc', u)) for g in CLAUDE_LIST.values() for u, _ in g]
     pages = sorted(os.path.relpath(os.path.dirname(p), D) for p in glob.glob(f'{D}/atc/*/index.html'))
+    # the names on the Articles list, often shorter than the titles ("Christmas"): search.js puts an article first when
+    # its name is what was typed
+    page = open(f'{D}/atc/articles/index.html', encoding='utf-8').read()
+    names = {os.path.normpath(os.path.join('atc/articles', urllib.parse.unquote(html.unescape(u)))): plain(n)
+             for u, n in re.findall(r'<li><a href="([^"#?]+)"[^>]*>(.*?)</a>', page, re.S)}
     out = []
     for rel in pages + claude:
         if rel in SKIP:
@@ -74,7 +80,8 @@ def articles():
         body = s[i:] if i >= 0 else s
         body = re.split(r'<aside class="correction">|<section aria-label="Footnotes"|</main>', body)[0]
         body = re.sub(r'<(script|style)\b.*?</\1>', ' ', body, flags=re.S)
-        out.append([rel + '/', title, plain(body)])
+        name = names.get(rel, title)
+        out.append([rel + '/', title, plain(body)] + ([name] if name != title else []))
     return out
 
 
