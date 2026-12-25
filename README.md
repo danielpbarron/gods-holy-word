@@ -81,7 +81,7 @@ If `main` moved in the meantime, merge it first and do steps 1 to 3 again: a cha
 puts every image out of date (a full redraw takes about five minutes).
 
 Public pages are the welcome page, the Articles list and everything on that list, and the pages in `EXTRA` in
-`tools/link_previews.py`: home, Books, About, and every book and chapter. The sitemap lists the same pages. Unlisted pages,
+`tools/link_previews.py`: home, Books, About, the tract, and every book and chapter. The sitemap lists the same pages. Unlisted pages,
 redirects, the search page, the 404 page and the exact copies of Darwin's files (`tools/exact.py`) get no preview and are
 not in the sitemap.
 
@@ -89,6 +89,12 @@ not in the sitemap.
 
 An unlisted page for Daniel with every translation into another language: what is done, links, and what is still to be decided.
 Edit `docs/translations/index.html` by hand when a translation is started, finished or changed. Nothing on the site links to it.
+
+## The tract (`atc/tract/`)
+
+A True Church's printed tract, `docs/atc/TRACT.pdf`, as a web page: the front cover, the inside, the two back panels, then the back
+page. The PDF stays as it is. The words are the tract's own, misprints included, so if the tract changes, edit
+`docs/atc/tract/index.html` by hand. It has no page of its own on atruechurch.info, so `tools/mirror_sync.py` doesn't check it.
 
 ## Buttons above the title
 
