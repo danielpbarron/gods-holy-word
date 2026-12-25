@@ -40,6 +40,8 @@ import play_clips
 print('quotes with a play button:', play_clips.apply_all())
 import orig
 print('Hebrew and Greek beside the English:', orig.apply_all())
+import spanish_orig
+print('Spanish words matched to the Hebrew and Greek:', spanish_orig.check())
 import page_buttons
 print('pages with the button row updated:', page_buttons.apply_all())
 print('search data (verses, articles):', search_index.build())

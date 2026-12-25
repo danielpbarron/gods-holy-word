@@ -109,8 +109,15 @@ runs both.
   made there and the files are written again.
 - **What the buttons and boxes say** in Spanish: `docs/es.js` for the scripts (they ask it for each English phrase),
   `SPANISH` in `tools/page_buttons.py` for the row above the title.
-- **Hebrew and Greek**: a Spanish chapter uses the English chapter's file in `docs/data/orig/`. The words of the original
-  open their box; the Spanish words are not matched to them (the matching in those files is to Darwin's English words).
+- **Hebrew and Greek**: a Spanish chapter uses the English chapter's file in `docs/data/orig/` for the original, and its own
+  file `docs/data/spanish/orig/<book>/<chapter>.json` for which Spanish word belongs to which word of the original (Daniel
+  2026-12-25). What is in those files is at the top of `tools/spanish_orig.py`, which checks them against the Spanish text
+  (`tools/cachebust.py` runs it). They are made in the translation's working files (`tools/match/` there: a program matches
+  the Spanish to the original by way of the English matching, Claude read the doubtful words, `m5_site.py` writes the
+  files), so after a change to a Spanish verse the matching is made again there. Until then that verse is shown without
+  partners: `docs/orig.js` compares each verse's words with the number kept in the file. John 18:31-32 is divided as the
+  Greek editions divide it (Darwin's English has the number 32 twice), so the file carries those two verses' Greek itself.
+  The matching is Claude's.
 - **Reader's own notes**: a Spanish chapter is saved as `#spanish/john-3` (the English one is `#john-3`), so highlights,
   notes, bookmarks and "Continue at" keep the two apart.
 - Links in the notes to Genesis and John stay in Spanish; links to any other book go to the English page.
