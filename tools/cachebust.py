@@ -27,6 +27,8 @@ import sections
 print("pages with section headings marked:", sections.apply_all())
 import hostmove
 print('pages with host redirect updated:', hostmove.apply_all())
+import home_icon
+print('pages with the home screen picture added:', home_icon.apply_all())
 import searchbox
 print('pages with search box updated:', searchbox.apply_all())
 import search_index
