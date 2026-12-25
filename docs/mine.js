@@ -12,10 +12,16 @@
   const COLORS = [['y', 'Yellow'], ['p', 'Pink'], ['b', 'Blue'], ['o', 'Orange']];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const RIBBON = '<svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1h9v14L6 11.2 1.5 15z" fill="currentColor"/></svg>';
-  const LINK = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.6 9.4a3 3 0 0 0 4.2 0l2.8-2.8a3 3 0 0 0-4.2-4.2L8.2 3.6M9.4 6.6a3 3 0 0 0-4.2 0L2.4 9.4a3 3 0 0 0 4.2 4.2l1.2-1.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
-  const LINKTXT = () => matchMedia('(max-width:440px)').matches ? 'Link' : 'Copy link';
-  const PAGES = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 5.5h8v9h-8zM10.5 5.5v-4h-8v9h3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
   const PEN = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14h3l8.5-8.5-3-3L2 11v3zm9.9-12.3 3 3 .8-.8a1 1 0 0 0 0-1.4L14.1.9a1 1 0 0 0-1.4 0l-.8.8z" fill="currentColor"/></svg>';
+
+  // the selection bar's icons: the bookmark and the link are the ones above the title (tools/page_buttons.py),
+  // the note a pencil and the copy one page over another (Daniel 2026-12-25)
+  const svgOf = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+  const ACTS = [
+    ['note', 'Add a note', svgOf('M4 20l1-4.5L16.2 4.3a1.8 1.8 0 0 1 2.5 0l1 1a1.8 1.8 0 0 1 0 2.5L8.5 19zM14 6.5l3.5 3.5')],
+    ['bm', 'Bookmark', svgOf('M6.5 4h11v16L12 15.8 6.5 20z')],
+    ['copy', 'Copy text', svgOf('M9 8.5h10.5V21H9zM15 8.5V3.5H4.5V16H9')],
+    ['link', 'Copy link', svgOf('M10 13.5a4 4 0 0 0 5.7 0l3.6-3.6a4 4 0 0 0-5.7-5.7l-1.4 1.4M14 10.5a4 4 0 0 0-5.7 0l-3.6 3.6a4 4 0 0 0 5.7 5.7l1.4-1.4')]];
 
   // ---------- storage ----------
   function all() { try { const a = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
@@ -329,7 +335,7 @@
     if (!bar) {
       bar = document.createElement('div'); bar.className = 'mine-bar mine-ui'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Save the selected words');
       bar.innerHTML = COLORS.map(([c, n]) => `<button type="button" class="sw mine-c-${c}" data-hl="${c}" title="Highlight ${n.toLowerCase()}" aria-label="Highlight ${n.toLowerCase()}"></button>`).join('') +
-        `<button type="button" class="tx" data-act="note">${PEN}<span>Note</span></button><button type="button" class="tx" data-act="bm">${RIBBON}<span>Bookmark</span></button><button type="button" class="tx" data-act="copy">${PAGES}<span>Copy text</span></button><button type="button" class="tx" data-act="link">${LINK}<span>${LINKTXT()}</span></button>`;
+        ACTS.map(([a, n, svg]) => `<button type="button" class="ib" data-act="${a}" title="${n}" aria-label="${n}">${svg}</button>`).join('') + '<span class="pb-tip" role="status"></span>';
     }
     if (touch) { dock(); return; }
     bar.classList.remove('dock');
@@ -393,8 +399,14 @@
     const old = () => { const ta = document.createElement('textarea'); ta.value = text; ta.className = 'mine-ui'; ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (err) {} ta.remove(); done(ok); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => done(true), old); else old();
   }
-  function copy(button, text, label) {
-    toClipboard(text, ok => { const t = button.querySelector('span'); t.textContent = ok ? 'Copied' : 'Could not copy'; setTimeout(() => { t.textContent = label; }, 1600); });
+  function copy(text, done) {
+    toClipboard(text, ok => {
+      if (!bar) return;
+      const tip = bar.querySelector('.pb-tip');
+      tip.classList.toggle('up', bar.getBoundingClientRect().bottom + 50 > innerHeight);
+      tip.textContent = ok ? done : 'Could not copy';
+      clearTimeout(copy.t); copy.t = setTimeout(() => { tip.textContent = ''; }, 1600);
+    });
   }
   function onTap(e) {
     const t = e.target;
@@ -404,9 +416,9 @@
       const s = sel;
       if (bb.dataset.hl) { make('h', {q: s.q, d: s.d, c: bb.dataset.hl, ref: s.ref, v: s.v}); getSelection().removeAllRanges(); hideBar(); draw(); }
       else if (bb.dataset.act === 'note') { const it = make('h', {q: s.q, d: s.d, c: 'n', ref: s.ref, v: s.v, fresh: 1}); getSelection().removeAllRanges(); hideBar(); draw(); cardFor(it.id, true); }
-      else if (bb.dataset.act === 'copy') copy(bb, s.copy, 'Copy text');
+      else if (bb.dataset.act === 'copy') copy(s.copy, 'Text copied');
       // the link share.js has put in the address bar for this selection (#...~hl=...)
-      else if (bb.dataset.act === 'link') copy(bb, location.href, LINKTXT());
+      else if (bb.dataset.act === 'link') copy(location.href, 'Link copied');
       else if (bb.dataset.act === 'bm') { make('b', {q: s.q, d: s.d, ref: s.ref, v: s.v}); getSelection().removeAllRanges(); hideBar(); draw(); }
       return;
     }
@@ -503,8 +515,10 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-bar{display:flex;flex-wrap:wrap;max-width:calc(100vw - 16px);align-items:center;gap:6px;padding:6px 8px;user-select:none;-webkit-user-select:none}
 .mine-ui .sw{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.25);padding:0;cursor:pointer;flex:none}
 .mine-ui .sw.on{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--acc2)}
-.mine-bar .tx{gap:5px;padding:0 9px}
-.mine-bar .tx svg{width:12px;height:13px;color:var(--acc2)}.mine-bar .tx[data-act=link] svg,.mine-bar .tx[data-act=copy] svg{width:14px;height:14px}.mine-ui .sw:hover{border-color:var(--acc)}
+.mine-bar .ib{flex:none;width:40px;height:36px;display:grid;place-items:center;padding:0;border:0;border-radius:var(--r);background:none;color:var(--ink);cursor:pointer}.mine-bar .ib svg{width:24px;height:24px}
+@media(hover:hover){.mine-bar .ib:hover{background:var(--chip)}}
+.mine-bar .pb-tip.up{top:auto;bottom:calc(100% + 6px)}
+.mine-ui .sw:hover{border-color:var(--acc)}
 .mine-bar.dock{position:fixed;width:max-content}
 .mine-card{width:min(340px,calc(100vw - 16px));padding:10px 12px}
 .mine-card .hd{display:flex;align-items:center;gap:4px;color:var(--mute)}.mine-card .hd b{color:var(--ink)}
@@ -532,8 +546,8 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-home .ft .btn{min-height:36px;font-size:15px}.mine-home .msg{font-size:14px;color:var(--mute)}
 .mine-home .priv{margin-top:12px;text-align:center}
 .mine-toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:40;max-width:min(480px,calc(100vw - 24px));background:var(--acc2);color:#fff;padding:10px 14px;border-radius:var(--r);font:15px/1.4 var(--ui);box-shadow:var(--shade)}
-@media(max-width:440px){.mine-bar{gap:4px;padding:6px;font-size:14px}.mine-bar .sw{width:22px;height:22px}.mine-bar .tx{padding:0 6px}.mine-bar .tx svg{display:none}}
-@media(max-width:380px){.mine-bar{gap:3px;padding:6px 5px;font-size:13px}.mine-bar .sw{width:20px;height:20px}.mine-bar .tx{padding:0 4px}}
+@media(max-width:440px){.mine-bar{gap:4px;padding:6px}.mine-bar .sw{width:22px;height:22px}}
+@media(max-width:380px){.mine-bar{gap:3px;padding:6px 5px}.mine-bar .sw{width:20px;height:20px}}
 @media(max-width:420px){.mine-home .tabs{gap:0}.mine-home .tabs button{padding:7px 6px;font-size:15px}}
 @media print{.mine-x,.mine-ui{display:none!important}mark.mine-hl{background:none}}
 `;
