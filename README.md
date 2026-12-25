@@ -22,6 +22,8 @@ Everything served is in `docs/` (a static site, no build step needed to host it)
   volumes because the PDF's text layer loses their vowel points.
 - `download/`: the whole translation and the articles as text files for loading into an AI (see "Files for AI"), and copies
   of Darwin's two PDF volumes.
+- `apple-touch-icon.png`: the picture phones use when a reader adds the site to the home screen (steps on the About page);
+  `tools/home_icon.py` names it in every page.
 - `_headers`: has Cloudflare send the text files as UTF-8, so browsers show their Hebrew and Greek.
 - `sitemap.xml`: the list of public pages for search engines, written by `tools/sitemap.py`; `robots.txt` points to it.
 
