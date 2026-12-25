@@ -29,7 +29,7 @@ const has = (hay, {t, w}) => hay.includes(w ? ' ' + t + ' ' : t);
 let SV = null, SA = null;
 function loadSearch() {
   if (!SV) SV = fetch(GHW.ROOT + 'data/search-verses.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(d => ({b: d.b, v: d.v.map(x => [...x, ' ' + fold(x[3]) + ' '])})).catch(e => { SV = null; throw e; });
+    .then(d => ({b: d.b, his: d.his, v: d.v.map(x => [...x, ' ' + fold(x[3]) + ' '])})).catch(e => { SV = null; throw e; });
   if (!SA) SA = fetch(GHW.ROOT + 'data/search-articles.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(d => d.map(([u, t, x]) => ({u, t, x, ft: ' ' + fold(t) + ' ', fx: ' ' + fold(x) + ' '}))).catch(e => { SA = null; throw e; });
   return Promise.all([SV, SA]);
@@ -259,7 +259,7 @@ async function show() {
     if (vh.length + dh.length < NEAR_UNDER) near = nearHits(V, ts, sq, new Set([...skip, ...dh.map(h => h.i)])).catch(() => []);
   }
   const list = n => n.length < 3 ? n.join(' and ') : n.slice(0, -1).join(', ') + ' and ' + n[n.length - 1];
-  const verse = (x, names, at) => { const s = V.b[x[0]], [name, , d] = GHW.BOOKS[s];
+  const verse = (x, names, at) => { const s = V.b[x[0]], [name, , his] = GHW.BOOKS[s], d = his || (V.his || []).includes(`${s} ${x[1]}:${x[2]}`);
     return `<li><a class="vref" href="${GHW.ROOT}${GHW.page(s, x[1], x[2])}"><span class="dot ${d ? 'd' : 'c'}" title="${d ? "Darwin Fish's translation" : "Claude's rendering"}"></span>${esc(name)} ${x[1]}:${x[2]}</a><span class="vt">${at ? marks(x[3], ts.filter(t => t.q), at) : marks(x[3], ts)}</span>${names ? `<span class="alt">Your words match this verse in the ${list(names)}.</span>` : ''}</li>`; };
   const dverse = h => verse(V.v[h.i], h.names), nverse = h => verse(V.v[h.i], null, h.at);
   const hits = (k, all, html) => { lists[k] = [all, html];
