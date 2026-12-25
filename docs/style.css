@@ -6,10 +6,12 @@
    highlighting only; --paper buttons and panels; --warn (tan) note boxes; --mute quieter text. */
 :root{--verse:'Source Serif 4',Georgia,serif;--text:'Source Sans 3',system-ui,sans-serif;--title:'Josefin Sans',system-ui,sans-serif;--ui:'Source Sans 3',system-ui,sans-serif;
 --r:8px;--shade:0 10px 30px -10px rgba(0,0,0,.4)}
-:root{color-scheme:light;
---bg:light-dark(#a6d396,#14110e);--paper:light-dark(#eef7e8,#1c1814);--ink:light-dark(#000000,#ece6dc);
---mute:light-dark(#33472c,#a79e90);--acc:light-dark(#06114b,#e39a8a);--acc2:light-dark(#630000,#9fbbe0);
---rule:light-dark(#7fae6d,#352e27);--chip:light-dark(#c3e3b5,#26201b);--warn:light-dark(#f3e6d3,#2b2417);--hi:light-dark(#fff27a,#4a3f17);--tan:light-dark(#c79b67,#3a2e20)}
+/* Day colors, then night colors (Daniel 2026-12-25: pale blue by day, purple by night). The reader's device picks which. */
+:root{color-scheme:light dark;
+--bg:light-dark(#e7eef7,#1a1128);--paper:light-dark(#f8fbfe,#281c3b);--ink:light-dark(#000000,#eee8f7);
+--mute:light-dark(#414d5d,#b5a8c9);--acc:light-dark(#06114b,#a4bbff);--acc2:light-dark(#630000,#ff8f8f);
+--rule:light-dark(#b8c8dc,#44345d);--chip:light-dark(#d2dfee,#35274c);--warn:light-dark(#f3e6d3,#3a2a3c);--hi:light-dark(#fff27a,#484018);--tan:light-dark(#c79b67,#4a3850);
+--pink:light-dark(#f7b9cb,#742f58);--blue:light-dark(#acd6f7,#2e4d80);--orange:light-dark(#ffc98a,#70462f);--linked:light-dark(#f6dd8a,#5c4c14)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -41,7 +43,6 @@ header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1p
 .claude-label,.correction{text-align:center;text-wrap:balance}
 main .read .correction{margin:26px 0 8px}
 main .read .correction p{margin:0}
-main .read .correction a{color:var(--acc);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
 main .read .correction .nw{white-space:nowrap}
 @media(max-width:600px){main .read .correction{padding:12px 10px;margin-left:18px;margin-right:18px}main .read .correction p{text-wrap:pretty}}
 :focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
@@ -113,6 +114,7 @@ sup.fn a{color:var(--acc2);cursor:pointer;padding:0 1px}
 .gr{font-family:var(--text)}
 span.hx{display:inline-block;vertical-align:middle;background-repeat:no-repeat}
 :root[data-theme=dark] span.hx{filter:invert(1)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) span.hx{filter:invert(1)}}
 .pop{position:absolute;z-index:9;max-width:min(520px,92vw);background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--shade);padding:12px 14px;font-size:16px;line-height:1.5;max-height:50vh;overflow:auto}
 .pop .n{font-weight:700;color:var(--acc2);margin-right:6px;font-family:var(--ui);font-size:13px}
 footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;color:var(--mute);font-size:14px;text-align:center;overflow-wrap:anywhere}
@@ -156,7 +158,6 @@ footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;c
 .hide-fn .chapter sup.fn:not(.on),.hide-fn .chapter sup.fn:not(.on) a,.hide-fn .art sup.fn:not(:has(:target)),.hide-fn .art sup.fn:not(:has(:target)) a,.hide-fn h1.book sup.fn,.hide-fn p.sub sup.fn{font-size:0;margin:0;padding:0}
 .chapter sup.fn.on a{background:var(--hi);border-radius:3px;padding:0 2px}
 span.v.vb{vertical-align:baseline;font-size:13px}
-.art .body a,.art .notes a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;text-decoration-color:color-mix(in srgb,var(--acc) 55%,transparent)}
 .art .body a:hover,.art .notes a:hover{text-decoration-thickness:2px;text-decoration-color:var(--acc)}
 .art .body sup.fn a,.art .notes li>a.n,.art .body p.endnote a.n,.art .body a:has(img){text-decoration:none}
 .list .by{font-size:.85em;color:var(--mute);font-style:italic}
@@ -165,7 +166,7 @@ span.v.vb{vertical-align:baseline;font-size:13px}
 /* UI font (Daniel 2026-12-19, sample 1c): byline line, category row, link lists */
 .crumbs,.toc,.list{font-family:var(--ui)}
 .crumbs a,.toc a,.list a{font-weight:600}
-.art .body .toc a,.art .body .list a{text-decoration:none}.art .body .toc a:hover,.art .body .list a:hover{text-decoration:underline}
+
 /* Section headings on every page (Daniel 2026-12-19, sample g1 with the line in the text's color): Josefin Sans spaced capitals, centered, short line under */
 .read.art .body .sec,h2.t{margin:30px 0 12px;font-family:var(--title);font-weight:600;text-transform:uppercase;letter-spacing:.12em;text-align:center;line-height:1.25;padding-bottom:12px;background:linear-gradient(currentColor,currentColor) center bottom/60px 2px no-repeat;font-size:clamp(24px,5.6vw,32px)}
 .read.art .body .sec :is(.big,.mid,b,strong){font:inherit;display:inline;margin:0;letter-spacing:inherit}
@@ -292,7 +293,7 @@ html:has(.pagerow){scroll-padding-top:112px}
 .wb-t{font-weight:600}
 .wb-n{padding:8px 11px;border-radius:6px;background:var(--warn);font-size:15.5px;line-height:1.5;overflow-wrap:anywhere}
 .wb-n b.n{color:var(--acc2);margin-right:5px;font-size:13px}
-.wb button.rd{padding:1px 0;border:0;background:none;color:var(--acc);cursor:pointer;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--acc) 35%,transparent);text-underline-offset:3px;text-align:left}
+.wb button.rd{padding:1px 0;border:0;background:none;color:var(--acc);cursor:pointer;text-align:left}.wb button.rd:hover{text-decoration:underline;text-underline-offset:3px}
 .wb button.rd small,.wb .nt small{color:var(--mute);font-size:13px;margin-left:3px}
 .wb .it{white-space:nowrap}
 .wb .rd.on{font-weight:600}

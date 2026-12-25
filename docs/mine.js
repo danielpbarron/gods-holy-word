@@ -534,7 +534,7 @@
   const css = document.createElement('style');
   css.textContent = `
 mark.mine-hl{color:inherit;border-radius:2px;cursor:pointer;padding:0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.mine-c-y{background:var(--hi)}.mine-c-p{background:#f7b9cb}.mine-c-b{background:#acd6f7}.mine-c-o{background:#ffc98a}
+.mine-c-y{background:var(--hi)}.mine-c-p{background:var(--pink)}.mine-c-b{background:var(--blue)}.mine-c-o{background:var(--orange)}
 mark.mine-c-n{background:none;text-decoration:underline dotted var(--acc2) 2px;text-underline-offset:3px}
 mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 @keyframes mineflash{0%,40%{box-shadow:0 0 0 4px var(--acc2)}100%{box-shadow:0 0 0 4px transparent}}
@@ -553,9 +553,9 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-card .hd{display:flex;align-items:center;gap:4px;color:var(--mute)}.mine-card .hd b{color:var(--ink)}
 .mine-ui .x{margin-left:auto;border:0;background:none;font-size:22px;line-height:1;cursor:pointer;color:var(--mute);padding:0 4px}
 .mine-card .nt{margin:8px 0;white-space:pre-wrap;font:16px/1.5 var(--text)}
-.mine-card textarea{width:100%;margin:8px 0;padding:8px;border:1px solid var(--rule);border-radius:var(--r);font:16px/1.5 var(--text);background:#fff;resize:vertical}
+.mine-card textarea{width:100%;margin:8px 0;padding:8px;border:1px solid var(--rule);border-radius:var(--r);font:16px/1.5 var(--text);background:light-dark(#fff,var(--bg));resize:vertical}
 .mine-card .row{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:6px}.mine-card .btn{min-height:32px;padding:0 11px;font-size:15px}
-.mine-card .btn.sv{background:var(--acc);color:#fff;border-color:var(--acc)}.mine-card .del{color:var(--acc2)}
+.mine-card .btn.sv{background:var(--acc);color:var(--paper);border-color:var(--acc)}.mine-card .del{color:var(--acc2)}
 .mine-ui .priv{margin:8px 0 0;font-size:13px;color:var(--mute)}
 .mine-home{margin:34px 0 24px;font:16px/1.45 var(--ui)}
 .mine-home h2{margin:0;text-align:center;font:300 30px/1.2 var(--title);letter-spacing:.02em}
@@ -574,7 +574,7 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-home .ft{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:16px}
 .mine-home .ft .btn{min-height:36px;font-size:15px}.mine-home .msg{font-size:14px;color:var(--mute)}
 .mine-home .priv{margin-top:12px;text-align:center}
-.mine-toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:40;max-width:min(480px,calc(100vw - 24px));background:var(--acc2);color:#fff;padding:10px 14px;border-radius:var(--r);font:15px/1.4 var(--ui);box-shadow:var(--shade)}
+.mine-toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:40;max-width:min(480px,calc(100vw - 24px));background:var(--acc2);color:var(--paper);padding:10px 14px;border-radius:var(--r);font:15px/1.4 var(--ui);box-shadow:var(--shade)}
 @media(max-width:440px){.mine-bar{gap:4px;padding:6px}.mine-bar .sw{width:22px;height:22px}}
 @media(max-width:380px){.mine-bar{gap:3px;padding:6px 5px}.mine-bar .sw{width:20px;height:20px}}
 @media(max-width:420px){.mine-home .tabs{gap:0}.mine-home .tabs button{padding:7px 6px;font-size:15px}}

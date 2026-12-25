@@ -54,6 +54,7 @@ shared parts of every page and refreshes the `?v=` stamps, so browsers load the 
 
 The fonts, colors, corners, buttons and note boxes are set once, at the top of `style.css`, and used by the reader, the
 articles (`docs/atc/article.css`) and My Notes (`docs/mine.js`). New styles should use those variables, not their own fonts or colors.
+Each color there has a day and a night value; the reader's device picks which. Links are underlined only when hovered over.
 
 The bare address shows the welcome page the first time it is opened on a device, and goes on to the home page (`home/`)
 after that (`front` in `refs.js`). `#welcome` always shows the welcome page; the About page links to it. The site's name in
