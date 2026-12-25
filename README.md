@@ -81,7 +81,7 @@ If `main` moved in the meantime, merge it first and do steps 1 to 3 again: a cha
 puts every image out of date (a full redraw takes about five minutes).
 
 Public pages are the welcome page, the Articles list and everything on that list, and the pages in `EXTRA` in
-`tools/link_previews.py`: home, Books, About, the tract, and every book and chapter. The sitemap lists the same pages. Unlisted pages,
+`tools/link_previews.py`: home, Books, About, and every book and chapter. The sitemap lists the same pages. Unlisted pages,
 redirects, the search page, the 404 page and the exact copies of Darwin's files (`tools/exact.py`) get no preview and are
 not in the sitemap.
 
