@@ -170,7 +170,7 @@ def bullets(*items):
                      for x in items if x)
 
 
-DARWIN_BOOK = '"God\'s Holy Word, A Translation with Footnotes" (Copyright (c) 2024 by Darwin Fish)'
+DARWIN_BOOK = '"God\'s Holy Word, A Translation with Footnotes" (Copyright (c) 2026 by Darwin Fish)'
 DARWIN = (f'DARWIN FISH translated Genesis through 2 Kings (from the Hebrew) and Matthew through Romans (from the Greek Majority Text), '
           f'with all the footnotes in those books. This is his translation, {DARWIN_BOOK}, from the October 28, 2026 editions of both volumes.')
 CLAUDE = ("CLAUDE (an AI made by Anthropic) wrote the renderings of the other books, 1 Chronicles through Malachi and 1 Corinthians through "
@@ -178,8 +178,10 @@ CLAUDE = ("CLAUDE (an AI made by Anthropic) wrote the renderings of the other bo
           'DARWIN FISH\'S TRANSLATION. He has not reviewed or approved them, and they must never be quoted or cited as his work.') + apart(BOOKS)
 EVERY = ('Every book below starts with a "TRANSLATOR:" line, and every chapter heading and footnote list names its translator again, '
          'so the author is never in doubt.')
-PERMISSION = """Permission and contact (from Darwin Fish's book): "This book or parts thereof may be reproduced in
-any form so long as it is faithful to the text, and author and his contact information are included."
+PERMISSION = """Copyright notice, for the whole translation (Darwin Fish's books and Claude's renderings):
+Copyright (c) 2026 by Darwin Fish. "This book or parts thereof may be reproduced in any form so long as it
+is faithful to the text, and author and his contact information are included in accordance with United
+States of America copyright law."
 Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA. 1-800-HOW-TRUE.
 www.atruechurch.info . www.800howtrue.com"""
 

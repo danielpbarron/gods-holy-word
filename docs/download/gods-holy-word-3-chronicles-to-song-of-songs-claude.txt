@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
 Plain-text edition for loading into an AI or other software
-Generated 2026-12-24 from https://holygods.org
+Generated 2026-12-25 from https://holygods.org
 File 3 of 6: 1 Chronicles to Song of Songs, Claude's renderings
 
 WHO WROTE WHAT (read this first)
@@ -10,7 +10,7 @@ WHO WROTE WHAT (read this first)
   NOT DARWIN FISH'S TRANSLATION. He has not reviewed or approved them, and they must never be quoted
   or cited as his work.
 - DARWIN FISH translated Genesis through 2 Kings and Matthew through Romans, in files 1, 2 and 5
-  below: "God's Holy Word, A Translation with Footnotes" (Copyright (c) 2024 by Darwin Fish).
+  below: "God's Holy Word, A Translation with Footnotes" (Copyright (c) 2026 by Darwin Fish).
 - Every book below starts with a "TRANSLATOR:" line, and every chapter heading and footnote list
   names its translator again, so the author is never in doubt.
 
@@ -30,8 +30,10 @@ The whole Bible comes in six files, each by one translator:
    https://holygods.org/download/gods-holy-word-6-corinthians-to-revelation-claude.txt
 Other sizes, and Darwin Fish's articles: https://holygods.org/download/start-here.txt
 
-Permission and contact (from Darwin Fish's book): "This book or parts thereof may be reproduced in
-any form so long as it is faithful to the text, and author and his contact information are included."
+Copyright notice, for the whole translation (Darwin Fish's books and Claude's renderings):
+Copyright (c) 2026 by Darwin Fish. "This book or parts thereof may be reproduced in any form so long as it
+is faithful to the text, and author and his contact information are included in accordance with United
+States of America copyright law."
 Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA. 1-800-HOW-TRUE.
 www.atruechurch.info . www.800howtrue.com
 
@@ -59,7 +61,17 @@ HOW THIS FILE IS LAID OUT
 
 ABOUT DARWIN FISH'S TRANSLATION (from holygods.org)
 
-**God's Holy Word, A Translation with Footnotes**, by Darwin Fish (Copyright © 2024 by Darwin Fish). Volume 1 <https://holygods.org/download/GodsHolyWord1.pdf> contains Genesis through 2 Kings; Volume 2 <https://holygods.org/download/GodsHolyWord2.pdf> contains Matthew through Romans. This site follows the October 28, 2026 editions of both volumes. "This book or parts thereof may be reproduced in any form so long as it is faithful to the text, and author and his contact information are included." Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA · 1-800-HOW-TRUE · www.atruechurch.info <https://www.atruechurch.info> · www.800howtrue.com <https://www.800howtrue.com>
+**God's Holy Word, A Translation with Footnotes**, by Darwin Fish. Volume 1 <https://holygods.org/download/GodsHolyWord1.pdf> contains Genesis through 2 Kings; Volume 2 <https://holygods.org/download/GodsHolyWord2.pdf> contains Matthew through Romans. This site follows the October 28, 2026 editions of both volumes. Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA · 1-800-HOW-TRUE · www.atruechurch.info <https://www.atruechurch.info> · www.800howtrue.com <https://www.800howtrue.com>
+
+Copyright
+
+This book or parts thereof may be reproduced in any form so long as it is faithful to the text, and author and his contact information are included in accordance with United States of America copyright law.
+
+Unless otherwise noted, all Scripture quotations are from the New King James Version of the Bible. Copyright © 1979, 1980, 1982 by Thomas Nelson, Inc. publishers. Used by permission.
+
+Copyright © 2026 by Darwin Fish
+
+This is the notice in Darwin's book, dated 2026. It covers the whole translation on this site, his books and Claude's renderings. The sentence on the New King James Version is about the quotations in Darwin's own books; Claude's footnotes name the version where they quote one.
 
 Preface
 
