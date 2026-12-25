@@ -12,7 +12,7 @@ import common, fslib
 from fslib import sq
 
 SLUG = 'godlogic'
-UPDATED = 'December 24, 2026'
+UPDATED = 'December 25, 2026'
 CLIPS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'godlogic_clips.json'), encoding='utf-8'))
 USED = set()
 
@@ -65,7 +65,7 @@ P(il('One divine essence, one divine nature that consists of three distinct pers
 Q(gq('forces you to be Trinitarian. Like, you have no choice. It\'s either there\'s multiple gods in the Bible, or God exists as a multitude of persons.', 'forces-trinitarian'))
 P('Scripture does not make us choose. "Yehvah is one" (' + r('Deuteronomy', 6, 4) + '), and He is also Gods:')
 Q(S('Joshua', 24, 19))
-P('"One essence" is the language of the creeds, and so is the denial that there are three Gods. See ' + A('heisholygods', 'He Is Holy Gods', '#v-an-unholy-creed') + ', V. An Unholy Creed.')
+P('"One essence" is the language of the creeds, and so is the denial that He is Gods. See ' + A('heisholygods', 'He Is Holy Gods', '#v-an-unholy-creed') + ', V. An Unholy Creed.')
 SUB('B', 'God Became A Man (33 times)')
 P(il('I don\'t believe that God is a man, essentially', 'not-essentially-man') + ', he tells a Muslim in a video posted in August 2026, and then,')
 Q(gq('I do believe that God took on human nature eventually, but He\'s not essentially man like before.', 'not-essentially-man'))
@@ -269,7 +269,7 @@ Q(S('John', 20, 17))
 Q(S('Revelation', 3, 12))
 P('The Father has no God, and nowhere does He call anyone His God. The Father calls the Son "God" (' + r('Hebrews', 1, 8) + ', quoted in section I above), and in the next verse He does not say "my God" but "your God." '
   'He commands worship for the Son, and He commands it of others: ' + sq('let all messengers of God worship him', 'Hebrews', 1, 6) + '. The Father Himself ' + sq('is seeking such to worship him', 'John', 4, 23) + '. '
-  'GodLogic\'s answer comes from the creed. If the three must be equal in every way, then whatever the Son does to the Father, the Father must do to the Son. It is "our paradigm," as he says, and not the word of God.')
+  'GodLogic\'s answer comes from the creed. If the Father and the Son must be equal in every way, then whatever the Son does to the Father, the Father must do to the Son. It is "our paradigm," as he says, and not the word of God.')
 
 H('XI', '"Not Our Job"')
 P('GodLogic has spent years persuading people, yet he says,')
