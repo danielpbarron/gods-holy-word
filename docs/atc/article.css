@@ -26,6 +26,8 @@
 /* left-aligned text inside a centered wrapper: its quotes are ordinary quotes (Ray Comfort, Joel Osteen, Gino Jennings) */
 .art .body .c .l blockquote:not(.c,blockquote blockquote,.l .c blockquote){border-left:3px solid var(--acc);padding-left:18px;margin-left:0;margin-right:0}
 .art .body img{max-width:100%;height:auto;border-radius:4px}
+/* Pictures with black lettering on a see-through ground: a light ground behind them at night */
+.art :is(img[src$="/member.gif"],img[src$="/macletter1.gif"],img[src$="/xmas.gif"]){background:light-dark(transparent,#e7eef7)}
 .art .body table{border-collapse:collapse;max-width:100%;display:block;overflow-x:auto;margin:12px 0}
 .art .body td,.art .body th{padding:6px 8px;border:1px solid var(--rule);vertical-align:top}
 .art .body ul,.art .body ol{padding-left:1.4em}

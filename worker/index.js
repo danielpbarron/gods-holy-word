@@ -331,7 +331,7 @@ async function admin(req, url, env) {
 </div>`;
   const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><title>Trackbacks · God's Holy Word</title>
-<style>body{font:16px/1.5 system-ui,sans-serif;background:#a6d396;color:#111;max-width:46em;margin:0 auto;padding:1em}
+<style>body{font:16px/1.5 system-ui,sans-serif;background:#e7eef7;color:#111;max-width:46em;margin:0 auto;padding:1em}
 h1{font-size:1.5em}h2{font-size:1.15em;margin-top:2em}a{color:#06114b}
 .tb{background:#fff8ee;border-radius:8px;padding:.8em 1em;margin:.8em 0;box-shadow:0 1px 6px rgba(0,0,0,.15)}
 .meta,.src{font-size:.85em;color:#555;word-break:break-all}.t{font-weight:600}.b{font-weight:400;color:#555}

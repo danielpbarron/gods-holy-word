@@ -81,7 +81,7 @@
       if (!r) { if (++tries < 40) setTimeout(look, 150); return; }
       if (window.CSS && CSS.highlights && window.Highlight) {
         CSS.highlights.set('ghw-share', new Highlight(r));
-        const st = document.createElement('style'); st.textContent = '::highlight(ghw-share){background:#f6dd8a;color:inherit}'; document.head.appendChild(st);
+        const st = document.createElement('style'); st.textContent = '::highlight(ghw-share){background:var(--linked);color:inherit}'; document.head.appendChild(st);
       }
       const el = r.startContainer.parentElement;
       setTimeout(() => el.scrollIntoView({ block: 'center' }), 50);
