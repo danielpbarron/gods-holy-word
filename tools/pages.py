@@ -26,9 +26,13 @@ LIST_SUB = {"Judges": "Those Who Judged", "Ruth": "In the Days the Judges Judged
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
          '<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+Hebrew:wght@400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400;1,600&family=Josefin+Sans:wght@300;600&display=swap" rel="stylesheet">')
-# Darwin allows his translation to be reproduced as long as his contact information is included, so it is on every page
+# Darwin allows his translation to be reproduced as long as his contact information is included, so it is on every page.
+# His copyright notice, dated 2026, covers the whole translation, his books and Claude's (Darwin, 2026-12-25). The hand-made
+# pages (welcome, home, Books, About, search, 404, translations) have a copy of this footer.
 FOOTER = ('<footer class="site">God\'s Holy Word, a translation with footnotes, by Darwin Fish · P. O. Box 130, Moodys, OK 74444, USA · 1-800-HOW-TRUE · '
           '<a href="https://www.atruechurch.info">atruechurch.info</a> · <a href="https://www.800howtrue.com">800howtrue.com</a><br>'
+          'Copyright © 2026 by Darwin Fish. This book or parts thereof may be reproduced in any form so long as it is faithful to the text, '
+          'and author and his contact information are included in accordance with United States of America copyright law.<br>'
           "Books marked as Claude's renderings are not Darwin Fish's translation.</footer>")
 LABEL = ('<div class="claude-label">Claude\'s rendering in the style of Darwin Fish\'s <i>God\'s Holy Word</i>. '
          "This is not Darwin Fish's translation%s.</div>")
