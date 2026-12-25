@@ -2,14 +2,14 @@
    the "Buttons" and "Note box" rules below, so change them here, not page by page.
    Fonts: --verse the verses of Scripture, only there (Daniel 2026-12-23: not Scripture quoted in articles, not footnotes);
    --text articles, footnotes and all other reading text; --title every title, the site name, chapter numbers; --ui everything small.
-   Colors: --acc (clear blue, Daniel 2026-12-25) links and verse numbers; --acc2 (maroon) footnote markers and saved things; --hi (yellow)
+   Colors: --acc (softer blue, Daniel 2026-12-25) links and verse numbers; --acc2 (maroon) footnote markers and saved things; --hi (yellow)
    highlighting only; --paper buttons and panels; --warn (tan) note boxes; --mute quieter text. */
 :root{--verse:'Source Serif 4',Georgia,serif;--text:'Source Sans 3',system-ui,sans-serif;--title:'Josefin Sans',system-ui,sans-serif;--ui:'Source Sans 3',system-ui,sans-serif;
 --r:8px;--shade:0 10px 30px -10px rgba(0,0,0,.4)}
 /* Day colors, then night colors (Daniel 2026-12-25: pale blue by day, purple by night). The reader's device picks which. */
 :root{color-scheme:light dark;
 --bg:light-dark(#e7eef7,#1a1128);--paper:light-dark(#f8fbfe,#281c3b);--ink:light-dark(#000000,#eee8f7);
---mute:light-dark(#414d5d,#b5a8c9);--acc:light-dark(#1240b8,#a4bbff);--acc2:light-dark(#630000,#ff8f8f);
+--mute:light-dark(#414d5d,#b5a8c9);--acc:light-dark(#2b4a92,#a4bbff);--acc2:light-dark(#630000,#ff8f8f);
 --rule:light-dark(#b8c8dc,#44345d);--chip:light-dark(#d2dfee,#35274c);--warn:light-dark(#f3e6d3,#3a2a3c);--hi:light-dark(#fff27a,#484018);--tan:light-dark(#c79b67,#4a3850);
 --pink:light-dark(#f7b9cb,#742f58);--blue:light-dark(#acd6f7,#2e4d80);--orange:light-dark(#ffc98a,#70462f);--linked:light-dark(#f6dd8a,#5c4c14)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
