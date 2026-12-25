@@ -144,7 +144,7 @@ ABBR = [('AF', 'años después del diluvio (“After the Flood”)'),
         ('TT', 'esta traducción (“This translation”)')]
 OURS_ABBR = [('RV1960', 'Reina-Valera, revisión de 1960'), ('RV1909', 'Reina-Valera de 1909'), ('LBLA', 'La Biblia de las Américas'),
              ('NKJV', 'New King James Version'), ('KJV', 'King James Version'), ('NAS', 'New American Standard Bible'),
-             ('NIV', 'New International Version')]
+             ('NIV', 'New International Version'), ('NVI', 'Nueva Versión Internacional')]
 
 
 def book_list(books):
