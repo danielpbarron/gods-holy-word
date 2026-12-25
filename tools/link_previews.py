@@ -28,7 +28,7 @@ W, H = 1200, 630
 ARTICLES = 'atc/articles/index.html'
 
 # Public pages that aren't on the Articles list: the home page, the book list, About, and every book and chapter
-EXTRA = ['home/index.html', 'english/index.html', 'about/index.html'] + [
+EXTRA = ['home/index.html', 'english/index.html', 'about/index.html', 'atc/tract/index.html'] + [
     f'{book}/{c}index.html' for book, n in addresses.CHAPTERS.items() for c in ['', *(f'{i}/' for i in range(1, n + 1))]]
 
 BLOCK = re.compile(r'<!--lp-->.*?<!--/lp-->\n?', re.S)
