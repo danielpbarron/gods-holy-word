@@ -68,7 +68,7 @@ WHAT IS AVAILABLE
 WHO WROTE WHAT
 - Darwin Fish translated Genesis through 2 Kings (from the Hebrew) and Matthew through Romans (from the
   Greek Majority Text), with their footnotes: "God's Holy Word, A Translation with Footnotes" (Copyright
-  (c) 2024 by Darwin Fish). He also wrote the 227 A True Church articles.
+  (c) 2026 by Darwin Fish). He also wrote the 227 A True Church articles.
 - Claude, an AI made by Anthropic, rendered the other books (1 Chronicles through Malachi, 1 Corinthians
   through Revelation) and their footnotes in the style of Darwin's translation, and wrote the articles
   marked "AUTHOR: Claude". These are NOT Darwin Fish's work. He has not reviewed or approved the
@@ -91,8 +91,10 @@ Download the files and upload them as files. (These limits are from December 202
   it and add the files you want.
 - Other tools: if a file is too big, use the one-file-per-book or one-file-per-section zip.
 
-Permission (from Darwin Fish's book): "This book or parts thereof may be reproduced in any form so long as
-it is faithful to the text, and author and his contact information are included."
+Copyright notice, for the whole translation (Darwin Fish's books and Claude's renderings):
+Copyright (c) 2026 by Darwin Fish. "This book or parts thereof may be reproduced in any form so long as it
+is faithful to the text, and author and his contact information are included in accordance with United
+States of America copyright law."
 Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA. 1-800-HOW-TRUE.
 www.atruechurch.info . www.800howtrue.com
 Read online: https://holygods.org/
