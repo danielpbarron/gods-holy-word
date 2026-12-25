@@ -9,35 +9,43 @@
 //   every text node of the copy knows its place in the chapter's text (.at). The original's words are saved by their own text.
 // The files are data/orig/<book>/<chapter>.json, loaded when the button is on, and data/orig/words/, loaded when a box opens;
 // what is in them, and how they are made, is in tools/orig.py. The matching of the words is Claude's, not Darwin Fish's.
-// - The words are matched with the English only. A chapter in another language (data-page "spanish/john-3", tools/spanish.py)
-//   gets the same file and stands beside the original verse by verse: a word of the original still opens its box, but the
-//   words of the translation are not tied to it, and say nothing when they are tapped. What the box says is in docs/es.js.
+// - A chapter in another language (data-page "spanish/john-3", tools/spanish.py) gets the same file, and with it its own
+//   matching, data/spanish/orig/<book>/<chapter>.json (tools/spanish_orig.py): for each verse the entries of its own words, in
+//   the place of the English ones, and a number made from those words ("h"). A verse whose words no longer give that number,
+//   or a chapter without such a file, stands beside the original unmatched: a word of the original still opens its box, but
+//   the words of the translation say nothing when they are tapped. What the box says is in docs/es.js.
 (() => {
 const button = document.querySelector('.pb-o'), text = document.querySelector('.chapter'); if (!button || !text) return;
 const page = document.documentElement, read = text.closest('.read'), bar = read.querySelector('.pagerow');
-const [, other, book, chapter] = text.dataset.page.match(/^(.*\/)?(.+)-(\d+)$/), matched = !other, DATA = new URL('data/orig/', document.currentScript.src);
+const [, other, book, chapter] = text.dataset.page.match(/^(.*\/)?(.+)-(\d+)$/), DATA = new URL('data/orig/', document.currentScript.src);
+let matched = !other;      // another language: once its own matching has come
 const BOOKS = 'Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|1 Samuel|2 Samuel|1 Kings|2 Kings|1 Chronicles|2 Chronicles|Ezra|Nehemiah|Esther|Job|Psalms|Proverbs|Ecclesiastes|Song of Songs|Isaiah|Jeremiah|Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|1 Corinthians|2 Corinthians|Galatians|Ephesians|Philippians|Colossians|1 Thessalonians|2 Thessalonians|1 Timothy|2 Timothy|Titus|Philemon|Hebrews|James|1 Peter|2 Peter|1 John|2 John|3 John|Jude|Revelation'.split('|');
 const slug = i => BOOKS[i].toLowerCase().replace(/ /g, '-'), short = i => BOOKS[i] === 'Psalms' ? 'Psalm' : BOOKS[i];
 const tx = (s, ...x) => ((window.GHW_T || {})[s] || s).replace(/\{(\d)\}/g, (m, i) => x[i]);      // the phrase in the page's language (docs/es.js)
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
 const memory = {get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} }};
-const WORD = /\d+(?:,\d{3})*(?:st|nd|rd|th)?\b|[A-Za-zÀ-ɏ]+(?:['’][A-Za-z]+)*(?:-[A-Za-z]+)*/g;      // as tools/orig.py counts the words
+const WORD = /\d+(?:,\d{3})*(?:st|nd|rd|th)?\b|[A-Za-zÀ-ɏ]+(?:['’][A-Za-z]+)*(?:-[A-Za-zÀ-ɏ]+)*/g;      // as tools/orig.py counts the words
 let D = null, V = {}, he = true, pairs = null;
 
 // ---------- the chapter's file ----------
 let loading = null;
-const load = () => loading ??= fetch(new URL(`${book}/${chapter}.json`, DATA)).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(build).catch(e => { loading = null; throw e; });
+const get = u => fetch(u).then(r => { if (!r.ok) throw r.status; return r.json(); });
+const load = () => loading ??= Promise.all([get(new URL(`${book}/${chapter}.json`, DATA)), other ? get(new URL(`../${other}orig/${book}/${chapter}.json`, DATA)).catch(() => null) : null])
+  .then(([d, mine]) => build(d, mine)).catch(e => { loading = null; throw e; });
+// the number that stands for a verse's words (crc32, as tools/orig.py makes it)
+const crc = s => { let c = -1; for (const b of new TextEncoder().encode(s)) { c ^= b; for (let k = 0; k < 8; k++) c = c >>> 1 ^ (c & 1 ? 0xEDB88320 : 0); } return ((c ^ -1) >>> 0).toString(16); };
 
 // ---------- a row for each verse ----------
-function build(d) {
-  D = d; he = d.l !== 'el'; pairs = el('div', 'pairs' + (he ? '' : ' gk') + (matched ? '' : ' unmatched'));
-  pairs.append(el('p', 'say', tx('Tap a word in either language to see which words belong together.', tx(he ? 'Hebrew' : 'Greek'))));
+function build(d, mine) {
+  D = d; he = d.l !== 'el'; matched = !other || !!mine; pairs = el('div', 'pairs' + (he ? '' : ' gk') + (matched ? '' : ' unmatched'));
+  pairs.append(el('p', 'say', tx(matched ? 'Tap a word in either language to see which words belong together.' : 'Tap a word of the {0} to learn about it.', tx(he ? 'Hebrew' : 'Greek'))));
   const rows = {}; let row = null, titled = false;
   for (const v of d.v) {
+    const own = mine?.v[v.v]; if (own?.o) v.o = own.o; if (own?.n) v.n = own.n;      // a verse that the translation divides otherwise
     // a word is [reading, what follows it, then text, key and grammar for each of its parts]; parts are counted through the verse
     v.words = v.o.map(([reading, after, ...x]) => ({reading, after, parts: []})); v.parts = [];
     v.o.forEach((x, w) => { for (let i = 2; i < x.length; i += 3) { const p = {w, i: v.parts.length, t: x[i], key: x[i + 1], form: d.g[x[i + 2]]}; v.words[w].parts.push(p); v.parts.push(p); } });
-    v.e = !matched ? [] : v.e.map(x => x === null ? {p: []} : Array.isArray(x) ? {p: x.slice(1), own: !!x[0]} : x < 0 ? {p: [-1 - x]} : {p: [x], own: true});
+    v.h = own?.h; v.e = (other ? own?.e || [] : v.e).map(x => x === null ? {p: []} : Array.isArray(x) ? {p: x.slice(1), own: !!x[0]} : x < 0 ? {p: [-1 - x]} : {p: [x], own: true});
     V[v.v] = v;
     const r = el('div', 'pr'), en = el('div', 'en'), og = el('p', 'og'); r.dataset.v = v.v; r.append(en, og);
     og.lang = he ? 'he' : 'grc'; if (he) og.dir = 'rtl';
@@ -86,12 +94,14 @@ function build(d) {
       });
     });
   }
+  // a verse of the translation that has changed since its words were matched stands unmatched
+  if (other) for (const n in rows) if (V[n].e.length && V[n].h !== crc([...rows[n].querySelectorAll('.w')].map(x => x.textContent).join(' '))) V[n].e = [];
   const src = el('p', 'say src'), darwin = !read.querySelector('.claude-label');
   if (he) {
     const a = el('a', '', 'Open Scriptures Hebrew Bible'); a.href = 'https://github.com/openscriptures/morphhb'; a.target = '_blank'; a.rel = 'noopener';
     src.append(tx('The {0} is the Westminster Leningrad text. What is said here about the form of each word is from the ', tx({he: 'Hebrew', arc: 'Aramaic', both: 'Hebrew and Aramaic'}[d.l])), a, ' (CC BY 4.0). ');
   } else src.append(tx('The Greek is the Majority Text edited by Maurice Robinson and William Pierpont (2018). ') + (darwin ? tx('Darwin Fish translated from the one edited by Zane Hodges and Arthur Farstad, which differs from it here and there. ') : ''));
-  src.append(tx('The matching of the words is by Claude, not by Darwin Fish.')); pairs.append(src);
+  src.append(tx(matched ? 'The matching of the words is by Claude, not by Darwin Fish.' : 'The words of this translation are not matched with the original yet.')); pairs.append(src);
   text.after(pairs);
 }
 
@@ -213,7 +223,7 @@ function about(t) {      // the box for a word, without its place
   const r = t.closest('.pr'), v = verseOf(t), parts = partsOf(t), eng = t.matches('.w'), lang = langOf(v), W = [...r.querySelectorAll('.w')], b = el('div', 'wb' + (he ? '' : ' gk'));
   b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', tx('About this word'));
   const x = el('button', 'wb-x'); x.type = 'button'; x.setAttribute('aria-label', tx('Close')); x.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>'; x.addEventListener('click', shut); b.append(x);
-  if (!parts.length) { b.append(el('p', 'wb-only', `“${t.textContent}” has no word of its own in the ${lang} here.`)); return b; }
+  if (!parts.length) { b.append(el('p', 'wb-only', tx('“{0}” has no word of its own in the {1} here.', t.textContent, lang))); return b; }
   // the footnotes that explain a word: v.n has the marker's place among the verse's own and the parts of the original
   // (in another language the markers of a verse can stand in another order: data-k is Darwin's number, which rises through his verse)
   const marks = [...r.querySelectorAll('sup.fn:not(.tn) a:not([data-at])')].sort((a, c) => (a.dataset.k || 0) - (c.dataset.k || 0)), notes = marks.length === v.m ? v.n || [] : [], told = new Set();
@@ -222,10 +232,10 @@ function about(t) {      // the box for a word, without its place
     top.append(bdi(plain(o.parts.map(p => p.t).join(''))), el('i', '', o.reading)); b.append(top);
     const at = v.e.map((e, i) => e.p.some(p => own.includes(p)) ? i : -1).filter(i => i >= 0 && W[i]), en = el('p', 'wb-en');
     at.forEach((i, j) => en.append(j ? at[j - 1] === i - 1 ? ' ' : ' … ' : '“', W[i].textContent));
-    if (at.length) en.append('”'); else { en.textContent = 'Not translated here'; en.className = 'wb-only'; }
+    if (at.length) en.append('”'); else { en.textContent = tx('Not translated here'); en.className = 'wb-only'; }
     if (matched) b.append(en);
     const e = eng && v.e[t.dataset.e], word = `“${t.textContent}”`;
-    if (e && !e.own) b.append(el('p', 'wb-only', /^(I|he|she|it|we|you|they|there)$/i.test(t.textContent) && o.parts.some(p => p.form.startsWith('verb: ')) ? `${word} isn’t a separate word in the ${lang}. It’s in the form of this verb.` : `${word} has no word of its own in the ${lang}. It goes with this one.`));
+    if (e && !e.own) b.append(el('p', 'wb-only', tx(new RegExp(`^(${tx('I|he|she|it|we|you|they|there')})$`, 'i').test(t.textContent) && o.parts.some(p => p.form.startsWith('verb: ')) ? '{0} isn’t a separate word in the {1}. It’s in the form of this verb.' : '{0} has no word of its own in the {1}. It goes with this one.', word, lang)));
     // the word's parts, the main one first
     const main = p => /^[HG]\d/.test(p.key);
     [...o.parts].sort((a, c) => main(c) - main(a) || a.i - c.i).forEach(p => {
@@ -284,14 +294,16 @@ async function open(t) {
   await Promise.race([need, new Promise(r => setTimeout(r, 300))]); put(true);      // a slow connection: what is known at once, then the rest
   if (!whole) { await need; put(false); }
 }
+// a word that can be tapped: any word of the original, and a word of the text if its verse is matched
+const tied = e => { const t = e.target.closest(matched ? '.pairs .w, .pairs .o' : '.pairs .o'); return t && other && t.matches('.w') && !verseOf(t).e.length ? null : t; };
 document.addEventListener('click', e => {
-  const t = e.target.closest(matched ? '.pairs .w, .pairs .o' : '.pairs .o');
+  const t = tied(e);
   if (t && !e.target.closest('sup.fn, .mine-x') && getSelection().isCollapsed) { if (t === from) shut(); else open(t); }
   else if (from && !e.composedPath().includes(box)) shut();      // not closest(): a tapped button may have left the box since ("and 34 more")
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
 if (matchMedia('(hover:hover)').matches) {      // with a mouse the words light up before they are clicked
-  read.addEventListener('mouseover', e => { if (from || !pairs) return; const t = e.target.closest(matched ? '.pairs .w, .pairs .o' : '.pairs .o'); clear(); if (t) mark(t.closest('.pr'), partsOf(t)); });
+  read.addEventListener('mouseover', e => { if (from || !pairs) return; const t = tied(e); clear(); if (t) mark(t.closest('.pr'), partsOf(t)); });
   read.addEventListener('mouseleave', () => { if (!from && pairs) clear(); });
 }
 

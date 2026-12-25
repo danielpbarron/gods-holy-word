@@ -23,7 +23,7 @@ import binascii, difflib, glob, html, json, os, re, subprocess, sys
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 D = f'{ROOT}/docs/data'
-WORD = re.compile(r"\d+(?:,\d{3})*(?:st|nd|rd|th)?\b|[A-Za-zÀ-ɏ]+(?:['’][A-Za-z]+)*(?:-[A-Za-z]+)*")      # the same in docs/orig.js
+WORD = re.compile(r"\d+(?:,\d{3})*(?:st|nd|rd|th)?\b|[A-Za-zÀ-ɏ]+(?:['’][A-Za-z]+)*(?:-[A-Za-zÀ-ɏ]+)*")      # the same in docs/orig.js
 
 
 def english(book, slug):
@@ -35,7 +35,7 @@ def english(book, slug):
             if p['t'] == 'h' and (v or slug != 'psalms' or c['n'] == 119 or re.fullmatch(r'Book [A-Z][a-z]+', p['h'])):
                 continue      # a heading, not a verse
             for h in (p['l'] if p['t'] == 'poem' else [p['h']]):
-                h = re.sub(r'<sup class="fn">.*?</sup>', '\x00', h)
+                h = re.sub(r'<sup class="fn[^"]*">.*?</sup>', '\x00', h)      # also the lettered markers of a translation (class "fn tn")
                 h = re.sub(r'(?<=[A-Za-z])\x00+(?=[A-Za-z])', ' ', h).replace('\x00', '')
                 for part in re.split(r'(<span class="v" id="v\d+">.*?</span>)', h):
                     m = re.match(r'<span class="v" id="v(\d+)">', part)

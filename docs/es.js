@@ -24,6 +24,8 @@ window.GHW_T = {
   // orig.js: the Hebrew or Greek beside the text
   'Hebrew': 'hebreo', 'Aramaic': 'arameo', 'Greek': 'griego', 'Hebrew and Aramaic': 'hebreo y arameo',
   'Tap a word in either language to see which words belong together.':
+    'Toca una palabra en cualquiera de los dos idiomas para ver qué palabras van juntas.',
+  'Tap a word of the {0} to learn about it.':
     'Toca una palabra del {0} para saber más de ella: cómo se lee, su forma y cómo la traduce Darwin Fish al inglés.',
   'This verse isn’t in the {0} text used here.': 'Este versículo no está en el texto {0} usado aquí.',
   'The {0} is the Westminster Leningrad text. What is said here about the form of each word is from the ':
@@ -33,7 +35,14 @@ window.GHW_T = {
   'Darwin Fish translated from the one edited by Zane Hodges and Arthur Farstad, which differs from it here and there. ':
     'Darwin Fish tradujo del que editaron Zane Hodges y Arthur Farstad, que difiere de él en algunos lugares. ',
   'The matching of the words is by Claude, not by Darwin Fish.':
+    'El emparejamiento de las palabras del español con las del original es de Claude, no de Darwin Fish.',
+  'The words of this translation are not matched with the original yet.':
     'Las palabras del español no están emparejadas todavía con las del original, como lo están las del inglés.',
+  '“{0}” has no word of its own in the {1} here.': '«{0}» no tiene palabra propia en el {1} aquí.',
+  'Not translated here': 'No traducida aquí',
+  'I|he|she|it|we|you|they|there': 'yo|tú|él|ella|nosotros|nosotras|vosotros|vosotras|ellos|ellas',
+  '{0} isn’t a separate word in the {1}. It’s in the form of this verb.': '{0} no es una palabra aparte en el {1}. Está en la forma de este verbo.',
+  '{0} has no word of its own in the {1}. It goes with this one.': '{0} no tiene palabra propia en el {1}. Va con esta.',
   'About this word': 'Sobre esta palabra',
   'Dictionary form: ': 'Forma de diccionario: ', 'the same': 'la misma',
   'In {0} books: ': 'En los libros de {0}, en inglés: ', 'Darwin’s': 'Darwin Fish', 'Claude’s': 'Claude',
