@@ -77,6 +77,22 @@ EPS = {   # key: (transcript address, how the episode is named)
  'transhuman': ('the-mormon-transhumanist-movement', '“The Mormon Transhumanist Movement”'),
  'romance': ('romance-novels-wtf', '“Romance Novels WTF”'),
  'echo': ('how-online-echo-chambers-can-turn', '“How Online Echo Chambers Can Turn into Cults”'),
+ 'canada': ('should-canada-be-allowed-to-kill', '“Should Canada Be Allowed to Kill Homeless People?”'),
+ 'love': ('based-camp-the-evils-of-truth-and', '“The Evils of Truth and Love”'),
+ 'outbreed': ('is-the-right-wing-plan-to-outbreed', '“Is the Right Wing Plan to Outbreed the Left Realistic?”'),
+ 'peace': ('christianity-was-never-a-religion', '“Christianity Was Never a Religion of ‘Peace’”'),
+ 'lewis': ('cs-lewis-most-embarrassing-verse', '“C.S. Lewis’ ‘Most Embarrassing Verse’”'),
+ 'slavelaws': ('ancient-vs-biblical-slave-laws-which', '“Ancient vs. Biblical Slave Laws”'),
+ 'attracted': ('weird-data-same-sex-attracted-men', '“Weird Data: Same Sex Attracted Men Not Gay?”'),
+ 'reread': ('fapping-good-actually-read-the-bible', '“Read the Bible + Research”'),
+ 'aifaith': ('an-ai-started-a-religion-and-became', '“An AI Started a Religion”'),
+ 'godking': ('why-god-king-sam-altman-is-unlikely', '“Why God King Sam Altman is Unlikely”'),
+ 'tomboywife': ('the-bible-marry-a-tomboy-real-trad', '“The Bible: Marry A Tomboy”'),
+ 'halloween': ('halloween-and-the-colonization-of', '“Halloween &amp; The Colonization of Christian Holidays”'),
+ 'fail': ('did-woke-20-already-fail-an-evolutionary', '“Did Woke 2.0 Already Fail?”'),
+ 'literature': ('the-girl-gooner-apocalypse-is-a-good', '“The Girl Gooner Apocalypse”'),
+ 'technology': ('the-technology-behind-the-soul-mysticism', '“The Technology Behind the Soul”'),
+ 'stark': ('early-christian-growth-was-it-actually', '“Early Christian Growth”'),
 }
 def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t)).strip()
 def _frag(words):
