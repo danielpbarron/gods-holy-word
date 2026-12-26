@@ -42,7 +42,7 @@ def table(cls, head, rows):
     Q(f'<table class="{cls}">{h}' + ''.join('<tr>' + ''.join(f'<td>{x}</td>' for x in row) + '</tr>' for row in rows) + '</table>')
 
 # ---------------------------------------------------------------------------------------------------------------- the beginning
-Q(S('Isaiah 46:9-10'))
+Q(S('Isaiah 46:9-11'))
 P('God has told us how this world ends. He has told us in what order things come and how long some of them last, and He has not told us when they begin. '
   'This article goes through it in order, from the time before the last seven years to eternity, and it ends with '
   '<a href="#xv-the-passages-on-each-part">a list of the passages of Scripture on each part</a>.')
@@ -56,8 +56,8 @@ Q(timeline.strip([
     timeline.M('Man of sin revealed, the Lord comes for His own', href='#' + SECTION['middle']),
     timeline.P('Last 3½ Years', 7, 'red', '42 months', '#' + SECTION['last-half'], tops='5454545'),
     timeline.M('The battle', href='#' + SECTION['battle']),
-    timeline.P('The Cleanup', 5, 'gray', 'length not given', '#' + SECTION['cleanup'], tops='32323', kind='hollow'),
-    timeline.P('The Thousand Years', 13, 'yellow', '1000 years', '#' + SECTION['thousand-years'], tops='32', gap=True),
+    timeline.P('The Cleanup', 6, 'gray', 'length not given', '#' + SECTION['cleanup'], tops='32', kind='hollow'),
+    timeline.P('The Thousand Years', 12, 'yellow', '1000 years', '#' + SECTION['thousand-years'], tops='32', gap=True),
     timeline.P('A Little Time', 6, 'gray', 'length not given', '#' + SECTION['final-battle'], tops='43', kind='hollow'),
     timeline.M('Final battle, the burning, the great white throne', href='#' + SECTION['throne']),
     timeline.P('Eternity', 8, 'aqua', 'no end', '#' + SECTION['eternity'], tops='45', on=True)],
@@ -127,7 +127,7 @@ Q(S('Malachi 4:5-6'))
 P('The Lord said of John the immerser that ' + sq('Elijah already came', 'Matthew', 17, 12) + ', and in the same breath that ' + sq('Elijah surely is coming first and will restore all things', 'Matthew', 17, 11)
   + '. Darwin explains that the prophecy has two fulfillments:')
 Q(D('twovirginbirths', None, 'Jesus said this was fulfilled in John the Baptist, and will also be fulfilled in Elijah himself.'))
-P('He is sent before the day of Yehvah, and that day begins at the middle of the seven years, as section V below shows. Scripture does not say how long before it he is sent.')
+P('He is sent before the day of Yehvah, and that day begins at the middle of the seven years, as <a href="#v-the-lord-comes-for-his-own">section V</a> below shows. Scripture does not say how long before it he is sent.')
 SUB('C', 'A Temple With Its Sacrifice')
 P('In the middle of the seven years the daily sacrifice is stopped (Daniel 9:27; 12:11) and the man of sin sits down in the temple of God (2 Thessalonians 2:4). So before then there is a temple in Jerusalem '
   'again, and sacrifice is being offered in it. John too is told to measure ' + sq('the temple of the God, and the altar, and those who worship in it', 'Revelation', 11, 1) + '. Darwin wrote,')
@@ -160,7 +160,7 @@ Q(S('Matthew 24:15-21', keep=['2 Thessalonians 2:4; 1 John 2:18 (Daniel 9:27)'])
 P('On that day he puts an end to the sacrifice, sets up the abomination, and sits down in the temple of God as God. The days are counted from it: '
   + sq('from the time that the continual is taken away, and the abomination that makes desolate is set up, there shall be a thousand two hundred and ninety days', 'Daniel', 12, 11) + '.')
 P('Revelation shows what stands behind him. Satan is thrown out of heaven to the earth, ' + sq('having great fury, knowing that he has a short time', 'Revelation', 12, 12) + ', and he gives the beast '
-  + sq('his power and his throne and great authority', 'Revelation', 13, 2) + '. Then ' + sq('all who dwell upon the earth will worship it, whose name has not been written in the book of the life', 'Revelation', 13, 8) + '.')
+  + sq('his power and his throne and great authority', 'Revelation', 13, 2) + '. Then ' + sq('all who dwell upon the earth will worship it, whose name has not been written in the book of the life of the lamb who has been slaughtered from the foundation of the world', 'Revelation', 13, 8) + '.')
 P('Those in Judea who heed the Lord flee at once. The woman of Revelation 12, who is Israel, is carried into the wilderness and is fed there for the three and a half years (Revelation 12:6, 14). '
   'Darwin writes against a teacher who makes a parable of this,')
 Q(D('murray', 'iii-impregnation', 'In the context, Jesus is talking of literally fleeing to the mountains (Mark 13:14-19; see also Matthew 24:16-21; Zechariah 14:1-5; Revelation 12:6, 14).'))
@@ -212,7 +212,12 @@ table('two', ['', 'At the middle', 'At the end'], [
     ('<b>Who expects Him</b>', 'No one (Matthew 24:36, 44)', 'Those who see "all these things" (Matthew 24:33), and the armies gathered against Him (Revelation 19:19)'),
     ('<b>The world</b>', 'Eating, drinking, marrying (Matthew 24:38), saying, "Peace and security" (1 Thessalonians 5:3)', 'In distress, "men becoming cold from fear" (Luke 21:25-26)'),
     ('<b>His own</b>', 'Taken up to meet Him in the air (1 Thessalonians 4:17)', 'Come with Him from heaven (Revelation 17:14; 19:14)'),
+    ('<b>The trumpet</b>', 'When it sounds, the dead in Christ rise (1 Thessalonians 4:16; 1 Corinthians 15:52)', 'When it sounds, His elect are gathered from the four winds (Matthew 24:31)'),
     ('<b>What follows</b>', 'The great tribulation (Matthew 24:21)', 'The thousand years (Revelation 20:4)')])
+P('The trumpets are often made into one too. Darwin\'s footnote on the second of them tells the two apart:')
+Q(S('Matthew 24:31', keep=['σαλπιγγος (salpingos)']))
+P('And neither of them is said to be the seventh trumpet of Revelation, which sounds between them, in the tribulation. Darwin writes that ' +
+  DI('murray', 'iv-seventh-trumpet', 'just because a trumpet is mentioned, this does not mandate it is the seventh trumpet of Revelation 11:15-19') + '.')
 
 # ---------------------------------------------------------------------------------------------------------------- VI
 H('VI', 'The Last Three And A Half Years')
@@ -227,14 +232,14 @@ sevens([
         ('Death over a fourth of the earth', '6:7-8'), ('Those slaughtered for the word cry out for vengeance', '6:9-11'), ('An earthquake, the sun black, the great day of His anger', '6:12-17'),
         ('Silence, and seven trumpets given', '8:1-6')]),
     ('The seven trumpets', [
-        ('Hail, fire and blood, a third of the earth burned', '8:7'), ('A third of the sea blood', '8:8-9'), ('A third of the waters bitter', '8:10-11'),
-        ('A third of the sun, moon and stars dark', '8:12'), ('Locusts that torment men five months', '9:1-12'), ('A third of men killed', '9:13-21'),
+        ('Hail, fire and blood, a third of the earth burned', '8:7'), ('A third of the sea turned to blood', '8:8-9'), ('A third of the waters made bitter', '8:10-11'),
+        ('A third of the sun, moon and stars darkened', '8:12'), ('Locusts that torment men five months', '9:1-12'), ('A third of men killed', '9:13-21'),
         ('The kingdom of the world becomes our Lord\'s', '11:15-19')]),
     ('The seven bowls', [
-        ('Sores on those with the mark', '16:2'), ('The sea blood, everything in it dead', '16:3'), ('The rivers and springs blood', '16:4-7'), ('The sun scorches men', '16:8-9'),
-        ('The beast\'s kingdom dark', '16:10-11'), ('The Euphrates dried up, the kings gathered', '16:12-16'), ('The greatest earthquake, the cities fall', '16:17-21')])])
-P('Darwin puts all of Revelation 6-19 in this half, and he ties the sixth seal to the day the Lord is revealed. If both are so, the first six seals are opened at its very start, and what the first five bring runs on '
-  'through it. That last step is Claude\'s own reading.')
+        ('Sores on those with the mark', '16:2'), ('The sea turned to blood, everything in it dead', '16:3'), ('The rivers and springs turned to blood', '16:4-7'), ('The sun scorches men', '16:8-9'),
+        ('The beast\'s kingdom darkened', '16:10-11'), ('The Euphrates dried up, the kings gathered', '16:12-16'), ('The greatest earthquake, the cities fall', '16:17-21')])])
+P('Darwin puts all of Revelation 6-19 in this half, and in the note quoted above he ties the sixth seal to the coming at its beginning. (His footnote on Matthew 24:30, in <a href="#vii-the-battle-at-the-end-of-the-seven-years">section VII</a>, '
+  'points to the sixth seal for the coming at the end as well.) If the sixth seal is opened at the beginning, so are the five before it, and what they bring runs on through these years. That last step is Claude\'s own reading.')
 SUB('A', 'The Beast And His Mark')
 P('The beast has his authority forty-two months, ' + sq('over every tribe and people and tongue and nation', 'Revelation', 13, 7) + '. A second beast, the false prophet, does great signs before him, has an image made of him, '
   'and has those killed who will not worship it (Revelation 13:11-15; 19:20). Then comes the mark:')
@@ -282,7 +287,7 @@ P('The great city that rules over the kings of the earth falls in this time (Rev
 # ---------------------------------------------------------------------------------------------------------------- VII
 H('VII', 'The Battle At The End Of The Seven Years')
 how('battle', 'Scripture does not say. It comes "immediately after the tribulation" (Matthew 24:29).')
-P('God gathers the nations for this battle (Joel 3:2; Zechariah 14:2). He does it by three unclean spirits, which go out to the kings of the whole inhabited world and gather them '
+P('God gathers the nations for this battle (Joel 3:2; Zechariah 14:2). He does it by three unclean spirits, which go out to the kings of the whole inhabited world (Revelation 16:13-14) and gather them '
   + sq('to the place which is called in Hebrew Magedon', 'Revelation', 16, 16) + '. They come to fight Christ, and they know that He is coming:')
 Q(D('blog7', None, 'In fact, the second coming is so anticipated and known that the Antichrist army is poised and ready for Christ and His army when He comes.'))
 P('In heaven a great crowd says that ' + sq('the wedding of the lamb has come', 'Revelation', 19, 7) + '. And the earth sees Him come:')
@@ -317,6 +322,8 @@ Q(D('murray', 'iv-seventh-trumpet', 'Those judged there, along with the godly el
     'and "all the nations" are "gathered before Him" (Matthew 25:31-32).'))
 P('The parable of the weeds ends in the same place:')
 Q(S('Matthew 13:41-43', keep=['Daniel 12:2-3', 'This gathering and judgment can be found']))
+P('His servants are rewarded then. When He comes in the glory of His Father, ' + sq('he will render to each one according to his deed', 'Matthew', 16, 27) + '. In the parable of the minas the nobleman comes back with his kingdom, and he sets his '
+  'faithful slaves over cities (Luke 19:12-19).')
 P('Israel is brought home and made clean, and the names of the idols are cut off from the land (Zechariah 13:1-2):')
 Q(S('Ezekiel 36:24-25'))
 P('Those who were beheaded for the testimony of Joshua and would not worship the beast are raised (Revelation 20:4). The dead in Christ were raised three and a half years before (1 Thessalonians 4:16). John calls the whole of it '
@@ -423,7 +430,8 @@ P(sq('Amen. Yes, come, lord Joshua!', 'Revelation', 22, 20))
 
 # ---------------------------------------------------------------------------------------------------------------- XV
 H('XV', 'The Passages On Each Part')
-P('These lists try to hold every passage of Scripture on each part. A passage that speaks of more than one part is in more than one list. The prophets often speak of a judgment that was near to them and of the last day in the same words, so some passages have had one fulfillment '
+P('These lists try to hold every passage of Scripture on each part, except that the many places which only mention eternal life or eternal fire in passing are not all here. '
+  'A passage that speaks of more than one part is in more than one list. The prophets often speak of a judgment that was near to them and of the last day in the same words, so some passages have had one fulfillment '
   'already. Scripture does not always say which part a passage belongs to, and where it doesn\'t, the placing is Claude\'s and open to correction.')
 DARWIN = {
     'before': [cite('believers', 'xiv-what-about-the-future'), cite('twovirginbirths')],
@@ -449,8 +457,9 @@ STYLE = '''<style>
 .open{border:2px dashed var(--mute);border-radius:var(--r);padding:12px 16px;margin:18px 0}.art .body .open p{margin:0}
 .sevens{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
 .sevens>div{background:var(--paper);border-radius:var(--r);padding:12px 14px;font-size:16px;line-height:1.4}
-.sevens .t{font:600 16px var(--ui);margin:0 0 6px;text-align:center}.sevens ol{margin:0;padding-left:20px}.sevens li{margin:0 0 6px}.sevens a,.art .body table a{white-space:nowrap}
+.sevens .t{font:600 16px var(--ui);margin:0 0 6px;text-align:center}.sevens ol{margin:0;padding-left:20px}.sevens li{margin:0 0 6px}.sevens a,.places a{white-space:nowrap}
 @media(max-width:699px){.sevens{grid-template-columns:1fr}}
+@media(min-width:700px){.art .body table a{white-space:nowrap}}
 .art .body table.lengths,.art .body table.two{display:table;width:100%;font-size:16px;margin:16px 0}
 .art .body table.two td:first-child{width:17%}
 .places{padding-left:20px}.places li{margin:0 0 9px;font-size:16px;line-height:1.5;text-align:left}
