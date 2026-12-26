@@ -88,6 +88,7 @@ EPS = {   # key: (transcript address, how the episode is named)
  'aifaith': ('an-ai-started-a-religion-and-became', '“An AI Started a Religion”'),
  'godking': ('why-god-king-sam-altman-is-unlikely', '“Why God King Sam Altman is Unlikely”'),
  'tomboywife': ('the-bible-marry-a-tomboy-real-trad', '“The Bible: Marry A Tomboy”'),
+ 'gta': ('girls-gone-gta-what-women-do-when', '“Girls Gone GTA”'),
  'halloween': ('halloween-and-the-colonization-of', '“Halloween &amp; The Colonization of Christian Holidays”'),
  'fail': ('did-woke-20-already-fail-an-evolutionary', '“Did Woke 2.0 Already Fail?”'),
  'literature': ('the-girl-gooner-apocalypse-is-a-good', '“The Girl Gooner Apocalypse”'),
