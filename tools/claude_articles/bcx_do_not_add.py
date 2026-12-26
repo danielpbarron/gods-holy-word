@@ -29,7 +29,7 @@ Q(S('Proverbs 30:5-6', keep=['Compare Deuteronomy 4:2']))
 P('Malcolm Collins says that he has this from Scripture. ' + inl('abortion', "The Bible says if you can't do it for the glory of God, it's a sin.", words='do it for the glory of God, it') + ' He reads out some verses from Paul, and these two come the nearest to what he teaches: "Whether, then, you eat or drink or do anything, do all things to God\'s glory" (1 Corinthians 10:31). "And, everything which is not from faith is sin" (Romans 14:23). These are true words, and we should all live by them. But read what Paul is talking about. In both places he is writing to believers who disagreed about food and wine, and in both places he says that a man <i>may</i> eat and drink, and do it for God:')
 Q(S('Romans 14:6', keep=['Giving thanks']))
 P('The man who eats, eats to the Lord, "for he gives thanks to the God." Paul does not ask him to show that his dinner moved mankind forward. In the other letter, in the verse just before the famous one, he asks, "If I partake with thanks, why am I blasphemed for that for which I give thanks?" (1 Corinthians 10:30). Malcolm Collins says that this cannot be done. (The transcript has "act Avoid of" where he means "act devoid of.")')
-Q(say('abortion', 'Can you do an act, which is primarily for your own pleasure for the glory of God. And the answer here is just no in act Avoid of industry cannot be for the glory of God.',
+Q(say('abortion', 'Can you do an act, which is primarily for your own pleasure for the glory of God. And the answer here is just no, an act devoid of industry cannot be for the glory of God.',
       words=('Can you do an act, which is', 'cannot be for the glory of God')))
 P('Paul says, "Whether, then, you <i>eat or drink</i>."')
 P('And what is the sin in the other verse? It is to do what one believes that God forbids. "But, the one who doubts, if he eats, has been condemned, because it\'s not from faith" (Romans 14:23). The meat was clean, and the man sinned anyway, because he thought that it was unclean and he ate it. "Happy is the one who does not judge himself in what he approves" (Romans 14:22). Malcolm Collins says that wine is a sin, and he drinks it. Of all the people at the table he is the one whom this verse condemns.')
@@ -59,7 +59,7 @@ H('IV', 'The Bed Undefiled')
 P('One of these rules goes further than the others, because God has spoken about the matter very plainly. In an episode of 2024 Malcolm Collins says,')
 Q(say('abortion', 'I actually do believe that sex within marriage, that is no chance of leading to a kid is a form of sin.', words=('I actually do believe that sex within', 'leading to a kid is a form of sin')))
 P('In "Tract 8" he calls it ' + inl('T8', 'a form of mutual masturbation', words='with your spouse is just a form of mutual masturbation') + '. And in 2026 Simone Collins says (the word is "procreative"),')
-Q(say('evola', 'The only version of sex we say is not a sin is, is proative sex. Just period.', SC, words='not a sin is, is proative sex'))
+Q(say('evola', 'The only version of sex we say is not a sin is, is procreative sex. Just period.', SC, words='not a sin is, is proative sex'))
 P('Think of who is under this rule. A wife who is past the age of bearing sins with her husband every time. So does a wife who is already with child, and so do a man and a woman who have found out that they can have no children. This is what God says about their bed:')
 Q(S('Hebrews 13:4', keep=['ἡ κοίτη']))
 Q(S('1 Corinthians 7:3-5', keep=['τὴν ὀφειλομένην']))
@@ -174,7 +174,7 @@ Q(say('T6', 'Drinking alcohol is a sin, but I do not aspire to live a sinless li
 Q(say('T6', 'God doesn\'t command us to never ever sin. That\'s an impossibility for man as he exists today, but he does command us to take responsibility for our sins and to not glorify them.',
       words=('command us to never ever sin', 'and to not glorify them')))
 P('In "Tract 8" the man who thinks that he could stop is the sinner:')
-Q(say('T8', 'To believe oneself capable of living a sinless life is itself the sin of pride. What it expected of us is merely not to confuse sin with virtue.',
+Q(say('T8', 'To believe oneself capable of living a sinless life is itself the sin of pride. What it is expected of us is merely not to confuse sin with virtue.',
       words=('To believe oneself capable of living', 'not to confuse sin with virtue')))
 P('God does command it. Joshua said to a man whom He had healed, "No longer sin, lest a worse thing happen to you" (John 5:14), and to a woman who had been caught in adultery, "Go and from now on sin no more" (John 8:11). Paul wrote, "Wake up righteously, and do not sin" (1 Corinthians 15:34). Peter wrote,')
 Q(S('1 Peter 1:14-16', keep=[]))

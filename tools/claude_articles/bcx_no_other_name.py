@@ -10,10 +10,10 @@ P('Peter was a Jew, and he said this to Jews. He was speaking to the "rulers of 
 
 H('I', 'What They Teach')
 P('In "Tract 10" Malcolm Collins says of the Jews of today,')
-Q(say('T10', 'I say all this believing still that Jews have a divine mandate that they are still following a covenant that God gave them. But there has been a, another covenant since then. And so they’re not like inactive rebellion to God.',
+Q(say('T10', 'I say all this believing still that Jews have a divine mandate that they are still following the covenant that God gave them. But there has been a, another covenant since then. And so they’re not like in active rebellion to God.',
       words=('I say all this believing still that Jews', 'inactive rebellion to God')))
 P('Did they do wrong, then, to refuse the Messiah whom God sent to them? He says that they did not:')
-Q(say('T10', 'And here I will note that the majority of Jewish people not accepting the Messiah, I do not think with a mistake that God made or something I actually think they are not supposed to.',
+Q(say('T10', 'And here I will note that the majority of Jewish people not accepting the Messiah, I do not think was a mistake that God made or something I actually think they are not supposed to.',
       words=('the majority of Jewish people not accepting', 'I actually think they are not supposed to')))
 P('So no one should preach Christ to them: ' + inl('T10', 'I don’t think that they should be targeted for conversions', words='think that they should be targeted for conversions') + '. This is one part of what the Collinses teach about other religions, which is answered in <a href="../one-way/">No One Comes To The Father Except Through Me</a>. The Jews need an article of their own, because God did make a covenant with them, and He did choose them, and many people who would never say this about any other religion do say it about theirs.')
 

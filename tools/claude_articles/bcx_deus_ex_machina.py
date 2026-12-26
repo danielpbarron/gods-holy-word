@@ -99,7 +99,7 @@ P('"For so it was pleasing before you." This would be evil if God owed salvation
 
 H('X', '"They Are Not Supposed To"')
 P('There is one people to whom He did go Himself. Of the Jews who turned Him away, Malcolm Collins says,')
-Q(say('T10', 'the majority of Jewish people not accepting the Messiah, I do not think with a mistake that God made or something I actually think they are not supposed to.', words=('the majority of Jewish people not accepting', 'they are not supposed to')))
+Q(say('T10', 'the majority of Jewish people not accepting the Messiah, I do not think was a mistake that God made or something I actually think they are not supposed to.', words=('the majority of Jewish people not accepting', 'they are not supposed to')))
 P('He says that they are right with God already, and that nobody should try to convert them. It was to the rulers of the Jews that Peter said,')
 Q(S('Acts 4:12', keep=[]))
 P('Paul was a Jew, and he loved them, and he did not think that they were safe. He had "great" sorrow and "constant grief" in his heart for them (Romans 9:2), and he prayed "for the Israel for salvation" (Romans 10:1). Nobody prays for the salvation of people who have it. It is no kindness to the Jews to tell them that they do not need their own Messiah.')
@@ -133,7 +133,7 @@ P('"He arose!" Three verses later "he appeared first to Mary the Magdalene" (Mar
 
 H('XIV', '"Those Were Training Wheels"')
 P('What happened in the garden, then? Adam and Eve ate, and their eyes were opened, and they saw that they were naked. Malcolm Collins says that this was a mistake of theirs:')
-Q(say('T2', 'In the story of Adam and Eve, it has made it pretty clear to me that nudity is a rule and an evil that man just made up. God. Does not care.', words=('it has made it pretty clear to', 'God. Does not care')))
+Q(say('T2', 'In the story of Adam and Eve, it is made pretty clear to me that nudity is a rule and an evil that man just made up. God. Does not care.', words=('it has made it pretty clear to', 'God. Does not care')))
 P('If God does not care, then why did He clothe them? "And Yehvah Gods made for Adam and his woman tunics of skin and clothed them" (Genesis 3:21). He made the clothes Himself, and He made better ones than they had. All through the Scripture nakedness is a shame to be covered. Shem and Japheth walked in backward so that they would not see their father\'s (Genesis 9:23), and Christ counsels a lukewarm assembly to buy white garments from Him, "so that you may be clothed, and the shame of your nakedness may not be manifested" (Revelation 3:18).')
 P('And the punishments that God spoke in the garden are over, he says. We have machines to do our farming, and medicine for women in labor.')
 Q(say('npc', 'those weren’t truly curses. Those were training wheels, and now humanity is living without training wheels', words=('those weren’t truly', 'living without training wheels')))
@@ -244,7 +244,7 @@ P('If you have been thinking of it yourself, then this was written for you. "Do 
 
 H('XXVII', '"Is There Anything More Perverse?"')
 P('They are not in favor of love, either, or at least not of the kind that the songs are about. One of their episodes is called "Love Is Not A Real Emotion." In another Malcolm Collins asks,')
-Q(say('love', 'I mean, is there anything more perverse in a marriage based on love?', words='anything more perverse in a marriage based on love'))
+Q(say('love', 'I mean, is there anything more perverse than a marriage based on love?', words='anything more perverse in a marriage based on love'))
 P('Love is ' + inl('love', 'at the very least, something to be suspicious of', words='at the very least, something to be suspicious of') + ', he says, for it only came to us because our ancestors who had it left more children, and the devil can use it. It is true that a man can love his wife more than God. Solomon did, and Joshua says that a man like that is not able to be His disciple (Luke 14:26). But love did not come from the apes, and it does not belong to the devil. "The love is of the God" (1 John 4:7). And if you ask what a marriage should be based on, there is a commandment about it:')
 Q(S('Ephesians 5:25', keep=[]))
 P('That is not a trick that nature plays on us. A husband\'s love is a picture of the greatest thing that was ever done. It was no fault in Jacob that he worked seven years for Rachel, "and in his love for her, they were in his eyes as a few days" (Genesis 29:20). And God put a whole book in the Bible about it, which says,')

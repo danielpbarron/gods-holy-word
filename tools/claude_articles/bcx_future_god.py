@@ -102,7 +102,17 @@ P('"Is it not from the mouth of the Most High that the bad and the good go out?"
   '"the death will be no more, nor mourning nor crying nor pain will be any more" (Revelation 21:4). To the man who finds fault with this, God says, "O man, who are you who answers back to the God?" (Romans 9:20).')
 P('They say too that God must get better. Of those who say that God is perfect and so cannot improve, he says,')
 Q(say('T9', 'I frankly find this argument insane. Something incapable of improving itself is definitionally not perfect because that is something it can\'t do.'))
-P('Whatever can still get better is not yet perfect. God says, "For I, Yehvah, do not change" (Malachi 3:6), and Joshua says, "your father who is in the heavens is perfect" (Matthew 5:48). He says "is." And who would God get His improvement from? "Who has directed the Spirit of Yehvah, or as his counselor has taught him?" (Isaiah 40:13).')
+# Daniel 2026-12-26: "God has the power to improve Himself, as nothing is impossible with Him. it just so happens He needs no improvement."
+# and on Titus 1:2 and 2 Timothy 2:13: "reality is manifested by His speech, so that any lie He tells becomes truth. He still causes
+# deception by causing lies to be told, so it cannot be said this is a power He lacks."
+CANNOT = own('Scripture says that God "cannot lie" (Titus 1:2), and that "he cannot deny himself" (2 Timothy 2:13). This does not mean that there is a power He lacks. '
+  'What is real is made by His speech. "For he spoke, and it was" (Psalm 33:9). Whatever He says becomes the truth, and so no word of His can be a lie. Darwin Fish writes, '
+  '"It is true that God cannot lie, but when You are the Truth (John 14:6), and everything You say becomes reality (Hebrews 1:3; Colossians 1:16), this reality (Titus 1:2) is not a limiting factor" '
+  '(<a class="art" href="../../../atc/hank/#~hl=everything%20You%20say%20becomes%20reality">Hank Hanegraaff</a>). '
+  'And God does cause men to be deceived, by causing others to tell them lies. He gave "a spirit of deception into the mouth" of Ahab\'s prophets (1 Kings 22:23). He says, "And the prophet, if he is deceived and speaks a word, I Yehvah have deceived that prophet" (Ezekiel 14:9). '
+  'Paul says that He "will send them a working of deception, for them to believe the lie" (2 Thessalonians 2:11). See ' + AS('deception', 'i-via-satan', 'Yehvah Is The Cause Of Deception, section I') + '.')
+P('But God does not lack the power to improve Himself, "because with God nothing shall be impossible" (Luke 1:37).' + CANNOT + ' He does not do it, because He needs no improvement. '
+  'Whatever needs to get better is not yet perfect. God says, "For I, Yehvah, do not change" (Malachi 3:6), and Joshua says, "your father who is in the heavens is perfect" (Matthew 5:48). He says "is." And who would God get His improvement from? "Who has directed the Spirit of Yehvah, or as his counselor has taught him?" (Isaiah 40:13).')
 Q(S('Romans 11:34-36'))
 P('They have this backward. They say that God is from man, and through man. Paul says that all things are from Him, and through Him, and unto Him.')
 
