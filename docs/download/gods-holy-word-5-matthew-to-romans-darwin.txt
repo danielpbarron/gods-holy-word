@@ -1,8 +1,12 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
-Plain-text edition for loading into an AI or other software
+Plain-text edition for loading into a LLM or other software
 Generated 2026-12-25 from https://holygods.org
 File 5 of 6: Matthew to Romans, Darwin Fish's translation
+
+Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
+is used here instead of "AI" because "AI" is too broad a term, covering many other kinds of
+programs, and has negative connotations.
 
 WHO WROTE WHAT (read this first)
 - DARWIN FISH translated every book in this file and wrote its footnotes. This is his translation,
