@@ -1,11 +1,18 @@
-# The Spanish pages, https://holygods.org/spanish/ (Daniel 2026-12-25: Genesis and John, to work like the English pages and,
+# The Spanish pages, https://holygods.org/espanol/ (Daniel 2026-12-25: Genesis and John, to work like the English pages and,
 # for now, to be linked from nowhere):
 #
-#   docs/spanish/                         the list of books
-#   docs/spanish/<book>/                  a book: its chapters, and a note on how it was translated
-#   docs/spanish/<book>/<chapter>/        a chapter, https://holygods.org/spanish/john/3/ (a verse is .../john/3/#16)
+#   docs/espanol/                         the list of books
+#   docs/espanol/<book>/                  a book: its chapters, and a note on how it was translated
+#   docs/espanol/<book>/<chapter>/        a chapter, https://holygods.org/espanol/juan/3/ (a verse is .../juan/3/#16)
+#
+# The addresses are in Spanish (Daniel 2026-12-26: "the spanish pages urls are in english"): espanol/, and each book under
+# its Spanish name without accents (slug() below: juan, genesis, 1-samuel). They were spanish/john/3/ for a day: the Worker
+# (worker/index.js) forwards everything under /spanish/ to its page here, so links already posted keep working. Everything
+# else keeps the English name: the data files (docs/data/spanish/john.json), and data-page ("spanish/john-3"), which is what
+# the scripts and a reader's saved notes know a page by.
 #   docs/refs.js                          only its SPANISH line (the home page's "Continue at")
-#   docs/es.js                            only its GHW_HAVE line (the books that are in Spanish, for the word box's links)
+#   docs/es.js                            only its GHW_HAVE line (the books that are in Spanish and their addresses, for the word box)
+#   docs/mine.js                          only its MOVED line (where the pages of the notes saved as "#spanish/john-3" are)
 #
 # The pages are written by tools/pages.py, the same functions as the English ones, with the Spanish words below (class
 # Spanish). The text is docs/data/spanish/<book>.json, in the form of docs/data/<book>.json, with two things more: "lang",
@@ -20,7 +27,7 @@
 # noindex. What the page's buttons say in Spanish is docs/es.js and tools/page_buttons.py.
 #
 # Run through tools/cachebust.py, or on its own: python3 tools/spanish.py
-import html, json, os, re, sys
+import html, json, os, re, sys, unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import addresses, heb_shift, pages
@@ -30,6 +37,15 @@ EMAIL = 'feedback@atruechurch.info'
 # (the book's folder, its English name, its Spanish name, Old or New Testament, the language it was translated from)
 BOOKS = [('genesis', 'Genesis', 'Génesis', 'ot', 'hebreo'), ('john', 'John', 'Juan', 'nt', 'griego')]
 OURS = {s for s, *_ in BOOKS}
+FOLDER, KEY = 'espanol/', 'spanish/'      # where the pages are; what stands before a book in data-page
+
+
+def slug(name):
+    """A book's folder in the address: its Spanish name in small letters without accents (Génesis -> genesis, 1 Samuel -> 1-samuel)."""
+    return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', name).encode('ascii', 'ignore').decode().lower()).strip('-')
+
+
+SLUG = {s: slug(es) for s, _, es, *_ in BOOKS}
 esc = pages.esc
 
 LABEL = ('<div class="claude-label">Traducción al español hecha por Claude, que sigue la traducción al inglés de Darwin Fish, '
@@ -47,12 +63,12 @@ FOOTER = ('<footer class="site">God\'s Holy Word, una traducción con notas, por
 
 class Spanish(pages.Lang):
     code = 'es'
-    folder = 'spanish/'
+    folder, key = FOLDER, KEY
     head = '<meta name="robots" content="noindex, nofollow">\n'
     first = ('es.js',)
     numbers = True
     footer = FOOTER
-    books = ('spanish/', 'Español')
+    books = (FOLDER, 'Español')
     back, title, text = 'volver a', 'título', 'texto'
     footnotes, all_chapters, chapters = 'Notas', 'Todos los capítulos', 'Capítulos'
     # "ver la nota de <Génesis 1:1>": the word "nota" links to that verse's notes
@@ -63,10 +79,13 @@ class Spanish(pages.Lang):
         """A verse of Genesis or John is the Spanish one; any other book is the English page."""
         if re.fullmatch(r'fn-\d+', short): return '#' + short      # a note of this page (numbered() below)
         p = addresses.parts(short.split('~')[0])
-        if p and p[0] in OURS: return addresses.near(short, here)
+        if p and p[0] in OURS:      # in another book of ours the folder has the Spanish name
+            to = addresses.near(short, here)
+            return to if p[0] == here[0] else re.sub(rf'^((?:\.\./)*){p[0]}/', lambda m: m.group(1) + SLUG[p[0]] + '/', to)
         if not p: raise ValueError(f'not a Scripture address: #{short}')
         return '../' * (len(here) + 1) + addresses.page(short)
 
+    def slug(self, s): return SLUG[s]
     def label(self, b, d, n=None): return LABEL
     def notes_title(self, b, n): return f'Notas de {esc(b["n"])} {n} (de Darwin Fish, traducidas)'
     def lettered_title(self, b, n): return 'Notas de la traducción al español (de Claude)'
@@ -149,7 +168,7 @@ OURS_ABBR = [('RV1960', 'Reina-Valera, revisión de 1960'), ('RV1909', 'Reina-Va
 
 
 def book_list(books):
-    row = lambda b: (f'<a class="bk c" href="{b["s"]}/"><span class="n">{esc(b["n"])}</span><em>{esc(b["sub"])}</em><i></i>'
+    row = lambda b: (f'<a class="bk c" href="{SLUG[b["s"]]}/"><span class="n">{esc(b["n"])}</span><em>{esc(b["sub"])}</em><i></i>'
                      f'<small>Claude · {b["c"]} cap.</small></a>')
     part = lambda t: ''.join(row(b) for b in books if b['t'] == t)
     dl = lambda rows: '<dl>' + ''.join(f'<dt>{a}</dt><dd>{t}</dd>' for a, t in rows) + '</dl>'
@@ -160,7 +179,7 @@ def book_list(books):
             '<div class="read about"><h2 class="t" id="notes">Abreviaturas de las notas</h2>\n'
             '<p>Las de Darwin Fish, de sus notas de traducción:</p>\n' + dl(ABBR)
             + '\n<p>Las que añade esta traducción al español:</p>\n' + dl(OURS_ABBR) + '</div>\n')
-    return pages.page('spanish', 'Español', 'Génesis y Juan en español: traducción de Claude que sigue la traducción al inglés de Darwin Fish, '
+    return pages.page(FOLDER.rstrip('/'), 'Español', 'Génesis y Juan en español: traducción de Claude que sigue la traducción al inglés de Darwin Fish, '
                       'con sus notas traducidas. No es una traducción de Darwin Fish.', main, ('share.js', 'mine.js'), L=ES)
 
 
@@ -215,16 +234,18 @@ def build():
     k = i = 0
     for b in books:
         d = data[b['s']]
-        k += pages.write(f'spanish/{b["s"]}', pages.book(b, d, ES))
+        k += pages.write(f'{FOLDER}{SLUG[b["s"]]}', pages.book(b, d, ES))
         for ch in d['chapters']:
-            k += pages.write(f'spanish/{b["s"]}/{ch["n"]}', pages.chapter(b, d, ch, order[i - 1] if i else None,
+            k += pages.write(f'{FOLDER}{SLUG[b["s"]]}/{ch["n"]}', pages.chapter(b, d, ch, order[i - 1] if i else None,
                                                                           order[i + 1] if i + 1 < len(order) else None, ES))
             i += 1
-    k += pages.write('spanish', book_list(books))
-    names = json.dumps({b['s']: b['n'] for b in books}, ensure_ascii=False, separators=(',', ':'))
+    k += pages.write(FOLDER.rstrip('/'), book_list(books))
+    dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
+    at = {b['s']: FOLDER + SLUG[b['s']] for b in books}      # john -> espanol/juan
+    names = dump({b['s']: [b['n'], at[b['s']]] for b in books})
     k += pages.fill('refs.js', r'const SPANISH = \{.*?\};', f'const SPANISH = {names};')
-    have = json.dumps([b['s'] for b in books], separators=(',', ':'))      # the word box links these books' verses to the Spanish pages
-    k += pages.fill('es.js', r'window\.GHW_HAVE = \[.*?\];', f'window.GHW_HAVE = {have};')
+    k += pages.fill('es.js', r'window\.GHW_HAVE = \{.*?\};', f'window.GHW_HAVE = {dump(at)};')      # the word box links these books' verses to the Spanish pages
+    k += pages.fill('mine.js', r'const MOVED = \{.*?\};', f'const MOVED = {dump({KEY + s: a for s, a in at.items()})};')
     return k
 
 

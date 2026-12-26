@@ -52,7 +52,9 @@
   }
   const root = () => document.querySelector('main .read');
   const title = () => document.title.replace(/ · (A True Church · )?God's Holy Word$/, '').replace(/^God's Holy Word$/, 'Home');
-  const href = (u, v) => BASE.href + (u.startsWith('#') ? u.slice(1).replace(/-(\d+)$/, '/$1') + '/' + (v ? '#' + v : '') : u);
+  // (the Spanish pages are kept as "#spanish/john-3" and are at espanol/juan/3/: tools/spanish.py keeps this line)
+  const MOVED = {"spanish/genesis":"espanol/genesis","spanish/john":"espanol/juan"};
+  const href = (u, v) => BASE.href + (u.startsWith('#') ? u.slice(1).replace(/^(.+?)(?:-(\d+))?$/, (m, b, c) => (MOVED[b] || b) + (c ? '/' + c : '')) + '/' + (v ? '#' + v : '') : u);
 
   // ---------- text of the page and positions in it ----------
   // Footnote markers (sup) are left out of the text that saved places are found by: they are renumbered

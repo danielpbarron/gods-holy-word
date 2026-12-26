@@ -94,13 +94,19 @@ shares their addresses by hand, and still are not in the sitemap.
 An unlisted page for Daniel with every translation into another language: what is done, links, and what is still to be decided.
 Edit `docs/translations/index.html` by hand when a translation is started, finished or changed. Nothing on the site links to it.
 
-## Spanish (`spanish/`)
+## Spanish (`espanol/`)
 
 Genesis and John in Spanish (Daniel 2026-12-25), Claude's translation following Darwin's, with his footnotes translated:
-`spanish/` is the list of books, `spanish/john/` a book and `spanish/john/3/` a chapter. They work like the English pages
+`espanol/` is the list of books, `espanol/juan/` a book and `espanol/juan/3/` a chapter. They work like the English pages
 and are written by the same functions (`tools/pages.py`, with the Spanish words in `tools/spanish.py`); `tools/cachebust.py`
 runs both.
 
+- **The addresses are in Spanish** (Daniel 2026-12-26): `espanol/`, and each book under its Spanish name without accents
+  (`slug()` in `tools/spanish.py`). For their first day the pages were at `spanish/john/3/`, and links to them were posted,
+  so the Worker forwards everything under `/spanish/` to its page under `/espanol/` (`worker/index.js`; `wrangler.jsonc`
+  sends those paths to it), and the old names of their link preview pictures too. Only the address changed: the data files
+  and `data-page` (`spanish/john-3`) keep the English names, and the scripts get the address of a page from the lines
+  `tools/spanish.py` writes into `docs/refs.js`, `docs/mine.js` and `docs/es.js`.
 - **Nothing links to them yet** (Daniel 2026-12-25). They say `noindex`, and they are not in the sitemap, the search data or the
   files for AI. They do have link previews (Daniel 2026-12-26: a link he pasted showed none), as `UNLINKED` in
   `tools/link_previews.py`. When Daniel says to make them public: move them from `UNLINKED` to `EXTRA` there,

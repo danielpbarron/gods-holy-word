@@ -15,14 +15,14 @@
 //   or a chapter without such a file, stands beside the original unmatched: a word of the original still opens its box, but
 //   the words of the translation say nothing when they are tapped. What the box says is in docs/es.js: its phrases, the
 //   form of a word put into that language (GHW_FORM), the names of the books (GHW_BOOKS) and which of them the language
-//   has (GHW_HAVE). How the language's own books translate a word is data/spanish/orig/words/, "s" in the word list.
+//   has, with the address of each (GHW_HAVE: its pages are at espanol/juan/3/, not at the name in data-page). How the language's own books translate a word is data/spanish/orig/words/, "s" in the word list.
 (() => {
 const button = document.querySelector('.pb-o'), text = document.querySelector('.chapter'); if (!button || !text) return;
 const page = document.documentElement, read = text.closest('.read'), bar = read.querySelector('.pagerow');
 const [, other, book, chapter] = text.dataset.page.match(/^(.*\/)?(.+)-(\d+)$/), DATA = new URL('data/orig/', document.currentScript.src);
 let matched = !other;      // another language: once its own matching has come
 const BOOKS = 'Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|1 Samuel|2 Samuel|1 Kings|2 Kings|1 Chronicles|2 Chronicles|Ezra|Nehemiah|Esther|Job|Psalms|Proverbs|Ecclesiastes|Song of Songs|Isaiah|Jeremiah|Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|1 Corinthians|2 Corinthians|Galatians|Ephesians|Philippians|Colossians|1 Thessalonians|2 Thessalonians|1 Timothy|2 Timothy|Titus|Philemon|Hebrews|James|1 Peter|2 Peter|1 John|2 John|3 John|Jude|Revelation'.split('|');
-const NAMES = other && window.GHW_BOOKS ? window.GHW_BOOKS.split('|') : BOOKS, HAVE = other && window.GHW_HAVE || [];
+const NAMES = other && window.GHW_BOOKS ? window.GHW_BOOKS.split('|') : BOOKS, HAVE = other && window.GHW_HAVE || {};
 const slug = i => BOOKS[i].toLowerCase().replace(/ /g, '-'), short = i => NAMES[i].replace(/^(Psalm|Salmo)s$/, '$1');
 const tx = (s, ...x) => ((window.GHW_T || {})[s] || s).replace(/\{(\d)\}/g, (m, i) => x[i]);      // the phrase in the page's language (docs/es.js)
 const LOC = tx('en-US'), [QL, QR] = tx('“”'), say = other && window.GHW_FORM || (s => s);      // numbers, quotation marks and a word's form, as the page's language has them
@@ -203,7 +203,7 @@ function list(at, total, fn) {
   const s = el('span');
   at.forEach(([b, c, v], i) => {
     const same = i && at[i - 1][0] === b, a = el('a', '', (same ? '' : short(b) + ' ') + (v ? c + ':' + v : c));
-    a.href = new URL(`../../${HAVE.includes(slug(b)) ? other : ''}${slug(b)}/${c}/${v ? '#' + v + (fn ? '~fn' : '') : ''}`, DATA); s.append(i ? same ? ', ' : '; ' : '', a);
+    a.href = new URL(`../../${HAVE[slug(b)] || slug(b)}/${c}/${v ? '#' + v + (fn ? '~fn' : '') : ''}`, DATA); s.append(i ? same ? ', ' : '; ' : '', a);
   });
   if (total > at.length) s.append(tx(' and {0} more', (total - at.length).toLocaleString(LOC)));
   return s;

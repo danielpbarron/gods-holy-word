@@ -14,6 +14,7 @@
 //   a:<path>    the approved pings of one article (JSON array, newest first)
 //   s:<hash>    source+article already handled ("pending" / "approved" / "rejected"), stops repeats
 //
+// It also forwards the first addresses of the Spanish pages (see spanish() below).
 // Every other request is served from docs/ as before (wrangler.jsonc sends only these paths here).
 
 const SITE = 'https://holygods.org';
@@ -26,6 +27,7 @@ export default {
     const url = new URL(req.url);
     const p = url.pathname;
     try {
+      if (p === '/spanish' || p.startsWith('/spanish/') || p.startsWith('/espanol/john/') || p === '/espanol/john') return spanish(url);
       if (p.startsWith('/img/previews/')) return await preview(req, url, env);
       if (p.startsWith('/claude/') && p.endsWith('.mp3')) return await sound(req, env);
       if (p === '/api/trackbacks') return await apiList(url, env);
@@ -40,11 +42,29 @@ export default {
   },
 };
 
+// ---------- the Spanish pages' first addresses ----------
+
+// For a day the Spanish pages were at /spanish/<the book's English name>/ (holygods.org/spanish/john/3/). Daniel had them
+// moved to Spanish addresses, /espanol/juan/3/, with the old ones still leading there (2026-12-26): links to them were
+// already posted. A browser keeps the #verse of the link through the redirect. Only John's folder had another name.
+const SPANISH_BOOKS = { john: 'juan' };
+function spanishAddress(path) {
+  const m = path.match(/^\/(?:spanish|espanol)(?:\/([^/]*)(\/.*)?)?$/);
+  return '/espanol/' + (m && m[1] ? (SPANISH_BOOKS[m[1]] || m[1]) + (m[2] || (m[1].includes('.') ? '' : '/')) : '');
+}
+function spanish(url) {
+  const to = new URL(url); to.pathname = spanishAddress(url.pathname);
+  return Response.redirect(to.href, 301);
+}
+
 // ---------- link preview pictures ----------
 
 // Until December 24, 2026 a picture's name changed with its page (john-3-0123456789.jpg), and chat apps still hold those
 // addresses: they get the page's picture as it is today (tools/link_previews.py).
+// The Spanish pages' pictures were spanish-john-3.jpg before the pages moved; they are espanol-juan-3.jpg.
 async function preview(req, url, env) {
+  const es = url.pathname.match(/^\/img\/previews\/spanish(?:-(john|genesis)(-\d+)?)?\.jpg$/);
+  if (es) return env.ASSETS.fetch(new Request(new URL(`/img/previews/espanol${es[1] ? '-' + (SPANISH_BOOKS[es[1]] || es[1]) + (es[2] || '') : ''}.jpg`, url), req));
   const res = await env.ASSETS.fetch(req);
   const old = url.pathname.match(/^(.+)-[0-9a-f]{10}\.jpg$/);
   if (res.status !== 404 || !old) return res;

@@ -4,8 +4,8 @@
 // 404 page. tools/pages.py keeps the BOOKS line: address, name, number of chapters, whether it is Darwin's translation.
 const GHW = (() => {
   const BOOKS = {"genesis":["Genesis",50,1],"exodus":["Exodus",40,1],"leviticus":["Leviticus",27,1],"numbers":["Numbers",36,1],"deuteronomy":["Deuteronomy",34,1],"joshua":["Joshua",24,1],"judges":["Judges",21,1],"ruth":["Ruth",4,1],"1-samuel":["1 Samuel",31,1],"2-samuel":["2 Samuel",24,1],"1-kings":["1 Kings",22,1],"2-kings":["2 Kings",25,1],"1-chronicles":["1 Chronicles",29,0],"2-chronicles":["2 Chronicles",36,0],"ezra":["Ezra",10,0],"nehemiah":["Nehemiah",13,0],"esther":["Esther",10,0],"job":["Job",42,0],"psalms":["Psalms",150,0],"proverbs":["Proverbs",31,0],"ecclesiastes":["Ecclesiastes",12,0],"song-of-songs":["Song of Songs",8,0],"isaiah":["Isaiah",66,0],"jeremiah":["Jeremiah",52,0],"lamentations":["Lamentations",5,0],"ezekiel":["Ezekiel",48,0],"daniel":["Daniel",12,0],"hosea":["Hosea",14,0],"joel":["Joel",3,0],"amos":["Amos",9,0],"obadiah":["Obadiah",1,0],"jonah":["Jonah",4,0],"micah":["Micah",7,0],"nahum":["Nahum",3,0],"habakkuk":["Habakkuk",3,0],"zephaniah":["Zephaniah",3,0],"haggai":["Haggai",2,0],"zechariah":["Zechariah",14,0],"malachi":["Malachi",4,0],"matthew":["Matthew",28,1],"mark":["Mark",16,1],"luke":["Luke",24,1],"john":["John",21,1],"acts":["Acts",28,1],"romans":["Romans",16,1],"1-corinthians":["1 Corinthians",16,0],"2-corinthians":["2 Corinthians",13,0],"galatians":["Galatians",6,0],"ephesians":["Ephesians",6,0],"philippians":["Philippians",4,0],"colossians":["Colossians",4,0],"1-thessalonians":["1 Thessalonians",5,0],"2-thessalonians":["2 Thessalonians",3,0],"1-timothy":["1 Timothy",6,0],"2-timothy":["2 Timothy",4,0],"titus":["Titus",3,0],"philemon":["Philemon",1,0],"hebrews":["Hebrews",13,0],"james":["James",5,0],"1-peter":["1 Peter",5,0],"2-peter":["2 Peter",3,0],"1-john":["1 John",5,0],"2-john":["2 John",1,0],"3-john":["3 John",1,0],"jude":["Jude",1,0],"revelation":["Revelation",22,0]};
-  // the books that are also in Spanish, under spanish/ (tools/spanish.py keeps this line)
-  const SPANISH = {"genesis":"Génesis","john":"Juan"};
+  // the books that are also in Spanish: the name and the address of each (tools/spanish.py keeps this line)
+  const SPANISH = {"genesis":["Génesis","espanol/genesis"],"john":["Juan","espanol/juan"]};
   const ABBR = {gen:'genesis',ge:'genesis',gn:'genesis',ex:'exodus',exo:'exodus',exod:'exodus',lev:'leviticus',le:'leviticus',lv:'leviticus',num:'numbers',nu:'numbers',nm:'numbers',deut:'deuteronomy',dt:'deuteronomy',de:'deuteronomy',deu:'deuteronomy',josh:'joshua',jos:'joshua',judg:'judges',jdg:'judges',jg:'judges',ru:'ruth',rut:'ruth',
    '1sam':'1-samuel','1sa':'1-samuel','2sam':'2-samuel','2sa':'2-samuel','1kgs':'1-kings','1ki':'1-kings','1kin':'1-kings','2kgs':'2-kings','2ki':'2-kings','2kin':'2-kings','1chr':'1-chronicles','1ch':'1-chronicles','2chr':'2-chronicles','2ch':'2-chronicles',ezr:'ezra',neh:'nehemiah',ne:'nehemiah',esth:'esther',est:'esther',jb:'job',
    ps:'psalms',psa:'psalms',psalm:'psalms',pss:'psalms',prov:'proverbs',pr:'proverbs',pro:'proverbs',eccl:'ecclesiastes',ecc:'ecclesiastes',ec:'ecclesiastes',qoh:'ecclesiastes',song:'song-of-songs',sos:'song-of-songs',ss:'song-of-songs',songofsolomon:'song-of-songs',canticles:'song-of-songs',
@@ -78,7 +78,7 @@ const GHW = (() => {
   function last() {
     let h = ''; try { h = localStorage.getItem('ghw-last') || ''; } catch (e) {}
     const es = h.startsWith('#spanish/'), p = old(h.slice(es ? 9 : 1)), m = p && p.match(/^(.+)\/(\d+)\//);
-    if (es) return m && SPANISH[m[1]] && {page: ROOT + 'spanish/' + p, name: SPANISH[m[1]] + ' ' + m[2]};
+    if (es) return m && SPANISH[m[1]] && {page: ROOT + SPANISH[m[1]][1] + '/' + m[2] + '/', name: SPANISH[m[1]][0] + ' ' + m[2]};
     return m && {page: ROOT + p, name: BOOKS[m[1]][0] + (BOOKS[m[1]][1] > 1 ? ' ' + m[2] : '')};
   }
   return {ROOT, BOOKS, page, ref, front, passage, lost, last};
