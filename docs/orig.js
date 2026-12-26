@@ -104,7 +104,7 @@ function build(d, mine) {
   if (he) {
     const a = el('a', '', 'Open Scriptures Hebrew Bible'); a.href = 'https://github.com/openscriptures/morphhb'; a.target = '_blank'; a.rel = 'noopener';
     src.append(tx('The {0} is the Westminster Leningrad text. What is said here about the form of each word is from the ', tx({he: 'Hebrew', arc: 'Aramaic', both: 'Hebrew and Aramaic'}[d.l])), a, ' (CC BY 4.0). ');
-  } else src.append(tx('The Greek is the Majority Text edited by Maurice Robinson and William Pierpont (2018). ') + (darwin ? tx('Darwin Fish translated from the one edited by Zane Hodges and Arthur Farstad, which differs from it here and there. ') : book === 'revelation' ? tx('Claude translated from the one edited by Zane Hodges and Arthur Farstad, which differs from it here and there. ') : ''));
+  } else src.append(tx('The Greek is the Majority Text edited by Maurice Robinson and William Pierpont (2018). ') + (darwin ? tx('Darwin Fish translated from the one edited by Zane Hodges and Arthur Farstad, which differs from it here and there. ') : ['hebrews', 'revelation'].includes(book) ? tx('Claude translated from the one edited by Zane Hodges and Arthur Farstad, which differs from it here and there. ') : ''));
   src.append(tx(matched ? 'The matching of the words is by Claude, not by Darwin Fish.' : 'The words of this translation are not matched with the original yet.')); pairs.append(src);
   text.after(pairs);
 }
