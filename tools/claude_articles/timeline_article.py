@@ -27,10 +27,18 @@ def part(slug, text):
     return f'<a href="../{slug}/">{text}</a>' if exists(slug) else text
 
 
-def how(color, text, key):
-    """Under a period's heading: its color in the strip ('' for an event, which is a line there), how long it is, and the way to its passages."""
-    mark = f'<span class="sw tl-{color}"></span>' if color else '<span class="sw ln"></span>'
-    Q(f'<p class="how">{mark}<b>How long:</b> {text} <a href="#{place(key)}">The passages on it</a>.</p>')
+def how(color, text, key=''):
+    """Under a period's heading: its color in the strip, or its colors ('green violet'), or '' for an event, which is a line there;
+    how long it is; and the way to its passages. A color with a - after it is a hollow square."""
+    mark = ''.join(f'<span class="sw tl-{c.rstrip("-")}{" ho" if c[-1] == "-" else ""}"></span>' for c in color.split()) or '<span class="sw ln"></span>'
+    Q(f'<p class="how">{mark}<b>How long:</b> {text}' + (f' <a href="#{place(key)}">The passages on it</a>.' if key else '') + '</p>')
+
+
+def full(slug):
+    """On the main page: the way from a part to its article."""
+    title = dict(PARTS)[slug]
+    Q(f'<p class="full"><a class="btn" href="../{slug}/" aria-label="Read the full article, {title}">Read the full article</a></p>' if exists(slug) else
+      f'<p class="full">The full article on this part, {title}, is still being written.</p>')
 
 
 def place(heading): return 'passages-' + re.sub(r'[^a-z0-9]+', '-', heading.lower()).strip('-')
@@ -65,11 +73,13 @@ def lists(name, darwin):
 STYLE = '''<style>
 .art h1.book,.art p.sub,.art .body .sec,.how{text-wrap:balance}
 .how{font-family:var(--ui);color:var(--mute);text-align:center;margin-top:-6px}.how a:last-child{white-space:nowrap}
-.sw{display:inline-block;width:12px;height:12px;margin-right:8px;background:var(--c)}.sw.ln{width:2px;height:16px;background:var(--ink);vertical-align:-3px}
+.sw{display:inline-block;width:12px;height:12px;margin-right:8px;background:var(--c)}.sw:has(+.sw){margin-right:3px}.sw.ho{background:none;border:1.5px solid var(--c)}.sw.ln{width:2px;height:16px;background:var(--ink);vertical-align:-3px}
+.full{text-align:center;font-family:var(--ui)}.art .body p.full{margin:20px 0 0}.full .btn{color:var(--ink)}
+.art .body ul:not(.places) li+li{margin-top:8px}
 .places{padding-left:20px}.places li{margin:0 0 9px;font-size:16px;line-height:1.5;text-align:left}.places a{white-space:nowrap}
 .art .body table.when,.art .body table.lives{display:table;width:100%;font-size:16px;line-height:1.4;margin:16px 0}
 .art .body table.when td:first-child{font-weight:600}
-@media(min-width:700px){.art .body table.when td:last-child{white-space:nowrap}}
+@media(min-width:700px){.art .body table.when:not(.wide) td:last-child{white-space:nowrap}}
 .art .body table.lives th,.art .body table.lives td{padding:5px 8px 5px 0;border:0;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .art .body table.lives th{font-weight:600;color:var(--mute);vertical-align:bottom}
 .art .body table.lives th:first-child,.art .body table.lives td:first-child{text-align:left}

@@ -79,7 +79,7 @@ Q(D('blog4', None, 'God created a mature creation. Within six days, He completed
     'hours old on that 6th day, they would have appeared to be years old. So it is with the earth and the heavens (and the stars, sun and moon).'))
 SUB('D', 'The Seventh Day')
 Q(S('Genesis 2:2-3', keep=['See Hebrews 4:3. This', 'Is the seventh day (Saturday) still blessed']))
-P('God blessed the day at the beginning. He commanded no one to keep it until the days of Moses, some 2,800 years later (Exodus 16:23-30).')
+P('God blessed the day at the beginning. He commanded no one to keep it until the days of Moses, some 2800 years later (Exodus 16:23-30).')
 Q(D('sabbath', None, 'Although it was blessed and sanctified from the very beginning, it was never commanded by God until the law of Moses (Exodus 12:16; 16:23; 20:8-11).'))
 P('And it looks ahead to a greater rest: ' + sq('So then, there remains a sabbath-keeping for the people of the God', 'Hebrews', 4, 9) + '.')
 
