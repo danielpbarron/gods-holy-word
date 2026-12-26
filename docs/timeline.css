@@ -47,15 +47,15 @@
 }
 /* a single stretch: a name keeps to its own period, and an event's words end where the next line starts */
 .one .tl-n{white-space:normal;max-width:calc(var(--w) - 6px)}
-.one .tl-m{white-space:normal;width:var(--w)}
+.one .tl-m{white-space:normal;width:calc(var(--w) - 4px)}
 /* on a phone it stands up: squares down the left, the names beside them, events as level lines */
 @media(max-width:699px){
 .one{--b:12px;--side:calc(var(--rows)*var(--b) + 16px)}.one .tl-box{font-size:15px;line-height:19px}
 .one svg.lie{display:none}.one svg.stand{display:block;width:calc(var(--rows)*var(--b) + 2px);height:calc(var(--cols)*var(--b))}
-.one .tl-row{padding:0;margin:0}
+.one .tl-row{padding:0;margin:calc(var(--over,0)*23px) 0 0}
 .one .tl-n{left:var(--side);right:0;top:var(--x);max-width:none;padding-top:4px}
 .one .tl-m{left:0;right:0;width:auto;top:auto;bottom:calc(100% - var(--x));margin:0 0 -1px;border-left:0;border-bottom:2px solid var(--ink);padding:0 20px 4px var(--side)}
-.one .tl-m{line-height:18px}.one small{display:inline-block;font-size:14px}
+.one .tl-m.left{border-right:0;text-align:left}.one .tl-m{line-height:18px}.one small{display:inline-block;font-size:14px}
 .one .tl-b{left:auto;right:0;width:auto;top:calc(var(--x) + 4px);height:calc(var(--w) - 8px);padding-right:16px}
 .one .tl-b span{position:relative;top:40%}
 .one .tl-b::after{position:absolute;right:0;top:0;bottom:0;width:8px;height:auto;transform:none;border:2px solid var(--mute);border-left:0}

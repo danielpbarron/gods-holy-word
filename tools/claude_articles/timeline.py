@@ -115,11 +115,13 @@ def _row(items, rows, stand, tail=0):
     n = _cols(items); out = []; lines = []; x = 0
     for it in items:
         if isinstance(it, P): x += it.cols
-        elif isinstance(it, M) and not it.left: lines.append((x + it.off, it.lane))
+        elif isinstance(it, M): lines.append((x + it.off, it.lane))
     pct = lambda v: f'{v / n * 100:.3f}'.rstrip('0').rstrip('.') + '%'
     def put(cls, at, width, it, words):
-        cls += ' right' if getattr(it, 'right', False) else ''
-        out.append(f'<div class="{cls}" style="--x:{pct(at)};--w:{pct(width)};--l:{it.lane}">{words}</div>')
+        w = pct(width)
+        if getattr(it, 'right', False): cls += ' right'
+        elif isinstance(it, P) and at + width == n: w = f'calc({w} + 16px)'   # the last name may use the box's margin
+        out.append(f'<div class="{cls}" style="--x:{pct(at)};--w:{w};--l:{it.lane}">{words}</div>')
     x = 0
     for it in items:
         if isinstance(it, P):
@@ -127,7 +129,8 @@ def _row(items, rows, stand, tail=0):
             x += it.cols
         elif isinstance(it, M):
             at = x + it.off
-            room = min([a for a, lane in lines if a > at and lane == it.lane] + [n]) - at   # to the next line of the same height
+            near = [a for a, lane in lines if lane <= it.lane]   # the words reach to the next line that is as high as they are
+            room = at - max([a for a in near if a < at] + [0]) if it.left else min([a for a in near if a > at] + [n]) - at
             put('tl-m left' if it.left else 'tl-m', at, room or n, it, _words(it.text, it.href, it.sub))
         else:
             put('tl-b' + (f' open-{it.open}' if it.open else ''), x + it.off, it.cols, it, f'<span>{it.text}</span>')
@@ -146,7 +149,8 @@ def strip(items, label, caption='', sky=3, low=2, look=''):
     The words wrap, so look at the page 700 and 360 pixels wide. Standing, a column is 12 pixels: a period needs about 5 columns
     for its name and an event's one line of words, 6 for an event with two."""
     rows = _rows(items)
-    return _figure('one', look, label, f'--cols:{_cols(items)};--rows:{rows};--sky:{sky};--low:{low}', _row(items, rows, True, TAIL), caption)
+    over = ';--over:1' if isinstance(items[0], M) else ''   # standing, the words of an event stand over its line: room for them at the very top
+    return _figure('one', look, label, f'--cols:{_cols(items)};--rows:{rows};--sky:{sky};--low:{low}{over}', _row(items, rows, True, TAIL), caption)
 
 
 def whole(groups, label, caption='', look=''):
