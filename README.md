@@ -120,6 +120,12 @@ runs both.
   partners: `docs/orig.js` compares each verse's words with the number kept in the file. John 18:31-32 is divided as the
   Greek editions divide it (Darwin's English has the number 32 twice), so the file carries those two verses' Greek itself.
   The matching is Claude's.
+- **The word box is in Spanish** (Daniel 2026-12-26). The form of a word ("sustantivo, masculino, singular") is put into
+  Spanish by `GHW_FORM` in `docs/es.js` from the English line in the chapter file; `node tools/spanish_forms.js` checks that
+  every line of every book comes out wholly in Spanish, so **a new kind of form description needs its Spanish there**. "En
+  esta traducción" counts how the Spanish books put each word: `docs/data/spanish/orig/words/`, written from the matches by
+  `tools/spanish_orig.py`. `tools/cachebust.py` runs both. Verses listed in the box open on the Spanish pages where the book
+  is in Spanish (`GHW_HAVE` in `docs/es.js`, written by `tools/spanish.py`) and on the English pages otherwise.
 - **Reader's own notes**: a Spanish chapter is saved as `#spanish/john-3` (the English one is `#john-3`), so highlights,
   notes, bookmarks and "Continue at" keep the two apart.
 - Links in the notes to Genesis and John stay in Spanish; links to any other book go to the English page.

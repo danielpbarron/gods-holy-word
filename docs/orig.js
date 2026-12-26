@@ -13,15 +13,19 @@
 //   matching, data/spanish/orig/<book>/<chapter>.json (tools/spanish_orig.py): for each verse the entries of its own words, in
 //   the place of the English ones, and a number made from those words ("h"). A verse whose words no longer give that number,
 //   or a chapter without such a file, stands beside the original unmatched: a word of the original still opens its box, but
-//   the words of the translation say nothing when they are tapped. What the box says is in docs/es.js.
+//   the words of the translation say nothing when they are tapped. What the box says is in docs/es.js: its phrases, the
+//   form of a word put into that language (GHW_FORM), the names of the books (GHW_BOOKS) and which of them the language
+//   has (GHW_HAVE). How the language's own books translate a word is data/spanish/orig/words/, "s" in the word list.
 (() => {
 const button = document.querySelector('.pb-o'), text = document.querySelector('.chapter'); if (!button || !text) return;
 const page = document.documentElement, read = text.closest('.read'), bar = read.querySelector('.pagerow');
 const [, other, book, chapter] = text.dataset.page.match(/^(.*\/)?(.+)-(\d+)$/), DATA = new URL('data/orig/', document.currentScript.src);
 let matched = !other;      // another language: once its own matching has come
 const BOOKS = 'Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|1 Samuel|2 Samuel|1 Kings|2 Kings|1 Chronicles|2 Chronicles|Ezra|Nehemiah|Esther|Job|Psalms|Proverbs|Ecclesiastes|Song of Songs|Isaiah|Jeremiah|Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|1 Corinthians|2 Corinthians|Galatians|Ephesians|Philippians|Colossians|1 Thessalonians|2 Thessalonians|1 Timothy|2 Timothy|Titus|Philemon|Hebrews|James|1 Peter|2 Peter|1 John|2 John|3 John|Jude|Revelation'.split('|');
-const slug = i => BOOKS[i].toLowerCase().replace(/ /g, '-'), short = i => BOOKS[i] === 'Psalms' ? 'Psalm' : BOOKS[i];
+const NAMES = other && window.GHW_BOOKS ? window.GHW_BOOKS.split('|') : BOOKS, HAVE = other && window.GHW_HAVE || [];
+const slug = i => BOOKS[i].toLowerCase().replace(/ /g, '-'), short = i => NAMES[i].replace(/^(Psalm|Salmo)s$/, '$1');
 const tx = (s, ...x) => ((window.GHW_T || {})[s] || s).replace(/\{(\d)\}/g, (m, i) => x[i]);      // the phrase in the page's language (docs/es.js)
+const LOC = tx('en-US'), [QL, QR] = tx('“”'), say = other && window.GHW_FORM || (s => s);      // numbers, quotation marks and a word's form, as the page's language has them
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
 const memory = {get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} }};
 const WORD = /\d+(?:,\d{3})*(?:st|nd|rd|th)?\b|[A-Za-zÀ-ɏ]+(?:['’][A-Za-z]+)*(?:-[A-Za-zÀ-ɏ]+)*/g;      // as tools/orig.py counts the words
@@ -186,7 +190,8 @@ const partsOf = t => t.matches('.w') ? verseOf(t).e[t.dataset.e]?.p || [] : vers
 // ---------- the word list ----------
 const lists = {}, L = {};
 const file = k => { const m = /^([HG])(\d+)$/.exec(k); return m ? m[1].toLowerCase() + Math.floor(m[2] / 40) : 'x'; };
-const words = keys => Promise.all([...new Set(keys.map(file))].map(f => lists[f] ??= fetch(new URL(`words/${f}.json`, DATA)).then(r => r.json()).then(x => { Object.assign(L, x); lists[f].done = true; }).catch(() => { delete lists[f]; })));
+const words = keys => Promise.all([...new Set(keys.map(file))].map(f => lists[f] ??= Promise.all([fetch(new URL(`words/${f}.json`, DATA)).then(r => r.json()), other ? get(new URL(`../${other}orig/words/${f}.json`, DATA)).catch(() => ({})) : {}])
+  .then(([x, own]) => { Object.assign(L, x); for (const k in own) (L[k] ??= {}).s = own[k]; lists[f].done = true; }).catch(() => { delete lists[f]; })));
 const refs = s => s.split('|').flatMap(x => { const [, b, rest] = x.match(/^(\d+) (.*)/); return rest.split(';').flatMap(y => { const [c, vs] = y.split(':'); return vs.split(',').map(n => [+b, +c, +n]); }); });
 
 // ---------- the word box ----------
@@ -198,15 +203,15 @@ function list(at, total, fn) {
   const s = el('span');
   at.forEach(([b, c, v], i) => {
     const same = i && at[i - 1][0] === b, a = el('a', '', (same ? '' : short(b) + ' ') + (v ? c + ':' + v : c));
-    a.href = new URL(`../../${slug(b)}/${c}/${v ? '#' + v + (fn ? '~fn' : '') : ''}`, DATA); s.append(i ? same ? ', ' : '; ' : '', a);
+    a.href = new URL(`../../${HAVE.includes(slug(b)) ? other : ''}${slug(b)}/${c}/${v ? '#' + v + (fn ? '~fn' : '') : ''}`, DATA); s.append(i ? same ? ', ' : '; ' : '', a);
   });
-  if (total > at.length) s.append(tx(' and {0} more', (total - at.length).toLocaleString('en-US')));
+  if (total > at.length) s.append(tx(' and {0} more', (total - at.length).toLocaleString(LOC)));
   return s;
 }
-function used(whose, [total, ...ways]) {      // "In Darwin's books: created 12, cut 2 ..."
-  const p = el('p'), more = el('p', 'refs'); p.append(el('span', 'wb-t', tx('In {0} books: ', tx(whose)))); let rest = total;
+function used(label, [total, ...ways]) {      // "In Darwin's books: created 12, cut 2 ..."
+  const p = el('p'), more = el('p', 'refs'); p.append(el('span', 'wb-t', label)); let rest = total;
   const items = ways.map(([w, k, at]) => {
-    rest -= k; const n = el('small', '', k.toLocaleString('en-US'));
+    rest -= k; const n = el('small', '', k.toLocaleString(LOC));
     if (!w) { const s = el('span', 'nt', tx('no word of its own')); s.append(n); return s; }
     const b = el('button', 'rd', w); b.type = 'button'; b.append(n);
     b.addEventListener('click', () => {      // the verses that have it so
@@ -215,7 +220,7 @@ function used(whose, [total, ...ways]) {      // "In Darwin's books: created 12,
     });
     return b;
   });
-  if (rest > 0) { const o = el('span', 'nt', tx('other ways')); o.append(el('small', '', rest.toLocaleString('en-US'))); items.push(o); }
+  if (rest > 0) { const o = el('span', 'nt', tx('other ways')); o.append(el('small', '', rest.toLocaleString(LOC))); items.push(o); }
   items.forEach((x, i) => { const one = el('span', 'it'); one.append(x, i < items.length - 1 ? ',' : ''); p.append(one, ' '); });
   return p;
 }
@@ -231,10 +236,10 @@ function about(t) {      // the box for a word, without its place
     const o = v.words[w], own = o.parts.map(p => p.i), top = el('div', 'wb-top' + (k ? ' next' : ''));
     top.append(bdi(plain(o.parts.map(p => p.t).join(''))), el('i', '', o.reading)); b.append(top);
     const at = v.e.map((e, i) => e.p.some(p => own.includes(p)) ? i : -1).filter(i => i >= 0 && W[i]), en = el('p', 'wb-en');
-    at.forEach((i, j) => en.append(j ? at[j - 1] === i - 1 ? ' ' : ' … ' : '“', W[i].textContent));
-    if (at.length) en.append('”'); else { en.textContent = tx('Not translated here'); en.className = 'wb-only'; }
+    at.forEach((i, j) => en.append(j ? at[j - 1] === i - 1 ? ' ' : ' … ' : QL, W[i].textContent));
+    if (at.length) en.append(QR); else { en.textContent = tx('Not translated here'); en.className = 'wb-only'; }
     if (matched) b.append(en);
-    const e = eng && v.e[t.dataset.e], word = `“${t.textContent}”`;
+    const e = eng && v.e[t.dataset.e], word = QL + t.textContent + QR;
     if (e && !e.own) b.append(el('p', 'wb-only', tx(new RegExp(`^(${tx('I|he|she|it|we|you|they|there')})$`, 'i').test(t.textContent) && o.parts.some(p => p.form.startsWith('verb: ')) ? '{0} isn’t a separate word in the {1}. It’s in the form of this verb.' : '{0} has no word of its own in the {1}. It goes with this one.', word, lang)));
     // the word's parts, the main one first
     const main = p => /^[HG]\d/.test(p.key);
@@ -242,16 +247,19 @@ function about(t) {      // the box for a word, without its place
       const l = L[p.key] || {}, d = el('div', 'wb-part'), h = el('p'), full = main(p) || (eng && parts.includes(p.i));
       if (o.parts.length > 1) {
         const mine = v.e.flatMap((e, i) => e.own && e.p.includes(p.i) && W[i] ? [W[i].textContent] : []);
-        h.append(bdi(plain(p.t)), ' '); if (mine.length) h.append(el('span', 'wb-o', `“${mine.join(' ')}”`), ' ');
+        h.append(bdi(plain(p.t)), ' '); if (mine.length) h.append(el('span', 'wb-o', QL + mine.join(' ') + QR), ' ');
       }
-      h.append(el('span', 'wb-g', p.form)); d.append(h);
+      h.append(el('span', 'wb-g', say(p.form))); d.append(h);
       if (l.w && main(p)) {
         const f = el('p'), bare = x => plain(x).normalize('NFD').replace(/\u05BC/g, '').replace(/\u0300/g, '\u0301').toLowerCase(); f.append(el('span', 'wb-t', tx('Dictionary form: ')));
         if (bare(p.t) === bare(l.w)) f.append(tx('the same')); else f.append(bdi(l.w), ' ', el('i', '', l.t));
-        f.append(el('span', 'wb-g', ` (Strong’s ${p.key.slice(1)}${v.a ? tx(', Aramaic') : ''})`)); d.append(f);
+        f.append(el('span', 'wb-g', tx(' (Strong’s {0}{1})', p.key.slice(1), v.a ? tx(', Aramaic') : ''))); d.append(f);
       }
-      if (full && l.d) d.append(used('Darwin’s', l.d));
-      if (full && l.c) d.append(used('Claude’s', l.c));
+      if (other) { if (full && l.s) d.append(used(tx('In this translation: '), l.s)); }      // how the page's own language puts it
+      else {
+        if (full && l.d) d.append(used(tx('In {0} books: ', tx('Darwin’s')), l.d));
+        if (full && l.c) d.append(used(tx('In {0} books: ', tx('Claude’s')), l.c));
+      }
       notes.filter(([j, ...at]) => at.includes(p.i) && !told.has(j)).forEach(([j]) => {
         told.add(j); const n = document.getElementById('fn-' + marks[j].dataset.n)?.querySelector('div').cloneNode(true); if (!n) return;
         n.querySelectorAll('.fnback').forEach(x => x.remove()); const q = el('p', 'wb-n'); q.append(el('b', 'n', tx('Footnote {0}', marks[j].textContent)), ...n.childNodes); d.append(q);
@@ -260,7 +268,7 @@ function about(t) {      // the box for a word, without its place
         const all = refs(l.f[1]), others = all.filter(([a, c, n]) => !(slug(a) === book && c === +chapter && n === v.v)), few = others.slice(0, 5), left = l.f[0] - (all.length - others.length) - few.length;
         if (few.length) {
           const q = el('p'), say = at => q.replaceChildren(el('span', 'wb-t', tx('Footnotes on this word: ')), list(at, at === few ? at.length : l.f[0] - (all.length - others.length), true)); say(few);
-          if (left > 0) { const m = el('button', 'rd', tx('and {0} more', left.toLocaleString('en-US'))); m.type = 'button'; m.addEventListener('click', () => { say(others); q.querySelectorAll('a')[few.length]?.focus({preventScroll: true}); }); q.append(' ', m); }
+          if (left > 0) { const m = el('button', 'rd', tx('and {0} more', left.toLocaleString(LOC))); m.type = 'button'; m.addEventListener('click', () => { say(others); q.querySelectorAll('a')[few.length]?.focus({preventScroll: true}); }); q.append(' ', m); }
           d.append(q);
         }
       }

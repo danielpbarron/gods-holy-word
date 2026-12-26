@@ -44,6 +44,8 @@ import orig_words
 print('how each Hebrew and Greek word is translated (the word box):', orig_words.main())
 import spanish_orig
 print('Spanish words matched to the Hebrew and Greek:', spanish_orig.check())
+print('how the Spanish books translate each Hebrew and Greek word (the word box):', spanish_orig.count())
+print('the word box\'s form descriptions in Spanish:', spanish_orig.forms())
 import page_buttons
 print('pages with the button row updated:', page_buttons.apply_all())
 print('search data (verses, articles):', search_index.build())
