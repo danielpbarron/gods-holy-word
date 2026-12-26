@@ -181,6 +181,14 @@ can play the clip, and follows the link when a clip doesn't start. So nobody see
   new quote needs a line there and a clip in the article's `audio/` folder**; until then it keeps its plain link, and the tool prints it.
 - `sound` in `worker/index.js` serves the clips in parts, which iPhones and Safari need to play them.
 
+## Block timelines in the articles
+
+The strips of small colored squares in the timeline articles (Daniel 2026-12-26, after the look of a picture he sent) are made
+by `tools/claude_articles/timeline.py` and styled by `docs/timeline.css`, which only those articles load. An article gives it a
+list of periods and events and gets the drawing back; how is at the top of the file. Filled squares are a time whose length
+Scripture gives, hollow squares a time whose length it doesn't. `python3 tools/claude_articles/timeline.py docs/x.html` writes a
+page with an example of each kind, to look at and then delete.
+
 ## Search (`search/`)
 
 All searching happens in the reader's browser (`docs/search.js`). It loads the text of all verses and articles
