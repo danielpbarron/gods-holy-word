@@ -55,11 +55,24 @@ def mark(html):
     return GROUP.sub(r'<h2 id="\1" class="sec">', html)
 
 
+# Lettered sub-points that something links to get an address of their own (Daniel 2026-12-26: the tract designs, tools/tracts.py).
+# An id must not start like a Roman numeral and a dash, or the line would be taken for a section heading.
+ANCHORS = {'hell': {'B. Hell Is Eternal?': 'hell-is-eternal'},
+           'women': {'C. Submission In The Church': 'submission-in-the-church'}}
+
+
+def anchor(html, article):
+    for words, i in ANCHORS.get(article, {}).items():
+        html = html.replace(f'<p><b><span class="mid">{words}</span>', f'<p id="{i}"><b><span class="mid">{words}</span>')
+    return html
+
+
 def apply_all():
     k = 0
     for page in glob.glob(f'{D}/atc/*/index.html') + glob.glob(f'{D}/claude/**/index.html', recursive=True):
         s = open(page, encoding='utf-8').read()
         t = mark(s)
+        if '/atc/' in page: t = anchor(t, os.path.basename(os.path.dirname(page)))
         if t != s:
             open(page, 'w', encoding='utf-8').write(t); k += 1
     return k
