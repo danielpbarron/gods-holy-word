@@ -92,7 +92,7 @@ P('"Enemies," as to the gospel. "Beloved because of the fathers," as to God\'s c
 
 H('VIII', 'Why Did God Choose Them?')
 P('"Tract 10" asks why God chose the Jews out of all the nations. In "Tract 3" Malcolm Collins says that it cannot have been without a reason, and that he has found the reason:')
-Q(say('T3', 'To think God randomly chose one people to favor and share revelations through for a good chunk of human history is absurd to the extreme.', words=('To think God randomly chose one', 'absurd to the')))
+Q(say('T3', 'To think God randomly chose one people to favor and share revelations through for a good chunk of human history is absurd to the extreme.', words='history is absurd to the extreme'))
 Q(say('T3', 'What made the Jews unique was their religion and cosmology. It was the closest to accurate.'))
 P('He thinks that they had worked out more about God than anyone else had, and that God rewarded them for it. The Scripture tells us what their fathers believed when God called them:')
 Q(S('Joshua 24:2', keep=["Terah's grandson, Laban"]))

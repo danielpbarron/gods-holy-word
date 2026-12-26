@@ -52,6 +52,8 @@ EPS = {   # key: (transcript address, how the episode is named)
  'voters': ('anti-blackjewishgay-voters-turned', '“Anti-Black/Jewish/Gay Voters”'),
  'islamists': ('are-islamists-freaking-out-over-western', '“Are Islamists Freaking Out”'),
  'paradox': ('which-religion-sounds-most-like-ai', '“The Mormon Paradox”'),
+ 'souls': ('rethinking-the-concept-of-souls', '“Rethinking the Concept of Souls”'),
+ 'muslim': ('muslim-heaven-is-way-more-psycho', '“Muslim Heaven Is WAY More Psycho Than You Think”'),
  'rational': ('rationalist-civil-war-god-is-real', '“Rationalist Civil War”'),
 }
 def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t)).strip()
