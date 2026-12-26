@@ -36,6 +36,8 @@ EPS = {   # key: (transcript address, how the episode is named)
  'elect': ('not-everyones-life-matters-our-religion', '“Not Everyone’s Life Matters”'),
  'align': ('is-religion-the-answer-to-ai-alignment', '“Is Religion the Answer to AI Alignment”'),
  'split': ('og-atheist-youtube-split-why-did', '“OG Atheist YouTube Split”'),
+ 'infants': ('new-science-men-should-raise-infants', '“New Science: Men Should Raise Infants”'),
+ 'trolling': ('the-left-discovers-trolling-trolling', '“The Left Discovers Trolling”'),
  'rational': ('rationalist-civil-war-god-is-real', '“Rationalist Civil War”'),
 }
 def _norm(t): return re.sub(r'\s+', ' ', t).strip()
@@ -57,6 +59,7 @@ TP = 'https://technopuritan.com/'
 # Episodes without free audio are quoted from the transcripts on their website.
 SUPP = 'technopuritan-supplemental/'
 T31 = (SUPP + '146-why-we-dont-believe-in-the-trinity-christ-as-gods-son-or-2/', 'Tract 31, technopuritan.com')
+T94 = (SUPP + '149-christianitys-atonement-problem-and-a-better-answer-episode/', '“Christianity’s Atonement Problem,” technopuritan.com')
 T27 = (SUPP + '134-miracles-virgin-birth-nah-were-here-for-jesus-teachings-2/', 'Tract 27, technopuritan.com')
 def _tp(page, words):
     f = _frag(words); f = f if isinstance(f, tuple) else (f,)
