@@ -12,7 +12,8 @@ H('I', 'What They Teach')
 P('In "Tract 6" Malcolm Collins says it in two sentences:')
 Q(say('T6', 'God is what humanity is destined to become millions of years from now. An entity so powerful, it lives outside of time and guides its own creation.'))
 P('In "Tract 9" he says the Bible teaches this:')
-Q(say('T9', 'we believe that God revealed in the Bible is the entity that mankind eventually becomes millions of years in the future and that the Bible is actually pretty clear about this.'))
+# as he says it (Daniel heard it, 2026-12-26); the show's transcript has "that God", and the link looks for its words
+Q(say('T9', 'we believe the God revealed in the Bible is the entity that mankind eventually becomes millions of years in the future and that the Bible is actually pretty clear about this.', words=('we believe that God revealed in', 'is actually pretty clear about this.')))
 P('Their website gives the same answer to the question "What do Techno-Puritans believe God is?"')
 Q(web('faq/', 'God is a real, physical entity that humanity is in the process of becoming: the descendants of man hundreds of millions of years from now, who need not relate to time as we do.', 'technopuritan.com'))
 P('In "Tract 1" he put it another way, that ' + inl('T1', 'we do not believe that one day man becomes God, but that one day man unites with a God that exists outside of time.', words='we do not believe that one day man becomes God') +
