@@ -4,7 +4,7 @@
 #   Eight souls were saved | Genesis 7:21-23; 8:15-9:17; 1 Peter 3:20; Jude 5
 # load('creation-to-babel')  the file as [(section, [(what, references), ...]), ...]
 # html(references)           the references as links to the verses
-# Every reference is checked against the site's own text, and the books must stand in the order of the Bible.
+# Every reference is checked against the site's own text, and they must stand in the order of the Bible.
 #   python3 passages.py creation-to-babel     how many references a list has
 import json, os, re
 
@@ -48,6 +48,7 @@ def parse(spec):
                 chapter = c1 or chapter; one = (chapter, a); chapter = c2 or chapter; two = (chapter, z or a)
             for c, v in (one, two): assert c in verses(book) and (v is None or v in verses(book)[c]), f'no such verse: {book} {c}:{v}'
             assert (one[0], one[1] or 0) <= (two[0], two[1] or 0), f'runs backwards: {book} {part}'
+            assert not out or out[-1][0] != book or (out[-1][2][0], out[-1][2][1] or 999) < (one[0], one[1] or 0), f'passages out of order: {book} {part}'
             out.append((book, one, two))
     return out
 

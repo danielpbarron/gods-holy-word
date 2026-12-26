@@ -71,7 +71,7 @@
 .one .tl-m.left{border:0;padding:0 7px 5px 0;margin-left:calc(var(--at) - var(--room) + 4px)}
 .one .tl-m::before{content:"";position:absolute;left:-1px;top:0;bottom:calc((var(--rows) + .18)*var(--b)*-1);border-left:2px solid var(--ink)}
 .one .tl-m.left::before{left:auto;right:-1px}
-.one .tl-b{width:var(--room);white-space:nowrap;padding-bottom:9px}.one .tl-b span{padding-left:7px}
+.one .tl-b{width:var(--room);white-space:nowrap;padding-bottom:9px}.one .tl-b span{padding-left:clamp(0px,100% - 11em,7px)}   /* no room is lost where the bracket is hardly wider than its words */
 @media(min-width:700px) and (max-width:789px){.one .tl-y{display:none}}
 /* on a phone it goes on in rows, each from left to right */
 @media(max-width:699px){

@@ -83,7 +83,8 @@ STYLE = '''<style>
 .places{padding-left:20px}.places li{margin:0 0 9px;font-size:16px;line-height:1.5;text-align:left}.places a{white-space:nowrap}
 .art .body table.when,.art .body table.lives{display:table;width:100%;font-size:16px;line-height:1.4;margin:16px 0}
 .art .body table.when td:first-child{font-weight:600}
-@media(min-width:700px){.art .body table.when:not(.wide) td:last-child{white-space:nowrap}}
+@media(min-width:700px){.art .body table.when:not(.wide) td:last-child{white-space:nowrap}.art .body table.wide td:last-child a{white-space:nowrap}}
+@media(max-width:359px){.art .body table.when{font-size:14px}.art .body table.when th,.art .body table.when td{padding:5px}}
 .art .body table.lives th,.art .body table.lives td{padding:5px 8px 5px 0;border:0;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .art .body table.lives th{font-weight:600;color:var(--mute);vertical-align:bottom}
 .art .body table.lives th:first-child,.art .body table.lives td:first-child{text-align:left}
