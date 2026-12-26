@@ -49,6 +49,9 @@ EPS = {   # key: (transcript address, how the episode is named)
  'hippy': ('avoiding-hippy-nonsense-when-searching', '“Avoiding Hippy Nonsense”'),
  'leave': ('why-people-leave-their-religion-and', '“Why People Leave Their Religion”'),
  'sneako': ('sneako-vs-reality-muslim-convert', '“Sneako vs Reality”'),
+ 'voters': ('anti-blackjewishgay-voters-turned', '“Anti-Black/Jewish/Gay Voters”'),
+ 'islamists': ('are-islamists-freaking-out-over-western', '“Are Islamists Freaking Out”'),
+ 'paradox': ('which-religion-sounds-most-like-ai', '“The Mormon Paradox”'),
  'rational': ('rationalist-civil-war-god-is-real', '“Rationalist Civil War”'),
 }
 def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t)).strip()
