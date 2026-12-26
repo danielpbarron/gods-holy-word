@@ -62,6 +62,13 @@ TOPIC={
  'true-pastors-expose-false-teachers':'falseteachers/#v-silence',
  'beware':'articles/#false-teachers',
 }
+# The article about each false teacher named under BEWARE (Daniel 2026-12-26). Chuck Swindoll, TBN and CBN have none.
+TEACHERS={'James Dobson':'dobson/','John MacArthur':'macarthur/','Greg Laurie':'laurie/','Billy Graham':'graham/','Dave Hunt':'davehunt/',
+ 'Charles Stanley':'stanley/','Pat Robertson':'patrobertson/','Chuck Smith':'smith1/','Miles McPherson':'miles/','Paul Washer':'paulwasher/',
+ 'Fred Phelps':'godhatesphelps/','Steven Anderson':'stevenanderson/','John Hagee':'hagee/','T.D. Jakes':'jakes/','Tony Evans':'evans/',
+ 'David Jeremiah':'drjeremiah/','Jack Hayford':'hayford/','David Cloud':'cloud/','J. Vernon McGee':'mcgee/','Ray Comfort':'raycomfort/',
+ 'Les Feldick':'feldick/','Joel Osteen':'joelosteen/','Hank Hanegraaff':'hank/','Paul Chappell':'chappell/','Rick Warren':'rickwarren/',
+ 'Charles <b>Spurgeon</b>':'spurgeon/','Early Church Fathers':'earlychurchfathers/'}
 def topic(key,html): return f'<a class="h" href="../../{A}{TOPIC[key]}">{html}</a>'
 def problems():
     """Statements without an article, and links whose page or place on the page is gone."""
@@ -71,7 +78,7 @@ def problems():
         if not os.path.isfile(f): return False
         if f not in ids: ids[f]=set(re.findall(r'\bid="([^"]+)"',open(f,encoding='utf8').read()))
         return not frag or frag in ids[f]
-    links={a['href'][6:] for a in body.select('a') if a['href'].startswith('../../')}|{A+x for x in TOPIC.values()}
+    links={a['href'][6:] for a in body.select('a') if a['href'].startswith('../../')}|{A+x for x in [*TOPIC.values(),*TEACHERS.values()]}
     for l in sorted(links):
         if ':~:' in l: continue
         p,_,fr=l.partition('#')
@@ -100,6 +107,10 @@ for e in els[2:]:
     panels[-1][-1]['b'].append(str(e))
 for p in panels:
     for s in p: s['b']='\n'.join(s['b'])
+for name,to in TEACHERS.items():
+    b=panels[-1][-1]['b']
+    if b.count(name)!=1: sys.exit(f'tools/tracts.py: {name} is not in the tract once')
+    panels[-1][-1]['b']=b.replace(name,f'<a class="who" href="../../{A}{to}">{name}</a>')
 aside=soup.select_one('aside.correction p').decode_contents()
 foot='<footer><p>'+aside+'</p><p>A True Church · <a href="../../atc/TRACT.pdf">The printed tract (PDF)</a></p></footer>'
 H1='<h1>'+topic('JESUS KILLS!','<span>JESUS</span> <span>KILLS!</span>')+'</h1>'
@@ -120,7 +131,7 @@ def page(name,fonts,css,html,scheme='only light',js=''):
 <style>
 :root{{color-scheme:{scheme}}}*{{box-sizing:border-box;min-width:0}}html{{-webkit-text-size-adjust:100%}}
 body,h1,h2,p,blockquote,ul{{margin:0;padding:0}}a{{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}}
-h1 span{{display:block}}.h{{text-decoration:none}}.cite{{display:block}}[lang=he]{{font-size:1.3em}}
+h1 span{{display:block}}.h,.who{{text-decoration:none}}.b p .who{{color:inherit}}.cite{{display:block}}[lang=he]{{font-size:1.3em}}
 {css}
 </style></head><body>
 {html}
@@ -161,7 +172,7 @@ for p in panels:
         c='yell' if not s['t'] else cols[i%6]; i+= 1 if s['t'] else 0
         h.append(sec(s,c,head=(f'<div class="hw">{fit(s["id"],s["t"])}</div>' if s['t'] else '')))
 page('poster','family=Anton&family=Archivo:ital,wght@0,400;0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@500','''
-body{background:#000;font:500 18px/1.45 Archivo,Arial,sans-serif}
+html{overflow-x:clip}body{background:#000;font:500 18px/1.45 Archivo,Arial,sans-serif}
 header{background:#e10600;color:#fff;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:14px 16px 26px;container-type:inline-size}
 h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:none}
 h1{color:#000;line-height:1.08;margin-top:-.05em}h1 span{font-size:min(43.5cqw,41svh);white-space:nowrap}
