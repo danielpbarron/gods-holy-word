@@ -117,10 +117,10 @@ def his(books):
             for v in json.load(open(f'{D}/data/{b["s"]}.json', encoding='utf-8')).get('his', [])]
 
 
-def apart(books, start=' The exception is '):
+def apart(books, start=' '):
     """A sentence on those verses, or nothing."""
     vs = his(books)
-    return f"{start}{' and '.join(vs)}, which {'is' if len(vs) == 1 else 'are'} Darwin Fish's own translation; a footnote there says so." if vs else ''
+    return f"{start}The exception{' is' if len(vs) == 1 else 's are'} {' and '.join(vs)}, which {'is' if len(vs) == 1 else 'are'} Darwin Fish's own translation; a footnote there says so." if vs else ''
 
 
 @functools.cache

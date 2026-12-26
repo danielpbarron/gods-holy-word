@@ -12,8 +12,9 @@ WHO WROTE WHAT (read this first)
 - CLAUDE (an AI made by Anthropic) wrote the renderings of the other books, 1 Chronicles through
   Malachi and 1 Corinthians through Revelation, with their footnotes, following the conventions of
   Darwin Fish's translation as closely as possible. THESE ARE NOT DARWIN FISH'S TRANSLATION. He has
-  not reviewed or approved them, and they must never be quoted or cited as his work. The exception
-  is Jeremiah 42:20, which is Darwin Fish's own translation; a footnote there says so.
+  not reviewed or approved them, and they must never be quoted or cited as his work. The exceptions
+  are Psalms 102:14 and Jeremiah 42:20, which are Darwin Fish's own translation; a footnote there
+  says so.
 - Every book below starts with a "TRANSLATOR:" line, and every chapter heading and footnote list
   names its translator again, so the author is never in doubt.
 
@@ -29535,7 +29536,7 @@ Footnotes to Job 42 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Psalms
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him. EXCEPT Psalms 102:14, translated by Darwin Fish
 Web page: https://holygods.org/psalms/
 ########################################################################
 
@@ -29546,7 +29547,7 @@ Footnotes to the title of Psalms (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of Psalms:
 
-**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Psalms. This is Claude's rendering of Psalms, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation, except 102:14, which is his.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans. It does not include Psalms. This is Claude's rendering of Psalms, written to follow the conventions of his translation as closely as possible. Apart from that verse, it has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
 How this rendering was made
 
@@ -34304,7 +34305,7 @@ Psalms 101:8 Every morning I will put to an end all the wicked of the land,
 Footnotes to Psalms 101 (Claude's rendering, not Darwin Fish's):
 [1] (Psalms 101:5) Written מלושני; read מְלָשְׁנִי (melâshniy). Two forms of “whoever slanders.”
 
-=== Psalms 102 (Claude's rendering, not Darwin Fish's) ===
+=== Psalms 102 (Claude's rendering, not Darwin Fish's, except verse 14, by Darwin Fish) ===
 Web page: https://holygods.org/psalms/102/
 
 Heading: [1] A prayer of the afflicted, when he faints and pours out his complaint before Yehvah.
@@ -34338,8 +34339,8 @@ Psalms 102:12 [1] But you, Yehvah, sit forever,
 Psalms 102:13 [1] You will arise and have compassion on Zion,
     for it is time to be gracious to her,
     for the appointed time has come.
-Psalms 102:14 [1] For your servants take pleasure in her stones,
-    and pity her dust.
+Psalms 102:14 [1] For your servants take pleasure with her stones
+    and favor her dust.[2]
 Psalms 102:15 [1] And the nations will fear the name of Yehvah,
     and all the kings of the earth your glory.
 Psalms 102:16 [1] For Yehvah has built up Zion.
@@ -34358,7 +34359,7 @@ Psalms 102:22 [1] when the peoples are gathered together,
     and the kingdoms, to serve Yehvah.
 
 Psalms 102:23 [1] He has afflicted my strength in the way.
-    He has shortened my days.[2]
+    He has shortened my days.[3]
 Psalms 102:24 [1] I say, “My God, do not take me away in the middle of my days.
     Your years are throughout generation of generations.
 Psalms 102:25 [1] Of old you founded the earth,
@@ -34367,14 +34368,15 @@ Psalms 102:26 [1] They will perish, but you will stand.
     All of them will wear out like a garment.
     Like clothing you will change them, and they will be changed.
 Psalms 102:27 [1] But you are he,
-    and your years will have no end.[3]
+    and your years will have no end.[4]
 Psalms 102:28 [1] The sons of your servants will dwell secure,
     and their seed will be established before you.”
 
-Footnotes to Psalms 102 (Claude's rendering, not Darwin Fish's):
+Footnotes to Psalms 102 (Claude's rendering, not Darwin Fish's, except verse 14, by Darwin Fish):
 [1] (title, Psalms 102:1-28) The Hebrew text numbers this psalm differently: the title is verse 1, and verses 1-28 are verses 2-29.
-[2] (Psalms 102:23) Written כחו; read כֹּחִי (kochiy). The Kethiv reads “his strength,” the Qere “my strength.”
-[3] (Psalms 102:27) Verses 25-27 are quoted of the Son in Hebrews 1:10-12.
+[2] (Psalms 102:14) This verse is Darwin Fish's translation. The rest of Psalms is Claude's rendering.
+[3] (Psalms 102:23) Written כחו; read כֹּחִי (kochiy). The Kethiv reads “his strength,” the Qere “my strength.”
+[4] (Psalms 102:27) Verses 25-27 are quoted of the Son in Hebrews 1:10-12.
 
 === Psalms 103 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/psalms/103/
