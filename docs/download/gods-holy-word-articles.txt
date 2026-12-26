@@ -1,12 +1,16 @@
 ARTICLES FROM HOLYGODS.ORG
-Plain-text edition for loading into an AI or other software
+Plain-text edition for loading into a LLM or other software
 Generated 2026-12-25 from https://holygods.org/atc/articles/
+
+Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
+is used here instead of "AI" because "AI" is too broad a term, covering many other kinds of
+programs, and has negative connotations.
 
 WHO WROTE WHAT (read this first)
 - 227 articles are by DARWIN FISH of A True Church (www.atruechurch.info, www.800howtrue.com),
   mirrored on holygods.org. Each one says "AUTHOR: Darwin Fish" and gives the address of the
   original.
-- 35 articles were written by CLAUDE (an AI made by Anthropic) in the manner of Darwin Fish's
+- 35 articles were written by CLAUDE (a LLM made by Anthropic) in the manner of Darwin Fish's
   articles. Each one says "AUTHOR: Claude". They are NOT Darwin Fish's work and must not be quoted
   as his.
 
@@ -14354,7 +14358,7 @@ Psychiatrists would be neither wanted nor needed if they knew and believed in th
 ========================================================================
 ARTICLE: A Creed For A Key
 SUBTITLE: What The American Bible Society Asks In Return For The Word Of God
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 22, 2026
 Section: False Churches
 Web page: https://holygods.org/claude/api-bible/
@@ -15411,7 +15415,7 @@ Footnotes to "DARP" (Darwin Fish):
 
 ========================================================================
 ARTICLE: Eastern Orthodoxy Leads To Hell
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
 Section: False Churches
 Web page: https://holygods.org/claude/orthodoxy/
@@ -15680,7 +15684,7 @@ Footnotes to "Eastern Orthodoxy Leads To Hell" (Claude):
 
 ========================================================================
 ARTICLE: Greek Orthodoxy: A False Fire And Made-Up Sins
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
 Section: False Churches
 Web page: https://holygods.org/claude/greek-orthodoxy/
@@ -18872,7 +18876,7 @@ SECTION: False Teachers
 ========================================================================
 ARTICLE: As The Days Of Ai
 SUBTITLE: The False Prophecy Of Amanda Grace
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 25, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/amanda-grace/
@@ -19800,7 +19804,7 @@ Graham considers himself a pastor (*Just As I Am*, p. 507), but he was, and stil
 ========================================================================
 ARTICLE: Thus Says The Church
 SUBTITLE: The False Teaching Of Calvin Robinson
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 24, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/calvin-robinson/
@@ -19870,7 +19874,7 @@ Footnotes to "Thus Says The Church" (Claude):
 ========================================================================
 ARTICLE: The Children Of The Flesh Are The Seed
 SUBTITLE: The Errors Of Captain Tazaryach
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 20, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/hebrew-israelite/
@@ -19947,7 +19951,7 @@ Footnotes to "The Children Of The Flesh Are The Seed" (Claude):
 ========================================================================
 ARTICLE: He Cast Them Out With A Cough
 SUBTITLE: The False Teaching Of Carlos Oliveira
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/exorcist/
@@ -20662,7 +20666,7 @@ Larry Taylor's above statement is the opposite of loving the truth (please see G
 ========================================================================
 ARTICLE: A Man Of One.. Man?
 SUBTITLE: The False Teaching Of Curt D. Thomas
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/curt-thomas/
@@ -20718,7 +20722,7 @@ Footnotes to "A Man Of One.. Man?" (Claude):
 ========================================================================
 ARTICLE: I Became Dead, But Only In Part
 SUBTITLE: The False Teaching Of Daniel Brandenburg
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/daniel-brandenburg/
@@ -22932,7 +22936,7 @@ Footnotes to "Fred Price is a False Teacher." (Darwin Fish):
 ========================================================================
 ARTICLE: Let A Woman Teach
 SUBTITLE: The False Teaching Of Garland Hunt
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 20, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/garland-hunt/
@@ -23006,7 +23010,7 @@ Footnotes to "Let A Woman Teach" (Claude):
 ========================================================================
 ARTICLE: The Straw Is As The Wheat
 SUBTITLE: The False Teaching Of Gerald Johnson
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/gerald-johnson/
@@ -23399,7 +23403,7 @@ Footnotes to "Gino Jennings" (Darwin Fish):
 ========================================================================
 ARTICLE: The Flesh Was Not The Word
 SUBTITLE: The False Teaching Of Gino Jennings
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/gino-jennings/
@@ -23535,7 +23539,7 @@ Another lie can be found in Vol. 10, No. 3, on page 61 where Conjurske claims th
 ========================================================================
 ARTICLE: Answer Back To God
 SUBTITLE: The False Teaching Of GodLogic
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 25, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/godlogic/
@@ -25798,7 +25802,7 @@ This describes the power of godliness of which Hayford denies, and turns the gra
 ========================================================================
 ARTICLE: A Word I Did Not Command
 SUBTITLE: What Jesse Lee Peterson Teaches On The Fallen State
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 22, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/jesse-lee-peterson/
@@ -26954,7 +26958,7 @@ This subtle focus on "self" ("self-worth", etc.) is exactly that, "**the error o
 ========================================================================
 ARTICLE: John Piper
 SUBTITLE: The Pied Piper of Calvinism
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles, at his request · December 19, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/piper/
@@ -27075,7 +27079,7 @@ Footnotes to "John Piper" (Claude):
 ========================================================================
 ARTICLE: As The Law Never Said
 SUBTITLE: The Errors Of Jory Micah
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/jory-micah/
@@ -27749,7 +27753,7 @@ His fears were not unfounded (2 Peter 2:17). He had a zeal for God, but it was n
 ========================================================================
 ARTICLE: Born Of The Will Of Man
 SUBTITLE: The False Teaching Of Kirt Schneider
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/kirt-schneider/
@@ -27814,7 +27818,7 @@ Footnotes to "Born Of The Will Of Man" (Claude):
 ========================================================================
 ARTICLE: The Woman Was Not Deceived
 SUBTITLE: The False Teaching Of Krissy Miles
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/krissy-miles/
@@ -28115,7 +28119,7 @@ For a Biblical exposure of ecumenism, please see www.atruechurch.info/savednot.h
 ========================================================================
 ARTICLE: Moses Wrote Of Another
 SUBTITLE: How Mark And Erica Gerson Do Not Believe Moses And The Prophets
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 19, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/gerson/
@@ -29215,7 +29219,7 @@ Footnotes to "Michael & Debi Pearl" (Darwin Fish):
 ========================================================================
 ARTICLE: Not From David's Seed
 SUBTITLE: The False Teaching Of Miguel Martinez
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/miguel-martinez/
@@ -30640,7 +30644,7 @@ His lack of discernment is further revealed in his love for Spurgeon. He has a b
 ========================================================================
 ARTICLE: Wide Is The Gate That Leads To Life
 SUBTITLE: The False Teaching Of Ray Comfort
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/ray-comfort/
@@ -30955,7 +30959,7 @@ With Isaiah 40:15-17 in view, it should be clear that the value God places upon 
 
 ========================================================================
 ARTICLE: The False Teaching Of Rob McCoy
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 22, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/rob-mccoy/
@@ -31402,7 +31406,7 @@ Footnotes to "Robert Schuller Is Against Jesus Christ" (Darwin Fish):
 ========================================================================
 ARTICLE: Call The Priest Your Father
 SUBTITLE: The False Teaching Of Stephen Gadberry
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/stephen-gadberry/
@@ -31475,7 +31479,7 @@ Footnotes to "Call The Priest Your Father" (Claude):
 ========================================================================
 ARTICLE: To Depart And Sleep
 SUBTITLE: The False Teaching Of Steve Wohlberg
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/steve-wohlberg/
@@ -32421,7 +32425,7 @@ Tony Evans doesn't know God. He is destined for the blackness of darkness (2 Pet
 ========================================================================
 ARTICLE: Pierced For His Own Transgressions
 SUBTITLE: How Tovia Singer Does Not Believe Moses And The Prophets
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 19, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/tovia-singer/
@@ -33663,7 +33667,7 @@ SECTION: False Christians
 ========================================================================
 ARTICLE: Grafted In By Unbelief
 SUBTITLE: The Errors Of Arik Greenberg
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Christians
 Web page: https://holygods.org/claude/fallenstate/arik-greenberg/
@@ -33750,7 +33754,7 @@ Footnotes to "Grafted In By Unbelief" (Claude):
 
 ========================================================================
 ARTICLE: Charlie Kirk Is In Hell
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 21, 2026
 Section: False Christians
 Web page: https://holygods.org/claude/charlie-kirk/
@@ -33947,7 +33951,7 @@ Footnotes to "Charlie Kirk Is In Hell" (Claude):
 ========================================================================
 ARTICLE: The Love Of God Remains On Him
 SUBTITLE: The False Teaching Of Christina Forrester
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Christians
 Web page: https://holygods.org/claude/fallenstate/christian-democrats/
@@ -34075,7 +34079,7 @@ Footnotes to "The Love Of God Remains On Him" (Claude):
 ========================================================================
 ARTICLE: You Shall Favor The Poor
 SUBTITLE: The Errors Of Damon Garcia
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Christians
 Web page: https://holygods.org/claude/fallenstate/damon-garcia/
@@ -34170,7 +34174,7 @@ Footnotes to "You Shall Favor The Poor" (Claude):
 ========================================================================
 ARTICLE: Some Of The High Mountains Were Covered
 SUBTITLE: The Errors Of Dinesh D'Souza
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Christians
 Web page: https://holygods.org/claude/fallenstate/dinesh-dsouza/
@@ -34414,7 +34418,7 @@ Dr. Dobson is a deceiver, and has deceived the masses. The above is actually onl
 ========================================================================
 ARTICLE: One Mediator, And Many More
 SUBTITLE: The Errors Of Jay Dyer
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Christians
 Web page: https://holygods.org/claude/fallenstate/jay-dyer/
@@ -34494,7 +34498,7 @@ Footnotes to "One Mediator, And Many More" (Claude):
 ========================================================================
 ARTICLE: Neither Is The Head Of The Other
 SUBTITLE: The Errors Of John G. West
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Christians
 Web page: https://holygods.org/claude/fallenstate/john-west/
@@ -34695,7 +34699,7 @@ Footnotes to "Ken Ham" (Darwin Fish):
 ========================================================================
 ARTICLE: Choice For Soul
 SUBTITLE: The Errors Of Michael Lee
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Christians
 Web page: https://holygods.org/claude/fallenstate/michael-lee/
@@ -34777,7 +34781,7 @@ Footnotes to "Choice For Soul" (Claude):
 ========================================================================
 ARTICLE: Another Foundation Is Laid
 SUBTITLE: The Errors Of Sister Rose Pacatte
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Christians
 Web page: https://holygods.org/claude/fallenstate/catholic-nun/
@@ -34880,7 +34884,7 @@ Footnotes to "Another Foundation Is Laid" (Claude):
 ========================================================================
 ARTICLE: Before Abraham Was, Perhaps I Am
 SUBTITLE: The Errors Of Theo Kousouli
-AUTHOR: Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
 Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 18, 2026
 Section: False Christians
 Web page: https://holygods.org/claude/fallenstate/theo-kousouli/

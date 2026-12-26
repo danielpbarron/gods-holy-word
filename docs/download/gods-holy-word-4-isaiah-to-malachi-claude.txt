@@ -1,11 +1,15 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
-Plain-text edition for loading into an AI or other software
+Plain-text edition for loading into a LLM or other software
 Generated 2026-12-25 from https://holygods.org
 File 4 of 6: Isaiah to Malachi, Claude's renderings
 
+Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
+is used here instead of "AI" because "AI" is too broad a term, covering many other kinds of
+programs, and has negative connotations.
+
 WHO WROTE WHAT (read this first)
-- CLAUDE (an AI made by Anthropic) wrote the renderings of every book in this file, with their
+- CLAUDE (a LLM made by Anthropic) wrote the renderings of every book in this file, with their
   footnotes, following the conventions of Darwin Fish's translation as closely as possible. THEY ARE
   NOT DARWIN FISH'S TRANSLATION. He has not reviewed or approved them, and they must never be quoted
   or cited as his work. The exception is Jeremiah 42:20, which is Darwin Fish's own translation; a
@@ -143,7 +147,7 @@ CONTENTS
 
 ########################################################################
 BOOK: Isaiah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/isaiah/
 ########################################################################
 
@@ -5570,7 +5574,7 @@ Footnotes to Isaiah 66 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Jeremiah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him. EXCEPT Jeremiah 42:20, translated by Darwin Fish
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him. EXCEPT Jeremiah 42:20, translated by Darwin Fish
 Web page: https://holygods.org/jeremiah/
 ########################################################################
 
@@ -10017,7 +10021,7 @@ Footnotes to Jeremiah 52 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Lamentations
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/lamentations/
 ########################################################################
 
@@ -10765,7 +10769,7 @@ Footnotes to Lamentations 5 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Ezekiel
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/ezekiel/
 ########################################################################
 
@@ -13726,7 +13730,7 @@ Footnotes to Ezekiel 48 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Daniel
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/daniel/
 ########################################################################
 
@@ -14618,7 +14622,7 @@ Footnotes to Daniel 12 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Hosea
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/hosea/
 ########################################################################
 
@@ -15589,7 +15593,7 @@ Footnotes to Hosea 14 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Joel
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/joel/
 ########################################################################
 
@@ -15936,7 +15940,7 @@ Footnotes to Joel 3 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Amos
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/amos/
 ########################################################################
 
@@ -16659,7 +16663,7 @@ Footnotes to Amos 9 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Obadiah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/obadiah/
 ########################################################################
 
@@ -16797,7 +16801,7 @@ Footnotes to Obadiah 1 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Jonah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/jonah/
 ########################################################################
 
@@ -16954,7 +16958,7 @@ Footnotes to Jonah 4 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Micah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/micah/
 ########################################################################
 
@@ -17551,7 +17555,7 @@ Footnotes to Micah 7 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Nahum
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/nahum/
 ########################################################################
 
@@ -17836,7 +17840,7 @@ Footnotes to Nahum 3 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Habakkuk
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/habakkuk/
 ########################################################################
 
@@ -18141,7 +18145,7 @@ Footnotes to Habakkuk 3 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Zephaniah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/zephaniah/
 ########################################################################
 
@@ -18464,7 +18468,7 @@ Footnotes to Zephaniah 3 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Haggai
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/haggai/
 ########################################################################
 
@@ -18572,7 +18576,7 @@ Footnotes to Haggai 2 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Zechariah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/zechariah/
 ########################################################################
 
@@ -19197,7 +19201,7 @@ Footnotes to Zechariah 14 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Malachi
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/malachi/
 ########################################################################
 

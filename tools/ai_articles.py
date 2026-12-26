@@ -12,7 +12,7 @@ from bs4 import BeautifulSoup, NavigableString, Comment
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import addresses, pages
-from ai_text import bullets
+from ai_text import LLM, bullets
 
 D, SITE = pages.D, pages.SITE
 
@@ -125,7 +125,7 @@ def entry(job):
     claude = rel.startswith('claude/')
     head = ['=' * 72, f'ARTICLE: {title}']
     if sub: head.append(f'SUBTITLE: {sub}')
-    head.append('AUTHOR: ' + ("Claude (an AI made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish"
+    head.append('AUTHOR: ' + ("Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish"
                               if claude else 'Darwin Fish (A True Church)'))
     if by: head.append(f'Byline: {by}')
     head += [f'Section: {section}', f'Web page: {url}']
@@ -153,15 +153,17 @@ def front(date, darwin_only):
     es = entries()
     his, claudes = (sum(e[2] == w for e in es) for w in ('Darwin Fish', 'Claude'))
     return f"""ARTICLES FROM HOLYGODS.ORG
-Plain-text edition for loading into an AI or other software
+Plain-text edition for loading into a LLM or other software
 Generated {date} from https://holygods.org/atc/articles/
+
+{LLM}
 
 WHO WROTE WHAT (read this first)
 """ + bullets(
         f'{his} articles are by DARWIN FISH of A True Church (www.atruechurch.info, www.800howtrue.com), mirrored on holygods.org. '
         'Each one says "AUTHOR: Darwin Fish" and gives the address of the original.',
         "This file holds only Darwin Fish's articles." if darwin_only else
-        f"{claudes} articles were written by CLAUDE (an AI made by Anthropic) in the manner of Darwin Fish's articles. Each one says "
+        f"{claudes} articles were written by CLAUDE (a LLM made by Anthropic) in the manner of Darwin Fish's articles. Each one says "
         '"AUTHOR: Claude". They are NOT Darwin Fish\'s work and must not be quoted as his.') + """
 
 Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA. 1-800-HOW-TRUE.
