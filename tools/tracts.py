@@ -504,7 +504,7 @@ man=lambda x,y,s,c='#111':f'<g transform="translate({x} {y}) scale({s})" fill="{
 rays=lambda c,x=150,y=70,R=1500:''.join(f'<path stroke="none" fill="{c}" d="M{x} {y}L{x+R*math.cos(a/10*3.14159):.0f} {y+R*math.sin(a/10*3.14159):.0f}L{x+R*math.cos((a+.9)/10*3.14159):.0f} {y+R*math.sin((a+.9)/10*3.14159):.0f}Z"/>' for a in range(0,20,2))
 zig='M158 -4L112 62L142 60L104 122L118 118L84 160L172 84L142 88L190 28L160 32L186 -4Z'
 ART={
- 'repent-before-its-too-late':('#1d6fd6',rays('#4c97ee')+'<circle cx="150" cy="72" r="54" fill="#fff"/><path fill="none" stroke-width="7" d="M150 72V34M150 72L128 62"/><path fill="none" d="M150 22v9M150 113v9M200 72h-9M100 72h9"/><circle cx="150" cy="72" r="6" fill="#111"/>'),
+ 'repent-before-its-too-late':('#1d6fd6',rays('#4c97ee')+'<circle cx="150" cy="72" r="54" fill="#fff"/><path fill="none" stroke-width="7" d="M150 72L131 38M150 72L147 47"/><path fill="none" d="M150 22v9M150 113v9M200 72h-9M100 72h9"/><circle cx="150" cy="72" r="6" fill="#111"/>'),
  'jesus-god-is-to-be-feared':('#3b2a7a','<path fill="#55419f" d="M-5 30C40 0 70 40 110 20S200 0 230 24S290 10 310 26V-5H-5Z"/><path fill="#fff" d="'+zig+'"/><path fill="#111" d="M-5 145V122H40V104H62V128H96V112H120V145M190 145V118H214V100H240V126H270V110H305V145"/>'),
  'jesus-loves-people':('#ffd9e2',rays('#ffb4c5')+'<path fill="#e3172a" d="M150 126C84 84 84 46 104 30C124 16 146 28 150 48C154 28 176 16 196 30C216 46 216 84 150 126Z"/>'),
  'jesus-is-angry':('#e3172a',rays('#ff5a3c')+'<path fill="#ffe11a" d="'+zig+'"/>'),
@@ -533,7 +533,7 @@ col=['#ffe11a','#6cc6ff','#ff7a5c','#fff','#b6e36a','#ffc1d4']; h=[]
 for i,s in enumerate(allS):
     a=''
     if s['id'] in ART:
-        c,d=ART[s['id']]; a=f'<svg class="art" viewBox="0 0 300 140" preserveAspectRatio="xMidYMid {'slice' if s['id'] in SCENE else 'meet'}" aria-hidden="true"><rect x="-1200" width="2700" height="140" fill="{c}" stroke="none"/>{d}</svg>'
+        c,d=ART[s['id']]; a=f'<svg class="art" viewBox="0 0 300 140" preserveAspectRatio="xMidYMid {'slice' if s['id'] in SCENE else 'meet'}" aria-hidden="true"><rect x="-1200" y="-100" width="2700" height="340" fill="{c}" stroke="none"/>{d}</svg>'
     n=len(BeautifulSoup(s['b'],'html.parser').get_text()); x=sec(s,'pn'+(' wd' if n>300 else ''))
     h.append(x.replace('<section ',f'<section style="--c:{col[i%6]}" ',1).replace('>',f'>{a}',1))
 night='''<svg class="scene" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="800" height="1000" fill="#1d3f9e"/>'''+rays('#2c5bd0',400,420,1500)+f'''<g stroke="#111" stroke-width="7" stroke-linejoin="round"><path fill="#fff" d="M640 -20L560 170L622 160L520 400L700 130L636 142L730 -20Z"/><path fill="#fff" d="M130 -20L170 150L118 146L230 390L212 210L262 216L210 -20Z"/>
