@@ -86,7 +86,8 @@ puts every image out of date (a full redraw takes about five minutes).
 Public pages are the welcome page, the Articles list and everything on that list, and the pages in `EXTRA` in
 `tools/link_previews.py`: home, Books, About, and every book and chapter. The sitemap lists the same pages. Unlisted pages,
 redirects, the search page, the 404 page and the exact copies of Darwin's files (`tools/exact.py`) get no preview and are
-not in the sitemap.
+not in the sitemap. One exception: the Spanish pages (`UNLINKED` in `tools/link_previews.py`) get a preview, because Daniel
+shares their addresses by hand, and still are not in the sitemap.
 
 ## Translations in progress (`translations/`)
 
@@ -100,8 +101,9 @@ Genesis and John in Spanish (Daniel 2026-12-25), Claude's translation following 
 and are written by the same functions (`tools/pages.py`, with the Spanish words in `tools/spanish.py`); `tools/cachebust.py`
 runs both.
 
-- **Nothing links to them yet** (Daniel 2026-12-25). They say `noindex`, and they are not in the sitemap, the link previews,
-  the search data or the files for AI. When Daniel says to make them public: add them to `EXTRA` in `tools/link_previews.py`,
+- **Nothing links to them yet** (Daniel 2026-12-25). They say `noindex`, and they are not in the sitemap, the search data or the
+  files for AI. They do have link previews (Daniel 2026-12-26: a link he pasted showed none), as `UNLINKED` in
+  `tools/link_previews.py`. When Daniel says to make them public: move them from `UNLINKED` to `EXTRA` there,
   take the `noindex` line out of `tools/spanish.py`, and link them.
 - **The text** is `docs/data/spanish/<book>.json`, in the form of `docs/data/<book>.json`. A chapter can also have `tnotes`:
   the translator's own notes, which have letters (a, b, c) where Darwin's have numbers. Those files are written from the
