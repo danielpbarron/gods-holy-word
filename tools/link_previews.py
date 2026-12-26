@@ -7,7 +7,7 @@
 #                                                 (exit code 1 if there are any). Needs no browser.
 #
 # Run it after tools/cachebust.py whenever a page was added or changed, and commit docs/img/previews/ in the same push
-# (README, "Publishing"). Drawing is done by tools/link_previews_shoot.js (needs node, Playwright and the network, for the fonts).
+# (README, "Publishing"). Drawing is done by tools/link_previews_shoot.js, and tools/tract_previews.js for the tracts (needs node, Playwright and the network, for the fonts).
 #
 # Each image is docs/img/previews/<page>.jpg, and the page names it <page>.jpg?v=<hash>. The name stays the same, so that
 # a preview a chat app made or kept before a change still finds its picture (Daniel 2026-12-24: one posted just after a change
@@ -15,7 +15,7 @@
 # The hash covers the page's HTML (without these tags), its stylesheets
 # and the pictures they use, and its own pictures. So a change to style.css redraws every image. Most pictures
 # that look the same come out as the same bytes, which git stores once.
-import glob, hashlib, html, json, os, re, subprocess, sys, tempfile, urllib.parse
+import glob, hashlib, html, json, os, re, subprocess, sys, urllib.parse
 from bs4 import BeautifulSoup
 import addresses, exact
 
@@ -23,6 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 D = os.path.normpath(os.path.join(HERE, '..', 'docs'))
 OUT = os.path.join(D, 'img', 'previews')
 SHOOT = os.path.join(HERE, 'link_previews_shoot.js')
+SHOOT_TRACTS = os.path.join(HERE, 'tract_previews.js')
 SITE = 'https://holygods.org/'
 W, H = 1200, 630
 ARTICLES = 'atc/articles/index.html'
@@ -113,7 +114,7 @@ def file_hash(path):
 def page_hash(page):
     s = re.sub(r'\?v=[0-9a-f]+', '', strip(read(page)))
     h = hashlib.md5(s.encode())
-    h.update(file_hash(SHOOT).encode())   # the drawing's own style
+    h.update(file_hash(SHOOT_TRACTS if is_tract(page) else SHOOT).encode())   # the drawing's own style
     here = os.path.dirname(os.path.join(D, page))
     refs = re.findall(r'<link[^>]*href="([^"]+\.css)"', s) + re.findall(r'<img[^>]*src="([^"]+)"', s)
     deps = [os.path.normpath(os.path.join(here, urllib.parse.unquote(html.unescape(u)).split('?')[0])) for u in refs
@@ -220,18 +221,9 @@ def shoot(script, jobs):
     if jobs: subprocess.run(['node', script, D], input=json.dumps(jobs), text=True, check=True)
 
 
-def own_fonts(job):
-    """The tract designs each have fonts of their own, not the site's."""
-    return re.match(r'/tract/.', job['path']) and job['path'] != '/tract/index.html'
-
-
-def shoot_own_fonts(jobs):
-    """The same drawing without waiting for the site's fonts. It works on a copy because any change to the script itself
-    puts all the site's pictures out of date."""
-    s = open(SHOOT, encoding='utf-8').read(); t = re.sub(r'(?m)^const FONTS = \[.*\];$', 'const FONTS = [];', s)
-    assert s != t, 'the font list in link_previews_shoot.js has moved'
-    with tempfile.NamedTemporaryFile('w', suffix='.js', encoding='utf-8') as f:
-        f.write(t); f.flush(); shoot(f.name, jobs)
+def is_tract(page):
+    """The tract designs have looks and fonts of their own: tract_previews.js draws them, filling the picture."""
+    return bool(re.match(r'tract/[^/]+/index\.html$', page))
 
 
 def build(redraw=False, only=None):
@@ -250,8 +242,8 @@ def build(redraw=False, only=None):
             if redraw or not have(p) or read(p) != with_tags(p)]
     print(f'{len(public)} pages with a preview, {len(jobs)} images to draw')
     if jobs:
-        shoot(SHOOT, [j for j in jobs if not own_fonts(j)])
-        shoot_own_fonts([j for j in jobs if own_fonts(j)])
+        shoot(SHOOT, [j for j in jobs if not is_tract(j['path'][1:])])
+        shoot(SHOOT_TRACTS, [j for j in jobs if is_tract(j['path'][1:])])
     for p in chosen:
         t = with_tags(p)
         if t != read(p): write(p, t)
