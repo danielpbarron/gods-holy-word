@@ -59,7 +59,7 @@ P('and, ' + fq('I think that our understanding of Christian teaching has grown f
 Q(S('Genesis', 2, 21, 22))
 P('And God wrote the days of creation with His own finger:')
 Q(darwin('Exodus', 20, 11))
-P('See ' + BC('genesis-numbers', 'The Flood Was Real') + '.')
+P('See ' + BC('one-blood', 'From One Blood Every Nation', 'x-all-the-high-mountains') + '.')
 
 H('VII', '"It Doesn\'t Make Sense Anymore"')
 P('Asked about the order of God, she says,')

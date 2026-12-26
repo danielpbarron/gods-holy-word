@@ -29,7 +29,7 @@ P('But Scripture says angels did sin: "For if the God did not spare messengers w
 H('III', '"God Hates The White Man Too"')
 P('Peterson asks whether hating the white man is not hate. Tazaryach answers, ' + fq('Well, God hates the white man too.') + ' and points to Romans 9:13 and Malachi 1: "The Jacob I loved, and the Esau I hated" (' + r('Romans', 9, 13) + '). But Esau is not the white race. Scripture says who he is: "Now these are the generations of Esau, who is Edom" (' + r('Genesis', 36, 1) + '), and God "laid waste his mountains" (' + r('Malachi', 1, 3) + '). God does hate, but not by skin: "You hate all workers of iniquity" (' + r('Psalms', 5, 5) + '), of every nation. And He saves out of every nation too:')
 Q(darwin('Acts', 10, 34, 35))
-P('"And he made from one blood every nation of men" (' + r('Acts', 17, 26) + '). In heaven John saw "a great crowd which no one was able to number, out of every nation and tribes and peoples and tongues" (' + r('Revelation', 7, 9) + '). See ' + BC('pre-adamites', 'One Blood') + '.')
+P('"And he made from one blood every nation of men" (' + r('Acts', 17, 26) + '). In heaven John saw "a great crowd which no one was able to number, out of every nation and tribes and peoples and tongues" (' + r('Revelation', 7, 9) + '). See ' + BC('one-blood', 'From One Blood Every Nation') + '.')
 
 H('IV', '"God Only Loves The Children Of Israel"')
 P('Asked whether his God loves white people, Tazaryach says,')
