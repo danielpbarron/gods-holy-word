@@ -73,6 +73,10 @@ EPS = {   # key: (transcript address, how the episode is named)
  'obamacare': ('obamacare-is-subsidizing-orgies-yes', '“Obamacare is Subsidizing Orgies”'),
  'determinists': ('based-camp-19-can-determinists-believe', '“Can Determinists Believe in Free Will?”'),
  'midterms': ('midterms-became-a-referendum-on-the', '“Midterms Became a Referendum”'),
+ 'h3h3': ('h3h3s-biggest-mystery-who-was-watching', '“H3H3’s Biggest Mystery”'),
+ 'transhuman': ('the-mormon-transhumanist-movement', '“The Mormon Transhumanist Movement”'),
+ 'romance': ('romance-novels-wtf', '“Romance Novels WTF”'),
+ 'echo': ('how-online-echo-chambers-can-turn', '“How Online Echo Chambers Can Turn into Cults”'),
 }
 def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t)).strip()
 def _frag(words):
