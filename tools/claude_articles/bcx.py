@@ -7,7 +7,7 @@
 # A section heading has quotation marks only when it is something wrong that they say; a heading that is Scripture has none (Daniel 2026-12-25).
 # The words are copied from the transcripts as they stand. After building: clips.py (project files, basedcamp/articles/redo/) cuts the
 # audio and writes bc_times.json and play_clips.json, and check.py there checks every quote, reference and link.
-import os, re, sys, html as _h, json, urllib.parse
+import os, re, sys, html as _h, json, unicodedata, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bclib import *
 import bclib, common
@@ -38,9 +38,15 @@ EPS = {   # key: (transcript address, how the episode is named)
  'split': ('og-atheist-youtube-split-why-did', '“OG Atheist YouTube Split”'),
  'infants': ('new-science-men-should-raise-infants', '“New Science: Men Should Raise Infants”'),
  'trolling': ('the-left-discovers-trolling-trolling', '“The Left Discovers Trolling”'),
+ 'offices': ('roleplay-offices-with-fake-bosses', '“Roleplay Offices With Fake Bosses”'),
+ 'golden': ('the-islamic-golden-age-was-faked', '“The Islamic Golden Age Was Faked”'),
+ 'dating': ('bare-minimum-or-prince-treatment', '“New Trend: Boyfriends Acting Prissy”'),
+ 'conquest': ('the-conquistadors-did-not-go-far', '“The Conquistadors Did Not Go Far Enough”'),
+ 'numbers': ('genesis-random-numbers-map-directly', '“Genesis’ Random Numbers”'),
+ 'gay': ('updating-our-view-on-gay-is-it-a', '“Updating Our View On Gay”'),
  'rational': ('rationalist-civil-war-god-is-real', '“Rationalist Civil War”'),
 }
-def _norm(t): return re.sub(r'\s+', ' ', t).strip()
+def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t)).strip()
 def _frag(words):
     """The end of a link that scrolls to the words: a long quote is found by its first and last words."""
     if isinstance(words, tuple): return words
@@ -60,6 +66,9 @@ TP = 'https://technopuritan.com/'
 SUPP = 'technopuritan-supplemental/'
 T31 = (SUPP + '146-why-we-dont-believe-in-the-trinity-christ-as-gods-son-or-2/', 'Tract 31, technopuritan.com')
 T94 = (SUPP + '149-christianitys-atonement-problem-and-a-better-answer-episode/', '“Christianity’s Atonement Problem,” technopuritan.com')
+T26 = (SUPP + '131-which-books-of-the-new-testament-are-the-most-and-least-2/', 'Tract 26, technopuritan.com')
+T67 = (SUPP + '87-can-one-intentionally-build-a-religion-episode-transcript/', '“Can One Intentionally Build a Religion?” technopuritan.com')
+TELL = ('four-tellings/', '“Four Tellings,” technopuritan.com')   # their page of research behind Tract 26
 T27 = (SUPP + '134-miracles-virgin-birth-nah-were-here-for-jesus-teachings-2/', 'Tract 27, technopuritan.com')
 def _tp(page, words):
     f = _frag(words); f = f if isinstance(f, tuple) else (f,)
@@ -72,7 +81,7 @@ def S(ref, keep=(), label=None):
     """A Scripture quote from Darwin's translation where he has the book, otherwise Claude's rendering."""
     b, c, a, z = re.match(r'(.*) (\d+):(\d+)(?:-(\d+))?$', ref).groups()
     b2 = 'Psalms' if b == 'Psalm' else b; c, a, z = int(c), int(a), int(z or a)
-    n0 = len(common.ALL_NOTES)
+    n0 = len(common.ALL_NOTES); keep = [_norm(k) for k in keep]
     if b2 in ed.SLUG: q = darwin(b2, c, a, z, ref=label or ref)
     else: q = rendering('', b2, c, a, ref)
     left = []
