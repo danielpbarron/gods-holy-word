@@ -18,7 +18,7 @@ Q(web('faq/', 'God is a real, physical entity that humanity is in the process of
 P('In "Tract 1" he put it another way, that ' + inl('T1', 'we do not believe that one day man becomes God, but that one day man unites with a God that exists outside of time.', words='we do not believe that one day man becomes God') +
   ' But the God he means there is still one who is ' + inl('T1', 'subtly guiding its own manifestation') + ', and the later tracts say plainly that He is what man becomes. Either way, He is a God who had to be made.')
 
-H('II', 'Before Me No God Was Formed')
+H('II', 'From Everlasting To Everlasting')
 P('The Bible is indeed clear about this. God told Israel,')
 Q(S('Isaiah 43:10'))
 P('Their God is formed after man, and out of man. The God of the Bible says that no such God will ever be. He also says, "I am the first and I am the last, and besides me there are no Gods" (Isaiah 44:6). '
@@ -128,4 +128,4 @@ P('That Man is not one whom mankind will build. He has already come, and died, a
 Q(S('John 17:3'))
 P('"Little children, guard yourselves from the idols" (1 John 5:21). See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
-done('future-god', 'Let Us Make God In Our Image: Based Camp On God', 'Let Us Make God In Our Image', 'Based Camp Says God Is What Mankind Will Become')
+done('future-god', 'Before Me No God Was Formed: Based Camp On God', 'Before Me No God Was Formed', 'Based Camp Falsely Says God Is What Mankind Will Become')
