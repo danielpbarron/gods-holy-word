@@ -4,16 +4,19 @@
 # and quotes from Darwin's articles.
 # The order is Darwin's (Statement of Faith, VIII. The End; Blog7). What is Claude's own reading is marked so in the text.
 # The passages of section XV are in end_times_passages.py, the graphic is timeline.py, Darwin's words come from the mirror (darwin_quote.py).
-import os, re, sys
+import ast, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bcx import *
 import common, bclib, timeline
 from fslib import sq
-from darwin_quote import D, DI, cite
+from darwin_quote import D, DI, cite, NAMES
 from end_times_passages import LISTS, html as refs
 
 SLUG = 'end-times'
 UPDATED = 'December 26, 2026'
+# a link to one of Darwin's articles has the short name it has on the Articles list (Daniel), not the long title of its page
+NAMES.update({k.removesuffix('.html'): v for k, v in ast.literal_eval(re.search(
+    r'^LIST_TITLE = (\{.*?\})', open(f'{common.ROOT}/../tools/articles_index.py', encoding='utf-8').read(), re.M).group(1)).items()})
 OPEN = True   # the three points put to Darwin (the cleanup, Ezekiel 38-39, Elijah and the two witnesses) are still open
 
 COLOR = {'before': 'blue', 'first-half': 'orange', 'middle': '', 'coming': '', 'last-half': 'red', 'battle': '', 'cleanup': 'gray',
@@ -438,7 +441,7 @@ DARWIN = {
     'first-half': [cite('HebrewInsightsFromRevelation', 'ii-speculation-not-insight')],
     'middle': [cite('deception', 'i-via-satan'), cite('murray', 'iii-impregnation'), cite('westminster', 'xiii-false-antichrist')],
     'coming': [cite('statement', 'viii-the-end'), cite('blog7', None, 'Periodically, we are asked about the "Rapture" and the end times.'), cite('rejecttapes'), cite('rockwood', None, '7. The Rapture')],
-    'last-half': [cite('archivedblog', None, 'What Jesus addresses in Matthew 24:15-51 is the time of the "great tribulation"'), cite('hank', None, "XV. Hank's 144,000"), cite('breese', 'ii-lies-revelation-21-8-22-15'), cite('adventists', 'viii-false-mark'), cite('believers', 'xiv-what-about-the-future')],
+    'last-half': [cite('archivedblog', None, 'What Jesus addresses in Matthew 24:15-51 is the time of the "great tribulation"'), cite('hank', None, "XV. Hank's 144,000"), cite('breese', 'ii-lies-revelation-21-8-22-15'), cite('believers', 'xiv-what-about-the-future'), cite('adventists', 'viii-false-mark')],
     'battle': [cite('murray', 'iv-seventh-trumpet'), cite('statement', 'viii-the-end')],
     'cleanup': [cite('murray', 'iv-seventh-trumpet'), cite('harrybethel', 'iii-miscellaneous')],
     'thousand-years': [cite('hagee', 'ii-the-future'), cite('hell2', 'ii-temple-shame-service'), cite('churchofchrist', 'vii-according-to-coc-don-t-believe-the-word'), cite('adventists', 'vii-false-prophecy')],
@@ -452,6 +455,7 @@ for key, heading, rows in LISTS:
 
 # ---------------------------------------------------------------------------------------------------------------- the page
 STYLE = '''<style>
+.art h1.book,.art p.sub,.art .body .sec,.how{text-wrap:balance}.how a:last-child{white-space:nowrap}
 .how{font-family:var(--ui);color:var(--mute);text-align:center;margin-top:-6px}
 .sw{display:inline-block;width:12px;height:12px;margin-right:8px;background:var(--c)}.sw.ln{width:2px;height:16px;background:var(--ink);vertical-align:-3px}
 .open{border:2px dashed var(--mute);border-radius:var(--r);padding:12px 16px;margin:18px 0}.art .body .open p{margin:0}
