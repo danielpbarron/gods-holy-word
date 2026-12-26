@@ -15,7 +15,7 @@
 # The hash covers the page's HTML (without these tags), its stylesheets
 # and the pictures they use, and its own pictures. So a change to style.css redraws every image. Most pictures
 # that look the same come out as the same bytes, which git stores once.
-import glob, hashlib, html, json, os, re, subprocess, sys, urllib.parse
+import glob, hashlib, html, json, os, re, subprocess, sys, tempfile, urllib.parse
 from bs4 import BeautifulSoup
 import addresses, exact
 
@@ -32,8 +32,8 @@ EXTRA = ['home/index.html', 'english/index.html', 'about/index.html'] + [
     f'{book}/{c}index.html' for book, n in addresses.CHAPTERS.items() for c in ['', *(f'{i}/' for i in range(1, n + 1))]]
 
 # Pages that are shared by hand but linked from nowhere yet: the Spanish pages (Daniel 2026-12-26: a link he pasted had no
-# preview). They get a picture and tags like any public page, and stay out of pages(), so out of the sitemap.
-UNLINKED = ['espanol']
+# preview) and the tract designs (tools/tracts.py; shared by QR code). They get a picture and tags like any public page, and stay out of pages(), so out of the sitemap.
+UNLINKED = ['espanol', 'tract']
 
 BLOCK = re.compile(r'<!--lp-->.*?<!--/lp-->\n?', re.S)
 OLD_TAGS = re.compile(r'<meta (?:property="og:|name="twitter:)[^>]*>\n?')
@@ -216,6 +216,24 @@ def reminder():
     return f'{n} out of date: now run python3 tools/link_previews.py' if n else 'all up to date'
 
 
+def shoot(script, jobs):
+    if jobs: subprocess.run(['node', script, D], input=json.dumps(jobs), text=True, check=True)
+
+
+def own_fonts(job):
+    """The tract designs each have fonts of their own, not the site's."""
+    return re.match(r'/tract/.', job['path']) and job['path'] != '/tract/index.html'
+
+
+def shoot_own_fonts(jobs):
+    """The same drawing without waiting for the site's fonts. It works on a copy because any change to the script itself
+    puts all the site's pictures out of date."""
+    s = open(SHOOT, encoding='utf-8').read(); t = re.sub(r'(?m)^const FONTS = \[.*\];$', 'const FONTS = [];', s)
+    assert s != t, 'the font list in link_previews_shoot.js has moved'
+    with tempfile.NamedTemporaryFile('w', suffix='.js', encoding='utf-8') as f:
+        f.write(t); f.flush(); shoot(f.name, jobs)
+
+
 def build(redraw=False, only=None):
     public = previewed()
     slugs = [slug(p) for p in public]
@@ -232,7 +250,8 @@ def build(redraw=False, only=None):
             if redraw or not have(p) or read(p) != with_tags(p)]
     print(f'{len(public)} pages with a preview, {len(jobs)} images to draw')
     if jobs:
-        subprocess.run(['node', SHOOT, D], input=json.dumps(jobs), text=True, check=True)
+        shoot(SHOOT, [j for j in jobs if not own_fonts(j)])
+        shoot_own_fonts([j for j in jobs if own_fonts(j)])
     for p in chosen:
         t = with_tags(p)
         if t != read(p): write(p, t)

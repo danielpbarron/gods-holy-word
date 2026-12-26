@@ -8,6 +8,8 @@ import pages
 print('Scripture pages written:', pages.build())
 import spanish
 print('Spanish pages written:', spanish.build())
+import tracts
+print('tract designs written:', tracts.apply_all())
 import empty_quotes
 import exact
 print('pages with empty quote boxes removed:', empty_quotes.apply_all())
