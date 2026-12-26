@@ -44,6 +44,11 @@ EPS = {   # key: (transcript address, how the episode is named)
  'conquest': ('the-conquistadors-did-not-go-far', '“The Conquistadors Did Not Go Far Enough”'),
  'numbers': ('genesis-random-numbers-map-directly', '“Genesis’ Random Numbers”'),
  'gay': ('updating-our-view-on-gay-is-it-a', '“Updating Our View On Gay”'),
+ 'mormons': ('wait-are-we-mormons', '“Wait, Are We Mormons???”'),
+ 'vetting': ('our-insane-religious-beliefs-vetting', '“Our (Insane) Religious Beliefs”'),
+ 'hippy': ('avoiding-hippy-nonsense-when-searching', '“Avoiding Hippy Nonsense”'),
+ 'leave': ('why-people-leave-their-religion-and', '“Why People Leave Their Religion”'),
+ 'sneako': ('sneako-vs-reality-muslim-convert', '“Sneako vs Reality”'),
  'rational': ('rationalist-civil-war-god-is-real', '“Rationalist Civil War”'),
 }
 def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t)).strip()
