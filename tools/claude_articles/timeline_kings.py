@@ -32,17 +32,18 @@ Q(timeline.strip([
     Mark('Saul', 'year 3194', THREE, lane=2),
     Mark('The house of Yehvah', 'year 3278', THREE, off=8.4, left=True),
     Period('Saul, David And Solomon', 12, 'violet', '120 years', THREE, tops='344345545443'),
+    Fold(),
     Mark('Torn in two', 'about 3314', TORN),
     Period('The Kingdom Torn In Two', 16, 'violet', 'about 391 years', TORN, tops='4343343433434332'),
     Mark('Samaria falls', 'about 3572', TORN, off=-5.44, lane=2, left=True),
     Mark('Jerusalem burns', 'year 3705', BABYLON),
     Period('Babylon', 7, 'navy', '70 years', BABYLON, tops='2322322'),
+    Fold(),
     Mark('Cyrus', 'year 3775', RETURN, lane=2),
     Period('The Return, And On To Christ', 19, 'orange', '483 years', CHRIST, tops='3233232'),
     Mark('Christ', 'year 4258', CHRIST, left=True)],
     'The timeline from the judges to Christ',
-    'A column is about twenty-five years. For Saul, David and Solomon, and for Babylon, it is ten. How high the columns are means nothing. Each name leads to its section.',
-    sky=4, low=3))
+    'A column is about twenty-five years. For Saul, David and Solomon, and for Babylon, it is ten. How high the columns are means nothing. Each name leads to its section.'))
 
 # ------------------------------------------------------------------------------------------------------------ I
 H('I', 'The Judges')

@@ -27,15 +27,16 @@ Q(timeline.strip([
     Mark('Isaac', 'year 2178', SONS, lane=2),
     Period('Isaac, Jacob And Joseph', 13, 'aqua', '190 years', SONS, tops='43443'),
     Mark('Into Egypt', 'year 2368', EGYPT),
-    Period('Egypt', 29, 'yellow', '430 years', EGYPT, tops='34344334'),
+    Period('Egypt', 9, 'yellow', '430 years', EGYPT, tops='34344334'),
+    Fold(),
+    Period('Egypt', 20, 'yellow', '430 years', EGYPT, tops='43443343'),
     Mark('Moses', 'year 2718', EGYPT, off=-5.33, left=True),
     Mark('The law', 'year 2798', LAW, lane=2, left=True),
     Period('The Wilderness', 4, 'magenta', '40 years', LAW, tops='4344', right=True),
     Mark('The Jordan', 'year 2838', JOSHUA, left=True),
     Period('Joshua', 4, 'green', 'length not given', JOSHUA, tops='3434', kind='hollow')],
     'The timeline from Abram to Joshua',
-    'A column is about fifteen years, and in the wilderness it is ten. Hollow squares are a time whose length Scripture does not give. How high the columns are means nothing. Each name leads to its section.',
-    sky=4, low=3))
+    'A column is about fifteen years, and in the wilderness it is ten. Hollow squares are a time whose length Scripture does not give. How high the columns are means nothing. Each name leads to its section.'))
 
 # ------------------------------------------------------------------------------------------------------------ I
 H('I', 'The Call Of Abram')

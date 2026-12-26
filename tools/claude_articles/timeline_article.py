@@ -9,7 +9,7 @@ from bcx import *
 import common, bclib, timeline, passages
 from fslib import sq
 from darwin_quote import D, DI, cite, NAMES
-from timeline import P as Period, M as Mark, B as Bracket, G as Stretch
+from timeline import P as Period, M as Mark, B as Bracket, F as Fold, G as Stretch
 
 P = common.P   # a paragraph (timeline.py's P is Period here)
 PARTS = [('creation-to-babel', 'From Creation To Babel'), ('abram-to-joshua', 'From Abram To Joshua'), ('judges-to-christ', 'From The Judges To Christ'),

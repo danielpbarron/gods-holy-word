@@ -26,8 +26,10 @@ Q(timeline.strip([
     Mark('In the beginning'),
     Period('The Seven Days', 7, 'green', href=DAYS, tops='3'),
     Mark('The first sin', 'before the year 130', ADAM),
-    Period('From Adam To Noach', 33, 'violet', '1656 years', NOACH, tops='34344334'),
-    Mark('Hanoch taken', 'year 987', NOACH, off=-13),
+    Period('From Adam To Noach', 15, 'violet', '1656 years', NOACH, tops='34344334'),
+    Fold(),
+    Period('From Adam To Noach', 18, 'violet', '1656 years', NOACH, tops='43443343'),
+    Mark('Hanoch taken', 'year 987', NOACH, off=-13, lane=2),
     Mark('The flood', 'year 1656', FLOOD, left=True),
     Period('', 1, 'navy', tops='6', kind='flood'),
     Period('To Babel', 5, 'orange', '231 years', BABEL, tops='34'),
@@ -35,7 +37,7 @@ Q(timeline.strip([
     Period('To Abram', 4, 'orange', '191 years', ABRAM, tops='43'),
     Mark('Abram', 'year 2078', ABRAM, left=True)],
     'The timeline from creation to Babel and Abram',
-    'Eternity goes on past the edge. Each of the seven green columns is a day, and after them a column is about fifty years. How high the columns are means nothing. Each name leads to its section.', sky=4, low=2))
+    'Eternity goes on past the edge. Each of the seven green columns is a day, and after them a column is about fifty years. How high the columns are means nothing. Each name leads to its section.'))
 
 # ------------------------------------------------------------------------------------------------------------ I
 H('I', 'Before The Beginning')

@@ -13,7 +13,7 @@ P1, P2, P3, P4, P5, SUM = ('#' + x for x in ('i-from-creation-to-babel', 'ii-fro
 
 LINE = [
     Stretch('Creation to Babel', P1, [
-        Period('Eternity', 4, 'aqua', '', P1, tops='4545', ever=True),
+        Period('', 4, 'aqua', href=P1, tops='4545', ever=True),   # no name (Daniel 2026-12-26: "it didn't need to label the eternity before creation")
         Mark('In the beginning', '', P1, lane=1),
         Period('', 1, 'green', href=P1, tops='3'),
         Period('Before the flood', 16, 'violet', '', P1, tops='3434433433443434'),
@@ -37,14 +37,15 @@ LINE = [
         Mark('Christ', 'year 4258', P4),
         Period('', 1, 'blue', href=P4, tops='5'),
         Mark('Revelation is written', '', P4, lane=2),
-        Period('Until now', 11, 'blue', '', P4, tops='43434343434', kind='hollow'),
+        Period('Until now', 13, 'blue', '', P4, tops='4343434343434', kind='hollow'),
         Bracket('We are somewhere in here', 3, off=-3, lane=3, open='right', right=True)]),
     Stretch('The end', P5, [
         Bracket('', 1, lane=3, open='left'),
+        Mark('The seven years begin', '', P5),   # Daniel 2026-12-26: "a dividing line for the start of the seven years"
         Period('Seven years', 1, 'red', '', P5, tops='4', lane=1),
-        Mark('The Lord comes', '', P5),
+        Mark('The Lord comes', '', P5, lane=1),
         Period('', 1, 'red', href=P5, tops='5'),
-        Mark('The battle', '', P5, lane=1),
+        Mark('The battle', '', P5, lane=2),
         Period('The cleanup', 1, 'gray', '', P5, tops='3', kind='hollow', lane=2),
         Period('The thousand years', 10, 'yellow', '', P5, tops='2323323232'),
         Period('A little time', 1, 'gray', '', P5, tops='3', kind='hollow', lane=1, right=True),
@@ -52,7 +53,7 @@ LINE = [
         Period('Eternity', 5, 'aqua', '', P5, tops='45454', on=True)])]
 
 # ------------------------------------------------------------------------------------------------------------ the beginning
-Q(timeline.small(LINE, [('Eternity', 'Eternity'), ('In the beginning', 'Creation'), ('The flood', 'Flood'), ('The law', 'The law'), ('Christ', 'Christ'), ('Eternity', 'Eternity')],
+Q(timeline.small(LINE, [('In the beginning', 'Creation'), ('The flood', 'Flood'), ('The law', 'The law'), ('Christ', 'Christ'), ('The seven years begin', 'Seven years'), ('Eternity', 'Eternity')],
                  'The whole timeline, small'))
 Q(S('Isaiah 41:4', keep=['Compare Revelation 1:17']))
 P('Scripture tells the whole of time. Time begins on the day God created the heavens and the earth, and it goes on past the day when they are burned up, to an eternity without end. Before creation is also eternity, and it has no beginning. He is God through all of it:')
