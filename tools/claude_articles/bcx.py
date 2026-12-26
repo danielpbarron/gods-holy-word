@@ -65,6 +65,8 @@ EPS = {   # key: (transcript address, how the episode is named)
  'demons': ('we-created-demons-for-our-children', '“We Created Demons for Our Children”'),
  'sweden': ('swedens-pronatalism-fails-just-like', '“Sweden’s Pronatalism Fails”'),
  'alpine': ('new-trend-alpine-divorce-men-learn', '“New Trend: Alpine Divorce”'),
+ 'exorcism': ('exorcisms-up-10x-over-decade-were', '“Exorcisms Up 10X Over Decade”'),
+ 'noticing': ('the-noticing-intensifies-i-wish-i', '“The Noticing Intensifies”'),
  'rational': ('rationalist-civil-war-god-is-real', '“Rationalist Civil War”'),
 }
 def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t)).strip()
