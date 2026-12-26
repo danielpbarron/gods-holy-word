@@ -55,18 +55,20 @@ Q(D('statement', 'viii-the-end', 'There is yet to occur on this earth a certain 
 Q(timeline.strip([
     timeline.B('We are somewhere in here', 15),
     timeline.P('Before The Seven Years', 8, 'blue', 'length not given', '#' + SECTION['before'], tops='34343443', kind='hollow', start=True),
+    timeline.M('The seven years begin', href='#' + SECTION['first-half'], lane=2),   # Daniel 2026-12-26: "a dividing line for the start of the seven years"; under the bracket's words
     timeline.P('First 3½ Years', 7, 'orange', '42 months', '#' + SECTION['first-half'], tops='3434343'),
     timeline.M('Man of sin revealed, the Lord comes for His own', href='#' + SECTION['middle']),
     timeline.P('Last 3½ Years', 7, 'red', '42 months', '#' + SECTION['last-half'], tops='5454545'),
     timeline.M('The battle', href='#' + SECTION['battle']),
     timeline.P('The Cleanup', 7, 'gray', 'length not given', '#' + SECTION['cleanup'], tops='32', kind='hollow'),
+    timeline.F(),   # a phone goes on in a second row here
     timeline.M('New heavens and a new earth', href='#new-heavens-and-a-new-earth'),
     timeline.P('The Thousand Years', 13, 'yellow', '1000 years', '#' + SECTION['thousand-years'], tops='32', gap=True),
-    timeline.P('A Little Time', 9, 'gray', 'length not given', '#' + SECTION['final-battle'], tops='43', kind='hollow'),
+    timeline.P('A Little Time', 7, 'gray', 'length not given', '#' + SECTION['final-battle'], tops='43', kind='hollow'),
     timeline.M('Final battle, the burning, the great white throne', href='#' + SECTION['throne']),
     timeline.P('Eternity', 8, 'aqua', 'no end, with new heavens and a new earth again', '#' + SECTION['eternity'], tops='45', on=True)],
     'The timeline of the end', "Filled squares are a time whose length Scripture gives, hollow squares a time whose length it doesn't. "
-    'Nothing is to scale, and the height of the columns means nothing. Each name leads to its section.', sky=5, low=4))
+    'Nothing is to scale, and the height of the columns means nothing. Each name leads to its section.'))
 P('Some say that all of this has already happened, and some say that it never will, because it is only a picture of something else. Paul already knew men of the first kind, '
   + sq('who concerning the truth missed the mark, saying the resurrection has already happened, and they overthrow the faith of some', '2 Timothy', 2, 18) + '. Darwin answers such people,')
 Q(D('churchofchrist', 'viii-lies-about-the-devil', 'Please read Revelation chapters 6-20. It should be quite evident that these things have not taken place (if you take it simply for what it says), '
