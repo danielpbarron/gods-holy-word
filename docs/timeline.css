@@ -1,7 +1,7 @@
 /* The block timeline (tools/claude_articles/timeline.py), after the look of a picture Daniel sent (2026-12-26): small colored
    squares on a thin line, one color for each period, names under it, upright lines for single events.
    The hues were tested in the order they stand in, by day and by night, for readers who don't see all colors. */
-.tl{--t:17px;margin:26px 0 30px}
+.tl{--t:17px;margin:26px 0 30px;overflow-wrap:normal}
 .tl-box{container-type:inline-size;padding:16px 18px;border-radius:var(--r);background:var(--ground);overflow:hidden;color:var(--ink);font:600 13px/var(--t) var(--ui);
 --ground:var(--paper);--line:light-dark(#9db2cc,#5a4a78)}
 .tl.dark .tl-box{color-scheme:dark;--ink:#eef3fb;--mute:#aab8cf;--ground:#0f1a2b;--line:#3a5078}
@@ -11,7 +11,7 @@
 .tl-gray{--c:light-dark(#77859a,#8f83a6)}
 /* the squares: the bottom row in full color, the rows above it quieter */
 .tl svg{display:block;width:100%;height:auto;overflow:visible}
-.tl svg.stand{display:none}
+.tl .more{display:none}
 .tl path{fill:var(--c)}
 .tl path.b{fill:color-mix(in oklab,var(--c) 70%,var(--ground))}
 .tl .tl-hollow path{fill:none;stroke:var(--c);stroke-width:9}
@@ -28,35 +28,60 @@
 .tl-n.right{left:auto;right:calc(100% - var(--x) - var(--w))}
 .tl-m{position:absolute;left:var(--x);top:calc(var(--l)*var(--t));bottom:0;margin-left:-1px;border-left:2px solid var(--ink);padding-left:6px;line-height:14px;white-space:nowrap}
 .tl-m.left{left:auto;right:calc(100% - var(--x));border-left:0;border-right:2px solid var(--ink);padding:0 6px 0 0;margin:0 -1px 0 0;text-align:right}
+.tl .tl-m.bare{border:0;padding:0;margin:0}
 .tl-b{position:absolute;left:var(--x);width:var(--w);top:calc(var(--l)*var(--t));white-space:nowrap;line-height:14px;font-weight:400;font-style:italic}
-.tl-b.right span{float:right}
+.tl-b.right span{float:right;margin-right:6px}
 .tl-b::after{content:"";display:block;clear:both;height:8px;border:2px solid var(--mute);border-bottom:0;transform:translateY(5px)}
 .tl-b.open-right::after{border-right:0}.tl-b.open-left::after{border-left:0}
 .tl-b span:empty{display:block;height:14px}
 .tl figcaption{margin:8px 2px 0;font:400 15px/1.45 var(--ui);color:var(--mute)}
 /* the whole line: its stretches side by side */
-.tl-line{display:flex}
-.tl-g{flex:var(--n) 1 0;display:flex;flex-direction:column}
-.tl-h{order:3;margin-right:7px;padding-top:5px;border-top:2px solid var(--line)}
+.all .tl-line{display:flex}
+.all .tl-g{flex:var(--n) 1 0;display:flex;flex-direction:column}
+.tl-h{order:3;margin-right:6px;padding-top:5px;border-top:2px solid var(--line);white-space:nowrap}
 .tl-g:last-child .tl-h{margin-right:0}
-@media(min-width:1000px){.tl.all{width:min(100vw - 32px,1068px);margin-left:calc(50% - min(50vw - 16px,534px))}}
-@media(max-width:999px){
-.tl-line{flex-wrap:wrap;gap:14px 0;--b:min(17px,100cqw/var(--most))}
-.tl-g{flex:none;width:calc(var(--n)*var(--b));--low:var(--own)}
-.tl-h{order:0;border:0;margin:0 0 4px;padding:0;color:var(--mute);white-space:nowrap}
+@media(min-width:1100px){.tl.all{width:1068px;margin-left:calc(50% - 534px)}}
+@media(max-width:1099px){
+.all .tl-line{flex-wrap:wrap;gap:14px 0;--b:min(17px,100cqw/var(--most))}
+.all .tl-g{flex:none;--low:var(--own)}.all .tl-row{width:calc(var(--n)*var(--b))}
+.tl-h{order:0;border:0;margin:0 0 4px;padding:0 10px 0 0;color:var(--mute)}
 }
-/* a single stretch: a name keeps to its own period, and an event's words end where the next line starts */
-.one .tl-n{white-space:normal;max-width:calc(var(--w) - 6px)}
-.one .tl-m{white-space:normal;width:var(--w)}
-/* on a phone it stands up: squares down the left, the names beside them, events as level lines */
+@media(max-width:699px){.all .tl-box{padding:14px}}
+@media(max-width:389px){.all .tl-y{display:none}}
+@media(max-width:479px){.all .tl-b.right span{float:left}}
+/* the whole line shrunk to the width of the page: a few words over very small squares */
+.tl.small{margin-top:10px}
+.small .tl-box{padding:12px 16px 16px}
+.small .tl-row{margin-bottom:0}
+.small .tl-m{margin-left:0;border-left-width:1px;padding-left:4px}
+.small .tl-m.left{margin-right:0;border-right-width:1px;padding-right:4px}
+@media(min-width:700px){.small .tl-row{--sky:1}.small .tl-m{top:0}}
+@media(max-width:699px){.small .tl-box{padding:10px 14px 14px;font-size:12px}}
+/* a single stretch. Its words take the height they need: a grid with the events' words over the squares and the names under them, all in one
+   column and moved to their place from the left. --x and --w are the place and the width in the whole line, --p and --q in a phone's row. */
+.one .tl-line{display:grid;grid-template:var(--all)/100%;--b:calc(100cqw/var(--cols))}
+.one .tl-g{display:contents}.one .tl-g>*{grid-column:1;--at:var(--x);--room:var(--w)}
+.one svg{grid-row:sq;margin-left:var(--s);width:var(--v)}
+.one .tl-n,.one .tl-m,.one .tl-b{position:relative;left:auto;right:auto;top:auto;bottom:auto;white-space:normal;margin:0 0 0 var(--at)}
+.one .tl-n{width:max-content;max-width:calc(var(--room) - 6px);padding-top:calc(5px + var(--l)*var(--t))}
+.one .tl-n.last{max-width:calc(var(--room) + 10px)}
+.one .tl-n.right{justify-self:end;max-width:none;white-space:nowrap;margin:0 calc(100% - var(--at) - var(--room)) 0 0;padding-right:7px;text-align:right}
+.one .tl-n.again{display:none}
+.one .tl-m{width:calc(var(--room) - 4px);border:0;padding:0 0 5px 7px}
+.one .tl-m.left{border:0;padding:0 7px 5px 0;margin-left:calc(var(--at) - var(--room) + 4px)}
+.one .tl-m::before{content:"";position:absolute;left:-1px;top:0;bottom:calc((var(--rows) + .18)*var(--b)*-1);border-left:2px solid var(--ink)}
+.one .tl-m.left::before{left:auto;right:-1px}
+.one .tl-b{width:var(--room);white-space:nowrap;padding-bottom:9px}.one .tl-b span{padding-left:clamp(0px,100% - 11em,7px)}   /* no room is lost where the bracket is hardly wider than its words */
+@media(min-width:700px) and (max-width:789px){.one .tl-y{display:none}}
+/* on a phone it goes on in rows, each from left to right */
 @media(max-width:699px){
-.one{--b:12px;--side:calc(var(--rows)*var(--b) + 16px)}.one .tl-box{font-size:15px;line-height:19px}
-.one svg.lie{display:none}.one svg.stand{display:block;width:calc(var(--rows)*var(--b) + 2px);height:calc(var(--cols)*var(--b))}
-.one .tl-row{padding:0;margin:0}
-.one .tl-n{left:var(--side);right:0;top:var(--x);max-width:none;padding-top:4px}
-.one .tl-m{left:0;right:0;width:auto;top:auto;bottom:calc(100% - var(--x));margin:0 0 -1px;border-left:0;border-bottom:2px solid var(--ink);padding:0 20px 4px var(--side)}
-.one .tl-m{line-height:18px}.one small{display:inline-block;font-size:14px}
-.one .tl-b{left:auto;right:0;width:auto;top:calc(var(--x) + 4px);height:calc(var(--w) - 8px);padding-right:16px}
-.one .tl-b span{position:relative;top:40%}
-.one .tl-b::after{position:absolute;right:0;top:0;bottom:0;width:8px;height:auto;transform:none;border:2px solid var(--mute);border-left:0}
+.one .tl-line{display:block;--b:min(17px,100cqw/var(--most))}
+.one .tl-g{display:grid;grid-template:var(--own)/100%;width:calc(var(--n)*var(--b))}.one .tl-g+.tl-g{margin-top:18px}
+.one .tl-g>*{--at:var(--p);--room:var(--q)}
+.one svg{margin:0;width:100%}.one .more{display:inline}
+.one .tl-n.last{max-width:calc(var(--room) - 6px)}.one .tl-n.end{max-width:calc(100cqw - var(--at))}
+.one .tl-m.end{width:calc(100cqw - var(--at))}
+.one .tl-n.again{display:block;color:var(--mute);font-weight:400}
 }
+@media(max-width:389px){.one .tl-y{display:none}}
+@media(max-width:340px){.one .tl-box,.all .tl-box{font-size:12px}.one small,.all small{font-size:11px}}

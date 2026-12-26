@@ -178,8 +178,8 @@ def merge_same_notes():
     ALL_NOTES[:] = kept; sections[:] = [body]
 
 def whole_range(html):
-    """A reference link covers its whole range (Daniel): "<a>Romans 8:29</a>-30" becomes "<a>Romans 8:29-30</a>"."""
-    html = re.sub(r'(<a class="ref"[^>]*>[^<]*\d)</a>([-–]\d+)(?![\d:])', r'\1\2</a>', html)
+    """A reference link covers its whole range (Daniel): "<a>Romans 8:29</a>-30" becomes "<a>Romans 8:29-30</a>", and "<a>1 Samuel 5:6</a>-6:12" becomes "<a>1 Samuel 5:6-6:12</a>"."""
+    html = re.sub(r'(<a class="ref"[^>]*>[^<]*\d)</a>([-–]\d+(?::\d+)?)(?![\d:])', r'\1\2</a>', html)
     # "Mark 11:14, 20": a further verse after a comma gets its own link, to that verse (Daniel)
     pat = re.compile(r'(<a class="ref" href="([^"#]*#[a-z0-9-]+-\d+)-\d+"[^>]*>[^<]*\d</a>, ?)(\d+(?:[-–]\d+)?)(?![\d:]|\s+[A-Z])')
     while True:
