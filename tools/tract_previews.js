@@ -1,0 +1,58 @@
+// Draws the link preview images of the tract designs for tools/link_previews.py. Unlike the site's other previews (a printed
+// sheet on a desk), the design fills the picture edge to edge and the whole title shows (Daniel 2026-12-26: "KILLS!" was cut off).
+//   node tract_previews.js <docs folder>     jobs on stdin: [{"path": "/tract/comic/index.html", "out": "/…/x.jpg"}]
+// Each page is opened in a window the shape of the picture, with the few rules below for that shape. A new design needs its own
+// line here. Changing this file redraws only the tracts' pictures.
+const fs = require('fs'), http = require('http'), path = require('path');
+const { chromium } = require('playwright');
+const W = 800, H = 420, SCALE = 1.5;   // 1200 x 630
+const SHAPE = {
+  poster: 'header{height:420px;min-height:0;padding:0 24px 18px!important}h1{margin:0}h1 a{display:flex;justify-content:space-between;transform:scaleY(1.45);transform-origin:0 0;margin-top:-8px}h1 span{font-size:157px!important;line-height:1.2}header p{font-size:32px}header p+p{font-size:21px;margin-top:2px}',
+  mountain: 'header{height:420px;min-height:0;padding:14px 20px 12px}.scene{inset:auto 0 -150px;height:570px}h1{font-size:128px;line-height:1.05;padding:0;white-space:nowrap}h1 span{display:inline}header p{font-size:23px}',
+  scroll: '.roll{padding:14px 0;width:800px}.skin{flex:1;width:auto!important;padding:0}.text{width:auto;columns:auto;column-width:auto;margin:0;height:100%;overflow:hidden}.start{height:392px;padding:0;gap:4px}.name{font-size:104px;line-height:1.15}h1{font-size:94px;line-height:1}h1 span{display:inline}.start p{font-size:21px}',
+  cards: '.first{height:420px;min-height:0;padding:0 44px;gap:18px}h1{font-size:142px;line-height:.95}.first p{font-size:24px}.first p+p{font-size:19px}.first .in{gap:4px}',
+  list: 'header{padding:18px 0 0}.w{padding:0 36px;max-width:none}h1{font-size:158px;margin-bottom:22px}header p{font-size:26px}header p+p{font-size:20px}.all,main,footer{display:none}',
+  newspaper: '.pg{height:420px;padding:16px 30px;overflow:hidden}header{padding:20px 0 24px}h1{font-size:168px;line-height:.86;padding-bottom:.13em}h1 span{display:block!important}header p{font-size:27px}header p+p{font-size:19px;margin-top:2px}main{display:none}',
+  stone: 'body{padding:14px 40px 0!important}header{height:460px;min-height:0!important;max-width:none!important;gap:12px!important;padding:26px 30px 60px!important;border-radius:50% 50% 0 0/34% 34% 0 0!important}h1{font-size:138px;line-height:.95}header p{font-size:23px}header p+p{font-size:18px;margin-top:2px}',
+  road: 'header{height:420px;min-height:0;padding:20px 0 0}.gan{max-width:660px}.brd{padding:16px 16px 14px}h1{font-size:126px;line-height:.95}header p{font-size:23px;margin-top:2px}header p+p{font-size:18px}.gan:before,.gan:after{top:-30px;bottom:-60px}',
+  neon: 'header{height:420px;min-height:0;padding:0 18px;gap:14px}h1{font-size:150px;line-height:1.02}header p{font-size:24px}header p+p{font-size:18px;margin-top:2px}h1 span{animation:none!important}main{visibility:hidden}',
+  letter: 'body{padding:0;--l:36px}header.sheet{max-width:none;margin:0;transform:none!important}.in{padding:0 30px 0 84px!important;min-height:0!important;height:440px}h1{font-size:150px;height:324px;padding:14px 0 6px}header p{font-size:27px}header p+p{font-size:21px}',
+  chat: 'body{padding:0;background:#fff}main{visibility:hidden}.ph{max-width:none;margin:0;border-radius:0;box-shadow:none}.bar{padding:6px 0 5px}.av{width:38px;height:38px}.av svg{width:21px}.th{padding:12px 30px}h1{margin-bottom:0}h1 span{font-size:112px}.first{position:absolute;left:30px;top:236px;max-width:320px}.first p{max-width:none!important;font-size:22px!important}.first p+p{font-size:18px!important}',
+  comic: 'body{padding:8px}header{height:404px!important;min-height:0;padding:0}.pow{position:absolute;inset:4px 40px 46px;width:auto!important;margin:0;padding:0!important}h1{font-size:158px;line-height:.86;-webkit-text-stroke-width:16px;transform:rotate(-5deg)}.cap{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:5px 16px;font-size:22px}.cap p{display:inline-block}.cap p+p{font-size:17px;margin-left:9px}',
+};
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml' };
+(async () => {
+  const docs = path.resolve(process.argv[2]), jobs = JSON.parse(fs.readFileSync(0, 'utf8')), failed = [];
+  const server = http.createServer((q, r) => {
+    const f = path.join(docs, decodeURIComponent(q.url.split('?')[0]));
+    if (!f.startsWith(docs + path.sep) || !fs.existsSync(f) || !fs.statSync(f).isFile()) { r.writeHead(404); return r.end(); }
+    r.writeHead(200, { 'Content-Type': TYPES[path.extname(f).toLowerCase()] || 'application/octet-stream' });
+    fs.createReadStream(f).pipe(r);
+  });
+  await new Promise(ok => server.listen(0, '127.0.0.1', ok));
+  const browser = await chromium.launch({ args: ['--font-render-hinting=none', '--disable-lcd-text'] });
+  const context = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: SCALE, reducedMotion: 'reduce' });
+  await Promise.all(jobs.map(async job => {
+    const name = job.path.split('/')[2], page = await context.newPage();
+    try {
+      if (!SHAPE[name]) throw new Error('no line for this design in tract_previews.js');
+      await page.goto(`http://127.0.0.1:${server.address().port}${job.path}`, { waitUntil: 'load' });
+      await page.addStyleTag({ content: '::-webkit-scrollbar{display:none}a{text-decoration-line:none!important}' + SHAPE[name] });
+      const wrong = await page.evaluate(async () => {
+        await document.fonts.ready;
+        const h = document.querySelector('h1'), font = getComputedStyle(h).fontFamily.split(',')[0];
+        if (!(await document.fonts.load(`${getComputedStyle(h).fontWeight} 40px ${font}`)).length) return 'the font did not load';
+        await new Promise(ok => requestAnimationFrame(() => requestAnimationFrame(ok)));
+        for (const s of [...h.querySelectorAll('span'), ...document.querySelectorAll('p')].slice(0, 4)) {
+          const g = document.createRange(); g.selectNodeContents(s); const b = g.getBoundingClientRect();
+          if (b.left < 0 || b.right > innerWidth || b.bottom > innerHeight + 4) return `"${s.textContent}" runs off the picture`;
+        }
+      });
+      if (wrong) throw new Error(wrong);
+      await page.screenshot({ path: job.out, type: 'jpeg', quality: 86, animations: 'disabled' });
+    } catch (e) { failed.push(`${job.path}: ${e.message.split('\n')[0]}`); }
+  }));
+  await browser.close(); server.close();
+  console.log(`drawn ${jobs.length - failed.length} of ${jobs.length} tracts`);
+  if (failed.length) { console.error('Not drawn:\n' + failed.join('\n')); process.exit(1); }
+})();

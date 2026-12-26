@@ -95,7 +95,7 @@ shares their addresses by hand, and still are not in the sitemap.
 `docs/atc/tract/index.html`; change the words there only. The table `TOPIC` says which article each statement leads to.
 `docs/tract/index.html` lists them by hand. `tools/tract_codes.py` draws the QR codes, each in its tract's style, and
 `tools/tract_pictures.py` the pictures (after a change of a design's look). People have the codes saved on their phones, so the
-addresses must never change.
+addresses must never change. `tools/tract_previews.js` holds how each design is laid out in its link preview; a new design needs a line there.
 
 ## Translations in progress (`translations/`)
 
