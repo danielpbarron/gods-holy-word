@@ -71,6 +71,7 @@ EPS = {   # key: (transcript address, how the episode is named)
  'gamers': ('everyone-is-wrong-about-pragmata', '“Everyone Is Wrong About Pragmata”'),
  'babies': ('whos-killing-more-babies-us-or-catholics', '“Who’s Killing More Babies”'),
  'obamacare': ('obamacare-is-subsidizing-orgies-yes', '“Obamacare is Subsidizing Orgies”'),
+ 'determinists': ('based-camp-19-can-determinists-believe', '“Can Determinists Believe in Free Will?”'),
  'midterms': ('midterms-became-a-referendum-on-the', '“Midterms Became a Referendum”'),
 }
 def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t)).strip()
