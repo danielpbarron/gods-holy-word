@@ -68,7 +68,8 @@ TEACHERS={'James Dobson':'dobson/','John MacArthur':'macarthur/','Greg Laurie':'
  'Fred Phelps':'godhatesphelps/','Steven Anderson':'stevenanderson/','John Hagee':'hagee/','T.D. Jakes':'jakes/','Tony Evans':'evans/',
  'David Jeremiah':'drjeremiah/','Jack Hayford':'hayford/','David Cloud':'cloud/','J. Vernon McGee':'mcgee/','Ray Comfort':'raycomfort/',
  'Les Feldick':'feldick/','Joel Osteen':'joelosteen/','Hank Hanegraaff':'hank/','Paul Chappell':'chappell/','Rick Warren':'rickwarren/',
- 'Charles <b>Spurgeon</b>':'spurgeon/','Early Church Fathers':'earlychurchfathers/'}
+ 'Charles <b>Spurgeon</b>':'spurgeon/','Early Church Fathers':'earlychurchfathers/',
+ 'Chuck Swindoll':'../claude/swindoll/','TBN':'../claude/tbn/','CBN':'../claude/cbn/'}   # written by Claude
 def topic(key,html): return f'<a class="h" href="../../{A}{TOPIC[key]}">{html}</a>'
 def problems():
     """Statements without an article, and links whose page or place on the page is gone."""
@@ -110,7 +111,7 @@ for p in panels:
 for name,to in TEACHERS.items():
     b=panels[-1][-1]['b']
     if b.count(name)!=1: sys.exit(f'tools/tracts.py: {name} is not in the tract once')
-    panels[-1][-1]['b']=b.replace(name,f'<a class="who" href="../../{A}{to}">{name}</a>')
+    panels[-1][-1]['b']=b.replace(name,f'<a class="who" href="../../{(A+to).replace(A+"../","")}">{name}</a>')
 aside=soup.select_one('aside.correction p').decode_contents()
 foot='<footer><p>'+aside+'</p><p>A True Church · <a href="../../atc/TRACT.pdf">The printed tract (PDF)</a></p></footer>'
 H1='<h1>'+topic('JESUS KILLS!','<span>JESUS</span> <span>KILLS!</span>')+'</h1>'
