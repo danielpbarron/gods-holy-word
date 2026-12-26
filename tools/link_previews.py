@@ -32,8 +32,8 @@ EXTRA = ['home/index.html', 'english/index.html', 'about/index.html'] + [
     f'{book}/{c}index.html' for book, n in addresses.CHAPTERS.items() for c in ['', *(f'{i}/' for i in range(1, n + 1))]]
 
 # Pages that are shared by hand but linked from nowhere yet: the Spanish pages (Daniel 2026-12-26: a link he pasted had no
-# preview). They get a picture and tags like any public page, and stay out of pages(), so out of the sitemap.
-UNLINKED = ['espanol']
+# preview) and the tract designs (tools/tracts.py; shared by QR code). They get a picture and tags like any public page, and stay out of pages(), so out of the sitemap.
+UNLINKED = ['espanol', 'tract']
 
 BLOCK = re.compile(r'<!--lp-->.*?<!--/lp-->\n?', re.S)
 OLD_TAGS = re.compile(r'<meta (?:property="og:|name="twitter:)[^>]*>\n?')

@@ -86,8 +86,15 @@ puts every image out of date (a full redraw takes about five minutes).
 Public pages are the welcome page, the Articles list and everything on that list, and the pages in `EXTRA` in
 `tools/link_previews.py`: home, Books, About, and every book and chapter. The sitemap lists the same pages. Unlisted pages,
 redirects, the search page, the 404 page and the exact copies of Darwin's files (`tools/exact.py`) get no preview and are
-not in the sitemap. One exception: the Spanish pages (`UNLINKED` in `tools/link_previews.py`) get a preview, because Daniel
+not in the sitemap. One exception: the Spanish pages and the tract designs (`UNLINKED` in `tools/link_previews.py`) get a preview, because Daniel
 shares their addresses by hand, and still are not in the sitemap.
+
+## The tract designs (`tract/`)
+
+`docs/tract/<name>/` are six designs of the tract, written by `tools/tracts.py` (run by `cachebust.py`) from the words of
+`docs/atc/tract/index.html`; change the words there only. The table `TOPIC` says which article each statement leads to.
+`docs/tract/index.html` lists them by hand. `tools/tract_pictures.py` draws the QR codes and pictures (after a change of a
+design's look: `--looks`). People have the codes saved on their phones, so the addresses must never change.
 
 ## Translations in progress (`translations/`)
 
