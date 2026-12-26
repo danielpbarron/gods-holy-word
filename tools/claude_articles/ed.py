@@ -11,7 +11,7 @@ def passage(book, ch, v1, v2=None):
     v2=v2 or v1; s=doc(SLUG[book])
     a=s.find(f'id="v{ch}-{v1}"'); a=s.rfind('<span',0,a)
     b=s.find(f'id="v{ch}-{v2+1}"')
-    if b<0: b=s.find('</p>',a)
+    if b<0: b=s.find('<ol class="notes"',s.find(f'id="v{ch}-{v2}"'))   # up to the chapter's end, also when it takes several paragraphs
     else: b=s.rfind('<span',0,b)
     frag=s[a:b]
     soup=BeautifulSoup(frag,'html.parser')
