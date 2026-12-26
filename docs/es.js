@@ -26,10 +26,10 @@ window.GHW_T = {
   'Tap a word in either language to see which words belong together.':
     'Toca una palabra en cualquiera de los dos idiomas para ver qué palabras van juntas.',
   'Tap a word of the {0} to learn about it.':
-    'Toca una palabra del {0} para saber más de ella: cómo se lee, su forma y cómo la traduce Darwin Fish al inglés.',
+    'Toca una palabra del {0} para saber más de ella: cómo se lee, su forma y cómo se traduce.',
   'This verse isn’t in the {0} text used here.': 'Este versículo no está en el texto {0} usado aquí.',
   'The {0} is the Westminster Leningrad text. What is said here about the form of each word is from the ':
-    'El {0} es el texto de Leningrado (Westminster Leningrad Codex). Lo que se dice aquí de la forma de cada palabra, en inglés, es del ',
+    'El {0} es el texto de Leningrado (Westminster Leningrad Codex). Lo que se dice aquí de la forma de cada palabra es del ',
   'The Greek is the Majority Text edited by Maurice Robinson and William Pierpont (2018). ':
     'El griego es el Texto Mayoritario editado por Maurice Robinson y William Pierpont (2018). ',
   'Darwin Fish translated from the one edited by Zane Hodges and Arthur Farstad, which differs from it here and there. ':
@@ -45,12 +45,89 @@ window.GHW_T = {
   '{0} has no word of its own in the {1}. It goes with this one.': '{0} no tiene palabra propia en el {1}. Va con esta.',
   'About this word': 'Sobre esta palabra',
   'Dictionary form: ': 'Forma de diccionario: ', 'the same': 'la misma',
-  'In {0} books: ': 'En los libros de {0}, en inglés: ', 'Darwin’s': 'Darwin Fish', 'Claude’s': 'Claude',
+  'In this translation: ': 'En esta traducción: ', ' (Strong’s {0}{1})': ' (Strong {0}{1})', '“”': '«»', 'en-US': 'es',
   'no word of its own': 'sin palabra propia', 'other ways': 'de otros modos',
   ' and {0} more': ' y {0} más', 'and {0} more': 'y {0} más',
-  'Footnote {0}': 'Nota {0}', 'Footnotes on this word: ': 'Notas sobre esta palabra (en inglés): ',
+  'Footnote {0}': 'Nota {0}', 'Footnotes on this word: ': 'Notas sobre esta palabra: ',
   ', Aramaic': ', arameo',
 };
+// orig.js: the names of the books where the word box lists verses, in the order of the Bible, and (written by
+// tools/spanish.py) the books that are in Spanish, whose verses open on the Spanish pages
+window.GHW_BOOKS = 'Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|1 Samuel|2 Samuel|1 Reyes|2 Reyes|1 Crónicas|2 Crónicas|Esdras|Nehemías|Ester|Job|Salmos|Proverbios|Eclesiastés|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|1 Corintios|2 Corintios|Gálatas|Efesios|Filipenses|Colosenses|1 Tesalonicenses|2 Tesalonicenses|1 Timoteo|2 Timoteo|Tito|Filemón|Hebreos|Santiago|1 Pedro|2 Pedro|1 Juan|2 Juan|3 Juan|Judas|Apocalipsis';
+window.GHW_HAVE = ["genesis","john"];
+
+// orig.js: the form of a Hebrew, Aramaic or Greek word. The chapter files (data/orig/) say it in English, with a fixed set
+// of plain words: "noun, masculine, singular, with “of” after it (construct)". GHW_FORM puts such a line into Spanish piece
+// by piece; a piece it does not know stays in English, and GHW_FORM.unknown(line) lists those pieces
+// (node tools/spanish_forms.js runs every line of every book through it; tools/cachebust.py calls that).
+(() => {
+  const P = {
+    // what kind of word
+    'noun': 'sustantivo', 'adjective': 'adjetivo', 'adverb': 'adverbio', 'verb': 'verbo', 'pronoun': 'pronombre',
+    'preposition': 'preposición', 'preposition with “the”': 'preposición con el artículo', 'the article “the”': 'el artículo («el», «la», «los», «las»)',
+    'linking word': 'palabra de enlace', 'linking word “if”': 'palabra de enlace «si»',
+    'linking word “who, which”': 'palabra de enlace «que, el cual»',
+    'pointing word': 'palabra que señala', 'pointing word “behold”': 'palabra que señala «he aquí»',
+    'question word': 'palabra de pregunta', 'small word': 'palabra pequeña', 'small word that denies': 'palabra pequeña que niega',
+    'word that affirms': 'palabra que afirma', 'word that denies': 'palabra que niega', 'word that urges': 'palabra que exhorta',
+    'marks a question': 'indica una pregunta', 'marks the object': 'indica el objeto directo', 'not translated': 'no se traduce',
+    'name': 'nombre propio', 'name of a people': 'nombre de un pueblo', 'number': 'número', 'number in order': 'número de orden',
+    'cry': 'exclamación', 'Aramaic word': 'palabra aramea', 'Hebrew word': 'palabra hebrea',
+    'how much, how many': 'cuánto, cuántos', 'in a question': 'en una pregunta',
+    '“any, some”': '«algún, alguno»', '“my, your”': '«mío, tuyo»', '“-self”': '«mismo»', '“one another”': '«unos a otros»',
+    '“more”': '«más»', '“most”': '«el más»',
+    // gender, number, state
+    'masculine': 'masculino', 'feminine': 'femenino', 'neuter': 'neutro', 'masculine or feminine': 'masculino o femenino',
+    'singular': 'singular', 'plural': 'plural', 'dual': 'dual', 'a pair': 'un par',
+    'with “of” after it': 'con «de» después', 'construct': 'constructo', 'with “the”': 'con el artículo',
+    // the Greek cases
+    'subject': 'sujeto', 'nominative': 'nominativo', 'object': 'objeto directo', 'accusative': 'acusativo',
+    '“of”': '«de»', 'genitive': 'genitivo', '“to”, “in” or “with”': '«a», «en» o «con»', 'dative': 'dativo',
+    'spoken to': 'a quien se habla', 'vocative': 'vocativo',
+    // who
+    'I': 'yo', 'he': 'él', 'she': 'ella', 'we': 'nosotros', 'they': 'ellos', 'they (women)': 'ellas',
+    'he, she or it': 'él, ella o ello', 'you (one)': 'tú', 'you (several)': 'vosotros', 'you (one man)': 'tú (un hombre)',
+    'you (one woman)': 'tú (una mujer)', 'you (several women)': 'vosotras',
+    // Hebrew endings
+    'ending': 'terminación', 'ending “toward”': 'terminación «hacia»', 'lengthened ending': 'terminación alargada',
+    'him, his': 'a él, de él', 'her': 'a ella, de ella', 'he or she': 'él o ella', 'me, my': 'a mí, mi',
+    'them, their': 'a ellos, de ellos', 'them, their (women)': 'a ellas, de ellas', 'us, our': 'a nosotros, nuestro',
+    'you, your': 'a ti, tu', 'you, your (one man)': 'a ti, tu (un hombre)', 'you, your (one woman)': 'a ti, tu (una mujer)',
+    'you, your (several)': 'a vosotros, vuestro', 'you, your (several women)': 'a vosotras, vuestro',
+    // what a Hebrew or Aramaic verb form says
+    'finished action': 'acción terminada', 'action not finished, or to come': 'acción no terminada, o por venir',
+    'the next thing that happened': 'lo siguiente que sucedió', 'what follows': 'lo que sigue', 'a command': 'un mandato',
+    'a wish or a command': 'un deseo o un mandato', '“let me” or “let us”': '«que yo haga» o «hagamos»',
+    'the bare action': 'la acción sola', 'often for stress': 'a menudo para dar énfasis', '“to” do it': 'hacerlo',
+    'the one doing it': 'el que lo hace', 'the one it is done to': 'aquel a quien se le hace',
+    'causing': 'causando', 'being caused': 'siendo causado', 'passive': 'pasivo', 'reflexive': 'reflexivo',
+    'passive or reflexive': 'pasivo o reflexivo', 'strengthened': 'reforzado', 'strengthened passive': 'reforzado pasivo',
+    // what a Greek verb form says
+    'happened': 'sucedió', 'going on': 'está sucediendo', 'was going on': 'estaba sucediendo', 'will happen': 'sucederá',
+    'done, and it stands': 'hecho, y permanece', 'had been done': 'había sido hecho', 'might': 'podría suceder', 'wish': 'deseo',
+    'done to the subject': 'hecho al sujeto', 'for oneself': 'para sí mismo',
+    'doing it': 'haciéndolo', 'having done it': 'habiéndolo hecho', 'having had it done': 'habiéndosele hecho',
+  };
+  // the grammar's own name of a verb form, in brackets at the end: (Qal imperfect with “and”), (aorist passive participle)
+  const STEM = {'cohortative': 'cohortativo', 'imperative': 'imperativo', 'imperfect': 'imperfecto', 'infinitive absolute': 'infinitivo absoluto',
+    'infinitive': 'infinitivo', 'jussive': 'yusivo', 'passive participle': 'participio pasivo', 'participle': 'participio', 'perfect': 'perfecto'};
+  const TENSE = {'present': 'presente', 'imperfect': 'imperfecto', 'future': 'futuro', 'aorist': 'aoristo', 'perfect': 'perfecto', 'pluperfect': 'pluscuamperfecto'};
+  const VOICE = {'active': 'activo', 'middle or passive': 'medio o pasivo', 'middle': 'medio', 'passive': 'pasivo', 'deponent': 'deponente'};
+  const MOOD = {'imperative': 'imperativo', 'infinitive': 'infinitivo', 'optative': 'optativo', 'participle': 'participio', 'subjunctive': 'subjuntivo'};
+  const any = o => Object.keys(o).sort((a, b) => b.length - a.length).map(k => k.replace(/[()]/g, '\\$&')).join('|');
+  const HEB = new RegExp(`^([A-Z][a-z]+)( passive)?? (${any(STEM)})( with “and”)?$`);
+  const GRK = new RegExp(`^(?:(${any(TENSE)}) )?(${any(VOICE)})(?: (${any(MOOD)}))?$`);
+  const named = s => {
+    let m = HEB.exec(s); if (m) return m[1] + (m[2] ? ' pasivo' : '') + ' ' + STEM[m[3]] + (m[4] ? ' con «y»' : '');
+    m = GRK.exec(s); return m && [MOOD[m[3]], TENSE[m[1]], VOICE[m[2]]].filter(Boolean).join(' ');
+  };
+  // a known piece, a bracket, any other word (left as it is), any other sign
+  const PIECE = new RegExp(`(${any(P)})(?![A-Za-z])|\\(([^()]*)\\)|([A-Za-z]+)|[^A-Za-z]`, 'g');
+  const put = (s, unknown) => s.replace(PIECE, (all, known, inside, word) =>
+    known ? P[known] : inside != null ? '(' + (named(inside) || put(inside, unknown)) + ')' : (word && unknown.push(word), all));
+  window.GHW_FORM = s => put(s, []);
+  window.GHW_FORM.unknown = s => { const u = []; put(s, u); return u; };
+})();
 // the look of what only these pages have: the translator's lettered notes, and words that say nothing when tapped
 document.head.append(Object.assign(document.createElement('style'), {textContent:
   '.notes ol+h3.tn{margin-top:22px}sup.fn.tn a,.notes ol.tn li>a.n{font-style:italic}.pairs.unmatched .pr .w{cursor:inherit}'}));

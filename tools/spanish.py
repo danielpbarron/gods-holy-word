@@ -5,6 +5,7 @@
 #   docs/spanish/<book>/                  a book: its chapters, and a note on how it was translated
 #   docs/spanish/<book>/<chapter>/        a chapter, https://holygods.org/spanish/john/3/ (a verse is .../john/3/#16)
 #   docs/refs.js                          only its SPANISH line (the home page's "Continue at")
+#   docs/es.js                            only its GHW_HAVE line (the books that are in Spanish, for the word box's links)
 #
 # The pages are written by tools/pages.py, the same functions as the English ones, with the Spanish words below (class
 # Spanish). The text is docs/data/spanish/<book>.json, in the form of docs/data/<book>.json, with two things more: "lang",
@@ -222,6 +223,8 @@ def build():
     k += pages.write('spanish', book_list(books))
     names = json.dumps({b['s']: b['n'] for b in books}, ensure_ascii=False, separators=(',', ':'))
     k += pages.fill('refs.js', r'const SPANISH = \{.*?\};', f'const SPANISH = {names};')
+    have = json.dumps([b['s'] for b in books], separators=(',', ':'))      # the word box links these books' verses to the Spanish pages
+    k += pages.fill('es.js', r'window\.GHW_HAVE = \[.*?\];', f'window.GHW_HAVE = {have};')
     return k
 
 
