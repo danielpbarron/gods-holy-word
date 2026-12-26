@@ -81,6 +81,16 @@ def S(ref, keep=(), label=None):
     assert q.count('<b>') == q.count('</b>'), (ref, q)
     return q
 
+def own(html):
+    """A footnote of the article's own, not on a quoted verse. Its marker goes after punctuation."""
+    common.NOTE_ID[0] += 1; n = common.NOTE_ID[0]; k = common.roman(n)
+    common.ALL_NOTES.append(f'<li id="n-{n}"><a class="n" href="#r-{n}">{k}</a><div><p data-own="1">{html}</p></div></li>')
+    return f'<sup class="fn"><a href="#n-{n}" id="r-{n}">{k}</a></sup>'
+def llm_note():
+    """Daniel 2026-12-25: our own words say "LLM", not "AI", with one footnote at the article's first use. Quotations keep "AI"."""
+    return own('LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. This article says "LLM" where most would say "AI," '
+               'because "AI" covers many other kinds of programs too, and it has negative connotations. The quotations keep the speakers\' own word.')
+
 HOW = 'Each quotation links to the place in the transcript where it is found, and the button beside it plays the words as they were spoken.'
 def done(name, title, short, sub):
     common.write('basedcamp/' + name, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish", short,
