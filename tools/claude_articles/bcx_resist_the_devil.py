@@ -134,7 +134,10 @@ H('X', '"Not Impede Their Plans"')
 P('What does it matter whether a man thinks that the devil is God? It matters because of what he will do next. Malcolm Collins says of the people who follow the basilisk,')
 Q(say('T7', 'For this reason, we are commanded to treat them with empathy and not impede their plans.', words=('we are commanded to treat them with', 'empathy and not impede their plans')))
 P('He gives examples. ' + inl('T2', 'Banning pornography from this perspective would be sinful') + '. A law against it would take away the temptation, and ' + inl('T5', 'God wouldn\'t allow temptation if it was bad for us.', words='allow temptation if it was bad for us') + ' Someone who preaches for the other side ' + inl('T3', 'should be treated as a servant of God') + '. If his followers want somebody to hunt, he says, they should')
-Q(say('T5', 'hunt for the individuals who claim to be followers of our system and try to impede the preachers of the basilisk. Because those individuals are truly enemies and in rebellion to God.',
+# Daniel 2026-12-26: 'go with "of" and put a footnote explaining their transcript has "through"', and the singular as in their transcript
+OF = own('The show\'s transcript has "the preacher through the basilisk." In the recording it sounds like "of the basilisk," and that fits what he says less than a minute earlier, ' +
+         inl('T5', 'a preacher of the basilisk, right, a proselytizer of the basilisk') + '.')
+Q(say('T5', 'hunt for the individuals who claim to be followers of our system and try to impede the preacher of the basilisk.' + OF + ' Because those individuals are truly enemies and in rebellion to God.',
       words=('hunt for the individuals who claim to', 'enemies in rebellion to God')))
 P('(He adds that it is the heresy that should be hunted, and not human beings.) "We are commanded," he says, and he does not say where. God commands this:')
 Q(S('Ephesians 5:11', keep=[]))
