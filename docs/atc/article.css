@@ -23,6 +23,8 @@
 .art .body .c blockquote,.art .body blockquote.c{border-left:0;padding-left:0;margin-left:24px;margin-right:24px}
 .art .body .c blockquote.v{border-left:3px solid var(--acc);padding-left:18px;margin-left:0;margin-right:0;text-align:left}
 .art .body blockquote blockquote{border-left:0;padding-left:0}
+/* the quote's last paragraph adds no space of its own: the gap above and below the words is the same (Daniel 2026-12-26) */
+.art .body blockquote>:last-child,.art .body blockquote>div:last-child>:last-child{margin-bottom:0}
 /* left-aligned text inside a centered wrapper: its quotes are ordinary quotes (Ray Comfort, Joel Osteen, Gino Jennings) */
 .art .body .c .l blockquote:not(.c,blockquote blockquote,.l .c blockquote){border-left:3px solid var(--acc);padding-left:18px;margin-left:0;margin-right:0}
 .art .body img{max-width:100%;height:auto;border-radius:4px}

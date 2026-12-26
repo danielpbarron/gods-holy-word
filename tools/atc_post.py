@@ -244,7 +244,7 @@ FUZZY = []
 TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions', 'churchofchrist.html': '"Church of Christ" Is A Lie', 'deception.html': 'Yehvah [<span class="he" dir="rtl" lang="he">יְהוָה</span>] Is The Cause of Deception'}  # Daniel
 FIRST = object()  # the article's first paragraph is the subtitle
 BIG = object()  # the article's first big-type paragraph is the subtitle (it may come after a "See also" line)
-SUBTITLE = {'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.'), 'cleanshrimp.html': (None, 'Are Shrimp, Lobster, and Crawdad Clean?'), 'Yeshupg2180.html': (None, FIRST), 'centralchristian.html': ('Central Christian Church', 'Is Antichrist'), 'familybiblefilms.html': (None, 'Not So Bible'), 'march.html': (None, 'Marching On The Broad Way'), 'mormonism.html': ('Mormonism', 'A Polytheism of Corruptible Man'), 'newlife.html': (None, 'Promotes Spiritual Death'), 'stand1.html': ('Where Do We Stand?', 'Part One'), 'stand2.html': ('Where Do We Stand?', 'Part Two'), 'stand3.html': ('Where Do We Stand?', 'Part Three'), 'newlifeministries.html': (None, 'Steve Arterburn and New Life Ministries Lead To Hell!'), 'promisekeepers.html': ('Promise Keepers', 'Are On The Broad Way'), 'adventists.html': ('Seventh-Day Adventists', 'On The Road To Hell'), 'twelvetribes.html': ('Twelve Tribes', 'The Commonwealth of Deceit'), 'believers.html': ('Believers Of The Past', 'What Should We Expect To Find?'), 'kenham.html': ('Ken Ham', 'Is Full of Hog'), 'raycomfort.html': ('Ray Comfort', 'A False Evangelist'), 'spurgeon.html': ('Charles Spurgeon', 'An Ecumenical False Teacher'), 'harrybethel.html': ('Harry Bethel', 'The Psychopath'), 'paulwasher.html': ('Paul Washer', 'A Passionate Impostor'), 'feldick.html': ('Les Feldick', "Don't Settle For Les"), 'davehunt.html': ('Dave Hunt', 'A False Berean'), 'cobrae.html': ('Jim Cobrae', 'Poisonous As a Cobra'), 'keithgreen.html': ('Keith Green', 'An Impostor'), 'chicktracts.html': ('Chick Tracts', 'Turned Aside To Fables'), 'bertolini.html': ('Dewey Bertolini', 'A False Teacher in Oregon'), 'ginojennings.html': ('Gino Jennings', 'Deceiver and Antichrist'), 'rickwarren.html': ('Rick Warren', 'The Purpose-Driven Death'), 'joycemeyer.html': ('Joyce Meyer', 'Caught in the Mire of Deceit'), 'chappell.html': ('Paul Chappell', 'A Chap on the Dark Side'), 'babylonreligion.html': (None, BIG), 'drb.html': (None, BIG), 'thepassion.html': (None, BIG), 'westminster.html': (None, BIG), 'quran.html': (None, BIG)}  # Daniel: title and subtitle
+SUBTITLE = {'pearls.html': ('Michael & Debi Pearl', 'No Greater Condemnation?'), 'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.'), 'cleanshrimp.html': (None, 'Are Shrimp, Lobster, and Crawdad Clean?'), 'Yeshupg2180.html': (None, FIRST), 'centralchristian.html': ('Central Christian Church', 'Is Antichrist'), 'familybiblefilms.html': (None, 'Not So Bible'), 'march.html': (None, 'Marching On The Broad Way'), 'mormonism.html': ('Mormonism', 'A Polytheism of Corruptible Man'), 'newlife.html': (None, 'Promotes Spiritual Death'), 'stand1.html': ('Where Do We Stand?', 'Part One'), 'stand2.html': ('Where Do We Stand?', 'Part Two'), 'stand3.html': ('Where Do We Stand?', 'Part Three'), 'newlifeministries.html': (None, 'Steve Arterburn and New Life Ministries Lead To Hell!'), 'promisekeepers.html': ('Promise Keepers', 'Are On The Broad Way'), 'adventists.html': ('Seventh-Day Adventists', 'On The Road To Hell'), 'twelvetribes.html': ('Twelve Tribes', 'The Commonwealth of Deceit'), 'believers.html': ('Believers Of The Past', 'What Should We Expect To Find?'), 'kenham.html': ('Ken Ham', 'Is Full of Hog'), 'raycomfort.html': ('Ray Comfort', 'A False Evangelist'), 'spurgeon.html': ('Charles Spurgeon', 'An Ecumenical False Teacher'), 'harrybethel.html': ('Harry Bethel', 'The Psychopath'), 'paulwasher.html': ('Paul Washer', 'A Passionate Impostor'), 'feldick.html': ('Les Feldick', "Don't Settle For Les"), 'davehunt.html': ('Dave Hunt', 'A False Berean'), 'cobrae.html': ('Jim Cobrae', 'Poisonous As a Cobra'), 'keithgreen.html': ('Keith Green', 'An Impostor'), 'chicktracts.html': ('Chick Tracts', 'Turned Aside To Fables'), 'bertolini.html': ('Dewey Bertolini', 'A False Teacher in Oregon'), 'ginojennings.html': ('Gino Jennings', 'Deceiver and Antichrist'), 'rickwarren.html': ('Rick Warren', 'The Purpose-Driven Death'), 'joycemeyer.html': ('Joyce Meyer', 'Caught in the Mire of Deceit'), 'chappell.html': ('Paul Chappell', 'A Chap on the Dark Side'), 'babylonreligion.html': (None, BIG), 'drb.html': (None, BIG), 'thepassion.html': (None, BIG), 'westminster.html': (None, BIG), 'quran.html': (None, BIG)}  # Daniel: title and subtitle
 TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel: the title is drawn in the opening image
 CRUMBS = {'member.html': None}  # Daniel: no byline (it's a false church's document; Darwin's article explains it)
 HEADING_TITLE = {'horses.html', 'rockwood.html', 'crimoney.html', 'cogic.html', 'rejecttapes.html'}  # Daniel: the large heading is the real title (page title is the short name)
@@ -471,15 +471,26 @@ def split_quotes(body):
         n += len(groups) - 1
     return n
 
+def _ends_with_ref(p):
+    """A paragraph whose closing parenthesis opens with a Scripture reference, whatever is in bold: "... (Daniel 4:25; see also verse 32)"."""
+    t = ' '.join(''.join(x for x in p.find_all(string=True) if not x.find_parent('sup')).split())
+    m = re.search(r'\(([^()]*)\)\s*[.;:]?$', t)
+    return bool(m and t[:m.start()].strip() and any(m.group(1).startswith(' '.join(a.get_text().split())) for a in p.select('a.ref')))
+
+def _left(p):
+    """The paragraph is left-aligned: the nearest alignment on it or around it is left."""
+    a = next((x for x in [p, *p.parents] if {'l', 'c'} & set(x.get('class') or [])), None)
+    return a is not None and 'l' in a['class']
+
 def mark_verse_quotes(body):
-    """Centered quotes have no bar (some are notes, not quotes), but centered Scripture quotes, which Darwin
-    sets in bold, are shown like every other quote: bar, left-aligned."""
+    """Centered quotes have no bar (some are notes, not quotes), but Scripture quotes, and any quote Darwin left-aligned inside
+    a page's centered wrapper (Daniel 2026-12-26, the Pearls comic), are shown like every other quote: bar, left-aligned. Darwin mostly sets them in bold; in some only the words he stresses are bold, and that stays."""
     for t in body.find_all('blockquote'):
         if t.find_parent('blockquote') or not t.find_parent(class_='c') or t.find(['table', 'img', 'blockquote']): continue
         tl = len(''.join(t.get_text().split()))
         bl = sum(len(''.join(b.get_text().split())) for b in t.find_all(['b', 'strong']) if not b.find_parent(['b', 'strong']))
         ps = [k for k in t.find_all('p') if k.get_text().strip()]
-        if tl and (bl >= 0.6 * tl or (ps and _cites(ps[-1]))):
+        if tl and (bl >= 0.6 * tl or (ps and (_cites(ps[-1]) or _ends_with_ref(ps[-1]))) or (ps and all(_left(k) for k in ps))):
             if 'v' not in (t.get('class') or []): t['class'] = (t.get('class') or []) + ['v']
 
 FMT = {'strong', 'b', 'em', 'i', 'u', 'span', 'font'}
