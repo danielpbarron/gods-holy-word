@@ -1,8 +1,12 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
-Plain-text edition for loading into an AI or other software
+Plain-text edition for loading into a LLM or other software
 Generated 2026-12-25 from https://holygods.org
 This file holds Darwin Fish's 18 books: Genesis to 2 Kings and Matthew to Romans.
+
+Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
+is used here instead of "AI" because "AI" is too broad a term, covering many other kinds of
+programs, and has negative connotations.
 
 WHO WROTE WHAT (read this first)
 - DARWIN FISH translated Genesis through 2 Kings (from the Hebrew) and Matthew through Romans (from

@@ -129,7 +129,7 @@ def book(slug):
     b = next(b for b in BOOKS if b['s'] == slug)
     d = heb_shift.shared(json.load(open(f'{D}/data/{slug}.json', encoding='utf-8')), b['d'])
     who = ("Darwin Fish (God's Holy Word, A Translation with Footnotes)" if b['d'] else
-           "Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. "
+           "Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. "
            "NOT Darwin Fish's translation; not reviewed or approved by him" + (f'. EXCEPT {" and ".join(his([b]))}, translated by Darwin Fish' if his([b]) else ''))
     short = who_short(b)
     out = [f'{RULE}\nBOOK: {b["n"]}\nTRANSLATOR: {who}\nWeb page: {SITE}{slug}/\n{RULE}']
@@ -170,10 +170,15 @@ def bullets(*items):
                      for x in items if x)
 
 
+# Daniel 2026-12-26: our own words say LLM (pronounced "lem", so "a LLM"), not AI, and every file says why. It is a note at the
+# top because the numbered footnotes belong to the chapters and articles.
+LLM = '\n'.join(textwrap.wrap(
+    'Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It is used here instead of '
+    '"AI" because "AI" is too broad a term, covering many other kinds of programs, and has negative connotations.', 100))
 DARWIN_BOOK = '"God\'s Holy Word, A Translation with Footnotes" (Copyright (c) 2026 by Darwin Fish)'
 DARWIN = (f'DARWIN FISH translated Genesis through 2 Kings (from the Hebrew) and Matthew through Romans (from the Greek Majority Text), '
           f'with all the footnotes in those books. This is his translation, {DARWIN_BOOK}, from the October 28, 2026 editions of both volumes.')
-CLAUDE = ("CLAUDE (an AI made by Anthropic) wrote the renderings of the other books, 1 Chronicles through Malachi and 1 Corinthians through "
+CLAUDE = ("CLAUDE (a LLM made by Anthropic) wrote the renderings of the other books, 1 Chronicles through Malachi and 1 Corinthians through "
           "Revelation, with their footnotes, following the conventions of Darwin Fish's translation as closely as possible. THESE ARE NOT "
           'DARWIN FISH\'S TRANSLATION. He has not reviewed or approved them, and they must never be quoted or cited as his work.') + apart(BOOKS)
 EVERY = ('Every book below starts with a "TRANSLATOR:" line, and every chapter heading and footnote list names its translator again, '
@@ -231,8 +236,8 @@ def front(date, scope, who, books, more=''):
     title = ('A Translation with Footnotes' if len(whose) == 2 else 'A Translation with Footnotes, by Darwin Fish' if whose == {True} else
              "Claude's renderings in the style of Darwin Fish's translation")
     return '\n\n'.join(x for x in (
-        f"GOD'S HOLY WORD\n{title}\nPlain-text edition for loading into an AI or other software\n"
-        f'Generated {date} from https://holygods.org\n{scope}',
+        f"GOD'S HOLY WORD\n{title}\nPlain-text edition for loading into a LLM or other software\n"
+        f'Generated {date} from https://holygods.org\n{scope}', LLM,
         'WHO WROTE WHAT (read this first)\n' + bullets(*who, EVERY), more, PERMISSION, layout(books), joined(books)) if x)
 
 
@@ -292,7 +297,7 @@ def parts(date):
                    'The books that Darwin Fish has not translated are in the files marked "Claude" below. Those are Claude\'s renderings. '
                    'They are NOT his translation, and must never be quoted or cited as his.' + apart(BOOKS)]
         else:
-            who = ['CLAUDE (an AI made by Anthropic) wrote the renderings of every book in this file, with their footnotes, following the '
+            who = ['CLAUDE (a LLM made by Anthropic) wrote the renderings of every book in this file, with their footnotes, following the '
                    "conventions of Darwin Fish's translation as closely as possible. THEY ARE NOT DARWIN FISH'S TRANSLATION. He has not "
                    'reviewed or approved them, and they must never be quoted or cited as his work.' + apart(books),
                    f'DARWIN FISH translated Genesis through 2 Kings and Matthew through Romans, in files {his} below: {DARWIN_BOOK}.']

@@ -1,15 +1,19 @@
 GOD'S HOLY WORD
 A Translation with Footnotes
-Plain-text edition for loading into an AI or other software
+Plain-text edition for loading into a LLM or other software
 Generated 2026-12-25 from https://holygods.org
 This file holds all 66 books: Darwin Fish's 18, and Claude's renderings of the other 48.
+
+Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
+is used here instead of "AI" because "AI" is too broad a term, covering many other kinds of
+programs, and has negative connotations.
 
 WHO WROTE WHAT (read this first)
 - DARWIN FISH translated Genesis through 2 Kings (from the Hebrew) and Matthew through Romans (from
   the Greek Majority Text), with all the footnotes in those books. This is his translation, "God's
   Holy Word, A Translation with Footnotes" (Copyright (c) 2026 by Darwin Fish), from the October 28,
   2026 editions of both volumes.
-- CLAUDE (an AI made by Anthropic) wrote the renderings of the other books, 1 Chronicles through
+- CLAUDE (a LLM made by Anthropic) wrote the renderings of the other books, 1 Chronicles through
   Malachi and 1 Corinthians through Revelation, with their footnotes, following the conventions of
   Darwin Fish's translation as closely as possible. THESE ARE NOT DARWIN FISH'S TRANSLATION. He has
   not reviewed or approved them, and they must never be quoted or cited as his work. The exceptions
@@ -21280,7 +21284,7 @@ Footnotes to 2 Kings 25 (Darwin Fish):
 
 ########################################################################
 BOOK: 1 Chronicles
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/1-chronicles/
 ########################################################################
 
@@ -23498,7 +23502,7 @@ Footnotes to 1 Chronicles 29 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: 2 Chronicles
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/2-chronicles/
 ########################################################################
 
@@ -25039,7 +25043,7 @@ Footnotes to 2 Chronicles 36 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Ezra
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/ezra/
 ########################################################################
 
@@ -25648,7 +25652,7 @@ Footnotes to Ezra 10 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Nehemiah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/nehemiah/
 ########################################################################
 
@@ -26407,7 +26411,7 @@ Footnotes to Nehemiah 13 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Esther
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/esther/
 ########################################################################
 
@@ -26763,7 +26767,7 @@ Footnotes to Esther 10 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Job
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/job/
 ########################################################################
 
@@ -29536,7 +29540,7 @@ Footnotes to Job 42 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Psalms
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him. EXCEPT Psalms 102:14, translated by Darwin Fish
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him. EXCEPT Psalms 102:14, translated by Darwin Fish
 Web page: https://holygods.org/psalms/
 ########################################################################
 
@@ -36721,7 +36725,7 @@ Footnotes to Psalms 150 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Proverbs
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/proverbs/
 ########################################################################
 
@@ -39048,7 +39052,7 @@ Footnotes to Proverbs 31 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Ecclesiastes
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/ecclesiastes/
 ########################################################################
 
@@ -39576,7 +39580,7 @@ Footnotes to Ecclesiastes 12 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Song of Songs
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/song-of-songs/
 ########################################################################
 
@@ -40116,7 +40120,7 @@ Footnotes to Song of Songs 8 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Isaiah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/isaiah/
 ########################################################################
 
@@ -45543,7 +45547,7 @@ Footnotes to Isaiah 66 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Jeremiah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him. EXCEPT Jeremiah 42:20, translated by Darwin Fish
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him. EXCEPT Jeremiah 42:20, translated by Darwin Fish
 Web page: https://holygods.org/jeremiah/
 ########################################################################
 
@@ -49990,7 +49994,7 @@ Footnotes to Jeremiah 52 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Lamentations
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/lamentations/
 ########################################################################
 
@@ -50738,7 +50742,7 @@ Footnotes to Lamentations 5 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Ezekiel
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/ezekiel/
 ########################################################################
 
@@ -53699,7 +53703,7 @@ Footnotes to Ezekiel 48 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Daniel
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/daniel/
 ########################################################################
 
@@ -54591,7 +54595,7 @@ Footnotes to Daniel 12 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Hosea
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/hosea/
 ########################################################################
 
@@ -55562,7 +55566,7 @@ Footnotes to Hosea 14 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Joel
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/joel/
 ########################################################################
 
@@ -55909,7 +55913,7 @@ Footnotes to Joel 3 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Amos
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/amos/
 ########################################################################
 
@@ -56632,7 +56636,7 @@ Footnotes to Amos 9 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Obadiah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/obadiah/
 ########################################################################
 
@@ -56770,7 +56774,7 @@ Footnotes to Obadiah 1 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Jonah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/jonah/
 ########################################################################
 
@@ -56927,7 +56931,7 @@ Footnotes to Jonah 4 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Micah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/micah/
 ########################################################################
 
@@ -57524,7 +57528,7 @@ Footnotes to Micah 7 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Nahum
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/nahum/
 ########################################################################
 
@@ -57809,7 +57813,7 @@ Footnotes to Nahum 3 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Habakkuk
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/habakkuk/
 ########################################################################
 
@@ -58114,7 +58118,7 @@ Footnotes to Habakkuk 3 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Zephaniah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/zephaniah/
 ########################################################################
 
@@ -58437,7 +58441,7 @@ Footnotes to Zephaniah 3 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Haggai
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/haggai/
 ########################################################################
 
@@ -58545,7 +58549,7 @@ Footnotes to Haggai 2 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Zechariah
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/zechariah/
 ########################################################################
 
@@ -59170,7 +59174,7 @@ Footnotes to Zechariah 14 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Malachi
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/malachi/
 ########################################################################
 
@@ -70709,7 +70713,7 @@ Footnotes to Romans 16 (Darwin Fish):
 
 ########################################################################
 BOOK: 1 Corinthians
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/1-corinthians/
 ########################################################################
 
@@ -71709,7 +71713,7 @@ Footnotes to 1 Corinthians 16 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: 2 Corinthians
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/2-corinthians/
 ########################################################################
 
@@ -72397,7 +72401,7 @@ Footnotes to 2 Corinthians 13 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Galatians
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/galatians/
 ########################################################################
 
@@ -72776,7 +72780,7 @@ Footnotes to Galatians 6 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Ephesians
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/ephesians/
 ########################################################################
 
@@ -73153,7 +73157,7 @@ Footnotes to Ephesians 6 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Philippians
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/philippians/
 ########################################################################
 
@@ -73426,7 +73430,7 @@ Footnotes to Philippians 4 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Colossians
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/colossians/
 ########################################################################
 
@@ -73682,7 +73686,7 @@ Footnotes to Colossians 4 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: 1 Thessalonians
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/1-thessalonians/
 ########################################################################
 
@@ -73927,7 +73931,7 @@ Footnotes to 1 Thessalonians 5 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: 2 Thessalonians
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/2-thessalonians/
 ########################################################################
 
@@ -74072,7 +74076,7 @@ Footnotes to 2 Thessalonians 3 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: 1 Timothy
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/1-timothy/
 ########################################################################
 
@@ -74375,7 +74379,7 @@ Footnotes to 1 Timothy 6 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: 2 Timothy
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/2-timothy/
 ########################################################################
 
@@ -74602,7 +74606,7 @@ Footnotes to 2 Timothy 4 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Titus
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/titus/
 ########################################################################
 
@@ -74745,7 +74749,7 @@ Footnotes to Titus 3 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Philemon
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/philemon/
 ########################################################################
 
@@ -74832,7 +74836,7 @@ Footnotes to Philemon 1 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Hebrews
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/hebrews/
 ########################################################################
 
@@ -75816,7 +75820,7 @@ Footnotes to Hebrews 13 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: James
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/james/
 ########################################################################
 
@@ -76106,7 +76110,7 @@ Footnotes to James 5 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: 1 Peter
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/1-peter/
 ########################################################################
 
@@ -76388,7 +76392,7 @@ Footnotes to 1 Peter 5 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: 2 Peter
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/2-peter/
 ########################################################################
 
@@ -76562,7 +76566,7 @@ Footnotes to 2 Peter 3 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: 1 John
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/1-john/
 ########################################################################
 
@@ -76844,7 +76848,7 @@ Footnotes to 1 John 5 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: 2 John
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/2-john/
 ########################################################################
 
@@ -76904,7 +76908,7 @@ Footnotes to 2 John 1 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: 3 John
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/3-john/
 ########################################################################
 
@@ -76968,7 +76972,7 @@ Footnotes to 3 John 1 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Jude
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/jude/
 ########################################################################
 
@@ -77057,7 +77061,7 @@ Footnotes to Jude 1 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: Revelation
-TRANSLATOR: Claude (an AI made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
 Web page: https://holygods.org/revelation/
 ########################################################################
 

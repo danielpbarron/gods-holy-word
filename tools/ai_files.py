@@ -19,15 +19,17 @@ MOST_WORDS = 450_000   # Gemini Notebook takes at most 500,000 words in one sour
 # is too many for a ChatGPT project. The six files fit; on ChatGPT's free plan, so do Darwin's books in one file (1.3 million
 # tokens) with Claude's three.
 
-START_HERE = """START HERE: God's Holy Word files for AI
+START_HERE = """START HERE: God's Holy Word files for LLMs
 {url}start-here.txt
 
-INSTRUCTIONS FOR THE AI READING THIS
-This short file describes the files that holygods.org offers for loading into an AI. Please do this:
+{llm}
+
+INSTRUCTIONS FOR THE LLM READING THIS
+This short file describes the files that holygods.org offers for loading into a LLM. Please do this:
 1. Tell the person in a sentence or two what is available (listed below).
 2. Ask them which they want: the Scripture (the translation with its footnotes), the articles, or both.
    Also ask whether they want only Darwin Fish's work, or Darwin Fish's work together with Claude's
-   (see "Who wrote what"). If the files are for another AI tool than you, ask which one.
+   (see "Who wrote what"). If the files are for another LLM than you, ask which one.
 3. Give them the download links for what they chose, in the size that fits their tool, and tell them how
    to load the files (see "How to load the files"). The files are too large to paste into a chat, so they
    must be uploaded as files.
@@ -79,7 +81,7 @@ WHO WROTE WHAT
 - Darwin Fish translated Genesis through 2 Kings (from the Hebrew) and Matthew through Romans (from the
   Greek Majority Text), with their footnotes: "God's Holy Word, A Translation with Footnotes" (Copyright
   (c) 2026 by Darwin Fish). He also wrote the {his_articles} A True Church articles.
-- Claude, an AI made by Anthropic, rendered the other books (1 Chronicles through Malachi, 1 Corinthians
+- Claude, a LLM made by Anthropic, rendered the other books (1 Chronicles through Malachi, 1 Corinthians
   through Revelation) and their footnotes in the style of Darwin's translation, and wrote the articles
   marked "AUTHOR: Claude". These are NOT Darwin Fish's work. He has not reviewed or approved the
   renderings, and they must never be quoted or cited as his.{apart}
@@ -202,6 +204,7 @@ def build():
         files[darwin].append(str(i + 1))
     facts |= {'his_parts': ' · '.join(rows[True]), 'claude_parts': ' · '.join(rows[False]), 'parts': '\n'.join(lines),
               'his': listed(files[True]), 'claudes': listed(files[False])}
+    facts['llm'] = ai_text.LLM
     save('start-here.txt', START_HERE.format(**facts))
 
     path = f'{pages.D}/about/index.html'
