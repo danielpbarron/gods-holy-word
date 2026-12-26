@@ -10,7 +10,8 @@ WHO WROTE WHAT (read this first)
   October 28, 2026 editions.
 - The books that Darwin Fish has not translated are in the files marked "Claude" below. Those are
   Claude's renderings. They are NOT his translation, and must never be quoted or cited as his. The
-  exception is Jeremiah 42:20, which is Darwin Fish's own translation; a footnote there says so.
+  exceptions are Psalms 102:14 and Jeremiah 42:20, which are Darwin Fish's own translation; a
+  footnote there says so.
 - Every book below starts with a "TRANSLATOR:" line, and every chapter heading and footnote list
   names its translator again, so the author is never in doubt.
 

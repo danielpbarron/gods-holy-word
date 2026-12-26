@@ -192,7 +192,7 @@ def build():
                   key + '_row': f'<a href="../download/{stem}.txt" download>text file</a> ({size(stem + ".txt")}) · <a href="../download/{stem}.zip">zip</a> '
                                 f'({size(stem + ".zip")}) · <a href="../download/{by}">one file per {split[:-1]}</a> ({size(by)})'}
     who = [e[2] for e in ai_articles.entries()]
-    facts['apart'] = ai_text.apart(ai_text.BOOKS, '\n  The exception is ').replace('; a footnote', ';\n  a footnote')
+    facts['apart'] = ai_text.apart(ai_text.BOOKS, '\n  ').replace('; a footnote', ';\n  a footnote')
     facts |= {'his_articles': who.count('Darwin Fish'), 'claude_articles': who.count('Claude')}
     rows, lines, files = {True: [], False: []}, [], {True: [], False: []}   # by translator: Darwin Fish or Claude
     for i, (part, name) in enumerate(zip(ai_text.PARTS, parts)):
