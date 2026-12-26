@@ -40,6 +40,8 @@ import play_clips
 print('quotes with a play button:', play_clips.apply_all())
 import orig
 print('Hebrew and Greek beside the English:', orig.apply_all())
+import orig_words
+print('how each Hebrew and Greek word is translated (the word box):', orig_words.main())
 import spanish_orig
 print('Spanish words matched to the Hebrew and Greek:', spanish_orig.check())
 import page_buttons

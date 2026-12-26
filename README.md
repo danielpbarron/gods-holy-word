@@ -151,7 +151,10 @@ view, and what is saved on them has `og: 1` and is seen only in this view.
   eye are in the project folder `website-changes/item-13`. Never add the Greek of Hodges and Farstad, Nestle-Aland (NA28) or the
   Hebrew of the BHS: those are not free.
 - The matching of the words is Claude's, not Darwin Fish's, and the page says so. The counts in the word box ("how his books put
-  it") are from the day the files were made.
+  it") are counted again from the matches by `tools/orig_words.py`, which `tools/cachebust.py` runs.
+- The matches were gone through again on Dec 26, 2026: rules for kinds of slips (an ending matched to "you" that is the "your" of
+  the noun, "before" matched to only half of `liphnêy`, "of" left off its Hebrew prefix and so on), then doubtful verses read one
+  by one. The rules, the lists and the corrections are in the project folder `website-changes/item-13/review-2026-12-26`.
 
 ## Clips of quotes in the articles
 
