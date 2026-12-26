@@ -45,6 +45,10 @@ def place(heading): return 'passages-' + re.sub(r'[^a-z0-9]+', '-', heading.lowe
 
 
 def table(cls, head, rows):
+    """A table. Under "Where" stand references, which become links as in the lists; in the first column a number stays on the line of its word ("day 15", "2. Frogs")."""
+    first = lambda x: re.sub(r'\b([Dd]ay|[Mm]onth|[Yy]ear|About) (?=\d)|^(\d+\.) ', lambda m: (m[1] or m[2]) + '&nbsp;', x)
+    where = lambda x: passages.html(x.replace('Psalm ', 'Psalms ')) if head and head[-1] == 'Where' and x and '<' not in x else x
+    rows = [(first(row[0]), *row[1:-1], where(row[-1])) for row in rows]
     h = '<tr>' + ''.join(f'<th>{x}</th>' for x in head) + '</tr>' if head else ''
     Q(f'<table class="{cls}">{h}' + ''.join('<tr>' + ''.join(f'<td>{x}</td>' for x in row) + '</tr>' for row in rows) + '</table>')
 

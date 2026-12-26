@@ -168,7 +168,7 @@ table('when', ['How long', 'What happens', 'Where'], [
     ('Half of seven years', 'A covenant is confirmed with many. We may be in this time already.', 'Daniel 9:27'),
     ('One day', 'The man of sin is revealed, and the Lord comes for His own.', '2 Thessalonians 2:1-4'),
     ('42 months', 'The great tribulation.', 'Matthew 24:21; Revelation 13:5'),
-    ('Not given', 'The battle, and the cleanup after it.', 'Revelation 19:11-20:3; Matthew 25:31-46'),
+    ('Not given', 'The battle, and the cleanup after it.', 'Matthew 25:31-46; Revelation 19:11-20:3'),
     ('1000 years', 'Christ reigns on the earth, which God has made new.', 'Isaiah 65:17-25; Revelation 20:4-6'),
     ('A little time', 'Satan is loose, and there is the final battle.', 'Revelation 20:3, 7-10'),
     ('Not given', 'The burning, and the great white throne.', '2 Peter 3:10; Revelation 20:11-15'),
@@ -197,12 +197,14 @@ Q(D('blog4', None, 'When one calculates the 1656 years of genealogies up to the 
     'adding an additional 2000 solar years reveals the present creation has only existed for approximately 6100 years. This figure is a far cry from millions of years!'))
 P('The 582 years here are 712 in the table. The Hebrew text of Genesis 11 goes from Arpachshad straight to Shelah. Luke has another father between them, Cainan (Luke 3:35-36), and in the footnotes of his translation Darwin adds the 130 years that the Greek '
   'translation of Genesis gives him (his footnote on ' + r('Genesis', 11, 12) + ').')
-P('He says "approximately," and there are three places where the count could move:')
+P('He says "approximately," and there are four places where the count could move:')
 Q('<ul><li>The Greek translation also makes Arpachshad 135 years old when his son was born, where the Hebrew has 35. If the Greek is right in this too, every year after it is a hundred more (the same footnote).</li>'
-  '<li>The sum counts Daniel\'s 483 years from the return under Cyrus. They begin "from the going out of the word to restore and to build Jerusalem" (Daniel 9:25), and in his footnote on ' + r('Luke', 12, 56) + ' Darwin takes that word to be the one given to '
-  'Nehemiah, some time after Cyrus. Scripture does not say how many years lie between the two.</li>'
+  '<li>The sum counts the birth of Abram from the year when Terah was 70 (Genesis 11:26). Terah died in Haran at 205 (Genesis 11:32), and Stephen joins Abram\'s coming into the land to the death of his father (Acts 7:4). Abram was 75 when he left Haran '
+  '(Genesis 12:4). If Terah had died by then, he was 130 when Abram was born, and every year after it is 60 more.</li>'
   '<li>The sum counts the 430 years from the day Jacob came into Egypt, as Exodus does (Exodus 12:40-41). Paul says that the law came 430 years after the covenant that God had confirmed (Galatians 3:17). Those who begin the 430 years with the promise to Abram have 215 years less here, and every year '
-  'after it is 215 less' + (' (' + part('abram-to-joshua', 'From Abram To Joshua') + ' has more on this)' if exists('abram-to-joshua') else '') + '.</li></ul>')
+  'after it is 215 less' + (' (' + part('abram-to-joshua', 'From Abram To Joshua') + ' has more on this)' if exists('abram-to-joshua') else '') + '.</li>'
+  '<li>The sum counts Daniel\'s 483 years from the return under Cyrus. They begin "from the going out of the word to restore and to build Jerusalem" (Daniel 9:25), and in his footnote on ' + r('Luke', 12, 56) + ' Darwin takes that word to be the one given to '
+  'Nehemiah, some time after Cyrus. Scripture does not say how many years lie between the two.</li></ul>')
 
 # ------------------------------------------------------------------------------------------------------------ VII
 H('VII', 'Where Scripture Tells It Again')
