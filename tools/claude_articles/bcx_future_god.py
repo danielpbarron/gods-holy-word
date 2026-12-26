@@ -1,5 +1,5 @@
 # Builds docs/claude/basedcamp/future-god/index.html: their main teaching, that God is what mankind will become.
-import os, sys
+import os, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bcx import *
 
@@ -75,8 +75,10 @@ Q(say('T9', 'Well, if our interpretation of God is correct in that he is what ma
 P('This is the text:')
 Q(S('Genesis 1:26-27', keep=['“our image” - ', 'God, who is One God (Deuteronomy 6:4)']))
 P('His argument is that the Hebrew word for "created" in verse 27 need not be past. He says that if the writer had meant that man was already made, there were ' + inl('T9', 'three three easy ways they could have done that') + '. Moses used all three.')
-P('<b>1.</b> ' + inl('T9', 'They could have used the narrative past form called or something which is commonly used in Hebrew to describe sequential past events.') +
-  ' They did. Verse 27 begins with that form, וַיִּבְרָא (vayyivrâ\'), "So he created." It is the same form as "And Gods, he said" in verse 3, and it carries the story all through the chapter. The two other times the verse says "he created," it uses the other form (בָּרָא, bârâ\'), telling more about what the first one has already said was done.')
+# Daniel 2026-12-26: he says "wayyiqtol" (the show's transcript leaves the word out, the written tract has it), and the note on the Hebrew word
+SEEN = own('<a href="../../../genesis/1/#~hl=og:%s">See this word in the Hebrew of Genesis 1:27</a>.' % urllib.parse.quote('וַיִּבְרָ֨א'))
+P('<b>1.</b> ' + inl('T9', 'They could have used the narrative past form called wayyiqtol or something which is commonly used in Hebrew to describe sequential past events.', words=('They could have used the narrative', 'Hebrew to describe sequential past events.')) +
+  ' They did. Verse 27 begins with that form, וַיִּבְרָא (vayyivrâ\'), "So he created."' + SEEN + ' It is the same form as "And Gods, he said" in verse 3, and it carries the story all through the chapter. The two other times the verse says "he created," it uses the other form (בָּרָא, bârâ\'), telling more about what the first one has already said was done.')
 P('<b>2.</b> ' + inl('T9', 'They could have used the perfect tense with a specific temporal marker like on that day or then that would have locked it in the past.') + ' They did:')
 Q(S('Genesis 5:1-2'))
 P('<b>3.</b> ' + inl('T9', 'Or they could have used adverbs or phrases that specifically indicate completion like finished or completed.') +
