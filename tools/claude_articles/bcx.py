@@ -54,6 +54,10 @@ def inl(key, text, words=None):
 def AS(page, sec, name): return f'<a href="../../atc/{page}/#{sec}">{name}</a>'   # a section of one of Darwin's articles
 def ep(key, text): return f'<a href="https://basedcamppodcast.substack.com/p/{EPS[key][0]}">{text}</a>'
 TP = 'https://technopuritan.com/'
+# Episodes without free audio are quoted from the transcripts on their website.
+SUPP = 'technopuritan-supplemental/'
+T31 = (SUPP + '146-why-we-dont-believe-in-the-trinity-christ-as-gods-son-or-2/', 'Tract 31, technopuritan.com')
+T27 = (SUPP + '134-miracles-virgin-birth-nah-were-here-for-jesus-teachings-2/', 'Tract 27, technopuritan.com')
 def _tp(page, words):
     f = _frag(words); f = f if isinstance(f, tuple) else (f,)
     return TP + page + '#:~:text=' + ','.join(urllib.parse.quote(x, safe='') for x in f)
