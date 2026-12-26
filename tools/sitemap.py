@@ -1,6 +1,7 @@
 # Writes docs/sitemap.xml, the list of the site's pages for search engines (Daniel 2026-12-22). docs/robots.txt tells them
 # where it is. It lists the public pages, the same ones that get a link preview picture (pages() in tools/link_previews.py);
-# an unlisted article must never be in it.
+# an unlisted article must never be in it. Pages that have a preview but are linked from nowhere (the Spanish pages,
+# unlinked() there) are not public and are not listed either.
 # Run on its own (python3 tools/sitemap.py) or through tools/cachebust.py.
 import os, sys, urllib.parse
 from xml.sax.saxutils import escape

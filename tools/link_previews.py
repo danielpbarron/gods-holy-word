@@ -31,6 +31,10 @@ ARTICLES = 'atc/articles/index.html'
 EXTRA = ['home/index.html', 'english/index.html', 'about/index.html'] + [
     f'{book}/{c}index.html' for book, n in addresses.CHAPTERS.items() for c in ['', *(f'{i}/' for i in range(1, n + 1))]]
 
+# Pages that are shared by hand but linked from nowhere yet: the Spanish pages (Daniel 2026-12-26: a link he pasted had no
+# preview). They get a picture and tags like any public page, and stay out of pages(), so out of the sitemap.
+UNLINKED = ['spanish']
+
 BLOCK = re.compile(r'<!--lp-->.*?<!--/lp-->\n?', re.S)
 OLD_TAGS = re.compile(r'<meta (?:property="og:|name="twitter:)[^>]*>\n?')
 REFRESH = re.compile(r'http-equiv=["\']?refresh', re.I)
@@ -42,7 +46,8 @@ def read(page):
 
 def pages():
     """The public pages: the welcome page, the Articles list, everything it links to on this site, and EXTRA. Redirects,
-    the 404 page, Darwin's exact copies and anything unlisted stay out. tools/sitemap.py lists these pages for search engines."""
+    the 404 page, Darwin's exact copies and anything unlisted stay out. tools/sitemap.py lists these pages for search engines.
+    The unlinked Spanish pages are not here (see unlinked()), so they are not in the sitemap."""
     found = ['index.html', ARTICLES]
     main = BeautifulSoup(read(ARTICLES), 'html.parser').select_one('main')
     for a in main.select('a[href]'):
@@ -60,6 +65,21 @@ def pages():
         if REFRESH.search(read(p)[:3000]): continue
         out.append(p)
     return out
+
+
+def unlinked():
+    """The built pages under UNLINKED: they get a preview and are in no list for search engines."""
+    num = lambda p: [(0, int(x), '') if x.isdigit() else (1, 0, x) for x in p.split('/')[:-1]]   # book page, then 1, 2, 3 …
+    out = []
+    for top in UNLINKED:
+        found = [os.path.relpath(f, D) for f in glob.glob(f'{D}/{top}/**/index.html', recursive=True)]
+        out += [p for p in sorted(found, key=num) if not REFRESH.search(read(p)[:3000])]
+    return out
+
+
+def previewed():
+    """Every page that gets a preview: the public ones and the unlinked ones."""
+    return list(dict.fromkeys(pages() + unlinked()))
 
 
 def name(page):
@@ -179,9 +199,9 @@ def untag_others(public):
 
 
 def check():
-    """[(page, what is wrong)] for every public page that isn't up to date, plus images no page uses."""
+    """[(page, what is wrong)] for every page with a preview that isn't up to date, plus images no page uses."""
     bad = []; used = set(); have = set(os.listdir(OUT)) if os.path.isdir(OUT) else set()
-    for p in pages():
+    for p in previewed():
         img = image(p); used.add(img)
         if img not in have:
             bad.append((name(p), 'image missing'))
@@ -197,12 +217,12 @@ def reminder():
 
 
 def build(redraw=False, only=None):
-    public = pages()
+    public = previewed()
     slugs = [slug(p) for p in public]
     assert len(set(s.lower() for s in slugs)) == len(slugs), 'two pages share an image name'
     if only:
         unknown = set(only) - {name(p) for p in public}
-        if unknown: sys.exit('not a public page: ' + ', '.join(sorted(unknown)))
+        if unknown: sys.exit('not a page with a preview: ' + ', '.join(sorted(unknown)))
     chosen = [p for p in public if not only or name(p) in only]
     os.makedirs(OUT, exist_ok=True)
     for p in chosen: drop_old_tags(p)
@@ -210,14 +230,14 @@ def build(redraw=False, only=None):
     # a page whose tags don't name today's hash gets its picture drawn again
     jobs = [{'path': '/' + urllib.parse.quote(p), 'out': os.path.join(OUT, image(p)), 'was': have(p)} for p in chosen
             if redraw or not have(p) or read(p) != with_tags(p)]
-    print(f'{len(public)} public pages, {len(jobs)} images to draw')
+    print(f'{len(public)} pages with a preview, {len(jobs)} images to draw')
     if jobs:
         subprocess.run(['node', SHOOT, D], input=json.dumps(jobs), text=True, check=True)
     for p in chosen:
         t = with_tags(p)
         if t != read(p): write(p, t)
     if not only:
-        print('tags removed from pages no longer public:', untag_others(set(public)))
+        print('tags removed from pages that no longer get a preview:', untag_others(set(public)))
         keep = {image(p) for p in public}
         for x in set(os.listdir(OUT)) - keep: os.remove(os.path.join(OUT, x))
 
@@ -227,7 +247,7 @@ if __name__ == '__main__':
     if '--check' in args:
         bad = check()
         for b in bad: print(f'{b[0]}: {b[1]}')
-        print(f'{len(bad)} to fix; run python3 tools/link_previews.py' if bad else 'Every public page has an up-to-date link preview.')
+        print(f'{len(bad)} to fix; run python3 tools/link_previews.py' if bad else 'Every public page has an up-to-date link preview (and every unlinked Spanish page).')
         sys.exit(1 if bad else 0)
     only = args[args.index('--only') + 1].split(',') if '--only' in args else None
     build(redraw='--all' in args, only=only)

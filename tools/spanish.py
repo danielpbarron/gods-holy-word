@@ -14,8 +14,8 @@
 #
 # The Spanish is Claude's translation. The numbered notes are Darwin Fish's, translated; nothing here changes his English.
 #
-# While the pages are linked from nowhere they are kept out of the sitemap and the link previews (tools/link_previews.py
-# lists only public pages), the search data and the files for AI (both read docs/data/books.json), and every page says
+# While the pages are linked from nowhere they are kept out of the sitemap (tools/link_previews.py gives them a link
+# preview all the same, as UNLINKED, because Daniel shares their addresses by hand), the search data and the files for AI (both read docs/data/books.json), and every page says
 # noindex. What the page's buttons say in Spanish is docs/es.js and tools/page_buttons.py.
 #
 # Run through tools/cachebust.py, or on its own: python3 tools/spanish.py
