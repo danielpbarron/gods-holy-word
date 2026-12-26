@@ -21,7 +21,7 @@ P('What they say about the Lord Himself, that He was only a man and a prophet am
 H('II', '"The Him Here Could Be Any Believer"')
 P('Malcolm Collins knows the verse at the top of this page. In "Tract 10" he reads it out and says what he thinks it means:')
 Q(say('T10', 'he clearly means when read in context, that the only way to God is through true believers, not literally just him.'))
-Q(say('T10', 'What he’s saying here in context is that yes, the only pass to God is through him, which The him here could be any believer, because we all have God in us the same way Jesus did, in Jesus own words. Which means that Jesus literally, i. e. Christianity literally, is not the only path to God, so long as it is one of the other true religions.',
+Q(say('T10', 'What he’s saying here in context is that yes, the only path to God is through him, which The him here could be any believer, because we all have God in us the same way Jesus did, in Jesus own words. Which means that Jesus literally, i. e. Christianity literally, is not the only path to God, so long as it is one of the other true religions.',
       words=('yes, the only pass to God is through him', 'so long as it is one of the other true religions')))
 P('He asks us to read it in context, so here is the context. It is the night before the cross. Joshua has told them that He is going to His Father, and that they know the way. Thomas says that they do not:')
 Q(S('John 14:5-9'))

@@ -5,7 +5,8 @@
 #   web(page, words, who) a block quotation of technopuritan.com (their questions and answers, or an episode that has no free audio)
 #   S('Genesis 1:26-27', keep=[...]) a Scripture quote; only the footnotes whose opening words are in `keep` stay
 # A section heading has quotation marks only when it is something wrong that they say; a heading that is Scripture has none (Daniel 2026-12-25).
-# The words are copied from the transcripts as they stand. After building: clips.py (project files, basedcamp/articles/redo/) cuts the
+# The words are copied from the transcripts, except where the audio plainly has another word (Daniel 2026-12-26: the quote follows what is
+# said, and words= keeps the transcript's words for the link; the pairs are listed in HEARD in check.py). After building: clips.py (project files, basedcamp/articles/redo/) cuts the
 # audio and writes bc_times.json and play_clips.json, and check.py there checks every quote, reference and link.
 import os, re, sys, html as _h, json, unicodedata, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -150,7 +151,7 @@ def S(ref, keep=(), label=None):
 def own(html):
     """A footnote of the article's own, not on a quoted verse. Its marker goes after punctuation."""
     common.NOTE_ID[0] += 1; n = common.NOTE_ID[0]; k = common.roman(n)
-    common.ALL_NOTES.append(f'<li id="n-{n}"><a class="n" href="#r-{n}">{k}</a><div><p data-own="1">{html}</p></div></li>')
+    common.ALL_NOTES.append(f'<li id="n-{n}"><a class="n" href="#r-{n}">{k}</a><div><p data-own="1">{linkify(html)}</p></div></li>')
     return f'<sup class="fn"><a href="#n-{n}" id="r-{n}">{k}</a></sup>'
 def llm_note():
     """Daniel 2026-12-25: our own words say "LLM", not "AI", with one footnote at the article's first use. Quotations keep "AI"."""

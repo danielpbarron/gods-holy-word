@@ -64,7 +64,7 @@ H('V', 'The Last Enemy')
 P('Evolution works by death. The weak die, the strong have children, and in this way one kind of creature is supposed to turn into another. Malcolm Collins says of the bloodshed in nature,')
 Q(say('backup', 'I look at this idea of red and tooth and claw, and I think that that is the, the, the gift that God has given us that allows us to improve which is the ability to suffer and die and improve intergenerationally.',
       words=('I look at this idea of', 'suffer and die and improve intergenerationally')))
-P('And in "Tract 2" he says that ' + inl('T2', 'It was through trials read in tooth and claw that God raised us to glory', words=('It was through trials read in', 'that God raised us to glory')) + '. The Scripture does not call death a gift. It calls death an enemy, and Christ came to destroy it:')
+P('And in "Tract 2" he says that ' + inl('T2', 'It was through trials red in tooth and claw that God raised us to glory', words=('It was through trials read in', 'that God raised us to glory')) + '. The Scripture does not call death a gift. It calls death an enemy, and Christ came to destroy it:')
 Q(S('1 Corinthians 15:21-26'))
 P('Death did not raise man to glory. Man was made in glory, "in image of Gods" (Genesis 1:27), and death is what brought him down. It has a day on which it began and a man through whom it came:')
 Q(S('Romans 5:12', keep=['The initial death']))
