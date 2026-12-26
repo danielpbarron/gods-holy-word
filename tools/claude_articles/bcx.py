@@ -54,6 +54,17 @@ EPS = {   # key: (transcript address, how the episode is named)
  'paradox': ('which-religion-sounds-most-like-ai', '“The Mormon Paradox”'),
  'souls': ('rethinking-the-concept-of-souls', '“Rethinking the Concept of Souls”'),
  'muslim': ('muslim-heaven-is-way-more-psycho', '“Muslim Heaven Is WAY More Psycho Than You Think”'),
+ 'npc': ('does-genesis-argue-npcs-are-real', '“Does Genesis Argue NPCs Are Real?”'),
+ 'garden': ('the-adam-and-eve-story-does-not-say', '“The Adam & Eve Story Does Not Say What You Remember”'),
+ 'watchers': ('angelswatchersnephilim-are-they-an', '“Angels/Watchers/Nephilim”'),
+ 'backup': ('why-give-our-kids-a-backup-religion', '“Why Give Our Kids a Backup Religion”'),
+ 'conspiracy': ('one-conspiracy-explains-all-modern', '“One Conspiracy Explains All Modern Culture”'),
+ 'abortion': ('abortion-as-an-act-of-worship', '“Abortion: An Act of Urban Monoculture Worship”'),
+ 'bdsm': ('bdsm-catholicism-it-almost-happened', '“BDSM + Catholicism”'),
+ 'cross': ('how-did-a-torture-device-become-the', '“How Did A Torture Device Become the Dominant Christian Symbol?”'),
+ 'demons': ('we-created-demons-for-our-children', '“We Created Demons for Our Children”'),
+ 'sweden': ('swedens-pronatalism-fails-just-like', '“Sweden’s Pronatalism Fails”'),
+ 'alpine': ('new-trend-alpine-divorce-men-learn', '“New Trend: Alpine Divorce”'),
  'rational': ('rationalist-civil-war-god-is-real', '“Rationalist Civil War”'),
 }
 def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t)).strip()
