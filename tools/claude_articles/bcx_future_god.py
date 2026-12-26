@@ -128,4 +128,4 @@ P('That Man is not one whom mankind will build. He has already come, and died, a
 Q(S('John 17:3'))
 P('"Little children, guard yourselves from the idols" (1 John 5:21). See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
-done('future-god', 'From Everlasting To Everlasting', 'From Everlasting To Everlasting', 'Based Camp Says God Is What Mankind Will Become')
+done('future-god', 'Let Us Make God In Our Image: Based Camp On God', 'Let Us Make God In Our Image', 'Based Camp Says God Is What Mankind Will Become')
