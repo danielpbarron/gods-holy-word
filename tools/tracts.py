@@ -1,4 +1,4 @@
-"""Writes the twelve tract pages, docs/tract/<name>/ (Daniel 2026-12-26), from the words of docs/atc/tract/index.html, and stops
+"""Writes the tract pages, docs/tract/<name>/ (Daniel 2026-12-26), from the words of docs/atc/tract/index.html, and stops
 if a page's words differ from it. Run by tools/cachebust.py; when the tract changes, change docs/atc/tract/ only.
 The list page docs/tract/index.html is written by hand. The QR codes and pictures on it: tools/tract_pictures.py.
 The addresses are in QR codes people have saved: never change them."""
