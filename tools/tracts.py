@@ -3,6 +3,7 @@ if a page's words differ from it. Run by tools/cachebust.py; when the tract chan
 The list page docs/tract/index.html is written by hand. The QR codes and pictures on it: tools/tract_pictures.py.
 The addresses are in QR codes people have saved: never change them."""
 import json, os, re, random, sys
+import hostmove
 from bs4 import BeautifulSoup, NavigableString
 D=os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','docs'))
 SRC=D+'/atc/tract/index.html'
@@ -129,6 +130,7 @@ h1 span{{display:block}}.h{{text-decoration:none}}.cite{{display:block}}[lang=he
     got=re.sub(r'\s+','',d.body.get_text())
     if got!=SOURCE_WORDS: sys.exit(f'tools/tracts.py: the words of {name} differ from docs/atc/tract/')
     f=f'{D}/tract/{name}/index.html'; os.makedirs(os.path.dirname(f),exist_ok=True)
+    doc=hostmove.add(doc)
     old=open(f,encoding='utf8').read() if os.path.isfile(f) else ''
     for block in re.findall(r'<!--(?:lp|tb)-->.*?<!--/(?:lp|tb)-->\n?',old,re.S): doc=doc.replace('</head>',block+'</head>',1)  # keep the preview tags
     if doc!=old: open(f,'w',encoding='utf8').write(doc); WRITTEN+=1
