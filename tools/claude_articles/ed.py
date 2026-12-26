@@ -16,7 +16,7 @@ def passage(book, ch, v1, v2=None):
     frag=s[a:b]
     soup=BeautifulSoup(frag,'html.parser')
     for v in soup.select('span.v'): v.decompose()
-    for p in soup.find_all('p'): p.unwrap()
+    for p in soup.find_all('p'): p.insert_before(' '); p.unwrap()   # a new page or paragraph must not run two words together
     notes=[]
     for sup in soup.find_all('sup'):
         a_=sup.find('a'); n=re.sub(r'\D','',a_.get('href','') if a_ else sup.get_text())

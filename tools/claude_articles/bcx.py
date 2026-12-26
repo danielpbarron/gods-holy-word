@@ -1,0 +1,93 @@
+# Helpers for the rebuilt Based Camp articles (Daniel 2026-12-26: one main article, and one for each big argument).
+# An article draws on many episodes, so every quote names its episode by a key of EPS. On top of bclib/common:
+#   say(key, words, who)  a block quotation, linked to its place in the episode's transcript
+#   inl(key, words)       a quotation inside a sentence
+#   web(page, words, who) a block quotation of technopuritan.com (their questions and answers, or an episode that has no free audio)
+#   S('Genesis 1:26-27', keep=[...]) a Scripture quote; only the footnotes whose opening words are in `keep` stay
+# The words are copied from the transcripts as they stand. After building: clips.py (project files, basedcamp/articles/redo/) cuts the
+# audio and writes bc_times.json and play_clips.json, and check.py there checks every quote, reference and link.
+import os, re, sys, html as _h, json, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bclib import *
+import bclib, common
+
+EPS = {   # key: (transcript address, how the episode is named)
+ 'T0': ('tract-0-cultural-experimentation', 'Tract 0'),
+ 'T1': ('tract-1-building-an-abrahamic-faith', 'Tract 1'),
+ 'T2': ('tract-2-fertility-collapse-is-proof', 'Tract 2'),
+ 'T3': ('tract-3-the-three-faiths-that-exists', 'Tract 3'),
+ 'T4': ('tract-4-idolatry-is-worse-than-murder', 'Tract 4'),
+ 'T5': ('tract-5-mysticism-is-a-bigger-threat', 'Tract 5'),
+ 'T6': ('tract-6-why-we-believe-in-a-technopuritan', 'Tract 6'),
+ 'T7': ('tract-7-the-devil-the-heavenly-host', 'Tract 7'),
+ 'T8': ('tract-8-is-baalite-worship-being', 'Tract 8'),
+ 'T9': ('tract-9-a-god-of-the-gaps-is-a-god', 'Tract 9'),
+ 'T10': ('the-question-that-breaks-judaism', 'Tract 10'),
+ 'T12': ('we-need-more-sins-sins-rules-that', 'Tract 12'),
+ 'T13': ('sins-arent-equal-ranking-activities', 'Tract 13'),
+ 'T24': ('did-abraham-f-jews-through-child', 'Tract 24'),
+ 'cartoon': ('ai-movie-to-brainwash-our-kids-about', 'the cartoon for their children'),
+ 'evolution': ('how-evolution-proves-the-bible', '“How Evolution Proves the Bible”'),
+ 'atheism': ('a-novel-argument-against-atheism', '“A Novel Argument Against Atheism”'),
+ 'evola': ('julius-evola-and-super-fascism-the', '“Julius Evola and Super-Fascism”'),
+ 'haider': ('parenting-faith-and-the-future-with', 'with Sarah Haider'),
+ 'disgust': ('from-disgust-to-cringe-to-vitalism', '“From Disgust to Cringe to Vitalism”'),
+ 'elect': ('not-everyones-life-matters-our-religion', '“Not Everyone’s Life Matters”'),
+ 'align': ('is-religion-the-answer-to-ai-alignment', '“Is Religion the Answer to AI Alignment”'),
+ 'split': ('og-atheist-youtube-split-why-did', '“OG Atheist YouTube Split”'),
+ 'rational': ('rationalist-civil-war-god-is-real', '“Rationalist Civil War”'),
+}
+def _norm(t): return re.sub(r'\s+', ' ', t).strip()
+def _frag(words):
+    """The end of a link that scrolls to the words: a long quote is found by its first and last words."""
+    if isinstance(words, tuple): return words
+    w = words.split(' ')
+    return words if len(w) <= 12 else (' '.join(w[:6]), ' '.join(w[-6:]))
+def say(key, text, who='Malcolm Collins', words=None):
+    slug, name = EPS[key]; episode(slug)
+    label = ', '.join(x for x in (who, name, 'Based Camp') if x)
+    return f'<blockquote class="tp"><p>{text} (<a href="{at(_frag(words or text))}">{label}</a>)</p></blockquote>'
+def inl(key, text, words=None):
+    episode(EPS[key][0])
+    return f'"<a href="{at(_frag(words or text))}">{text}</a>"'
+def AS(page, sec, name): return f'<a href="../../atc/{page}/#{sec}">{name}</a>'   # a section of one of Darwin's articles
+def ep(key, text): return f'<a href="https://basedcamppodcast.substack.com/p/{EPS[key][0]}">{text}</a>'
+TP = 'https://technopuritan.com/'
+def _tp(page, words):
+    f = _frag(words); f = f if isinstance(f, tuple) else (f,)
+    return TP + page + '#:~:text=' + ','.join(urllib.parse.quote(x, safe='') for x in f)
+def web(page, text, label, words=None):
+    return f'<blockquote class="tp"><p>{text} (<a href="{_tp(page, words or text)}">{label}</a>)</p></blockquote>'
+def webi(page, text, words=None): return f'"<a href="{_tp(page, words or text)}">{text}</a>"'
+
+def S(ref, keep=(), label=None):
+    """A Scripture quote from Darwin's translation where he has the book, otherwise Claude's rendering."""
+    b, c, a, z = re.match(r'(.*) (\d+):(\d+)(?:-(\d+))?$', ref).groups()
+    b2 = 'Psalms' if b == 'Psalm' else b; c, a, z = int(c), int(a), int(z or a)
+    n0 = len(common.ALL_NOTES)
+    if b2 in ed.SLUG: q = darwin(b2, c, a, z, ref=label or ref)
+    else: q = rendering('', b2, c, a, ref)
+    left = []
+    for li in common.ALL_NOTES[n0:]:
+        n = re.match(r'<li id="n-(\d+)"', li).group(1)
+        t = _norm(_h.unescape(re.sub(r'<[^>]+>', '', re.sub(r'^<li[^>]*><a.*?</a>', '', li))))
+        if any(t.startswith(k) for k in keep): left.append(li)
+        else: q = re.sub(rf'(</b>)?<sup class="fn"><a href="#n-{n}" id="r-{n}">[ivxlcdm]+</a></sup>(<b>)?',
+                         lambda m: '' if m.group(1) and m.group(2) else (m.group(1) or m.group(2) or ''), q)
+    got = [k for k in keep if any(_norm(_h.unescape(re.sub(r'<[^>]+>', '', re.sub(r'^<li[^>]*><a.*?</a>', '', li)))).startswith(k) for li in left)]
+    assert len(got) == len(keep), (ref, 'no such footnote', [k for k in keep if k not in got])
+    common.ALL_NOTES[n0:] = left
+    q = re.sub(r'<b>\s*</b>', ' ', q)
+    assert q.count('<b>') == q.count('</b>'), (ref, q)
+    return q
+
+HOW = 'Each quotation links to the place in the transcript where it is found, and the button beside it plays the words as they were spoken.'
+def done(name, title, short, sub):
+    common.write('basedcamp/' + name, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish", short,
+                 'Written by Claude for God\'s Holy Word, December 2026. Scripture from Darwin Fish\'s translation where it exists, otherwise Claude\'s rendering; '
+                 'a footnote is kept only where it bears on the point. Quotations of <i>Based Camp</i> from its own transcripts, and of Techno-Puritanism from '
+                 '<a href="https://technopuritan.com/">technopuritan.com</a>.', sub=sub)
+    p = f'{common.ROOT}/claude/basedcamp/{name}/index.html'
+    s = linkify(open(p, encoding='utf-8').read()).replace('"../../', '"../../../').replace('"@@C/', '"../../').replace('"@@BC/', '"../')
+    s = s.replace('"../../../../', '"../../../')   # links that already stood at this depth
+    open(p, 'w', encoding='utf-8').write(s)
