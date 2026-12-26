@@ -68,6 +68,10 @@ EPS = {   # key: (transcript address, how the episode is named)
  'exorcism': ('exorcisms-up-10x-over-decade-were', '“Exorcisms Up 10X Over Decade”'),
  'noticing': ('the-noticing-intensifies-i-wish-i', '“The Noticing Intensifies”'),
  'rational': ('rationalist-civil-war-god-is-real', '“Rationalist Civil War”'),
+ 'gamers': ('everyone-is-wrong-about-pragmata', '“Everyone Is Wrong About Pragmata”'),
+ 'babies': ('whos-killing-more-babies-us-or-catholics', '“Who’s Killing More Babies”'),
+ 'obamacare': ('obamacare-is-subsidizing-orgies-yes', '“Obamacare is Subsidizing Orgies”'),
+ 'midterms': ('midterms-became-a-referendum-on-the', '“Midterms Became a Referendum”'),
 }
 def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t)).strip()
 def _frag(words):

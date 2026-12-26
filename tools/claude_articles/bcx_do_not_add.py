@@ -36,7 +36,7 @@ P('And what is the sin in the other verse? It is to do what one believes that Go
 P('He is also wrong about whom sin is against. He says of the sins in the Bible,')
 Q(say('cross', 'They are sins against yourself. They are things that make your own life worse, and they are God just giving you advice.', words=('They are sins against yourself', 'they are God just giving you advice')))
 P('David took another man\'s wife and had the man killed. He had done harm to many people, and to himself. This is what he said to God:')
-Q(S('Psalms 51:4', keep=['The last two lines']))
+Q(S('Psalm 51:4', keep=['The last two lines']))
 P('When Joseph\'s master was away, his master\'s wife took hold of him, and Joseph said, "So how can I do this great bad and sin against Gods" (Genesis 39:9). He did not say that it would ruin his life. It was his obedience that ruined it, as far as anyone could see, because she told a lie about him and he was put in prison for it (Genesis 39:20). If the commandments were only advice for a good life, that was bad advice. But a commandment is not advice. Nobody is thrown into the lake of fire for turning down advice (see ' + '<a href="../their-worm/">Their Worm Does Not End</a>).')
 
 H('III', '"Do Not Touch, Nor Taste, Nor Handle"')
@@ -48,7 +48,7 @@ P('Joshua Christ (Joshua is the same name as Jesus) made wine out of water at a 
 P('Then there is music. Malcolm Collins says that Oliver Cromwell, who once ruled England, was right to ban the music in the churches, because')
 Q(say('T8', 'To decorate a church in human fineries like gold in music is to worship through an act of sin.', words=('To decorate a church in human fineries', 'worship through an act of sin')))
 P('God says,')
-Q(S('Psalms 150:3-6', keep=[]))
+Q(S('Psalm 150:3-6', keep=[]))
 P('When Solomon had built the temple, and had overlaid the inside of it with gold (1 Kings 6:21-22), the trumpets, the cymbals, and the singers all praised Yehvah together, and at that moment "Yehvah\'s glory filled the house of the Gods" (2 Chronicles 5:13-14). God had told Moses to make the first sanctuary with gold too (Exodus 25:8-11), and for that work He filled Bezalel "with the spirit of Gods" (Exodus 35:30-33). (They say that this worship was Baal\'s. See <a href="../our-sins/">Without Shedding Of Blood There Is No Forgiveness</a>.) "And David danced in all strength before Yehvah" (2 Samuel 6:14), and the one who despised him for it was Saul\'s daughter. On the night when He was betrayed Christ sang a hymn with His disciples (Matthew 26:30). And of God Himself it is written, "he will exult over you with singing" (Zephaniah 3:17).')
 P('The rest of the list is of the same kind. To travel ' + inl('sweden', 'just for idle curiosity, I think, is sinful', words='just for idle curiosity') + '. Dangerous hiking is ' + inl('alpine', 'super sinful', words='super sinful It is way too easy') + '. And in "Tract 6" there is this:')
 Q(say('T6', 'heating your house in the winter is a sin if you can live without it And your kids can be healthy without it.', words=('heating your house in the winter', 'can be healthy without it')))
