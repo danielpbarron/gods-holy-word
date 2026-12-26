@@ -1,4 +1,4 @@
-// The words that the page scripts show, in Spanish. The Spanish pages (holygods.org/spanish/, tools/spanish.py) load this
+// The words that the page scripts show, in Spanish. The Spanish pages (holygods.org/espanol/, tools/spanish.py) load this
 // file before the others; app.js, mine.js, orig.js and pagebar.js ask it for each English phrase and keep the English
 // where it has none. {0} and {1} stand for what a script puts into a phrase.
 window.GHW_T = {
@@ -52,9 +52,9 @@ window.GHW_T = {
   ', Aramaic': ', arameo',
 };
 // orig.js: the names of the books where the word box lists verses, in the order of the Bible, and (written by
-// tools/spanish.py) the books that are in Spanish, whose verses open on the Spanish pages
+// tools/spanish.py) the books that are in Spanish and where their pages are, so that their verses open on the Spanish pages
 window.GHW_BOOKS = 'Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|1 Samuel|2 Samuel|1 Reyes|2 Reyes|1 Crónicas|2 Crónicas|Esdras|Nehemías|Ester|Job|Salmos|Proverbios|Eclesiastés|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|1 Corintios|2 Corintios|Gálatas|Efesios|Filipenses|Colosenses|1 Tesalonicenses|2 Tesalonicenses|1 Timoteo|2 Timoteo|Tito|Filemón|Hebreos|Santiago|1 Pedro|2 Pedro|1 Juan|2 Juan|3 Juan|Judas|Apocalipsis';
-window.GHW_HAVE = ["genesis","john"];
+window.GHW_HAVE = {"genesis":"espanol/genesis","john":"espanol/juan"};
 
 // orig.js: the form of a Hebrew, Aramaic or Greek word. The chapter files (data/orig/) say it in English, with a fixed set
 // of plain words: "noun, masculine, singular, with “of” after it (construct)". GHW_FORM puts such a line into Spanish piece

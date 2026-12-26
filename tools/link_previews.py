@@ -33,7 +33,7 @@ EXTRA = ['home/index.html', 'english/index.html', 'about/index.html'] + [
 
 # Pages that are shared by hand but linked from nowhere yet: the Spanish pages (Daniel 2026-12-26: a link he pasted had no
 # preview). They get a picture and tags like any public page, and stay out of pages(), so out of the sitemap.
-UNLINKED = ['spanish']
+UNLINKED = ['espanol']
 
 BLOCK = re.compile(r'<!--lp-->.*?<!--/lp-->\n?', re.S)
 OLD_TAGS = re.compile(r'<meta (?:property="og:|name="twitter:)[^>]*>\n?')

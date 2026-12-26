@@ -13,7 +13,7 @@
 # My Notes finds saved words again by the text of the page, so there must be no spaces or line breaks between the elements
 # of <div class="read">, and the order of its parts must stay as it is.
 #
-# The pages of another language are written by the same functions (Daniel 2026-12-25: Spanish at /spanish/, tools/spanish.py).
+# The pages of another language are written by the same functions (Daniel 2026-12-25: Spanish, now at /espanol/, tools/spanish.py).
 # What differs is in Lang below: the words around the text, the folder, and where a link to a verse goes.
 import glob, html, json, os, re, shutil, sys
 
@@ -59,7 +59,8 @@ FOOTNOTE_WORD = re.compile(r'\b(footnotes?)((?:\s+(?:for|on|in|at|to))?\s+(?:<b>
 class Lang:
     """What the pages of a language say around the text. This one is English; tools/spanish.py has the Spanish one."""
     code = 'en'
-    folder = ''                 # where its pages are under docs/: '' or 'spanish/'
+    folder = ''                 # where its pages are under docs/: '' or 'espanol/'
+    key = ''                    # what stands before the book in data-page ("spanish/john-3"): the name a reader's notes and the scripts know a page by
     head = ''                   # more lines for <head>
     first = ()                  # scripts loaded before the others
     footer = FOOTER
@@ -70,6 +71,7 @@ class Lang:
     numbers = False             # whether each marker also carries Darwin's own number (data-k): docs/orig.js puts a verse's markers in his order by it
 
     def near(self, short, here): return addresses.near(short, here)
+    def slug(self, s): return s      # a book's folder in the address: "john", or "juan" in Spanish
     def label(self, b, d, n=None): return label(b, d, n)
     def notes_title(self, b, n): return f'Footnotes to {esc(b["n"])} {n}' + ('' if b['d'] else " (Claude's notes)")
     def lettered_title(self, b, n): return ''
@@ -255,9 +257,9 @@ def chapter(b, d, ch, prev, next_, L=EN):
     root = '../../' + '../' * L.folder.count('/')
     love = L.correction(root, L.near('proverbs-12-1', here), b).strip()
     main = (f'<div class="read"><p class="crumbs"><a href="{root}{L.books[0]}">{L.books[1]}</a> / <a href="../">{esc(b["n"])}</a> {n}</p>'
-            f'{L.label(b, d, n)}{head}<article class="chapter" data-page="{L.folder}{s}-{n}">{body}</article>{nav}{love}{notes}</div>')
+            f'{L.label(b, d, n)}{head}<article class="chapter" data-page="{L.key}{s}-{n}">{body}</article>{nav}{love}{notes}</div>')
     rel = ''.join(f'<link rel="{r}" href="{to(x)}">\n' for r, x in (('prev', prev), ('next', next_)) if x)
-    return page(f'{L.folder}{s}/{n}', f'{b["n"]} {n}', L.about_chapter(b, cut(opening(ch), 190)), main, ('app.js', 'share.js', 'mine.js'), rel, L)
+    return page(f'{L.folder}{L.slug(s)}/{n}', f'{b["n"]} {n}', L.about_chapter(b, cut(opening(ch), 190)), main, ('app.js', 'share.js', 'mine.js'), rel, L)
 
 
 def book(b, d, L=EN):
@@ -272,10 +274,10 @@ def book(b, d, L=EN):
         last = max([int(v) for p in ch['paras'] for v in VERSE.findall(para(p))], default=0)
         rows += f'<a href="{ch["n"]}/"><span>{ch["n"]}</span><em>{esc(words)}</em><small>{L.verses(last) if last else ""}</small></a>'
     root = '../' + '../' * L.folder.count('/')
-    main = (f'<div class="read bookpg" data-page="{L.folder}{s}"><p class="crumbs"><a href="{root}{L.books[0]}">{L.books[1]}</a> / {esc(b["n"])}</p>'
+    main = (f'<div class="read bookpg" data-page="{L.key}{s}"><p class="crumbs"><a href="{root}{L.books[0]}">{L.books[1]}</a> / {esc(b["n"])}</p>'
             f'<h1 class="book">{esc(b["n"])}</h1>{sub}{L.label(b, d)}'
             f'<nav class="chs chrows" aria-label="{L.chapters}">{rows}</nav><div class="intro">{links(L.how(b, d), (s,), L)}</div></div>')
-    return page(f'{L.folder}{s}', b['n'], L.about_book(b), main, ('share.js', 'mine.js'), L=L)
+    return page(f'{L.folder}{L.slug(s)}', b['n'], L.about_book(b), main, ('share.js', 'mine.js'), L=L)
 
 
 def book_list(books):
