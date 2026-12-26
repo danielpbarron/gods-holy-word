@@ -93,8 +93,9 @@ shares their addresses by hand, and still are not in the sitemap.
 
 `docs/tract/<name>/` are six designs of the tract, written by `tools/tracts.py` (run by `cachebust.py`) from the words of
 `docs/atc/tract/index.html`; change the words there only. The table `TOPIC` says which article each statement leads to.
-`docs/tract/index.html` lists them by hand. `tools/tract_pictures.py` draws the QR codes and pictures (after a change of a
-design's look: `--looks`). People have the codes saved on their phones, so the addresses must never change.
+`docs/tract/index.html` lists them by hand. `tools/tract_codes.py` draws the QR codes, each in its tract's style, and
+`tools/tract_pictures.py` the pictures (after a change of a design's look). People have the codes saved on their phones, so the
+addresses must never change.
 
 ## Translations in progress (`translations/`)
 
