@@ -1,5 +1,5 @@
 # Writes the files for loading the translation and the articles into an AI (docs/download/*.txt and *.zip), and what the site
-# says about them, with their sizes: docs/download/start-here.txt, and the "Download for AI" part of the About page (between
+# says about them, with their sizes: docs/download/start-here.txt, and the "Download for LLMs" part of the About page (between
 # <!--ai-files--> marks). Change the wording here, not in those two.
 #
 # tools/cachebust.py runs this every time, so the files always match the site (Daniel 2026-12-22). A file whose words didn't
@@ -108,9 +108,9 @@ www.atruechurch.info . www.800howtrue.com
 Read online: {site}
 """
 
-ABOUT = """<p>The translation with every footnote, and the articles, are offered as plain text files, ready to load into an AI (for example a Claude Project, a ChatGPT Project or Gemini Notebook, formerly NotebookLM) or any other software. The files are too long to paste into a chat, so upload them as files. Each file says at the top who wrote what, and every book, chapter, footnote list and article names its author.</p>
-<p><b><a href="../download/start-here.txt">start-here.txt</a></b> is a short file to paste into any AI. It tells the AI what is here, has it ask you whether you want the Scripture, the articles or both, and Darwin Fish's work only or Claude's too, and explains how to load them.</p>
-<p><b>The Scripture in six files.</b> Take these if you aren't sure. Each has one translator and is small enough for any of those AI tools. Each verse is on its own line with its full reference, the footnotes follow each chapter, and each chapter gives its address on this site, so an AI can link to what it quotes. Each file opens with Darwin's preface and translation notes.</p>
+ABOUT = """<p>The translation with every footnote, and the articles, are offered as plain text files, ready to load into a LLM<sup class="fn"><a href="#n-1" id="r-1">i</a></sup> (for example a Claude Project, a ChatGPT Project or Gemini Notebook, formerly NotebookLM) or any other software. The files are too long to paste into a chat, so upload them as files. Each file says at the top who wrote what, and every book, chapter, footnote list and article names its author.</p>
+<p><b><a href="../download/start-here.txt">start-here.txt</a></b> is a short file to paste into any LLM. It tells the LLM what is here, has it ask you whether you want the Scripture, the articles or both, and Darwin Fish's work only or Claude's too, and explains how to load them.</p>
+<p><b>The Scripture in six files.</b> Take these if you aren't sure. Each has one translator and is small enough for any of those tools. Each verse is on its own line with its full reference, the footnotes follow each chapter, and each chapter gives its address on this site, so a LLM can link to what it quotes. Each file opens with Darwin's preface and translation notes.</p>
 <ul class="dl"><li>Darwin Fish's translation: {his_parts}</li><li>Claude's renderings: {claude_parts}</li><li>All six in one <a href="../download/gods-holy-word-six-files.zip">zip</a> ({six_zip})</li></ul>
 <p><b>The Scripture in other sizes.</b> The same text and footnotes, in one file or one file per book.</p>
 <ul class="dl"><li>Darwin Fish's translation only (18 books): {darwin_row}</li><li>All 66 books, with Claude's renderings: {whole_row}</li></ul>
