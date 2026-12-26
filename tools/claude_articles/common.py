@@ -187,7 +187,8 @@ def whole_range(html):
         if new == html: return html
         html = new
 
-def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
+def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes='', head=''):
+    """head: more lines for the page's head, such as another stylesheet."""
     keep_relevant(slug)
     merge_same_notes()
     body = section_links(top_quote_links('\n'.join(sections) + before_notes))
@@ -206,7 +207,7 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes=''):
 <link href="data:," rel="icon"/>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;family=Noto+Serif+Hebrew:wght@400&amp;family=Source+Sans+3:ital,wght@0,400;0,600;1,400;1,600&amp;family=Josefin+Sans:wght@300;600&amp;display=swap" rel="stylesheet"/>
 <link href="../../style.css" rel="stylesheet"/>
-<link href="../../atc/article.css" rel="stylesheet"/>
+<link href="../../atc/article.css" rel="stylesheet"/>{head and chr(10) + head}
 </head>
 <body>
 <header class="top"><div class="bar">
