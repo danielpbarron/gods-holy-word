@@ -7,19 +7,19 @@
 #        one stretch of time. On a phone it stands up: squares down the left, the names beside them, events as level lines.
 #   whole([G(name, href, [P(...), M(...), ...]), ...], label, caption)
 #        several stretches in one line. On a phone they stand under each other as rows, as many beside each other as fit.
-#   small(groups, {'The flood': 'Flood', ...}, label, caption)
+#   small(groups, [('Eternity', 'Eternity'), ('The flood', 'Flood'), ...], label, caption)
 #        the same stretches put together and shrunk until they fit across the page, on a phone too, for the start of an article
 #        (Daniel 2026-12-26: "the whole timeline diagram put together and shrunk to fit across the page").
 #
 # P is a period, M an event at the place where it stands in the list, B a bracket over the squares that follow it.
 # Filled squares are a time whose length Scripture gives, hollow ones (kind='hollow') a time whose length it doesn't.
-import copy
+import copy, re
 from html import escape
 
 HEAD = '<link href="../../timeline.css" rel="stylesheet"/>'
 COLORS = ('green', 'violet', 'navy', 'orange', 'aqua', 'yellow', 'magenta', 'blue', 'red', 'gray')
 S, GAP, LINE = 100, 9, 18   # a square with its gap, the gap, and the line the squares stand on, in the drawing's own units
-TAIL = 3                    # columns past the end of the strip, for a period that goes on
+TAIL, FAR = 3, 25           # columns past the end of a strip, for a period that goes on, and past the end of the last row of whole(), which may be a short one
 
 
 class P:
@@ -27,21 +27,23 @@ class P:
     tops: how high each column is, as digits that repeat ('34' is 3, 4, 3, 4 ...; '4' makes them level).
     kind: 'solid', 'hollow' (Scripture doesn't give the length) or 'flood' (light water below, dark above).
     start: the time before it fades out to the left. on: it goes on past the edge. gap: a break in the middle of the period.
+    ever: it has no beginning, so it comes from past the left edge (Daniel 2026-12-26: "before creation is also eternity").
     lane: how many lines lower the name stands, where the period is too narrow for its name. right: the name ends where the
     period does. Without a name only the squares are shown, for a period named by an event or by the period before it."""
-    def __init__(self, name, cols, color, sub='', href='', tops='34', kind='solid', start=False, on=False, gap=False, lane=0, right=False):
+    def __init__(self, name, cols, color, sub='', href='', tops='34', kind='solid', start=False, on=False, gap=False, lane=0, right=False, ever=False):
         assert color in COLORS, color
         self.name, self.cols, self.color, self.sub, self.href = name, cols, color, sub, href
-        self.kind, self.start, self.on, self.gap, self.lane, self.right = kind, start, on, gap, lane, right
+        self.kind, self.start, self.on, self.gap, self.lane, self.right, self.ever = kind, start, on, gap, lane, right, ever
         self.tops = [int(tops[i % len(tops)]) for i in range(cols)]
         if gap: self.tops[cols // 2] = 0
 
 
 class M:
     """An event: an upright line with its words at the top. off: columns to the right of where it stands in the list.
-    lane: 0 is the tallest line, and each lane more starts one line of text lower. left: the words stand left of the line."""
-    def __init__(self, text, sub='', href='', off=0, lane=0, left=False):
-        self.text, self.sub, self.href, self.off, self.lane, self.left = text, sub, href, off, lane, left
+    lane: 0 is the tallest line, and each lane more starts one line of text lower. left: the words stand left of the line.
+    line=False: only the words, over a time and not at a point in it."""
+    def __init__(self, text, sub='', href='', off=0, lane=0, left=False, line=True):
+        self.text, self.sub, self.href, self.off, self.lane, self.left, self.line = text, sub, href, off, lane, left, line
 
 
 class B:
@@ -87,9 +89,10 @@ def _period(p, x, rows, stand, tail):
         else:
             parts = [('a', [c for c in cells if c[1] == 0]), ('b', [c for c in cells if c[1] > 0])]
         return ''.join(f'<path class="{k}" d="{_squares(cs, rows, stand, p.kind == "hollow")}"/>' for k, cs in parts if cs)
-    if p.start:
-        for i, h in cols:
-            out.append(f'<g opacity="{(i + 1) / (p.cols + 1):.2f}"><path class="g" d="{_line(x + i, x + i + 1, rows, stand)}"/>{draw([(i, h)])}</g>')
+    if p.start or p.ever:
+        back = tail if p.ever else 0
+        for i, h in [(i, p.tops[i % p.cols]) for i in range(-back, 0)] + cols:
+            out.append(f'<g opacity="{(back + i + 1) / (back + p.cols + 1):.2f}"><path class="g" d="{_line(x + i, x + i + 1, rows, stand)}"/>{draw([(i, h)])}</g>')
     elif p.gap:
         m = x + p.cols // 2; y = rows * S
         out.append(f'<path class="g" d="{_line(x, m + .3, rows, stand)}{_line(m + .7, x + len(cols), rows, stand)}"/>')
@@ -111,6 +114,7 @@ def _drawing(items, rows, stand, tail):
 
 
 def _words(text, href, sub=''):
+    sub = re.sub(r'^year (?=\d)', '<span class="tl-y">year </span>', sub)   # a narrow phone leaves the word out
     return (f'<a href="{href}">{text}</a>' if href else f'<span>{text}</span>') + (f' <small>{sub}</small>' if sub else '')
 
 
@@ -135,7 +139,7 @@ def _row(items, rows, stand, tail=0):
             at = x + it.off
             near = [a for a, lane in lines if lane <= it.lane]   # the words reach to the next line that is as high as they are
             room = at - max([a for a in near if a < at] + [0]) if it.left else min([a for a in near if a > at] + [n]) - at
-            put('tl-m left' if it.left else 'tl-m', at, room or n, it, _words(it.text, it.href, it.sub))
+            put('tl-m' + (' left' if it.left else '') + ('' if it.line else ' bare'), at, room or n, it, _words(it.text, it.href, it.sub))
         else:
             put('tl-b' + (f' open-{it.open}' if it.open else ''), x + it.off, it.cols, it, f'<span>{it.text}</span>')
     drawing = _drawing(items, rows, False, tail) + (_drawing(items, rows, True, tail) if stand else '')
@@ -164,7 +168,7 @@ def whole(groups, label, caption='', look=''):
     low = [max([lines(i) for i in _periods(g.items) if i.name] + [1]) for g in groups]
     rows = max(_rows(g.items) for g in groups); out = []
     for g, own in zip(groups, low):
-        row = _row(g.items, rows, False, TAIL if g is groups[-1] else 0)
+        row = _row(g.items, rows, False, FAR if g is groups[-1] else TAIL if g is groups[0] else 0)   # only the two ends go past the edge
         out.append(f'<div class="tl-g" style="--n:{_cols(g.items)};--own:{own}"><div class="tl-h">{_words(g.name, g.href)}</div>{row}</div>')
     cols = [_cols(g.items) for g in groups]
     return _figure('all', look, label, f'--cols:{sum(cols)};--most:{max(cols)};--rows:{rows};--sky:{sky};--low:{max(low)}',
@@ -173,16 +177,22 @@ def whole(groups, label, caption='', look=''):
 
 def small(groups, names, label, caption=''):
     """The stretches of whole() in one line that is as wide as the page, on a phone too. There a column is only 4 pixels wide, so the names stay away
-    but for a few over the line. names: {a period or an event of the groups: what to call it here}, few enough to stand beside each other on a phone."""
-    items = []; left = dict(names); n = sum(_cols(g.items) for g in groups); x = 0
+    but for a few over the line: the periods' above, the events' under them. names: [(a period or an event of the groups, what to call it here), ...]
+    in the order of time, few enough to stand beside each other on a phone."""
+    items = []; left = list(names); n = sum(_cols(g.items) for g in groups); x = 0
+    low = any(isinstance(it, P) and it.name == names[0][0] for g in groups for it in g.items)   # is there a line of periods' names?
     for it in (i for g in groups for i in g.items):
         if isinstance(it, B): continue
         name = it.name if isinstance(it, P) else it.text
-        if name in left: items.append(M(left.pop(name), href=it.href, left=x > n * .8))   # near the end the words stand before their line
+        say = left.pop(0)[1] if left and left[0][0] == name else ''
+        late = x > n * .8   # near the end the words stand before their line
         if isinstance(it, P):
-            it = copy.copy(it); it.name = ''; x += it.cols; items.append(it)
+            it = copy.copy(it); it.name = ''
+            if say: items.append(M(say, href=it.href, left=late, off=it.cols if late else 0, line=False))
+            x += it.cols; items.append(it)
+        elif say: items.append(M(say, href=it.href, left=late, lane=int(low)))
     assert not left, left
-    return _figure('small', '', label, f'--cols:{n};--rows:{_rows(items)};--sky:1;--low:0', _row(items, _rows(items), False, TAIL), caption)
+    return _figure('small', '', label, f'--cols:{n};--rows:{_rows(items)};--sky:{1 + low};--low:0', _row(items, _rows(items), False, TAIL), caption)
 
 
 if __name__ == '__main__':

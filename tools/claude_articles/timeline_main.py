@@ -13,6 +13,7 @@ P1, P2, P3, P4, P5, SUM = ('#' + x for x in ('i-from-creation-to-babel', 'ii-fro
 
 LINE = [
     Stretch('Creation to Babel', P1, [
+        Period('Eternity', 4, 'aqua', '', P1, tops='4545', ever=True),
         Mark('In the beginning', '', P1, lane=1),
         Period('', 1, 'green', href=P1, tops='3'),
         Period('Before the flood', 16, 'violet', '', P1, tops='3434433433443434'),
@@ -20,13 +21,13 @@ LINE = [
         Period('', 1, 'navy', href=P1, tops='6', kind='flood'),
         Period('Babel', 4, 'orange', '', P1, tops='3434')]),
     Stretch('Abram to Joshua', P2, [
-        Period('Abram', 3, 'aqua', '', P2, tops='233'),
-        Mark('The promise', 'year 2153', P2, off=-2.25, lane=1),
+        Period('Abram', 3, 'aqua', '', P2, tops='233', lane=1),
+        Mark('The promise', 'year 2153', P2, off=-2.25),
         Period('Egypt', 4, 'yellow', '', P2, tops='3445'),
         Mark('The law', 'year 2798', P2, lane=1),
         Period('', 1, 'magenta', href=P2, tops='4')]),
     Stretch('Judges to Christ', P3, [
-        Period('Judges', 3, 'green', '', P3, tops='323', lane=1),
+        Period('Judges', 4, 'green', '', P3, tops='3232', lane=1),
         Mark('David', 'year 3234', P3, off=.4, lane=1),
         Period('Kings', 5, 'violet', '', P3, tops='45543'),
         Mark('Babylon', 'year 3705', P3, lane=1),
@@ -51,10 +52,12 @@ LINE = [
         Period('Eternity', 5, 'aqua', '', P5, tops='45454', on=True)])]
 
 # ------------------------------------------------------------------------------------------------------------ the beginning
-Q(timeline.small(LINE, {'In the beginning': 'Creation', 'The flood': 'Flood', 'The law': 'The law', 'Christ': 'Christ', 'Eternity': 'Eternity'},
+Q(timeline.small(LINE, [('Eternity', 'Eternity'), ('In the beginning', 'Creation'), ('The flood', 'Flood'), ('The law', 'The law'), ('Christ', 'Christ'), ('Eternity', 'Eternity')],
                  'The whole timeline, small'))
 Q(S('Isaiah 41:4', keep=['Compare Revelation 1:17']))
-P('Scripture tells the whole of time. It begins on the day God created the heavens and the earth, and it goes on past the day when they are burned up, to an eternity without end. All of it comes from Him:')
+P('Scripture tells the whole of time. Time begins on the day God created the heavens and the earth, and it goes on past the day when they are burned up, to an eternity without end. Before creation is also eternity, and it has no beginning. He is God through all of it:')
+Q(S('Psalm 90:2'))
+P('Or, as Darwin puts it, ' + DI('mormonism', 'i-like-corruptible-man', 'from eternity past to eternity future') + '. And all that comes to pass is from Him:')
 Q(D('blog', None, 'He spoke everything into existence before it ever was (Isaiah 46:10).'))
 P('And He had it written down. Darwin says of this record, ' + DI('believers', 'xii-from-then-to-now', 'God\'s writing of the past is certain and accurate') + '.')
 P('The line at the top of this page is the whole of it, made small. It comes again below, large, with its names and its years. After that is a short section on each of its five parts, and each part has an article of its own, with the Scripture, what Darwin Fish has '
@@ -62,21 +65,23 @@ P('The line at the top of this page is the whole of it, made small. It comes aga
 P('The years are counted from creation. Some of them are printed in the footnotes of Darwin\'s translation, and the others are worked out from the sum he gives there, which is in <a href="' + SUM + '">section VI</a>. Where Scripture '
   'does not say how long a time was or will be, this page says so.')
 Q(timeline.whole(LINE,
-    'The timeline from creation to eternity',
-    'One filled column is about a hundred years, and a time too short to see has a column all the same. Hollow squares are a time whose length Scripture does not give. The years are counted from creation. '
+    'The timeline from creation to eternity, with the eternity before creation',
+    'One filled column is about a hundred years, and a time too short to see has a column all the same. Eternity goes on past both edges. Hollow squares are a time whose length Scripture does not give. The years are counted from creation. '
     'How high the columns are means nothing. Each name leads to its section.'))
 P('Darwin has gone through this same time and asked who in it walked with God. That is his article ' + A('believers', 'Believers Of The Past') + ', and a word from it stands under each part below.')
 
 YEARS = ['Year', 'What happened', 'Where']
 # ------------------------------------------------------------------------------------------------------------ I
 H('I', 'From Creation To Babel')
-how('green violet navy orange', '2078 years, to the birth of Abram (Genesis 5:3-32; 7:6; 11:10-26; Luke 3:36).')
+how('aqua green violet navy orange', '2078 years, to the birth of Abram (Genesis 5:3-32; 7:6; 11:10-26; Luke 3:36). The eternity before them has no beginning (Psalm 90:2).')
 Q(S('Genesis 1:1', keep=['Mathematically, this is the year of 4258 BCL']))
+P('Before this beginning the Son had glory with the Father, and God had already chosen His own in Christ (John 17:5; Ephesians 1:4).')
 P('God made the heavens and the earth and all that is in them in six days (Exodus 20:11). The first man sinned, and through his sin death came to all men (Romans 5:12). But before God sent the man out of the garden, He spoke of the seed of the woman, who would bruise the '
   'serpent on the head (Genesis 3:15). That promise runs through the whole timeline.')
 P('In the days of Noach, the tenth from Adam, the earth was filled with violence, and God wiped out everyone on it with a flood, except the eight who were in the ark (Genesis 6:13; 7:23; 1 Peter 3:20). Afterward He told men to fill the earth. They would '
   'not be scattered, and at Babel He confused their language and scattered them (Genesis 9:1; 11:4-9).')
 table('when', YEARS, [
+    ('No beginning', 'Eternity. God is, and He chooses His own in Christ.', 'Psalm 90:2; Ephesians 1:4'),
     ('The first seven days', 'God makes the heavens and the earth, and on the seventh day He rests.', 'Genesis 1:1-2:3'),
     ('Before 130', 'The first sin.', 'Genesis 3:6; 5:3'),
     ('987', 'God takes Hanoch.', 'Genesis 5:21-24'),

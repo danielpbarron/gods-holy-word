@@ -7,21 +7,22 @@ from timeline_article import *
 
 SLUG = 'creation-to-babel'
 UPDATED = 'December 26, 2026'
-DAYS, ADAM, NOACH, FLOOD, BABEL, ABRAM = ('#' + x for x in (
-    'ii-the-six-days-and-the-seventh', 'iii-adam-and-his-woman-and-the-first-sin', 'iv-from-adam-to-noach', 'v-the-flood', 'vi-from-the-flood-to-babel', 'vii-from-babel-to-abram'))
+BEFORE, DAYS, ADAM, NOACH, FLOOD, BABEL, ABRAM = ('#' + x for x in (
+    'i-before-the-beginning', 'ii-the-six-days-and-the-seventh', 'iii-adam-and-his-woman-and-the-first-sin', 'iv-from-adam-to-noach', 'v-the-flood', 'vi-from-the-flood-to-babel', 'vii-from-babel-to-abram'))
 points = lambda *items: Q('<ul>' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>')
 
 # ------------------------------------------------------------------------------------------------------------ the beginning
 Q(S('Acts 17:24-27', keep=['ἑνὸς αἵματος (henos haimatos)']))
 P('God made the world, and He determined its times. Scripture tells the first two thousand years of it in eleven chapters, and it counts the years as it goes. From Adam to Abram it says how old each father was when his son was born, and so the '
   'years can be added up.')
-P('This article is the first part of ' + part(MAIN, 'the timeline from creation to eternity') + '. It goes through that time in order: the six days, the first sin, the ten generations to Noach, the flood, Babel, and the generations to Abram. It ends with '
+P('This article is the first part of ' + part(MAIN, 'the timeline from creation to eternity') + '. It goes through that time in order: the eternity before it, the six days, the first sin, the ten generations to Noach, the flood, Babel, and the generations to Abram. It ends with '
   '<a href="#x-the-passages-on-each-part">a list of the passages of Scripture on each part</a>.')
 P('The years are counted from creation, and they are Darwin Fish\'s, from the footnotes of his translation.' + own(
   'Darwin gives most years three ways there: SC, since creation; AF, after the flood; and BCL, lunar years before Christ. By that count God created the heavens and the earth in 4258 BCL. The sum in his articles is '
   + DI('blog4', None, 'approximately 4128 lunar years by the time Christ came') + '. It is 130 years shorter because it adds up the Hebrew text of Genesis 11, without the 130 years of Cainan (' + r('Luke', 3, 36) + ').')
   + ' As he writes, ' + DI('blog4', None, 'Scripture years are lunar') + '.')
 Q(timeline.strip([
+    Period('Eternity', 6, 'aqua', 'no beginning', BEFORE, tops='54', ever=True),
     Mark('In the beginning'),
     Period('The Seven Days', 7, 'green', href=DAYS, tops='3'),
     Mark('The first sin', 'before the year 130', ADAM),
@@ -34,13 +35,15 @@ Q(timeline.strip([
     Period('To Abram', 4, 'orange', '191 years', ABRAM, tops='43'),
     Mark('Abram', 'year 2078', ABRAM, left=True)],
     'The timeline from creation to Babel and Abram',
-    'Each of the first seven columns is a day. After them a column is about fifty years. How high the columns are means nothing. Each name leads to its section.', sky=4, low=2))
+    'Eternity goes on past the edge. Each of the seven green columns is a day, and after them a column is about fifty years. How high the columns are means nothing. Each name leads to its section.', sky=4, low=2))
 
 # ------------------------------------------------------------------------------------------------------------ I
 H('I', 'Before The Beginning')
-how('', 'there were no years yet. Time began with the first day.', 'Before The Beginning')
+how('aqua', 'eternity. It has no beginning, and there were no years in it.', 'Before The Beginning')
 Q(S('Psalm 90:2'))
-P('The world has a beginning, and so does time. God has none. Paul speaks twice of what was before "eternal times" (2 Timothy 1:9; Titus 1:2), and Darwin writes,')
+P('Darwin says of this verse,')
+Q(D('mormonism', 'i-like-corruptible-man', '"From everlasting to everlasting," or in other words, "from eternity past to eternity future" He is God.'))
+P('The world has a beginning, and so does time. God has none. He ' + sq('inhabits eternity', 'Isaiah', 57, 15) + '. Paul speaks twice of what was before "eternal times" (2 Timothy 1:9; Titus 1:2), and Darwin writes,')
 Q(D('mcgee', 'iv-additions', 'Paul speaks of "before time began" (2 Timothy 1:9; Titus 1:2). When did time begin? It began "In the beginning" (Genesis 1:1).'))
 P('Scripture tells us some of what there was before that day:')
 points('The Son was with the Father. He says to Him, ' + sq('you loved me before the foundation of the world', 'John', 17, 24) + ', and He speaks of the glory ' + sq('which I was having with you before the world was', 'John', 17, 5) + '.',
@@ -262,7 +265,7 @@ P('See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 H('X', 'The Passages On Each Part')
 P('These lists try to hold every passage of Scripture on each part. Left out are the many places that only call God the Maker of heaven and earth, or that mention sin and death in passing. A passage that speaks of more than one part is in more than one list.')
 lists(SLUG, {
-    'Before The Beginning': [cite('mcgee', 'iv-additions')],
+    'Before The Beginning': [cite('mcgee', 'iv-additions'), cite('mormonism', 'i-like-corruptible-man')],
     'The Six Days And The Seventh': [cite('driscoll', 'iv-through-ecumenical-creationism'), cite('feldick', 'i-creation'), cite('fredprice', 'ii-fables-2-timothy-4-4'), cite('sabbath')],
     'Adam And His Woman, And The First Sin': [cite('pearls', 'i-lies-about-lucifer'), cite('pearls', 'v-lies-about-death'), cite('driscoll', 'iv-through-ecumenical-creationism')],
     'From Adam To Noach': [cite('believers', 'i-before-the-flood'), cite('bookofenoch', 'ii-history-that-should-not-be-history'), cite('pearls', 'vi-lies-about-their-children')],

@@ -28,8 +28,9 @@
 .tl-n.right{left:auto;right:calc(100% - var(--x) - var(--w))}
 .tl-m{position:absolute;left:var(--x);top:calc(var(--l)*var(--t));bottom:0;margin-left:-1px;border-left:2px solid var(--ink);padding-left:6px;line-height:14px;white-space:nowrap}
 .tl-m.left{left:auto;right:calc(100% - var(--x));border-left:0;border-right:2px solid var(--ink);padding:0 6px 0 0;margin:0 -1px 0 0;text-align:right}
+.tl .tl-m.bare{border:0;padding:0;margin:0}
 .tl-b{position:absolute;left:var(--x);width:var(--w);top:calc(var(--l)*var(--t));white-space:nowrap;line-height:14px;font-weight:400;font-style:italic}
-.tl-b.right span{float:right}
+.tl-b.right span{float:right}.tl-b.right.open-right span{margin-right:-10px}
 .tl-b::after{content:"";display:block;clear:both;height:8px;border:2px solid var(--mute);border-bottom:0;transform:translateY(5px)}
 .tl-b.open-right::after{border-right:0}.tl-b.open-left::after{border-left:0}
 .tl-b span:empty{display:block;height:14px}
@@ -39,12 +40,15 @@
 .tl-g{flex:var(--n) 1 0;display:flex;flex-direction:column}
 .tl-h{order:3;margin-right:7px;padding-top:5px;border-top:2px solid var(--line)}
 .tl-g:last-child .tl-h{margin-right:0}
-@media(min-width:1000px){.tl.all{width:min(100vw - 32px,1068px);margin-left:calc(50% - min(50vw - 16px,534px))}}
-@media(max-width:999px){
+@media(min-width:1060px){.tl.all{width:min(100vw - 32px,1068px);margin-left:calc(50% - min(50vw - 16px,534px))}}
+@media(max-width:1059px){
 .tl-line{flex-wrap:wrap;gap:14px 0;--b:min(17px,100cqw/var(--most))}
-.tl-g{flex:none;width:calc(var(--n)*var(--b));--low:var(--own)}
-.tl-h{order:0;border:0;margin:0 0 4px;padding:0;color:var(--mute);white-space:nowrap}
+.tl-g{flex:none;--low:var(--own)}.all .tl-row{width:calc(var(--n)*var(--b))}
+.tl-h{order:0;border:0;margin:0 0 4px;padding:0 10px 0 0;color:var(--mute);white-space:nowrap}
 }
+@media(max-width:699px){.all .tl-box{padding:14px}}
+@media(max-width:389px){.all .tl-y{display:none}}
+@media(max-width:479px){.all .tl-b.right span{float:left}}
 /* the whole line shrunk to the width of the page: a few words over very small squares */
 .tl.small{margin-top:10px}
 .small .tl-box{padding:12px 16px 16px}
@@ -53,14 +57,14 @@
 .small .tl-m.left{margin-right:0;border-right-width:1px;padding-right:4px}
 @media(max-width:699px){.small .tl-box{padding:10px 14px 14px;font-size:12px}}
 /* a single stretch: a name keeps to its own period, and an event's words end where the next line starts */
-.one .tl-n{white-space:normal;max-width:calc(var(--w) - 6px)}
+.one .tl-n{white-space:normal;width:max-content;max-width:calc(var(--w) - 6px)}
 .one .tl-m{white-space:normal;width:calc(var(--w) - 4px)}
 /* on a phone it stands up: squares down the left, the names beside them, events as level lines */
 @media(max-width:699px){
 .one{--b:12px;--side:calc(var(--rows)*var(--b) + 16px)}.one .tl-box{font-size:15px;line-height:19px}
 .one svg.lie{display:none}.one svg.stand{display:block;width:calc(var(--rows)*var(--b) + 2px);height:calc(var(--cols)*var(--b))}
 .one .tl-row{padding:0;margin:calc(var(--over,0)*23px) 0 0}
-.one .tl-n{left:var(--side);right:0;top:var(--x);max-width:none;padding-top:4px}
+.one .tl-n{left:var(--side);right:0;top:var(--x);width:auto;max-width:none;padding-top:4px}
 .one .tl-m{left:0;right:0;width:auto;top:auto;bottom:calc(100% - var(--x));margin:0 0 -1px;border-left:0;border-bottom:2px solid var(--ink);padding:0 20px 4px var(--side)}
 .one .tl-m.left{border-right:0;text-align:left}.one .tl-m{line-height:18px}.one small{display:inline-block;font-size:14px}
 .one .tl-b{left:auto;right:0;width:auto;top:calc(var(--x) + 4px);height:calc(var(--w) - 8px);padding-right:16px}
