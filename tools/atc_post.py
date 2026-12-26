@@ -245,6 +245,50 @@ TITLE_OVERRIDE = {'faq.html': 'Frequently Asked Questions', 'churchofchrist.html
 FIRST = object()  # the article's first paragraph is the subtitle
 BIG = object()  # the article's first big-type paragraph is the subtitle (it may come after a "See also" line)
 SUBTITLE = {'pearls.html': ('Michael & Debi Pearl', 'No Greater Condemnation?'), 'darp.html': ('DARP', 'Drug &amp; Alcohol Recovery Programs<br/>Are Satanic.'), 'cleanshrimp.html': (None, 'Are Shrimp, Lobster, and Crawdad Clean?'), 'Yeshupg2180.html': (None, FIRST), 'centralchristian.html': ('Central Christian Church', 'Is Antichrist'), 'familybiblefilms.html': (None, 'Not So Bible'), 'march.html': (None, 'Marching On The Broad Way'), 'mormonism.html': ('Mormonism', 'A Polytheism of Corruptible Man'), 'newlife.html': (None, 'Promotes Spiritual Death'), 'stand1.html': ('Where Do We Stand?', 'Part One'), 'stand2.html': ('Where Do We Stand?', 'Part Two'), 'stand3.html': ('Where Do We Stand?', 'Part Three'), 'newlifeministries.html': (None, 'Steve Arterburn and New Life Ministries Lead To Hell!'), 'promisekeepers.html': ('Promise Keepers', 'Are On The Broad Way'), 'adventists.html': ('Seventh-Day Adventists', 'On The Road To Hell'), 'twelvetribes.html': ('Twelve Tribes', 'The Commonwealth of Deceit'), 'believers.html': ('Believers Of The Past', 'What Should We Expect To Find?'), 'kenham.html': ('Ken Ham', 'Is Full of Hog'), 'raycomfort.html': ('Ray Comfort', 'A False Evangelist'), 'spurgeon.html': ('Charles Spurgeon', 'An Ecumenical False Teacher'), 'harrybethel.html': ('Harry Bethel', 'The Psychopath'), 'paulwasher.html': ('Paul Washer', 'A Passionate Impostor'), 'feldick.html': ('Les Feldick', "Don't Settle For Les"), 'davehunt.html': ('Dave Hunt', 'A False Berean'), 'cobrae.html': ('Jim Cobrae', 'Poisonous As a Cobra'), 'keithgreen.html': ('Keith Green', 'An Impostor'), 'chicktracts.html': ('Chick Tracts', 'Turned Aside To Fables'), 'bertolini.html': ('Dewey Bertolini', 'A False Teacher in Oregon'), 'ginojennings.html': ('Gino Jennings', 'Deceiver and Antichrist'), 'rickwarren.html': ('Rick Warren', 'The Purpose-Driven Death'), 'joycemeyer.html': ('Joyce Meyer', 'Caught in the Mire of Deceit'), 'chappell.html': ('Paul Chappell', 'A Chap on the Dark Side'), 'babylonreligion.html': (None, BIG), 'drb.html': (None, BIG), 'thepassion.html': (None, BIG), 'westminster.html': (None, BIG), 'quran.html': (None, BIG)}  # Daniel: title and subtitle
+# Daniel 2026-12-26: articles whose own title lines stood in the text under a shortened page title.
+# name: (title, subtitle, the lines taken out of the text); a number means that line, as Darwin formatted it
+RETITLE = {
+    'laurie.html': ('Greg Laurie', 'Avoid The Void!', ['AVOID THE VOID!']),
+    'murray.html': ('Arnold Murray', 0, ['A Ray of Darkness']),
+    'raulries.html': ('Raul Ries', 0, ['A Wolf Among The Calvary Chapel Pack']),
+    'marvinrosenthal.html': ('Marvin Rosenthal', 0, ['Denying the Lord Who Bought Him (2 Peter 2:1)']),
+    'stevenanderson.html': ('Steven Anderson', 'Is Unfaithful To The Word', ['Steven Anderson Is', 'Unfaithful To The Word']),
+    'franklingraham.html': (0, 1, ['Franklin Graham Is A False Teacher', 'On The Same Broad Way As His Father']),
+    'fredprice.html': (0, 1, ['Fred Price is a False Teacher.', 'He Calls The Truth of God The Lies of Satan.']),
+    'macstudybible.html': (0, 1, ['The MacArthur Study Bible', 'It Will Lead You Away From God (the Truth).']),
+    'hunt2.html': (0, None, ['Hunt Rejects Physical Hell Fire']),
+    'bobgan.html': (0, None, ['Martin & Deidre Bobgan']),
+    'conjurske.html': (0, None, ['Glenn Conjurske']),
+    'miles.html': ('Miles McPherson Is Miles Away From The Truth', None, ['Miles McPherson', 'Is Miles Away From', 'The Truth']),
+}
+def retitle(soup, body, name):
+    """Move the article's own title lines up into the title and subtitle; whatever else shares their paragraph (a date, a
+    "(copyright ...)" note) stays in the text."""
+    title, sub, lines = RETITLE[name]
+    h1 = soup.select_one('h1.book'); parts = []
+    for ln in lines:
+        el = next(x for x in body.find_all(['span', 'b', 'strong', 'p', 'h2']) if norm(x.get_text()) == norm(ln))
+        while el.parent is not body and norm(el.parent.get_text()) == norm(ln): el = el.parent
+        inner = BeautifulSoup(str(el), 'html.parser')
+        for x in inner.find_all(['b', 'strong', 'span', 'p', 'h2', 'div']): x.unwrap()
+        for x in inner.find_all('br'): x.decompose()
+        parts.append(' '.join(str(inner).split()))
+        par = el.parent; el.decompose()
+        while par is not body and not par.get_text().strip() and not par.find('img'): el, par = par, par.parent; el.decompose()
+        if par.name in ('p', 'h2', 'b', 'strong'):
+            for b in par.find_all(['b', 'strong', 'span']):
+                if not b.decomposed and not b.get_text().strip(): b.decompose()
+            while par.contents and (getattr(par.contents[0], 'name', None) == 'br' or not str(par.contents[0]).strip()): par.contents[0].extract()
+            if par.name == 'h2': par.name = 'p'
+    text = lambda v: parts[v] if isinstance(v, int) else v
+    h1.clear(); h1.append(BeautifulSoup(text(title), 'html.parser'))
+    # a footnote marker alone on a line over the title lines goes on the title
+    first = next((p for p in body.find_all('p') if p.get_text().strip()), None)
+    if first is not None and first.select('sup.fn') and not ''.join(t for t in first.find_all(string=True) if not t.find_parent('sup')).strip():
+        for x in first.select('sup.fn'): h1.append(x.extract())
+        first.decompose()
+    if sub is not None:
+        sp = soup.new_tag('p', attrs={'class': 'sub'}); sp.append(BeautifulSoup(text(sub), 'html.parser')); h1.insert_after(sp)
 TITLE_IMAGE = {'christmas.html': 'Christmas, A Biblical Perspective'}  # Daniel: the title is drawn in the opening image
 CRUMBS = {'member.html': None}  # Daniel: no byline (it's a false church's document; Darwin's article explains it)
 HEADING_TITLE = {'horses.html', 'rockwood.html', 'crimoney.html', 'cogic.html', 'rejecttapes.html'}  # Daniel: the large heading is the real title (page title is the short name)
@@ -703,6 +747,7 @@ def process_file(f, report=None):
                 for x in body.find_all('p'):
                     if x.get_text().strip() or x.find('img'): break
                     x.decompose()
+        if name in RETITLE and soup.select_one('h1.book'): retitle(soup, body, name)
         if name in HEADING_TITLE and soup.select_one('h1.book'):
             big = body.select_one('.big')
             par = big.find_parent(['p', 'address', 'h2', 'h3']) if big else None
