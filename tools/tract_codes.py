@@ -1,13 +1,18 @@
-"""The QR codes on docs/tract/ (qr.png in each design's folder): a 1200x1500 card in the style of its own tract, for people to
-keep on their phones (Daniel 2026-12-26). Run by hand, not by cachebust.py:
+"""The QR codes on docs/tract/ (qr.png in each design's folder): a 1600x2800 picture in the style of its own tract, for people to
+keep on their phones (Daniel 2026-12-26). Beside it goes a small copy for the list page, qr-small.jpg. It fills a phone's screen: whatever the screen's shape, only background is cut off. Run by hand, not by cachebust.py:
     python3 tools/tract_codes.py            draws all of them
     python3 tools/tract_codes.py poster     draws the ones named
+    ... --to FOLDER                         writes <name>.png there instead
 The addresses in the codes must never change. Every code is read back with two programs, small, blurred, tilted and dimmed; the
 script stops if the first can't read one. A new design needs its fonts in FONT and a function named after it in DRAW; keep every
 dark square well darker than its background, and leave a plain margin of four squares around the code.
-Needs: pip install segno zxing-cpp opencv-python-headless, the node Playwright, and Google Fonts."""
+Coordinates: the picture runs from x -200 to 1400 and y -700 to 2100. The narrowest phones show x 28 to 1172, a tablet
+y -366 to 1766, so the title, the code and the address stay inside those; a lock screen's clock ends about y 0.
+Needs: pip install pillow segno zxing-cpp opencv-python-headless, the node Playwright, and Google Fonts."""
 import json, os, random, re, subprocess, sys
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs', 'tract'))
+OUT = None
+file = lambda name: f'{OUT}/{name}.png' if OUT else f'{D}/{name}/qr.png'
 address = lambda name: f'https://holygods.org/tract/{name}/'
 
 
@@ -62,9 +67,12 @@ def strokes(skip=lambda r, c: False):
     return ' '.join(out)
 
 
-W, H = 1200, 1500
+X, Y, W, H = -200, -700, 1600, 2800
+ALL = f'x="{X}" y="{Y}" width="{W}" height="{H}"'
 FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@700;900', 'scroll': 'Frank+Ruhl+Libre:wght@500;700;900',
-        'cards': 'Archivo:wdth,wght@100..125,400..900', 'list': 'Hanken+Grotesk:wght@600;800', 'newspaper': 'Playfair+Display:wght@900&family=Source+Serif+4:ital,opsz,wght@1,8..60,600'}
+        'cards': 'Archivo:wdth,wght@100..125,400..900', 'list': 'Hanken+Grotesk:wght@600;800', 'newspaper': 'Playfair+Display:wght@900&family=Source+Serif+4:ital,opsz,wght@1,8..60,600',
+        'stone': 'Cinzel:wght@700;900', 'road': 'Overpass:wght@700;900', 'neon': 'Tilt+Neon', 'letter': 'Permanent+Marker&family=Kalam:wght@700',
+        'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -87,19 +95,23 @@ def runs():
 addr = lambda n: f'holygods.org/tract/{n}'
 
 def poster():
-    b = f'<rect width="{W}" height="{H}" fill="#e10600"/>'
-    b += text(56, 268, 262, 'Anton', 400, '#000', 'JESUS KILLS!', 'textLength="1088" lengthAdjust="spacingAndGlyphs"')
-    b += f'<rect y="330" width="{W}" height="1040" fill="#fff"/><rect y="1370" width="{W}" height="130" fill="#000"/>'
-    b += place(170, 420, 860, f'<path d="{" ".join(sq(r,c) for r,c in cells())}"/><path fill-rule="evenodd" d="{rings()}"/><path fill="#e10600" d="{cores()}"/>')
-    return b + text(600, 1455, 46, 'Archivo', 800, '#fff', addr('poster'), 'text-anchor="middle"')
+    band = lambda y, h, col: f'<rect x="{X}" y="{y}" width="{W}" height="{h}" fill="{col}"/>'
+    fit = lambda y, size, wide, col, s: text(56, y, size, 'Anton', 400, col, s, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b = band(Y, 1040, '#e10600') + band(340, 1030, '#fff') + band(1370, 130, '#000') + fit(278, 262, 1088, '#000', 'JESUS KILLS!')
+    b += place(170, 425, 860, f'<path d="{" ".join(sq(r,c) for r,c in cells())}"/><path fill-rule="evenodd" d="{rings()}"/><path fill="#e10600" d="{cores()}"/>')
+    b += text(600, 1455, 46, 'Archivo', 800, '#fff', addr('poster'), 'text-anchor="middle"')
+    # the tract's next blocks
+    return b + band(1500, 600, '#e10600') + fit(1682, 170, 1088, '#000', 'REPENT BEFORE') + fit(1916, 230, 1088, '#000', "IT'S TOO LATE!")
 
 def mountain():
     s = open(D + '/mountain/index.html').read(); i = s.index('<svg class="scene'); sc = s[i:s.index('</svg>', i) + 6]
-    b = sc.replace('<svg class="scene" viewBox="0 0 1200 1000"', '<svg width="1200" height="1500" viewBox="0 0 1200 1000"').replace('xMidYMax slice', 'none')
+    b = sc.replace('<svg class="scene" viewBox="0 0 1200 1000"', '<svg x="-200" y="-700" width="1600" height="2800" viewBox="0 0 1200 1000"').replace('xMidYMax slice', 'none')
     b += ('<defs><linearGradient id="pan" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff6d8"/><stop offset=".55" stop-color="#ffe08a"/><stop offset="1" stop-color="#ffb84a"/></linearGradient>'
           f'<linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="0" y2="{N*10}"><stop offset="0" stop-color="#0b1020"/><stop offset=".55" stop-color="#2a1218"/><stop offset="1" stop-color="#5c0d04"/></linearGradient>'
           '<filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="38"/></filter></defs>')
     b = re.sub(r'<g class="bolt">.*?</g>', '', b, flags=re.S)
+    bolt = 'M30 0L-14 118L10 112L-34 236L-8 228L-46 372L44 196L16 204L58 92L30 98L62 0Z'
+    b += f'<g fill="#fff6d8"><path d="{bolt}" transform="translate(150 -330) scale(1.5 1.25)"/><path d="{bolt}" transform="translate(1010 -420) scale(1.7 1.5)"/></g>'
     rnd = random.Random(5); L, R, top, bot = 150, 1050, 420, 1330
     def fire(out, up, step, col):  # one burning shape: tongues along the top, and up both sides
         q = f'M{L-out*.4:.0f},{bot}'; y = bot; x = L - out * .3
@@ -119,24 +131,26 @@ def mountain():
     b += f'<rect x="{L-40}" y="{top-60}" width="{R-L+80}" height="{bot-top+60}" rx="80" fill="#ff5a0c" filter="url(#gl)" opacity=".8"/>'
     b += fire(62, 150, 150, '#f2590c') + fire(40, 105, 118, '#ff9a1c') + fire(14, 58, 90, 'url(#pan)')
     # the mountain top in front of the fire
-    b += ('<path fill="#120a10" d="M0,1500 L0,1420 L70,1372 L118,1310 L205,1296 L300,1322 L390,1304 L505,1328 L640,1306 L742,1324 L850,1300 L960,1318 L1070,1302 L1118,1366 L1200,1408 L1200,1500Z"/>'
-          '<path fill="#7d2412" d="M850,1300 L960,1318 L1070,1302 L1118,1366 L1200,1408 L1140,1412 L1076,1378 L1040,1402 L980,1350 L930,1366Z"/>')
+    b += ('<path fill="#1a0d11" d="M-200,2100 V1560 L-120,1500 L-40,1470 L40,1390 L118,1310 L205,1296 L300,1322 L390,1304 L505,1328 L640,1306 L742,1324 L850,1300 L960,1318 L1070,1302 L1150,1380 L1230,1452 L1320,1480 L1400,1540 V2100Z"/>'
+          '<path fill="#7d2412" d="M850,1300 L960,1318 L1070,1302 L1150,1380 L1230,1452 L1320,1480 L1400,1540 V1590 L1290,1530 L1180,1500 L1110,1430 L1040,1420 L980,1350 L930,1366Z"/>'
+          '<path fill="#2b1610" d="M-200,2100 V1760 L-90,1800 L30,1744 L160,1790 L300,1752 L420,1800 L560,1758 L700,1806 L840,1748 L980,1796 L1100,1750 L1240,1802 L1400,1746 V2100Z"/>'
+          '<path fill="#5c0d04" d="M-200,2100 V1960 L-60,1918 L90,1968 L240,1926 L380,1976 L540,1930 L690,1974 L850,1922 L1000,1970 L1150,1928 L1290,1972 L1400,1930 V2100Z"/>')
     # rough-hewn blocks of rock: each square a slightly uneven four-sided stone
     j = lambda: rnd.uniform(-.9, .9)
     d = ' '.join(f'M{c*10-.4+j():.1f},{r*10-.4+j():.1f} L{c*10+10.4+j():.1f},{r*10-.4+j():.1f} L{c*10+10.4+j():.1f},{r*10+10.4+j():.1f} L{c*10-.4+j():.1f},{r*10+10.4+j():.1f}Z' for r, c in cells())
     b += place(210, 480, 780, f'<path fill="url(#ink)" d="{d}"/><path fill="url(#ink)" fill-rule="evenodd" d="{rings()}"/><path fill="#8a1504" d="{cores()}"/>')
     b += text(600, 215, 250, 'Grenze', 900, '#fff', 'JESUS KILLS!', 'text-anchor="middle" textLength="1080" lengthAdjust="spacingAndGlyphs" style="filter:drop-shadow(0 6px 14px #000a)"')
-    return b + text(600, 1462, 48, 'Grenze', 700, '#ffe08a', addr('mountain'), 'text-anchor="middle"')
+    return b + text(600, 1450, 50, 'Grenze', 700, '#ffe08a', addr('mountain'), 'text-anchor="middle"') + ''.join(text(600, y, 118, 'Grenze', 900, '#ffb347', t, 'text-anchor="middle"') for y, t in ((1610, 'REPENT BEFORE'), (1712, "IT'S TOO LATE!")))
 
 def scroll():
     b = '''<defs><linearGradient id="rod" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3a1d0c"/><stop offset=".32" stop-color="#a4683a"/><stop offset=".44" stop-color="#d19a62"/><stop offset=".72" stop-color="#7c4722"/><stop offset="1" stop-color="#2d1508"/></linearGradient>
 <linearGradient id="edge" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7a4a1a" stop-opacity=".55"/><stop offset=".06" stop-color="#7a4a1a" stop-opacity="0"/><stop offset=".94" stop-color="#7a4a1a" stop-opacity="0"/><stop offset="1" stop-color="#7a4a1a" stop-opacity=".55"/></linearGradient>
 <filter id="n" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".006 .015" numOctaves="5" seed="8"/><feColorMatrix values="0 0 0 0 .45 0 0 0 0 .26 0 0 0 0 .08 0 0 0 .9 -.28"/></filter></defs>'''
-    b += f'<rect width="{W}" height="{H}" fill="#1d120b"/><rect x="70" y="60" width="1060" height="1380" fill="#ecd8ac"/><rect x="70" y="60" width="1060" height="1380" filter="url(#n)" opacity=".5"/><rect x="70" y="60" width="1060" height="1380" fill="url(#edge)"/>'
-    for y in (18, 1402):
-        b += f'<rect x="14" y="{y}" width="1172" height="80" rx="16" fill="url(#rod)"/>' + ''.join(f'<rect x="{x}" y="{y-10}" width="46" height="100" rx="12" fill="url(#rod)"/>' for x in (44, 1110))
-    b += text(1060, 300, 200, 'Frank Ruhl Libre', 700, '#160b05', 'יְהוֹשֻׁעַ', 'direction="rtl" text-anchor="start"')
-    b += text(140, 215, 118, 'Frank Ruhl Libre', 900, '#8f1d0f', 'JESUS') + text(140, 325, 118, 'Frank Ruhl Libre', 900, '#8f1d0f', 'KILLS!')
+    b += f'<rect {ALL} fill="#1d120b"/>' + ''.join(f'<rect x="-130" y="-560" width="1460" height="2520" {k}/>' for k in ('fill="#ecd8ac"', 'filter="url(#n)" opacity=".5"', 'fill="url(#edge)"'))
+    for y in (-640, 1920):
+        b += f'<rect x="-176" y="{y}" width="1552" height="112" rx="20" fill="url(#rod)"/>' + ''.join(f'<rect x="{x}" y="{y-14}" width="58" height="140" rx="16" fill="url(#rod)"/>' for x in (-150, 1292))
+    b += text(600, 160, 178, 'Frank Ruhl Libre', 900, '#8f1d0f', 'JESUS', 'text-anchor="middle"') + text(600, 328, 178, 'Frank Ruhl Libre', 900, '#8f1d0f', 'KILLS!', 'text-anchor="middle"')
+    b += text(600, 1672, 270, 'Frank Ruhl Libre', 700, '#160b05', 'יְהוֹשֻׁעַ', 'text-anchor="middle"')
     core = ' '.join(P(x, y, CORE) for x, y in FINDERS); mem = ' '.join(P(x, y, MEM) for x, y in FINDERS)
     b += place(170, 440, 860, f'<g fill="#1d1008"><path fill-rule="evenodd" d="{mem}"/><path d="{strokes()}"/></g><path fill="#8f1d0f" d="{core}"/>')
     return b + text(600, 1376, 42, 'Frank Ruhl Libre', 700, '#4f3018', addr('scroll'), 'text-anchor="middle"')
@@ -144,20 +158,23 @@ def scroll():
 def cards():
     # a stack of the tract's cards: the code runs down across four of them
     x, y, s = 170, 410, 860; m = s / N
-    cuts = [0, 11, 19, 27, N]; pal = [('#ffd9cf', '#5b0f1a'), ('#f2b705', '#1a1200'), ('#e8f4ff', '#0d3b66'), ('#9fe0d0', '#06302b')]
-    b = f'<rect width="{W}" height="{H}" fill="#5b0f1a"/>' + ''.join(text(60, yy, 158, 'Archivo', 900, '#ffd9cf', t, 'letter-spacing="-4" style="font-stretch:125%"') for yy, t in ((154, 'JESUS'), (296, 'KILLS!')))
+    cuts = [0, 11, 19, N - 7, N]; pal = [('#ffd9cf', '#5b0f1a'), ('#f2b705', '#1a1200'), ('#e8f4ff', '#0d3b66'), ('#9fe0d0', '#06302b')]
+    b = f'<rect {ALL} fill="#5b0f1a"/>'
+    for y0, y1, bg, fg, head in ((Y, -430, '#06302b', '', ()), (-430, -190, '#ff5a36', '', ()), (1500, 1790, '#1f1147', '#f3c6ff', ('REPENT BEFORE', "IT'S TOO LATE!")), (1790, 2100, '#ff5a36', '#1c0500', ('JESUS (GOD) IS', 'TO BE FEARED'))):
+        b += f'<rect x="{X}" y="{y0}" width="{W}" height="{y1-y0}" fill="{bg}"/>' + ''.join(text(60, y0 + 128 + 100*i, 98, 'Archivo', 900, fg, t, 'letter-spacing="-2" style="font-stretch:125%"') for i, t in enumerate(head))
+    b += ''.join(text(60, yy, 158, 'Archivo', 900, '#ffd9cf', t, 'letter-spacing="-4" style="font-stretch:125%"') for yy, t in ((154, 'JESUS'), (296, 'KILLS!')))
     b += '<defs>'; top = []
     for i, (bg, _) in enumerate(pal):
         a = 330 if i == 0 else y + cuts[i] * m; z = 1360 if i == 3 else y + cuts[i+1] * m; top.append((a, z, bg))
         b += f'<clipPath id="c{i}"><rect x="0" y="{cuts[i]*10}" width="{N*10}" height="{(cuts[i+1]-cuts[i])*10}"/></clipPath>'
-    b += '</defs>' + ''.join(f'<rect y="{a:.2f}" width="{W}" height="{z-a+1:.2f}" fill="{bg}"/>' for a, z, bg in top)
+    b += '</defs>' + ''.join(f'<rect x="{X}" y="{a:.2f}" width="{W}" height="{z-a+1:.2f}" fill="{bg}"/>' for a, z, bg in top)
     d = ' '.join(sq(r, c) for r, c in cells())
     rr = ' '.join(f'M{X*10+12},{Y*10}h46a12,12 0 0 1 12,12v46a12,12 0 0 1 -12,12h-46a12,12 0 0 1 -12,-12v-46a12,12 0 0 1 12,-12z M{X*10+14},{Y*10+10}a4,4 0 0 0 -4,4v42a4,4 0 0 0 4,4h42a4,4 0 0 0 4,-4v-42a4,4 0 0 0 -4,-4z M{X*10+26},{Y*10+20}h18a6,6 0 0 1 6,6v18a6,6 0 0 1 -6,6h-18a6,6 0 0 1 -6,-6v-18a6,6 0 0 1 6,-6z' for X, Y in FINDERS)
     b += ''.join(place(x, y, s, f'<g clip-path="url(#c{i})" fill="{pal[i][1]}"><path d="{d}"/><path fill-rule="evenodd" d="{rr}"/></g>') for i in range(4))
     return b + text(600, 1448, 46, 'Archivo', 800, '#ffd9cf', addr('cards'), 'text-anchor="middle"')
 
 def list_():
-    b = f'<rect width="{W}" height="{H}" fill="#fff"/>' + text(50, 258, 197, 'Hanken Grotesk', 800, '#000', 'JESUS KILLS!', 'letter-spacing="-10"')
+    b = f'<rect {ALL} fill="#fff"/>' + text(50, 258, 197, 'Hanken Grotesk', 800, '#000', 'JESUS KILLS!', 'letter-spacing="-10"')
     b += f'<rect x="60" y="330" width="1080" height="6"/><rect x="60" y="1368" width="1080" height="6"/>'
     bars = ' '.join(f'M{c*10+4.8},{r*10+.2}h{n*10-9.6}a4.8,4.8 0 0 1 0,9.6h-{n*10-9.6}a4.8,4.8 0 0 1 0,-9.6z' for r, c, n in runs())
     # the tract's yellow marker, drawn behind some of the longest rows
@@ -166,24 +183,163 @@ def list_():
         if all(abs(r - q[0]) > 2 for q in pick): pick.append((r, c, n))
     mark = ' '.join(f'M{c*10-7},{r*10-2.6}h{n*10+14}v15.2h-{n*10+14}z' for r, c, n in pick[:8])
     b += place(170, 422, 860, f'<path fill="#ffe600" d="{mark}"/><path d="{bars}"/><path fill-rule="evenodd" d="{rings()}"/><path d="{cores()}"/>')
-    b += text(60, 1452, 50, 'Hanken Grotesk', 800, '#000', addr('list')) + '<path d="M1090,1414v44M1068,1436h44" stroke="#000" stroke-width="7"/>'
+    b += text(60, 1452, 50, 'Hanken Grotesk', 800, '#000', addr('list'))
+    for i, t in enumerate(("REPENT BEFORE IT'S TOO LATE!", 'JESUS (GOD) IS TO BE FEARED', 'JESUS HATES PEOPLE', 'JESUS LOVES PEOPLE', 'JESUS IS ANGRY')):
+        y = 1500 + 122 * i; b += f'<rect x="60" y="{y}" width="1080" height="6"/><path d="M1112,{y+42}v44M1090,{y+64}h44" stroke="#000" stroke-width="7"/>' + text(60, y + 84, 59, 'Hanken Grotesk', 800, '#000', t, 'letter-spacing="-2"')
     return b
 
 def newspaper():
     k = '#141414'
-    b = f'<rect width="{W}" height="{H}" fill="#f6f3ec"/>'
-    for y in (44, 318, 1392): b += f'<rect x="56" y="{y}" width="1088" height="7" fill="{k}"/><rect x="56" y="{y+13}" width="1088" height="3" fill="{k}"/>'
+    b = f'<rect {ALL} fill="#f6f3ec"/>'
+    for y in (44, 318, 1392, 1500): b += f'<rect x="56" y="{y}" width="1088" height="7" fill="{k}"/><rect x="56" y="{y+13}" width="1088" height="3" fill="{k}"/>'
     b += text(600, 246, 168, 'Playfair Display', 900, k, 'JESUS KILLS!', 'text-anchor="middle" letter-spacing="-4"')
     # printed like a newspaper photograph, in halftone dots
     n = N; dots = ''.join(f'<circle cx="{c*10+5}" cy="{r*10+5}" r="{4.75+.75*((c+r)/(2*n)):.2f}"/>' for r, c in cells())
     b += place(170, 432, 860, f'<g fill="{k}">{dots}<path fill-rule="evenodd" d="{rings()}"/><path d="{cores()}"/></g>')
+    b += f'<rect x="598" y="1540" width="3" height="560" fill="{k}"/>'
+    for x, y, t in ((56, 1610, ("REPENT BEFORE", "IT'S TOO LATE!")), (56, 1800, ('JESUS (GOD) IS', 'TO BE FEARED')), (56, 1990, ('JESUS HATES', 'PEOPLE')), (630, 1610, ('JESUS LOVES', 'PEOPLE')), (630, 1800, ('JESUS IS', 'ANGRY')), (630, 1990, ('HELL IS', 'ETERNAL'))):
+        b += ''.join(text(x, y + 66*i, 60, 'Playfair Display', 900, k, q, 'letter-spacing="-1"') for i, q in enumerate(t)) + f'<rect x="{x}" y="{y+96}" width="514" height="3" fill="{k}"/>'
     return b + text(600, 1468, 44, "'Source Serif 4'", 600, k, addr('newspaper'), 'text-anchor="middle" font-style="italic"')
 
 
-DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper}
+def blobs(k=4):
+    """The dark squares joined into one shape whose outer corners are rounded by k."""
+    d = []
+    for r, c in cells():
+        u, w, l, e = on(r-1, c), on(r+1, c), on(r, c-1), on(r, c+1); x, y = c*10, r*10; o = .1
+        a, b, f, g = (0 if u or l else k), (0 if u or e else k), (0 if w or e else k), (0 if w or l else k)
+        d.append(f'M{x-o+a},{y-o}H{x+10+o-b}q{b},0 {b},{b}V{y+10+o-f}q0,{f} -{f},{f}H{x-o+g}q-{g},0 -{g},-{g}V{y-o+a}q0,-{a} {a},-{a}z')
+    return ' '.join(d)
+def soft_corners(k, m):
+    """Corner squares with rounded edges: k outside, m for the middle."""
+    box = lambda x, y, s, q: f'M{x+q},{y}h{s-2*q}q{q},0 {q},{q}v{s-2*q}q0,{q} -{q},{q}h-{s-2*q}q-{q},0 -{q},-{q}v-{s-2*q}q0,-{q} {q},-{q}z'
+    return (' '.join(box(x*10, y*10, 70, k) + box(x*10+10, y*10+10, 50, max(k-9, 1)) for x, y in FINDERS), ' '.join(box(x*10+20, y*10+20, 30, m) for x, y in FINDERS))
+def noise(i, freq, seed, m, octaves=4, box='x="0" y="0" width="1" height="1"'):
+    return f'<filter id="{i}" {box}><feTurbulence type="fractalNoise" baseFrequency="{freq}" numOctaves="{octaves}" seed="{seed}"/><feColorMatrix values="{m}"/><feComposite in2="SourceGraphic" operator="in"/></filter>'
+
+def stone():
+    tab = 'M50,1850 V180 C50,-150 290,-390 600,-390 C910,-390 1150,-150 1150,180 V1850 Z'
+    b = '<defs>' + noise('rock', '.012 .02', 5, '0 0 0 0 .02 0 0 0 0 .02 0 0 0 0 .025 0 0 0 2.2 -.75', 6) + noise('speck', '.55', 3, '0 0 0 0 .18 0 0 0 0 .18 0 0 0 0 .2 0 0 0 3.4 -1.75', 3) + noise('pale', '.4', 11, '0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 3 -1.6', 3) + noise('vein', '.006 .011', 21, '0 0 0 0 .3 0 0 0 0 .3 0 0 0 0 .33 0 0 0 1.6 -.72', 5)
+    b += ('<linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9d8d5"/><stop offset="1" stop-color="#b9b8b6"/></linearGradient>'
+          # carved: a pale lip on the lower right edge of every cut, and a rough outline
+          '<filter id="cut" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="2" seed="4" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="5" result="r"/>'
+          '<feOffset in="r" dx="3" dy="3.5" result="o"/><feFlood flood-color="#fff" flood-opacity=".85"/><feComposite in2="o" operator="in" result="lip"/><feMerge><feMergeNode in="lip"/><feMergeNode in="r"/></feMerge></filter>'
+          '<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="22"/></filter></defs>')
+    b += f'<rect {ALL} fill="#4a4a50"/><rect {ALL} fill="#000" filter="url(#rock)"/>'
+    b += f'<path d="{tab}" transform="translate(10 22)" fill="#000" filter="url(#sh)" opacity=".8"/><path d="{tab}" transform="translate(9 9)" fill="#77767a"/><path d="{tab}" fill="url(#gr)"/>'
+    b += ''.join(f'<path d="{tab}" fill="#000" filter="url(#{x})" opacity="{o}"/>' for x, o in (('vein', .35), ('speck', .5), ('pale', .7)))
+    b += '<g filter="url(#cut)">' + text(600, 150, 178, 'Cinzel', 900, '#26262b', 'JESUS', 'text-anchor="middle" letter-spacing="4"') + text(600, 318, 178, 'Cinzel', 900, '#26262b', 'KILLS!', 'text-anchor="middle" letter-spacing="4"')
+    b += place(180, 420, 840, f'<g fill="#222226"><path d="{" ".join(sq(r, c, .1) for r, c in cells())}"/><path fill-rule="evenodd" d="{rings()}"/><path d="{cores()}"/></g>')
+    return b + text(600, 1376, 44, 'Cinzel', 900, '#26262b', addr('stone'), 'text-anchor="middle"') + ''.join(text(600, y, 100, 'Cinzel', 900, '#26262b', t, 'text-anchor="middle"') for y, t in ((1580, 'REPENT BEFORE'), (1700, "IT'S TOO LATE!"))) + '</g>'
+
+def road():
+    b = ('<defs><linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#141a44"/><stop offset=".5" stop-color="#5a3a75"/><stop offset=".84" stop-color="#ee6c42"/><stop offset="1" stop-color="#ffc063"/></linearGradient></defs>'
+         f'<rect x="{X}" y="{Y}" width="{W}" height="2100" fill="url(#sky)"/><circle cx="600" cy="1330" r="190" fill="#ffe9a8"/><path fill="#4a2558" d="M-200,1420 L-130,1290 L-40,1350 L60,1230 L170,1330 L300,1296 L470,1366 L640,1322 L820,1362 L960,1286 L1080,1340 L1190,1236 L1300,1330 L1400,1280 V1420Z"/>'
+         f'<rect x="{X}" y="1400" width="{W}" height="700" fill="#1d1a26"/><path fill="#36363c" d="M510,1400 H690 L1330,2100 H-130Z"/><path fill="#f5f5f0" d="M516,1400 h7 L-82,2100 h-34Z M677,1400 h7 L1316,2100 h-34Z"/>'
+         '<path fill="#ffc71f" d="M594,1520 h12 l4,56 h-20Z M588,1620 h24 l7,84 h-38Z M578,1760 h44 l11,116 h-66Z M563,1940 h74 l16,160 h-106Z"/>')
+    for x in (210, 962): b += f'<rect x="{x}" y="-700" width="28" height="2240" fill="#9a9ea3"/><rect x="{x+17}" y="-700" width="11" height="2240" fill="#6d7177"/>'
+    b += '<rect x="80" y="-70" width="1040" height="372" rx="34" fill="#00693e"/><rect x="92" y="-58" width="1016" height="348" rx="25" fill="none" stroke="#fff" stroke-width="8"/>'
+    b += text(600, 102, 172, 'Overpass', 900, '#fff', 'JESUS', 'text-anchor="middle"') + text(600, 262, 172, 'Overpass', 900, '#fff', 'KILLS!', 'text-anchor="middle"')
+    b += '<rect x="90" y="330" width="1020" height="960" rx="44" fill="#ffcd00"/><rect x="104" y="344" width="992" height="932" rx="33" fill="none" stroke="#111" stroke-width="9"/>'
+    r, _ = soft_corners(11, 5)
+    stop = ' '.join(f'M{x*10+28.8},{y*10+20}h12.4l8.8,8.8v12.4l-8.8,8.8h-12.4l-8.8,-8.8v-12.4z' for x, y in FINDERS)
+    b += place(220, 430, 760, f'<path fill="#111" d="{blobs(2.4)}"/><path fill="#111" fill-rule="evenodd" d="{r}"/><path fill="#b3141b" d="{stop}"/>')
+    b += '<rect x="230" y="1330" width="740" height="112" rx="18" fill="#fff"/><rect x="238" y="1338" width="724" height="96" rx="12" fill="none" stroke="#111" stroke-width="5"/>'
+    return b + text(600, 1404, 50, 'Overpass', 700, '#111', addr('road'), 'text-anchor="middle"')
+
+def neon():
+    b = ('<defs><filter id="g1" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter><filter id="g2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="34"/></filter>'
+         '<pattern id="br" width="150" height="100" patternUnits="userSpaceOnUse"><rect width="150" height="100" fill="#0d0a10"/><g fill="#211820"><rect x="3" y="3" width="144" height="44" rx="3"/><rect x="-72" y="53" width="144" height="44" rx="3" fill="#1b141c"/><rect x="78" y="53" width="144" height="44" rx="3" fill="#251a22"/></g></pattern>'
+         '<radialGradient id="wash" cx=".5" cy=".5" r=".62"><stop offset="0" stop-color="#ff2f6d" stop-opacity=".34"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>'
+         '<linearGradient id="lit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe3ee"/><stop offset=".5" stop-color="#fffdf6"/><stop offset="1" stop-color="#d6faff"/></linearGradient>'
+         f'<linearGradient id="gas" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{N*10}" y2="{N*10}"><stop offset="0" stop-color="#7d0838"/><stop offset=".5" stop-color="#4a1277"/><stop offset="1" stop-color="#053c66"/></linearGradient></defs>'
+         f'<rect {ALL} fill="url(#br)"/><rect {ALL} fill="url(#wash)"/>')
+    def tube(shape, col, w):  # wide glow, near glow, colored glass, white-hot middle
+        return (f'<g fill="none" stroke-linejoin="round" stroke-linecap="round"><g stroke="{col}" stroke-width="{w*2.2}" filter="url(#g2)" opacity=".8">{shape}</g><g stroke="{col}" stroke-width="{w*1.3}" filter="url(#g1)">{shape}</g>'
+                f'<g stroke="{col}" stroke-width="{w}">{shape}</g><g stroke="#fff" stroke-width="{w*.38}" opacity=".9">{shape}</g></g>')
+    def glow(x, y, size, col, s):
+        t = lambda f, e='': text(x, y, size, 'Tilt Neon', 400, f, s, 'text-anchor="middle" ' + e)
+        return t(col, 'filter="url(#g2)"') + t(col, f'filter="url(#g1)" stroke="{col}" stroke-width="6"') + t('#fff', f'stroke="{col}" stroke-width="5" paint-order="stroke"')
+    b += glow(600, 92, 190, '#ff2f6d', 'JESUS') + glow(600, 262, 190, '#19d3ff', 'KILLS!')
+    b += '<rect x="118" y="318" width="964" height="1006" rx="52" fill="#3a1030" filter="url(#g2)"/><rect x="138" y="338" width="924" height="966" rx="36" fill="url(#lit)"/>'
+    b += tube('<rect x="96" y="296" width="1008" height="1050" rx="66"/>', '#19d3ff', 15)
+    r, m = soft_corners(12, 5)
+    b += place(210, 431, 780, f'<g fill="url(#gas)"><path d="{blobs(3.6)}"/><path fill-rule="evenodd" d="{r}"/><path d="{m}"/></g>')
+    return b + glow(600, 1440, 58, '#ffa51f', addr('neon')) + glow(600, 1610, 104, '#39e06a', 'REPENT BEFORE') + glow(600, 1726, 104, '#39e06a', "IT'S TOO LATE!")
+
+def letter():
+    rnd = random.Random(12); j = lambda a: rnd.uniform(-a, a)
+    b = f'<rect {ALL} fill="#fdfcf5"/>' + ''.join(f'<rect x="{X}" y="{y}" width="{W}" height="3" fill="#b9d5ee"/>' for y in range(-640, 2100, 66)) + f'<rect x="60" y="{Y}" width="4" height="{H}" fill="#ee6a6a"/>'
+    b += ''.join(f'<circle cx="-20" cy="{y}" r="27" fill="#cfcabb"/><circle cx="-17" cy="{y+3}" r="24" fill="#5a3f2c"/>' for y in (-420, 700, 1820))
+    mark = lambda x, y, size, col, s, k=-2: text(x, y, size, 'Permanent Marker', 400, col, s, f'transform="rotate({k} {x} {y})"')
+    b += mark(130, 140, 200, '#d4121e', 'JESUS', -3) + mark(250, 318, 200, '#d4121e', 'KILLS!', -3)
+    b += '<path fill="#fff04a" d="M96,1530 L1006,1500 L1012,1612 L98,1640Z M96,1650 L1060,1620 L1052,1738 L104,1764Z"/>' + mark(112, 1622, 104, '#14256e', 'REPENT BEFORE') + mark(112, 1746, 104, '#14256e', "IT'S TOO LATE!")
+    # each square filled in by hand with a ballpoint: a wash of ink and a back-and-forth scribble
+    wash = []; pen = []
+    for r, c in cells():
+        x, y = c*10, r*10; q = lambda a, z: f'{x+a+j(.55):.1f},{y+z+j(.55):.1f}'
+        wash.append(f'M{q(0,0)} L{q(10,0)} L{q(10,10)} L{q(0,10)}Z'); s_ = [q(.4, 1)]
+        for k in range(1, 6): s_.append(q(9.8 if k % 2 else .2, k * 1.8 + .6))
+        pen.append('M' + ' L'.join(s_))
+    def loop(x, y, a, z):  # a square drawn round twice
+        k = [(a, a), (z, a), (z, z), (a, z)] * 2 + [(a, a)]
+        return 'M' + ' L'.join(f'{x+p+j(.7):.1f},{y+q+j(.7):.1f}' for p, q in k)
+    ring = ' '.join(loop(x*10, y*10, a, 70 - a) for x, y in FINDERS for a in (1.5, 4, 6.5, 8.5)); mid = []
+    for x, y in FINDERS:
+        k = [f'{x*10+(20.5 if i % 2 else 49.5)+j(.6):.1f},{y*10+20.5+i*2.07+j(.5):.1f}' for i in range(15)]; mid.append('M' + ' L'.join(k))
+    fill = ' '.join(f'M{x*10+20},{y*10+20}h30v30h-30z' for x, y in FINDERS)
+    b += place(190, 400, 860, f'<g fill="#1c3fae"><path d="{" ".join(wash)}" opacity=".86"/><path fill-rule="evenodd" d="{rings()}" opacity=".72"/><path d="{fill}" opacity=".86"/></g><g fill="none" stroke="#122c86" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="{" ".join(pen)}"/><path d="{ring}" stroke-width="2.6"/><path d="{" ".join(mid)}" stroke-width="2"/></g>')
+    return b + text(620, 1396, 60, 'Kalam', 700, '#1c3fae', addr('letter'), 'text-anchor="middle" transform="rotate(-1 600 1400)"')
+
+def chat():
+    tail_l = lambda x, y, c: f'<path fill="{c}" d="M{x+30},{y-60} C{x+30},{y-20} {x+14},{y} {x-14},{y+4} C{x+20},{y+12} {x+52},{y+2} {x+70},{y-16}Z"/>'
+    tail_r = lambda x, y, c: f'<path fill="{c}" d="M{x-30},{y-60} C{x-30},{y-20} {x-14},{y} {x+14},{y+4} C{x-20},{y+12} {x-52},{y+2} {x-70},{y-16}Z"/>'
+    b = f'<rect {ALL} fill="#fff"/>'
+    def said(right, y, h, size, lines, wide):  # a bubble and its words
+        x = 1152 - wide if right else 48; col = '#0a6cff' if right else '#e9e9eb'
+        q = f'<rect x="{x}" y="{y}" width="{wide}" height="{h}" rx="{min(h/2, 62)}" fill="{col}"/>' + (tail_r(1152, y+h, col) if right else tail_l(48, y+h, col))
+        return q + ''.join(text(x + wide/2, y + h/2 + size*.36 + (i - (len(lines)-1)/2) * size*1.2, size, 'Inter', 800 if right else 600, '#fff' if right else '#111', t, 'text-anchor="middle" letter-spacing="-1"') for i, t in enumerate(lines))
+    b += said(True, 20, 126, 104, ['JESUS'], 440) + said(True, 158, 126, 104, ['KILLS!'], 420)
+    b += '<rect x="48" y="304" width="1010" height="1000" rx="70" fill="#e9e9eb"/>' + tail_l(48, 1300, '#e9e9eb')
+    r, m = soft_corners(12, 6); ink = []
+    for i, (y, c, n) in enumerate(runs()):
+        ink.append(f'<rect x="{c*10+.1}" y="{y*10+.1}" width="{n*10-.2}" height="9.8" rx="4" fill="{"#0a55c4" if (y * 7 + c) % 5 < 3 else "#26262a"}"/>')
+    b += place(153, 404, 800, f'{"".join(ink)}<path fill="#26262a" fill-rule="evenodd" d="{r}"/><path fill="#0a55c4" d="{m}"/>')
+    b += said(True, 1336, 112, 52, [addr('chat')], 830) + said(True, 1484, 190, 64, ['REPENT BEFORE', "IT'S TOO LATE!"], 690)
+    return b + said(True, 1710, 190, 64, ['JESUS (GOD) IS', 'TO BE FEARED'], 690) + said(True, 1936, 190, 64, ['JESUS HATES', 'PEOPLE'], 590)
+
+def comic():
+    import math
+    rnd = random.Random(4)
+    def burst(cx, cy, rx, ry, n, inn):
+        p = []
+        for i in range(2 * n):
+            a = math.pi * i / n; k = (inn if i % 2 else 1) * rnd.uniform(.93, 1.05); p.append(f'{cx+rx*k*math.cos(a):.0f},{cy+ry*k*math.sin(a):.0f}')
+        return ' '.join(p)
+    ray = lambda cx, cy, n: ' '.join(f'M{cx},{cy} L{cx+3000*math.cos(math.tau*(i-.25)/n):.0f},{cy+3000*math.sin(math.tau*(i-.25)/n):.0f} L{cx+3000*math.cos(math.tau*(i+.25)/n):.0f},{cy+3000*math.sin(math.tau*(i+.25)/n):.0f}Z' for i in range(n))
+    ink = 'stroke="#111" stroke-width="13" stroke-linejoin="miter"'
+    b = ('<defs><pattern id="dt" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="13" cy="13" r="5" fill="#0b2f86" opacity=".55"/></pattern>'
+         '<clipPath id="p1"><path d="M-200,-700 H1400 V336 L-200,388Z"/></clipPath><clipPath id="p2"><path d="M-200,1500 L1400,1462 V2100 H-200Z"/></clipPath></defs>'
+         f'<rect {ALL} fill="#111"/><g clip-path="url(#p1)"><rect {ALL} fill="#1f55d8"/><path fill="#1741b0" d="{ray(600, 120, 15)}"/><rect {ALL} fill="url(#dt)"/>'
+         f'<path fill="#fff" {ink} d="M60,-720 L-40,-420 L40,-440 L-60,-150 L150,-500 L70,-480 L190,-720Z M1010,-720 L1130,-480 L1060,-490 L1260,-180 L1180,-450 L1250,-440 L1150,-720Z"/>'
+         f'<polygon points="{burst(600, 140, 640, 360, 20, .8)}" fill="#ffd91a" {ink}/></g>')
+    word = lambda x, y, size, s, k=-6, col='#e5141d': text(x, y, size, 'Bangers', 400, col, s, f'text-anchor="middle" stroke="#111" stroke-width="{size*.09:.0f}" stroke-linejoin="round" paint-order="stroke" transform="rotate({k} 600 {y})"')
+    b += word(590, 128, 232, 'JESUS') + word(620, 326, 232, 'KILLS!')
+    b += '<path fill="#fff" d="M-200,406 L1400,354 V1326 L-200,1364Z"/><path fill="#fff6c4" d="M-200,1382 L1400,1344 V1444 L-200,1482Z"/>'
+    roofs = 'M-200,2100 V1720 H-90 V1640 H40 V1780 H90 V1880 H210 V1760 H350 V1900 H820 V1740 H960 V1840 H1050 V1650 H1190 V1760 H1290 V1690 H1400 V2100Z'
+    lit = ''.join(f'<rect x="{x}" y="{y}" width="26" height="36" fill="#ffd91a" stroke="#111" stroke-width="5"/>' for x, y in ((-60, 1680), (-10, 1680), (-60, 1750), (245, 1800), (295, 1800), (245, 1860), (860, 1780), (910, 1780), (1080, 1690), (1130, 1690), (1130, 1760), (1310, 1730)))
+    b += (f'<g clip-path="url(#p2)"><rect {ALL} fill="#1f55d8"/><path fill="#1741b0" d="{ray(600, 1700, 15)}"/><rect {ALL} fill="url(#dt)"/><path fill="#e5141d" {ink} d="{roofs}"/>{lit}'
+          f'<polygon points="{burst(600, 1716, 560, 236, 18, .84)}" fill="#ffd91a" {ink}/></g>' + word(600, 1706, 118, 'REPENT BEFORE', -3) + word(604, 1812, 118, "IT'S TOO LATE!", -3))
+    sh = ' '.join(sq(r, c, .1) for r, c in cells())
+    b += place(186, 440, 828, f'<g transform="translate(2.6 2.6)" fill="#ffd84a"><path d="{sh}"/><path fill-rule="evenodd" d="{rings()}"/></g><g fill="#111"><path d="{sh}"/><path fill-rule="evenodd" d="{rings()}"/></g><path fill="#d3121a" d="{cores()}"/>')
+    return b + text(600, 1436, 60, 'Bangers', 400, '#111', addr('comic'), 'text-anchor="middle" letter-spacing="2" transform="rotate(-1.4 600 1420)"')
+
+
+DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
+        'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
-await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1200,height:1500}});await p.setContent(h,{waitUntil:'networkidle'});
+await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1600,height:2800}});await p.setContent(h,{waitUntil:'networkidle'});
 await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:o});await p.close()}));await b.close()})()
 """
 
@@ -192,9 +348,14 @@ def draw(names):
     jobs = []
     for n in names:
         load(address(n))
-        jobs.append([f'{D}/{n}/qr.png', f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={FONT[n]}&display=swap"><body style="margin:0">'
-                     f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" style="display:block">{DRAW[n]()}</svg>'])
+        jobs.append([file(n), f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={FONT[n]}&display=swap"><body style="margin:0">'
+                     f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="{X} {Y} {W} {H}" style="display:block">{DRAW[n]()}</svg>'])
     subprocess.run(['node', '-e', SHOOT], input=json.dumps(jobs), text=True, check=True)
+    from PIL import Image
+    for n in names:
+        im = Image.open(file(n)).convert('RGB')
+        im.resize((540, 945), Image.LANCZOS).save(re.sub(r'\.png$', '-small.jpg', file(n)), quality=86)
+        if os.path.getsize(file(n)) > 5_000_000: im.quantize(256).save(file(n), optimize=True)   # the granite, in gray grain; bands would show in a glow
 
 
 def check(names):
@@ -202,11 +363,15 @@ def check(names):
     def second(i, url):
         try: return cv2.QRCodeDetector().detectAndDecode(i)[0] == url
         except cv2.error: return False
+    def seen(im, shape):  # what is left when the picture fills a screen of this shape
+        h, w = im.shape[:2]; cw, ch = min(w, round(h * shape)), min(h, round(w / shape)); x, y = (w - cw) // 2, (h - ch) // 2
+        return im[y:y + ch, x:x + cw]
     for n in names:
-        im = cv2.imread(f'{D}/{n}/qr.png'); url = address(n); small = lambda w: cv2.resize(im, (w, w * 5 // 4), interpolation=cv2.INTER_AREA); a = small(600)
-        m = cv2.getPerspectiveTransform(np.float32([[0, 0], [600, 0], [600, 750], [0, 750]]), np.float32([[60, 40], [580, 0], [530, 710], [10, 660]]))
-        ways = {'full': im, '600': a, '300': small(300), '220': small(220), 'blurred': cv2.GaussianBlur(a, (0, 0), 4),
-                'tilted': cv2.warpPerspective(a, m, (600, 750), borderValue=(128, 128, 128)),
+        im = cv2.imread(file(n)); url = address(n); small = lambda i, w: cv2.resize(i, (w, w * i.shape[0] // i.shape[1]), interpolation=cv2.INTER_AREA)
+        phone = seen(im, 9 / 19.5); a = small(phone, 700); h, w = a.shape[:2]
+        m = cv2.getPerspectiveTransform(np.float32([[0, 0], [w, 0], [w, h], [0, h]]), np.float32([[60, 40], [w - 20, 0], [w - 70, h - 40], [10, h - 90]]))
+        ways = {'whole': im, 'narrow phone': small(seen(im, 9 / 22), 1080), 'phone': phone, 'old phone': small(seen(im, 9 / 16), 750), 'tablet': small(seen(im, 3 / 4), 1200),
+                '350 wide': small(phone, 350), '250 wide': small(phone, 250), 'blurred': cv2.GaussianBlur(a, (0, 0), 4), 'tilted': cv2.warpPerspective(a, m, (w, h), borderValue=(128, 128, 128)),
                 'dim': np.clip(a * .45 + 40 + np.random.default_rng(1).normal(0, 14, a.shape), 0, 255).astype('uint8'),
                 'warm light': np.clip(a * np.array([.55, .8, 1]), 0, 255).astype('uint8')}
         res = {k: (any(r.text == url for r in zxingcpp.read_barcodes(i)), second(i, url)) for k, i in ways.items()}
@@ -215,5 +380,7 @@ def check(names):
 
 
 if __name__ == '__main__':
-    names = sys.argv[1:] or list(DRAW)
+    args = sys.argv[1:]
+    if '--to' in args: i = args.index('--to'); OUT = args[i + 1]; del args[i:i + 2]
+    names = args or list(DRAW)
     draw(names); check(names)
