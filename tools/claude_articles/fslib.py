@@ -34,7 +34,7 @@ def fq(text, words=None):
     return f'"<a href="{at(words or text)}">{text}</a>"'
 def A(page, name): return f'<a href="../../atc/{page}/">{name}</a>'
 def C(page, name): return f'<a href="@@C/{page}/">{name}</a>'   # another Claude article
-def BC(name, title): return f'<a href="@@C/basedcamp/{name}/">{title}</a>'  # a Based Camp article
+def BC(name, title, sec=''): return f'<a href="@@C/basedcamp/{name}/{sec and "#" + sec}">{title}</a>'  # a Based Camp article
 def FS(name, title): return f'<a href="@@FS/{name}/">{title}</a>'  # another Fallen State article
 
 

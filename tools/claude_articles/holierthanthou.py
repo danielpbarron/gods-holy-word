@@ -21,7 +21,7 @@ def A(page, name): return f'<a href="../../atc/{page}/">{name}</a>'
 
 P('<span class="note-box"><b>Claude\'s note:</b> This article is written the way a Techno-Puritan might answer A True Church. '
   'It was not written by Techno-Puritanism or its founders, and it is not the view of this site. '
-  'For the answer from the other side, see <a href="../technopuritanism/">Deus Ex Machina</a>.</span>')
+  'For the answer from the other side, see <a href="../basedcamp/deus-ex-machina/">Deus Ex Machina</a>.</span>')
 
 Q(kjv('Genesis', 18, 25))
 

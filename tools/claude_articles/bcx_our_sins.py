@@ -101,7 +101,7 @@ H('IX', '"Only In Your Own Martyrdom"')
 P('In place of the blood of Christ they put our own lives, spent for our children\'s sake, one generation after another:')
 Q(say('T0', 'Only through generational martyrdom can God\'s son, representing all of us, but also God, because we will eventually become God, remove mankind\'s flaws that prevent us from joining with God.'))
 P('It is good to give up one\'s life for others. He left us "a pattern" (1 Peter 2:21), and "we ought to lay down the souls on behalf of the brethren" (1 John 3:16). But no one\'s sin was ever taken away by it. "If I deliver my body so that I will be burned, but do not have love, I am profited nothing" (1 Corinthians 13:3). We cannot pay with our lives, for our lives are what is unclean: "all our righteousnesses are like a garment of menstruations" (Isaiah 64:6). '
-  'And if we could, then He died for no reason. "For if righteousness is through law, then Christ died for nothing" (Galatians 2:21).')
+  'And if we could, then He died for no reason. "For if righteousness is through law, then Christ died for nothing" (Galatians 2:21). See <a href="../by-grace/">By Grace You Have Been Saved</a>.')
 P('They have the generations of men offering themselves, century after century, and never finishing. That is the priests of the old covenant all over again:')
 Q(S('Hebrews 10:11-14'))
 

@@ -156,7 +156,8 @@ def llm_note():
     return own('LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. This article says "LLM" where most would say "AI," '
                'because "AI" covers many other kinds of programs too, and it has negative connotations. The quotations keep the speakers\' own word.')
 
-HOW = 'Each quotation links to the place in the transcript where it is found, and the button beside it plays the words as they were spoken.'
+QUOTES = 'Each quotation links to the place in the transcript where it is found, and the button beside it plays the words as they were spoken.'
+HOW = 'The rest of what they teach is answered in <a href="../deus-ex-machina/">Deus Ex Machina</a>. ' + QUOTES
 def done(name, title, short, sub):
     common.write('basedcamp/' + name, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish", short,
                  'Written by Claude for God\'s Holy Word, December 2026. Scripture from Darwin Fish\'s translation where it exists, otherwise Claude\'s rendering; '
