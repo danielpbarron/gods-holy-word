@@ -232,7 +232,7 @@ Web page: https://holygods.org/1-chronicles/1/
 
 Footnotes to 1 Chronicles 1 (Claude's rendering, not Darwin Fish's):
 [3] (1 Chronicles 1:1) 1 Chronicles 1:1-4 is a summary of Genesis 5:1-32. The Hebrew gives only the names, without “begot” or “sons of.”
-[4] (1 Chronicles 1:2) קֵינָן (qênân) “Cainan,” as in Genesis 5:9-14 (see footnote there). NKJV “Kenan.”
+[4] (1 Chronicles 1:2) קֵינָן (qênân) “Cainan,” as in Genesis 5:9-14 (see footnote there) - so NKJV; KJV “Kenan.”
 [5] (1 Chronicles 1:3) חֲנוֹךְ (chanokh) “Hanoch,” the one who “walked with the Gods” (Genesis 5:22-24). NKJV “Enoch.” See also Jude 14.
 [6] (1 Chronicles 1:4) Shem, Ham and Japheth are the sons of Noach (Genesis 5:32; 6:10; 10:1). The Hebrew gives no “sons of” here, but verses 5-23 go on with the sons of each.
 [7] (1 Chronicles 1:5) 1 Chronicles 1:5-23 follows Genesis 10:2-29.
@@ -1240,7 +1240,7 @@ Footnotes to 1 Chronicles 9 (Claude's rendering, not Darwin Fish's):
 [29] (1 Chronicles 9:22) בֶּאֱמוּנָתָם (be'emunâtâm) “in their faithfulness” (KJV “in their set office”; NAS “in their office of trust”), that is, in their position of trust. Found also in verse 26, 31; 2 Chronicles 31:15, 18; 34:12.
 [30] (1 Chronicles 9:30) See Exodus 30:22-38.
 [31] (1 Chronicles 9:31) מַתִּתְיָה (mattityâh) “Mattithiah” (= gift of Yah) - found also in 1 Chronicles 15:18, 21; 16:5; 25:3, 21; Ezra 10:43; Nehemiah 8:4.
-[32] (1 Chronicles 9:31) הַחֲבִתִּים (hachavittiym) “the things made in the pans” (NKJV “the things baked in the pans”) - only here. See Leviticus 2:5; 6:21(H14); 7:9.
+[32] (1 Chronicles 9:31) הַחֲבִתִּים (hachavittiym) “the things made in the pans” (NKJV “the things that were baked in the pans”) - only here. See Leviticus 2:5; 6:21(H14); 7:9.
 [33] (1 Chronicles 9:32) לֶחֶם הַמַּעֲרָכֶת (lechem hamma`arekhet) “bread of the arrangement” (NKJV “showbread”). See Leviticus 24:5-9; 1 Samuel 21:6(H7).
 [34] (1 Chronicles 9:33) Written פטירים; read פְּטוּרִים (peturiym). “free” = free from other duties.
 [35] (1 Chronicles 9:35) Written יעואל; read יְעִיאֵל (ye`iy'êl). See 1 Chronicles 8:29-38, which is given here again, with some differences.
@@ -1439,7 +1439,7 @@ Web page: https://holygods.org/1-chronicles/12/
 1 Chronicles 12:40 [6] And also those who were near to them, even unto Issachar and Zebulun and Naphtali, were bringing bread on donkeys, and on camels, and on mules, and on cattle, food of flour, cakes of figs, and raisins, and wine, and oil, and cattle, and sheep in abundance, for there was joy in Israel.
 
 Footnotes to 1 Chronicles 12 (Claude's rendering, not Darwin Fish's):
-[1] (1 Chronicles 12:1) See 1 Samuel 27:1-7; 30:1. “restrained” - עָצוּר (`âtsur), that is, kept away (NKJV “kept himself close”), as in Jeremiah 33:1; 36:5; 39:15.
+[1] (1 Chronicles 12:1) See 1 Samuel 27:1-7; 30:1. “restrained” - עָצוּר (`âtsur), that is, kept away (NKJV “was still a fugitive”; KJV “kept himself close”), as in Jeremiah 33:1; 36:5; 39:15.
 [2] (1 Chronicles 12:2) Saul's own tribe. Compare Judges 20:16 (“seven hundred chosen men, his right hand bound”).
 [3] (1 Chronicles 12:3) שְׁמָעָה (shemâ`âh) “Shemaah” (= the report) - only here.
 [4] (1 Chronicles 12:3) Written ויזואל; read וִיזִיאֵל (viyziy'êl).
@@ -1754,7 +1754,7 @@ Footnotes to 1 Chronicles 17 (Claude's rendering, not Darwin Fish's):
 [4] (1 Chronicles 17:13) “I will be for him for a father, and he will be to me for a son. When in his committing iniquity, so I will correct him with a rod of men and with strokes of sons of Adam.” (2 Samuel 7:14, Darwin Fish) Chronicles does not have “When in his committing iniquity, so I will correct him . . . .” See Hebrews 1:5.
 [5] (1 Chronicles 17:14) 2 Samuel 7:16 has “your house and your kingdom . . . your throne.” Here it is “my house and my kingdom . . . his throne.” See also 1 Chronicles 28:5; 29:23 (“Solomon sat upon the throne of Yehvah”); Isaiah 9:7(H6); Luke 1:32-33.
 [6] (1 Chronicles 17:16) 2 Samuel 7:18 has “Lords Yehvih” (Darwin). Here it is יְהוָה אֱלֹהִים (yehvâh 'elohiym) “Yehvah Gods,” as in Genesis 2:4 and following.
-[7] (1 Chronicles 17:17) כְּתוֹר הָאָדָם הַמַּעֲלָה (ketor hâ'âdâm hamma`alâh) “as the turn (or manner) of the man of the ascent.” The Hebrew is hard. 2 Samuel 7:19 has “and this the law of the Adam” (Darwin, וְזֹאת תּוֹרַת הָאָדָם (vezo't torat hâ'âdâm)). It may be read “as a man of high degree” (NKJV), or “the man to come, on high.” See Hebrews 1:5-13; 2:6-9.
+[7] (1 Chronicles 17:17) כְּתוֹר הָאָדָם הַמַּעֲלָה (ketor hâ'âdâm hamma`alâh) “as the turn (or manner) of the man of the ascent.” The Hebrew is hard. 2 Samuel 7:19 has “and this the law of the Adam” (Darwin, וְזֹאת תּוֹרַת הָאָדָם (vezo't torat hâ'âdâm)). It may be read “according to the rank of a man of high degree” (NKJV), or “the man to come, on high.” See Hebrews 1:5-13; 2:6-9.
 [8] (1 Chronicles 17:21) 2 Samuel 7:23 has the plural verb, “Gods went” (הָלְכוּ־אֱלֹהִים (hâlkhu-'elohiym)). See Darwin's appendix, “He is Holy Gods <https://holygods.org/atc/heisholygods/>.” Here the verb is singular, הָלַךְ הָאֱלֹהִים (hâlakh hâ'elohiym) “the Gods went.”
 
 === 1 Chronicles 18 (Claude's rendering, not Darwin Fish's) ===
