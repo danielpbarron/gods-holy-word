@@ -11,15 +11,7 @@ UPDATED = 'December 26, 2026'
 P1, P2, P3, P4, P5, SUM = ('#' + x for x in ('i-from-creation-to-babel', 'ii-from-abram-to-joshua', 'iii-from-the-judges-to-christ', 'iv-from-christ-until-now', 'v-the-end',
                                              'vi-how-the-years-are-counted'))
 
-# ------------------------------------------------------------------------------------------------------------ the beginning
-Q(S('Isaiah 41:4', keep=['Compare Revelation 1:17']))
-P('Scripture tells the whole of time. It begins on the day God created the heavens and the earth, and it goes on past the day when they are burned up, to an eternity without end. All of it comes from Him:')
-Q(D('blog', None, 'He spoke everything into existence before it ever was (Isaiah 46:10).'))
-P('And He had it written down. Darwin says of this record, ' + DI('believers', 'xii-from-then-to-now', 'God\'s writing of the past is certain and accurate') + '.')
-P('This page shows the whole of it in one line. Under the line is a short section on each of its five parts, and each part has an article of its own, with the Scripture, what Darwin Fish has written about it, and a list of the passages that tell of it.')
-P('The years are counted from creation. Some of them are printed in the footnotes of Darwin\'s translation, and the others are worked out from the sum he gives there, which is in <a href="' + SUM + '">section VI</a>. Where Scripture '
-  'does not say how long a time was or will be, this page says so.')
-Q(timeline.whole([
+LINE = [
     Stretch('Creation to Babel', P1, [
         Mark('In the beginning', '', P1, lane=1),
         Period('', 1, 'green', href=P1, tops='3'),
@@ -56,7 +48,20 @@ Q(timeline.whole([
         Period('The thousand years', 10, 'yellow', '', P5, tops='2323323232'),
         Period('A little time', 1, 'gray', '', P5, tops='3', kind='hollow', lane=1, right=True),
         Mark('Final battle', '', P5, lane=1),
-        Period('Eternity', 5, 'aqua', '', P5, tops='45454', on=True)])],
+        Period('Eternity', 5, 'aqua', '', P5, tops='45454', on=True)])]
+
+# ------------------------------------------------------------------------------------------------------------ the beginning
+Q(timeline.small(LINE, {'In the beginning': 'Creation', 'The flood': 'Flood', 'The law': 'The law', 'Christ': 'Christ', 'Eternity': 'Eternity'},
+                 'The whole timeline, small'))
+Q(S('Isaiah 41:4', keep=['Compare Revelation 1:17']))
+P('Scripture tells the whole of time. It begins on the day God created the heavens and the earth, and it goes on past the day when they are burned up, to an eternity without end. All of it comes from Him:')
+Q(D('blog', None, 'He spoke everything into existence before it ever was (Isaiah 46:10).'))
+P('And He had it written down. Darwin says of this record, ' + DI('believers', 'xii-from-then-to-now', 'God\'s writing of the past is certain and accurate') + '.')
+P('The line at the top of this page is the whole of it, made small. It comes again below, large, with its names and its years. After that is a short section on each of its five parts, and each part has an article of its own, with the Scripture, what Darwin Fish has '
+  'written about it, and a list of the passages that tell of it.')
+P('The years are counted from creation. Some of them are printed in the footnotes of Darwin\'s translation, and the others are worked out from the sum he gives there, which is in <a href="' + SUM + '">section VI</a>. Where Scripture '
+  'does not say how long a time was or will be, this page says so.')
+Q(timeline.whole(LINE,
     'The timeline from creation to eternity',
     'One filled column is about a hundred years, and a time too short to see has a column all the same. Hollow squares are a time whose length Scripture does not give. The years are counted from creation. '
     'How high the columns are means nothing. Each name leads to its section.'))
@@ -150,17 +155,19 @@ how('red gray- yellow gray- aqua', 'seven years, and later a thousand years, wit
 Q(S('1 Corinthians 15:24-26', keep=['Psalm 110:1']))
 P('The last of Daniel\'s seventy sevens, a time of seven years, has not been fulfilled (Daniel 9:27). In the middle of it the man of sin is revealed, and on that day the Lord comes for His own (2 Thessalonians 2:1-4; 1 Thessalonians 4:16-17). After that day there is great '
   'tribulation for three and a half years (Matthew 24:21; Revelation 13:5). Then He comes with His armies, the beast is thrown into the lake of fire, and Satan is bound (Revelation 19:11-20:3).')
-P('Christ reigns on the earth a thousand years. When they are over, Satan is let loose for a little time, and the nations he gathers are devoured by fire from heaven (Revelation 20:3-10). The heavens and the earth are burned up, and the dead are judged before the '
-  'great white throne (2 Peter 3:10; Revelation 20:11-15). Then there is a new heaven and a new earth, and the seed of the woman, of Abraham and of David reigns unto the ages of the ages (Revelation 11:15; 21:1).')
+P('By then the earth is broken so badly that men would not know it. Every island has fled, and the mountains are not found (Isaiah 24:19-20; Revelation 16:18-20). So God makes new heavens and a new earth, and on this earth men still build houses and plant '
+  'vineyards, and one who dies at a hundred years old dies young (Isaiah 65:17-25). There Christ reigns a thousand years.')
+P('When they are over, Satan is let loose for a little time, and the nations he gathers are devoured by fire from heaven (Revelation 20:3-10). The dead are judged before the great white throne, and this time the heavens and the earth are burned up, down to the elements they are '
+  'made of (2 Peter 3:10; Revelation 20:11-15). Then there is a new heaven and a new earth again, and there the death is no more (Revelation 21:1-4). The seed of the woman, of Abraham and of David reigns unto the ages of the ages (Revelation 11:15).')
 table('when', ['How long', 'What happens', 'Where'], [
     ('Half of seven years', 'A covenant is confirmed with many. We may be in this time already.', 'Daniel 9:27'),
     ('One day', 'The man of sin is revealed, and the Lord comes for His own.', '2 Thessalonians 2:1-4'),
     ('42 months', 'The great tribulation.', 'Matthew 24:21; Revelation 13:5'),
     ('Not given', 'The battle, and the cleanup after it.', 'Revelation 19:11-20:3; Matthew 25:31-46'),
-    ('1000 years', 'Christ reigns on the earth.', 'Revelation 20:4-6'),
+    ('1000 years', 'Christ reigns on the earth, which God has made new.', 'Isaiah 65:17-25; Revelation 20:4-6'),
     ('A little time', 'Satan is loose, and there is the final battle.', 'Revelation 20:3, 7-10'),
     ('Not given', 'The burning, and the great white throne.', '2 Peter 3:10; Revelation 20:11-15'),
-    ('No end', 'The new heaven and the new earth, and the lake of fire.', 'Revelation 21:1-8; 22:5')])
+    ('No end', 'A new heaven and a new earth again, and the lake of fire.', 'Revelation 21:1-8; 22:5')])
 Q(D('believers', 'xiv-what-about-the-future', 'This number is so great the Lord calls it "a great multitude which no one could number" (Revelation 7:9-17). From what we have recorded in Scripture, this time is a time unlike any in the history of mankind in which untold '
     'thousands, if not millions, are redeemed. God does a great work of salvation in the final days. Praise the Lord!'))
 full('end-times')
@@ -185,10 +192,12 @@ Q(D('blog4', None, 'When one calculates the 1656 years of genealogies up to the 
     'adding an additional 2000 solar years reveals the present creation has only existed for approximately 6100 years. This figure is a far cry from millions of years!'))
 P('The 582 years here are 712 in the table. The Hebrew text of Genesis 11 goes from Arpachshad straight to Shelah. Luke has another father between them, Cainan (Luke 3:35-36), and in the footnotes of his translation Darwin adds the 130 years that the Greek '
   'translation of Genesis gives him (his footnote on ' + r('Genesis', 11, 12) + ').')
-P('He says "approximately," and his footnotes show two places where the count could move:')
+P('He says "approximately," and there are three places where the count could move:')
 Q('<ul><li>The Greek translation also makes Arpachshad 135 years old when his son was born, where the Hebrew has 35. If the Greek is right in this too, every year after it is a hundred more (the same footnote).</li>'
   '<li>The sum counts Daniel\'s 483 years from the return under Cyrus. They begin "from the going out of the word to restore and to build Jerusalem" (Daniel 9:25), and in his footnote on ' + r('Luke', 12, 56) + ' Darwin takes that word to be the one given to '
-  'Nehemiah, some time after Cyrus. Scripture does not say how many years lie between the two.</li></ul>')
+  'Nehemiah, some time after Cyrus. Scripture does not say how many years lie between the two.</li>'
+  '<li>The sum counts the 430 years from the day Jacob came into Egypt, as Exodus does (Exodus 12:40-41). Paul says that the law came 430 years after the covenant that God had confirmed (Galatians 3:17). Those who begin the 430 years with the promise to Abram have 215 years less here, and every year '
+  'after it is 215 less' + (' (' + part('abram-to-joshua', 'From Abram To Joshua') + ' has more on this)' if exists('abram-to-joshua') else '') + '.</li></ul>')
 
 # ------------------------------------------------------------------------------------------------------------ VII
 H('VII', 'Where Scripture Tells It Again')

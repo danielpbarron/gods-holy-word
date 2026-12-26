@@ -45,6 +45,13 @@
 .tl-g{flex:none;width:calc(var(--n)*var(--b));--low:var(--own)}
 .tl-h{order:0;border:0;margin:0 0 4px;padding:0;color:var(--mute);white-space:nowrap}
 }
+/* the whole line shrunk to the width of the page: a few words over very small squares */
+.tl.small{margin-top:10px}
+.small .tl-box{padding:12px 16px 16px}
+.small .tl-row{margin-bottom:0}
+.small .tl-m{margin-left:0;border-left-width:1px;padding-left:4px}
+.small .tl-m.left{margin-right:0;border-right-width:1px;padding-right:4px}
+@media(max-width:699px){.small .tl-box{padding:10px 14px 14px;font-size:12px}}
 /* a single stretch: a name keeps to its own period, and an event's words end where the next line starts */
 .one .tl-n{white-space:normal;max-width:calc(var(--w) - 6px)}
 .one .tl-m{white-space:normal;width:calc(var(--w) - 4px)}

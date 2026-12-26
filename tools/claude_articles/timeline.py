@@ -7,9 +7,13 @@
 #        one stretch of time. On a phone it stands up: squares down the left, the names beside them, events as level lines.
 #   whole([G(name, href, [P(...), M(...), ...]), ...], label, caption)
 #        several stretches in one line. On a phone they stand under each other as rows, as many beside each other as fit.
+#   small(groups, {'The flood': 'Flood', ...}, label, caption)
+#        the same stretches put together and shrunk until they fit across the page, on a phone too, for the start of an article
+#        (Daniel 2026-12-26: "the whole timeline diagram put together and shrunk to fit across the page").
 #
 # P is a period, M an event at the place where it stands in the list, B a bracket over the squares that follow it.
 # Filled squares are a time whose length Scripture gives, hollow ones (kind='hollow') a time whose length it doesn't.
+import copy
 from html import escape
 
 HEAD = '<link href="../../timeline.css" rel="stylesheet"/>'
@@ -165,6 +169,20 @@ def whole(groups, label, caption='', look=''):
     cols = [_cols(g.items) for g in groups]
     return _figure('all', look, label, f'--cols:{sum(cols)};--most:{max(cols)};--rows:{rows};--sky:{sky};--low:{max(low)}',
                    f'<div class="tl-line">{"".join(out)}</div>', caption)
+
+
+def small(groups, names, label, caption=''):
+    """The stretches of whole() in one line that is as wide as the page, on a phone too. There a column is only 4 pixels wide, so the names stay away
+    but for a few over the line. names: {a period or an event of the groups: what to call it here}, few enough to stand beside each other on a phone."""
+    items = []; left = dict(names); n = sum(_cols(g.items) for g in groups); x = 0
+    for it in (i for g in groups for i in g.items):
+        if isinstance(it, B): continue
+        name = it.name if isinstance(it, P) else it.text
+        if name in left: items.append(M(left.pop(name), href=it.href, left=x > n * .8))   # near the end the words stand before their line
+        if isinstance(it, P):
+            it = copy.copy(it); it.name = ''; x += it.cols; items.append(it)
+    assert not left, left
+    return _figure('small', '', label, f'--cols:{n};--rows:{_rows(items)};--sky:1;--low:0', _row(items, _rows(items), False, TAIL), caption)
 
 
 if __name__ == '__main__':
