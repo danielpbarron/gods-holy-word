@@ -139,7 +139,7 @@ CSS = '''.art .body p.endnote a.n{font-family:var(--ui);font-size:14px;font-weig
 .art .body .mid{font-size:19px;font-weight:600}
 .art .body h1,.art .body h2,.art .body h3{font-family:var(--title);line-height:1.15;margin:28px 0 10px}
 .art .body h1{font-size:34px}.art .body h2{font-size:28px}.art .body h3{font-size:23px}
-.art h1.book a.ref{white-space:nowrap}
+.art h1.book a.ref,.art p.sub a.ref{white-space:nowrap}
 .art .body .bigblock{font-family:var(--title);font-size:30px;line-height:1.2;font-weight:700}.art .body .small{font-family:inherit;font-size:16px;font-weight:400}
 .art p.sub{text-align:left;font-size:22px;margin:-4px 0 16px;font-style:italic;color:var(--mute)}.art p.sub .he,.art p.sub .gr{font-style:normal}
 .art h1.book.img{text-align:center;margin-bottom:8px}.art h1.book.img img{max-width:100%;height:auto}

@@ -15,7 +15,7 @@
 .art .body h1{font-size:28px}.art .body h2{font-size:24px}.art .body h3{font-size:20px}
 /* a lettered sub section inside a numbered section (Daniel 2026-12-24) */
 .read.art .body h3.sub{margin:30px 0 10px;font-family:var(--title);font-weight:600;font-size:clamp(20px,4.6vw,23px);line-height:1.25}
-.art h1.book a.ref{white-space:nowrap}
+.art h1.book a.ref,.art p.sub a.ref{white-space:nowrap}
 .art .body .bigblock{font-size:24px;line-height:1.35;font-weight:600}.art .body .small{font-size:17px;font-weight:400}
 .art p.sub .he,.art p.sub .gr{font-style:normal}
 .art h1.book.img{text-align:center;margin-bottom:8px}.art h1.book.img img{max-width:100%;height:auto}
