@@ -320,20 +320,20 @@ def comic():
     ray = lambda cx, cy, n: ' '.join(f'M{cx},{cy} L{cx+3000*math.cos(math.tau*(i-.25)/n):.0f},{cy+3000*math.sin(math.tau*(i-.25)/n):.0f} L{cx+3000*math.cos(math.tau*(i+.25)/n):.0f},{cy+3000*math.sin(math.tau*(i+.25)/n):.0f}Z' for i in range(n))
     ink = 'stroke="#111" stroke-width="13" stroke-linejoin="miter"'
     b = ('<defs><pattern id="dt" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="13" cy="13" r="5" fill="#0b2f86" opacity=".55"/></pattern>'
-         '<clipPath id="p1"><path d="M-200,-700 H1400 V336 L-200,388Z"/></clipPath><clipPath id="p2"><path d="M-200,1500 L1400,1462 V2100 H-200Z"/></clipPath></defs>'
-         f'<rect {ALL} fill="#111"/><g clip-path="url(#p1)"><rect {ALL} fill="#1f55d8"/><path fill="#1741b0" d="{ray(600, 120, 15)}"/><rect {ALL} fill="url(#dt)"/>'
+         '<clipPath id="p1"><path d="M-200,-700 H1400 V166 L-200,218Z"/></clipPath><clipPath id="p2"><path d="M-200,1228 L1400,1190 V2100 H-200Z"/></clipPath></defs>'
+         f'<rect {ALL} fill="#111"/><g clip-path="url(#p1)"><rect {ALL} fill="#1f55d8"/><path fill="#1741b0" d="{ray(600, 60, 15)}"/><rect {ALL} fill="url(#dt)"/>'
          f'<path fill="#fff" {ink} d="M150,-720 L50,-420 L130,-440 L30,-150 L240,-500 L160,-480 L280,-720Z M920,-720 L1040,-480 L970,-490 L1170,-180 L1090,-450 L1160,-440 L1060,-720Z"/>'
-         f'<polygon points="{burst(600, 140, 560, 360, 20, .8)}" fill="#ffd91a" {ink}/></g>')
+         f'<polygon points="{burst(600, 70, 640, 285, 20, .8)}" fill="#ffd91a" {ink}/></g>')
     word = lambda x, y, size, s, k=-6, col='#e5141d': text(x, y, size, 'Bangers', 400, col, s, f'text-anchor="middle" stroke="#111" stroke-width="{size*.09:.0f}" stroke-linejoin="round" paint-order="stroke" transform="rotate({k} 600 {y})"')
-    b += word(590, 128, 232, 'JESUS') + word(620, 326, 232, 'KILLS!')
-    b += '<path fill="#fff" d="M-200,406 L1400,354 V1326 L-200,1364Z"/><path fill="#fff6c4" d="M-200,1382 L1400,1344 V1444 L-200,1482Z"/>'
-    roofs = 'M-200,2100 V1720 H-90 V1640 H40 V1780 H90 V1880 H210 V1760 H350 V1900 H820 V1740 H960 V1840 H1050 V1650 H1190 V1760 H1290 V1690 H1400 V2100Z'
+    b += word(600, 148, 226, 'JESUS KILLS!', -2)
+    b += '<path fill="#fff" d="M-200,236 L1400,184 V1072 L-200,1110Z"/><path fill="#fff6c4" d="M-200,1128 L1400,1090 V1172 L-200,1210Z"/>'
+    roofs = 'M-200,2100 V1720 H-90 V1640 H40 V1780 H90 V1880 H210 V1760 H350 V1900 H820 V1740 H960 V1840 H1050 V1650 H1190 V1760 H1290 V1690 H1400 V2130 H-200Z'
     lit = ''.join(f'<rect x="{x}" y="{y}" width="26" height="36" fill="#ffd91a" stroke="#111" stroke-width="5"/>' for x, y in ((-60, 1680), (-10, 1680), (-60, 1750), (245, 1800), (295, 1800), (245, 1860), (860, 1780), (910, 1780), (1080, 1690), (1130, 1690), (1130, 1760), (1310, 1730)))
-    b += (f'<g clip-path="url(#p2)"><rect {ALL} fill="#1f55d8"/><path fill="#1741b0" d="{ray(600, 1700, 15)}"/><rect {ALL} fill="url(#dt)"/><path fill="#e5141d" {ink} d="{roofs}"/>{lit}'
-          f'<polygon points="{burst(600, 1716, 552, 236, 18, .84)}" fill="#ffd91a" {ink}/></g>' + word(600, 1706, 118, 'REPENT BEFORE', -3) + word(604, 1812, 118, "IT'S TOO LATE!", -3))
+    b += (f'<g clip-path="url(#p2)"><rect {ALL} fill="#1f55d8"/><path fill="#1741b0" d="{ray(600, 1390, 15)}"/><rect {ALL} fill="url(#dt)"/><path fill="#e5141d" {ink} d="{roofs}"/>{lit}'
+          f'<polygon points="{burst(600, 1396, 600, 262, 18, .86)}" fill="#ffd91a" {ink}/></g>' + word(600, 1380, 146, 'REPENT BEFORE', -3) + word(604, 1508, 146, "IT'S TOO LATE!", -3))
     sh = ' '.join(sq(r, c, .1) for r, c in cells())
-    b += place(186, 440, 828, f'<g transform="translate(2.6 2.6)" fill="#ffd84a"><path d="{sh}"/><path fill-rule="evenodd" d="{rings()}"/></g><g fill="#111"><path d="{sh}"/><path fill-rule="evenodd" d="{rings()}"/></g><path fill="#d3121a" d="{cores()}"/>')
-    return b + text(600, 1436, 60, 'Bangers', 400, '#111', addr('comic'), 'text-anchor="middle" letter-spacing="2" transform="rotate(-1.4 600 1420)"')
+    b += place(220, 264, 760, f'<g transform="translate(2.6 2.6)" fill="#ffd84a"><path d="{sh}"/><path fill-rule="evenodd" d="{rings()}"/></g><g fill="#111"><path d="{sh}"/><path fill-rule="evenodd" d="{rings()}"/></g><path fill="#d3121a" d="{cores()}"/>')
+    return b + text(600, 1171, 56, 'Bangers', 400, '#111', addr('comic'), 'text-anchor="middle" letter-spacing="2" transform="rotate(-1.4 600 1155)"')
 
 
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
