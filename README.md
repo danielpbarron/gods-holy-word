@@ -210,7 +210,7 @@ hand.
 
 - `tools/ai_text.py` turns `docs/data/` into text, and `tools/ai_articles.py` the articles.
 - `tools/ai_files.py` writes the text files and zips, `start-here.txt` (what an AI or a person reads first) and the "Download for
-  AI" part of the About page. The wording of those two is in that file, and it fills in the sizes and counts.
+  LLMs" part of the About page. The wording of those two is in that file, and it fills in the sizes and counts.
 - The Scripture comes in six files, each by one translator (`PARTS` in `tools/ai_text.py`). When Darwin finishes another book,
   move it to one of his files there. Gemini Notebook takes at most 500,000 words in a file, and the build stops if one of the six
   files or a section of the articles gets near that. The limits of the AI tools are noted, with the date they were checked, in

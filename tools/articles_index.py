@@ -86,6 +86,7 @@ def build():
             items.sort(key=lambda x: x[0])
         li = ''.join(x[1] for x in items)
         parts.append(f'<h2 id="{slug(c)}" class="sec">{html.escape(c)}</h2><ul class="list">{li}</ul>')
+    parts.append(LLM_NOTE)
     f = f'{OUT}/articles.html'
     soup = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser')
     body = soup.select_one('div.body'); body.clear()
@@ -107,8 +108,14 @@ def build():
             '<p><a href="articles.html">Articles by Darwin Fish</a></p>')
     return {c: len(v) for c, v in groups.items()}
 
+# Daniel 2026-12-26: our own words say LLM (pronounced "lem", so "a LLM"), not AI, with a footnote saying why
+LLM_MARK = '<sup class="fn"><a href="#n-1" id="r-1">i</a></sup>'
+LLM_NOTE = ('<div class="notes"><h3>Footnotes</h3><ol><li id="n-1"><a class="n" href="#r-1">i</a><div>LLM (pronounced "lem") is short for "large language model," the kind of program Claude is.'
+            ' It is used here instead of "AI" because "AI" is too broad a term, covering many other kinds of programs,'
+            ' and has negative connotations.</div></li></ol></div>')
+
 INTRO = ('<p>This page lists articles by Darwin Fish, mirrored from <a href="https://www.atruechurch.info">atruechurch.info</a>, '
-         'and articles written by Claude, an AI made by Anthropic. Claude\'s are marked <span class="by">(by Claude)</span>; '
+         'and articles written by Claude, a LLM' + LLM_MARK + ' made by Anthropic. Claude\'s are marked <span class="by">(by Claude)</span>; '
          'all the others are Darwin\'s. They are grouped much as Darwin groups his articles on his site, with one section added here, '
          '<a href="#false-christians">False Christians</a>. '
          'Start with Darwin\'s <a href="{}">You Think You\'re Saved, But You\'re Not!</a>, '
@@ -172,6 +179,8 @@ def refresh():
     body.p.replace_with(BeautifulSoup(INTRO.format('../savednot/', '../whatmustido/', '../heisholygods/'), 'html.parser'))
     toc = ' · '.join(f'<a href="#{h["id"]}">{html.escape(h.get_text())}</a>' for h in body.select('h2.sec'))
     body.select_one('p.toc').replace_with(BeautifulSoup(f'<p class="toc">{toc}</p>', 'html.parser'))
+    for x in body.select('.notes'): x.decompose()
+    body.append(BeautifulSoup(LLM_NOTE, 'html.parser'))
     open(f, 'w', encoding='utf-8').write(s[:m.start(2)] + str(body) + s[m.end(2):])
 
 def slug(c): return re.sub(r'[^a-z]+', '-', c.lower()).strip('-')
