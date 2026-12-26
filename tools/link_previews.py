@@ -222,8 +222,9 @@ def shoot(script, jobs):
 
 
 def is_tract(page):
-    """The tract designs have looks and fonts of their own: tract_previews.js draws them, filling the picture."""
-    return bool(re.match(r'tract/[^/]+/index\.html$', page))
+    """The tract designs have looks and fonts of their own: tract_previews.js draws them, filling the picture. It also draws
+    the card of their list page, which shows five of them."""
+    return bool(re.match(r'tract/(?:[^/]+/)?index\.html$', page))
 
 
 def build(redraw=False, only=None):

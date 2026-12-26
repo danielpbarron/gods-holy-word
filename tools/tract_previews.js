@@ -20,11 +20,18 @@ const SHAPE = {
   chat: 'body{padding:0;background:#fff}main{visibility:hidden}.ph{max-width:none;margin:0;border-radius:0;box-shadow:none}.bar{padding:6px 0 5px}.av{width:38px;height:38px}.av svg{width:21px}.th{padding:12px 30px}h1{margin-bottom:0}h1 span{font-size:112px}.first{position:absolute;left:30px;top:236px;max-width:320px}.first p{max-width:none!important;font-size:22px!important}.first p+p{font-size:18px!important}',
   comic: 'body{padding:8px}header{height:404px!important;min-height:0;padding:0}.pow{position:absolute;inset:4px 40px 46px;width:auto!important;margin:0;padding:0!important}h1{font-size:158px;line-height:.86;-webkit-text-stroke-width:16px;transform:rotate(-5deg)}.cap{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:5px 16px;font-size:22px}.cap p{display:inline-block}.cap p+p{font-size:17px;margin-left:9px}',
 };
+// The card of the list page, /tract/: five of the designs as phone screens (Daniel 2026-12-26; he keeps adding designs, so it
+// doesn't try to show them all). They were chosen by hand to look as different from one another as possible side by side.
+const FIVE = ['poster', 'mountain', 'road', 'neon', 'comic'];
+const five = `<!DOCTYPE html><style>body{margin:0;background:#dfe8f4;overflow:hidden}div{display:flex;gap:14.67px;padding:0 20px}
+img{display:block;width:140px;height:280px;margin-top:82px;border-radius:13.33px;box-shadow:0 0 0 3.33px #111,0 6.67px 17.33px #0006}img:nth-child(even){margin-top:55px}</style>
+<div>${FIVE.map(n => `<img src="/tract/${n}/look.jpg">`).join('')}</div>`;
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml' };
 (async () => {
   const docs = path.resolve(process.argv[2]), jobs = JSON.parse(fs.readFileSync(0, 'utf8')), failed = [];
   const server = http.createServer((q, r) => {
     const f = path.join(docs, decodeURIComponent(q.url.split('?')[0]));
+    if (q.url === '/five') { r.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' }); return r.end(five); }
     if (!f.startsWith(docs + path.sep) || !fs.existsSync(f) || !fs.statSync(f).isFile()) { r.writeHead(404); return r.end(); }
     r.writeHead(200, { 'Content-Type': TYPES[path.extname(f).toLowerCase()] || 'application/octet-stream' });
     fs.createReadStream(f).pipe(r);
@@ -35,6 +42,12 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
   await Promise.all(jobs.map(async job => {
     const name = job.path.split('/')[2], page = await context.newPage();
     try {
+      if (job.path === '/tract/index.html') {
+        await page.goto(`http://127.0.0.1:${server.address().port}/five`, { waitUntil: 'load' });
+        if (await page.evaluate(() => [...document.images].some(i => !i.naturalWidth))) throw new Error('a look.jpg is missing');
+        await page.screenshot({ path: job.out, type: 'jpeg', quality: 86 });
+        return;
+      }
       if (!SHAPE[name]) throw new Error('no line for this design in tract_previews.js');
       await page.goto(`http://127.0.0.1:${server.address().port}${job.path}`, { waitUntil: 'load' });
       await page.addStyleTag({ content: '::-webkit-scrollbar{display:none}a{text-decoration-line:none!important}' + SHAPE[name] });
