@@ -136,7 +136,14 @@ H('IX', '"A Law Of Cause And Effect"')
 P('To people "in debt or in poverty" Robertson teaches what he calls the Law of Reciprocity:')
 said('This is a law of cause and effect, of action and reaction.', DEBT, PAT + '"How Do I Get Out of Poverty and Debt?"')
 said('Regardless of the debt burden, a person should give a very minimum of 10 percent of his income to the Lord.', DEBT, PAT + '"How Do I Get Out of Poverty and Debt?"')
-P('The debtor is also to ' + il('Say out loud that you are going to be free from debt', DEBT) + ' every day. And the return is promised in numbers:')
+P('A man in debt owes what he has to someone else. Paul does not tell him to give a tenth of it away first:')
+V('Romans', 13, 8)
+P('Darwin Fish tells the one who already has debt, "Pay it off, if you can" (' + A('debt', 'Debt', '#viii-what-if-i-already-have-debt') + ', VIII. What If I Already Have Debt?). '
+  'There might be a time, he says, to take on debt for mercy\'s sake, such as medical bills or a life in danger, as Paul was willing to take on what Onesimus owed (' + r('Philemon', 1, 18) + '-19). '
+  'But of the one who ' + sq('makes himself rich, yet has nothing', 'Proverbs', 13, 7) + ' he writes,')
+Q('<blockquote class="tp"><p>The human heart (' + r('Jeremiah', 17, 9) + ') desires to be rich (' + r('1 Timothy', 6, 9) + '), and this is one way it can manifest itself - giving away money that is not your own. ('
+  + A('debt', 'Darwin Fish, Debt', '#vi-debt-for-someone-else') + ', VI. Debt For Someone Else?)</p></blockquote>')
+P('Robertson makes no such distinction. He gives the debtor a rule, and tells him also to ' + il('Say out loud that you are going to be free from debt', DEBT) + ' every day. And the return is promised in numbers:')
 said('If you give to God, He gives back thirty, sixty, and one hundredfold (see Matthew 13:23).', SECRET, PAT + '"The Secret of Financial Prosperity"')
 P('Open that verse and there is no money in it. The seed is the word of God, and the fruit is what it does in the one who understands it. The one place where wealth comes into the parable is as a thorn:')
 V('Matthew', 13, 22, 23)
