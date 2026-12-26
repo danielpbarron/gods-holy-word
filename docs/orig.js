@@ -317,13 +317,37 @@ if (matchMedia('(hover:hover)').matches) {      // with a mouse the words light 
 
 // ---------- the button ----------
 const on = () => read.classList.contains('sbs'), wait = () => page.classList.remove('wait-orig');
-const twins = {'.chapter': v => v.id && pairs.querySelector(`span.v[data-twin="${v.id}"]`), '.pairs': v => v.dataset.twin && document.getElementById(v.dataset.twin)};
+// What is being read, found in the view that is shown: a footnote (an element), or a place in the chapter's text, which both views
+// know (.at). It is the verse, or the note, that a link opened, else the first verse that begins in the upper half of the screen,
+// else (a long verse) the first word on it, else, further down, the first footnote. A verse is found by its first word, not by its
+// number, which can be hidden (Daniel 2026-12-26).
+const shown = () => on() ? copied() : textOf(text);
+const topAt = (p, nodes) => { const r = rangeAt([p, p + 1], nodes); return r && r.getBoundingClientRect().top; };
+function reading() {
+  const low = bar.getBoundingClientRect().bottom - 4, nodes = shown(), inside = (y, end) => y != null && y >= low && y < end;
+  const li = [...read.querySelectorAll('.notes li')], note = li.find(x => x.matches('.on') && inside(x.getBoundingClientRect().top, innerHeight)); if (note) return note;
+  const verses = nodes.flatMap(([n], i) => {
+    const v = n.parentNode.closest('span.v'), next = v && nodes.slice(i + 1, i + 9).find(([x]) => !v.contains(x) && /\S/.test(x.data)); if (!next) return [];
+    const p = next[1] + next[0].data.search(/\S/), y = topAt(p, [next]); return inside(y, innerHeight) ? [{p, y, on: v.matches('.on')}] : [];
+  });
+  const verse = verses.find(x => x.on) || verses.find(x => x.y < (low + innerHeight) / 2); if (verse) return verse.p;
+  for (const [n, at] of nodes) {
+    if (n.parentNode.closest('span.v, .chnum') || !/\S/.test(n.data)) continue;
+    const r = document.createRange(); r.selectNodeContents(n); if (r.getBoundingClientRect().bottom < low) continue;
+    for (const m of n.data.matchAll(/\S+/g)) { const y = topAt(at + m.index, [[n, at]]); if (inside(y, innerHeight)) return at + m.index; }
+  }
+  return li.find(x => inside(x.getBoundingClientRect().top, innerHeight)) || li.find(x => { const r = x.getBoundingClientRect(); return r.top < low && r.bottom > low; });
+}
+let kept = null;      // what was kept in its place the last time; it is kept again if the page hasn't been scrolled or resized since
 function show(yes) {
-  // the verse that is being read stays where it was
-  const low = bar.getBoundingClientRect().bottom, seen = x => { const r = x.getBoundingClientRect(); return r.height && r.top >= low - 4 && r.top < innerHeight; };
-  const all = [...read.querySelectorAll('span.v')], at = scrollY > 0 && ([...read.querySelectorAll('.notes li.on, span.v.on')].find(seen) || all.find(seen)), was = at && at.getBoundingClientRect().top;
+  // the words that are being read stay where they were
+  const same = kept && Math.abs(scrollY - kept.y) < 1 && innerWidth === kept.w && kept;
+  const at = same ? same.at : scrollY > 0 ? reading() : null, note = at instanceof Element && at.getBoundingClientRect();
+  const into = same ? same.into : note && note.top < 0 ? -note.top / note.height : 0;      // a long note that began above the screen: as far into it as before
+  const top = () => { if (!note) return topAt(at, shown()); const r = at.getBoundingClientRect(); return r.top + into * r.height; }, was = same ? same.was : at != null && top();
   shut(); page.style.overflowAnchor = 'none'; read.classList.toggle('sbs', yes); button.setAttribute('aria-pressed', String(yes));
-  if (at) { const to = at.matches('li') ? at : twins[yes ? '.chapter' : '.pairs'](at) || at; scrollBy({top: to.getBoundingClientRect().top - was, behavior: 'instant'}); }
+  const now = at != null && top(); if (typeof now === 'number') scrollBy({top: now - was, behavior: 'instant'});
+  kept = at != null ? {at, into, was, y: scrollY, w: innerWidth} : null;
   requestAnimationFrame(() => requestAnimationFrame(() => { page.style.overflowAnchor = ''; }));
 }
 async function turn(yes) {
