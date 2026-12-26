@@ -21,7 +21,7 @@ LISTS = [
  ('Many antichrists, and lawlessness already at work', '2 Thessalonians 2:7; 1 John 2:18-19; 4:1-3; 2 John 7'),
  ('Few who believe', 'Matthew 7:13-14; Luke 13:23-24; 18:8'),
  ('The wheat and the weeds grow together until the harvest', 'Matthew 13:24-30, 36-40'),
- ('Israel hardened in part, with a remnant saved, until the fullness of the nations comes in', 'Isaiah 6:9-13; Luke 21:24; Acts 28:25-28; Romans 9:27-29; 11:1-25; 2 Corinthians 3:14-16'),
+ ('Israel hardened in part, with a remnant saved, until the fullness of the nations comes in', 'Isaiah 6:9-13; 10:22-23; Luke 21:24; Acts 28:25-28; Romans 9:27-29; 11:1-25; 2 Corinthians 3:14-16'),
  ('Elijah sent before the great day', 'Malachi 4:5-6; Matthew 17:10-13; Mark 9:11-13'),
  ('Christ at the right hand of God until the time comes', 'Psalms 110:1; Acts 2:33-35; 3:19-21; Hebrews 1:13; 10:12-13'),
  ('He will come again', 'John 14:1-3; 21:22-23; Acts 1:9-12; Hebrews 9:28; 2 Peter 1:16-19; Revelation 1:4, 8; 4:8; 22:7, 12, 20'),
@@ -63,12 +63,12 @@ LISTS = [
  ('His feet stand on the Mount of Olives', 'Zechariah 14:3-5; Acts 1:9-12'),
  ('He comes with all His saints', 'Zechariah 14:5; 1 Thessalonians 3:13; 4:14'),
  ('The dead in Christ raised, and the living taken up to meet Him', 'Job 19:25-27; Psalms 17:15; 49:15; Isaiah 26:19; Daniel 12:2; Hosea 13:14; Matthew 22:30; Mark 12:25; Luke 14:14; 20:34-36; '
-  'John 5:28-29; 6:39-40, 44, 54; 11:24-26; 14:3; Acts 24:15; Romans 8:11, 23; '
+  'John 5:28-29; 6:39-40, 44, 54; 11:24-26; 14:3; Acts 24:15; 26:6-8; Romans 8:11, 23; '
   '1 Corinthians 6:14; 15:12-23, 35-58; 2 Corinthians 4:14; 5:1-5; Philippians 3:11, 20-21; Colossians 3:4; 1 Thessalonians 4:13-18; Hebrews 11:35, 39-40; 1 John 3:2'),
  ('One taken and one left', 'Matthew 24:40-41; Luke 17:34-37'),
  ('His own not appointed for wrath', 'Isaiah 26:20-21; Zephaniah 2:1-3; Luke 21:36; Romans 5:9; 1 Thessalonians 1:10; 5:4-11; Revelation 3:10'),
  ('The sun darkened, the moon as blood, and men hiding in the rocks', 'Isaiah 2:10-22; Hosea 10:8; Joel 2:30-31; Luke 23:28-31; Acts 2:19-20; Revelation 6:12-17'),
- ('The day of Yehvah begins', 'Isaiah 13:6-9; Joel 1:15; 2:1-2; Amos 5:18-20; Obadiah 15; Zephaniah 1:7, 14-18; Malachi 3:1-2; 1 Thessalonians 5:2-3'),
+ ('The day of Yehvah begins', 'Isaiah 13:6-9; Joel 1:15; 2:1-2; Amos 5:18-20; Obadiah 15; Zephaniah 1:7, 14-18; Malachi 3:2; 1 Thessalonians 5:2-3'),
 ]),
 ('last-half', 'The Last Three And A Half Years', [
  ('How long it is', 'Daniel 7:25; 12:6-7; Revelation 11:2-3; 12:6, 14; 13:5'),
@@ -122,7 +122,7 @@ LISTS = [
  ('Everything that offends gathered out of His kingdom', 'Isaiah 1:24-28; 65:11-15; Ezekiel 20:33-39; 34:17-22; Amos 9:9-10; Zephaniah 3:11-13; Malachi 3:2-5, 16-18; Matthew 3:12; 13:41-43, 47-50; Luke 19:27'),
  ('His servants rewarded', 'Isaiah 40:10; 62:11; Matthew 16:27; 25:19-23; Luke 14:14; 19:15-19; 1 Corinthians 3:8-15; 4:5; 9:25; 2 Timothy 4:8; James 1:12; 1 Peter 5:4; Revelation 2:10; 11:18; 22:12'),
  ('The elect gathered from the four winds', 'Isaiah 27:12-13; Matthew 24:31; Mark 13:27'),
- ('Israel brought home', 'Psalms 14:7; 53:6; 106:47; 147:2; Isaiah 10:20-22; 11:11-16; 14:1-3; 43:5-7; 49:8-26; 56:8; 60:4, 9; 66:18-21; Jeremiah 3:14-18; 16:14-16; 23:3-8; 30:10-11, 18; '
+ ('Israel brought home', 'Psalms 14:7; 53:6; 106:47; 147:2; Isaiah 10:20-23; 11:11-16; 14:1-3; 43:5-7; 49:8-26; 56:8; 60:4, 9; 66:18-21; Jeremiah 3:14-18; 16:14-15; 23:3-8; 30:10-11, 18; '
   '31:7-14; 32:37; 46:27-28; 50:4-5, 19-20; Ezekiel 11:17-20; 20:40-44; 28:25-26; 34:11-16; 36:22-38; 37:1-14, 21-23; 39:25-29; Hosea 1:10-11; 11:9-11; Joel 3:1; Amos 9:14-15; '
   'Micah 2:12-13; 4:6-7; 7:11-17; Zephaniah 3:18-20; Zechariah 8:7-8; 10:6-12; Romans 11:26-27'),
  ('Jerusalem washed, and the idols and false prophets put away', 'Isaiah 4:3-4; Ezekiel 36:25; 37:23; Micah 5:10-14; Zechariah 13:1-6'),
@@ -134,32 +134,32 @@ LISTS = [
  ('How long it is', 'Revelation 20:2-7'),
  ('New heavens and a new earth, the first time', 'Isaiah 65:17-25; 66:22-23'),
  ('Yehvah is King over all the earth', 'Psalms 2:6-12; 22:27-31; 24:7-10; 46:10; 47; 66:4; 67; 72; 82:8; 96; 97; 98; 99; 102:12-22; 138:4-5; 145:10-13; '
-  'Isaiah 2:2-4; 24:23; 25:9; 28:5-6; 33:17-22; 40:9-11; 42:1-4; 51:4-5; 52:7-10; Daniel 2:35, 44; 7:14, 27; Obadiah 21; Micah 4:1-8; Zephaniah 3:15; '
-  'Zechariah 2:10-13; 9:9-10; 14:9; Revelation 2:26-27; 11:15; 12:5'),
+  'Isaiah 2:2-4; 24:23; 25:9; 28:5-6; 33:17-22; 40:9-11; 42:4; 51:4-5; 52:7-10; Daniel 2:35, 44; 7:14, 27; Obadiah 21; Micah 4:1-8; Zephaniah 3:15; '
+  'Zechariah 2:10-13; 9:10; 14:9; Revelation 2:26-27; 11:15; 12:5'),
  ('The Son on the throne of David', 'Genesis 49:10; Numbers 24:17-19; 2 Samuel 7:12-16; 23:5; 1 Chronicles 17:11-14; Psalms 89:19-37; 132:11-18; Isaiah 9:6-7; 11:1-5, 10; 16:5; 55:3-5; '
   'Jeremiah 23:5-6; 33:14-26; Ezekiel 17:22-24; 21:26-27; Amos 9:11-12; Micah 5:2-4; Zechariah 3:8; 6:12-13; Luke 1:32-33, 68-75; Acts 2:30; 15:14-18; Romans 15:12'),
  ('David himself raised up to rule Israel', 'Jeremiah 30:9; Ezekiel 34:23-24; 37:24-25; Hosea 3:5'),
  ('The saints reign with Him', 'Psalms 45:16; 49:14; 149:5-9; Isaiah 32:1; Daniel 7:18, 22, 27; Matthew 19:28-30; 20:20-23; 25:21-23; Mark 10:35-40; Luke 12:32; 19:17-19; 22:28-30; 1 Corinthians 6:2-3; '
   '2 Timothy 2:12; Revelation 2:26-27; 3:21; 5:10; 20:4-6'),
- ('The temple, its priests and its offerings', 'Isaiah 56:3-8; 60:7, 13; 66:20-21; Ezekiel 20:40-41; 37:26-28; 40-48; Haggai 2:6-9; Zechariah 1:16; 6:12-15; 14:20-21; Malachi 3:3-4'),
+ ('The temple, its priests and its offerings', 'Isaiah 56:3-8; 60:7, 13; 66:20-21; Ezekiel 20:40-41; 37:26-28; 40-48; Haggai 2:6-9; Zechariah 6:12-15; 14:20-21; Malachi 3:3-4'),
  ('The nations come up to worship', 'Psalms 68:29-32; 86:9; Isaiah 2:2-3; 18:7; 19:18-25; 42:10-12; 45:14, 22-25; 49:7, 22-23; 60:3-14; 66:18-23; Jeremiah 3:17; 16:19-21; Zephaniah 2:11; 3:9-10; Zechariah 2:11; 8:20-23; 14:16-19; Malachi 1:11'),
  ('Nations once judged brought back', 'Isaiah 19:21-25; Jeremiah 12:14-17; 48:47; 49:6, 39'),
  ('Lands laid waste', 'Isaiah 13:19-22; 34:9-17; Jeremiah 50:39-40; 51:26, 43, 62; Ezekiel 35:9, 14-15; Joel 3:19'),
  ('War ends', 'Psalms 46:9; 72:7; Isaiah 2:4; 9:5-7; 32:16-18; Hosea 2:18; Micah 4:3-4; Zechariah 3:10; 9:8, 10'),
  ('The animals at peace', 'Isaiah 11:6-9; 65:25; Ezekiel 34:25, 28; Hosea 2:18'),
  ('The earth full of the knowledge of Yehvah', 'Isaiah 11:9; 25:7; 29:18-24; 32:3-5; 65:16; Jeremiah 31:33-34; Habakkuk 2:14'),
- ('The land fruitful and the desert in flower', 'Psalms 67:6; 72:16; 85:9-13; Isaiah 29:17; 30:23-26; 32:15; 35; 41:17-20; 51:3; 55:12-13; Jeremiah 33:12-13; Ezekiel 34:26-27; 36:8-12, 29-30, 35; Joel 2:18-27; Amos 9:13; '
-  'Zechariah 8:12; 9:17'),
+ ('The land fruitful and the desert in flower', 'Psalms 67:6; 72:16; 85:9-13; Isaiah 29:17; 30:23-26; 32:15; 35; 41:17-20; 51:3; 55:12-13; Ezekiel 34:26-27; 36:8-12, 29-30, 35; Joel 2:18-27; Amos 9:13; '
+  'Zechariah 9:17'),
  ('Living water from Jerusalem', 'Ezekiel 47:1-12; Joel 3:18; Zechariah 14:8'),
- ('Jerusalem the joy of the earth', 'Psalms 48; 69:35-36; 87; 102:13-16; Isaiah 4:2-6; 12; 26:1-6; 33:20-24; 51:11; 52:1-10; 54; 60; 62; 66:10-14; Jeremiah 3:17; 31:38-40; 33:9-11, 16; Ezekiel 48:30-35; '
-  'Joel 3:17, 20-21; Zephaniah 3:14-17; Zechariah 1:16-17; 2:4-5; 8:3-8; 14:10-11'),
- ('Israel one nation in its own land, under the new covenant', 'Isaiah 27:6; 30:18-22; 44:1-5; 59:21; 60:21; 61:4-11; 65:9-10; 66:7-9; Jeremiah 30:18-22; 31:1-6, 23-37; 32:37-44; 33:6-8; 50:20; Ezekiel 16:60-63; '
-  '34:25-31; 36:26-38; 37:15-28; 47:13-23; 48; Hosea 2:14-23; 14:4-7; Joel 2:26-27; Amos 9:15; Obadiah 17-20; Micah 7:18-20; Zephaniah 3:11-13; Zechariah 8; Hebrews 8:8-12'),
+ ('Jerusalem the joy of the earth', 'Psalms 48; 69:35-36; 87; 102:13-16; Isaiah 4:2-6; 12; 26:1-6; 33:20-24; 51:11; 52:1-10; 54; 60; 62; 66:10-14; Jeremiah 3:17; 31:38-40; 33:16; Ezekiel 48:30-35; '
+  'Joel 3:17, 20-21; Zephaniah 3:14-17; Zechariah 2:4-5; 8:3-8; 14:10-11'),
+ ('Israel one nation in its own land, under the new covenant', 'Isaiah 27:6; 30:18-22; 44:1-5; 59:21; 60:21; 61:4-11; 65:9-10; 66:7-9; Jeremiah 30:18-22; 31:1-6, 31-37; 32:37-41; 50:20; Ezekiel 16:60-63; '
+  '34:25-31; 36:26-38; 37:15-28; 47:13-23; 48; Hosea 2:14-23; 14:4-7; Joel 2:26-27; Amos 9:15; Obadiah 17-20; Micah 7:18-20; Zephaniah 3:11-13; Zechariah 8:7-8; Hebrews 8:8-12'),
  ('The meek inherit the earth, and the wicked are cut off from it', 'Psalms 10:16-18; 37:9-11, 20, 22, 29, 34, 38; 104:35; Proverbs 2:21-22; 10:30; Matthew 5:5'),
  ('The righteous shine in the kingdom', 'Daniel 12:3; Matthew 13:43'),
  ('At the table with Abraham, Isaac and Jacob', 'Isaiah 25:6-8; Matthew 8:11-12; 26:29; Mark 14:25; Luke 13:28-30; 22:15-18, 29-30'),
  ('The creation set free', 'Matthew 19:28; Acts 3:21; Romans 8:18-23'),
- ('Marrying, children and long life, and yet still sin and death', 'Isaiah 65:20-24; Jeremiah 33:10-11; Ezekiel 44:22-27; 47:22; Zechariah 8:4-5; 14:17-19; 1 Corinthians 15:25-26'),
+ ('Marrying, children and long life, and yet still sin and death', 'Isaiah 65:20-24; Ezekiel 44:22-27; 47:22; Zechariah 8:4-5; 14:17-19; 1 Corinthians 15:25-26'),
  ('Everything put under His feet', 'Psalms 8:6; 110:1-4; 1 Corinthians 15:24-28; Hebrews 2:5-8'),
  ('Prayed for, and asked about', 'Matthew 6:10; Luke 11:2; 23:42; Acts 1:6'),
 ]),
@@ -172,7 +172,7 @@ LISTS = [
 ]),
 ('throne', 'The Burning, And The Great White Throne', [
  ('The heavens and the earth pass away', 'Job 14:12; Psalms 102:25-27; Isaiah 51:6; Matthew 5:18; 24:35; Mark 13:31; Luke 21:33; Hebrews 1:10-12; 12:26-27; 2 Peter 3:7, 10-12; 1 John 2:17; Revelation 20:11; 21:1'),
- ('The rest of the dead raised', '1 Samuel 2:6; Daniel 12:2; John 5:28-29; Acts 24:15; 26:6-8; Hebrews 6:2; Revelation 20:5, 12-13'),
+ ('The rest of the dead raised', 'Daniel 12:2; John 5:28-29; Acts 24:15; Hebrews 6:2; Revelation 20:5, 12-13'),
  ('The great white throne', 'Revelation 20:11-15'),
  ('The day of judgment', 'Matthew 7:21-23; 10:15; 11:22-24; 12:36-37, 41-42; Mark 6:11; Luke 10:12-15; 11:31-32; John 12:48; Acts 17:30-31; 24:25; Romans 2:5-16; Hebrews 9:27; 10:26-31; 2 Peter 2:4, 9; 3:7; 1 John 4:17; Jude 6'),
  ('Nothing hidden', 'Ecclesiastes 12:14; Matthew 10:26; Mark 4:22; Luke 8:17; 12:2-3; Romans 2:16'),
@@ -189,7 +189,7 @@ LISTS = [
  ('No more death, mourning, night or curse', 'Revelation 2:11; 21:4, 25; 22:3, 5'),
  ('His servants see His face', 'Psalms 17:15; Matthew 5:8; John 17:24; 1 Corinthians 13:9-12; 1 John 3:2; Revelation 22:4'),
  ('Everlasting life and joy', 'Psalms 16:9-11; Daniel 12:2-3; Matthew 13:43; 19:29; 22:30; 25:46; Mark 10:30; 12:25; Luke 18:29-30; 20:34-36; John 14:2-3; Romans 2:7; 2 Corinthians 4:17-18; 5:1; Ephesians 2:7; '
-  '1 Thessalonians 4:17; Hebrews 4:9-11; 1 Peter 1:4; 5:10; Revelation 2:7, 17; 3:5; 21:6-7; 22:14'),
+  '1 Thessalonians 4:17; 1 Peter 1:4; 5:10; Revelation 2:7, 17; 3:5; 21:6-7; 22:14'),
  ('He reigns forever, and His servants with Him', 'Exodus 15:18; Psalms 45:6; 146:10; Daniel 7:14, 18; Micah 4:7; Luke 1:33; 2 Timothy 4:18; Hebrews 1:8; 12:28; 2 Peter 1:11; Revelation 11:15; 22:5'),
  ('The kingdom given to the Father, and God all things in all', '1 Corinthians 15:24, 28; Ephesians 1:9-10'),
  ('Those who do not enter', '1 Corinthians 6:9-10; Galatians 5:19-21; Ephesians 5:5-6; Revelation 21:8, 27; 22:15, 18-19'),

@@ -357,7 +357,7 @@ Q(D('hagee', 'ii-the-future', 'It has been made very clear in the Bible! It is n
 P('The Son sits where His father David sat:')
 Q(S('Luke 1:32-33', keep=['Daniel 2:44; 4:3']))
 P('Those who overcame rule with Him (Revelation 2:26-27; 5:10), and the twelve sit on twelve thrones judging the twelve tribes of Israel (Matthew 19:28). Israel serves ' + sq('Yehvah their Gods, and David their king, whom I will raise up for them',
-  'Jeremiah', 30, 9, ref='Jeremiah 30:9; see also Ezekiel 37:24-25') + '. The nations come up to Jerusalem to be taught, and there is no war:')
+  'Jeremiah', 30, 9)[:-1] + '; see also Ezekiel 37:24-25). The nations come up to Jerusalem to be taught, and there is no war:')
 Q(S('Isaiah 2:2-4'))
 P('The curse is lifted from the animals too:')
 Q(S('Isaiah 11:6-9'))
@@ -453,8 +453,8 @@ P('Daniel himself did not understand all that he wrote down, and he was told, ' 
 H('XIV', 'Be Ready')
 P('God did not tell us these things so that we would have a chart. He told us so that we would live as people who know what is coming:')
 Q(S('Luke 21:34-36'))
-P('Do not look forward to that day if you are not right with God. ' + sq('Woe to you who desire the day of Yehvah! Why would you have the day of Yehvah? It is darkness, and not light', 'Amos', 5, 18) + '. Most who call themselves Christians will be left, and will find out that day '
-  'that He never knew them (Matthew 7:21-23). See ' + A('savednot', 'You Think You\'re Saved, But You\'re Not!') + ' and ' + A('whatmustido', 'What Must I Do To Be Saved?') + '.')
+P('Do not look forward to that day if you are not right with God. ' + sq('Woe to you who desire the day of Yehvah! Why would you have the day of Yehvah? It is darkness, and not light', 'Amos', 5, 18) + '. Most who call themselves Christians will be left, like the five '
+  'virgins who came to a door already shut and heard, ' + sq('Truly I say to you, I do not know you', 'Matthew', 25, 12)[:-1] + '; see also Matthew 7:21-23). See ' + A('savednot', 'You Think You\'re Saved, But You\'re Not!') + ' and ' + A('whatmustido', 'What Must I Do To Be Saved?') + '.')
 P('His own do not know the hour either. But they are awake when He comes (Luke 12:37-40), and so that day is no thief to them:')
 Q(S('1 Thessalonians 5:4-10'))
 P('And Peter, having told how the heavens and the earth will burn, asks what kind of people that ought to make us:')
