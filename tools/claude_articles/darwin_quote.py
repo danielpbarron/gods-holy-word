@@ -87,7 +87,7 @@ def cite(slug, sec=None, words=None, name=None):
     elif sec:
         m = re.search(rf'<(\w+)[^>]*\bid="{re.escape(sec)}"[^>]*>(.*?)</\1>', t, re.S); assert m, f'{slug}: no section {sec}'
         big = re.match(r'\s*<(b|strong)>(.*?)</\1>', m.group(2), re.S)   # calvinarmin: more words stand after the heading, in the same paragraph
-        title += ', ' + clean(big.group(2) if big and 'class="big"' in big.group(2) else m.group(2)); at = '#' + sec
+        title += ', ' + clean(big.group(2) if big and 'class="big"' in big.group(2) else m.group(2)).removesuffix('.'); at = '#' + sec
     else: at = _hl(words) if words else ''
     return f'<a href="../../atc/{slug}/{at}">{_h.escape(title, quote=False)}</a>'
 

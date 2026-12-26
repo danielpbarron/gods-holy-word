@@ -100,6 +100,7 @@ def finish(slug, title, sub, updated, style=''):
                  "Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists, otherwise Claude's rendering; "
                  'a footnote is kept only where it bears on the point.', sub=sub, head=timeline.HEAD + '\n' + STYLE.replace('</style>', style + '</style>'))
     p = f'{common.ROOT}/claude/{slug}/index.html'
-    s = common.whole_range(bclib.linkify(open(p, encoding='utf-8').read()))
+    s = open(p, encoding='utf-8').read()
+    for _ in range(2): s = common.whole_range(bclib.linkify(s))   # twice, for a chapter that comes after a comma: "Daniel 8:5-8, 20-22; 11:3-4"
     import addresses
     open(p, 'w', encoding='utf-8').write(addresses.fix(s))
