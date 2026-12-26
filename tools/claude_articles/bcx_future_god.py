@@ -18,7 +18,7 @@ Q(web('faq/', 'God is a real, physical entity that humanity is in the process of
 P('In "Tract 1" he put it another way, that ' + inl('T1', 'we do not believe that one day man becomes God, but that one day man unites with a God that exists outside of time.', words='we do not believe that one day man becomes God') +
   ' But the God he means there is still one who is ' + inl('T1', 'subtly guiding its own manifestation') + ', and the later tracts say plainly that He is what man becomes. Either way, He is a God who had to be made.')
 
-H('II', '"Before Me No God Was Formed"')
+H('II', 'Before Me No God Was Formed')
 P('The Bible is indeed clear about this. God told Israel,')
 Q(S('Isaiah 43:10'))
 P('Their God is formed after man, and out of man. The God of the Bible says that no such God will ever be. He also says, "I am the first and I am the last, and besides me there are no Gods" (Isaiah 44:6). '
@@ -32,7 +32,7 @@ Q(say('cartoon', 'The God Moses knew was less fully realized than the God we kno
 P('But Moses himself tells us which God he knew. The psalm quoted at the top is "A prayer of Moses, the man of the Gods." The God Moses knew was God "from everlasting to everlasting," before the mountains were born. '
   'To Moses He said, "I am who I am" (Exodus 3:14), and "This is my name to eternity" (Exodus 3:15). He did not tell Moses that He was on the way to being God.')
 
-H('III', '"In The Beginning"')
+H('III', 'In The Beginning')
 P('If God comes at the end, He is not the one who made the world. They see this, and they accept it. In "Tract 2" Malcolm Collins asks, ' +
   inl('T2', 'if God is the inevitable creation of a reality like ours, doesn\'t that preclude him from being its cause?') + ' He answers,')
 Q(say('T2', 'We hardly think God is a good answer to this. question. The position that something of infinite and ordered complexity with a degree of cognition existed before all things seems the most unlikely of all possibilities.'))
@@ -68,7 +68,7 @@ P('Then the cartoon has someone ask, ' + inl('cartoon', 'who’s to say that god
 Q(say('cartoon', 'Whether it is good is up to us: how we live, and how we raise our children.', who=''))
 P('So God\'s goodness is left in the hands of men. But Joshua said, "There is no one good except one, God" (Mark 10:18). Men do not make God good. "For Yehvah is good. His kindness is forever" (Psalm 100:5).')
 
-H('VI', '"In Image Of Gods He Created Him"')
+H('VI', 'In Image Of Gods He Created Him')
 P('They say the first chapter of Genesis supports them. God said, "Let us make man in our image" (Genesis 1:26), and they take it to mean that man is now being turned into God. Malcolm Collins says,')
 Q(say('T9', 'Well, if our interpretation of God is correct in that he is what man eventually evolves into millions of years from now, then this text basically lays that out while also pointing out that we are fundamentally not different from animals in our current state.'))
 P('This is the text:')

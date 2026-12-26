@@ -4,6 +4,7 @@
 #   inl(key, words)       a quotation inside a sentence
 #   web(page, words, who) a block quotation of technopuritan.com (their questions and answers, or an episode that has no free audio)
 #   S('Genesis 1:26-27', keep=[...]) a Scripture quote; only the footnotes whose opening words are in `keep` stay
+# A section heading has quotation marks only when it is something wrong that they say; a heading that is Scripture has none (Daniel 2026-12-25).
 # The words are copied from the transcripts as they stand. After building: clips.py (project files, basedcamp/articles/redo/) cuts the
 # audio and writes bc_times.json and play_clips.json, and check.py there checks every quote, reference and link.
 import os, re, sys, html as _h, json, urllib.parse
