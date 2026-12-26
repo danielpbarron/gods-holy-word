@@ -39,7 +39,6 @@ LISTS = [
  ('Ten kings, and the little horn who puts down three of them', 'Daniel 7:7-8, 20, 24; Revelation 13:1; 17:12-13'),
  ('A king who rises by cunning and flattery', 'Daniel 8:9-12, 23-25; 11:21-35'),
  ('A worthless shepherd raised up in the land, who may be the same one', 'Zechariah 11:15-17'),
- ('The beast that was, and is not, and comes up out of the abyss', 'Revelation 11:7; 17:8-11'),
  ('Held back until his own time', '2 Thessalonians 2:6-7'),
  ('The apostasy, which must come first', '2 Thessalonians 2:3'),
  ('A temple with its daily sacrifice, which must be there by the middle', 'Daniel 8:11-14; 9:27; 11:31; 12:11; Matthew 24:15; 2 Thessalonians 2:4; Revelation 11:1-2'),
@@ -50,18 +49,21 @@ LISTS = [
  ('A man sits in the temple of God as God', 'Daniel 11:36-39; 2 Thessalonians 2:3-4'),
  ('What he is called, and his number', 'Daniel 7:8; 9:26; 11:36; John 17:12; 2 Thessalonians 2:3, 8; 1 John 2:18; Revelation 13:1, 17-18'),
  ('God sends him, and he comes by the working of Satan', '2 Thessalonians 2:9-12'),
- ('Satan thrown down to the earth', 'Daniel 12:1; Revelation 12:3-4, 7-13'),
+ ('The beast that was, and is not, and comes up out of the abyss', 'Revelation 11:7; 17:8-11'),
+ ('Satan thrown down to the earth', 'Daniel 12:1; Revelation 12:7-13'),
  ('Satan gives the beast his power, and the earth worships him', 'Revelation 13:1-8'),
- ('Judea told to flee, and the woman carried into the wilderness', 'Zechariah 14:5; Matthew 24:16-20; Mark 13:14-18; Luke 17:31-33; Revelation 12:1-6, 13-16'),
+ ('Judea told to flee, and the woman carried into the wilderness', 'Zechariah 14:5; Matthew 24:16-20; Mark 13:14-18; Luke 17:31-33; Revelation 12:6, 13-16'),
  ('Jerusalem taken and trampled by the nations', 'Zechariah 14:1-2; Revelation 11:2'),
 ]),
 ('coming', 'The Lord Comes For His Own', [
  ('After the apostasy and the man of sin', '2 Thessalonians 2:1-4'),
- ('As a thief, when no one expects Him', 'Matthew 24:36-44; Mark 13:32-37; Luke 12:39-40; 21:34-36; 1 Thessalonians 5:1-4; 2 Peter 3:10; Revelation 3:3; 16:15'),
+ ('As a thief, when no one expects Him', 'Matthew 24:36-44; 25:1-13; Mark 13:32-37; Luke 12:39-40; 21:34-36; 1 Thessalonians 5:1-4; 2 Peter 3:10; Revelation 3:3; 16:15'),
  ('As in the days of Noah and of Lot, who were kept from the judgment', 'Genesis 7:7-23; 19:12-29; Matthew 24:37-39; Luke 17:26-32; 1 Peter 3:20; 2 Peter 2:5-9'),
  ('Every eye sees Him', 'Job 19:25-27; Zechariah 12:10; Luke 17:22-30; Revelation 1:7'),
  ('His feet stand on the Mount of Olives', 'Zechariah 14:3-5; Acts 1:9-12'),
- ('The dead in Christ raised, and the living taken up to meet Him', 'Psalms 17:15; 49:15; Isaiah 26:19; Luke 14:14; John 6:39-40, 44, 54; 11:24-26; 14:3; Romans 8:11, 23; '
+ ('He comes with all His saints', 'Zechariah 14:5; 1 Thessalonians 3:13; 4:14'),
+ ('The dead in Christ raised, and the living taken up to meet Him', 'Job 19:25-27; Psalms 17:15; 49:15; Isaiah 26:19; Daniel 12:2; Hosea 13:14; Matthew 22:30; Mark 12:25; Luke 14:14; 20:34-36; '
+  'John 5:28-29; 6:39-40, 44, 54; 11:24-26; 14:3; Acts 24:15; Romans 8:11, 23; '
   '1 Corinthians 6:14; 15:12-23, 35-58; 2 Corinthians 4:14; 5:1-5; Philippians 3:11, 20-21; Colossians 3:4; 1 Thessalonians 4:13-18; Hebrews 11:35, 39-40; 1 John 3:2'),
  ('One taken and one left', 'Matthew 24:40-41; Luke 17:34-37'),
  ('His own not appointed for wrath', 'Isaiah 26:20-21; Zephaniah 2:1-3; Luke 21:36; Romans 5:9; 1 Thessalonians 1:10; 5:4-11; Revelation 3:10'),
@@ -73,6 +75,7 @@ LISTS = [
  ('Shortened for the sake of the elect', 'Matthew 24:22; Mark 13:20'),
  ('Tribulation such as has never been', 'Jeremiah 30:4-7; Daniel 12:1; Joel 2:2; Matthew 24:21-22; Mark 13:19; Revelation 7:14'),
  ('The anger of God upon the whole earth', 'Isaiah 13:9-13; 24:1-20; 26:20-21; 28:22; Jeremiah 25:29-33; Zephaniah 1:2-3, 14-18; Malachi 4:1; Revelation 14:6-7; 15:1'),
+ ('The earth broken until no one would know it', 'Psalms 46:2-3, 6; Isaiah 13:13; 24:1-6, 18-20; Nahum 1:5; Revelation 6:14; 8:7-11; 16:3-4, 18-20'),
  ('The day of Yehvah, spoken first of a judgment near at hand', 'Jeremiah 46:10; Ezekiel 7:5-19; 30:3; Joel 1:13-20'),
  ('Few people left', 'Isaiah 4:1; 13:12; 24:6; Revelation 6:8; 9:15, 18'),
  ('The throne in heaven, and the lamb who is worthy to open the book', 'Revelation 4; 5'),
@@ -86,7 +89,7 @@ LISTS = [
  ('The 144,000 of Israel', 'Revelation 7:1-8; 9:4; 14:1-5'),
  ('Israel turns to Him and is saved', 'Deuteronomy 4:30-31; Psalms 130:7-8; Isaiah 45:17; 59:20-21; Jeremiah 30:7; Hosea 3:5; 5:15; 6:1-3; Zechariah 3:9; 12:10-14; 13:1, 8-9; Romans 11:12, 15, 23-32'),
  ('The two witnesses', 'Zechariah 4:2-3, 11-14; Revelation 11:3-13'),
- ('Those who understand', 'Daniel 11:33-35; 12:3, 10'),
+ ('Those who understand', 'Daniel 11:33-35; 12:10'),
  ('Babylon burned', 'Isaiah 13:19-22; 21:9; 47; Jeremiah 50; 51; Revelation 14:8; 16:19; 17; 18; 19:1-4'),
  ('The rest do not repent', 'Revelation 9:20-21; 16:9, 11, 21'),
 ]),
@@ -94,18 +97,18 @@ LISTS = [
  ('When these things are seen, He is at the doors', 'Matthew 24:32-34; Mark 13:28-30; Luke 21:28-32'),
  ('The kings gathered to war', 'Psalms 2:1-3; Joel 3:2, 9-14; Micah 4:11-12; Zephaniah 3:8; Zechariah 12:2-3; Revelation 16:12-16; 17:12-14; 19:19'),
  ('The powers of the heavens shaken', 'Isaiah 24:21-23; 34:4; Joel 3:15-16; Haggai 2:6-7, 21-22; Zechariah 14:6-7; Matthew 24:29; Mark 13:24-25; Luke 21:25-26'),
- ('The wedding of the lamb', 'Matthew 22:1-14; 25:1-13; 2 Corinthians 11:2; Ephesians 5:25-32; Revelation 19:5-10'),
+ ('The wedding of the lamb', 'Matthew 22:1-14; 2 Corinthians 11:2; Ephesians 5:25-32; Revelation 19:5-10'),
  ('He comes on the clouds in glory', 'Psalms 50:1-6; 96:13; 98:9; Isaiah 40:5, 10; Daniel 7:13-14; Matthew 16:27; 24:27-28, 30; 26:64; Mark 8:38; 13:26; 14:62; Luke 9:26; 21:27; 2 Thessalonians 1:5-10'),
- ('His armies with Him', '1 Thessalonians 3:13; Jude 14-15; Revelation 17:14; 19:11-16'),
+ ('His armies with Him', 'Jude 14-15; Revelation 17:14; 19:11-16'),
  ('He treads the winepress', 'Isaiah 63:1-6; Joel 3:13; Revelation 14:14-20; 19:13-15'),
  ('The Ancient of days sits, and the beast is judged', 'Daniel 7:9-12, 22, 26'),
  ('The man of sin destroyed', 'Isaiah 11:4; Daniel 7:11, 26; 8:25; 9:27; 11:45; 2 Thessalonians 2:8; Revelation 19:20'),
  ('The armies killed', 'Psalms 110:5-7; Isaiah 34:1-8; 66:15-16; Zechariah 14:12-15; Revelation 19:17-18, 21'),
- ('He fights for Jerusalem and Judah', 'Psalms 46:4-9; 48:4-8; 76; 83; Isaiah 17:12-14; 29:1-8; 30:27-33; 31:4-9; Jeremiah 30:8, 11, 16-17; Joel 3:16; Micah 4:11-13; 5:5-15; '
+ ('He fights for Jerusalem and Judah', 'Psalms 46:4-9; 48:4-8; 76; 83; Isaiah 17:12-14; 29:1-8; 30:27-33; 31:4-9; Jeremiah 30:8, 11, 16-17; Joel 3:16; Micah 4:11-13; 5:5-9, 15; '
   'Zechariah 9:13-16; 10:3-5; 12:1-9; 14:3, 12-14'),
  ('The kingdoms of the world broken and given to Christ', 'Daniel 2:34-35, 44-45; 7:26-27; Haggai 2:21-22; Revelation 11:15-18'),
  ('Songs and sayings of His vengeance', 'Numbers 24:17-19; Deuteronomy 32:36-43; 1 Samuel 2:10; Psalms 2:4-9; 9:5-8, 15-20; 21:8-12; 45:3-5; 58:10-11; 68:20-23; 75:2-10; 97:1-7; 149:6-9; '
-  'Isaiah 27:1; 35:4; 42:13-17; 59:15-20; 61:2; 64:1-3; 66:5-6; Jeremiah 23:19-20; 25:30-33; 30:23-24; Obadiah 15-21; Habakkuk 3:3-16'),
+  'Isaiah 27:1; 35:4; 42:13-17; 59:15-20; 61:2; 64:1-3; 66:5-6; Jeremiah 23:19-20; 25:30-33; 30:23-24; Obadiah 15-21; Habakkuk 3:3-16; Malachi 4:1-3'),
  ('The vengeance His people cry out for', 'Psalms 94; Luke 18:7-8; 2 Thessalonians 1:6-8; Revelation 6:9-11; 18:20; 19:2'),
  ('The seventy sevens end, and what they were for is done', 'Daniel 9:24'),
  ('Gog, of the land of Magog, here or at the final battle', 'Ezekiel 38; 39'),
@@ -119,16 +122,17 @@ LISTS = [
  ('Everything that offends gathered out of His kingdom', 'Isaiah 1:24-28; 65:11-15; Ezekiel 20:33-39; 34:17-22; Amos 9:9-10; Zephaniah 3:11-13; Malachi 3:2-5, 16-18; Matthew 3:12; 13:41-43, 47-50; Luke 19:27'),
  ('His servants rewarded', 'Isaiah 40:10; 62:11; Matthew 16:27; 25:19-23; Luke 14:14; 19:15-19; 1 Corinthians 3:8-15; 4:5; 9:25; 2 Timothy 4:8; James 1:12; 1 Peter 5:4; Revelation 2:10; 11:18; 22:12'),
  ('The elect gathered from the four winds', 'Isaiah 27:12-13; Matthew 24:31; Mark 13:27'),
- ('Israel brought home', 'Psalms 14:7; 53:6; 106:47; 147:2; Isaiah 10:20-22; 11:11-16; 14:1-3; 43:5-7; 49:8-26; 56:8; 60:4, 9; 66:18-21; Jeremiah 3:14-18; 16:14-16; 23:3-8; 30:3, 10-11, 18; '
-  '31:7-14, 16-17; 32:37; 46:27-28; 50:4-5, 19-20; Ezekiel 11:17-20; 20:40-44; 28:25-26; 34:11-16; 36:22-38; 37:1-14, 21-23; 39:25-29; Hosea 1:10-11; 11:9-11; Joel 3:1; Amos 9:14-15; '
+ ('Israel brought home', 'Psalms 14:7; 53:6; 106:47; 147:2; Isaiah 10:20-22; 11:11-16; 14:1-3; 43:5-7; 49:8-26; 56:8; 60:4, 9; 66:18-21; Jeremiah 3:14-18; 16:14-16; 23:3-8; 30:10-11, 18; '
+  '31:7-14; 32:37; 46:27-28; 50:4-5, 19-20; Ezekiel 11:17-20; 20:40-44; 28:25-26; 34:11-16; 36:22-38; 37:1-14, 21-23; 39:25-29; Hosea 1:10-11; 11:9-11; Joel 3:1; Amos 9:14-15; '
   'Micah 2:12-13; 4:6-7; 7:11-17; Zephaniah 3:18-20; Zechariah 8:7-8; 10:6-12; Romans 11:26-27'),
- ('Jerusalem washed, and the idols and false prophets put away', 'Isaiah 2:18-20; 4:3-4; Ezekiel 36:25; 37:23; Micah 5:10-14; Zechariah 13:1-6'),
+ ('Jerusalem washed, and the idols and false prophets put away', 'Isaiah 4:3-4; Ezekiel 36:25; 37:23; Micah 5:10-14; Zechariah 13:1-6'),
  ('Days counted past the 1,260', 'Daniel 12:11-13'),
  ('The sanctuary made right after 2,300 evenings and mornings', 'Daniel 8:13-14'),
  ('Weapons burned for seven years and the dead buried for seven months, after Gog falls', 'Ezekiel 39:9-16'),
 ]),
 ('thousand-years', 'The Thousand Years', [
  ('How long it is', 'Revelation 20:2-7'),
+ ('New heavens and a new earth, the first time', 'Isaiah 65:17-25; 66:22-23'),
  ('Yehvah is King over all the earth', 'Psalms 2:6-12; 22:27-31; 24:7-10; 46:10; 47; 66:4; 67; 72; 82:8; 96; 97; 98; 99; 102:12-22; 138:4-5; 145:10-13; '
   'Isaiah 2:2-4; 24:23; 25:9; 28:5-6; 33:17-22; 40:9-11; 42:1-4; 51:4-5; 52:7-10; Daniel 2:35, 44; 7:14, 27; Obadiah 21; Micah 4:1-8; Zephaniah 3:15; '
   'Zechariah 2:10-13; 9:9-10; 14:9; Revelation 2:26-27; 11:15; 12:5'),
@@ -150,10 +154,11 @@ LISTS = [
  ('Jerusalem the joy of the earth', 'Psalms 48; 69:35-36; 87; 102:13-16; Isaiah 4:2-6; 12; 26:1-6; 33:20-24; 51:11; 52:1-10; 54; 60; 62; 66:10-14; Jeremiah 3:17; 31:38-40; 33:9-11, 16; Ezekiel 48:30-35; '
   'Joel 3:17, 20-21; Zephaniah 3:14-17; Zechariah 1:16-17; 2:4-5; 8:3-8; 14:10-11'),
  ('Israel one nation in its own land, under the new covenant', 'Isaiah 27:6; 30:18-22; 44:1-5; 59:21; 60:21; 61:4-11; 65:9-10; 66:7-9; Jeremiah 30:18-22; 31:1-6, 23-37; 32:37-44; 33:6-8; 50:20; Ezekiel 16:60-63; '
-  '34:25-31; 36:26-38; 37:15-28; 47:13-23; 48; Hosea 2:14-23; 14:4-7; Joel 2:26-29; Amos 9:15; Obadiah 17-20; Micah 7:18-20; Zephaniah 3:11-13; Zechariah 8; Hebrews 8:8-12'),
- ('The meek inherit the earth, and the wicked are cut off from it', 'Psalms 10:16-18; 37:9-11, 22, 29, 34; 104:35; Proverbs 2:21-22; 10:30; Matthew 5:5'),
- ('At the table with Abraham, Isaac and Jacob', 'Isaiah 25:6; Matthew 8:11-12; 26:29; Mark 14:25; Luke 13:28-30; 22:15-18, 29-30'),
- ('The creation set free', 'Acts 3:21; Romans 8:18-23'),
+  '34:25-31; 36:26-38; 37:15-28; 47:13-23; 48; Hosea 2:14-23; 14:4-7; Joel 2:26-27; Amos 9:15; Obadiah 17-20; Micah 7:18-20; Zephaniah 3:11-13; Zechariah 8; Hebrews 8:8-12'),
+ ('The meek inherit the earth, and the wicked are cut off from it', 'Psalms 10:16-18; 37:9-11, 20, 22, 29, 34, 38; 104:35; Proverbs 2:21-22; 10:30; Matthew 5:5'),
+ ('The righteous shine in the kingdom', 'Daniel 12:3; Matthew 13:43'),
+ ('At the table with Abraham, Isaac and Jacob', 'Isaiah 25:6-8; Matthew 8:11-12; 26:29; Mark 14:25; Luke 13:28-30; 22:15-18, 29-30'),
+ ('The creation set free', 'Matthew 19:28; Acts 3:21; Romans 8:18-23'),
  ('Marrying, children and long life, and yet still sin and death', 'Isaiah 65:20-24; Jeremiah 33:10-11; Ezekiel 44:22-27; 47:22; Zechariah 8:4-5; 14:17-19; 1 Corinthians 15:25-26'),
  ('Everything put under His feet', 'Psalms 8:6; 110:1-4; 1 Corinthians 15:24-28; Hebrews 2:5-8'),
  ('Prayed for, and asked about', 'Matthew 6:10; Luke 11:2; 23:42; Acts 1:6'),
@@ -174,14 +179,14 @@ LISTS = [
  ('Everyone paid according to his work', 'Psalms 62:12; Ecclesiastes 3:17; 11:9; Romans 2:6; 14:10-12; 2 Corinthians 5:10; Galatians 6:7-9; Colossians 3:24-25; 1 Peter 1:17; 4:5; Revelation 20:12-13; 22:12'),
  ('Christ is the judge', 'John 5:21-30; Acts 10:42; 17:31; Romans 2:16; 2 Timothy 4:1'),
  ('Every knee bows', 'Isaiah 45:23; Romans 14:11; Philippians 2:9-11'),
- ('The wicked put away', 'Psalms 1:5-6; 9:17; 11:6; 37:20, 38; Malachi 4:1-3; Revelation 20:15; 21:8'),
- ('Death itself destroyed', 'Isaiah 25:8; Hosea 13:14; 1 Corinthians 15:26, 54-55; Revelation 20:14; 21:4'),
+ ('The wicked put away', 'Psalms 1:5-6; 9:17; 11:6; Revelation 20:15; 21:8'),
+ ('Death itself destroyed', '1 Corinthians 15:26; Revelation 20:14; 21:4'),
 ]),
 ('eternity', 'Eternity', [
- ('New heavens and a new earth', 'Isaiah 65:17-19; 66:22; 2 Peter 3:13; Revelation 21:1, 5'),
+ ('New heavens and a new earth, the second time', '2 Peter 3:13; Revelation 21:1, 5'),
  ('The New Jerusalem', 'Galatians 4:25-26; Hebrews 11:10, 16; 12:22-24; 13:14; Revelation 3:12; 21:2, 9-27; 22:1-5, 14'),
- ('God dwells with men', 'Isaiah 60:19-20; Revelation 7:15-17; 21:3, 22-23; 22:3'),
- ('No more death, mourning, night or curse', 'Isaiah 25:8; 60:20; Revelation 2:11; 7:16-17; 21:4, 25; 22:3, 5'),
+ ('God dwells with men', 'Revelation 21:3, 22-23; 22:3'),
+ ('No more death, mourning, night or curse', 'Revelation 2:11; 21:4, 25; 22:3, 5'),
  ('His servants see His face', 'Psalms 17:15; Matthew 5:8; John 17:24; 1 Corinthians 13:9-12; 1 John 3:2; Revelation 22:4'),
  ('Everlasting life and joy', 'Psalms 16:9-11; Daniel 12:2-3; Matthew 13:43; 19:29; 22:30; 25:46; Mark 10:30; 12:25; Luke 18:29-30; 20:34-36; John 14:2-3; Romans 2:7; 2 Corinthians 4:17-18; 5:1; Ephesians 2:7; '
   '1 Thessalonians 4:17; Hebrews 4:9-11; 1 Peter 1:4; 5:10; Revelation 2:7, 17; 3:5; 21:6-7; 22:14'),

@@ -59,13 +59,14 @@ Q(timeline.strip([
     timeline.M('Man of sin revealed, the Lord comes for His own', href='#' + SECTION['middle']),
     timeline.P('Last 3½ Years', 7, 'red', '42 months', '#' + SECTION['last-half'], tops='5454545'),
     timeline.M('The battle', href='#' + SECTION['battle']),
-    timeline.P('The Cleanup', 6, 'gray', 'length not given', '#' + SECTION['cleanup'], tops='32', kind='hollow'),
-    timeline.P('The Thousand Years', 12, 'yellow', '1000 years', '#' + SECTION['thousand-years'], tops='32', gap=True),
-    timeline.P('A Little Time', 6, 'gray', 'length not given', '#' + SECTION['final-battle'], tops='43', kind='hollow'),
+    timeline.P('The Cleanup', 7, 'gray', 'length not given', '#' + SECTION['cleanup'], tops='32', kind='hollow'),
+    timeline.M('New heavens and a new earth', href='#new-heavens-and-a-new-earth'),
+    timeline.P('The Thousand Years', 13, 'yellow', '1000 years', '#' + SECTION['thousand-years'], tops='32', gap=True),
+    timeline.P('A Little Time', 9, 'gray', 'length not given', '#' + SECTION['final-battle'], tops='43', kind='hollow'),
     timeline.M('Final battle, the burning, the great white throne', href='#' + SECTION['throne']),
-    timeline.P('Eternity', 8, 'aqua', 'no end', '#' + SECTION['eternity'], tops='45', on=True)],
+    timeline.P('Eternity', 8, 'aqua', 'no end, with new heavens and a new earth again', '#' + SECTION['eternity'], tops='45', on=True)],
     'The timeline of the end', "Filled squares are a time whose length Scripture gives, hollow squares a time whose length it doesn't. "
-    'Nothing is to scale, and the height of the columns means nothing. Each name leads to its section.', sky=4, low=4))
+    'Nothing is to scale, and the height of the columns means nothing. Each name leads to its section.', sky=5, low=4))
 P('Some say that all of this has already happened, and some say that it never will, because it is only a picture of something else. Paul already knew men of the first kind, '
   + sq('who concerning the truth missed the mark, saying the resurrection has already happened, and they overthrow the faith of some', '2 Timothy', 2, 18) + '. Darwin answers such people,')
 Q(D('churchofchrist', 'viii-lies-about-the-devil', 'Please read Revelation chapters 6-20. It should be quite evident that these things have not taken place (if you take it simply for what it says), '
@@ -194,8 +195,8 @@ P('The Lord\'s own words tie the two together in another way, which Claude adds 
 Q(S('Luke 17:28-31'))
 P('On the day Lot came out, the fire fell. The Lord told him, ' + sq('I am not able to do anything until you arrive there', 'Genesis', 19, 22) + '. On the day Noah went into the ark, the flood came (Genesis 7:11-13; Luke 17:27). '
   'So it is on this day. His own are taken out of the way, and the wrath begins.')
-P('It comes as a surprise to everyone, His own included: ' + sq('the hour you do not think, the son of the man comes', 'Matthew', 24, 44) + '. ' + sq('The one is taken along and the one is left', 'Matthew', 24, 40)
-  + '. And those who are left see Him:')
+P('It comes as a surprise to everyone, His own included: ' + sq('the hour you do not think, the son of the man comes', 'Matthew', 24, 44) + '. In the parable of the ten virgins all ten are asleep when the cry comes, and the door is '
+  'shut on the five who are not ready (Matthew 25:1-13). ' + sq('The one is taken along and the one is left', 'Matthew', 24, 40) + '. And those who are left see Him:')
 Q(S('Revelation 1:7'))
 Q(D('blog7', None, 'When Christ comes back, very very few will go to be with Him, and the world will see Him, which helps explain the massive amount of believers on the planet immediately after this during the '
     '"great tribulation" (Revelation 7:14).'))
@@ -290,7 +291,7 @@ P('The great city that rules over the kings of the earth falls in this time (Rev
 # ---------------------------------------------------------------------------------------------------------------- VII
 H('VII', 'The Battle At The End Of The Seven Years')
 how('battle', 'Scripture does not say. It comes "immediately after the tribulation" (Matthew 24:29).')
-P('God gathers the nations for this battle (Joel 3:2; Zechariah 14:2). He does it by three unclean spirits, which go out to the kings of the whole inhabited world (Revelation 16:13-14) and gather them '
+P('God gathers the nations for this battle (Joel 3:2; Zephaniah 3:8). He does it by three unclean spirits, which go out to the kings of the whole inhabited world (Revelation 16:13-14) and gather them '
   + sq('to the place which is called in Hebrew Magedon', 'Revelation', 16, 16) + '. They come to fight Christ, and they know that He is coming:')
 Q(D('blog7', None, 'In fact, the second coming is so anticipated and known that the Antichrist army is poised and ready for Christ and His army when He comes.'))
 P('In heaven a great crowd says that ' + sq('the wedding of the lamb has come', 'Revelation', 19, 7) + '. And the earth sees Him come:')
@@ -335,6 +336,16 @@ P('And Daniel was given two numbers that reach past the end of the 1,260 days:')
 Q(S('Daniel 12:11-12'))
 P('The first is thirty days more than the 1,260, and the second is forty-five days more than that. The text does not say what is done in them, only that the one who reaches the last of them is happy.')
 waiting('Two things. Are Daniel\'s seventy-five days this cleanup? And do the seven months of burying and the seven years of burning weapons after Gog falls (Ezekiel 39:9-16) belong here, or after the thousand years?')
+SUB('A', 'New Heavens And A New Earth')
+P('By this time the earth is not the earth that anyone knew. A third of it has been burned, and all the green grass with it (Revelation 8:7). The sea has become blood and everything in it has died, and the rivers and the springs have become blood too '
+  '(Revelation 16:3-4). At the last bowl ' + sq('every island fled, and mountains were not found', 'Revelation', 16, 20) + '. Isaiah says that Yehvah ' + sq('distorts its face', 'Isaiah', 24, 1) + ', and further on,')
+Q(S('Isaiah 24:19-20'))
+P('The heavens are broken along with it. The stars fall (Matthew 24:29), and the heaven departs like a book that is rolled up (Revelation 6:14; see also Isaiah 34:4). Then God makes both of them new:')
+Q(S('Isaiah 65:17-25'))
+P('This is the earth of the thousand years, and not yet eternity. Men still die on it, and a sinner a hundred years old is accursed (Isaiah 65:20). The prophets tell much about it. Yehvah makes the wilderness of Zion ' + sq('like Eden', 'Isaiah', 51, 3)
+  + '. The dry land blossoms (Isaiah 35:1-2), the land around Jerusalem becomes a plain (Zechariah 14:10), a river goes out from the temple and heals the waters it comes to (Ezekiel 47:1-12), and '
+  + sq('the light of the moon will be like the light of the sun', 'Isaiah', 30, 26) + '.')
+P('After the thousand years there is another new heaven and another new earth, when everything has been burned up. <a href="#xii-eternity">Section XII</a> sets the two side by side.')
 
 # ---------------------------------------------------------------------------------------------------------------- IX
 H('IX', 'The Thousand Years')
@@ -355,7 +366,12 @@ P('There is a temple in those days, with priests and sacrifices, and Ezekiel was
 Q(D('hell2', 'ii-temple-shame-service', 'The time in which Ezekiel speaks is the 1000 year reign of Christ (Revelation 20). This is evident by the slaying of the burnt offering (Ezekiel 44:11), in which such death will not exist in the '
     'eternal state (Revelation 22:1-4). There is also no temple in the eternal state (Revelation 21:22), nor any sea (Revelation 21:1). But there is a sea in the Ezekiel context.'))
 Q(D('statement', 'iii-controversial-issues', 'We believe during the 1000 year reign of Christ on earth (Revelation 20), God will bring back from the dead evil Levites of the past to serve in His temple (Ezekiel 44:10-14).'))
-P('This is not yet eternity. People marry (Ezekiel 44:22), have children (Ezekiel 47:22), grow old (Zechariah 8:4) and die, though the one who dies at a hundred dies young (Isaiah 65:20). There is still sin, and there is punishment for it: a nation that will not come up to worship gets no rain '
+P('From Sabbath to Sabbath all flesh comes there to worship, and they go out and look on the bodies of those who transgressed against Him:')
+Q(S('Isaiah 66:22-24', keep=['Joshua uses these words of Gehenna']))
+P('Darwin quotes this passage to show that the Sabbath ' + DI('sabbath', None, 'still has its place in the future') + ', and he puts Ezekiel 44-46 beside it. That these are the new heavens and the new earth of the thousand years, and not the ones '
+  'that come after, is Claude\'s own reading. There are priests and Levites here, new moons and Sabbaths (Isaiah 66:21-23).')
+P('This is not yet eternity. Those who have been raised ' + sq('neither marry nor are given in marriage', 'Luke', 20, 35) + '. But those left alive from the tribulation (Zechariah 13:8-9; 14:16) marry (Ezekiel 44:22), have children (Ezekiel 47:22), '
+  'grow old (Zechariah 8:4) and die, though the one who dies at a hundred dies young (Isaiah 65:20). There is still sin, and there is punishment for it: a nation that will not come up to worship gets no rain '
   '(Zechariah 14:17-19). Christ ' + sq('must reign until he puts all the enemies under his feet', '1 Corinthians', 15, 25) + ', and the last of them is death.')
 
 # ---------------------------------------------------------------------------------------------------------------- X
@@ -381,6 +397,9 @@ P('Peter says that this happens in the day of the Lord, which comes as a thief. 
   'Two verses before, Peter writes that ' + sq('one day with lord is as a thousand years', '2 Peter', 3, 8) + '. However that is, the Statement of Faith and Revelation 20 both put the burning here:')
 Q(D('statement', 'viii-the-end', 'After this, the Lord will burn up the entire universe (2 Peter 3:7,10) and execute a final judgment on mankind (Revelation 20:11-15; 21:1).'))
 Q(S('Revelation 20:11-15'))
+P('This is more than the breaking of the earth in the tribulation. Then the mountains were not found (Revelation 16:20). Now no place is found for the earth and the heaven themselves. The Douay-Rheims, a Catholic Bible, has a note on Revelation 21:1 '
+  'that they are gone by "being changed, not as to their substance, but in their qualities," and Darwin answers,')
+Q(D('drb', None, ['The Bible says “gone.” The footnote says “changed.”', 'There “was no place found for them.” In other words, they were “gone.” They no longer exist. See 2 Peter 3:10-13.']))
 P('Do not confuse this throne with the one in Matthew 25:')
 Q(D('harrybethel', 'iii-miscellaneous', 'The great white throne judgment happens after the 1000 years of Christ\'s reign on the earth. See Revelation 20:1-11. The judgment found in Matthew 25:31-46 takes place at the beginning of the 1000 years, '
     '"When the Son of Man comes in His glory" (Matthew 25:31), which is "Immediately after the tribulation" (Matthew 24:29).'))
@@ -391,6 +410,8 @@ Q(S('John 5:28-29'))
 H('XII', 'Eternity')
 how('eternity', 'It has no end.')
 Q(S('Revelation 21:1-4'))
+Q(D('statement', 'viii-the-end', 'He will then make a new universe and a new earth (in perfection) where righteousness and holiness reigns, and all those of all the ages who walked with God will forever enjoy His presence and blessing '
+    '(Psalm 16:11; 2 Peter 3:13; Revelation 21, 22).'))
 P('This comes last of all. Against the Adventists, who have the city come down before Satan\'s last rebellion, Darwin writes that ' +
   DI('adventists', 'vii-false-prophecy', 'the Holy City does not descend until after Satan\'s final rebellion and after the unrighteous dead are resurrected (Revelation 20:7-21:1)') + '.')
 P('The holy city is the wife of the lamb (Revelation 21:9-10), as Darwin points out:')
@@ -398,12 +419,21 @@ Q(D('polygamy', 'v-polygamy-today', 'Indeed, the assembly of believers is depict
 P('There is no temple in her, for God and the lamb are her temple (Revelation 21:22). There is no night and no curse. When all things have been subjected to the Son, He hands the kingdom to the Father, ' +
   sq('so that the God may be all things in all', '1 Corinthians', 15, 28) + '. And His servants reign without end:')
 Q(S('Revelation 22:3-5'))
-P('The lake of fire has no end either. It is still there after the new heaven and the new earth are made (Revelation 21:8), and those in it are seen:')
-Q(S('Isaiah 66:22-24', keep=['Joshua uses these words of Gehenna']))
+P('The lake of fire has no end either. Some teach that it is put out when the new heavens and the new earth are made. Darwin answers them,')
+Q(D('blog', None, 'Scripture never says it will be quenched. It says just the opposite. Jesus said of hell (the lake of fire) "where the fire is not quenched" (e.g. Mark 9:44; etc.). The Bible even mentions the lake of fire after the creation of the '
+    'new heavens and the new earth, after saying "There shall be no more death" (Revelation 21:4). It reveals the "unbelieving" etc. are in that context yet in the lake of fire. See Revelation 21:8.'))
 Q(D('hell', 'i-the-place', 'Hell is the place where the vessels of wrath (Romans 9:22) will be on display before all of mankind (Isaiah 66:24) and before the holy angels and the Lord Himself (Revelation 14:10). It is where Christ will show His '
     'wrath and make His power known for all eternity (Romans 9:22; Revelation 20:10).'))
-P('Isaiah speaks of the new heavens and the new earth in one breath with a time when a sinner still dies at a hundred years old (Isaiah 65:17-25). Claude\'s own reading is that verses 17-19 are eternity, where no one weeps, and that verses 20-25 are the thousand '
-  'years, since in eternity ' + sq('the death will be no more', 'Revelation', 21, 4) + '.')
+SUB('A', 'New Heavens And A New Earth, Twice')
+P('The new heavens and the new earth in Isaiah 65 and the ones that John saw are not the same. The first come after the tribulation, when the earth has been broken until no one would know it. The second come after the thousand years, when everything has been burned up:')
+table('two', ['', 'For the thousand years', 'For eternity'], [
+    ('<b>When</b>', 'After the tribulation, when "the former troubles are forgotten" (Isaiah 65:16-17)', 'After the thousand years, the last rebellion and the great white throne (Revelation 20:7-21:1)'),
+    ('<b>What went before</b>', 'The earth broken, split apart and shaken (Isaiah 24:19-20)', 'The heavens and the earth burned up (2 Peter 3:10), and no place found for them (Revelation 20:11)'),
+    ('<b>Death</b>', 'Men still die (Isaiah 65:20)', '"The death will be no more" (Revelation 21:4)'),
+    ('<b>The sea</b>', 'It is there, with very many fish (Ezekiel 47:8-10)', '"The sea is no more" (Revelation 21:1)'),
+    ('<b>The temple</b>', 'It stands, and sacrifices are offered in it (Ezekiel 43:18-27)', 'There is none (Revelation 21:22)'),
+    ('<b>Sun and moon</b>', 'The moon shines like the sun, and the sun seven times as bright (Isaiah 30:26)', 'The city has no need of them, and there is no night (Revelation 21:23, 25)'),
+    ('<b>Jerusalem</b>', 'Her people are a joy, and no weeping is heard in her (Isaiah 65:18-19)', 'She comes down out of the heaven from God (Revelation 21:2)')])
 
 # ---------------------------------------------------------------------------------------------------------------- XIII
 H('XIII', 'What We Are Not Told')
