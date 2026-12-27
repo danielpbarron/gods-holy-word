@@ -748,6 +748,64 @@ h2{font:400 clamp(24px,6.700vw,31px)/1.12 "Bree Serif",serif;color:#fff8e4;backg
 @media(min-width:860px){.in{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 36px}.plain,#beware{grid-column:1/-1}.plain{justify-self:center;max-width:900px;padding:30px 40px}#beware .b{max-width:44em;margin:auto}#beware{padding-bottom:40px}body{font-size:20.500px}.cite{font-size:18px}h1{font-size:min(11.400vw,17svh)}h1 span{display:inline-block;padding:0 .08em}.st{width:1100px;margin-left:calc(50% - 550px)}header{background:radial-gradient(circle at 78% 44%,#fff3b8 0 90px,#ffe08a 91px 92px,#ffd98a00 330px),linear-gradient(#f7cf7a,#fbe3a4 60%)}}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main><svg class="end" viewBox="0 0 900 210" preserveAspectRatio="xMidYMax slice" aria-hidden="true">{many("fa",61,170,"#3a2a1c",1.1,130)}{many("fa",62,205,"#1d4a2c",1.25,110)}</svg>{foot}')
 
+# ---------- 16 the horses of Zechariah 1 (Daniel 2026-12-27: "a horse themed tract", "there's also horses in zechariah 1, and they are God").
+# Darwin's article is docs/atc/horses/. The pictures: Zechariah 1:8 at the top, 1:10, the chariots of 6:1-3, the horses of fire of 2 Kings 2:11,
+# Habakkuk 3:15 (the sea), and the white horses of Revelation 19:14. Each panel has the color of one of the horses.
+import tract_horses as th
+LIB={}
+def once(art,*a):
+    """Each horse and branch is written once in the page and used many times."""
+    k=(art.__name__,repr(a)); LIB.setdefault(k,(f'h{len(LIB)}',art(*a))); return f'<use href="#{LIB[k][0]}"/>'
+head=lambda k,i=1: once(th.head,k,i%2+1 if k in (th.WHITE,) else 1,.9)
+steed=lambda k,g,i=1: once(th.horse,k,g,1)
+sprig=lambda i,leaf,light: once(th.myrtle,i%4+1,leaf,light,'#f6efe0',250,(40,-36,22,-24)[i%4])
+hp=tc.put
+def night(sd,n,w=900,h=330,x0=-900,x1=1800):
+    r=random.Random(sd); return ''.join(f'<circle cx="{r.uniform(x0,x1):.0f}" cy="{r.uniform(0,h):.0f}" r="{r.choice((1,1,1.5,2.2))}" fill="{r.choice(("#fff","#dfe4ff","#ffe9b8"))}"/>' for _ in range(n))
+DAPPLE=('#9d9fb4','#6d6f88','#d5d7e4','#4e5068','#5d5f78')
+def herdline(y,row): return ''.join(hp(steed(k,g,i+1),x,y+dy,s) for i,(k,g,x,dy,s) in enumerate(row))
+earth=dstrip(night(1,170,h=190)+tc.hills('#25305f',190,3)+tc.hills('#1c2650',232,5)+herdline(258,((th.SORREL,'walk',-420,0,.62),(th.RED,'walk',-140,-6,.62),(th.WHITE,'walk',130,-4,.62),(th.WHITE,'walk',760,-6,.62),(th.RED,'walk',1040,0,.62),(th.SORREL,'walk',1330,-4,.62)))+tc.hills('#141c3f',276,7)+herdline(312,((th.SORREL,'walk',320,2,.84),(th.RED,'walk',548,0,.84)))+tc.hills('#0e1430',318,9,up=8))
+def mount(x,w,h,c,l): return f'<path fill="{c}" d="M{x-w} 340L{x-w*.62:.0f} {340-h*.55:.0f}L{x-w*.4:.0f} {340-h*.62:.0f}L{x-w*.12:.0f} {340-h}L{x+w*.1:.0f} {340-h*.9:.0f}L{x+w*.34:.0f} {340-h*.6:.0f}L{x+w*.62:.0f} {340-h*.5:.0f}L{x+w} 340Z"/><path fill="{l}" d="M{x-w*.12:.0f} {340-h}L{x+w*.1:.0f} {340-h*.9:.0f}L{x+w*.34:.0f} {340-h*.6:.0f}L{x+w*.62:.0f} {340-h*.5:.0f}L{x+w} 340L{x+w*.4:.0f} 340L{x+w*.16:.0f} {340-h*.45:.0f}L{x+w*.02:.0f} {340-h*.6:.0f}Z"/>'
+bronze=dstrip(mount(130,330,300,'#7a4a1e','#c08a3e')+mount(800,340,310,'#6e421a','#b67f36')+mount(-520,300,220,'#5d3716','#8f6028')+mount(1420,300,230,'#5d3716','#8f6028')+''.join(hp(once(th.chariot,'#8a5524','#e2b052',k),x,316-d,s) for k,x,d,s in ((th.WHITE,-60,14,.5),(DAPPLE,-330,14,.5),(th.BLACK,230,10,.66),(th.RED,540,2,.8)))+tc.hills('#3a2114',320,12,up=8))
+flame=dstrip(tc.P('#d23a0c',''.join(tc.limb([(x,330,30),(x-20,290,24),(x+6,250-h*.4,13),(x-10,215-h,1)]) for x,h in ((x,random.Random(x).uniform(0,60)) for x in range(-880,1780,44))))+tc.P('#ff8a1f',''.join(tc.limb([(x,336,24),(x-12,304,17),(x+6,276-h*.3,9),(x-4,250-h*.6,1)]) for x,h in ((x,random.Random(x+1).uniform(0,50)) for x in range(-860,1780,38))))+hp(th.chariot('#ff8a1f','#ffe45c',th.FIRE),330,268,.86)+hp(once(th.horse,th.FIRE,'run',5,True),610,290,.98)+hp(once(th.horse,th.FIRE,'run',5,True),-140,270,.7)+hp(once(th.horse,th.FIRE,'run',5,True),1030,280,.8)
+  +tc.P('#ffd84a',''.join(tc.limb([(x,340,15),(x-6,322,10),(x+4,302-h*.3,1)]) for x,h in ((x,random.Random(x+2).uniform(0,50)) for x in range(-860,1780,30)))))
+foam=lambda x,y,s:hp(tc.P('#e6f4f2',tc.limb([(-70,8,1),(-40,-8,9),(-8,-2,11),(26,-10,10),(64,6,1)])),x,y,s)
+surf=dstrip(tc.waves('#1d5a6c',186,14)+hp(steed(th.WHITE,'run'),150,262,.8)+hp(steed(th.SORREL,'run'),-190,270,.8)+hp(steed(th.WHITE,'run'),1010,268,.85)+tc.waves('#17495c',244,16)+hp(steed(th.RED,'run'),470,300,1.12)+''.join(foam(x,y,s) for x,y,s in ((400,290,1),(560,284,.9),(110,250,.7),(960,256,.8),(-240,256,.7),(230,262,.5)))+tc.waves('#103748',292,17))
+three=dstrip(night(5,90,h=300)+hp(head(th.WHITE,4),345,90,.5)+hp(head(th.SORREL,5),440,96,.54)+hp(head(th.RED,6),532,100,.6)+tc.hills('#0f3142',318,3,up=16)+''.join(hp(sprig(i,'#1c5a48','#3a8a6a'),x,336,.6) for i,(x,b) in enumerate(((330,-20),(385,10),(655,24),(740,-14),(250,-30),(150,20),(860,18),(40,-10),(960,26),(-90,16),(1080,-18),(-220,-16),(1200,16)))))
+rays=lambda cx,cy,n,L,c,o:f'<g fill="{c}" opacity="{o}">'+''.join(f'<path d="M{cx} {cy}L{cx+L*math.cos(a-.045):.0f} {cy+L*math.sin(a-.045):.0f}L{cx+L*math.cos(a+.045):.0f} {cy+L*math.sin(a+.045):.0f}Z"/>' for a in (math.tau*i/n for i in range(n)))+'</g>'
+puff=lambda c,y,sd,R:tc.P(c,''.join(tc.limb([(x-R,y+q,R*.62),(x,y-R*.3+q,R),(x+R,y+q,R*.62)]) for x,q in ((x,random.Random(sd+x).uniform(-12,16)) for x in range(-900,1800,int(R*1.5)))))
+heaven=dstrip(rays(450,60,28,1500,'#fff1c2',.35)+''.join(hp(head(th.WHITE,i+11),x,y,s) for i,(x,y,s) in enumerate(((120,120,.42),(870,120,.42),(-160,110,.42),(1150,110,.42),(270,104,.48),(1010,100,.48),(0,100,.48),(360,92,.55),(1280,100,.5),(500,84,.66))))+puff('#e8d9c8',292,3,46)+puff('#c9a9a0',318,8,40)+tc.P('#4a0f14','M-900 336H1800V360H-900Z'),330)
+cuth={'christmas-is-a-lie':flame,'he-is-holy-gods':three}; layers=''; k=0
+for i,p in enumerate(panels):
+    x=''
+    for s in p:
+        if s['id'] in cuth: x+=cuth[s['id']]
+        x+=sec(s,f'pn c{k%4}',head=f'<h2>{topic(s["id"],s["t"])}</h2>' if s['t'] else ''); k+=1
+    layers+=f'<div class="lay l{i}">{[earth,bronze,surf,heaven][i]}<div class="in">{x}</div></div>'
+moon='<circle cx="640" cy="60" r="34" fill="#f6efd6"/><circle cx="640" cy="60" r="60" fill="#f6efd6" opacity=".12"/><circle cx="640" cy="60" r="100" fill="#f6efd6" opacity=".07"/>'
+front=('<svg class="scene" viewBox="0 0 900 560" aria-hidden="true">'+night(9,240,h=420)+tc.hills('#222b5c',330,21,low=620,up=60,step=210)+tc.hills('#1a2249',400,22,low=620,up=50,step=190)
+  +''.join(hp(head(k,i+21),x,y,s) for i,(k,x,y,s) in enumerate(((th.WHITE,-330,260,.4),(th.SORREL,-190,250,.44),(th.RED,-60,232,.48),(th.WHITE,95,205,.55),(th.SORREL,235,170,.64),(th.WHITE,342,135,.74))))+hp(head(th.RED,1),500,118,.95)
+  +''.join(hp(sprig(i,'#174a3c','#2f7a5e'),x,590,round(L/250,2),1 if (b>0)==(i%2==0) else -1) for i,(x,L,b) in enumerate(((250,230,-30),(300,170,20),(590,150,-14),(650,270,30),(705,200,-20),(770,330,34),(850,250,-26),(930,340,30),(1010,240,-20),(1100,310,26),(1190,230,-20),(1290,300,24),(190,190,24),(120,260,-26),(40,200,20),(-50,270,-24),(-150,210,18),(-240,280,-20),(-340,220,20),(-440,270,-18),(-540,220,16),(1400,240,-18),(1500,300,20))))
+  +''.join(hp(sprig(i,'#103529','#1f5c48'),x,600,round(L/250,2)) for i,(x,L,b) in enumerate((x,random.Random(x).uniform(110,170),random.Random(x+9).uniform(-26,26)) for x in range(-800,1700,62)))+'</svg>')
+front=front.replace('aria-hidden="true">','aria-hidden="true"><defs>'+''.join(f'<g id="{i}">{a}</g>' for i,a in LIB.values())+'</defs>',1)
+page('horses','family=Bellefair&family=Alegreya:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#10163a;color:#f5ecd9;font:500 20px/1.4 Alegreya,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#0b1030,#1f2a63 62%,#141b45);text-align:center;padding:4svh 10px 0}
+.scene{--k:min(64svh,600px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.607);margin-left:calc(var(--k)*-.8035);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(27vw,15svh)/.86 Bellefair,serif;color:#f5ecd9;-webkit-text-stroke:.018em currentColor;text-shadow:0 0 .2em #0b1030}h1 span{display:block}h1 span+span{color:#ea4a30}
+.say{position:relative;z-index:1;font-size:clamp(19px,5.250vw,30px);line-height:1.22;margin-top:1.200svh;text-shadow:0 0 8px #0b1030,0 0 8px #0b1030}.say p+p{font-size:18px}
+.lay{position:relative;padding:0 14px 76px;overflow-x:clip}.l0{background:linear-gradient(#0b1030,#1f2a63 240px,#0e1430 340px,#141b45)}.l1{background:linear-gradient(#e8a052,#c8703a 150px,#3a2114 330px,#24140e)}.l2{background:linear-gradient(#8fb8b8,#3f8090 170px,#103748 330px,#0a2636)}.l3{background:linear-gradient(#ffe7a8,#f0b86a 150px,#c9a9a0 300px,#4a0f14 336px,#2a080c)}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{grid-column:1/-1;margin-top:-6px}
+.in{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;max-width:1140px;margin:34px auto 0}
+.pn{position:relative;background:var(--g);color:var(--t);padding:24px 22px 26px;outline:1.500px solid var(--r);outline-offset:-8px;box-shadow:0 6px 18px #0006}
+.c0{--g:#f3ead8;--t:#231a1c;--r:#b3271c;--h:#9c1c14}.c1{--g:#7c1712;--t:#fbeedd;--r:#e9a65a;--h:#ffd58a}.c2{--g:#e3b67a;--t:#2a1608;--r:#7a3f16;--h:#5e2408}.c3{--g:#14131d;--t:#f0ebe2;--r:#8d8ba6;--h:#f3ead8}
+h2{font:400 clamp(28px,7.600vw,36px)/1.06 Bellefair,serif;color:var(--h);-webkit-text-stroke:.014em currentColor;margin-bottom:14px}
+.b>*+*{margin-top:13px}.cite{font-size:18px;margin-top:3px}ul{padding-left:20px}.big{font-size:23px;line-height:1.28}.plain{text-align:center;font-size:21px}.plain ul{text-align:left}
+#beware{--g:#14060a;--t:#f8e9da;--r:#ea4a30}#beware h2{font-size:clamp(72px,21vw,170px);line-height:1;text-align:center;color:#ea4a30}#beware .c{text-align:center}
+footer{background:#1a0508;color:#f5ecd9;padding:34px 20px 46px;display:grid;gap:10px;text-align:center;font-size:18px}
+@media(min-width:860px){.in{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin-top:44px}.plain,#beware{grid-column:1/-1}.plain{justify-self:center;max-width:900px;padding:34px 44px}.pn{padding:32px 36px 36px}#beware .b{max-width:42em;margin:auto}body{font-size:22px}.cite{font-size:19.500px}h1{font-size:min(15vw,22svh);line-height:1}h1 span{display:inline-block;padding:0 .08em}.st{width:1100px;margin-left:calc(50% - 550px)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
