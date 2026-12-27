@@ -1477,6 +1477,39 @@ footer{background:#05070b;border-top:3px solid #33434f;color:#dfe6dc;padding:28p
 '''.replace('CLOUDS',clouds).replace('GG','6d7f8a'),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# ---- 36. Stripes (Daniel 2026-12-27: "please make a “beetlejuice (film)” themed tract"): crooked stripes, a leaning house, sickly green and purple.
+# Our own art, nothing from the film, and no ghosts (Hebrews 9:27). Drawings in tract_stripes.py.
+import tract_stripes as ss
+LIB={}
+worms=dstrip(ss.desert(),340)
+queue=dstrip(ss.waiting(),340)
+stubs=dstrip(hp(ss.warp(6,2700,190,54,ss.PLUM,'#3a1a5a',14),-900,0)+ss.tickets(),190)
+knoll=dstrip(ss.hill(),340)
+curls=dstrip(hp(ss.warp(8,2700,160,60,sway=14),-900,0)+''.join(ss.C(x,80,60,(ss.SLIME,ss.VIOLET)[i%2],f'stroke="{ss.INK}" stroke-width="5"')+hp(once(ss.swirl,50,3,ss.PAPER,8,(-1)**i),x,80) for i,x in enumerate(range(-810,1800,180))),160)
+yard=dstrip(ss.graves(),340)
+layers=bands([worms,queue,knoll,yard],{'christmas-is-a-lie':stubs,'he-is-holy-gods':curls})
+front=('<svg class="wall" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+ss.warp(5,1600,900,25,sway=17)+'</svg><svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+ss.DEFS+onlib()[6:-7]+'</defs>'
+  +ss.C(450,380,350,'url(#gg)')+ss.C(450,400,262,ss.PLUM,f'stroke="{ss.INK}" stroke-width="9"')+ss.C(450,400,232,ss.VIOLET)+ss.C(560,300,62,'#e9f7b0')+hp(ss.tree(300,4),286,612,1)+hp(ss.tree(280,7),636,612,1,-1)
+  +f'<path fill="{ss.MOSS}" stroke="{ss.INK}" stroke-width="7" d="M-1200 660V610Q-300 572 160 590C300 590 340 552 440 552S610 590 740 592Q1300 572 2100 610V660Z"/>'+hp(ss.house(),446,556,.88)+ss.L('M446 572C470 590 420 604 446 646',ss.BONE,22)+''.join(hp(ss.tree(h,s),x,606,1.2,k) for x,h,s,k in ((-20,230,2,1),(900,240,5,-1),(-330,250,6,-1),(1230,230,3,1)))+'</svg>')
+page('stripes','family=Londrina+Solid:wght@900&family=Bitter:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#0b080f;color:#0b080f;font:500 17.500px/1.48 Bitter,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#f3f0e2;text-align:center;padding:4svh 10px 0}
+.wall{position:absolute;inset:0;width:100%;height:100%}.scene{--k:min(60svh,600px);position:absolute;left:50%;bottom:-6px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;display:inline-block;font:900 min(31vw,16.500svh)/.84 "Londrina Solid",Impact,sans-serif;color:#9be22d;-webkit-text-stroke:.09em #0b080f;paint-order:stroke fill;padding:.1em .22em .12em;text-shadow:.03em .045em 0 #0b080f}h1::before{content:"";position:absolute;inset:0;z-index:-1;background:#5b2a86;border:7px solid #0b080f;border-radius:6px;clip-path:none;transform:rotate(-2deg) skewX(-5deg)}h1 span{display:block}h1 span:first-child{transform:rotate(-3deg)}h1 span:last-child{transform:rotate(2deg)}
+.say{position:relative;z-index:1;display:table;margin:2.600svh auto 0;background:#f3f0e2;color:#0b080f;--b:#0b080f;border:5px solid #0b080f;padding:6px 13px 8px;font-size:clamp(13.500px,3.720vw,24px);line-height:1.25;transform:rotate(1.500deg)}.say p+p{font-size:14px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#0b080f;--b:#0b080f}.l0{background:#2a1240;color:#f3f0e2;--h:#9be22d;--b:#fff}.l1{background:#f3f0e2;--h:#5b2a86}.l2{background:#bfe06a}.l3{background:#0b080f;color:#f3f0e2;--h:#9be22d;--b:#fff}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.st+.in,.lay>.st{border-bottom:0}
+.lay>.st{box-shadow:0 6px 0 #0b080f}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:10px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:900 clamp(29px,8.200vw,38px)/.98 "Londrina Solid",Impact,sans-serif;letter-spacing:.01em;color:var(--h);margin:0 0 12px;padding-bottom:17px;text-wrap:balance;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='11'%3E%3Cpath fill='%23f3f0e2' stroke='%230b080f' stroke-width='2' d='M1 2H71V9H1Z'/%3E%3Cpath fill='%230b080f' d='M8 1L16 1L12 10H5ZM24 1H33L28 10H20ZM42 1H49L46 10H37ZM58 1H66L61 10H53Z'/%3E%3C/svg%3E") 0 100%/144px 11px no-repeat;background-size:72px 11px;background-repeat:repeat-x}
+.b>*+*{margin-top:12px}.cite{font-size:15.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:20.500px;line-height:1.3}.plain{text-align:center;font-size:18px;background:#9be22d;color:#0b080f;--b:#0b080f;border:6px solid #0b080f;padding:18px 18px 20px;margin:38px auto 10px;max-width:820px;transform:rotate(-1deg)}.plain ul{text-align:left}
+#beware{background:#5b2a86;color:#fff;--b:#d6ff7a;border:14px solid #0b080f;border-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Crect width='90' height='90' fill='%23f3f0e2'/%3E%3Cpath fill='%230b080f' d='M0 0H15V15H0ZM30 0H45V90H30ZM60 0H75V90H60ZM0 30H90V45H0ZM0 60H90V75H0Z'/%3E%3Cpath fill='%235b2a86' d='M15 15H75V75H15Z'/%3E%3C/svg%3E") 15 round;padding:18px 12px 24px;margin-top:46px}#beware h2{font-size:clamp(66px,22vw,190px);line-height:.9;text-align:center;color:#9be22d;-webkit-text-stroke:.09em #0b080f;paint-order:stroke fill;background:none;margin:0 0 12px;padding:0}#beware .c{text-align:center}
+footer{background:#0b080f;color:#f3f0e2;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:18.500px}.cite{font-size:16.500px}header{padding-top:3svh}h1{font-size:min(15vw,24svh);line-height:.9}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:1.600svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:28px 50px 40px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(60svh,680px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
