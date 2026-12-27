@@ -1167,6 +1167,43 @@ footer{background:#17120f;color:#f7ecd2;padding:28px 20px 46px;display:grid;gap:
 '''.replace('GRID',grid('#ffffff12','#ffffff2b')).replace('linear-gradient(335deg,#17120f 0,transparent 0),WALL','''url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='116' height='48'%3E%3Crect width='116' height='48' fill='%2317120f'/%3E%3Cpath fill='%23b5512f' d='M2 2h54v20h-54zM31 26h54v20h-54z'/%3E%3Cpath fill='%23a34627' d='M60 2h54v20h-54zM89 26h27v20h-27zM0 26h27v20h-27z'/%3E%3C/svg%3E")'''),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# ---- 27. David and Goliath (Daniel 2026-12-27: "please make a david vs goliath themed tract"): 1 Samuel 17 cut from colored paper. Drawings in
+# tract_goliath.py.
+import tract_goliath as gl
+LIB={}
+def host(s,x0,x1,y,c,step=30,flip=1):
+    g=''; r=__import__('random').Random(s)
+    for x in range(x0,x1,step): g+=hp(once(gl.soldier,c),x+r.randrange(-6,7),y+r.randrange(-5,6),.62,flip)
+    return g
+first=dstrip(gl.P(gl.HILL,'M-900 340V96L-640 70L-420 104L-180 62L60 92L220 84L330 150L400 236L470 262L540 232L610 150L700 78L900 96L1120 58L1360 100L1560 70L1800 92V340Z')+host(3,-880,-190,88,gl.INK)+host(4,-160,226,86,gl.INK)+''.join(hp(once(gl.tent,gl.CREAM,gl.INK),x,y,k) for x,y,k in ((-760,150,1),(-520,160,1.1),(-260,148,1),(-20,156,1.1),(130,150,1),(262,158,.9)))+host(5,690,1790,84,gl.INK,30,-1)+''.join(hp(once(gl.tent,gl.RED,gl.INK),x,y,k) for x,y,k in ((640,158,.9),(770,146,1),(900,158,1.1),(1120,142,1),(1340,160,1.1),(1600,146,1)))
+  +gl.G('#1d3c45',[(-900,340),(-900,236),(-300,216),(120,230),(330,262),(470,290),(600,262),(820,226),(1300,218),(1800,236),(1800,340)])+gl.P('#4d93a0','M420 262L486 268L452 288L540 306L470 340H330L440 308L400 290Z')+''.join(hp(once(gl.stone,14,s_),x,y) for x,y,s_ in ((396,330,'#a69f90'),(566,322,'#a69f90'),(356,318,'#a69f90'),(520,288,'#a69f90')))+hp(once(gl.soldier,gl.CREAM),344,262,.7)+hp(once(gl.goliath),592,268,.36,-1),340)
+second=dstrip(gl.P('#8a2a18','M-900 460V404L-500 388L-60 402L420 390L900 404L1400 388L1800 402V460Z')+hp(once(gl.goliath),326,410,1.06)+hp(once(gl.shieldman),470,416,1)+''.join(hp(once(gl.fleeing,gl.INK),x,y,k) for x,y,k in ((572,416,.86),(634,408,.8),(700,418,.9),(770,406,.8),(846,418,.88),(930,410,.8),(1020,418,.9),(1130,408,.8),(1240,418,.88),(1380,410,.84),(1520,418,.9),(1680,410,.84)))+host(8,-880,150,400,gl.INK,36),460)
+kit=dstrip(gl.brook(112,70)+gl.P('#c8923e','M-900 180V150L-300 158L200 146L500 160L1000 148L1800 158V180Z')+hp(gl.sling_kit(),450,104,.98)+''.join(hp(once(gl.stone,k,'#a69f90','#7d766a'),x,y) for x,y,k in ((60,134,22),(120,146,15),(780,138,24),(850,150,16),(-200,140,20),(1080,142,22),(-500,146,18),(1400,146,20))),180)
+third=dstrip(gl.P('#1d3c45','M-900 400V330L-300 318L300 336L800 322L1800 334V400Z')+gl.L('M300 134L588 64',gl.LIT,3,'stroke-dasharray="22 14"')+hp(once(gl.david),310,350,1.22)+hp(once(gl.goliath),606,356,.94,-1)+gl.G(gl.LIT,[(578,66),(566,40),(556,62),(530,54),(546,74),(522,88),(550,88),(552,112),(566,92)])+hp(once(gl.stone,9),556,74)+host(6,-880,130,330,gl.INK,34)+host(7,800,1790,328,gl.INK,34,-1),400)
+beasts_=dstrip(gl.P('#c8923e','M-900 300V262L-400 250L200 266L700 252L1800 264V300Z')+hp(gl.lion(),344,268,.92)+hp(gl.bear(),585,270,1.02)+''.join(hp(once(gl.sheep),x,y,k,m) for x,y,k,m in ((130,276,1,-1),(60,282,1,-1),(-40,274,1,1),(-200,280,1,-1),(-330,276,1,1),(740,276,1,1),(810,284,1,1),(920,276,1,-1),(1080,282,1,1),(1260,278,1,1),(1500,282,1,-1))),300)
+fourth=dstrip(gl.P('#c8923e','M-900 400V300L-300 288L300 304L900 290L1800 302V400Z')+''.join(hp(once(gl.fleeing,gl.INK),x,y,k) for x,y,k in ((726,296,.7),(800,300,.76),(870,294,.7),(960,300,.76),(1060,296,.7),(1180,300,.76),(1300,296,.7),(1450,300,.76),(1620,298,.7)))+host(9,-880,120,300,gl.INK,36)+hp(gl.david(False,False),398,322,1.5)+hp(gl.sword(),470,170,1.22)+hp(gl.fallen(),452,374,1.02)+''.join(hp(tw.vulture(gl.INK),x,y,k) for x,y,k in ((300,60,.6),(612,50,.7),(700,110,.5),(180,120,.5),(-100,70,.7),(1000,70,.6),(1300,110,.5),(-500,100,.6))),400)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':kit,'he-is-holy-gods':beasts_})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs>'+gl.P(gl.HILL,'M-900 660V420L-600 372L-300 410L-60 366L260 400L380 470L520 470L660 402L940 366L1200 414L1500 370L1800 410V660Z')+host(3,-880,1790,392,gl.INK)
+  +gl.P('#1d3c45','M-900 660V560L-200 540L450 556L1100 540L1800 562V660Z')+hp(gl.david(),462,606,1.62)+gl.between()+'</svg>').replace('@@',gl.DEFS+onlib()[6:-7])
+page('goliath','family=Londrina+Solid:wght@900&family=Karla:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#191416;color:#191416;font:500 17.500px/1.45 Karla,system-ui,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif;font-size:1.1em}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#dd4622;text-align:center;padding:4svh 10px 0}
+.scene{--k:min(58svh,600px);position:absolute;left:50%;bottom:0;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:900 min(31vw,18svh)/.82 "Londrina Solid",Impact,sans-serif;color:#191416}h1 span{display:block}h1 span:first-child{color:#f5e9d0;transform:rotate(-2deg)}h1 span:last-child{transform:rotate(1.500deg)}
+.say{position:relative;z-index:1;display:inline-block;background:#191416;color:#f5e9d0;padding:11px 18px 13px;margin:2svh -8px 0;font-size:clamp(14.500px,4.050vw,26px);line-height:1.22;clip-path:polygon(1% 8%,98% 0,100% 90%,3% 100%)}.say p+p{font-size:15.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#191416;--b:#f0c05a}.l0{background:#f5e9d0;--h:#f5e9d0;--b:#dd4622}.l1{background:#eab05a;--h:#f5e9d0;--b:#191416}.l2{background:#28505a;color:#f5e9d0}.l3{background:#f5e9d0;--h:#f5e9d0;--b:#28505a}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.l0>.st{background:#eab05a;box-shadow:0 0 0 100vw #eab05a}.l1>.st{background:#dd4622;box-shadow:0 0 0 100vw #dd4622}.l2>.st{background:#dd4622;box-shadow:0 0 0 100vw #dd4622}.l3>.st{background:#dd4622;box-shadow:0 0 0 100vw #dd4622}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:8px}
+.v{padding:28px 0 0;break-inside:avoid}
+h2{font:900 clamp(29px,8.200vw,36px)/.98 "Londrina Solid",Impact,sans-serif;letter-spacing:.01em;color:var(--h);background:var(--b);display:table;padding:10px 20px 11px 22px;margin:0 0 13px -18px;text-wrap:balance;clip-path:polygon(0 6%,97% 0,100% 88%,2% 100%)}.v:nth-child(even) h2{clip-path:polygon(0 0,100% 9%,97% 100%,1% 92%)}h2 a{display:block}
+.b>*+*{margin-top:12px}.cite{font-size:15.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.28}.plain{text-align:center;font-size:19px;background:#dd4622;color:#fff;padding:30px 24px 32px;margin:34px auto 6px;max-width:820px;clip-path:polygon(1% 5%,99% 0,100% 95%,0 100%)}.plain ul{text-align:left}
+#beware{background:#191416;color:#f5e9d0;padding:40px 24px 44px;margin-top:44px;clip-path:polygon(0 1.500%,99% 0,100% 99%,1% 100%)}#beware h2{display:block;font-size:clamp(66px,20vw,180px);line-height:.9;text-align:center;color:#dd4622;background:none;margin:0 0 14px;padding:0;clip-path:none}#beware .c{text-align:center}
+footer{background:#191416;color:#f5e9d0;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}h2{margin-left:0}body{font-size:19.500px}.cite{font-size:17px}h1{font-size:min(17vw,25svh);line-height:.95}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:0}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:44px 60px 54px}#beware .b{max-width:44em;margin:auto}header{padding-top:2svh}.scene{--k:min(66svh,720px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
