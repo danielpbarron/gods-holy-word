@@ -78,7 +78,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'cards': 'Archivo:wdth,wght@100..125,400..900', 'list': 'Hanken+Grotesk:wght@600;800', 'newspaper': 'Playfair+Display:wght@900&family=Source+Serif+4:ital,opsz,wght@1,8..60,600',
         'stone': 'Cinzel:wght@700;900', 'road': 'Overpass:wght@700;900', 'neon': 'Tilt+Neon', 'letter': 'Permanent+Marker&family=Kalam:wght@700',
         'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers', 'blocks': 'Jersey+15', 'portal': 'Rubik+Wet+Paint&family=Slackey',
-        'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair', 'spy': 'Saira+Stencil+One&family=Special+Elite', 'stage': 'Black+Han+Sans&family=Do+Hyeon'}
+        'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair', 'spy': 'Saira+Stencil+One&family=Special+Elite', 'stage': 'Black+Han+Sans&family=Do+Hyeon',
+        'revelation': 'Germania+One&family=EB+Garamond:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -480,9 +481,26 @@ def stage():
     return b + tg.confetti(5, 90, 20, 1180, 1210, 1640) + tg.crowd(9, 1770, '#2a0d55', k=1.5, low=2300) + tg.crowd(4, 1950, k=2, low=2300)
 
 
+def revelation():
+    import tract_revelation as tv
+    b = f'''<defs>{tv.DEFS}<radialGradient id="sk" gradientUnits="userSpaceOnUse" cx="600" cy="640" r="1500"><stop stop-color="#fff7dc"/><stop offset=".45" stop-color="#f3dfa9"/><stop offset="1" stop-color="#d9ae62"/></radialGradient></defs><rect {ALL} fill="url(#sk)"/>''' + tv.glory(600, 640, 300, 2300, tv.INK, 150, seed=2, o=.6)
+    b += ''.join(tv.steed(tv.SNOW, x, y, k) for x, y, k in ((190, -480, .62), (560, -490, .62), (930, -478, .62), (1290, -486, .62))) + tv.bank(-410, 5, .8, x0=-200, x1=1400)
+    b += ''.join(tv.steed(tv.SNOW, x, y, k) for x, y, k in ((60, -222, .86), (560, -216, .86), (1060, -222, .86))) + tv.bank(-130, 9, 1, x0=-200, x1=1400)
+    for c, e in (('#fff7dc', 'stroke="#fff7dc" stroke-width="20" stroke-linejoin="round"'), (0, '')):
+        fit = lambda x, y, z, fill, w, wide: text(x, y, z, 'Germania One', 400, c or fill, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs" {e}')
+        b += fit(60, 170, 232, tv.BLOOD, 'JESUS', 510) + fit(630, 170, 232, tv.INK, 'KILLS!', 510)
+    b += f'<rect x="150" y="206" width="900" height="866" fill="{tv.INK}"/><rect x="156" y="212" width="888" height="854" fill="#fff7dc"/><rect x="164" y="220" width="872" height="838" fill="none" stroke="{tv.INK}" stroke-width="2.5"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{tv.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{tv.BLOOD}" d="{cores()}"/>')
+    b += f'<rect x="190" y="1096" width="820" height="92" fill="#fff7dc" stroke="{tv.INK}" stroke-width="5"/>' + text(600, 1161, 58, 'EB Garamond', 800, tv.INK, addr('revelation'), 'text-anchor="middle"')
+    b += tv.bank(1640, 13, .8, x0=-200, x1=1400) + '<circle cx="640" cy="1760" r="330" fill="url(#blaze)"/>' + tv.steed(tv.SNOW, 640, 2015, 1.75) + '<circle cx="630" cy="1678" r="150" fill="url(#blaze)"/>' + tv.bank(2050, 17, 1.2, x0=-200, x1=1400) + tv.bank(2130, 21, 1.4, x0=-200, x1=1400)
+    b += f'<rect x="-20" y="1218" width="1240" height="306" fill="{tv.BLOOD}" stroke="{tv.INK}" stroke-width="6"/><path d="M-20 1232H1220M-20 1510H1220" stroke="#f3c66a" stroke-width="3"/>' + ''.join(text(110, y, 140, 'Germania One', 400, '#fff7dc', w, 'textLength="980" lengthAdjust="spacingAndGlyphs"') for y, w in ((1356, 'REPENT BEFORE'), (1484, "IT'S TOO LATE!")))
+    return b
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

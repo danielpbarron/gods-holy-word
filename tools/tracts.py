@@ -899,6 +899,49 @@ footer{background:#0d0620;color:#f6eeff;padding:26px 20px 46px;display:grid;gap:
 @media(min-width:860px){.in{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:40px}.plain,#beware{grid-column:1/-1}.plain{justify-self:center;max-width:900px;padding:32px 44px}.pn{padding:32px 36px 34px}#beware .b{max-width:44em;margin:auto}body{font-size:19px}.cite{font-size:17.500px}h1{font-size:min(17vw,25svh)}h1 span{display:inline-block;padding:.04em .08em}.st{width:1100px;margin-left:calc(50% - 550px)}.wide{display:inline}.mid{display:none}}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
+# ---------- 19 the horses of Revelation (Daniel 2026-12-27: "please also make your first horse idea into a tract"): the white horse and the armies of
+# heaven (19:11-16), then a part of the page for each of the four horses (6:1-8), and the sixth seal (6:12-13). An old engraving on parchment, set in
+# columns like an old Bible, to look nothing like the Zechariah tract (16). No rider is drawn; the drawings are in tract_revelation.py.
+import tract_revelation as tv
+LIB={}
+rsteed=lambda k,x,y,s,w='':f'<g transform="translate({x} {y}) scale({s})">{once(tv.steed,k,0,0,1,w)}</g>'
+rcloud=lambda y,sd,s,c='#fffaf0',ink=tv.INK:''.join(f'<g transform="translate({x} {round(y+random.Random(sd+x).uniform(-9,14)*s)}) scale({round(s*random.Random(x).uniform(.9,1.12),2)})">{once(tv.cloud,0,0,1,j%3+1,c,ink)}</g>' for j,x in enumerate(range(-950,1851,round(185*s))))
+first=dstrip(tv.lines(6,250,tv.INK,11,seed=4,o=.35)+rcloud(215,3,.6)+tv.ground(292,'#efe3c6',tv.INK,2)+rsteed(tv.SNOW,430,300,1.02)+hp(tv.cut(tv.crown()),470,62,.72)+hp(tv.cut(tv.bow()),600,120,.85)+hp(tv.dust(0,0,1,'#fffaf0',tv.INK),720,292,-.6) +rsteed(tv.SNOW,-260,298,.9)+rsteed(tv.SNOW,1190,298,.9),340)
+second=dstrip(tv.lines(6,240,'#2a0606',9,seed=6,o=.55)+tv.P('#5e0d0d','M-900 262'+'l40 -26l22 14l30 -44l26 38l36 -20l30 30l44 -14l42 22'*10+'V340H-900Z')+tv.ground(296,'#4a0a0a','#e9b9a0',5)+rsteed(tv.CRIMSON,440,304,1.06,'w')+f'<g transform="translate(330 118) rotate(-62) scale(.82)">{tv.cut(tv.blade(),"w")}</g>'+rsteed(tv.CRIMSON,-250,300,.9,'w')+rsteed(tv.CRIMSON,1180,300,.9,'w'),340)
+third=dstrip(tv.lines(6,250,'#cfc6b4',10,seed=8,o=.3)+tv.ground(292,'#2a2724','#cfc6b4',7)+rsteed(tv.JET,430,300,1.04,'w')+hp(tv.scales(),470,96,.78)+rsteed(tv.JET,-260,298,.9,'w')+rsteed(tv.JET,1190,298,.9,'w'),340)
+fourth=dstrip(tv.lines(6,240,'#2c3720',10,seed=9,o=.45)+''.join(f'<g transform="translate({x} {y}) scale({k})">{once(tv.cloud,0,0,1,2,"#3a4627","#10150a")}</g>' for x,y,k in ((860,110,.8),(1080,80,1),(1330,90,1),(1560,80,1),(760,190,.8),(960,190,1),(1210,180,1.1),(1480,190,1.1),(660,262,.7),(840,262,1),(1080,262,1.1),(1340,262,1.1),(1600,262,1.1),(-880,190,1),(-880,262,1)))+tv.ground(296,'#8e9a66','#1d2416',11)+rsteed(tv.PALE,410,304,1.04)+tv.hades(-900,-330,330)+rsteed(tv.PALE,-430,304,.9)+''.join(hp(tv.cut(tv.skull()),x,y,s) for x,y,s in ((566,66,.8),(730,140,1),(850,110,.9),(980,80,1),(1120,140,.8),(-760,120,.9))),340)
+hosts=dstrip(tv.glory(450,20,110,1500,'#2a0606',150,seed=5,o=.5)+rsteed(tv.SNOW,150,150,.46)+rsteed(tv.SNOW,420,146,.46)+rsteed(tv.SNOW,700,152,.46)+rsteed(tv.SNOW,980,148,.46)+rsteed(tv.SNOW,-130,152,.46)+rsteed(tv.SNOW,1260,150,.46)+rsteed(tv.SNOW,-420,148,.46)+rcloud(190,21,.55)+rsteed(tv.SNOW,300,258,.68)+rsteed(tv.SNOW,630,262,.68)+rsteed(tv.SNOW,970,258,.68)+rsteed(tv.SNOW,-50,260,.68)+rsteed(tv.SNOW,1310,260,.68)+rsteed(tv.SNOW,-400,258,.68)+rcloud(300,27,.75),350)
+seal=dstrip(tv.lines(6,300,'#cfc6b4',10,seed=12,o=.22)+tv.glory(330,130,78,170,'#cfc6b4',48,seed=3,o=.8)+'<circle cx="330" cy="130" r="70" fill="#000" stroke="#f0e7d6" stroke-width="4"/><circle cx="585" cy="110" r="58" fill="#a51717" stroke="#f0e7d6" stroke-width="4"/>'+tv.L('M556 78q30 -14 52 4M548 104q36 -14 70 2M552 130q30 12 58 -2','#5e0d0d',3)+''.join(tv.star(x,y,s,'#e8c25a',60) for x,y,s in ((230,240,1),(420,250,1.3),(500,210,.8),(660,250,1.1),(760,190,1.4),(130,180,1.2),(20,240,1),(880,250,1),(-120,200,1.3),(1010,200,1.2),(-260,240,.9),(1150,240,1),(-400,190,1.2),(1300,190,1.3))),300)
+cutr={'christmas-is-a-lie':hosts,'he-is-holy-gods':seal}; layers=''
+for i,p in enumerate(panels):
+    x=''; run=''
+    wrap=lambda r:f'<div class="cols">{r}</div>' if r else ''
+    for s in p:
+        if s['id'] in cutr: x+=wrap(run)+cutr[s['id']]; run=''
+        h=sec(s,'v',head=f'<h2>{topic(s["id"],s["t"])}</h2>' if s['t'] else '')
+        if s['t'] and s['id']!='beware': run+=h
+        else: x+=wrap(run)+h; run=''
+    x+=wrap(run); layers+=f'<div class="lay l{i}">{[first,second,third,fourth][i]}<div class="in">{x}</div></div>'
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs>'+tv.glory(450,250,120,1500,tv.INK,168,seed=2,o=.62)+'<circle cx="450" cy="250" r="235" fill="url(#blaze)"/>'
+  +''.join(rsteed(tv.SNOW,x,y,.36) for x,y in ((60,250),(840,250),(-160,262),(1060,262),(-390,250),(1290,250)))+rcloud(286,41,.5)+''.join(rsteed(tv.SNOW,x,y,.52) for x,y in ((95,352),(815,350),(-150,356),(1060,356),(-400,350),(1310,350)))+rcloud(400,47,.68)
+  +rsteed(tv.SNOW,462,520,1.32)+'<circle cx="455" cy="262" r="120" fill="url(#blaze)"/>'+rcloud(585,53,1)+rcloud(660,59,1.15)+'</svg>').replace('@@',tv.DEFS+''.join(f'<g id="{i}">{a}</g>' for i,a in LIB.values()))
+page('revelation','family=Germania+One&family=EB+Garamond:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#efe2c4;color:#17120e;font:500 20px/1.4 "EB Garamond",Garamond,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(circle at 50% 62%,#fff7dc,#f3dfa9 45%,#e2bf78);text-align:center;padding:4svh 10px 0}
+.scene{--k:min(72svh,680px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(27vw,16.500svh)/.84 "Germania One",Impact,serif;color:#9c1414;filter:drop-shadow(2px 0 0 #fff7dc) drop-shadow(-2px 0 0 #fff7dc) drop-shadow(0 2px 0 #fff7dc) drop-shadow(0 -2px 0 #fff7dc)}h1 span{display:block}h1 span+span{color:#17120e}
+.say{position:relative;z-index:1;display:inline-block;background:#fff7dc;border:solid #17120e;border-width:2px 0;outline:1px solid #17120e;outline-offset:3px;outline-width:1px 0;padding:6px 12px 7px;margin-top:1.600svh;font-size:clamp(15px,4.700vw,29px);line-height:1.2;padding-inline:8px;max-width:none;margin-inline:-6px}.say p+p{font-size:17.500px}
+.lay{position:relative;padding:0 18px 64px;overflow-x:clip;--r:#9c1414}.l0{background:linear-gradient(#e9d7ad,#f6efdf 340px)}.l1{background:linear-gradient(#e07a50,#c4402a 180px,#8e1616 340px,#7c1111);color:#fdf1e0;--r:#f3c66a}.l2{background:linear-gradient(#4a4640,#24211e 340px,#141210);color:#f0e7d6;--r:#e8c25a}.l3{background:linear-gradient(#e3e7b8,#c3cb92 340px,#aeb87d);color:#1a2112;--r:#1f2a14}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:34px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:26px 0 0;break-inside:avoid}.v:not(.plain)+.v:not(.plain){margin-top:26px;border-top:2px solid var(--r);box-shadow:0 -4px 0 -3px var(--r)}
+h2{font:400 clamp(27px,7.400vw,34px)/1.06 "Germania One",serif;color:var(--r);margin-bottom:11px}.l3 h2{color:#5c1010}
+.b>*+*{margin-top:12px}.cite{font-size:18px;margin-top:3px}ul{padding-left:20px}.big{font-size:23px;line-height:1.28}.plain{text-align:center;font-size:21px;border:solid var(--r);border-width:3px 0;padding:18px 8px;margin:30px auto 8px;max-width:820px;position:relative}.plain:before{content:"";position:absolute;inset:3px 0;border:solid var(--r);border-width:1px 0;pointer-events:none}.plain ul{text-align:left}
+#beware{background:#17120e;color:#f6efdf;border:4px double #d9a531;padding:20px 20px 28px;margin-top:40px;box-shadow:none}#beware h2{font-size:clamp(76px,23vw,190px);line-height:.95;text-align:center;color:#d9281c}#beware .c{text-align:center}
+footer{background:#17120e;color:#f6efdf;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:18px}
+@media(min-width:860px){.cols{columns:2;column-gap:64px;column-rule:1.500px solid var(--r);margin-top:20px}.v:first-child{padding-top:4px}.cols .v{padding-top:20px}body{font-size:21.500px}.cite{font-size:19px}h1{font-size:min(16vw,24svh);line-height:.95}h1 span{display:inline-block;padding:0 .08em}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:30px 60px 40px}#beware .b{max-width:44em;margin:auto}.scene{--k:min(70svh,760px)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
