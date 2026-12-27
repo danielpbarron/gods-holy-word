@@ -92,7 +92,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'noir': 'Righteous&family=Libre+Caslon+Text:wght@700',
         'clock': 'Russo+One&family=Chakra+Petch:wght@700',
         'bats': 'Germania+One&family=Grenze:wght@800',
-        'stripes': 'Londrina+Solid:wght@900&family=Bitter:wght@800'}
+        'stripes': 'Londrina+Solid:wght@900&family=Bitter:wght@800',
+        'lanes': 'Shrikhand&family=Jost:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -777,9 +778,26 @@ def stripes():
     return b + ss.C(520, 1730, 200, ss.VIOLET, f'stroke="{ss.INK}" stroke-width="12"') + ss.put(w, 620, 1660, 1.55) + f'<path fill="{ss.SAND}" d="M-30 2130V2030Q300 1980 700 1990T1240 1970V2130Z"/>'
 
 
+
+def lanes():
+    import tract_lanes as ln
+    b = f'<defs>{ln.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="url(#wa)"/>'
+    b += ''.join(ln.put(ln.star(r, 16, c, h), x, y) for x, y, r, c, h in ((600, -400, 250, ln.GOLD, ln.ORANGE), (180, -520, 120, ln.SEA, ln.CREAM), (1030, -560, 130, ln.ORANGE, ln.GOLD), (190, -180, 100, ln.ORANGE, ln.GOLD), (1010, -190, 104, ln.SEA, ln.CREAM), (90, 560, 78, ln.GOLD, ln.RED), (1110, 700, 78, ln.ORANGE, ln.GOLD)))
+    fit = lambda x, y, z, wide, c, k='': text(x, y, z, 'Shrikhand', 400, c, 'JESUS KILLS!', f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"{k}')
+    b += f'<g transform="rotate(-2 600 90)"><rect x="14" y="-44" width="1172" height="244" rx="110" fill="{ln.INK}"/><rect x="24" y="-34" width="1152" height="224" rx="100" fill="{ln.GOLD}"/><rect x="38" y="-20" width="1124" height="196" rx="88" fill="{ln.RED}" stroke="{ln.INK}" stroke-width="8"/>' + fit(104, 142, 178, 1004, ln.INK) + fit(96, 133, 178, 1004, ln.CREAM) + '</g>'
+    b += f'<rect x="154" y="222" width="892" height="846" rx="44" fill="{ln.INK}"/><rect x="164" y="232" width="872" height="826" rx="36" fill="{ln.ORANGE}"/><rect x="180" y="246" width="840" height="798" rx="24" fill="#fffaf0"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{ln.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{ln.WINE}" d="{cores()}"/>')
+    b += f'<rect x="150" y="1090" width="900" height="98" rx="49" fill="{ln.CREAM}" stroke="{ln.INK}" stroke-width="8"/>' + text(600, 1156, 46, 'Jost', 700, ln.WINE, addr('lanes'), 'text-anchor="middle"')
+    t = lambda y, w, wide: ''.join(text(600 + d, y + d, 128, 'Shrikhand', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"') for d, c in ((7, ln.INK), (0, ln.GOLD)))
+    b += t(1330, 'REPENT BEFORE', 1080) + t(1466, "IT'S TOO LATE!", 1040)
+    b += ln.R(-60, 1530, 1320, 26, ln.GOLD) + ln.R(-60, 1556, 1320, 160, '#120c0a') + ln.floor(1712, 2130, 420, 1050, 3, 600) + ''.join(ln.rack10(1.75, 600 + k * 420, 1760) for k in (-1, 0, 1)) + ''.join(ln.R(600 + (k - .5) * 420 - 20, 1556, 40, 170, ln.TEAL) for k in (0, 1))
+    return b + '<ellipse cx="700" cy="2046" rx="120" ry="18" opacity=".4"/>' + ln.put(ln.ball(118, ln.TEAL, 3), 690, 1934)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

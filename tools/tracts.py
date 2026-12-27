@@ -1510,6 +1510,40 @@ footer{background:#0b080f;color:#f3f0e2;--b:#fff;padding:28px 20px 46px;display:
 ''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# ---- 37. Bowling alley (Daniel 2026-12-27: "please make a “the big lebowski” themed tract"): starbursts, polished lanes, pins going down, a patterned rug.
+# Our own art, nothing from the film; no drink and no drugs. Drawings in tract_lanes.py.
+import tract_lanes as ln
+LIB={}
+strike=dstrip(ln.strike(),340)
+balls=dstrip(ln.ret(),340)
+sheets=dstrip(ln.score(),190)
+carpet=dstrip(ln.rug(),340)
+hired=dstrip(ln.shoes(),190)
+lanes=dstrip(ln.alley(),340)
+layers=bands([strike,balls,carpet,lanes],{'christmas-is-a-lie':sheets,'he-is-holy-gods':hired})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+ln.DEFS+onlib()[6:-7]+'</defs>'
+  +''.join(hp(ln.star(r,16,c,h),x,y) for x,y,r,c,h in ((300,-420,74,ln.GOLD,ln.ORANGE),(640,-330,60,ln.SEA,ln.CREAM),(270,-60,54,ln.ORANGE,ln.GOLD),(610,40,70,ln.GOLD,ln.RED),(420,-250,40,ln.ORANGE,ln.CREAM),(330,120,42,ln.SEA,ln.GOLD),(60,20,84,ln.GOLD,ln.ORANGE),(900,-20,90,ln.ORANGE,ln.GOLD),(-170,-150,70,ln.SEA,ln.CREAM),(-330,60,86,ln.GOLD,ln.RED),(1130,90,64,ln.SEA,ln.CREAM),(1300,-80,92,ln.GOLD,ln.ORANGE),(-600,-40,80,ln.ORANGE,ln.GOLD),(1560,50,80,ln.GOLD,ln.RED),(1010,-300,60,ln.GOLD,ln.ORANGE),(-60,-330,66,ln.ORANGE,ln.CREAM)))
+  +ln.R(-1200,196,3300,16,ln.GOLD)+ln.R(-1200,212,3300,110,'#120c0a')+ln.floor(318,650,250,620,6)+''.join(ln.rack10(1.12,450+k*250,346) for k in range(-6,7))+''.join(ln.R(450+(k-.5)*250-13,212,26,112,ln.TEAL) for k in range(-6,8))
+  +'<ellipse cx="520" cy="596" rx="86" ry="14" opacity=".4"/>'+hp(ln.ball(84,ln.TEAL,3),508,520)+'</svg>')
+page('lanes','family=Shrikhand&family=Jost:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#14535a;color:#1d1512;font:400 18px/1.48 Jost,Arial,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#0d3a40,#1f6e70 70%);text-align:center;padding:4svh 8px 0}
+.scene{--k:min(56svh,580px);position:absolute;left:50%;bottom:-4px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;display:inline-block;font:400 min(19.800vw,13.500svh)/.92 Shrikhand,Georgia,serif;color:#fbeccb;background:#d5342a;border:6px solid #1d1512;box-shadow:0 0 0 6px #f4b63c,0 0 0 11px #1d1512,8px 18px 0 6px rgba(0,0,0,.35);border-radius:46% 46% 46% 46%/34%;padding:.24em .42em .3em;transform:rotate(-4deg);text-shadow:.045em .055em 0 #1d1512}h1 span{display:block}
+.say{position:relative;z-index:1;display:table;margin:4.600svh auto 0;background:#fbeccb;--b:#6e1f24;border:4px solid #1d1512;border-radius:12px;padding:7px 14px 8px;font-size:clamp(14px,4vw,25px);line-height:1.25}.say p+p{font-size:15px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#b5421f;--b:#1d1512}.l0{background:#fbeccb}.l1{background:#14535a;color:#fbeccb;--h:#f4b63c;--b:#fff}.l2{background:#f7d9a0;--h:#6e1f24}.l3{background:#6e1f24;color:#fbeccb;--h:#f4b63c;--b:#fff}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.lay>.st{box-shadow:0 7px 0 #f4b63c}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:10px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(23px,6.400vw,30px)/1.12 Shrikhand,Georgia,serif;color:var(--h);margin:0 0 12px;text-wrap:balance}h2::after{content:"";display:block;height:12px;margin-top:9px;background:radial-gradient(circle at 7px 6px,#d5342a 5px,transparent 5.500px),linear-gradient(currentColor,currentColor) 20px 5px/86px 3px no-repeat;background-repeat:no-repeat}
+.b>*+*{margin-top:12px}.cite{font-size:16px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.3}.plain{text-align:center;font-size:18.500px;background:#fffaea;color:#1d1512;--b:#1d1512;border:4px solid #1d1512;outline:5px solid #ee7d2b;border-radius:14px;padding:20px 18px;margin:42px auto 12px;max-width:820px}.plain ul{text-align:left}
+#beware{background:#1d1512;color:#fbeccb;--b:#f4b63c;border:7px dotted #f4b63c;border-radius:26px;outline:9px solid #d5342a;padding:20px 16px 26px;margin:56px 6px 10px}#beware h2{font-size:clamp(48px,15.600vw,140px);line-height:1;text-align:center;color:#ee7d2b;text-shadow:.04em .05em 0 #6e1f24;margin:0 0 14px}#beware h2::after{content:none}#beware .c{text-align:center}
+footer{background:#1d1512;color:#fbeccb;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19px}.cite{font-size:17px}h1{font-size:min(9.400vw,18svh);padding:.2em .6em .26em}h1 span{display:inline-block;padding:0 .12em}.say{margin-top:3.400svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:28px 50px 40px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(58svh,660px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
