@@ -942,6 +942,56 @@ footer{background:#17120e;color:#f6efdf;padding:28px 20px 46px;display:grid;gap:
 @media(min-width:860px){.cols{columns:2;column-gap:64px;column-rule:1.500px solid var(--r);margin-top:20px}.v:first-child{padding-top:4px}.cols .v{padding-top:20px}body{font-size:21.500px}.cite{font-size:19px}h1{font-size:min(16vw,24svh);line-height:.95}h1 span{display:inline-block;padding:0 .08em}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:30px 60px 40px}#beware .b{max-width:44em;margin:auto}.scene{--k:min(70svh,760px)}}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
+# ---------- 20 Noah's ark and the flood (Daniel 2026-12-27: "a flood/noah's ark themed tract"): a judgment, not a nursery picture. The reader starts on
+# the face of the waters, sinks past the covered mountains and the drowned cities to the springs of the deep, comes up to the mountains of Ararat, and
+# ends at the altar and the bow, with fire at the foot of the page (2 Peter 3:7). In the manner of an old wood-block print; drawings in tract_ark.py.
+import tract_ark as ta
+LIB={}
+def bands(strips,cuts):
+    """The four panels, each led by its strip; statements in columns; cuts: a strip before the statement named."""
+    o=''; wrap=lambda r:f'<div class="cols">{r}</div>' if r else ''
+    for i,p in enumerate(panels):
+        x=run=''
+        for s in p:
+            if s['id'] in cuts: x+=wrap(run)+cuts[s['id']]; run=''
+            h=sec(s,'v',head=f'<h2>{topic(s["id"],s["t"])}</h2>' if s['t'] else '')
+            if s['t'] and s['id']!='beware': run+=h
+            else: x+=wrap(run)+h; run=''
+        o+=f'<div class="lay l{i}">{strips[i]}<div class="in">{x+wrap(run)}</div></div>'
+    return o
+onlib=lambda:'<defs>'+''.join(f'<g id="{i}">{a}</g>' for i,a in LIB.values())+'</defs>'
+first=dstrip(tc.P('#ffffff','M120 0L-60 340H60L190 0ZM420 0L330 340H470L500 0ZM700 0L760 340H900L790 0ZM-300 0L-420 340H-330L-230 0ZM1100 0L1200 340H1300L1170 0Z').replace('<path','<path opacity=".09"')+ta.peaks(300,11,'#2f6695','#12305a',210,342,step=230)+ta.peaks(330,4,'#1c4a7d','#0b1c36',130,342,step=170)+ta.bubbles(3,60,20,300),340)
+second=dstrip(ta.city(21,330,'#1c4270','#0a1a33',342)+ta.city(8,352,'#133054','#0a1a33',342,-860)+ta.bubbles(5,50,10,300,'#4c86ae'),340)
+deep=dstrip(ta.bubbles(6,40,10,220,'#4c86ae')+ta.peaks(330,31,'#0f2747','#4c86ae',60,344,step=150)+''.join(hp(once(ta.spring,230,k),x,310,z) for x,k,z in ((-560,1,.8),(-330,2,1),(-90,3,.75),(130,1,.9),(330,2,1),(560,3,1.05),(790,1,.8),(1010,2,1),(1260,3,.9),(1480,1,1)))+ta.swell(330,8,3,'#0a1a33',344,foam=False,lines=0),340)
+third=dstrip('<circle cx="350" cy="120" r="62" fill="#b5301f"/>'+ta.peaks(300,12,'#8fa9b3',ta.INK,120,342,step=190,snow=ta.FOAM)+f'<path fill="#6f8793" stroke="{ta.INK}" stroke-width="4" stroke-linejoin="round" d="M60 342L200 268L290 232L330 236L560 232L610 236L700 276L840 342Z"/>'+ta.L('M250 262q-10 30 -40 50M330 250q6 30 -10 60M450 250q10 30 0 60M560 250q10 34 40 60M640 262q20 24 50 40',ta.INK,3,'opacity=".6"')+f'<g transform="translate(456 236) scale(.86)">{once(ta.ark)}</g>'+ta.swell(312,11,8,ta.MID,344)+hp(ta.bird('#17171f',ta.INK),585,74,.62,-1)+hp(ta.bird('#ffffff',ta.INK,True),455,70,.62),340)
+be=lambda k,x,y,s,c='#2b1a10',fl=1:hp(once(lambda k,c:ta.beasts(c)[k],k,c),x,y,s,fl)
+outs=''
+for k,x,z in (('sheep',262,.62),('lion',400,.66),('elephant',560,.74),('camel',760,.7),('giraffe',900,.74),('ox',1060,.7),('sheep',1200,.62),('elephant',1400,.74),('camel',90,.7),('ox',-90,.7),('giraffe',-250,.72),('lion',-420,.66),('elephant',-610,.74)): outs+=be(k,x+62*z,264,z*.94,'#57361f',-1)+be(k,x,272,z,fl=-1)
+going=dstrip('<circle cx="450" cy="190" r="120" fill="#f0c56a"/>'+tc.hills('#a9a55c',240,4,low=304)+outs+tc.hills('#7d8440',274,9,low=304,up=10),302)
+fourth=dstrip('<g opacity=".92">'+ta.bow(450,330,300,14)+'</g>'+''.join(ta.cloud(x,y,s,k,'#dfe9ea',ta.INK,'#8fb0bd') for x,y,s,k in ((-560,90,1,4),(-120,70,.9,5),(1010,80,.95,6),(1450,90,1,7)))+tc.hills('#8ea357',286,4,low=344)+hp(ta.altar(),450,312,.6)+tc.hills('#6d8640',314,7,low=344,up=12),340)
+fire=dstrip(tg.flames(3,152,150,'#7c1c10',-900,1800,60)+tg.flames(5,152,104,'#cf4a1c',-900,1800,50)+tg.flames(8,152,58,'#f2b33d',-900,1800,40),150)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':deep,'he-is-holy-gods':going})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true">@@'+''.join(ta.pour(x,-800,100,1310) for x in (60,330,620,850,-240,-520,1130,1400))+ta.swell(470,30,3,ta.MID,660)+hp(once(ta.great),300,560,1.02)+hp(once(ta.great),-560,580,1.02)+hp(once(ta.great),1190,600,.9)
+  +ta.rain(1,330,60,560)+f'<g transform="translate(470 498) rotate(-7) scale(.86)">{once(ta.ark)}</g>'+ta.swell(520,24,5,ta.BLUE,660)+ta.swell(588,20,9,ta.DEEP,660,wave=250)+'</svg>').replace('@@',onlib())
+sky='<svg class="sky" viewBox="0 -34 900 130" aria-hidden="true">'+''.join(ta.cloud(x,y,s,k) for x,y,s,k in ((-620,20,1,1),(-300,0,1.1,2),(40,14,1,3),(360,0,1.1,4),(690,12,1,5),(1000,0,1.1,6),(1330,16,1,7)))+'</svg>'
+page('ark','family=Alfa+Slab+One&family=Vollkorn:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#0b1c36;color:#f5ecd6;font:500 19px/1.42 Vollkorn,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#0f2040,#1c3358 40%,#33557f 75%);text-align:center;padding:9svh 10px 0}
+.scene{--k:min(62svh,620px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}.sky{position:absolute;left:50%;top:0;width:900px;margin-left:-450px;overflow:visible}
+h1{position:relative;z-index:1;font:400 min(22.500vw,13.500svh)/.96 "Alfa Slab One",Rockwell,serif;color:#f5ecd6;filter:drop-shadow(3px 0 0 #0b1c36) drop-shadow(-3px 0 0 #0b1c36) drop-shadow(0 4px 0 #0b1c36) drop-shadow(0 -2px 0 #0b1c36)}h1 span{display:block}h1 span+span{color:#e2b45f}
+.say{position:relative;z-index:1;display:inline-block;background:#f5ecd6;color:#0b1c36;border:3px solid #0b1c36;padding:5px 9px 6px;margin:1.500svh -6px 0;font-size:clamp(14px,4.150vw,28px);line-height:1.22}.say p+p{font-size:16.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--r:#e2b45f;--w:#9cc0cd}.l0{background:linear-gradient(#12305a,#2b5f92 60px,#24568a 340px,#1a4373)}.l1{background:linear-gradient(#1a4373,#143660 340px,#0c2244 60%,#0a1a33)}.l2{background:linear-gradient(#0a1a33,#33557f 60px,#c9a56a 150px,#efd9a4 340px,#f3e6c8 700px,#ecd6a2);color:#16233a;--r:#8f2417;--w:#1f4f86}.l3{background:linear-gradient(#ecd6a2,#bcd3d6 90px,#dbe5da 340px,#d5dfb9);color:#16233a;--r:#8f2417;--w:#1f4f86;padding-bottom:0}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:36px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:8px}
+.v{padding:24px 0 0;break-inside:avoid}.v:not(.plain)+.v:not(.plain):before{content:"";display:block;height:12px;margin:2px 0 22px;background:var(--w);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='12'%3E%3Cpath d='M0 7q12-9 24 0t24 0' fill='none' stroke='%23000' stroke-width='3'/%3E%3C/svg%3E") 0 0/48px 12px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='12'%3E%3Cpath d='M0 7q12-9 24 0t24 0' fill='none' stroke='%23000' stroke-width='3'/%3E%3C/svg%3E") 0 0/48px 12px repeat-x}
+h2{font:400 clamp(21px,5.900vw,26px)/1.16 "Alfa Slab One",Rockwell,serif;color:var(--r);margin-bottom:11px;letter-spacing:.01em}
+.b>*+*{margin-top:12px}.cite{font-size:17px;margin-top:3px}ul{padding-left:20px}.big{font-size:22px;line-height:1.28}.plain{text-align:center;font-size:20px;background:#f5ecd6;color:#16233a;border:3px solid #0b1c36;box-shadow:inset 0 0 0 4px #f5ecd6,inset 0 0 0 6px #1f4f86;padding:20px 18px;margin:30px auto 8px;max-width:820px}.plain ul{text-align:left}
+#beware{background:#0b1c36;color:#f5ecd6;border:0;padding:22px 20px 28px;margin-top:40px;box-shadow:inset 0 0 0 4px #0b1c36,inset 0 0 0 7px #e2b45f}#beware:before{display:none!important}#beware h2{font-size:clamp(48px,14.800vw,150px);line-height:1;text-align:center;color:#e0452b}#beware .c{text-align:center}
+.fire{overflow-x:clip;padding-top:30px}footer{background:#0b1c36;color:#f5ecd6;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px;position:relative}
+@media(min-width:860px){.cols{columns:2;column-gap:64px;margin-top:16px}.cols .v{padding-top:18px}body{font-size:20.500px}.cite{font-size:18px}h1{font-size:min(9.500vw,20svh);line-height:1.1}h1 span{display:inline-block;padding:0 .1em}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:30px 60px 40px}#beware .b{max-width:44em;margin:auto}header{padding-top:7svh}.scene{--k:min(66svh,760px)}}
+''',f'<header>{sky}{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}<div class="fire" style="background:#d5dfb9">{fire}</div></main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)

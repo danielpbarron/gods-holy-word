@@ -79,7 +79,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'stone': 'Cinzel:wght@700;900', 'road': 'Overpass:wght@700;900', 'neon': 'Tilt+Neon', 'letter': 'Permanent+Marker&family=Kalam:wght@700',
         'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers', 'blocks': 'Jersey+15', 'portal': 'Rubik+Wet+Paint&family=Slackey',
         'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair', 'spy': 'Saira+Stencil+One&family=Special+Elite', 'stage': 'Black+Han+Sans&family=Do+Hyeon',
-        'revelation': 'Germania+One&family=EB+Garamond:wght@800'}
+        'revelation': 'Germania+One&family=EB+Garamond:wght@800',
+        'ark': 'Alfa+Slab+One&family=Vollkorn:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -498,9 +499,27 @@ def revelation():
     return b
 
 
+def ark():
+    import tract_ark as ta
+    b = f'''<defs><linearGradient id="sk" x2="0" y2="1"><stop stop-color="#0d1c39"/><stop offset=".55" stop-color="#24446f"/><stop offset="1" stop-color="#4c86ae"/></linearGradient></defs><rect {ALL} fill="url(#sk)"/>'''
+    b += ''.join(ta.pour(x, -560, 150, 2400) for x in (60, 420, 800, 1180)) + ta.rain(1, 420, -640, 1700, x0=-60, x1=1300, w=3)
+    b += ''.join(ta.cloud(x, y, k, i) for i, (x, y, k) in enumerate(((330, -610, 1.6), (960, -620, 1.6), (60, -480, 1.5), (620, -450, 1.7), (1190, -470, 1.5), (300, -300, 1.4), (900, -290, 1.5)), 1))
+    for c, e in ((ta.INK, f'stroke="{ta.INK}" stroke-width="26" stroke-linejoin="round"'), (0, '')):
+        fit = lambda x, y, z, fill, w, wide: text(x, y, z, 'Alfa Slab One', 400, c or fill, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs" {e}')
+        b += fit(48, 164, 182, ta.FOAM, 'JESUS', 536) + fit(628, 164, 182, ta.OCHRE, 'KILLS!', 524)
+    b += f'<rect x="150" y="206" width="900" height="866" fill="{ta.INK}"/><rect x="160" y="216" width="880" height="846" fill="{ta.FOAM}"/><rect x="169" y="225" width="862" height="828" fill="none" stroke="{ta.BLUE}" stroke-width="4"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{ta.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{ta.BLUE}" d="{cores()}"/>')
+    b += f'<rect x="190" y="1096" width="820" height="92" fill="{ta.INK}" stroke="{ta.OCHRE}" stroke-width="5"/>' + text(600, 1161, 58, 'Vollkorn', 800, ta.FOAM, addr('ark'), 'text-anchor="middle"')
+    b += ta.swell(1700, 40, 3, ta.MID, 2200, -100, 1300) + f'<g transform="translate(330 1980) scale(1.22)">{ta.great()}</g>' + f'<g transform="translate(720 1840) rotate(-7) scale(1.5)">{ta.ark()}</g>'
+    b += ta.swell(1880, 40, 5, ta.BLUE, 2200, -100, 1300, wave=420) + ta.swell(2010, 32, 9, ta.DEEP, 2200, -100, 1300, wave=360)
+    for c, e in ((ta.INK, f'stroke="{ta.INK}" stroke-width="26" stroke-linejoin="round"'), (ta.FOAM, '')): b += ''.join(text(90, y, 124, 'Alfa Slab One', 400, c, w, f'textLength="1020" lengthAdjust="spacingAndGlyphs" {e}') for y, w in ((1318, 'REPENT BEFORE'), (1444, "IT'S TOO LATE!")))
+    return b
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
