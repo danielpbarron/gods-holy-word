@@ -1868,6 +1868,30 @@ footer{background:#2a1a0c;color:#efd296;--b:#fff}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 50. The open window (Daniel 2026-12-27: "please make a “one flew over the cuckoo's nest” themed tract"): a locked ward in the 1960s, wired glass, a clock,
+# cards, keys, and a window broken open on the morning with wild geese over the hills (John 8:36). Our own art; no patients drawn, none mocked, nothing from the
+# film. Drawings in tract_ward.py.
+import tract_ward as wd
+LIB={}
+layers=bands([dstrip(wd.ward(),340),dstrip(wd.office(),340),dstrip(wd.table(),340),dstrip(wd.morning(),340)],{'christmas-is-a-lie':dstrip(wd.cards(),180),'he-is-holy-gods':dstrip(wd.flight(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+wd.DEFS+'</defs><rect x="-1300" y="470" width="3600" height="180" fill="#a9d0bd"/><path stroke="#22373a" stroke-width="5" d="M-1300 470H2300"/><rect x="-1300" y="478" width="3600" height="6" fill="#fafcf8"/><g transform="translate(-400 594)"><rect x="-900" width="3600" height="60" fill="#c9d8d0"/>'
+  +''.join(f'<rect x="{x+(j%2)*46}" y="{j*23}" width="46" height="23" fill="#b3c7bd"/>' for j in range(2) for x in range(-900,2700,92))+'<path stroke="#22373a" stroke-width="5" d="M-900 0H2700"/></g>'
+  +hp(wd.window(340,400,1),280,120)+''.join(hp(wd.window(230,300,0),x,150) for x in (-250,920,-880,1560))+''.join(hp(wd.clock(62),x,240) for x in (80,820,-460,1380))+''.join(hp(wd.bed(),x,606,1.25) for x in (0,900,-560,1480))
+  +''.join(f'<path fill="#eaf5f1" stroke="#22373a" stroke-width="3" d="M{x} {y}l{a} -26l18 32Z"/>' for x,y,a in ((330,606,12),(390,622,-8),(452,608,16),(520,624,4),(570,610,12)))+'</svg>')
+page('ward','family=Archivo+Black&family=Archivo:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#dcece2;color:#22373a;font:400 16.500px/1.5 Archivo,Arial,sans-serif}
+header{background:#dcece2;padding-top:3.500svh}
+h1{font:400 min(24.500vw,14.500svh)/.9 "Archivo Black",Arial,sans-serif;letter-spacing:-.04em;color:#22373a}
+.say{background:#d8432f;color:#fff;--b:#fff;margin-top:2.200svh}
+.lay{--b:#14272a}.l0{background:#fafcf8;--h:#b8301e}.l1{background:#c6e0d2;--h:#1f5b49}.l2{background:#2f5f50;color:#e9f5ee;--h:#ffd98a;--b:#fff}.l3{background:#ffe3b6;--h:#b8301e}
+h2{font:400 clamp(24px,6.600vw,31px)/1.02 "Archivo Black",Arial,sans-serif;letter-spacing:-.025em}
+.plain{background:#fafcf8;color:#22373a;--b:#b8301e;border:5px solid #22373a;border-top-width:16px;border-radius:8px}
+#beware{background:#22373a;color:#eaf5f1;--b:#ffd98a;border:5px solid #fafcf8;outline:4px solid #22373a}#beware h2{font-size:clamp(50px,15.600vw,170px);line-height:1;color:#ff8a70}
+footer{background:#22373a;color:#dcece2;--b:#fff}
+@media(min-width:860px){body{font-size:17.500px}h1{font-size:min(11vw,20svh)}.say{margin-top:1.400svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)

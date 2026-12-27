@@ -105,7 +105,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'garland': 'Grenze+Gotisch:wght@900&family=Alegreya+Sans:wght@800',
         'camp': 'Caprasimo&family=Alegreya:wght@700',
         'coin': 'Rokkitt:wght@900&family=Libre+Franklin:wght@700',
-        'radio': 'Rye&family=Vollkorn:wght@700'}
+        'radio': 'Rye&family=Vollkorn:wght@700',
+        'ward': 'Archivo+Black&family=Archivo:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1005,9 +1006,24 @@ def radio():
     return b + f'<g transform="translate(0 1500)"><rect x="-60" y="0" width="1320" height="760" fill="#b9803a"/><path stroke="{rd.INK}" stroke-width="8" d="M-60 0H1260"/><rect x="-80" y="440" width="1360" height="400" fill="{rd.DARK}" stroke="{rd.INK}" stroke-width="8"/><rect x="-80" y="416" width="1360" height="34" fill="{rd.BROWN}" stroke="{rd.INK}" stroke-width="8"/>{put(rd.radioset(), 600, 246, 1.6)}{put(rd.record(130), 190, 286)}{put(rd.record(130, rd.OLIVE), 1010, 286)}</g>'
 
 
+
+def ward():
+    import tract_ward as wd
+    from tract_creatures import put
+    b = f'<defs>{wd.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{wd.PALE}"/>' + put(wd.window(620, 560, 1), 290, -650) + put(wd.clock(92), 118, -420) + put(wd.keys(), 1066, -470, 1.22)
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Archivo Black', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(140, 186, 'JESUS KILLS!', 1100, wd.INK)
+    b += f'<rect x="160" y="206" width="880" height="876" rx="16" fill="{wd.WHITE}" stroke="{wd.INK}" stroke-width="10"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{wd.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#b8301e" d="{cores()}"/>')
+    b += text(600, 1158, 54, 'Archivo', 700, wd.INK, addr('ward'), 'text-anchor="middle"') + big(1296, 118, 'REPENT BEFORE', 1030, '#b8301e') + big(1432, 118, "IT'S TOO LATE!", 1030, '#b8301e')
+    b += f'<g transform="translate(0 1490)"><rect x="-60" y="0" width="1320" height="800" fill="{wd.GREEN}"/><path stroke="{wd.INK}" stroke-width="9" d="M-60 0H1260"/>'
+    return b + ''.join(f'<g transform="translate({x} {y}) rotate({a}) scale(2.3)">{wd.card(s, n, k)}</g>' for x, y, a, s, n, k in ((150, 230, -14, 'h', 5, 0), (420, 270, 9, 's', 4, 0), (690, 220, -6, 'd', 1, 0), (980, 270, 16, 'c', 7, 0), (270, 560, 12, 's', 1, 1), (820, 570, -10, 'h', 3, 1))) + '</g>'
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
