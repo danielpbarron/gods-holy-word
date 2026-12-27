@@ -2004,6 +2004,29 @@ footer{background:#15101f;color:#f0ead8;--b:#fff;border-top:5px solid #f2d72e}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 56. Cartoon town (Daniel 2026-12-27: "please make a “who framed roger rabbit (film)” themed tract"): Hollywood in 1947, a tunnel of grey brick that opens on
+# a loud cartoon town, falling pianos and safes, ink and paint, and a barrel of green stuff that dissolves what goes in, for the lake of fire (Revelation 20:15).
+# Our own art, no cartoon characters, nothing from the film. Drawings in tract_toon.py.
+import tract_toon as tn
+LIB={}
+layers=bands([dstrip(tn.lot(),340),dstrip(tn.tunnel(),340),dstrip(tn.falling(),340),dstrip(tn.dip(),340)],{'christmas-is-a-lie':dstrip(tn.paints(),180),'he-is-holy-gods':dstrip(tn.street(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+tn.DEFS+'</defs>'+''.join(hp(tn.cloud(),x,y,1.3) for x,y in ((210,190),(700,150),(-200,140),(1120,170),(-700,190),(1620,150)))+hp(tn.sun(48),622,250)+tn.town(-1300,2300,580,1,1.05)
+  +''.join(f'<g transform="translate({x} {y}) rotate({a}) scale({s})">{g()}</g>' for x,y,a,s,g in ((430,216,-13,1.05,tn.piano),(-40,280,14,1.1,tn.safe),(950,270,-14,1.1,tn.safe),(-470,240,-12,1.1,tn.piano),(1390,240,12,1.1,tn.piano),(150,330,16,.9,tn.anvil),(800,350,-16,.9,tn.anvil)))
+  +tn.L('M370 96v-50M430 84v-60M490 96v-50',tn.CREAM,8)+'</svg>')
+page('toon','family=Chango&family=Comic+Neue:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#fff6dc;color:#1a1426;font:400 18px/1.45 "Comic Neue",Arial,sans-serif}
+header{background:linear-gradient(#38b8f8,#c4f0ff);padding-top:3.500svh}
+h1{font:400 min(20.500vw,13svh)/.98 Chango,Impact,sans-serif;letter-spacing:-.03em;color:#ee3338;-webkit-text-stroke:.1em #1a1426;paint-order:stroke fill;text-shadow:.03em .08em 0 #1a1426;transform:rotate(-3deg)}
+.say{background:#ffd52e;color:#1a1426;--b:#b8141c;border:4px solid #1a1426;border-radius:18px 24px 16px 26px;margin-top:2.600svh}
+.lay{--b:#1a1426}.l0{background:#ded6c6;--h:#3d3a44}.l1{background:#fff6dc;--h:#c81a22}.l2{background:#ffd52e;--h:#1f47b8}.l3{background:#25222f;color:#efeaf6;--h:#b4f53c;--b:#fff}
+h2{font:400 clamp(23px,6.400vw,31px)/1.08 Chango,Impact,sans-serif;letter-spacing:-.025em}
+.plain{background:#fff;color:#1a1426;--b:#c81a22;border:5px solid #1a1426;border-radius:26px 18px 30px 16px;box-shadow:6px 7px 0 #1a1426}
+#beware{background:#b4f53c;color:#1a1426;--b:#9c1018;border:6px solid #1a1426;border-radius:30px 20px 34px 22px;box-shadow:0 0 0 7px #35b83a}#beware h2{font-size:clamp(42px,12.500vw,138px);line-height:1;color:#ee3338;-webkit-text-stroke:.09em #1a1426;paint-order:stroke fill}
+footer{background:#1a1426;color:#fff6dc;--b:#fff}
+@media(min-width:860px){body{font-size:19px}h1{font-size:min(10.500vw,19svh);transform:rotate(-1.500deg)}.say{margin-top:2svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
