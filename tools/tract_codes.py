@@ -78,7 +78,7 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'cards': 'Archivo:wdth,wght@100..125,400..900', 'list': 'Hanken+Grotesk:wght@600;800', 'newspaper': 'Playfair+Display:wght@900&family=Source+Serif+4:ital,opsz,wght@1,8..60,600',
         'stone': 'Cinzel:wght@700;900', 'road': 'Overpass:wght@700;900', 'neon': 'Tilt+Neon', 'letter': 'Permanent+Marker&family=Kalam:wght@700',
         'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers', 'blocks': 'Jersey+15', 'portal': 'Rubik+Wet+Paint&family=Slackey',
-        'dinosaurs': 'Rammetto+One&family=Bree+Serif'}
+        'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -428,9 +428,27 @@ def dinosaurs():
     return b + tc.put(tc.rex(), 560, 2010, 1.42) + many('fa', 2050, '#1d4a2c', 1.5, 130) + many('fa', 2110, '#143720', 1.7, 130)
 
 
+def horses():
+    import tract_creatures as tc, tract_horses as th
+    rnd = random.Random(8); put = tc.put; b = '<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b1030"/><stop offset=".62" stop-color="#26327a"/><stop offset="1" stop-color="#141b45"/></linearGradient></defs>' + f'<rect {ALL} fill="url(#sky)"/>'
+    for i in range(210): b += f'<circle cx="{rnd.uniform(5,1195):.0f}" cy="{rnd.uniform(-695,1500):.0f}" r="{rnd.choice((2,2,3,4.500))}" fill="{rnd.choice(("#fff","#dfe4ff","#ffe9b8"))}"/>'
+    b += ''.join(f'<circle cx="930" cy="-470" r="{r}" fill="#f6efd6" opacity="{o}"/>' for r, o in ((210, .06), (130, .11), (74, 1)))
+    b += tc.hills('#1c2654', 1120, 21, low=2200, up=70, step=300) + tc.hills('#151d44', 1270, 22, low=2200, up=60, step=260)
+    word = lambda x, y, z, c, w, wide: text(x, y, z, 'Bellefair', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs" stroke="{c}" stroke-width="5"')
+    b += word(44, 158, 218, '#f5ecd9', 'JESUS', 500) + word(608, 158, 218, '#ea4a30', 'KILLS!', 545)
+    b += '<rect x="160" y="212" width="880" height="852" fill="#f3ead8"/><rect x="172" y="224" width="856" height="828" fill="none" stroke="#b3271c" stroke-width="4"/>'
+    body = ''.join(f'<path d="{sq(r, c, .15)}"/>' for r, c in cells())
+    b += place(220, 258, 760, f'<g fill="#1a1838">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#a3211a" d="{cores()}"/>')
+    b += text(600, 1160, 72, 'Bellefair', 400, '#f5ecd9', addr('horses'), 'text-anchor="middle" stroke="#f5ecd9" stroke-width="1"')
+    b += word(90, 1312, 120, '#ea4a30', "REPENT BEFORE IT'S", 1020) + word(330, 1424, 120, '#ea4a30', 'TOO LATE!', 540)
+    b += put(th.head(th.WHITE, 2, .9), 230, 1600, 1.15) + put(th.head(th.SORREL, 1, .9), 440, 1590, 1.25) + put(th.head(th.RED, 1), 700, 1570, 1.5)
+    for i, x in enumerate(range(-20, 1260, 82)): b += put(th.myrtle(i, '#174a3c', '#2f7a5e', L=rnd.uniform(200, 330), bend=rnd.uniform(-36, 36)), x, 2130, 1.15)
+    return b
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs}
+        'dinosaurs': dinosaurs, 'horses': horses}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
