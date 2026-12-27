@@ -82,7 +82,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'revelation': 'Germania+One&family=EB+Garamond:wght@800',
         'ark': 'Alfa+Slab+One&family=Vollkorn:wght@800', 'temple': 'Gloock&family=Crimson+Pro:wght@800', 'wilderness': 'Rakkas&family=Cabin:wght@700', 'sodom': 'Rubik+Dirt&family=Barlow+Condensed:wght@800',
         'eden': 'Elsie+Swash+Caps:wght@900&family=Alegreya:wght@800',
-        'babel': 'Saira+Stencil+One&family=IBM+Plex+Sans:wght@700'}
+        'babel': 'Saira+Stencil+One&family=IBM+Plex+Sans:wght@700',
+        'goliath': 'Londrina+Solid:wght@900&family=Karla:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -600,10 +601,25 @@ def babel():
     b += bb.scatter(4, 34, 40, 1160, 1540, 1760, '#fff', (.4, .95), .9, 120) + bb.wall(2220, 10, 3, x0=-20, x1=1230, bw=92, bh=32)
     return b + ''.join(bb.put(bb.man(bb.TAR, 1, (34, -66), (-20, -46)), x, 1902, 1.9, k) for x, k in ((130, -1), (480, 1), (760, -1), (1080, 1))) + bb.put(bb.pile(bb.BRICK, bb.TAR, 3, 4), 622, 1902, 1.5)
 
+def goliath():
+    import tract_goliath as gl
+    b = f'<defs>{gl.DEFS}</defs><rect {ALL} fill="{gl.RED}"/>' + gl.P(gl.HILL, 'M-20 210V-260L160 -300L340 -262L520 -190L680 -190L860 -262L1040 -300L1220 -262V210Z') + gl.army(4, -10, 1220, -262, gl.INK, 1.1)
+    b += gl.P('#1d3c45', 'M-20 210V-74L400 -92L800 -78L1220 -92V210Z') + gl.put(gl.david(), 616, -36, 1.9) + f'<g transform="translate(600 -20) scale(1.12) translate(-450 -634)">{gl.between()}</g>'
+    b += gl.G(gl.INK, [(-20, -20), (1220, -34), (1220, 206), (-20, 206)])
+    fit = lambda x, y, z, fill, w, wide, a=0: f'<g transform="rotate({a} {x} {y})">' + text(x, y, z, 'Londrina Solid', 900, fill, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"') + '</g>'
+    b += fit(58, 168, 232, gl.CREAM, 'JESUS', 510, -1) + fit(630, 160, 232, gl.RED, 'KILLS!', 512, 1)
+    b += gl.G(gl.INK, [(134, 214), (1060, 200), (1070, 1068), (142, 1078)]) + gl.G(gl.CREAM, [(162, 236), (1036, 226), (1044, 1046), (168, 1052)])
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{gl.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{gl.RED}" d="{cores()}"/>')
+    b += gl.G(gl.LIT, [(186, 1100), (1010, 1092), (1018, 1186), (194, 1192)]) + text(600, 1163, 58, 'Karla', 800, gl.INK, addr('goliath'), 'text-anchor="middle"')
+    b += fit(90, 1336, 176, gl.CREAM, 'REPENT BEFORE', 1020, -.8) + fit(90, 1486, 176, gl.INK, "IT'S TOO LATE!", 1020, .6)
+    b += gl.P('#c8923e', 'M-20 2220V1880L300 1850L700 1884L1220 1856V2220Z') + ''.join(gl.put(gl.fleeing(gl.INK), x, y, 1) for x, y in ((880, 1874), (980, 1880), (1080, 1872), (1170, 1876))) + gl.put(gl.david(False, False), 470, 1950, 2.3) + gl.put(gl.sword(), 580, 1718, 1.75)
+    return b + gl.put(gl.fallen(), 600, 2046, 1.9)
+
 
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
