@@ -80,7 +80,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers', 'blocks': 'Jersey+15', 'portal': 'Rubik+Wet+Paint&family=Slackey',
         'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair', 'spy': 'Saira+Stencil+One&family=Special+Elite', 'stage': 'Black+Han+Sans&family=Do+Hyeon',
         'revelation': 'Germania+One&family=EB+Garamond:wght@800',
-        'ark': 'Alfa+Slab+One&family=Vollkorn:wght@800', 'temple': 'Gloock&family=Crimson+Pro:wght@800', 'wilderness': 'Rakkas&family=Cabin:wght@700', 'sodom': 'Rubik+Dirt&family=Barlow+Condensed:wght@800'}
+        'ark': 'Alfa+Slab+One&family=Vollkorn:wght@800', 'temple': 'Gloock&family=Crimson+Pro:wght@800', 'wilderness': 'Rakkas&family=Cabin:wght@700', 'sodom': 'Rubik+Dirt&family=Barlow+Condensed:wght@800',
+        'eden': 'Elsie+Swash+Caps:wght@900&family=Alegreya:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -567,10 +568,25 @@ def sodom():
     b += '<path d="M-20 2200V2010Q300 1950 640 1990T1220 1940V2200Z" fill="#0d0606"/>' + so.put(so.salt(), 300, 2010, 1.35) + ''.join(so.put(so.man('#0d0606', 1, (30, -50), (-22, -42), woman=w, skirt=2 * w), x, y, k) for x, y, k, w in ((920, 1974, 2, 0), (790, 1984, 1.7, 1), (670, 1992, 1.65, 1)))
     return b + fit(96, 1330, 142, '#fff6d8', 'REPENT BEFORE', 1000) + fit(96, 1468, 142, '#fff6d8', "IT'S TOO LATE!", 1000)
 
+def eden():
+    import tract_eden as te, tract_ark as ta
+    b = f'''<defs>{te.DEFS}<pattern id="wp" width="340" height="340" patternUnits="userSpaceOnUse"><g transform="scale(1.3077)">{te.tile('#164a3f', '#123d34', '#1b5548', ('#2a6654', '#1a5043', '#3a7a62'))}</g></pattern></defs><rect {ALL} fill="{te.NIGHT}"/><rect {ALL} fill="url(#wp)"/>'''
+    b += te.C(600, -330, 560, 'url(#lt)', 'opacity=".55"') + ''.join(te.put(te.tree(4), x, -30, 1.05) for x in (150, 1050)) + te.put(te.tree(3, fr=(te.FRUIT,), n=11, H=450, W=265), 600, -34, 1.42) + te.put(te.serpent(1.05), 600, -34, 1.42) + te.undergrowth(4, -30, -40, 1240, 1.2)
+    b += '<path d="M-20 -30H1220V206H-20Z" fill="#0c2a26"/><path d="M-20 -30H1220" stroke="#e3ab3f" stroke-width="5"/>'
+    fit = lambda x, y, z, fill, w, wide: text(x, y + 6, z, 'Elsie Swash Caps', 900, '#7a4a1c', w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"') + text(x, y, z, 'Elsie Swash Caps', 900, fill, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += fit(70, 156, 196, '#f3cf6a', 'JESUS', 510) + fit(636, 156, 196, '#f3cf6a', 'KILLS!', 494)
+    b += '<rect x="142" y="206" width="916" height="866" rx="8" fill="#e3ab3f"/><rect x="150" y="214" width="900" height="850" rx="4" fill="#0c2a26"/><rect x="160" y="224" width="880" height="830" fill="#f6ecd2"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="#143f35">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#c8352a" d="{cores()}"/>')
+    b += '<rect x="190" y="1096" width="820" height="92" rx="6" fill="#f6ecd2"/>' + text(600, 1160, 56, 'Alegreya', 800, '#1d2a1c', addr('eden'), 'text-anchor="middle"')
+    b += fit(90, 1330, 136, '#f3cf6a', 'REPENT BEFORE', 1020) + fit(90, 1468, 136, '#f3cf6a', "IT<tspan dx='-8'>'</tspan><tspan dx='-26'>S</tspan> TOO LATE!", 1020)
+    b += te.P('#2f6b45', 'M-20 2200V1770Q300 1700 600 1716T1220 1760V2200Z') + ''.join(te.put(te.tree(s, fr=(te.GOLD, '#fff0b0', te.FRUIT), n=7, H=300, W=180), x, y, .86) for s, x, y in ((5, 130, 1780), (8, 1070, 1776))) + f'<g transform="translate(600 1730) scale(1.5 1.9) translate(-450 0)">{te.river()}</g>'
+    return b + te.undergrowth(3, 2110, -40, 1240, 1.3)
+
 
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
