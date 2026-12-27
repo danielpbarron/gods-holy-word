@@ -690,6 +690,8 @@
   }
   // ---------- groups on the website ----------
   const linkOf = g => new URL('notes/' + g.link, BASE).href;
+  // the link with its copy button beside it (Daniel 2026-12-27)
+  const linkLine = g => `<p class="lk"><a href="${esc(linkOf(g))}">${esc(linkOf(g).replace(/^https?:\/\//, ''))}</a><button type="button" class="btn" data-act="copylink" aria-label="Copy link">Copy</button></p>`;
   async function net(method, id, body, key) {
     let res;
     try {
@@ -712,8 +714,14 @@
   let asking = false, linked = null;      // linked: the group that a link opened, [group, things], before it is added
   function linkAct(act) {
     if (!['makelink', 'update', 'unlink', 'copylink', 'sendlink', 'takelink'].includes(act)) return false;
-    const g = groupOf(view), tell = m => { news = m; renderPanel(); };
-    if (act === 'copylink') { toClipboard(linkOf(g), ok => tell(ok ? 'Link copied.' : 'Could not copy')); return true; }
+    const g = groupOf(view);
+    if (act === 'copylink') {      // said on the button itself
+      toClipboard(linkOf(g), ok => {
+        const b = panel.querySelector('[data-act="copylink"]'); if (!b) return;
+        b.textContent = ok ? 'Copied' : 'Could not copy'; clearTimeout(linkAct.t); linkAct.t = setTimeout(() => { b.textContent = 'Copy'; }, 1800);
+      });
+      return true;
+    }
     if (act === 'sendlink') { navigator.share({title: g.name, url: linkOf(g)}).catch(() => {}); return true; }
     if (act === 'takelink') { const l = linked; closeLink(); news = takeGroup(l[0], l[1]); redraw(); panel.scrollIntoView({block: 'start'}); return true; }
     ask(async () => {
@@ -807,7 +815,7 @@
     const file = form === 'send' ? groupFile(g) : null;
     const top = form === 'new' ? nameForm('makegroup', '', 'Make group') + addFile + btn('noform', 'Cancel')
       : form === 'send' ? (g.link
-          ? `<p>“${esc(g.name)}” is on the website. Whoever has this link can see it and add it to their own notes:<br><a href="${esc(linkOf(g))}">${esc(linkOf(g).replace(/^https?:\/\//, ''))}</a></p>${btn('copylink', 'Copy link', ' sv')}${navigator.share ? btn('sendlink', 'Share link') : ''}${g.sent !== markOf(shared(g)) ? btn('update', 'Update with my changes') : ''}${btn('unlink', 'Remove from the website', ' del')}`
+          ? `<p>“${esc(g.name)}” is on the website. Whoever has this link can see it and add it to their own notes.</p>${linkLine(g)}${navigator.share ? btn('sendlink', 'Share link', ' sv') : ''}${g.sent !== markOf(shared(g)) ? btn('update', 'Update with my changes') : ''}${btn('unlink', 'Remove from the website', ' del')}`
           : `<p>Put “${esc(g.name)}” on the website, with ${many(items.length)}, your notes included, and get a link to it. Whoever has the link can see it and add it to their own notes.</p>${btn('makelink', 'Make a link', ' sv')}`)
         + `<p class="or">Or send it as a file, which they open with “Add a group file” under My Notes.</p>${canSend(file) ? btn('sendfile', 'Share file') : ''}${btn('savefile', 'Download file')}${btn('noform', 'Done')}`
       : form === 'rename' ? nameForm('namegroup', g.name, 'Save name') + btn('noform', 'Cancel')
@@ -820,7 +828,7 @@
     const goes = form ? '' : now ? `<p class="now">New notes, highlights and bookmarks go into ${g && g.id === now.id ? 'this group' : `“${esc(now.name)}”`}. ${g && g.id !== now.id ? ln('here', 'Use this group instead') : ln('stop', 'Stop')}</p>`
       : g ? `<p class="now">${ln('here', 'Save new notes in this group')}</p>` : '';
     panel.innerHTML = `<h2>My Notes</h2>
-      ${news ? `<p class="now news" role="status">${esc(news)}</p>` : ''}<div class="grp">${top}</div>${goes}
+      ${news ? `<p class="now news" role="status">${esc(news)}</p>` : ''}<div class="grp">${top}</div>${g && g.link && !form ? linkLine(g) : ''}${goes}
       <div class="tabs" role="tablist">${tabs}</div><div class="list">${list}</div>${lost && !form ? `<p class="now">${ln('gone', `Recently deleted (${lost})`)}</p>` : ''}
       <div class="ft"><button type="button" class="btn" data-act="export"${every.length || gs.length ? '' : ' disabled'}>Download backup</button><label class="btn">Restore backup<input type="file" accept="application/json,.json" hidden></label><span class="msg" aria-live="polite">${esc(said)}</span></div>
       <p class="priv">Your bookmarks, highlights and notes are saved only in this browser on this device. No one else can see them, unless you share a group. To keep them safe or move them to another device, download a backup.</p>`;
@@ -959,6 +967,7 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-home{margin:34px 0 24px;font:16px/1.45 var(--ui)}
 .mine-home h2{margin:0;text-align:center;font:300 30px/1.2 var(--title);letter-spacing:.02em}
 .mine-home .grp{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:14px}
+.mine-home .lk{display:flex;flex:1 1 100%;justify-content:center;align-items:center;gap:8px;margin:10px 0 0;font-size:15px}.mine-home .grp .lk{margin:0}.mine-home .lk a{overflow-wrap:anywhere}.mine-home .lk .btn{flex:none;min-width:74px;min-height:36px;padding:0 10px;font-size:15px}
 .mine-home .grp .btn:disabled{opacity:.5}.mine-home .grp .or{margin-top:8px;color:var(--mute);font-size:15px}
 .mine-home .grp .btn{min-height:40px;font-size:15px}.mine-home .grp>p{flex:1 1 100%;margin:0;text-align:center;overflow-wrap:anywhere}
 .mine-home select{flex:0 1 auto;max-width:100%;height:40px;padding:0 8px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink);font:600 16px/1.3 var(--ui);text-overflow:ellipsis}
