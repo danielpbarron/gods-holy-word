@@ -2,7 +2,8 @@
 manner of an old printed wallpaper: leaves, flowers and fruit on a dark ground. The tree of the knowledge of good and bad with the serpent in it (2:17,
 3:1); the river with its four heads and the beasts that came to be named (2:10, 19); the light among the trees where they hid (3:8); the thorns and
 thistles, and the serpent on its belly in the dust (3:14, 18); the tree of life (2:9); and the man and his woman sent out in their tunics of skin, with the
-cherubs and the flaming turning sword behind them (3:21-24). Nakedness isn't drawn. What fruit it was isn't told, so it is like no fruit we know."""
+cherubs and the flaming turning sword behind them (3:21-24). The cherubs are those of Ezekiel 1 and 10, from
+tract_ezekiel.py. Nakedness isn't drawn. What fruit it was isn't told, so it is like no fruit we know."""
 import math, random, re
 from tract_creatures import P, f, limb, put
 from tract_wilderness import snake
