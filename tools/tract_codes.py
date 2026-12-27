@@ -80,7 +80,7 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers', 'blocks': 'Jersey+15', 'portal': 'Rubik+Wet+Paint&family=Slackey',
         'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair', 'spy': 'Saira+Stencil+One&family=Special+Elite', 'stage': 'Black+Han+Sans&family=Do+Hyeon',
         'revelation': 'Germania+One&family=EB+Garamond:wght@800',
-        'ark': 'Alfa+Slab+One&family=Vollkorn:wght@800'}
+        'ark': 'Alfa+Slab+One&family=Vollkorn:wght@800', 'temple': 'Gloock&family=Crimson+Pro:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -517,9 +517,26 @@ def ark():
     return b
 
 
+def temple():
+    import tract_temple as tt
+    b = f'''<defs>{tt.DEFS}<linearGradient id="sk" x2="0" y2="1"><stop stop-color="#1f1136"/><stop offset=".45" stop-color="#43235f"/><stop offset=".75" stop-color="#8a4a5a"/><stop offset="1" stop-color="#d9a05a"/></linearGradient>
+<linearGradient id="tg" x2="0" y2="1"><stop offset=".12" stop-color="#fff6cf"/><stop offset=".45" stop-color="#f0c964"/><stop offset=".62" stop-color="#c08a26"/><stop offset=".85" stop-color="#f7dc8a"/></linearGradient></defs><rect {ALL} fill="url(#sk)"/>''' + tt.rays(600, 1640, 200, 2700, tt.GOLD, 84, .36)
+    b += tt.put(tt.cherubs(), 600, -190, 1.36) + tt.put(tt.covenant(), 600, -190, 1.36) + f'<rect x="-20" y="-190" width="1240" height="16" fill="url(#gd)"/>'
+    fit = lambda x, y, z, w, wide: ''.join(text(x, y, z, 'Gloock', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs" {e}') for c, e in (('#1f1136', 'stroke="#1f1136" stroke-width="20" stroke-linejoin="round"'), ('url(#tg)', 'stroke="url(#tg)" stroke-width="3"')))
+    b += fit(60, 164, 214, 'JESUS', 500) + fit(626, 164, 214, 'KILLS!', 514)
+    b += '<rect x="150" y="206" width="900" height="866" fill="#1f1136"/><rect x="156" y="212" width="888" height="854" fill="url(#gd)"/><rect x="172" y="228" width="856" height="822" fill="#fbf5e6"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="#2a1658">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#8a1a2c" d="{cores()}"/>')
+    b += '<rect x="190" y="1096" width="820" height="92" fill="#1f1136" stroke="#d9a531" stroke-width="5"/>' + text(600, 1160, 60, 'Crimson Pro', 800, '#fbeec6', addr('temple'), 'text-anchor="middle"')
+    b += fit(110, 1322, 138, 'REPENT BEFORE', 980) + fit(110, 1456, 138, "IT'S TOO LATE!", 980)
+    b += '<circle cx="600" cy="1700" r="420" fill="url(#glo)"/>' + tt.cloud(440, 1600, 1.3, 1) + tt.cloud(760, 1610, 1.3, 2) + tt.stones(-20, 1850, 1240, 120, 3, '#d9c8a2') + tt.R(-20, 1838, 1240, 14, 'url(#gd)') + tt.R(-20, 1962, 1240, 240, '#c9b68c')
+    b += tt.put(tt.house(), 600, 1960, 1.36) + ''.join(tt.put(tt.pillar(), 600 + k * 108, 1974, 1.36) for k in (-1, 1)) + tt.cloud(600, 1940, .6, 3)
+    return b + ''.join(tt.put(tt.bowed(c), 600 + k * x, y, z, -k) for k in (-1, 1) for x, y, z, c in ((60, 2030, 1.1, '#7a1f3a'), (180, 2034, 1.1, '#3a1f52'), (300, 2030, 1.1, '#5a2a14'), (420, 2034, 1.1, '#2a1658'), (540, 2030, 1.1, '#7a1f3a'), (110, 2088, 1.4, '#2a1658'), (260, 2092, 1.4, '#5a2a14'), (410, 2088, 1.4, '#7a1f3a'), (560, 2092, 1.4, '#3a1f52')))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
