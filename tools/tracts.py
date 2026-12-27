@@ -859,6 +859,46 @@ addEventListener('beforeprint',()=>document.documentElement.className='')}
 </script>
 ''')
 
+# ---------- 18 stage lights (Daniel 2026-12-27: "a kpop demon hunters themed tract"): a concert at night. What it leaves out, and why, is at the top of tract_stage.py.
+import tract_stage as tg
+moonlit='<circle cx="330" cy="82" r="150" fill="#ffd9f0" opacity=".09"/><circle cx="330" cy="82" r="62" fill="#ffe9d6"/>'
+people=dstrip(tg.beams(3,-10,17,330)+tg.crowd(5,150,'#2a1250',k=.7)+tg.crowd(6,235,'#160830',k=1.05),330)
+seoul=dstrip(night(12,120,h=170)+moonlit+tc.P('#3c1a66','M-900 340V210Q-700 130 -500 200T-100 190Q160 60 420 150T900 190Q1100 120 1300 190T1800 180V340Z')+hp(tg.tower('#22104a','#ff9ad2'),520,176,.95)+sp.city(23,300,'#2a1250','#ffcf70',lo=50,hi=150,share=.3)+sp.city(27,322,'#170a33','#ff9ad2',lo=14,hi=80,share=.16)
+  +''.join(hp(tg.roof(w,'#0d0620','#c86bff'),x,y) for x,y,w in ((450,300,120),(660,312,84),(240,312,84),(-160,304,110),(1080,304,110),(-560,308,120),(1480,308,120))),330)
+music=dstrip('<defs><linearGradient id="eq" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="60" y2="300"><stop stop-color="#ffd35c"/><stop offset=".5" stop-color="#ff4fa8"/><stop offset="1" stop-color="#9a5cff"/></linearGradient></defs>'+tg.bars(4,300,230)+''.join(hp(tg.speaker(),x,302,s) for x,s in ((210,1),(690,1),(-150,1.1),(1050,1.1),(-560,1),(1460,1)))+tg.R(-900,300,2700,10,'#6b3fb0'),312)
+blades=dstrip('<defs>'+tg.DEFS+'</defs>'+tg.flames(3,330,190,'#4a1a86')+''.join(f'<g transform="translate({x} {y}) rotate({180+a}) scale({s})">{tg.sword(c)}</g>' for x,y,a,s,c,t in ((450,34,0,.62,tg.GOLD,tg.PINK),(330,30,-7,.5,tg.PINK,tg.VIOLET),(570,30,7,.5,tg.PINK,tg.VIOLET),(150,20,-4,.46,tg.CYAN,tg.PINK),(750,20,4,.46,tg.CYAN,tg.PINK),(-90,30,-6,.5,tg.PINK,tg.VIOLET),(990,30,6,.5,tg.PINK,tg.VIOLET),(-330,20,3,.46,tg.GOLD,tg.PINK),(1230,20,-3,.46,tg.GOLD,tg.PINK),(-560,30,-4,.5,tg.CYAN,tg.PINK),(1460,30,4,.5,tg.CYAN,tg.PINK)))+tg.flames(5,334,110,'#2a0d55')+tg.flames(8,340,60,'#13062b'),335)
+lamps=dstrip(''.join(hp(tg.lantern(c),x,y,s) for x,y,s,c in ((450,150,1.15,'#ff4fa8'),(310,190,.85,'#ffb347'),(590,190,.85,'#9a5cff'),(170,140,.95,'#ff7ad0'),(730,140,.95,'#ffb347'),(30,190,.8,'#9a5cff'),(870,190,.8,'#ff4fa8'),(-120,150,1,'#ffb347'),(1020,150,1,'#ff7ad0'),(-280,190,.85,'#ff4fa8'),(1180,190,.85,'#9a5cff'),(-440,140,.95,'#9a5cff'),(1340,140,.95,'#ffb347'))),300)
+finale=dstrip(''.join(tg.burst(*a) for a in ((450,110,95,tg.GOLD),(250,160,60,tg.PINK),(640,150,66,tg.CYAN),(60,90,80,tg.VIOLET),(850,90,80,tg.PINK),(-200,140,90,tg.GOLD),(1120,140,90,tg.GOLD),(-480,100,80,tg.CYAN),(1390,100,80,tg.VIOLET)))+tg.confetti(7,150,-880,1780,10,270)+tg.crowd(15,275,'#0d0620',k=.95),330)
+cutg={'christmas-is-a-lie':music,'he-is-holy-gods':lamps}; layers=''; k=0
+for i,p in enumerate(panels):
+    x=''
+    for s in p:
+        if s['id'] in cutg: x+=cutg[s['id']]
+        x+=sec(s,f'pn {("glass","card","gold")[k%3] if s["t"] else "glass"}',head=f'<h2>{topic(s["id"],s["t"])}</h2>' if s['t'] else ''); k+=1
+    layers+=f'<div class="lay l{i}">{[people,seoul,blades,finale][i]}<div class="in">{x}</div></div>'
+front=('<svg class="scene" viewBox="0 0 900 560" aria-hidden="true"><defs>'+tg.DEFS+'</defs>'+tg.beams(1,-330,13,1000,-500,1400,.2)+'<ellipse cx="450" cy="446" rx="330" ry="46" fill="#ff4fa8" opacity=".35"/>'+tg.beams(2,440,9,900,-300,1200,.16,False)
+  +tg.P('#3a1670','M-900 560V452Q450 404 1800 452V560Z')+tg.L('M-900 452Q450 404 1800 452','#ff9ad2',6)+tg.L('M-900 470Q450 422 1800 470','#9a5cff',4)+''.join(tg.C(x,447-23*(1-((x-450)/1350)**2)+26,6,'#fff3bd') for x in range(-870,1800,48))
+  +'<g class="mid">'+''.join(f'<g transform="translate({x} {y}) rotate({180+a}) scale({s})">{tg.sword(c)}</g>' for x,y,a,s,c,t in ((x,y,a,s,c,0) for x,y,a,s,c in ((312,206,-17,.54,tg.CYAN),(588,206,17,.54,tg.CYAN),(450,176,0,.63,tg.GOLD))))+'</g><g class="wide">'+''.join(f'<g transform="translate({x} {y}) rotate({180+a}) scale({s})">{tg.sword(c)}</g>' for x,y,a,s,c in ((10,60,-9,.9,tg.PINK),(-130,90,-15,.8,tg.CYAN),(890,60,9,.9,tg.PINK),(1030,90,15,.8,tg.CYAN)))+'</g>'+'<ellipse cx="450" cy="430" rx="120" ry="17" fill="#fff" opacity=".5"/>'+tg.crowd(9,500,k=1.05,low=640)+'</svg>')
+page('stage','family=Black+Han+Sans&family=Do+Hyeon&family=Gothic+A1:wght@500;800&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#0d0620;color:#f6eeff;font:500 17.500px/1.5 "Gothic A1",sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}[lang=el]{font-family:Georgia,serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(ellipse 90% 60% at 50% 74%,#b03aa0,#4a1a86 45%,#0000 80%),linear-gradient(#120729,#2a1060 60%,#0d0620);text-align:center;padding:4.500svh 10px 0}
+.wide{display:none}.scene{--k:min(66svh,620px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.607);margin-left:calc(var(--k)*-.8035);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(27.500vw,16.500svh)/.88 "Black Han Sans",Impact,sans-serif;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 14px #ff4fa8) drop-shadow(0 4px 0 #3a0f6b)}h1 span{display:block;color:#0000;background:linear-gradient(172deg,#fff 18%,#ffc2e6 38%,#ff4fa8 56%,#b45cff 82%);-webkit-background-clip:text;background-clip:text;padding:.04em 0}h1 a{color:inherit}h1 span+span{background-image:linear-gradient(172deg,#fffbe0 18%,#ffd35c 44%,#ff9a3c 64%,#ff4fa8 90%)}
+.say{position:relative;z-index:1;font-size:clamp(15.500px,4.300vw,28px);line-height:1.35;margin-top:1.200svh;text-shadow:0 0 6px #120729,0 0 10px #120729,0 0 14px #120729}.say p+p{font-size:16px}
+.lay{position:relative;padding:0 14px 76px;overflow-x:clip}.l0{background:linear-gradient(#5a2196,#a03a9c 150px,#160830 300px,#1d0c3f)}.l1{background:linear-gradient(#2a1060,#b0408f 260px,#0d0620 332px,#1b0b3a)}.l2{background:linear-gradient(#ffd9a0,#e0569c 120px,#6a2aa8 230px,#13062b 334px,#1f0d45)}.l3{background:linear-gradient(#1a0a3a,#5a2196 240px,#0d0620 334px)}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{grid-column:1/-1}
+.in{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;max-width:1140px;margin:30px auto 0}
+.pn{position:relative;padding:24px 20px 26px;border-radius:20px;border:2.500px solid #0000}
+.glass{background:linear-gradient(#241048,#1a0b38) padding-box,linear-gradient(135deg,#ff4fa8,#9a5cff 50%,#6fe7ff) border-box;box-shadow:0 0 22px #ff4fa840}.glass h2{color:#ffb3dc}
+.card{background:linear-gradient(120deg,#ffe3f3,#f0e4ff 30%,#dff4ff 55%,#fff3d6 80%,#ffe3f3) padding-box,linear-gradient(135deg,#fff,#d9a8ff,#fff) border-box;color:#26113f;box-shadow:0 8px 22px #0007}.card h2{color:#a3107a}
+.gold{background:radial-gradient(circle at 0 50%,#0000 11px,#ffd98a 12px) 0 0/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 11px,#ffd98a 12px) 100% 0/51% 100% no-repeat;border:0;border-radius:12px;color:#2b1205;padding:26px 24px 28px}.gold:before{content:"";position:absolute;inset:8px 18px;border:1.500px dashed #a8561c;border-radius:6px;pointer-events:none}.gold h2{color:#8a1458}
+h2{font:400 clamp(26px,7.200vw,33px)/1.1 "Do Hyeon","Gothic A1",sans-serif;margin-bottom:13px}
+.b>*+*{margin-top:13px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:20px;line-height:1.36}.plain{text-align:center;font-size:18.500px}.plain ul{text-align:left}
+#beware{background:linear-gradient(#0d0620,#0d0620) padding-box,linear-gradient(135deg,#ffd35c,#ff4fa8,#9a5cff) border-box;color:#f6eeff;border-radius:20px;border:3px solid #0000;box-shadow:0 0 44px #ff4fa880}#beware:before{content:none}#beware h2{font:400 clamp(56px,18.500vw,190px)/1 "Black Han Sans",Impact,sans-serif;text-align:center;color:#ff4fa8;text-shadow:0 0 22px #ff4fa8a0;margin-bottom:8px}#beware .c{text-align:center}
+footer{background:#0d0620;color:#f6eeff;padding:26px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16px}
+@media(min-width:860px){.in{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:40px}.plain,#beware{grid-column:1/-1}.plain{justify-self:center;max-width:900px;padding:32px 44px}.pn{padding:32px 36px 34px}#beware .b{max-width:44em;margin:auto}body{font-size:19px}.cite{font-size:17.500px}h1{font-size:min(17vw,25svh)}h1 span{display:inline-block;padding:.04em .08em}.st{width:1100px;margin-left:calc(50% - 550px)}.wide{display:inline}.mid{display:none}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
