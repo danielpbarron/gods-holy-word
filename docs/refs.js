@@ -48,6 +48,41 @@ const GHW = (() => {
     if (c && !v && BOOKS[b][1] === 1) { v = c; c = 1; }   // "Jude 5"
     return page(b, c, v);
   }
+  // A search inside one book or chapter, asked for in the box itself (Daniel 2026-12-27; he didn't want a menu): "faith in
+  // hebrews", "faith in heb 11", "love in 1 john 3-4", "faith in the book of hebrews chapter 11". With a chapter number the
+  // "in" can be left out and the place can come first ("faith hebrews 11", "hebrews 11 faith"); without one it can't, since
+  // "mark of the beast" is only words. A place in quotes is searched as words: faith in "acts". Null when there is no place;
+  // otherwise {words, b: book, c, to: first and last chapter (0: the whole book), name, typed: a place without a chapter
+  // as it was typed after "in", over: the chapter asked for, when the book doesn't have it}.
+  const WORDS = /^(?:is|am|song|act|de|la|le|he|re|pro|jam|mar|mat|ex|ho|je)$/;   // short forms that are also words need a chapter and "in"
+  function place(s, loose) {
+    const m = s.toLowerCase().replace(/\s+/g, ' ').trim().replace(/^(?:the )?(?:book|gospel|letter|epistle) (?:of|to) (?:the )?/, '').replace(/ (?:chapters?|ch\.?) (?=\d)/, ' ')
+      .match(/^([1-3]?\s?[a-z][a-z .]*?)\.?\s*(?:(\d+)(?:\s*[-–]\s*(\d+)|(?:\s*[:.v]\s*|\s+)\d+(?:\s*[-–]\s*\d+)?)?)?$/);
+    if (!m) return null;
+    const key = m[1].replace(/[ .]/g, ''), all = Object.keys(BOOKS), bare = b => b.replace(/-/g, '');
+    if (WORDS.test(key) && !(loose && m[2])) return null;
+    let b = all.find(x => bare(x) === key) || ABBR[key];
+    if (!b && loose && m[2] && key.length >= 3) b = all.find(x => bare(x).startsWith(key));
+    if (!b) return null;
+    const n = BOOKS[b][1], p = {b, c: +m[2] || 0, to: 0, over: 0};
+    if (n === 1) p.c = 0;                                     // "Jude 5": there is only the one chapter
+    if (p.c > n) { p.over = p.c; p.c = 0; }
+    if (p.c) p.to = Math.min(Math.max(+m[3] || p.c, p.c), n);
+    p.name = (b === 'psalms' && p.c && p.to === p.c ? 'Psalm' : BOOKS[b][0]) + (p.c ? ' ' + p.c + (p.to > p.c ? '-' + p.to : '') : '');
+    return p;
+  }
+  function scope(q) {
+    q = q.trim();
+    const found = (words, p, typed) => { words = words.replace(/^[\s,;:]+|[\s,;:]+$/g, ''); return p && /[\p{L}\p{N}]/u.test(words) ? {...p, words, typed: typed || ''} : null; };
+    for (const m of q.matchAll(/\s(?:with)?in(?=\s)/gi)) {
+      const rest = q.slice(m.index + m[0].length).trim(), p = place(rest, true), s = found(q.slice(0, m.index), p, p && !p.c && !p.over && rest);
+      if (s) return s;
+    }
+    const gaps = [...q.matchAll(/\s+/g)].map(m => m.index), ok = p => p && p.c ? p : null;
+    for (const i of gaps) { const s = found(q.slice(0, i), ok(place(q.slice(i)))); if (s) return s; }
+    for (const i of gaps.reverse()) { const s = found(q.slice(i), ok(place(q.slice(0, i).replace(/^in\s+|[,;:]$/gi, '')))); if (s) return s; }
+    return null;
+  }
   const search = q => ref(q) || 'search/?q=' + encodeURIComponent(q.trim());
   // Leave for another page of the site; what is here is not drawn meanwhile
   function go(to) { document.documentElement.style.visibility = 'hidden'; location.replace(ROOT + to); }
@@ -81,5 +116,5 @@ const GHW = (() => {
     if (es) return m && SPANISH[m[1]] && {page: ROOT + SPANISH[m[1]][1] + '/' + m[2] + '/', name: SPANISH[m[1]][0] + ' ' + m[2]};
     return m && {page: ROOT + p, name: BOOKS[m[1]][0] + (BOOKS[m[1]][1] > 1 ? ' ' + m[2] : '')};
   }
-  return {ROOT, BOOKS, page, ref, front, passage, lost, last};
+  return {ROOT, BOOKS, page, ref, scope, front, passage, lost, last};
 })();
