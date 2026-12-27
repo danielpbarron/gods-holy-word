@@ -90,7 +90,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'soap': 'Bowlby+One&family=Courier+Prime:wght@700',
         'masks': 'Abril+Fatface&family=Cormorant+Garamond:wght@700',
         'noir': 'Righteous&family=Libre+Caslon+Text:wght@700',
-        'clock': 'Russo+One&family=Chakra+Petch:wght@700'}
+        'clock': 'Russo+One&family=Chakra+Petch:wght@700',
+        'bats': 'Germania+One&family=Grenze:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -739,9 +740,26 @@ def clock():
     return b + ''.join(fit(80, y, 130, t, 1040, c, k) for c, k in ((ck.INK, f' stroke="{ck.INK}" stroke-width="22" stroke-linejoin="round"'), (ck.AMBER, '')) for y, t in ((1326, 'REPENT BEFORE'), (1460, "IT'S TOO LATE!")))
 
 
+
+def bats():
+    import tract_bats as bt
+    b = f'<defs>{bt.DEFS}{noise("cl", ".003 .007", 11, "0 0 0 0 .42 0 0 0 0 .53 0 0 0 0 .58 2.6 0 0 0 -1.05", 5)}</defs><rect {ALL} fill="#0e151d"/><rect {ALL} filter="url(#cl)"/>'
+    b += '<path fill="url(#bm)" opacity=".3" d="M540 1720L-60 -60H1260L660 1720Z"/>' + ''.join(bt.put(bt.bat(k), x, y, s) for x, y, s, k in ((600, -330, 2.4, .5), (240, -470, 1.2, -.6), (960, -480, 1.3, .1), (180, -190, 1.1, .8), (1010, -180, 1.2, -.3))) + bt.flock(5, 26, 20, 1180, -680, -120, .8, 1.6)
+    b += bt.rain(8, 300, 0, 1260, -720, 2100, l=90) + f'<rect x="20" y="-46" width="1160" height="262" rx="120" fill="#f3f4dc" opacity=".35"/><rect x="34" y="-34" width="1132" height="240" rx="110" fill="#f8f9e6"/>'
+    fit = lambda x, y, z, w, wide, c: text(x, y, z, 'Germania One', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += fit(92, 172, 236, 'JESUS', 490, bt.INK) + fit(626, 172, 236, 'KILLS!', 482, bt.INK)
+    b += f'<rect x="138" y="216" width="924" height="856" fill="url(#st)" stroke="{bt.INK}" stroke-width="6"/><rect x="152" y="230" width="896" height="830" fill="#f4f6e6" stroke="{bt.INK}" stroke-width="4"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{bt.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#24384a" d="{cores()}"/>')
+    b += f'<rect x="150" y="1096" width="900" height="92" fill="{bt.INK}" stroke="{bt.STONE}" stroke-width="5"/>' + text(600, 1160, 60, 'Grenze', 800, bt.LAMP, addr('bats'), 'text-anchor="middle"')
+    b += bt.put(bt.skyline(3, 0, '#2c4152', 260, 460, -20, 640, 0, '#1f2e3a'), 0, 2060, 1.95) + bt.put(bt.skyline(17, 0, '#17242f', 60, 150, -20, 640), 0, 2110, 1.95)
+    b += ''.join(fit(80, y, 144, t, 1040, c).replace('<text', f'<text{k}') for c, k in ((bt.INK, f' stroke="{bt.INK}" stroke-width="26" stroke-linejoin="round"'), (bt.LAMP, '')) for y, t in ((1332, 'REPENT BEFORE'), (1472, "IT'S TOO LATE!")))
+    return b + bt.put(bt.gargoyle(), 880, 2000, 2.3) + f'<rect x="-20" y="2000" width="1240" height="130" fill="#33434f" stroke="{bt.INK}" stroke-width="6"/>' + bt.put(bt.searchlight(), 260, 2000, 1.9)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
