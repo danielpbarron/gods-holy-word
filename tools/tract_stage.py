@@ -19,7 +19,7 @@ def sword(glow=PINK, tassel=None):
     knot = L('M0 62Q20 76 14 96', '#ffd35c', 3) + ''.join(L(d, tassel, 4) for d in ('M14 96C-4 104 -4 122 14 124C32 122 32 104 14 96', 'M14 104C2 90 -10 104 4 112C18 120 28 112 24 104')) + R(6, 124, 16, 9, '#ffd35c', 2) + P(tassel, 'M6 132H22L30 196Q14 204 -2 196Z') + ''.join(L(f'M{10+i*4} 136L{4+i*8} 194', '#fff', 1, 'opacity=".45"') for i in range(3))
     return f'<path d="{blade}" fill="{glow}" filter="url(#gw)" stroke="{glow}" stroke-width="16"/>' + P('url(#bl)', blade) + L('M0 -392V-40', '#fff', 3) + curl(1) + curl(-1) + R(-7, -22, 14, 74, '#3a1658', 5) + ''.join(L(f'M-7 {y}L7 {y+9}', GOLD, 3) for y in range(-14, 46, 13)) + C(0, 56, 10, 'url(#gd)') + C(0, -28, 10, '#fff') + C(0, -28, 7, glow) + (knot if tassel else '')
 def beams(seed, y, n, length, x0=-900, x1=1800, o=.26, down=True):
-    r = random.Random(seed); return '<g style="mix-blend-mode:screen">' + ''.join(light(round(x0 + (x1 - x0) * (i + .5) / n), y, (1 if down else -1) * (math.pi / 2 + r.uniform(-.5, .5)), r.uniform(.05, .1), length, r.choice((PINK, VIOLET, GOLD, CYAN, '#ff7ad0')), o) for i in range(n)) + '</g>'
+    r = random.Random(seed); return '<g>' + ''.join(light(round(x0 + (x1 - x0) * (i + .5) / n), y, (1 if down else -1) * (math.pi / 2 + r.uniform(-.5, .5)), r.uniform(.05, .1), length, r.choice((PINK, VIOLET, GOLD, CYAN, '#ff7ad0')), o) for i in range(n)) + '</g>'
 def crowd(seed, y, c=DARK, lights=True, x0=-900, x1=1800, k=1., low=420):
     """The heads and raised hands of the crowd, with glowing light sticks."""
     r = random.Random(seed); o = ''; g = ''; x = x0
