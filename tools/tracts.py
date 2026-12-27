@@ -1958,6 +1958,29 @@ footer{background:#15130f;color:#c9bd9c;--b:#fff}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 54. Space camper (Daniel 2026-12-27: "please make a “spaceballs (film)” themed tract"): a camper van with wings among the stars, a spaceship so long that it
+# goes on down the whole page, plaid streaks, switches much too large. The pictures are funny; the tract's words are untouched. Our own art, nothing from the
+# film. Drawings in tract_camper.py.
+import tract_camper as cr
+LIB={}
+layers=bands([dstrip(cr.nose(),340),dstrip(cr.mid(),340),dstrip(cr.mid2(),340),dstrip(cr.tail(),340)],{'christmas-is-a-lie':dstrip(cr.fly(),180),'he-is-holy-gods':dstrip(cr.switches(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+cr.DEFS+'</defs>'+cr.stars(7,330,-1300,2300,-60,640)
+  +''.join(f'<g transform="translate({x} {y})">{cr.planet(r,c,k,g)}</g>' for x,y,r,c,k,g in ((632,120,62,cr.TEAL,'#1d7f78',0),(250,520,74,cr.ORG,'#c65f10',0),(-160,220,96,cr.RED,'#ffcb2d',1),(1120,480,104,cr.BLUE,'#8ff0ff',1),(-620,470,80,cr.YEL,'#d99a10',0),(1640,210,90,cr.TEAL,'#ffcb2d',1),(930,90,34,cr.CREAM,'#d8bf90',0),(-900,170,70,cr.BLUE,'#1f4fa8',0)))
+  +'<g transform="translate(462 322) rotate(-13) scale(1.02)">'+cr.camper()+'</g></svg>')
+page('camper','family=Bungee&family=Rubik:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#181a45;color:#f1f3ff;font:400 16.500px/1.52 Rubik,Arial,sans-serif}
+header{background:linear-gradient(#0d0e28,#2b2a72);padding-top:4svh}
+h1{font:400 min(24.500vw,14.500svh)/.94 Bungee,Impact,sans-serif;letter-spacing:-.03em;color:#ffcb2d;-webkit-text-stroke:.07em #10112b;paint-order:stroke fill;text-shadow:.03em .06em 0 #f58a1f,.05em .11em 0 #e2362f}
+.say{background:#e2362f;color:#fff;--b:#ffe58a;border:4px solid #10112b;border-radius:16px;margin-top:3.200svh}
+.lay{--b:#fff}.l0{background:#fff2d6;color:#10112b;--h:#c4231c;--b:#10112b}.l1{background:#d5dbe8;color:#10112b;--h:#1f4fb0;--b:#10112b}.l2{background:#2b2a72;color:#eef0ff;--h:#ffcb2d}.l3{background:#0d0e28;color:#e8ecff;--h:#8ff0ff}
+h2{font:400 clamp(22px,6.200vw,29px)/1.1 Bungee,Impact,sans-serif;letter-spacing:-.02em}
+.plain{background:#10112b;color:#fff;--b:#ffcb2d;border:5px solid #f58a1f;border-radius:22px}
+#beware{background:#ffcb2d;color:#10112b;--b:#a81812;border:6px solid #10112b;border-radius:24px;box-shadow:0 0 0 6px #e2362f}#beware h2{font-size:clamp(48px,15vw,165px);line-height:1;color:#c4231c}
+footer{background:#10112b;color:#d5dbe8;--b:#fff}
+@media(min-width:860px){body{font-size:17.500px}h1{font-size:min(11vw,20svh)}.say{margin-top:2.400svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
