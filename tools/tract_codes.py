@@ -94,7 +94,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'bats': 'Germania+One&family=Grenze:wght@800',
         'stripes': 'Londrina+Solid:wght@900&family=Bitter:wght@800',
         'lanes': 'Shrikhand&family=Jost:wght@700',
-        'ducts': 'Saira+Stencil+One&family=Zilla+Slab:wght@700'}
+        'ducts': 'Saira+Stencil+One&family=Zilla+Slab:wght@700',
+        'desert': 'Knewave&family=Sansita:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -815,9 +816,27 @@ def ducts():
     return b + du.R(-60, 1960, 1320, 200, '#6e7a74') + du.R(-60, 1944, 1320, 30, du.PALE, f'stroke="{du.INK}" stroke-width="7"') + du.put(du.machine(1), 600, 1944, 2.9)
 
 
+
+def desert():
+    import tract_desert as ds, math
+    b = f'<defs>{ds.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{ds.HOT}"/>'
+    b += ''.join(ds.P(ds.SUN, f'M600 640L{ds.f(600+2400*math.cos(a))} {ds.f(640+2400*math.sin(a))}L{ds.f(600+2400*math.cos(a+.13))} {ds.f(640+2400*math.sin(a+.13))}Z') for a in [i * math.pi / 12 for i in range(24)])
+    b += ''.join(ds.put(ds.bat(s), x, y) for x, y, s in ((560, -430, 3.1), (230, -200, 1.5), (960, -210, 1.8), (170, -590, 1.4), (1010, -600, 1.3), (610, -130, 1.1)))
+    t = lambda x, y, z, w, wide, c: text(x, y, z, 'Knewave', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"' + (f' stroke="{ds.INK}" stroke-width="42" stroke-linejoin="round"' if c == ds.INK else ''))
+    b += '<g transform="rotate(-3 600 90)">' + t(50, 170, 238, 'JESUS KILLS!', 1100, ds.INK) + t(50, 170, 238, 'JESUS KILLS!', 1100, ds.WHITE) + '</g>'
+    b += f'<path fill="{ds.INK}" d="M136 236L300 222L560 232L820 220L1062 234L1054 480L1068 760L1056 1074L800 1084L520 1074L260 1086L138 1072L148 760L134 500Z"/>' + ds.put(ds.splat(34, 4), 1100, 300) + ds.put(ds.splat(30, 9), 96, 980) + '<rect x="162" y="244" width="876" height="816" fill="#fffaec"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 270, 760, f'<g fill="{ds.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#b3150d" d="{cores()}"/>')
+    b += f'<path fill="{ds.INK}" d="M150 1104L1052 1096L1046 1190L156 1196Z"/>' + text(600, 1164, 50, 'Sansita', 800, ds.SUN, addr('desert'), 'text-anchor="middle"')
+    b += ds.P(ds.PLUM, 'M-60 1620L160 1500L330 1512L420 1610L760 1600L900 1480L1060 1490L1260 1600V1700H-60Z') + ds.R(-60, 1600, 1320, 560, ds.SAND) + ''.join(ds.put(ds.cactus(h), x, y) for x, y, h in ((130, 1800, 260), (1080, 1780, 240)))
+    b += ''.join(t(x, y, 156, w, wide, c) for x, y, w, wide in ((70, 1352, 'REPENT BEFORE', 1060), (100, 1506, "IT'S TOO LATE!", 1000)) for c in (ds.INK, ds.SUN))
+    b += ds.P(ds.INK, 'M-60 1790Q200 1720 480 1786T1260 1770V2160H-60Z') + ds.P(ds.SUN, ''.join(f'M{x} {2040+(16 if i%2 else -8)}l130 {-14 if i%2 else 14}v22l-130 {14 if i%2 else -14}Z' for i, x in enumerate(range(-60, 1260, 250))))
+    return b + ds.put(ds.car(), 600, 1960, 2.6)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
