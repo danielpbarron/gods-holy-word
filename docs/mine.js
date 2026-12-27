@@ -5,6 +5,9 @@
 // - Two of the icons above a page's title (tools/page_buttons.py) bookmark the whole page and copy its address.
 // - The home page lists everything saved (.mine-home, Daniel 2026-12-24), with a backup download and
 //   restore (Daniel 2026-12-20: no My Notes link in the header).
+// - Named groups (Daniel 2026-12-27: "a new group called dec 27 bible study"): while a group is chosen, everything saved goes
+//   into it. The groups are in "ghw-mine-groups" ([{id, name, t}]), the chosen one's id in "ghw-mine-group", and an item
+//   has the ids of its groups in g, so it can be in several or none. All of them show on the pages, whichever is chosen.
 // Saved places are found again by their words (with the words around them), like share.js's links.
 (() => {
   const KEY = 'ghw-mine';
@@ -14,6 +17,8 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const RIBBON = '<svg viewBox="0 0 12 16" aria-hidden="true"><path d="M1.5 1h9v14L6 11.2 1.5 15z" fill="currentColor"/></svg>';
   const PEN = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14h3l8.5-8.5-3-3L2 11v3zm9.9-12.3 3 3 .8-.8a1 1 0 0 0 0-1.4L14.1.9a1 1 0 0 0-1.4 0l-.8.8z" fill="currentColor"/></svg>';
+
+  const TICK = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
   // the selection bar's icons: the bookmark and the link are the ones above the title (tools/page_buttons.py),
   // the note a pencil and the copy one page over another (Daniel 2026-12-25)
@@ -26,8 +31,8 @@
 
   // ---------- storage ----------
   function all() { try { const a = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
-  function save(a) {
-    try { localStorage.setItem(KEY, JSON.stringify(a)); if (localStorage.getItem(KEY) !== null) return true; } catch (e) {}
+  function save(a, key = KEY) {
+    try { localStorage.setItem(key, JSON.stringify(a)); if (localStorage.getItem(key) !== null) return true; } catch (e) {}
     toast(t('This browser did not let the site save it. Private browsing or a storage setting may be blocking it.')); return false;
   }
   function toast(msg) {
@@ -37,6 +42,33 @@
   function put(it) { const a = all().filter(x => x.id !== it.id); a.push(it); save(a); }
   function drop(id) { save(all().filter(x => x.id !== id)); }
   const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+
+  // ---------- named groups ----------
+  const GROUPS = 'ghw-mine-groups', CUR = 'ghw-mine-group';
+  function groups() {      // the newest first
+    let a = []; try { a = JSON.parse(localStorage.getItem(GROUPS) || '[]'); } catch (e) {}
+    return (Array.isArray(a) ? a : []).filter(g => g && g.id && g.name).sort((x, y) => y.t - x.t);
+  }
+  const groupOf = id => groups().find(g => g.id === id);
+  // the group new things go into, if one is chosen
+  function cur() { let id = null; try { id = localStorage.getItem(CUR); } catch (e) {} return (id && groupOf(id)) || null; }
+  function setCur(id) { try { if (id) localStorage.setItem(CUR, id); else localStorage.removeItem(CUR); } catch (e) {} }
+  const sameName = (a, b) => a.trim().toLowerCase() === b.trim().toLowerCase();
+  // a new group, or the one that already has that name; null when there is no name or it could not be saved
+  function addGroup(name) {
+    name = name.replace(/\s+/g, ' ').trim(); if (!name) return null;
+    const a = groups(), had = a.find(g => sameName(g.name, name)); if (had) return had;
+    const g = {id: newId(), name, t: Date.now()};
+    return save(a.concat(g), GROUPS) ? g : null;
+  }
+  const inGroup = (it, id) => (it.g || []).includes(id);
+  function setIn(it, id, on) {
+    const g = (it.g || []).filter(x => x !== id); if (on) g.push(id);
+    if (g.length) it.g = g; else delete it.g;
+    put(it);
+  }
+  const example = () => t('Name, such as {0} Bible study', new Date().toLocaleDateString(document.documentElement.lang || undefined, {month: 'short', day: 'numeric'}));
+  const nameForm = (act, value, label) => `<div class="gnew"><input type="text" maxlength="80" aria-label="${t('Name of the group')}" placeholder="${esc(example())}" value="${esc(value)}" autocomplete="off" enterkeyhint="done"><button type="button" class="btn sv" data-act="${act}">${label}</button></div>`;
 
   // ---------- which page is this ----------
   // Chapters and books are kept as "#john-3" and "#john", their addresses when the first notes were saved; articles by their path
@@ -190,8 +222,11 @@
     // the address without a verse, section or highlight; ' is written %27 so chat apps keep the whole link
     btns.querySelector('.pb-link').addEventListener('click', () => toClipboard(new URL(href(key())).href.replace(/'/g, '%27'), ok => tell(t(ok ? 'Link copied' : 'Could not copy'))));
     pbMark.addEventListener('click', () => {
-      const had = marked();
-      if (had) drop(had.id); else put({id: newId(), k: 'p', u: key(), ti: title(), t: Date.now()});
+      const had = marked(), g = cur();
+      // with a group chosen, the button is about that group: a bookmark that is also elsewhere is kept there
+      if (had && g && !inGroup(had, g.id)) { setIn(had, g.id, true); tell(t('Added to the group')); return; }
+      if (had && g && had.g.length > 1) { setIn(had, g.id, false); tell(t('Taken out of the group')); return; }
+      if (had) drop(had.id); else put(Object.assign({id: newId(), k: 'p', u: key(), ti: title(), t: Date.now()}, g ? {g: [g.id]} : {}));
       showMark();
       if (!!marked() === !had) tell(t(had ? 'Bookmark removed' : 'Bookmarked'));   // if it could not be saved, save() has said so
     });
@@ -216,10 +251,14 @@
     r.querySelectorAll('.mine-x').forEach(x => x.remove());
     r.querySelectorAll('mark.mine-hl').forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); m.remove(); p.normalize(); });
   }
-  function row(x) {
+  // one saved thing in the list. where: '' in the list of everything, a group's id in that group, 'pick' while choosing what goes into one
+  function row(x, where, picked) {
     const icon = x.k === 'p' || x.k === 'b' ? `<span class="ic bm">${RIBBON}</span>` : x.c === 'n' ? `<span class="ic nt">${PEN}</span>` : `<span class="ic sw mine-c-${esc(x.c)}"></span>`;
     const what = x.k === 'p' ? 'Whole page' : esc(x.ref || '');
-    return `<li><a href="${esc(href(x.u, x.v))}" data-go="${esc(x.id)}">${icon}<span class="tx">${what ? `<span class="rf">${what}</span>` : ''}${x.q ? `<q>${esc(snippet(x.d || x.q.x, 160))}</q>` : ''}${x.n ? `<span class="nt">${esc(x.n)}</span>` : ''}<span class="dt">${new Date(x.t).toLocaleDateString(undefined, {month: 'short', day: 'numeric', year: 'numeric'})}</span></span></a><button type="button" class="x" data-drop="${esc(x.id)}" aria-label="Remove">×</button></li>`;
+    const names = where && where !== 'pick' ? [] : groups().filter(g => inGroup(x, g.id)).map(g => g.name);
+    const inside = `${icon}<span class="tx">${what ? `<span class="rf">${what}</span>` : ''}${x.q ? `<q>${esc(snippet(x.d || x.q.x, 160))}</q>` : ''}${x.n ? `<span class="nt">${esc(x.n)}</span>` : ''}<span class="dt">${[new Date(x.t).toLocaleDateString(undefined, {month: 'short', day: 'numeric', year: 'numeric'}), ...names.map(esc)].join(' · ')}</span></span>`;
+    if (where === 'pick') return `<li><button type="button" class="pk" data-pick="${esc(x.id)}" aria-pressed="${picked}"><span class="ck">${picked ? TICK : ''}</span>${inside}</button></li>`;
+    return `<li><a href="${esc(href(x.u, x.v))}" data-go="${esc(x.id)}">${inside}</a><button type="button" class="x" data-drop="${esc(x.id)}" aria-label="${where ? 'Take out of this group' : 'Remove'}" title="${where ? 'Take out of this group' : 'Remove'}">×</button></li>`;
   }
   function draw() {
     showMark();
@@ -367,32 +406,54 @@
     if (!bar) {
       bar = document.createElement('div'); bar.className = 'mine-bar mine-ui'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', t('Save the selected words'));
       bar.innerHTML = COLORS.map(([c, n]) => `<button type="button" class="sw mine-c-${c}" data-hl="${c}" title="${t('Highlight {0}', n.toLowerCase())}" aria-label="${t('Highlight {0}', n.toLowerCase())}"></button>`).join('') +
-        ACTS.map(([a, n, svg]) => `<button type="button" class="ib" data-act="${a}" title="${n}" aria-label="${n}">${svg}</button>`).join('') + '<span class="pb-tip" role="status"></span>';
+        ACTS.map(([a, n, svg]) => `<button type="button" class="ib" data-act="${a}" title="${n}" aria-label="${n}">${svg}</button>`).join('') + '<button type="button" class="gb" data-act="group"></button><span class="pb-tip" role="status"></span>';
     }
+    // which group it will be saved in; a tap chooses another. Not there until the reader has made a group
+    const g = cur(), gb = bar.querySelector('.gb');
+    gb.hidden = !groups().length; gb.textContent = g ? t('Saving in: {0}', g.name) : t('Not saving in a group');
     if (touch) { dock(); return; }
     bar.classList.remove('dock');
     const rects = chosen.getClientRects(); const last = rects[rects.length - 1] || chosen.getBoundingClientRect();
     place(bar, last);
   }
   function make(k, extra) {
-    const it = Object.assign({id: newId(), k, u: page(), ti: title(), t: Date.now()}, extra, sel && sel.og ? {og: 1} : {});
+    const it = Object.assign({id: newId(), k, u: page(), ti: title(), t: Date.now()}, extra, sel && sel.og ? {og: 1} : {}, cur() ? {g: [cur().id]} : {});
     put(it); return it;
   }
-  function cardFor(id, edit) {
+  const choice = (id, name, on) => `<button type="button" class="gc" data-group="${esc(id)}" aria-pressed="${on}"><span class="ck">${on ? TICK : ''}</span><span>${esc(name)}</span></button>`;
+  // from the selection bar: the group that new things go into. The words are selected again afterwards.
+  let after = null;
+  function chooseGroup(range) {
+    const rects = range.getClientRects(), at = rects[rects.length - 1] || range.getBoundingClientRect();
+    closeCard(); hideBar(); after = range;
+    card = document.createElement('div'); card.className = 'mine-card mine-ui'; card.dataset.choose = '1';
+    const g = cur();
+    card.innerHTML = `<div class="hd"><b>${t('Save in which group?')}</b><button type="button" class="x" data-act="close" aria-label="${t('Close')}">×</button></div>` +
+      `<div class="gl">${choice('', t('No group'), !g)}${groups().map(x => choice(x.id, x.name, !!g && g.id === x.id)).join('')}</div>${nameForm('newgroup', '', t('New group'))}`;
+    place(card, at);
+  }
+  function groupChosen() {
+    const range = after; after = null; closeCard();
+    if (!range || !range.startContainer.isConnected) return;
+    const s = getSelection(); s.removeAllRanges(); s.addRange(range); showBar();
+  }
+  function cardFor(id, edit) {      // edit: true to write the note, 'groups' to choose the item's groups
     const it = all().find(x => x.id === id); if (!it) return;
     closeCard(); hideBar();
     const at = drawn(id), anchorEl = at.find(x => x.matches('.mine-pin, .mine-bm')) || at[0];
     if (!anchorEl) return;
     card = document.createElement('div'); card.className = 'mine-card mine-ui'; card.dataset.id = id; card.dataset.orig = it.n || '';
+    const names = groups().filter(g => inGroup(it, g.id)).map(g => g.name);
     const head = t(it.k === 'b' ? 'Bookmark' : it.c === 'n' ? 'Note' : 'Highlight');
     card.innerHTML = `<div class="hd"><b>${head}</b>${it.ref ? ` · ${esc(it.ref)}` : ''}<button type="button" class="x" data-act="close" aria-label="${t('Close')}">×</button></div>` +
-      (edit ? `<textarea rows="4" placeholder="${t('Your note (only you can see it)')}">${esc(it.n || '')}</textarea><div class="row"><button type="button" class="btn sv" data-act="savenote">${t('Save note')}</button><button type="button" class="btn" data-act="cancel">${t('Cancel')}</button></div>`
-        : (it.n ? `<p class="nt">${esc(it.n)}</p>` : '') +
+      (edit === 'groups' ? `<div class="gl">${groups().map(g => choice(g.id, g.name, inGroup(it, g.id))).join('')}</div>${nameForm('newgroup', '', t('New group'))}<div class="row"><button type="button" class="btn" data-act="back">${t('Done')}</button></div>`
+        : edit ? `<textarea rows="4" placeholder="${t('Your note (only you can see it)')}">${esc(it.n || '')}</textarea><div class="row"><button type="button" class="btn sv" data-act="savenote">${t('Save note')}</button><button type="button" class="btn" data-act="cancel">${t('Cancel')}</button></div>`
+        : (it.n ? `<p class="nt">${esc(it.n)}</p>` : '') + (names.length ? `<p class="gs">${t(names.length > 1 ? 'In the groups: {0}' : 'In the group: {0}', names.map(esc).join(', '))}</p>` : '') +
           `<div class="row">${it.k === 'h' ? COLORS.map(([c, n]) => `<button type="button" class="sw mine-c-${c}${it.c === c ? ' on' : ''}" data-color="${c}" aria-label="${n}"></button>`).join('') : ''}` +
-          `<button type="button" class="btn" data-act="edit">${t(it.n ? 'Edit note' : 'Add note')}</button><button type="button" class="btn del" data-act="del">${t('Remove')}</button></div>`) +
+          `<button type="button" class="btn" data-act="edit">${t(it.n ? 'Edit note' : 'Add note')}</button><button type="button" class="btn" data-act="groups">${t('Groups')}</button><button type="button" class="btn del" data-act="del">${t('Remove')}</button></div>`) +
       `<p class="priv">${t('Saved only in this browser. No one else can see it.')}</p>`;
     const rects = anchorEl.getClientRects(); place(card, rects[rects.length - 1] || anchorEl.getBoundingClientRect());
-    if (edit) { const ta = card.querySelector('textarea'); ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); }
+    if (edit === true) { const ta = card.querySelector('textarea'); ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); }
   }
   // what was saved at a tapped place. A tap on a word beside the Hebrew or Greek tells about the word, highlighted or not (orig.js)
   const saved = t => t.closest('.mine-pin, .mine-bm') || (t.closest('.pairs:not(.unmatched) .pr .w, .pr .o') ? null : t.closest('mark.mine-hl'));
@@ -463,6 +524,7 @@
       else if (bb.dataset.act === 'note') { const it = make('h', {q: s.q, d: s.d, c: 'n', ref: s.ref, v: s.v, fresh: 1}); getSelection().removeAllRanges(); hideBar(); draw(); cardFor(it.id, true); }
       else if (bb.dataset.act === 'copy') copy(s.copy, 'Text copied', s.range);
       else if (bb.dataset.act === 'link') copy(s.link, 'Link copied', s.range);
+      else if (bb.dataset.act === 'group') chooseGroup(s.range);
       else if (bb.dataset.act === 'bm') { make('b', {q: s.q, d: s.d, ref: s.ref, v: s.v}); getSelection().removeAllRanges(); hideBar(); draw(); }
       return;
     }
@@ -473,10 +535,21 @@
     if (hit && !t.closest('a, sup.fn') && getSelection().isCollapsed) { e.preventDefault(); cardFor(hit.dataset.mine, false); return; }
     // the popover's buttons
     const cb = t.closest('.mine-card button');
+    if (cb && card && card.dataset.choose) {
+      if (cb.dataset.act === 'newgroup') {
+        const inp = card.querySelector('.gnew input'), g = addGroup(inp.value); if (!g) { inp.focus(); return; }
+        setCur(g.id);
+      } else if ('group' in cb.dataset) setCur(cb.dataset.group);
+      groupChosen(); return;
+    }
     if (cb && card) {
       const id = card.dataset.id; const it = all().find(x => x.id === id); if (!it) { closeCard(); return; }
       const a = cb.dataset.act;
       if (cb.dataset.color) { it.c = cb.dataset.color; put(it); draw(); cardFor(id, false); }
+      else if (cb.dataset.group) { setIn(it, cb.dataset.group, !inGroup(it, cb.dataset.group)); cardFor(id, 'groups'); }
+      else if (a === 'groups') cardFor(id, 'groups');
+      else if (a === 'back') cardFor(id, false);
+      else if (a === 'newgroup') { const inp = card.querySelector('.gnew input'), g = addGroup(inp.value); if (!g) { inp.focus(); return; } setIn(it, g.id, true); cardFor(id, 'groups'); }
       else if (a === 'close') closeCard();
       else if (a === 'edit') cardFor(id, true);
       else if (a === 'del') { drop(id); closeCard(); draw(); }
@@ -490,6 +563,7 @@
     if (e.target.closest && e.target.closest('.mine-ui')) {
       e.stopPropagation();
       if (e.key === 'Escape') closeCard();
+      if (e.key === 'Enter' && e.target.matches('.gnew input') && !e.isComposing) { e.preventDefault(); e.target.nextElementSibling.click(); return; }
       if (e.key === 'Enter' && (e.metaKey || e.ctrlKey) && card) { const b = card.querySelector('[data-act="savenote"]'); if (b) b.click(); }
       return;
     }
@@ -498,53 +572,109 @@
 
   // ---------- "My Notes": the list of everything saved, on the home page ----------
   const panel = document.querySelector('.mine-home');   // null on every other page
-  let tab = 'all';
+  let tab = 'all', view = cur() ? cur().id : '', form = '', said = '';      // the kind and the group shown ('' is everything); form: new, rename, delete or pick
   function snippet(s, n) { s = s.replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n).replace(/\s\S*$/, '') + '…' : s; }
   function renderPanel() {
     if (!panel) return;
-    const items = all();
+    const gs = groups(), g = gs.find(x => x.id === view) || null, now = cur(), every = all();
+    if (!g) { view = ''; if (form !== 'new') form = ''; }
+    const pick = form === 'pick', items = g && !pick ? every.filter(x => inGroup(x, g.id)) : every;
     const kinds = {all: () => true, bm: x => x.k === 'p' || x.k === 'b', hl: x => x.k === 'h' && x.c !== 'n', nt: x => !!x.n};
     const shown = items.filter(kinds[tab]);
-    const groups = new Map();
-    shown.sort((a, b) => b.t - a.t).forEach(x => { if (!groups.has(x.u)) groups.set(x.u, []); groups.get(x.u).push(x); });
+    const pages = new Map();
+    shown.sort((a, b) => b.t - a.t).forEach(x => { if (!pages.has(x.u)) pages.set(x.u, []); pages.get(x.u).push(x); });
     const cnt = k => items.filter(kinds[k]).length;
     const tabs = [['all', 'All'], ['bm', 'Bookmarks'], ['hl', 'Highlights'], ['nt', 'Notes']].map(([k, n]) => `<button type="button" role="tab" aria-selected="${tab === k}" data-tab="${k}">${n} <small>${cnt(k)}</small></button>`).join('');
-    const list = groups.size ? [...groups].map(([u, xs]) => `<section><h3><a href="${esc(href(u))}">${esc(xs[0].ti || u)}</a></h3><ul>${xs.map(x => row(x)).join('')}</ul></section>`).join('')
-      : `<p class="empty">${items.length ? 'Nothing here yet.' : 'Select any words in Scripture or an article to highlight them, write a note on them, or bookmark that line. Use the bookmark button above a page\u2019s title to save the whole page.'}</p>`;
+    const list = pages.size ? [...pages].map(([u, xs]) => `<section><h3><a href="${esc(href(u))}">${esc(xs[0].ti || u)}</a></h3><ul>${xs.map(x => row(x, pick ? 'pick' : view, g && inGroup(x, g.id))).join('')}</ul></section>`).join('')
+      : `<p class="empty">${items.length ? 'Nothing here yet.' : g && every.length ? 'This group is empty. ' + (now && now.id === g.id ? 'What you save from now on goes into it.' : '') : 'Select any words in Scripture or an article to highlight them, write a note on them, or bookmark that line. Use the bookmark button above a page\u2019s title to save the whole page.'}</p>`;
+    const btn = (act, label, cls) => `<button type="button" class="btn${cls || ''}" data-act="${act}">${label}</button>`;
+    const bar = gs.length ? `<select aria-label="Group">${[['', 'Everything', every.length], ...gs.map(x => [x.id, x.name, every.filter(i => inGroup(i, x.id)).length])].map(([id, n, k]) => `<option value="${esc(id)}"${id === view ? ' selected' : ''}>${esc(n)} (${k})</option>`).join('')}</select>` : '';
+    const top = form === 'new' ? nameForm('makegroup', '', 'Make group') + btn('noform', 'Cancel')
+      : form === 'rename' ? nameForm('namegroup', g.name, 'Save name') + btn('noform', 'Cancel')
+      : form === 'delete' ? `<p>Delete the group “${esc(g.name)}”? Only the group goes. What is in it stays under Everything.</p>${btn('dropgroup', 'Delete group', ' del')}${btn('noform', 'Keep it')}`
+      : pick ? `<p>Tap what belongs in “${esc(g.name)}”.</p>${btn('noform', 'Done', ' sv')}`
+      : bar + btn('new', 'New group') + (g ? btn('pick', 'Add saved notes') + btn('rename', 'Rename') + btn('delete', 'Delete') : '');
+    // where new things go, said wherever it matters
+    const ln = (act, label) => `<button type="button" class="ln" data-act="${act}">${label}</button>`;
+    const goes = form ? '' : now ? `<p class="now">New notes, highlights and bookmarks go into ${g && g.id === now.id ? 'this group' : `“${esc(now.name)}”`}. ${g && g.id !== now.id ? ln('here', 'Use this group instead') : ln('stop', 'Stop')}</p>`
+      : g ? `<p class="now">${ln('here', 'Save new notes in this group')}</p>` : '';
     panel.innerHTML = `<h2>My Notes</h2>
+      <div class="grp">${top}</div>${goes}
       <div class="tabs" role="tablist">${tabs}</div><div class="list">${list}</div>
-      <div class="ft"><button type="button" class="btn" data-act="export"${items.length ? '' : ' disabled'}>Download backup</button><label class="btn">Restore backup<input type="file" accept="application/json,.json" hidden></label><span class="msg" aria-live="polite"></span></div>
+      <div class="ft"><button type="button" class="btn" data-act="export"${every.length || gs.length ? '' : ' disabled'}>Download backup</button><label class="btn">Restore backup<input type="file" accept="application/json,.json" hidden></label><span class="msg" aria-live="polite">${esc(said)}</span></div>
       <p class="priv">Your bookmarks, highlights and notes are saved only in this browser on this device. No one else can see them. To keep them safe or move them to another device, download a backup.</p>`;
+    said = '';
+    const inp = panel.querySelector('.gnew input'); if (inp) { inp.focus(); inp.select(); }
+  }
+  // the buttons about groups; true when it was one of them
+  function groupAct(act) {
+    const name = () => panel.querySelector('.gnew input').value;
+    if (['new', 'rename', 'delete', 'pick'].includes(act)) { form = act; if (act === 'pick') tab = 'all'; }
+    else if (act === 'noform') form = '';
+    else if (act === 'makegroup') { const g = addGroup(name()); if (!g) { panel.querySelector('.gnew input').focus(); return true; } setCur(g.id); view = g.id; form = ''; tab = 'all'; }
+    else if (act === 'namegroup') {
+      const n = name().replace(/\s+/g, ' ').trim(), a = groups();
+      if (!n) { panel.querySelector('.gnew input').focus(); return true; }
+      if (a.some(g => g.id !== view && sameName(g.name, n))) said = 'Another group already has that name.';
+      else { a.find(g => g.id === view).name = n; save(a, GROUPS); form = ''; }
+    }
+    else if (act === 'dropgroup') {
+      const id = view;
+      if (save(groups().filter(g => g.id !== id), GROUPS)) { save(all().map(x => { if (x.g) { x.g = x.g.filter(i => i !== id); if (!x.g.length) delete x.g; } return x; })); if (!cur()) setCur(''); }
+      view = form = '';
+    }
+    else if (act === 'stop') setCur('');
+    else if (act === 'here') setCur(view);
+    else return false;
+    renderPanel(); return true;
   }
   document.addEventListener('click', e => {
     if (!panel || !panel.contains(e.target)) return;
     const t = e.target;
     const tb = t.closest('[data-tab]'); if (tb) { tab = tb.dataset.tab; renderPanel(); return; }
-    const dr = t.closest('[data-drop]'); if (dr) { drop(dr.dataset.drop); renderPanel(); draw(); return; }
+    const ga = t.closest('[data-act]'); if (ga && groupAct(ga.dataset.act)) return;
+    const pk = t.closest('[data-pick]');
+    if (pk) {
+      const id = pk.dataset.pick, it = all().find(x => x.id === id); if (it) setIn(it, view, !inGroup(it, view));
+      renderPanel(); const again = panel.querySelector(`[data-pick="${CSS.escape(id)}"]`); if (again) again.focus({preventScroll: true}); return;
+    }
+    // in a group, × takes the thing out of that group and never deletes it
+    const dr = t.closest('[data-drop]'); if (dr) { const it = view && all().find(x => x.id === dr.dataset.drop); if (it) { setIn(it, view, false); said = 'Taken out of this group. It is still under Everything.'; } else drop(dr.dataset.drop); renderPanel(); draw(); return; }
     const go = t.closest('a[data-go]');
     if (go) {
       try { sessionStorage.setItem('ghw-mine-go', go.dataset.go); } catch (err) {}
       return;
     }
     if (t.closest('[data-act="export"]')) {
-      const blob = new Blob([JSON.stringify({site: 'holygods.org', saved: new Date().toISOString(), items: all()}, null, 1)], {type: 'application/json'});
+      const blob = new Blob([JSON.stringify({site: 'holygods.org', saved: new Date().toISOString(), groups: groups(), items: all()}, null, 1)], {type: 'application/json'});
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'holygods-my-notes-' + new Date().toISOString().slice(0, 10) + '.json';
       document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
     }
   });
   document.addEventListener('change', e => {
+    if (panel && e.target.matches('.mine-home .grp select')) { view = e.target.value; renderPanel(); panel.querySelector('.grp select').focus({preventScroll: true}); return; }
     if (!panel || !e.target.matches('.mine-home input[type=file]')) return;
     const f = e.target.files[0]; if (!f) return;
     f.text().then(s => {
       const d = JSON.parse(s); const inc = (Array.isArray(d) ? d : d.items || []).filter(x => x && x.id && x.k && x.u);
-      const have = all(); const ids = new Set(have.map(x => x.id)); const add = inc.filter(x => !ids.has(x.id));
+      // its groups come too; one with the name of a group already here becomes that group
+      const mine = groups(), id = {}, fresh = [];
+      (Array.isArray(d.groups) ? d.groups : []).filter(g => g && g.id && g.name).forEach(g => {
+        const had = mine.find(x => x.id === g.id) || mine.find(x => sameName(x.name, String(g.name)));
+        id[g.id] = had ? had.id : g.id; if (!had) { const n = {id: g.id, name: String(g.name), t: +g.t || Date.now()}; mine.push(n); fresh.push(n); }
+      });
+      if (fresh.length) save(mine, GROUPS);
+      inc.forEach(x => { const g = [...new Set((Array.isArray(x.g) ? x.g : []).map(i => id[i]).filter(Boolean))]; if (g.length) x.g = g; else delete x.g; });
+      const have = all(), byId = new Map(have.map(x => [x.id, x])); const add = inc.filter(x => !byId.has(x.id));
+      let more = fresh.length;
+      inc.forEach(x => { const h = byId.get(x.id); if (h && x.g) x.g.forEach(i => { if (!inGroup(h, i)) { h.g = (h.g || []).concat(i); more++; } }); });
       save(have.concat(add)); renderPanel(); draw();
-      panel.querySelector('.msg').textContent = add.length ? `Restored ${add.length} item${add.length === 1 ? '' : 's'}.` : 'Everything in that backup is already here.';
+      panel.querySelector('.msg').textContent = more && !add.length ? 'Restored the groups.' : add.length ? `Restored ${add.length} item${add.length === 1 ? '' : 's'}.` : 'Everything in that backup is already here.';
     }).catch(() => { panel.querySelector('.msg').textContent = 'That file is not a backup from this site.'; });
   });
   window.addEventListener('hashchange', () => { closeCard(); hideBar(); });
   const redraw = () => { draw(); renderPanel(); };
-  window.addEventListener('storage', e => { if (e.key === KEY) redraw(); });
+  window.addEventListener('storage', e => { if ([KEY, GROUPS, CUR].includes(e.key)) redraw(); });
   window.addEventListener('pageshow', e => { if (e.persisted) redraw(); });   // Back can show a page as it was before a change
 
   // ---------- header link and styles ----------
@@ -565,6 +695,15 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 @media(hover:hover){.mine-bar .ib:hover{background:var(--chip)}}
 .mine-bar .pb-tip.up{top:auto;bottom:calc(100% + 6px)}
 .mine-ui .sw:hover{border-color:var(--acc)}
+.mine-bar .gb{flex:1 0 100%;width:0;min-height:30px;padding:2px 6px 0;border:0;border-top:1px solid var(--rule);background:none;color:var(--acc);font:600 14px/1.4 var(--ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}.mine-bar .gb[hidden]{display:none}
+.mine-ui .ck{flex:none;display:grid;place-items:center;width:20px;height:20px;border:1px solid var(--mute);border-radius:5px;color:var(--paper)}.mine-ui .ck svg{width:16px;height:16px}
+.mine-ui [aria-pressed=true]>.ck{background:var(--acc);border-color:var(--acc)}
+.mine-card .gl{margin-top:6px;max-height:min(230px,40vh);overflow:auto}
+.mine-card .gc{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:4px;border:0;border-bottom:1px solid var(--chip);background:none;color:var(--ink);text-align:left;overflow-wrap:anywhere;cursor:pointer}
+.mine-card .gs{margin:8px 0 0;color:var(--mute);overflow-wrap:anywhere}
+.mine-ui .gnew{display:flex;gap:6px;flex:1 1 280px;margin:0}.mine-card .gnew{margin-top:10px}
+.mine-ui .gnew input{flex:1;height:40px;padding:0 10px;border:1px solid var(--rule);border-radius:var(--r);background:light-dark(#fff,var(--bg));color:var(--ink);font:16px/1.4 var(--ui)}
+.mine-ui .gnew .btn{flex:none;min-height:40px}
 .mine-bar.dock{position:fixed;width:max-content}
 .mine-card{width:min(340px,calc(100vw - 16px));padding:10px 12px}
 .mine-card .hd{display:flex;align-items:center;gap:4px;color:var(--mute)}.mine-card .hd b{color:var(--ink)}
@@ -572,10 +711,16 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-card .nt{margin:8px 0;white-space:pre-wrap;font:16px/1.5 var(--text)}
 .mine-card textarea{width:100%;margin:8px 0;padding:8px;border:1px solid var(--rule);border-radius:var(--r);font:16px/1.5 var(--text);background:light-dark(#fff,var(--bg));resize:vertical}
 .mine-card .row{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:6px}.mine-card .btn{min-height:32px;padding:0 11px;font-size:15px}
-.mine-card .btn.sv{background:var(--acc);color:var(--paper);border-color:var(--acc)}.mine-card .del{color:var(--acc2)}
+.mine-ui .btn.sv{background:var(--acc);color:var(--paper);border-color:var(--acc)}.mine-ui .del{color:var(--acc2)}
 .mine-ui .priv{margin:8px 0 0;font-size:13px;color:var(--mute)}
 .mine-home{margin:34px 0 24px;font:16px/1.45 var(--ui)}
 .mine-home h2{margin:0;text-align:center;font:300 30px/1.2 var(--title);letter-spacing:.02em}
+.mine-home .grp{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:14px}
+.mine-home .grp .btn{min-height:40px;font-size:15px}.mine-home .grp>p{flex:1 1 100%;margin:0;text-align:center;overflow-wrap:anywhere}
+.mine-home select{flex:0 1 auto;max-width:100%;height:40px;padding:0 8px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink);font:600 16px/1.3 var(--ui);text-overflow:ellipsis}
+.mine-home .now{margin:10px 0 0;text-align:center;font-size:15px;color:var(--mute);overflow-wrap:anywhere}
+.mine-home .ln{border:0;background:none;padding:6px 4px;color:var(--acc);font:600 15px/1.4 var(--ui);cursor:pointer}
+.mine-home .pk{flex:1;display:flex;gap:10px;padding:9px 0;border:0;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
 .mine-home .tabs{display:flex;justify-content:center;gap:4px;margin-top:8px;border-bottom:1px solid var(--rule)}
 .mine-home .tabs button{white-space:nowrap;border:0;background:none;padding:7px 9px;color:var(--mute);font:600 16px/1.45 var(--ui);border-bottom:3px solid transparent;cursor:pointer}
 .mine-home .tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--acc2)}.mine-home .tabs small{font-weight:400}
