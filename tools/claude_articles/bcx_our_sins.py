@@ -60,7 +60,7 @@ P('Of that verse "Tract 9" says that ' + inl('T9', 'This could simply mean that 
 H('V', 'The Lamb Of God Who Removes The Sin Of The World')
 P('To get around John the Baptist, "Tract 9" goes to the Greek. It says that the word for "take away" in John 1:29 ' + inl('T9', 'is a form of anaphero', words='which is a form of anaphero') + ', to carry up, and so,')
 Q(say('T9', 'it could also be saying that he is not taking away our sin but being sacrificed on the altar of our sin.', who=''))
-P('That is the opposite of what John said. And the Greek is wrong. The word in John 1:29 is not a form of <i>anapherô</i>. It is from <i>airô</i>, and it is what Joshua said at the tomb of Lazarus, "Remove the stone" (John 11:39). When they had done it, the stone was not there anymore. John says it once more in his letter: "that one was manifested so that he might remove our sins" (1 John 3:5).')
+P('That is the opposite of what John said, and "Tract 9" is mistaken about the Greek. The word in John 1:29 is not a form of <i>anapherô</i>. It is from <i>airô</i>, and it is what Joshua said at the tomb of Lazarus, "Remove the stone" (John 11:39). When they had done it, the stone was not there anymore. John says it once more in his letter: "that one was manifested so that he might remove our sins" (1 John 3:5).')
 P('<i>Anapherô</i> is in 1 Peter 2:24 and Hebrews 9:28, and it does mean to bear up. What He bore up, on the tree, in His body, was "our sins." To say that He only carried ' + inl('T9', 'the weight of our sinful condition', words='carrying the weight of our sinful condition') + ' is to put other words where God put those.')
 
 H('VI', '"Covenant Language, Not Transference Language"')
