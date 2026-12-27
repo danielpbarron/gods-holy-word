@@ -1060,6 +1060,40 @@ footer{background:#2a141f;color:#fbeed2;padding:28px 20px 46px;display:grid;gap:
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---------- 23 Sodom and Gomorrah (Daniel 2026-12-27: "a sodom and gomorrah themed tract"), Genesis 19 in order: the evening at the gate, the blind men at
+# the door, the messengers leading Lot out at dawn, the fire, the pillar of salt, and the smoke Abraham saw. A few hard colors and slanted lettering,
+# like an old disaster film poster; that the look is a film's is not to make a story of it: it happened. Drawings in tract_sodom.py.
+import tract_sodom as so
+LIB={}
+fires=lambda y,h,k=0:so.flames(2+k,y,h,so.RED)+so.flames(5+k,y+8,h*.66,so.ORANGE)+so.flames(6+k,y+18,h*.38,so.SULFUR)
+first=dstrip(so.C(560,190,86,'#fff0a8')+so.town(8,300,'#b5501f','#7a2a12','#ffe98a',low=344,k=1.05)+so.P('#7a2a12','M-900 322H1800V344H-900Z')+hp(so.gate('#c9622a','#7a2a12','#3a140c'),392,328,1.02)+''.join(hp(so.man(so.INK,1,(18,-44),(-14,-40)),x,334,1.02,-1) for x in (560,622)),340)
+second=dstrip(so.town(21,250,'#231a2a','#120a0a','#ffb52e',low=344,k=1.1)+so.P('#120a0a','M-900 318H1800V344H-900Z')+hp(so.door('#5a3a3a','#2a1616','#ffd21f'),450,324,1.12)+''.join(hp(so.man('#000',1,(a,b),(a-10,b+16)),x,334+i%3*3,1.02+i%2*.08,k) for i,(x,k,a,b) in enumerate(((372,1,30,-76),(326,1,34,-60),(282,1,26,-84),(236,-1,32,-66),(528,-1,30,-70),(574,-1,34,-56),(622,-1,26,-82),(668,1,32,-62),(180,1,34,-74),(130,-1,30,-58),(724,-1,32,-72),(780,1,28,-80),(840,-1,34,-60),(70,1,30,-70)))),340)
+dawn=dstrip('<rect x="-900" width="2700" height="304" fill="url(#dn)"/>'+so.C(716,236,100,'#ffd21f')+so.C(716,236,78,'#fff0a8')+so.town(31,250,'#4a1510','#2a0b09','#ff7a12',-900,250,low=304)+so.P('#6b1c12','M-900 304V272H200Q420 262 640 274T1300 210L1500 150L1650 180L1800 120V304Z')+so.P('#2a0b09','M-900 304V288Q100 278 460 288T1800 280V304Z')+hp(so.led_out(so.SALT,so.INK),432,290,.94),302)
+third=dstrip(so.hail(9,40,20,250)+so.town(14,308,'#1d0b0a','#000000','#ffd21f',low=360,broken=True)+fires(330,150),340)
+pillar=dstrip(''.join(hp(so.billow(230,40,k,'#8a1a10','#4a0d0a','#d3200f'),x,250,1) for k,x in enumerate((-640,-380,-120,120,720,960,1230,1500)))+so.town(17,240,'#2a0b09','#120a0a','#ff7a12',low=304,k=.62,broken=True)+so.flames(3,250,54,so.ORANGE,step=34)+so.flames(8,254,30,so.SULFUR,step=26)+so.P('#120a0a','M-900 304V268Q-200 246 450 270T1800 262V304Z')+hp(so.salt(),430,282,1.32),302)
+fourth=dstrip(''.join(hp(once(so.billow,280,56,k%3+1,'#5d5551','#37302e','#8d827c'),x,286,s) for k,(x,s) in enumerate(((-760,1),(-540,.8),(-300,1.05),(-60,.85),(120,.95),(330,1.05),(560,.8),(760,1),(1000,.9),(1240,1.05),(1500,.85),(1700,1))))+so.town(23,290,'#37302e','#231d1c','#ff7a12',low=344,k=.5,broken=True)+so.P('#231d1c','M-900 344V318Q100 300 420 316L520 300L640 262L760 250L860 262Q1100 312 1800 304V344Z'.replace('L640 262L760 250L860 262','L600 268L700 262L800 270'))+hp(so.man('#0d0807',1,(26,-52),(-12,-34))+so.L('M27 -62L25 -1','#0d0807',4),604,270,1.02,-1),340)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':dawn,'he-is-holy-gods':pillar})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs><circle cx="450" cy="470" r="460" fill="url(#hot)"/>'+so.hail(4,44,-330,330)+''.join(so.comet(*q) for q in ((372,196,300,30),(560,120,230,20),(640,300,260,24)))
+  +''.join(hp(so.billow(330,44,k,'#5a1410','#35090a','#8f2416'),x,400,1) for k,x in enumerate((-560,-240,40,700,1010,1340)))+so.town(4,430,'#260c0b','#120506','#ffd21f',low=660,k=1.05,broken=True)+fires(500,190)
+  +so.P('#0d0606','M-900 660V600Q100 540 450 572T1800 540V660Z')+hp(so.salt(),296,596,.72)+hp(so.man('#0d0606',1,(30,-52),(-24,-44)),640,570,1.06)+hp(so.man('#0d0606',1,(30,-50),(-20,-40),woman=True,skirt=2),574,574,.92)+hp(so.man('#0d0606',1,(30,-50),(-20,-40),woman=True,skirt=2),516,576,.9)+'</svg>').replace('@@',so.DEFS+onlib()[6:-7])
+page('sodom','family=Rubik+Dirt&family=Barlow+Condensed:wght@800&family=Barlow:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#120a0a;color:#120a0a;font:500 18.500px/1.42 Barlow,system-ui,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#210606,#4a0d0a 40%,#8f1c0e 75%);text-align:center;padding:6svh 10px 0}
+.scene{--k:min(72svh,700px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(25vw,15svh)/.92 "Rubik Dirt",Impact,sans-serif;color:#ffd21f;transform:rotate(-6deg) skewX(-7deg);text-shadow:1px 1px 0 #d3200f,2px 2px 0 #d3200f,3px 3px 0 #d3200f,4px 4px 0 #b3180b,5px 5px 0 #b3180b,6px 6px 0 #8f1308,7px 7px 0 #8f1308,9px 10px 0 #210606}h1 span{display:block}
+.say{position:relative;z-index:1;display:inline-block;background:#d3200f;color:#fff;padding:7px 14px 8px;margin:3.600svh -6px 0;font-size:clamp(15px,4.400vw,28px);line-height:1.2;transform:skewX(-7deg);box-shadow:5px 5px 0 #210606}.say>*{transform:skewX(7deg)}.say p+p{font-size:16.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--b:#120a0a;--t:#ffd21f}.l0{background:linear-gradient(#ff8f2a,#ffb52e 200px,#ffd21f 340px)}.l1{background:#120a0a;color:#f7f3ea;--b:#ffd21f;--t:#120a0a}.l2{background:linear-gradient(#3a0a08,#8f1c0e 240px,#ffd21f 341px,#ffd21f 342px,#d3200f 343px);color:#fff;--b:#120a0a;--t:#ffd21f}.l3{background:linear-gradient(#b8aea6,#d5cdc4 338px,#e9e3da);--b:#120a0a;--t:#f7f3ea}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:800 clamp(27px,7.600vw,34px)/1.02 "Barlow Condensed",Impact,sans-serif;letter-spacing:.01em;color:var(--t);background:var(--b);display:table;padding:7px 18px 9px 40px;margin:0 0 14px -22px;transform:skewX(-9deg);transform-origin:0 100%;text-wrap:balance}h2 a{display:block;transform:skewX(9deg)}
+.b>*+*{margin-top:12px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:22px;line-height:1.28}.plain{text-align:center;font-size:20px;background:#d3200f;color:#fff;padding:20px 20px 22px;margin:34px auto 6px;max-width:820px;transform:rotate(-1.200deg);box-shadow:7px 7px 0 #ffd21f}.plain ul{text-align:left}
+#beware{background:#120a0a;color:#f7f3ea;padding:26px 20px 30px;margin-top:44px;border:solid #d3200f;border-width:10px 0}#beware h2{display:block;font:400 clamp(56px,17.500vw,170px)/1 "Rubik Dirt",Impact,sans-serif;text-align:center;color:#ffd21f;background:none;margin:0 0 14px;padding:0;text-shadow:2px 2px 0 #d3200f,4px 4px 0 #d3200f,6px 6px 0 #8f1308}#beware .c{text-align:center}
+footer{background:#120a0a;color:#f7f3ea;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}h2{margin-left:-14px;padding-left:28px}body{font-size:20px}.cite{font-size:18px}h1{font-size:min(12.500vw,21svh);line-height:1;transform:rotate(-3deg) skewX(-7deg)}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:1svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 44px}#beware .b{max-width:44em;margin:auto}header{padding-top:4svh}.scene{--k:min(76svh,820px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
