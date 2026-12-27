@@ -18,6 +18,7 @@
 import glob, hashlib, html, json, os, re, subprocess, sys, urllib.parse
 from bs4 import BeautifulSoup
 import addresses, exact
+from articles_index import CLAUDE_HELD
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = os.path.normpath(os.path.join(HERE, '..', 'docs'))
@@ -35,6 +36,7 @@ EXTRA = ['home/index.html', 'english/index.html', 'about/index.html'] + [
 # Pages that are shared by hand but linked from nowhere yet: the Spanish pages (Daniel 2026-12-26: a link he pasted had no
 # preview) and the tract designs (tools/tracts.py; shared by QR code, their list linked from About). They get a picture and tags like any public page, and stay out of pages(), so out of the sitemap.
 UNLINKED = ['espanol', 'tract']
+# Claude's articles taken off the Articles list until Daniel has checked them (articles_index.py) keep their pictures too.
 
 BLOCK = re.compile(r'<!--lp-->.*?<!--/lp-->\n?', re.S)
 OLD_TAGS = re.compile(r'<meta (?:property="og:|name="twitter:)[^>]*>\n?')
@@ -75,7 +77,8 @@ def unlinked():
     for top in UNLINKED:
         found = [os.path.relpath(f, D) for f in glob.glob(f'{D}/{top}/**/index.html', recursive=True)]
         out += [p for p in sorted(found, key=num) if not REFRESH.search(read(p)[:3000])]
-    return out
+    held = [os.path.normpath(os.path.join('atc', u, 'index.html')) for arts in CLAUDE_HELD.values() for u, _ in arts]
+    return out + [p for p in held if p not in pages()]
 
 
 def previewed():
