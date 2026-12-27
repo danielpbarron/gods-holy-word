@@ -93,8 +93,7 @@ shares their addresses by hand, and still are not in the sitemap. The same goes 
 **Claude's articles and the Articles list.** On December 27, 2026 Daniel took all of them off the list until he has checked every
 quote against its source. To put one back: add its address to `CHECKED` in `tools/articles_index.py`, run
 `python3 tools/articles_index.py refresh`, then the steps above. The home page, the search, the sitemap and the files for AI follow
-the list by themselves. When the first one goes back, put back the words about Claude's articles on the About page ("The list also has
-articles written by Claude, marked "(by Claude)".") and the welcome page ("Darwin's articles and Claude's").
+the list by themselves.
 
 ## The tract designs (`tract/`)
 

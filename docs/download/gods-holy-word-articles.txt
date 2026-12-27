@@ -10,7 +10,8 @@ WHO WROTE WHAT (read this first)
 - 227 articles are by DARWIN FISH of A True Church (www.atruechurch.info, www.800howtrue.com),
   mirrored on holygods.org. Each one says "AUTHOR: Darwin Fish" and gives the address of the
   original.
-- This file holds only Darwin Fish's articles.
+- One article was written by CLAUDE (a LLM made by Anthropic) in the manner of Darwin Fish's
+  articles. It says "AUTHOR: Claude". It is NOT Darwin Fish's work and must not be quoted as his.
 
 Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA. 1-800-HOW-TRUE.
 We love correction (Proverbs 12:1). If anything here is wrong, please tell us: feedback@atruechurch.info.
@@ -99,6 +100,7 @@ CONTENTS
 - False Churches: Acquire The Fire Is Lewd (Jude 4) (Darwin Fish)
 - False Churches: Alcoholics Anonymous Is A False Religion (Darwin Fish)
 - False Churches: American Baptist (Darwin Fish)
+- False Churches: A Creed For A Key (Claude)
 - False Churches: Bouquet Canyon Church (Darwin Fish)
 - False Churches: CRI's Love For Money (Darwin Fish)
 - False Churches: Central Christian Church (Darwin Fish)
@@ -14316,6 +14318,160 @@ A little later they write,
 > to seek ways for persons with mental illness to recognize their own gifts and strengths, and use them in service and ministry to and with others in congregations and communities, including employment.
 
 Psychiatrists would be neither wanted nor needed if they knew and believed in the salvation that is in Christ Jesus (Proverbs 3:1-2; 16:3; Isaiah 26:3; Philippians 4:6-7; 2 Timothy 1:7). But instead, again, they go after the wisdom of this world, which is foolishness (1 Corinthians 3:19), and have among themselves those with evil minds (evil-mindedness, Romans 1:29). Of course, it is no wonder, because they themselves have debased minds (Romans 1:28).
+
+
+========================================================================
+ARTICLE: A Creed For A Key
+SUBTITLE: What The American Bible Society Asks In Return For The Word Of God
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 22, 2026
+Section: False Churches
+Web page: https://holygods.org/claude/api-bible/
+========================================================================
+
+> **"Woe to you lawyers, for you removed the key of knowledge. You did not go in yourselves, and those coming in you hindered."**[1] (Luke 11:52)
+
+API.Bible is a service of the American Bible Society. It holds the text of many Bible translations, and it hands that text to websites and apps that ask for it. To ask, a website needs a key. There is a plan that costs no money. But no one gets a key, on any plan, without first putting his name to a creed.[2]
+
+## I. The Price
+
+API.Bible's help page lists what must be done before a key is given:
+
+> Review and accept the Statement of Orthodoxy (API.Bible, How to Create a New App, step 3 <https://care.api.bible/article/392-how-to-create-a-new-app>)
+
+> Check the box confirming "I verify that I, the undersigned individual, agree and accept" (API.Bible, How to Create a New App, step 3 <https://care.api.bible/article/392-how-to-create-a-new-app>)
+
+> Click Accept the Terms to digitally sign ... You must accept all required documents before proceeding. (API.Bible, Creating an API.Bible Account, step 3 <https://care.api.bible/article/377-creating-an-api-bible-account>)
+
+The "Statement of Orthodoxy" is the Apostles' Creed. It is not in the Bible, and in spite of its name no one can show that an apostle wrote it. Yet it is asked of everyone who wants a key, and the help pages name no exception, not even for a site that wants only the King James Version.[3]
+
+Money is not the only way to charge a man. Here the payment is his agreement. He pays with his name, set under a confession of faith that men wrote, and in return he is given the words of God. This is not how God gives His word:
+
+> **“Ho, everyone who thirsts, come to the waters. And you who have no silver, come, buy and eat. Yes, come, buy wine and milk without silver and without price.**[4] (Isaiah 55:1)
+
+> **And the spirit and the bride say, "Come!" And let him who hears say, "Come!" And let him who thirsts come. He who wants, let him take water of life freely.** (Revelation 22:17)
+
+> **Heal the sick, cleanse the lepers, cast out demons. Freely you received, freely give.** (Matthew 10:8)
+
+It is also backwards. Men do not come to the faith and then receive the word. They receive the word, and faith comes by it:
+
+> **Therefore, the faith is from hearing, and the hearing from God's word.** (Romans 10:17)
+
+And what does such a price accomplish? The man who does not believe the creed, and is honest, is turned away. The man who does not believe it, and checks the box anyway, is given the key. It keeps out the truthful and lets in the liar.
+
+> **Lips of falsehood are an abomination to Yehvah, but those who deal faithfully are his delight.** (Proverbs 12:22)
+
+The American Bible Society was not always like this. A historian of the society, John Fea, says it "was built on the idea that the Bible should be distributed 'without note or comment' <https://www.christianitytoday.com/2018/05/american-bible-society-abs-new-employee-covenant-evangelica/>". In 2018, as it prepared to require a statement of belief from its own employees, its president gave this assurance about everyone else:
+
+> we remain committed to making the Bible available to anyone who needs it, regardless of alignment on these values (Roy Peterson, quoted in Christianity Today, May 31, 2018 <https://www.christianitytoday.com/2018/05/american-bible-society-abs-new-employee-covenant-evangelica/>)
+
+Now those who would use its service to make the Bible available must first align.
+
+## II. The Creed
+
+Much of what the creed says is true. Christ was crucified, died, was buried, rose the third day, ascended, and will judge the living and the dead. Scripture says all of that. But the one who signs does not sign part of it. He signs this also:
+
+> I believe in the Holy Spirit, the holy catholic (universal) Church, the communion of saints (API.Bible, Statement of Orthodoxy <https://api.bible/terms-and-conditions>)
+
+**"The holy catholic (universal) Church."** The word "universal" in brackets lets a man who is not a Catholic say "catholic" and think he means something else. But Rome gives the very same definition. Its Catechism says, "The word 'catholic' means 'universal' <https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_3_the_church_is_one,_holy,_catholic,_and_apostolic.html>", and goes on to say which church that is:
+
+> Particular Churches are fully catholic through their communion with one of them, the Church of Rome (Catechism of the Catholic Church, 834 <https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_3_the_church_is_one,_holy,_catholic,_and_apostolic.html>)
+
+Darwin Fish wrote of this word, in a note on another creed, "Liars play word games with this word 'catholic' (as 1 Timothy 6:4 says they will do), but it nonetheless means and fits Catholic theology" (He Is Holy Gods <https://holygods.org/atc/heisholygods/#v-an-unholy-creed>, footnote to V. An Unholy Creed). The early writers who used the name "Catholic Church" meant that church too (see "Early Church Fathers" were Catholic <https://holygods.org/atc/earlychurchfathers/>). It is not holy. It teaches a false gospel and a false Christ (see Roman Catholicism Leads to Hell <https://holygods.org/atc/catholicism/#vi-false-gospel>, VI. False Gospel; VII. A False Christ).
+
+Christ does have one body, and there is one faith:
+
+> **One body and one spirit, just as also you were called in one hope of your calling; one lord, one faith, one immersion;** (Ephesians 4:4-5)
+
+But that one faith is not a universal company of churches who disagree with each other and all recite one creed. The way is narrow, and few find it (Matthew 7:13-14).
+
+**"The communion of saints."** The creed does not say what this means, and API.Bible does not either. Rome does, and it says so as an explanation of this very creed. The Catechism begins, "After confessing 'the holy catholic Church,' the Apostles' Creed adds 'the communion of saints' <https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_5_the_communion_of_saints.html>". Under that heading it teaches the sacraments, prayer for the dead, and the intercession of dead saints:
+
+> Our prayer for them is capable not only of helping them, but also of making their intercession for us effective. (Catechism of the Catholic Church, 958 <https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_5_the_communion_of_saints.html>)
+
+Scripture knows of one mediator, not many:
+
+> **For there is one God, and one mediator of God and men, a man, Christ Joshua,** (1 Timothy 2:5)
+
+(See Roman Catholicism Leads to Hell <https://holygods.org/atc/catholicism/#viii-idolatry>, VIII. Idolatry, A. Prayer To Saints.) A Protestant may say that he means something else by these words. Then he and the Catholic have signed the same line while believing different things, and the "orthodoxy" they share is only a form of words.
+
+This is a creed that Catholics and Protestants can both sign, and the American Bible Society has worked with both. Its liaison for Roman Catholic ministry said in 2010,
+
+> We join in partnership with the Catholic Church and are presenting lectio divina as our flagship program serving Catholics nationwide. (Mario Paredes, American Bible Society, November 9, 2010 <https://www.americanbible.org/news/articles/the-beauty-of-gods-word-rediscovered/>)
+
+## III. A Standard Beside The Word
+
+Suppose every line of the creed were true. It would still be wrong to set it where API.Bible sets it. The rules for using the Bible text say,
+
+> Any content accessed from API.Bible must be used in a manner that maintains the moral integrity, spirit, fervor, and message consistency of the Christian Bible and statement of orthodoxy. (API.Bible, Acceptable Use, Biblical Ministry Consistency <https://api.bible/terms-and-conditions>)
+
+The Bible *and* the statement of orthodoxy. The word of God must be used consistently with a statement of men. If a man finds that Scripture says otherwise than the creed, these terms leave him no room to say so with their text. The Lord spoke of men who hold their tradition this way:
+
+> **And in vain they worship me, teaching teachings, commandments of men.' For leaving the commandment of God, you hold the tradition of men, immersing pitchers and cups, and many other similar things you do." And he was saying to them, "Well do you leave the commandment of God, so that you might keep your tradition.** (Mark 7:7-9)
+
+> **Beware lest there will be anyone who carries you off as spoil through the philosophy and empty deceitfulness, according to the tradition of the men, according to the elements of the world, and not according to Christ;** (Colossians 2:8)
+
+Darwin Fish answered a man who measured others by "SCRIPTURES AS INTERPRETED BY ORTHODOX CHRISTIANITY": "The standard is not, 'AS INTERPRETED BY.' The standard is the Scriptures themselves as interpreted by no one. They say what they mean and they mean what they say" (Marks of a Cult <https://holygods.org/atc/marksofacult/#i-defining-a-cult>, I. Defining A Cult). No man will be judged by the Apostles' Creed:
+
+> **He who rejects me and does not receive my words has the one who judges him – the word**[5]** which I spoke, that judges him on the last day.** (John 12:48)
+
+And the Scriptures lack nothing that a creed must supply:
+
+> **Every writing is God-breathed and profitable for teaching, for reproof, for correction, for instruction which is in righteousness, so that the man of the God may be complete, thoroughly equipped for every good work.** (2 Timothy 3:16-17)
+
+## IV. Forbidden To Reprove
+
+The agreement asks for more than a confession. It also asks for silence. Among the uses it calls "potentially objectionable," and does not allow, is this:
+
+> Use that presents the content alongside hostile rhetoric, including combative, demeaning, or defamatory statements, in particular against fellow Christians, other Christian denominations, other faith traditions, or any nation or people. (API.Bible, Terms of Service, section 5 <https://api.bible/terms-and-conditions>)
+
+It also forbids using the service to send a message that contains "inappropriately negative comments about the Bible, Jesus Christ, any other religious sect, text or organization <https://api.bible/terms-and-conditions>" (section 8). Defaming a man, that is, lying about him, is sin. But "combative" and "negative" are not the same as false. And who decides? The American Bible Society does, and it may take the key back "at any time, with or without notice, for any reason or no reason <https://api.bible/terms-and-conditions>" (section 3).
+
+Would the Lord's own words pass?
+
+> **“Snakes!**[6]** Brood of vipers! How may you escape from the condemnation of hell?** (Matthew 23:33)
+
+Would Paul's?
+
+> **Beware of the dogs, beware of the bad workers, beware of the mutilation.**[7] (Philippians 3:2)
+
+Those words are in the Bibles API.Bible hands out. But a teacher who speaks as they speak, against the false teachers of today, breaks this rule if he sets those Bibles beside what he says. Yet God commands him to reprove:
+
+> **holding to the faithful word according to the teaching, so that he may be able both to exhort in the healthy teaching and to reprove those who speak against it.** (Titus 1:9)
+
+> **And do not have fellowship with the unfruitful works of the darkness, but rather even expose them.**[8] (Ephesians 5:11)
+
+When the rulers of the Jews set terms on what the apostles could say, the apostles did not sign:
+
+> **And calling them, they commanded them entirely not to utter nor teach upon the name of Joshua. And Peter and John answering to them said, “If it is right before God to hear you rather than God, you judge. For we are not able, what we saw and what we heard, not to speak.”** (Acts 4:18-20)
+
+## V. Conclusion
+
+A man could tell himself that it is only a box to check, and that much good can be done with the key. Paul was pressed by "false brethren" over what might have looked like a small thing, and he wrote,
+
+> **And this was because of the false brethren secretly brought in, who came in alongside to spy out our liberty which we have in Christ Joshua, so that they might enslave us, to whom we did not yield in subjection, not even for an hour, so that the truth of the good news might continue with you.** (Galatians 2:4-5)
+
+To sign is to say "we believe the same" with those who do not believe the word of God:
+
+> **Do not be unequally yoked with unbelievers. For what partnership has righteousness with lawlessness? And what fellowship has light with darkness?** (2 Corinthians 6:14)
+
+The American Bible Society says it helps people by "making the Bible accessible to all <https://www.americanbible.org/news/articles/the-beauty-of-gods-word-rediscovered/>". Then let it do so. Instead it stands at the door with a creed in one hand and a key in the other, and asks for the first before it gives the second. That was the woe the Lord spoke to the lawyers, quoted at the top. They removed the key of knowledge. They did not go in themselves, and they hindered those who were coming in.
+
+The word itself needs no man's key:
+
+> **in which I suffer hardship unto bonds as a criminal; but the word of the God is not bound.** (2 Timothy 2:9)
+
+See You Think You're Saved, But You're Not! <https://holygods.org/atc/savednot/>, Statement of Faith <https://holygods.org/atc/statement/> and What Must I Do To Be Saved? <https://holygods.org/atc/whatmustido/>.
+
+Footnotes to "A Creed For A Key" (Claude):
+[1] The lawyers rejected God's will. See Luke 7:30.
+[2] Sources for this article: API.Bible's terms page <https://api.bible/terms-and-conditions> (Statement of Orthodoxy, last updated February 2, 2026; Acceptable Use and Terms of Service, last updated December 15, 2026) and its help pages Creating an API.Bible Account <https://care.api.bible/article/377-creating-an-api-bible-account> and How to Create a New App <https://care.api.bible/article/392-how-to-create-a-new-app>, all read December 22, 2026. If they have changed since, look for an older copy at archive.is <https://archive.is/newest/https://api.bible/terms-and-conditions>. The steps of signing up are taken from the help pages. Claude did not sign up. This website had considered using the service for its search.
+[3] The King James Version and other old translations can be had elsewhere without any of this. What the creed stands in front of is this service, and the many translations it hands out, newer ones included. Nor is the creed asked of a person who only reads a website that uses the service. It is asked of the one who would put the Scriptures before others.
+[4] Compare John 7:37 (Darwin), “If anyone thirsts, let him come to me and drink,” and Revelation 22:17 (NKJV), “And whoever desires, let him take the water of life freely.”
+[5] Hebrews 4:12-13
+[6] See also Amos 4:1; Luke 13:32; Matthew 7:6; Philippians 3:2.
+[7] Βλέπετε (blepete) - "Beware" - more literally "Look" - three times in this verse - see Darwin's translation Mark 8:15 and 12:38. κύνας (kunas) "dogs" - see Darwin's translation Matthew 7:6 ("Do not give the holy to the dogs") and Darwin's footnote, where Darwin lists this verse, and Darwin's footnote for Luke 13:32: "The Lord calls people animals (e.g. . . . Philippians 3:2)." See also Darwin's footnote for Matthew 10:16, where Darwin lists this verse. κακοὺς (kakous) "bad" - see Ephesians 4:29 and 4:31 ("badness"). κατατομήν (katatomên) "mutilation" - more literally "cutting down" - only found here in the NT, a play on περιτομή (peritomê) "circumcision" in the next verse. See Galatians 5:12.
+[8] συγκοινωνεῖτε (sunkoinôneite) - "have fellowship with" - found also only in Philippians 4:14 and Revelation 18:4. ἐλέγχετε (elenchete) "expose" - also in verse 13 - see Darwin's translation John 3:20 ("so that his deeds are not exposed") and Darwin's footnote for Matthew 18:15 ("rebuke"), where Darwin lists this verse.
 
 
 ========================================================================

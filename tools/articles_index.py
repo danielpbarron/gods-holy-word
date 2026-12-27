@@ -129,7 +129,7 @@ FS = '../claude/fallenstate/'
 # He puts them back one at a time: add the article's address to CHECKED (as written in CLAUDE_HELD), then run
 # `python3 tools/articles_index.py refresh`, tools/cachebust.py and tools/link_previews.py. The articles themselves stay
 # at their addresses; while held they are out of the site search, the home page, the sitemap and the files for AI.
-CHECKED = []
+CHECKED = ['../claude/api-bible/']   # 2026-12-27
 # Daniel 2026-12-22: people who lead an assembly, or identify as a minister, go under False Teachers; everyone else
 # under False Christians.
 # Not Christians by their own account, so under False Teachers though no assembly is known: the Gersons (she is a rabbi).
