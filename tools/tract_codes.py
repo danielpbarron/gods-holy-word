@@ -77,7 +77,8 @@ ALL = f'x="{X}" y="{Y}" width="{W}" height="{H}"'
 FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@700;900', 'scroll': 'Frank+Ruhl+Libre:wght@500;700;900',
         'cards': 'Archivo:wdth,wght@100..125,400..900', 'list': 'Hanken+Grotesk:wght@600;800', 'newspaper': 'Playfair+Display:wght@900&family=Source+Serif+4:ital,opsz,wght@1,8..60,600',
         'stone': 'Cinzel:wght@700;900', 'road': 'Overpass:wght@700;900', 'neon': 'Tilt+Neon', 'letter': 'Permanent+Marker&family=Kalam:wght@700',
-        'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers', 'blocks': 'Jersey+15', 'portal': 'Rubik+Wet+Paint&family=Slackey'}
+        'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers', 'blocks': 'Jersey+15', 'portal': 'Rubik+Wet+Paint&family=Slackey',
+        'dinosaurs': 'Rammetto+One&family=Bree+Serif'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -405,8 +406,31 @@ def portal():
     return b + f'<g transform="translate(-280 1560) scale(2.200)">{ali}</g><rect x="0" y="2050" width="1200" height="60" fill="#7a3aa8"/>'
 
 
+def dinosaurs():
+    import tract_creatures as tc
+    rnd = random.Random(6); defs = f'<defs>{tc.plants()}</defs>'
+    def many(i, y, c, s, step):
+        o = ''; x = -80
+        while x < 1300: o += tc.use(i, round(x), round(y + rnd.uniform(-12, 12)), round(s * rnd.uniform(.85, 1.15), 2), c, rnd.choice((1, -1))); x += step * rnd.uniform(.75, 1.25)
+        return o
+    def scaly(name, a, b, line): return (f'<linearGradient id="{name}g" x2="0" y2="1"><stop stop-color="{a}"/><stop offset="1" stop-color="{b}"/></linearGradient><pattern id="{name}" width="400" height="220" patternUnits="userSpaceOnUse"><rect width="400" height="220" fill="url(#{name}g)"/>'
+        '<g fill="none" stroke="' + line + '" stroke-width="3.500">' + ''.join(f'<path d="M{x*50-(y%2)*25} {y*27.5}q0 27 25 27t25 -27"/>' for y in range(-1, 9) for x in range(-1, 10)) + '</g></pattern>')
+    defs += '<defs>' + scaly('gr', '#7fb04a', '#3d7a35', '#2f5a2a') + scaly('re2', '#e8622e', '#b02a16', '#7a1c10') + '<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f0b04f"/><stop offset="1" stop-color="#fbe3a4"/></linearGradient></defs>'
+    b = defs + f'<rect {ALL} fill="url(#sky)"/><circle cx="905" cy="-440" r="118" fill="#fff3b8"/>' + tc.put(tc.flyer(), 330, -430, 1.15) + tc.put(tc.flyer('#5a4a6a', '#8a789c'), 830, -250, .7, -1) + tc.put(tc.flyer('#5a4a6a', '#8a789c'), 120, -230, .5)
+    b += tc.hills('#e3ad58', 380, 50, low=2200) + many('pa', 520, '#c98f3e', 1.35, 330) + tc.hills('#7fa04a', 700, 52, low=2200) + many('pa', 900, '#5c8a45', 1.6, 420) + tc.hills('#4f7f3f', 1120, 54, low=2200)
+    word = lambda x, y, z, fill, w, wide: ''.join(text(x, y + d, z, 'Rammetto One', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs" ' + e) for d, c, e in ((9, '#2f4a1e', 'stroke="#2f4a1e" stroke-width="20" stroke-linejoin="round"'), (0, '#fff6da', 'stroke="#fff6da" stroke-width="18" stroke-linejoin="round"'), (0, fill, '')))
+    b += word(40, 148, 178, 'url(#gr)', 'JESUS', 520) + word(612, 148, 178, 'url(#re2)', 'KILLS!', 548)
+    b += '<path fill="#e2643c" d="' + ''.join(f'M{x} 250Q{x+4} 208 {x+22} 192Q{x+42} 206 {x+45} 250ZM{x+48} 250Q{x+50} 224 {x+64} 212Q{x+80} 224 {x+83} 250Z' for x in range(186, 960, 92)) + '"/><rect x="172" y="236" width="856" height="816" rx="26" fill="#c9bb8c"/><rect x="172" y="228" width="856" height="812" rx="26" fill="#fdf6e0"/>'
+    body = ''.join(f'<rect x="{c*10-.15:.2f}" y="{r*10-.15:.2f}" width="{n*10+.3:.1f}" height="10.300" rx="2.500"/>' for r, c, n in runs()) + ''.join(f'<rect x="{c*10-.15:.2f}" y="{r*10:.2f}" width="10.300" height="20" rx="2.500"/>' for r, c in cells() if on(r + 1, c))
+    b += place(220, 254, 760, f'<g fill="#173d24">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#a82c12" d="{cores()}"/>')
+    b += many('fa', 1330, '#3d6b35', 1.4, 170) + tc.hills('#2f6338', 1290, 57, low=2200) + '<rect x="172" y="1082" width="856" height="104" rx="22" fill="#a8472a"/>' + text(600, 1153, 56, 'Bree Serif', 400, '#fff8e4', addr('dinosaurs'), 'text-anchor="middle"')
+    b += word(150, 1372, 112, '#e8622e', 'REPENT BEFORE', 900) + word(150, 1500, 112, '#e8622e', "IT'S TOO LATE!", 900)
+    return b + tc.put(tc.rex(), 560, 2010, 1.42) + many('fa', 2050, '#1d4a2c', 1.5, 130) + many('fa', 2110, '#143720', 1.7, 130)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
-        'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal}
+        'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
+        'dinosaurs': dinosaurs}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

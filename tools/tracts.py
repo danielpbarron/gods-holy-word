@@ -700,6 +700,54 @@ footer{background:#120d38;color:#fff;padding:26px 20px 46px;display:grid;gap:10p
 @media(prefers-reduced-motion:reduce){.spin{animation:none}}
 ''',f'{DEF}<header><div class="po">{portal()}{H1}</div><div class="say">{"".join(cover)}</div></header><main>{layers}</main><div class="out">{portal()}</div>{foot}')
 
+# ---------- 15 dinosaurs, with behemoth and leviathan (Daniel 2026-12-27). Nothing in it may suggest an age before man: a man stands beside
+# behemoth, "which I made along with you" (Job 40:15). The drawings are ours, in tract_creatures.py.
+import tract_creatures as tc
+def dstrip(art,h=330): return f'<svg class="st" viewBox="0 0 900 {h}" aria-hidden="true">{art}</svg>'
+def many(i,seed,y,c,s,step,x0=-760,x1=1640,dy=8):
+    r=random.Random(seed); o=''; x=x0
+    while x<x1: o+=tc.use(i,round(x),round(y+r.uniform(-dy,dy)),round(s*r.uniform(.8,1.15),2),c,r.choice((1,-1))); x+=step*r.uniform(.7,1.3)
+    return o
+river=dstrip(tc.hills('#8fbf7a',190,3)+many('pa',4,214,'#5f9a5c',.62,330)+tc.hills('#6aa35a',250,5)+tc.put(tc.behemoth(),400,300,.78)+tc.put(tc.man(),592,300,.78)+many('fa',6,300,'#3d7a45',.5,190)+tc.waves('#4aa3b5',300,7)+tc.waves('#2f8297',314,8)+tc.use('re',215,322,.95,'#3c7a3a')+tc.use('re',820,324,1,'#3c7a3a',-1)+tc.use('re',-120,324,1,'#3c7a3a')+tc.use('re',1130,322,.9,'#3c7a3a'))
+herd=dstrip(tc.hills('#d9b56a',170,8)+many('pa',9,190,'#8aa05a',.5,360)+tc.hills('#c79a4c',240,12)+tc.put(tc.plated(),610,292,.78,-1)+tc.put(tc.horned(),285,316,.82)+tc.put(tc.horned('#9c8a4a','#6f6130','#e6d79c','#7d6d36'),1130,300,.7,-1)+tc.put(tc.plated('#7d8f4a','#5a6a30','#e0dca0','#647438','#c94f2c'),-250,306,.75)+many('fa',10,326,'#7b8a3c',.45,170))
+sky=dstrip(tc.put(tc.flyer(),300,130,.95)+tc.put(tc.flyer('#5a4a6a','#8a789c'),610,80,.55,-1)+tc.put(tc.flyer('#5a4a6a','#8a789c'),-160,90,.7)+tc.put(tc.flyer(),1080,110,.85,-1)+many('fa',11,296,'#7b8a3c',.75,150)+many('pa',12,300,'#6d7f38',.8,420),310)
+sea=dstrip(tc.waves('#2f8297',215,12)+tc.put(tc.leviathan(),430,262,.86)+tc.waves('#23718a',250,14)+tc.waves('#185a72',284,15),330)
+hunt=dstrip(tc.hills('#a8482a',190,30)+many('pa',31,210,'#7a2e22',.62,300)+tc.hills('#7a2e22',262,33)+tc.put(tc.rex(),470,308,.86)+tc.put(tc.rex('#7d5a34','#573b1e','#e0c08a','#573b1e'),1180,304,.7,-1)+tc.put(tc.rex('#7d5a34','#573b1e','#e0c08a','#573b1e'),-230,304,.7)+many('fa',34,326,'#4a1c1c',.6,150))
+fish=lambda x,y,s,c,fl=1:tc.put(f'<path fill="{c}" d="{tc.limb([(-34,0,3),(-14,0,11),(10,0,13),(34,0,4)])}M-30 0L-56 -17Q-48 0 -56 17Z"/><circle cx="22" cy="-3" r="2.500" fill="#fff"/>',x,y,s,fl)
+deep=dstrip(tc.put(tc.leviathan('#3c8a6a','#e6dca6','#27664c','#f0b23c',False),440,250,.72,-1)+fish(700,110,.8,'#f0b23c')+fish(770,160,.6,'#f0b23c')+fish(640,190,.55,'#ff8a5c')+fish(-60,120,.9,'#ff8a5c',-1)+fish(1020,130,.9,'#f0b23c',-1)+fish(1090,190,.6,'#ff8a5c',-1)+''.join(tc.use('re',x,316,1.1,c) for x,c in ((60,'#1f7a6a'),(820,'#2a8f78'),(-200,'#2a8f78'),(1040,'#1f7a6a'),(-420,'#1f7a6a'),(1300,'#2a8f78')))+tc.hills('#0f4257',300,41,up=14),330)
+b64=lambda s:'url("data:image/svg+xml,'+s.replace('"',"'").replace('<','%3C').replace('>','%3E').replace('#','%23')+'")'
+back=lambda c:b64(f'<svg xmlns="http://www.w3.org/2000/svg" width="64" height="26"><path fill="{c}" d="M2 26Q3 8 16 0Q28 9 30 26ZM33 26Q34 15 44 9Q54 16 56 26Z"/></svg>')
+scale=lambda c,w=28:b64(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{w}" viewBox="0 0 28 28"><g fill="none" stroke="{c}" stroke-width="2"><path d="M0 0Q0 14 14 14Q28 14 28 0M-14 14Q-14 28 0 28Q14 28 14 14Q14 28 28 28Q42 28 42 14"/></g></svg>')
+PET={'repent-before-its-too-late':(tc.flyer(),50,62,.25),'jesus-god-is-to-be-feared':(tc.rex(),47,92,.24),'hell-is-eternal':(f'<path fill="#ff7a1f" d="{tc.limb([(0,0,24),(-4,-30,26),(10,-62,13),(0,-92,1)])}{tc.limb([(-16,-8,14),(-26,-40,9),(-22,-66,1)])}{tc.limb([(18,-8,14),(30,-36,8),(32,-58,1)])}"/><path fill="#ffd23a" d="{tc.limb([(0,4,14),(2,-20,14),(6,-48,1)])}"/>',50,82,.85),'believers-contend-ie-fight':(tc.horned(),48,88,.25),'fire-breathing-dragons':(tc.leviathan(fire=False),64,76,.165),'most-people-go-to-hell':(tc.track('#5a3a1c'),50,82,1.4)}
+cutd={'christmas-is-a-lie':sky,'he-is-holy-gods':deep}; layers=''; k=0
+for i,p in enumerate(panels):
+    x=''
+    for s in p:
+        if s['id'] in cutd: x+=cutd[s['id']]
+        ic=''
+        if s['id'] in PET: g,a,b,z=PET[s['id']]; ic=f'<svg class="pet" viewBox="0 0 100 100" aria-hidden="true">{tc.put(g,a,b,z)}</svg>'
+        x+=sec(s,f'pn c{k%5}',head=f'<h2>{ic}{topic(s["id"],s["t"])}</h2>' if s['t'] else ''); k+=1
+    layers+=f'<div class="lay l{i}">{[river,herd,sea,hunt][i]}<div class="in">{x}</div></div>'
+front=(f'<svg class="scene" viewBox="0 0 900 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>{tc.plants()}</defs>'+tc.hills('#f0b45c',210,50,low=600)+tc.put(tc.behemoth('#c98f45','#b57d38','#d9a55a','#bd8540'),240,312,.55)+many('pa',51,268,'#e6ab50',.56,250)
+  +tc.hills('#7fa04a',330,52,low=600)+many('pa',53,370,'#5c8a45',1,390)+tc.hills('#4f7f3f',430,54,low=600)+tc.put(tc.rex(),415,520,1.02)+many('fa',55,540,'#2f6338',1.05,120)+many('fa',56,580,'#1d4a2c',1.3,130,dy=14)+'</svg>')
+page('dinosaurs','family=Rammetto+One&family=Bree+Serif&family=Signika:wght@400;700&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#5f9a5c;color:#2a1d0e;font:400 19px/1.42 Signika,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}[lang=el]{font-family:Georgia,serif}em,i{font-style:italic}
+header{position:relative;height:100svh;min-height:620px;overflow:hidden;background:radial-gradient(circle at 74% 47%,#fff3b8 0 72px,#ffe08a 73px 74px,#ffd98a00 230px),linear-gradient(#f7cf7a,#fbe3a4 60%);text-align:center;padding:5.500svh 10px 0}
+.scene{--k:min(62svh,560px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.607);margin-left:calc(var(--k)*-.8035);overflow:visible}
+h1{position:relative;font:400 min(22.500vw,14svh)/1 "Rammetto One",cursive;filter:drop-shadow(2px 0 0 #fff6da) drop-shadow(-2px 0 0 #fff6da) drop-shadow(0 2px 0 #fff6da) drop-shadow(0 -2px 0 #fff6da) drop-shadow(0 5px 0 #2f4a1e)}h1 span{display:block;color:#0000;-webkit-background-clip:text;background-clip:text;background-image:'''+scale('#2f5a2a')+''',linear-gradient(#7fb04a,#3d7a35)}h1 a{color:inherit}h1 span+span{background-image:'''+scale('#7a1c10')+''',linear-gradient(#e8622e,#b02a16)}
+.say{position:relative;z-index:1;font-size:clamp(20px,5.600vw,30px);line-height:1.25;margin-top:2svh;font-weight:700}.say p+p{font-size:17px;font-weight:400}
+.lay{position:relative;padding:0 14px 76px;overflow-x:clip}.l0{background:linear-gradient(#1d4a2c 0,#1d4a2c 4px,#cfe6b8 5px,#cfe6b8 200px,#2f8297 332px,#2f8297 420px,#3f7a4c 760px)}.l1{background:linear-gradient(#f3dfa2 0,#f3dfa2 180px,#c79a4c 330px,#b98a3e)}.l2{background:linear-gradient(#bfe3e0 0,#bfe3e0 180px,#185a72 330px,#0f4257)}.l3{background:linear-gradient(#ffb45c 0,#f58a42 180px,#4a1c1c 330px,#2e1016)}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible}.in .st{grid-column:1/-1;margin-top:-30px}
+.in{display:grid;grid-template-columns:minmax(0,1fr);gap:62px;max-width:1140px;margin:52px auto 0}
+.pn{position:relative;background:#fdf3d7;border-radius:10px 10px 16px 16px;padding:0 18px 20px;box-shadow:0 6px 0 #0003}.pn:before{content:"";position:absolute;left:14px;right:14px;top:-25px;height:26px;background:var(--p) 50% 0/64px 26px round}
+.c0{--h:#4d7a3a;--s:'''+scale('#5f9148')+''';--p:'''+back('#e2643c')+'''}.c1{--h:#a8472a;--s:'''+scale('#c25c3a')+''';--p:'''+back('#f0b23c')+'''}.c2{--h:#1f6f78;--s:'''+scale('#32878f')+''';--p:'''+back('#e2643c')+'''}.c3{--h:#8a5a1f;--s:'''+scale('#a5722f')+''';--p:'''+back('#4d8a7c')+'''}.c4{--h:#6a4560;--s:'''+scale('#83597a')+''';--p:'''+back('#f0b23c')+'''}
+h2{font:400 clamp(24px,6.700vw,31px)/1.12 "Bree Serif",serif;color:#fff8e4;background:var(--s),var(--h);margin:0 -18px 16px;padding:14px 18px;border-radius:10px 10px 0 0;display:flex;align-items:center;gap:12px;text-shadow:0 0 4px var(--h),0 0 4px var(--h),0 0 6px var(--h),0 0 6px var(--h)}.pet{flex:none;width:76px;height:76px;background:#fdf3d7;border-radius:50%;border:3px solid #fff8e4;overflow:hidden}
+.b>*+*{margin-top:14px}.cite{font-size:17px;margin-top:4px}b{font-weight:700}ul{padding-left:20px}.big{font-size:22px;line-height:1.3}.plain{text-align:center;font-size:20px;padding-top:20px}.plain ul{text-align:left}
+#beware{background:#1c0c0c;color:#fdf0d0}#beware h2{background:none;font:400 clamp(46px,14.500vw,130px)/1.1 "Rammetto One",cursive;color:#ff6a2e;justify-content:center;text-shadow:none;padding:24px 0 6px;margin-bottom:8px}#beware .c{text-align:center}
+.end{display:block;width:100%;height:210px;background:#2e1016}footer{background:#1d4a2c;color:#fdf3d7;padding:20px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@media(min-width:860px){.in{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 36px}.plain,#beware{grid-column:1/-1}.plain{justify-self:center;max-width:900px;padding:30px 40px}#beware .b{max-width:44em;margin:auto}#beware{padding-bottom:40px}body{font-size:20.500px}.cite{font-size:18px}h1{font-size:min(11.400vw,17svh)}h1 span{display:inline-block;padding:0 .08em}.st{width:1100px;margin-left:calc(50% - 550px)}header{background:radial-gradient(circle at 78% 44%,#fff3b8 0 90px,#ffe08a 91px 92px,#ffd98a00 330px),linear-gradient(#f7cf7a,#fbe3a4 60%)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main><svg class="end" viewBox="0 0 900 210" preserveAspectRatio="xMidYMax slice" aria-hidden="true">{many("fa",61,170,"#3a2a1c",1.1,130)}{many("fa",62,205,"#1d4a2c",1.25,110)}</svg>{foot}')
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
