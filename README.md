@@ -47,7 +47,8 @@ Until December 2026 every chapter was a `#` address on the home page (`https://h
 
 What the pages do in the browser: `app.js` runs a chapter (footnotes, marking the verse in the address, hiding numbers),
 `search.js` and `near.js` the search page (see "Search"), `refs.js` reads references and old addresses, `share.js` makes links
-to selected words, and `mine.js` is My Notes.
+to selected words, and `mine.js` is My Notes. A reader's notes, highlights and bookmarks can be kept in named groups (Daniel
+2026-12-27): while a group is chosen, everything saved goes into it. How they are stored is at the top of `mine.js`.
 
 The header is the same on every page: the site name, a search button and a menu button. `tools/searchbox.py` writes it
 into each page (change the markup or the menu's links there), `docs/header.js` opens the search box and the menu, and
