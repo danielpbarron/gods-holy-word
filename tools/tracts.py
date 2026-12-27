@@ -1409,72 +1409,46 @@ footer{background:#170d08;border-top:3px solid #6d4626;color:#f5e3bd;padding:28p
 '''.replace('BLND','repeating-linear-gradient(172deg,#6d46260f 0 26px,#0000 26px 60px)').replace('BLNL','repeating-linear-gradient(172deg,#f8cd7809 0 26px,#0000 26px 60px)'),f'<header>{front}<div class="blind"></div>{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
-# ---- 34. Clock tower (Daniel 2026-12-27: "please make a “back to the future” themed tract"): chrome lettering, lightning on a clock tower, two tracks of
-# fire. Our own art, nothing from the film; the time displays are blank, since no one knows the day (Mark 13:32). Drawings in tract_clock.py.
-import tract_clock as ck
-LIB={}
-CLOCKS,EIGHTIES=ck.clocks(),ck.eighties()
-tick=lambda i: once(lambda i,_:CLOCKS[i],i,'clock'); toy=lambda i: once(lambda i,_:EIGHTIES[i],i,'toy')
-dashes=dstrip(ck.panel(),340)
-ticks=dstrip(f'<path fill="#2f4590" d="M-900 0H1800V262H-900Z"/>'+''.join(f'<path fill="#3a529f" d="M{x} 0h26v262h-26Z"/>' for x in range(-900,1800,52))+ck.C(450,140,300,'url(#fl)','opacity=".5"')+f'<path fill="#6d3a1c" stroke="{ck.INK}" stroke-width="4" d="M-910 234H1810V258H-910Z"/>'+''.join(hp(tick(i%6),x,234,.96) for i,x in zip([3,4,5,0,1,2,3,4,5,0,2,1,4,3,5,0,1,2],range(-840,1800,152))),264)
-toys=dstrip(ck.L(''.join(f'M-900 {y}H1800' for y in (170,182,198,220)),'#e23d6b',3,'opacity=".7"')+ck.L(''.join(f'M{450+i*60} 160L{450+i*150} 240' for i in range(-24,25)),'#e23d6b',2,'opacity=".6"')+''.join(hp(toy(i),x,206,.92) for i,x in zip([1,2,4,0,1,5,3,2,0,1,4,5,3,1,2],range(-800,1800,176))),240)
-main_st=dstrip(ck.town(),340)
-trail=dstrip('<path fill="#0b0e1c" d="M-900 70H1800V182H-900Z"/>'+ck.L('M-900 72H1800',ck.STEEL,3)+ck.tongues(5,-900,104,1800,104,26,26,150)+ck.tongues(8,-900,168,1800,168,34,34,130),182)
-gone=dstrip(ck.road(),340)
-layers=bands([dashes,ticks,main_st,gone],{'christmas-is-a-lie':toys,'he-is-holy-gods':trail})
-front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+ck.DEFS+onlib()[6:-7]+'</defs>'+ck.C(450,190,420,'url(#fl)','opacity=".8"')+ck.P('#1a2350',''.join(f'M{x} 566V{566-h}h{w}V566Z' for x,h,w in ((x,30+(x*13)%70,50+(x*7)%40) for x in range(-1200,2100,62))))
-  +ck.bolt(9,700,-520,450,142,8,6)+f'<path fill="#0d1022" d="M-1200 560H2100V642H-1200Z"/><path fill="{ck.STEEL}" d="M-1200 560H2100v3H-1200Z"/>'+''.join(ck.C(x,520,20,'#16264a')+ck.C(x-16,536,20,'#16264a')+ck.C(x+16,536,20,'#16264a')+ck.L(f'M{x} 560V540','#0d1022',6) for x in (214,686,140,760,60,850,-60,980,-240,1160))
-  +hp(ck.tower(),450,562,.79)+ck.C(450,142,46,'url(#fl)')+ck.tongues(2,268,640,405,572,26,7,20)+ck.tongues(3,632,640,495,572,26,7,20)+'</svg>')
-page('clock','family=Russo+One&family=Chakra+Petch:ital,wght@0,500;0,700;1,500&family=Frank+Ruhl+Libre:wght@700','''
-body{background:#070a18;color:#dfe6f2;font:500 18px/1.42 "Chakra Petch",system-ui,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700;color:var(--b)}
-header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(60vmax 22vmax at 20% 0,#3d4f93,#0000),radial-gradient(70vmax 26vmax at 85% 8%,#4a5a9f,#0000),linear-gradient(#0c1230,#26357a 60%,#5a5aa8 90%);text-align:center;padding:5svh 10px 0}
-.scene{--k:min(66svh,660px);position:absolute;left:50%;bottom:-6px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
-h1{position:relative;z-index:1;font:400 min(25vw,14svh)/.94 "Russo One",Impact,sans-serif;letter-spacing:-.01em;filter:drop-shadow(0 .025em 0 #070a18) drop-shadow(0 .03em .05em #070a18)}h1 span{display:block;color:#dfe6f2;background:linear-gradient(#fff 14%,#8fb0e8 34%,#eaf2ff 49%,#1c2a63 51%,#7a3f7e 62%,#ff8a3e 76%,#ffe08a 88%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;-webkit-text-stroke:.018em #fff}
-.say{position:relative;z-index:1;display:inline-block;background:#05070f;color:#ffb52e;--b:#ffcf6a;padding:8px 14px 9px;margin-top:2.200svh;font-size:clamp(14px,3.950vw,25px);line-height:1.25;border:3px solid #a9b8dc;border-radius:8px;box-shadow:0 0 0 2px #070a18,0 0 20px #ffb52e55}.say p+p{font-size:14.500px}
-.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#ffb52e;--b:#fff}.l0{background:#141a30}.l1{background:linear-gradient(90deg,#fff3,#fff0 20%,#fff4 45%,#fff0 70%,#fff3),#d3dbea;color:#0d1230;--h:#1f3a94;--b:#070a18}.l2{background:linear-gradient(#ffd992,#ffc37a);color:#1d1230;--h:#8a1f4a;--b:#1d1230}.l3{background:#070a18}
-.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.l1 .in .st{background:#1a1440;box-shadow:0 0 0 100vw #1a1440}.l2 .in .st,.l3>.st{background:#141a40;box-shadow:0 0 0 100vw #141a40}
-.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+# ---- 34. Road of fire, at /tract/clock/ (Daniel 2026-12-27: "please make a “back to the future” themed tract", then "kinda disappointing" of the first drawing, and
+# the poster he meant). An airbrushed evening: the sky breaks open with light (2 Peter 3:10; Matthew 24:27), two trails of fire on a road. Our own pictures, painted
+# by tools/art3d/road*.py; no man, no car, nothing from the film, no date.
+def photo(n,f,alt='',cut=0): return f'<img class="ph{" cut" if cut else ""}" src="{f}.webp" alt="{alt}" loading="lazy" decoding="async">'
+PHOTO='.ph{display:block;width:100vw;height:clamp(230px,30vw,560px);object-fit:cover;margin:0 0 0 calc(50% - 50vw)}.in .ph{margin-top:44px}.ph.cut{height:clamp(170px,22vw,420px)}'
+layers=bands([photo('clock','art-fire'),photo('clock','art-far'),photo('clock','art-sky'),photo('clock','art-end')],{'christmas-is-a-lie':photo('clock','art-cut',cut=1)})
+page('clock','family=Russo+One&family=Barlow+Condensed:wght@600;700&family=Barlow:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',PHOTO+"""
+body{background:#0a0a24;color:#101038;font:400 18.500px/1.46 "Barlow",system-ui,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;text-align:center;padding:3svh 0 0;background:#0a0a24 url(art-phone.webp) 50% 50%/100% 100% no-repeat}
+h1{width:min(94vw,58svh);height:min(52.300vw,32.300svh);margin:0 auto;background:url(title-two.webp) 50%/contain no-repeat;color:transparent;font:400 min(24vw,14svh)/1.05 "Russo One",sans-serif}h1 span{display:block}h1 a{color:transparent}
+.say{position:absolute;left:0;right:0;top:47svh;transform:translateY(-50%);color:#160a3a;--b:#a3101c;font:700 clamp(18px,5.200vw,32px)/1.16 "Barlow Condensed",sans-serif;text-shadow:0 0 6px #fff,0 0 14px #fff,0 0 30px #fff}.say p{max-width:23em;margin:0 auto}.say p+p{font-size:17px;margin-top:4px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#d5261c;--b:#101038}.l0{background:linear-gradient(#0a1238,#1c2a78);color:#e6ebff;--h:#ffb030;--b:#fff}.l1{background:linear-gradient(#ffe2b8,#ffcf9a)}.l2{background:linear-gradient(#241a5e,#5a3488);color:#f1e8ff;--h:#ffc33a;--b:#fff}.l3{background:linear-gradient(#fbd9ee,#ffd9b0);--h:#a3185c}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:12px}
 .v{padding:30px 0 0;break-inside:avoid}
-h2{font:400 clamp(23px,6.400vw,29px)/1.1 "Russo One",Impact,sans-serif;color:var(--h);margin:0 0 12px;padding-bottom:13px;text-wrap:balance;background:linear-gradient(90deg,#ff3b30 28px,#0000 28px 36px,#12b84a 36px 64px,#0000 64px 72px,#ff9f12 72px 100px,#0000 100px) 0 100%/100% 5px no-repeat}
-.b>*+*{margin-top:12px}.cite{font-size:16px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.28}.plain{text-align:center;font-size:18.500px;background:#05070f;color:#6dffa0;--b:#b6ffcf;padding:20px 18px 22px;margin:36px auto 8px;max-width:820px;border:5px solid #8e9ab4;border-radius:12px;box-shadow:0 0 0 2px #070a18,inset 0 0 26px #3dff7a22}.plain ul{text-align:left}
-#beware{background:#0a0508;color:#f6dfe0;border:5px solid #8e9ab4;border-radius:14px;box-shadow:0 0 0 2px #000,inset 0 0 40px #ff3b3033;padding:22px 16px 28px;margin-top:46px}#beware h2{font-size:clamp(50px,15.500vw,150px);line-height:1;text-align:center;color:#ff4a3e;background:none;margin:0 0 14px;padding:0;text-shadow:0 0 .18em #ff3b30aa}#beware .c{text-align:center}
-footer{background:#070a18;border-top:3px solid #5b6fae;color:#dfe6f2;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
-@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19px}.cite{font-size:17px}h1{font-size:min(12vw,19svh);line-height:1}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:.600svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 46px}#beware .b{max-width:48em;margin:auto}header{padding-top:3svh}.scene{--k:min(70svh,760px)}}
-''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+h2{font:400 clamp(25px,6.900vw,32px)/1.06 "Russo One",Impact,sans-serif;color:var(--h);margin:0 0 12px;text-wrap:balance;transform:skewX(-10deg);transform-origin:0 100%}.l0 h2,.l2 h2{background:linear-gradient(#ff5a2a,#ff9a28 45%,#ffe84e);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.b>*+*{margin-top:12px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.3}.plain{text-align:center;font-size:19px;background:#fff;color:#101038;--b:#c0201c;box-shadow:0 12px 40px #0a0a2466;padding:24px 20px;margin:42px auto 14px;max-width:820px;border:2px solid #101038;outline:7px solid #fff}.plain ul{text-align:left}
+#beware{background:radial-gradient(120% 60% at 50% 100%,#c8380c,#5a1010 45%,#16061c 90%);color:#ffeadb;--b:#ffd24a;padding:26px 20px 34px;margin:52px -18px 0}#beware h2{font-size:clamp(56px,17.500vw,170px);line-height:1;text-align:center;background:linear-gradient(#ff3a22 15%,#ff8a24 55%,#ffee58 88%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;transform:skewX(-10deg) rotate(-2deg);transform-origin:50%;margin:0 0 18px;padding:0 .06em}#beware .c{text-align:center}
+footer{background:#0a0a24;color:#e6ebff;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19.500px}.cite{font-size:17.500px}header{background-image:url(art-wide.webp);background-size:cover;padding-top:2.500svh}h1{width:min(86vw,150svh);height:min(14.600vw,25.400svh);background-image:url(title-one.webp);font-size:min(11vw,19svh);line-height:1.3}h1 span{display:inline-block;padding:0 .12em}.say{top:49svh;font-size:clamp(22px,2.300vw,34px)}#beware{padding:34px 60px 48px;margin:60px 0 0}#beware .b{max-width:46em;margin:auto}}
+""",f'<header>{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
-# ---- 35. City of bats (Daniel 2026-12-27: "please make a “batman” themed tract"): a dark city of pointed towers in the rain, the title in a searchlight's
-# beam on the clouds, and real bats. Our own art, no emblem. Drawings in tract_bats.py.
-import tract_bats as bt
-LIB={}
-perch=dstrip(bt.heights(),340)
-lane=dstrip(bt.alley(),340)
-asleep=dstrip(f'<path fill="{bt.NIGHT}" d="M-900 0H1800V180H-900Z"/>'+bt.L(''.join(f'M{x} {y}h40' for y in range(30,180,26) for x in range(-890+(y*3)%60,1800,120)),'#17222e',4)+f'<path fill="#33434f" stroke="{bt.INK}" stroke-width="3" d="M-910 -6H1810V22H-910Z"/>'+''.join(hp(once(bt.hung),x,22,1+(i*7%5)*.05) for i,x in enumerate(range(-880,1800,67)) if i%7!=3)+hp(once(bt.bat,.5),1080,110,.8)+hp(once(bt.bat,.5),-300,112,.8),180)
-span_=dstrip(bt.bridge(),340)
-moon=dstrip('<path fill="url(#ni)" d="M-900 -140H1800V200H-900Z"/>'+bt.C(560,86,62,'url(#mo)')+hp(once(bt.bat,-.4),392,128,.84)+hp(once(bt.bat,.7),292,64,.56)+hp(once(bt.bat,.1),606,140,.5)+hp(once(bt.bat,.7),492,50,.4)+''.join(hp(once(bt.bat,k),x,y,s) for x,y,s,k in ((90,130,.7,.4),(810,80,.6,-.6),(980,140,.8,.7),(-140,70,.7,-.4),(-400,130,.8,.1),(-690,80,.6,.7),(1240,70,.6,.1),(1520,130,.75,-.6)))+bt.flock(3,40,-880,1780,14,180,.3,.7),200)
-out=dstrip(bt.cave(),340)
-layers=bands([perch,lane,span_,out],{'christmas-is-a-lie':asleep,'he-is-holy-gods':moon})
-front=('<div class="beam"></div><svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+bt.DEFS+onlib()[6:-7]+'</defs>'+'<path fill="url(#bm)" d="M414 470L-240 -740H1140L486 470Z" opacity=".34"/>'+bt.skyline(3,600,'#2c4152',150,330,-1200,2100,0,'#1f2e3a')+'<path fill="url(#mi)" d="M-1200 330H2100V642H-1200Z"/>'+bt.skyline(17,642,'#17242f',110,240,-1200,2100)
-  +f'<path fill="url(#st)" stroke="{bt.INK}" stroke-width="4" d="M330 642V566H570V642Z"/><path fill="#33434f" stroke="{bt.INK}" stroke-width="4" d="M314 566V550H586V566Z"/>'+hp(bt.searchlight(),450,550,1)+''.join(hp(once(bt.bat,k),x,y,s) for x,y,s,k in ((300,300,.86,.6),(602,352,.7,-.4),(566,214,.52,.2),(330,420,.42,-.7),(130,330,.8,.1),(790,280,.9,.7),(980,400,.7,-.4),(-40,260,.7,-.7)))+bt.flock(9,30,-700,1600,170,440,.3,.7)
-  +hp(bt.gargoyle(),40,644,1.2)+hp(bt.gargoyle(),860,644,1.2,-1)+bt.rain(8,420,-1100,2000,-330,630)+'</svg>')
-clouds='''url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='500'%3E%3Cfilter id='n' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006 .014' numOctaves='5' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .53 0 0 0 0 .58 2.6 0 0 0 -1.05'/%3E%3C/filter%3E%3Crect width='900' height='500' filter='url(%23n)'/%3E%3C/svg%3E")'''
-page('bats','family=Germania+One&family=Grenze:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
-body{background:#05070b;color:#dfe6dc;font:500 20.500px/1.36 Grenze,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800;color:var(--b)}
-header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#0a0f1600 40%,#1b2a37 80%),CLOUDS 50% 0,#0e151d;text-align:center;padding:6.500svh 8px 0}
-.beam{position:absolute;left:50%;top:1.500svh;width:min(104vw,86svh);height:45svh;margin-left:calc(min(104vw,86svh)*-.5);border-radius:50%;background:CLOUDS 50% 0/700px,radial-gradient(closest-side,#fdfdf0,#f3f4dc 72%,#dfe3c6 90%,#dfe3c600);background-blend-mode:soft-light;box-shadow:0 0 90px #f3efc966}
-.scene{--k:min(66svh,660px);position:absolute;left:50%;bottom:-6px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
-h1{position:relative;z-index:1;font:400 min(29vw,15.500svh)/.84 "Germania One",Impact,sans-serif;letter-spacing:-.01em;color:#0b1016}h1 span{display:block}
-.say{position:relative;z-index:1;color:#0b1016;--b:#0b1016;margin:1.600svh auto 0;font-size:clamp(15px,4.200vw,27px);line-height:1.12}.say p+p{font-size:16px}
-.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#f3efc9;--b:#fff;--r:#8a3324}.l0{background:#17222e}.l1{background:#d5ddd6;color:#0e151d;--h:#16242f;--b:#05070b}.l2{background:#2a3a49}.l3{background:#0a0e13}
-.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
-.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+# ---- 35. Gold and steel, at /tract/bats/ (Daniel 2026-12-27: "please make a “batman” themed tract", then "kinda disappointing" of the first drawing, and the
+# poster he meant). Airbrushed polished gold with steel edges, a two-edged sword (Revelation 1:16; 19:15), gold cast away to the bats (Isaiah 2:20). No emblem, and
+# no bat in an oval. Our own pictures, by tools/art3d/ring*.py and hoard.py.
+layers=bands([photo('bats','art-blade'),photo('bats','art-hoard'),photo('bats','art-rim'),photo('bats','art-two')],{'christmas-is-a-lie':photo('bats','art-cut',cut=1)})
+page('bats','family=Oswald:wght@500;600&family=Barlow:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',PHOTO+"""
+body{background:#000;color:#e9e4d8;font:400 18.500px/1.46 "Barlow",system-ui,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;text-align:center;padding:12svh 0 0;background:#000 url(art-phone.webp) 50% 50%/100% 100% no-repeat}
+h1{width:min(94vw,56svh);height:min(62.100vw,37svh);margin:0 auto;background:url(title-two.webp) 50%/contain no-repeat;color:transparent;font:600 min(26vw,15.500svh)/1.15 "Oswald",sans-serif}h1 span{display:block}h1 a{color:transparent}
+.say{color:#0a0a10;--b:#0a0a10;font:500 clamp(16px,4.700vw,29px)/1.3 "Oswald",sans-serif;margin-top:.600svh;text-shadow:0 1px 0 #ffd98a}.say p+p{font-size:17px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#ffb42e;--b:#fff}.l0,.l2{background:#050609}.l1{background:linear-gradient(#ffc04a,#f08a1c 40%,#ffb63c);color:#150c04;--h:#0a0a10;--b:#000}.l3{background:linear-gradient(#0a1024,#141f42);--h:#cfe2ff}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:12px}
 .v{padding:30px 0 0;break-inside:avoid}
-h2{font:400 clamp(28px,7.800vw,35px)/1.02 "Germania One",Impact,sans-serif;color:var(--h);margin:0 0 12px;padding-bottom:16px;text-wrap:balance;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='11'%3E%3Cpath fill='%23GG' d='M0 0H22V2C16 2 11 5 11 11C11 5 6 2 0 2Z'/%3E%3C/svg%3E") 0 100%/22px 11px repeat-x}
-.b>*+*{margin-top:11px}.cite{font-size:18.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:24px;line-height:1.24}.plain{text-align:center;font-size:21.500px;background:#f0f2de;color:#0b1016;--b:#0b1016;padding:24px 22px 26px;margin:36px auto 8px;max-width:820px;border-radius:50px/28px;box-shadow:0 0 34px #f3efc966}.plain ul{text-align:left}
-#beware{background:#05070b;color:#dfe6dc;border:3px solid #51626f;outline:1px solid #51626f;outline-offset:5px;padding:24px 18px 28px;margin-top:50px}#beware h2{font-size:clamp(64px,21vw,190px);line-height:.95;text-align:center;color:#f3efc9;background:none;margin:0 0 12px;padding:0;text-shadow:0 0 .3em #f3efc955}#beware .c{text-align:center}
-footer{background:#05070b;border-top:3px solid #33434f;color:#dfe6dc;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:19px}
-@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:22px}.cite{font-size:19.500px}header{padding-top:5svh}.beam{width:min(96vw,150svh);height:42svh;margin-left:calc(min(96vw,150svh)*-.5)}h1{font-size:min(14vw,23svh);line-height:.95}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:0}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 46px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(66svh,740px)}}
-'''.replace('CLOUDS',clouds).replace('GG','6d7f8a'),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+h2{font:600 clamp(26px,7.200vw,34px)/1.12 "Oswald",Impact,sans-serif;letter-spacing:.03em;color:var(--h);margin:0 0 12px;text-wrap:balance}.l0 h2,.l2 h2{background:linear-gradient(170deg,#fff3c0,#ffb42e 38%,#b8560c 62%,#ffcf62);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.l3 h2{background:linear-gradient(170deg,#fff,#a9c8f2 40%,#5474b4 60%,#dcebff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.b>*+*{margin-top:12px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.3}.plain{text-align:center;font-size:19px;background:#06080f;color:#f1ead8;--b:#ffb42e;padding:24px 20px;margin:42px auto 14px;max-width:820px;border:4px solid;border-image:linear-gradient(160deg,#fff,#6d92cf 30%,#10204a 55%,#cfe2ff 80%,#38579c) 1}.plain ul{text-align:left}
+#beware{background:radial-gradient(130% 90% at 25% 12%,#ffdf86,#ffae36 30%,#e07a14 62%,#a8450a);color:#120a04;--b:#000;border:5px solid;border-image:linear-gradient(160deg,#fff,#6d92cf 30%,#10204a 55%,#cfe2ff 80%,#38579c) 1;padding:24px 18px 32px;margin-top:52px}#beware h2{font-size:clamp(68px,21vw,200px);line-height:1.1;letter-spacing:.02em;text-align:center;color:#06080f;background:none;-webkit-text-fill-color:#06080f;text-shadow:-.012em -.012em 0 #5d7fc0,.014em .014em 0 #fff;margin:0 0 12px}#beware .c{text-align:center}
+footer{background:#000;color:#e9e4d8;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19.500px}.cite{font-size:17.500px}header{background-image:url(art-wide.webp);background-size:100% 100%;padding-top:17svh}h1{width:min(80vw,150svh);height:min(14.300vw,26.700svh);background-image:url(title-one.webp);font-size:min(10vw,18svh);line-height:1.4}h1 span{display:inline-block;padding:0 .12em}.say{font-size:clamp(22px,2.300vw,34px);margin-top:1.500svh}#beware{padding:34px 60px 48px;margin:60px 0 0}#beware .b{max-width:46em;margin:auto}}
+""",f'<header>{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
 # ---- 36. Stripes (Daniel 2026-12-27: "please make a “beetlejuice (film)” themed tract"): crooked stripes, a leaning house, sickly green and purple.
@@ -1544,38 +1518,25 @@ footer{background:#1d1512;color:#fbeccb;--b:#fff;padding:28px 20px 46px;display:
 ''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
-# ---- 38. Ducts (Daniel 2026-12-27: "please make a “brazil (film)” themed tract"): a gray office state of ducts, tubes and stamped forms, one patch of sky.
-# Our own art, nothing from the film. Drawings in tract_ducts.py.
-import tract_ducts as du
-LIB={}
-rows=dstrip(du.office(),340)
-pipes=dstrip(du.ducts(),340)
-triplicate=dstrip(du.forms(),190)
-papers=dstrip(du.files(),340)
-post=dstrip(du.tubes(),190)
-open_sky=dstrip(du.sky(),340)
-layers=bands([rows,pipes,papers,open_sky],{'christmas-is-a-lie':triplicate,'he-is-holy-gods':post})
-front=('<svg class="wall" viewBox="-350 0 1600 900" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><defs>'+du.DEFS+onlib()[6:-7]+'</defs>'+du.well(900)+'</svg><svg class="scene" viewBox="0 0 900 440" aria-hidden="true">'
-  +''.join(du.duct(d,w,c) for d,w,c in (('M-1300 60H120C230 60 250 160 250 240V460',78,du.STONE),('M2200 90H790C690 90 660 180 660 260V460',78,du.PALE),('M-1300 210H40C110 210 120 300 120 460',60,du.MOSS),('M2200 240H880C800 240 790 320 790 460',60,du.STONE)))
-  +''.join(du.collar(*q) for q in ((60,60,90,86),(250,270,0,86),(860,90,90,86),(660,290,0,86),(-300,60,90,86),(1240,90,90,86)))+hp(du.gauge(40,40),668,196)+hp(du.gauge(32,-60),236,190)
-  +du.R(-1300,372,3500,80,'#6e7a74')+du.L('M-1300 372H2200',du.INK,6)+du.R(-1300,362,3500,18,du.PALE)+du.L('M-1300 360H2200M-1300 381H2200',du.INK,5)+''.join(hp(du.form(du.PAPER,k,i),x,250+i*3%7,.68) for i,(x,k) in enumerate(((-60,1),(-230,0),(960,1),(1150,0),(-520,1),(1420,1))))+hp(du.machine(1),450,362,2.05)+'</svg>')
-page('ducts','family=Saira+Stencil+One&family=Zilla+Slab:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
-body{background:#2c3538;color:#14181a;font:400 18.500px/1.47 "Zilla Slab",Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700;color:var(--b)}
-header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#39464a;text-align:center;padding:4svh 8px 0}
-.wall{position:absolute;inset:0;width:100%;height:100%}.scene{--k:min(40svh,400px);position:absolute;left:50%;bottom:-3px;height:var(--k);width:calc(var(--k)*2.0455);margin-left:calc(var(--k)*-1.0227);overflow:visible}
-h1{position:relative;z-index:1;display:inline-block;font:400 min(25.500vw,14.500svh)/.96 "Saira Stencil One",Impact,sans-serif;color:#a8322a;background:radial-gradient(circle at 14px 14px,#14181a 5px,transparent 6px),radial-gradient(circle at calc(100% - 14px) 14px,#14181a 5px,transparent 6px),radial-gradient(circle at 14px calc(100% - 14px),#14181a 5px,transparent 6px),radial-gradient(circle at calc(100% - 14px) calc(100% - 14px),#14181a 5px,transparent 6px),#ece6d2;border:5px solid #14181a;outline:7px solid #7d8b89;padding:.12em .2em .14em}h1 span{display:block}
-.say{position:relative;z-index:1;display:table;margin:3.400svh auto 0;background:#ece6d2;--b:#14181a;border:3px solid #14181a;padding:7px 13px 8px;font-size:clamp(14px,4.100vw,25px);line-height:1.25}.say p+p{font-size:15.500px}
-.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#a8322a;--b:#14181a}.l0{background:#ece6d2}.l1{background:#2c3538;color:#e2e6dc;--h:#e2c27c;--b:#fff}.l2{background:#c9d2c4;--h:#8c261f}.l3{background:#d8f0fa;--h:#1d5f92}
-.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
-.lay>.st{box-shadow:0 5px 0 #14181a}
+# ---- 38. Ducts (Daniel 2026-12-27: "please make a “brazil (film)” themed tract", then two posters: "for the brazil one, i had this in mind at least for the
+# code image"). A wall of file drawers in blue light, papers thrown out of one, red neon script. Pictures made in 3D by tools/art3d/files*.py; nobody in them.
+def photo(n,f,alt='',cut=0): return f'<img class="ph{" cut" if cut else ""}" src="{f}.webp" alt="{alt}" loading="lazy" decoding="async">'
+layers=bands([photo('ducts','art-drawer'),photo('ducts','art-far'),photo('ducts','art-ducts'),photo('ducts','art-sky')],{'christmas-is-a-lie':photo('ducts','art-forms',cut=1)})
+PHOTO='.ph{display:block;width:100vw;height:clamp(230px,30vw,560px);object-fit:cover;margin:0 0 0 calc(50% - 50vw)}.in .ph{margin-top:44px}.ph.cut{height:clamp(170px,22vw,420px)}'
+page('ducts','family=Barlow+Condensed:wght@700;800&family=Zilla+Slab:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',PHOTO+"""
+body{background:#050822;color:#0a1030;font:400 18.500px/1.47 "Zilla Slab",Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;text-align:center;padding:1svh 0 0;background:#050822 url(art-phone.webp) 50% 100%/cover no-repeat}
+h1{width:min(98vw,47svh);height:min(102.500vw,49.100svh);margin:0 auto;background:url(title-two.webp) 50%/contain no-repeat;color:transparent;font:400 min(24vw,11svh)/1.9 "Barlow Condensed",sans-serif}h1 span{display:block}h1 a{color:transparent}
+.say{display:table;margin:-1svh auto 0;color:#0a1030;--b:#0a1030;background:linear-gradient(160deg,#fff,#d6e2fb);border:4px solid #0a1030;outline:2px solid #5f80d0;padding:8px 14px 9px;font-size:clamp(15px,4.200vw,25px);line-height:1.24;box-shadow:0 12px 26px #0009}.say p+p{font-size:16px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#c81e22;--b:#0a1030}.l0{background:#060a26;color:#dfe7fb;--h:#ff4b46;--b:#fff}.l1{background:#e3ebfb}.l2{background:#0f1a52;color:#e3eafc;--h:#ff6a62;--b:#fff}.l3{background:#ece8fd;--h:#4a2fb0}
 .in{max-width:1080px;margin:0 auto}.cols{padding-top:12px}
 .v{padding:30px 0 0;break-inside:avoid}
-h2{font:400 clamp(24px,6.600vw,31px)/1.06 "Saira Stencil One",Impact,sans-serif;color:var(--h);margin:0 0 12px;padding:9px 0 8px;border-top:3px solid currentColor;border-bottom:1.500px solid currentColor;text-wrap:balance}
-.b>*+*{margin-top:12px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.3}.plain{text-align:center;font-size:19px;background:#ece6d2;color:#14181a;--b:#a8322a;border:3px solid #14181a;box-shadow:7px 7px 0 -1px #c3d6de,7px 7px 0 2px #14181a,14px 14px 0 -1px #e4b9b4,14px 14px 0 2px #14181a;padding:20px 18px;margin:40px 14px 26px 0;max-width:820px}.plain ul{text-align:left}
-#beware{background:#ece6d2;color:#14181a;--b:#a8322a;border:4px solid #14181a;outline:9px solid #b08a45;padding:14px 16px 26px;margin:60px 9px 14px;box-shadow:0 0 0 12px #14181a}#beware h2{font-size:clamp(46px,14.800vw,150px);line-height:1;text-align:center;border:8px double #a8322a;color:#a8322a;margin:8px 0 18px;padding:6px 0;transform:rotate(-2deg)}#beware .c{text-align:center}
-footer{background:#14181a;color:#e2e6dc;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17.500px}
-@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19.500px}.cite{font-size:17.500px}h1{font-size:min(12vw,21svh)}h1 span{display:inline-block;padding:0 .12em}.say{margin-top:3svh}.plain{margin:44px auto 34px}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:28px 50px 40px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(48svh,520px)}}
-''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+h2{font:800 clamp(31px,8.700vw,41px)/.98 "Barlow Condensed",Impact,sans-serif;letter-spacing:.005em;color:var(--h);margin:0 0 12px;text-wrap:balance}.l0 h2,.l2 h2{text-shadow:0 0 14px #ff2a2a88,2px 2px 0 #2468b4}
+.b>*+*{margin-top:12px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.3}.plain{text-align:center;font-size:19px;background:linear-gradient(150deg,#fff,#dbe5fb);color:#0a1030;--b:#c81e22;box-shadow:0 14px 34px #0a103055;padding:24px 20px;margin:42px auto 14px;max-width:820px}.plain ul{text-align:left}
+#beware{background:#060a26;color:#e3eafc;--b:#ff7a72;padding:22px 20px 32px;margin:52px -18px 0;box-shadow:inset 0 0 90px #2446b088}#beware h2{font-size:clamp(92px,29vw,230px);line-height:.9;text-align:center;color:#ff3e3a;text-shadow:.03em .03em 0 #2f7fd0,0 0 .25em #ff2a2a;margin:0 0 14px}#beware .c{text-align:center}
+footer{background:#050822;color:#dfe7fb;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19.500px}.cite{font-size:17.500px}header{background-image:url(art-wide.webp);background-position:50% 60%}h1{width:min(92vw,128svh);height:min(36.800vw,51.200svh);background-image:url(title-one.webp);font-size:min(12vw,18svh);line-height:2.6}h1 span{display:inline-block;padding:0 .12em}.say{margin-top:-5svh}#beware{padding:34px 60px 48px;margin:60px 0 0}#beware .b{max-width:46em;margin:auto}}
+""",f'<header>{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
 # ---- 39. Desert road (Daniel 2026-12-27: "please make a “fear and loathing in las vegas” themed tract"): a red convertible, bats in a blazing sky, melting neon,

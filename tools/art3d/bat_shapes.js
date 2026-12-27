@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');const {execSync}=require('child_process');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:960,height:640}});
+for(const k of [-.4,.1,.7]){const s=execSync(`python3 -c "import sys;sys.path.insert(0,'/home/user/gods-holy-word/tools');import tract_bats as b;print(b.bat(${k}))"`).toString();await p.setContent(`<body style="margin:0"><svg width="960" height="640" viewBox="-120 -80 240 160">${s}</svg>`);await p.screenshot({path:`/tmp/b3d/bat${k}.png`,omitBackground:true})}await b.close()})()
