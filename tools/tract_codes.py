@@ -91,7 +91,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'masks': 'Abril+Fatface&family=Cormorant+Garamond:wght@700',
         'noir': 'Righteous&family=Libre+Caslon+Text:wght@700',
         'clock': 'Russo+One&family=Chakra+Petch:wght@700',
-        'bats': 'Germania+One&family=Grenze:wght@800'}
+        'bats': 'Germania+One&family=Grenze:wght@800',
+        'stripes': 'Londrina+Solid:wght@900&family=Bitter:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -757,9 +758,28 @@ def bats():
     return b + bt.put(bt.gargoyle(), 880, 2000, 2.3) + f'<rect x="-20" y="2000" width="1240" height="130" fill="#33434f" stroke="{bt.INK}" stroke-width="6"/>' + bt.put(bt.searchlight(), 260, 2000, 1.9)
 
 
+
+def stripes():
+    import tract_stripes as ss
+    b = f'<defs>{ss.DEFS}</defs><g transform="translate(-40 -720)">{ss.warp(5, 1290, 2880, 16, sway=26)}</g>'
+    b += ss.C(600, -330, 360, ss.INK) + ss.C(600, -330, 336, ss.VIOLET) + ss.C(790, -480, 84, '#e9f7b0') + ss.put(ss.tree(330, 4), 330, -50, 1.1) + ss.put(ss.tree(330, 7), 870, -50, 1.1, -1) + ss.put(ss.house(), 594, -56, 1.12)
+    b += f'<g transform="rotate(-1.2 600 90)"><path fill="{ss.INK}" d="M10 -52L1190 -40L1180 222L22 214Z"/><path fill="{ss.VIOLET}" d="M24 -38L1174 -26L1166 208L36 200Z"/>'
+    fit = lambda x, y, z, w, wide, c, k='': text(x, y, z, 'Londrina Solid', 900, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"{k}')
+    two = lambda x, y, z, w, wide: fit(x, y, z, w, wide, ss.INK, f' stroke="{ss.INK}" stroke-width="24" stroke-linejoin="round"') + fit(x, y, z, w, wide, ss.GREEN)
+    b += two(66, 176, 248, 'JESUS', 520) + two(638, 176, 248, 'KILLS!', 494) + '</g>'
+    b += f'<rect x="136" y="214" width="928" height="858" fill="{ss.INK}"/><rect x="150" y="228" width="900" height="832" fill="#fbf9ee"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{ss.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{ss.VIOLET}" d="{cores()}"/>')
+    b += f'<rect x="140" y="1092" width="920" height="98" fill="{ss.INK}"/>' + text(600, 1158, 46, 'Bitter', 800, ss.GREEN, addr('stripes'), 'text-anchor="middle"')
+    b += f'<path fill="{ss.INK}" d="M40 1216L1160 1206L1150 1510L54 1500Z"/><path fill="{ss.PLUM}" d="M54 1230L1146 1220L1137 1496L67 1487Z"/>' + fit(96, 1346, 144, 'REPENT BEFORE', 1006, ss.GREEN) + fit(96, 1474, 144, "IT'S TOO LATE!", 1006, ss.GREEN)
+    b += f'<path fill="{ss.SAND}" stroke="{ss.INK}" stroke-width="12" d="M-30 2130V1960Q160 1880 420 1940T900 1930T1240 1950V2130Z"/>'
+    w = ss.tube([(150, 270), (150, 130), (110, 30), (30, -10), (-50, 20)], 34, 34, ss.INK, ss.PAPER, 25, '#5b2a86') + ss.put(ss.maw(1), -96, 34)
+    return b + ss.C(520, 1730, 200, ss.VIOLET, f'stroke="{ss.INK}" stroke-width="12"') + ss.put(w, 620, 1660, 1.55) + f'<path fill="{ss.SAND}" d="M-30 2130V2030Q300 1980 700 1990T1240 1970V2130Z"/>'
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
