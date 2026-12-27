@@ -97,7 +97,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'ducts': 'Saira+Stencil+One&family=Zilla+Slab:wght@700',
         'desert': 'Knewave&family=Sansita:wght@800',
         'slime': 'Bungee&family=Chivo:wght@800',
-        'circus': 'Rye&family=Old+Standard+TT:wght@700'}
+        'circus': 'Rye&family=Old+Standard+TT:wght@700',
+        'shark': 'Bowlby+One&family=Karla:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -869,9 +870,26 @@ def circus():
     return b + f'<g transform="translate(-6 1560) scale(1.35)">{cu.put(cu.elephant(), 110, 330, 1.25)}{cu.put(cu.elephant(), 440, 330, 1.25)}{cu.put(cu.elephant(), 770, 330, 1.25)}</g><path fill="{cu.OCHRE}" d="M-60 2005H1260V2200H-60Z"/>'
 
 
+
+def shark():
+    import tract_shark as sk
+    w = lambda *a, **k: sk.wave(*a, x0=-120, x1=1320, **k)
+    b = f'<defs>{sk.DEFS}<linearGradient id="wt" x2="0" y2="1"><stop stop-color="#2f97a3"/><stop offset=".34" stop-color="#15536e"/><stop offset=".72" stop-color="#0b2a40"/><stop offset="1" stop-color="#030a12"/></linearGradient></defs><rect x="-60" y="-760" width="1320" height="820" fill="url(#sk)"/>' + sk.sun(880, -330, 92)
+    b += w(-250, sk.NAVY, 3, 60) + sk.put(sk.boat(), 330, -214, 1.05) + w(-216, '#1a5a73', 1, 60) + sk.put(sk.fin(), 880, -96, 1.5) + w(-118, '#2f97a3', 2, 60, e=sk.AQUA) + '<rect x="-60" y="-62" width="1320" height="2300" fill="url(#wt)"/>' + w(-66, '#2f97a3', 5, -20, e=sk.FOAM)
+    b += ''.join(sk.P('url(#lr)', f'M{x} -50H{x+90}L{x-30} 1500H{x-330}Z') for x in (180, 470, 800, 1180))
+    t = lambda y, z, wd, wide, c: ''.join(text(600 + d, y + d, z, 'Bowlby One', 400, e, wd, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"' + k) for d, e, k in ((5, sk.INK, f' stroke="{sk.INK}" stroke-width="22" stroke-linejoin="round"'), (0, c, '')))
+    b += t(164, 178, 'JESUS KILLS!', 1090, '#fbf5de')
+    b += f'<rect x="150" y="216" width="900" height="862" rx="26" fill="{sk.INK}"/><rect x="162" y="228" width="876" height="838" rx="16" fill="#fbf9ea"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{sk.NAVY}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{sk.RED}" d="{cores()}"/>')
+    b += text(600, 1160, 54, 'Karla', 800, sk.YELLOW, addr('shark'), 'text-anchor="middle"')
+    b += t(1312, 116, 'REPENT BEFORE', 1060, sk.YELLOW) + t(1446, 116, "IT'S TOO LATE!", 1060, sk.YELLOW)
+    return b + sk.put(sk.shark('#2c5568', '#5d8593', '#04101a', 5), 600, 1780, 2.15) + ''.join(sk.C(x, y, r, 'none', 'stroke="#bfe9e4" stroke-width="4" opacity=".7"') for x, y, r in ((90, 1620, 14), (120, 1570, 9), (60, 1540, 6), (1120, 2010, 12), (1090, 1960, 8)))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
