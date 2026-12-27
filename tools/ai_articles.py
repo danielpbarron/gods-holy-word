@@ -162,7 +162,7 @@ WHO WROTE WHAT (read this first)
 """ + bullets(
         f'{his} articles are by DARWIN FISH of A True Church (www.atruechurch.info, www.800howtrue.com), mirrored on holygods.org. '
         'Each one says "AUTHOR: Darwin Fish" and gives the address of the original.',
-        "This file holds only Darwin Fish's articles." if darwin_only else
+        "This file holds only Darwin Fish's articles." if darwin_only or not claudes else
         f"{claudes} articles were written by CLAUDE (a LLM made by Anthropic) in the manner of Darwin Fish's articles. Each one says "
         '"AUTHOR: Claude". They are NOT Darwin Fish\'s work and must not be quoted as his.') + """
 

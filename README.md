@@ -87,7 +87,13 @@ Public pages are the welcome page, the Articles list and everything on that list
 `tools/link_previews.py`: home, Books, About, and every book and chapter. The sitemap lists the same pages. Unlisted pages,
 redirects, the search page, the 404 page and the exact copies of Darwin's files (`tools/exact.py`) get no preview and are
 not in the sitemap. One exception: the Spanish pages and the tract designs (`UNLINKED` in `tools/link_previews.py`) get a preview, because Daniel
-shares their addresses by hand, and still are not in the sitemap.
+shares their addresses by hand, and still are not in the sitemap. The same goes for Claude's articles that are off the list for now.
+
+**Claude's articles and the Articles list.** On December 27, 2026 Daniel took all of them off the list until he has checked every
+quote against its source. To put one back: add its address to `CHECKED` in `tools/articles_index.py`, run
+`python3 tools/articles_index.py refresh`, then the steps above. The home page, the search, the sitemap and the files for AI follow
+the list by themselves. When the first one goes back, put back the words about Claude's articles on the About page ("The list also has
+articles written by Claude, marked "(by Claude)".") and the welcome page ("Darwin's articles and Claude's").
 
 ## The tract designs (`tract/`)
 

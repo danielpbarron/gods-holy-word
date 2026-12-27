@@ -64,18 +64,12 @@ WHAT IS AVAILABLE
       https://holygods.org/download/gods-holy-word-articles-darwin.zip   (the same file zipped, 1.9 MB)
       https://holygods.org/download/gods-holy-word-articles-darwin-by-section.zip   (one file per section, 1.9 MB)
 
-   b) All the articles: Darwin Fish's 227 plus 38 by Claude (about 900,000 words)
-      https://holygods.org/download/gods-holy-word-articles.txt   (5.4 MB)
-      https://holygods.org/download/gods-holy-word-articles.zip   (the same file zipped, 2.1 MB)
-      https://holygods.org/download/gods-holy-word-articles-by-section.zip   (one file per section, 2.1 MB)
-
 WHO WROTE WHAT
 - Darwin Fish translated Genesis through 2 Kings (from the Hebrew) and Matthew through Romans (from the
   Greek Majority Text), with their footnotes: "God's Holy Word, A Translation with Footnotes" (Copyright
   (c) 2026 by Darwin Fish). He also wrote the 227 A True Church articles.
 - Claude, a LLM made by Anthropic, rendered the other books (1 Chronicles through Malachi, 1 Corinthians
-  through Revelation) and their footnotes in the style of Darwin's translation, and wrote the articles
-  marked "AUTHOR: Claude". These are NOT Darwin Fish's work. He has not reviewed or approved the
+  through Revelation) and their footnotes in the style of Darwin's translation. These are NOT Darwin Fish's work. He has not reviewed or approved the
   renderings, and they must never be quoted or cited as his.
   The exceptions are Psalms 102:14 and Jeremiah 42:20, which are Darwin Fish's own translation;
   a footnote there says so.

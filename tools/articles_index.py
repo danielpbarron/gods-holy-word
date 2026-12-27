@@ -74,7 +74,7 @@ def build():
     key = lambda p: re.sub(r'^(the|a)\s+', '', titles[p].lower().lstrip('"\'“'))
     blog_key = lambda p: (0 if p.startswith('blog') else 1, int(re.sub(r'\D', '', p) or 0))
     toc = ' · '.join(f'<a href="#{slug(c)}">{html.escape(c)}</a>' for c in order if c in groups)
-    parts = [INTRO.format('savednot.html', 'whatmustido.html', 'heisholygods.html'),
+    parts = [intro('savednot.html', 'whatmustido.html', 'heisholygods.html'),
              f'<p class="toc">{toc}</p>']
     for c in order:
         if c not in groups: continue
@@ -86,7 +86,7 @@ def build():
             items.sort(key=lambda x: x[0])
         li = ''.join(x[1] for x in items)
         parts.append(f'<h2 id="{slug(c)}" class="sec">{html.escape(c)}</h2><ul class="list">{li}</ul>')
-    parts.append(LLM_NOTE)
+    if any(CLAUDE_LIST.values()): parts.append(LLM_NOTE)
     f = f'{OUT}/articles.html'
     soup = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser')
     body = soup.select_one('div.body'); body.clear()
@@ -125,10 +125,15 @@ INTRO = ('<p>This page lists articles by Darwin Fish, mirrored from <a href="htt
 NOT_LEADERS = ['dobson.html', 'kenham.html', 'chicktracts.html']
 
 FS = '../claude/fallenstate/'
+# Daniel 2026-12-27: all of Claude's articles are off the list until he has checked every quote in them against its source.
+# He puts them back one at a time: add the article's address to CHECKED (as written in CLAUDE_HELD), then run
+# `python3 tools/articles_index.py refresh`, tools/cachebust.py and tools/link_previews.py. The articles themselves stay
+# at their addresses; while held they are out of the site search, the home page, the sitemap and the files for AI.
+CHECKED = []
 # Daniel 2026-12-22: people who lead an assembly, or identify as a minister, go under False Teachers; everyone else
 # under False Christians.
 # Not Christians by their own account, so under False Teachers though no assembly is known: the Gersons (she is a rabbi).
-CLAUDE_LIST = {'False Churches': [('../claude/api-bible/', 'American Bible Society'),
+CLAUDE_HELD = {'False Churches': [('../claude/api-bible/', 'American Bible Society'),
                                   ('../claude/orthodoxy/', 'Eastern Orthodoxy'), ('../claude/greek-orthodoxy/', 'Greek Orthodoxy')],
                'False Teachers': [('../claude/piper/', 'John Piper'),
                                   ('../claude/rob-mccoy/', 'Rob McCoy'),
@@ -156,6 +161,14 @@ CLAUDE_LIST = {'False Churches': [('../claude/api-bible/', 'American Bible Socie
                                     (FS + 'michael-lee/', 'Michael Lee'),
                                     (FS + 'theo-kousouli/', 'Theo Kousouli')]}
 
+CLAUDE_LIST = {c: [a for a in arts if a[0] in CHECKED] for c, arts in CLAUDE_HELD.items()}
+
+def intro(*links):
+    s = INTRO.format(*links)
+    if any(CLAUDE_LIST.values()): return s
+    # none of Claude's on the list: say only whose articles these are, without the LLM footnote
+    return re.sub(r', and articles written by Claude.*?all the others are Darwin\'s\.', '.', s)
+
 def refresh():
     """Bring the published list (docs/atc/articles/index.html) in line with INTRO and CLAUDE_LIST, leaving Darwin's
     entries as they are. Needs no crawl of atruechurch.info, unlike build()."""
@@ -177,11 +190,11 @@ def refresh():
         lis += [BeautifulSoup(f'<li><a href="../{u}">{html.escape(t, quote=False)}</a> <span class="by">(by Claude)</span></li>', 'html.parser').li for u, t in arts]
         ul.clear()
         for li in sorted(lis, key=key): ul.append(li)
-    body.p.replace_with(BeautifulSoup(INTRO.format('../savednot/', '../whatmustido/', '../heisholygods/'), 'html.parser'))
+    body.p.replace_with(BeautifulSoup(intro('../savednot/', '../whatmustido/', '../heisholygods/'), 'html.parser'))
     toc = ' · '.join(f'<a href="#{h["id"]}">{html.escape(h.get_text())}</a>' for h in body.select('h2.sec'))
     body.select_one('p.toc').replace_with(BeautifulSoup(f'<p class="toc">{toc}</p>', 'html.parser'))
     for x in body.select('.notes'): x.decompose()
-    body.append(BeautifulSoup(LLM_NOTE, 'html.parser'))
+    if any(CLAUDE_LIST.values()): body.append(BeautifulSoup(LLM_NOTE, 'html.parser'))
     open(f, 'w', encoding='utf-8').write(s[:m.start(2)] + str(body) + s[m.end(2):])
 
 def slug(c): return re.sub(r'[^a-z]+', '-', c.lower()).strip('-')
