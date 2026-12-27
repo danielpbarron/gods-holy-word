@@ -106,7 +106,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'camp': 'Caprasimo&family=Alegreya:wght@700',
         'coin': 'Rokkitt:wght@900&family=Libre+Franklin:wght@700',
         'radio': 'Rye&family=Vollkorn:wght@700',
-        'ward': 'Archivo+Black&family=Archivo:wght@700'}
+        'ward': 'Archivo+Black&family=Archivo:wght@700',
+        'arcade': 'Press+Start+2P&family=Chakra+Petch:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1021,9 +1022,22 @@ def ward():
     return b + ''.join(f'<g transform="translate({x} {y}) rotate({a}) scale(2.3)">{wd.card(s, n, k)}</g>' for x, y, a, s, n, k in ((150, 230, -14, 'h', 5, 0), (420, 270, 9, 's', 4, 0), (690, 220, -6, 'd', 1, 0), (980, 270, 16, 'c', 7, 0), (270, 560, 12, 's', 1, 1), (820, 570, -10, 'h', 3, 1))) + '</g>'
 
 
+
+def arcade():
+    import tract_arcade as ac
+    b = '<g shape-rendering="crispEdges">' + ac.sky(820, y0=-760, x0=-60, x1=1260) + ac.city(-60, 1260, -30, 11, 17, 26, 10) + ac.ground(-60, 60, -60, 1260, 14) + ac.bar(70, -600, 41, .9, 0, 12) + ac.bar(638, -600, 41, 0, 1, 12) + ac.dots(ac.GLASS, 13, 600, -460) + ac.dots(ac.SWORD, 21, 330, -50) + ac.dots(ac.GUITAR, 19, 850, -48) + ac.flakes(3, 150, -60, 1260, -720, -60, 10) + f'<rect x="-60" y="-24" width="1320" height="2300" fill="{ac.INK}"/></g>'
+    big = lambda y, z, w, wide, c, s: ''.join(text(600 + d, y + d, z, "'Press Start 2P'", 400, k, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"') for d, k in ((s, ac.HOT), (0, c)))
+    b += big(150, 128, 'JESUS KILLS!', 1090, ac.YEL, 11)
+    b += f'<rect x="150" y="196" width="900" height="892" fill="{ac.PINK}"/><rect x="162" y="208" width="876" height="868" fill="#fff"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{ac.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#b3105c" d="{cores()}"/>')
+    b += text(600, 1160, 56, 'Chakra Petch', 700, ac.SKY, addr('arcade'), 'text-anchor="middle"') + big(1296, 78, 'REPENT BEFORE', 1010, ac.PINK, 0) + big(1426, 78, "IT'S TOO LATE!", 1010, ac.PINK, 0)
+    return b + '<g transform="translate(0 1490)" shape-rendering="crispEdges">' + ac.rects([(-60, 0, 1320, 800, ac.HOT)] + [(x + (j % 2) * 60, j * 60, 60, 60, ac.PINK) for j in range(14) for x in range(-60, 1260, 120)]) + ''.join(ac.dots(ac.HEART if i == 0 else ac.EMPTY, 24, 170 + i * 286, 300) for i in range(4)) + ''.join(ac.dots(ac.EMPTY, 24, 170 + i * 286, 590) for i in range(4)) + '</g>'
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
