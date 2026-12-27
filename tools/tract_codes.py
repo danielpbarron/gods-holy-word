@@ -78,7 +78,7 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'cards': 'Archivo:wdth,wght@100..125,400..900', 'list': 'Hanken+Grotesk:wght@600;800', 'newspaper': 'Playfair+Display:wght@900&family=Source+Serif+4:ital,opsz,wght@1,8..60,600',
         'stone': 'Cinzel:wght@700;900', 'road': 'Overpass:wght@700;900', 'neon': 'Tilt+Neon', 'letter': 'Permanent+Marker&family=Kalam:wght@700',
         'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers', 'blocks': 'Jersey+15', 'portal': 'Rubik+Wet+Paint&family=Slackey',
-        'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair', 'spy': 'Saira+Stencil+One&family=Special+Elite'}
+        'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair', 'spy': 'Saira+Stencil+One&family=Special+Elite', 'stage': 'Black+Han+Sans&family=Do+Hyeon'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -463,9 +463,26 @@ def spy():
     return b + f'<g filter="url(#sh)">{put(sp.glass(), 850, 1690, 2)}<g transform="translate(170 1800) rotate(-18) scale(2.300)">{sp.key()}</g></g>'
 
 
+def stage():
+    import tract_stage as tg
+    b = f'''<defs>{tg.DEFS}<linearGradient id="nt" x2="0" y2="1"><stop stop-color="#120729"/><stop offset=".45" stop-color="#4a1a86"/><stop offset=".72" stop-color="#b03a9c"/><stop offset="1" stop-color="#2a0d55"/></linearGradient>
+<linearGradient id="t1" x2=".15" y2="1"><stop offset=".1" stop-color="#fff"/><stop offset=".4" stop-color="#ffc2e6"/><stop offset=".65" stop-color="#ff4fa8"/><stop offset="1" stop-color="#b45cff"/></linearGradient><linearGradient id="t2" x2=".15" y2="1"><stop offset=".1" stop-color="#fffbe0"/><stop offset=".5" stop-color="#ffd35c"/><stop offset="1" stop-color="#ff8a4a"/></linearGradient>
+<linearGradient id="ho" x2="1" y2="1"><stop stop-color="#ffeaf6"/><stop offset=".3" stop-color="#f6eeff"/><stop offset=".6" stop-color="#ecf9ff"/><stop offset="1" stop-color="#fff8e6"/></linearGradient><linearGradient id="ed" x2="1" y2="1"><stop stop-color="#ff4fa8"/><stop offset=".5" stop-color="#9a5cff"/><stop offset="1" stop-color="#6fe7ff"/></linearGradient><filter id="gl" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="16"/></filter></defs><rect {ALL} fill="url(#nt)"/>'''
+    b += tg.beams(4, -720, 11, 2100, -300, 1500, .2)
+    for x, y, a, s, c in ((600, -590, 0, .98, tg.GOLD), (360, -610, -10, .86, tg.PINK), (840, -610, 10, .86, tg.PINK), (130, -640, -16, .78, tg.CYAN), (1070, -640, 16, .78, tg.CYAN)): b += f'<g transform="translate({x} {y}) rotate({180+a}) scale({s})">{tg.sword(c)}</g>'
+    fit = lambda x, y, z, fill, w, wide: ''.join(text(x, y, z, 'Black Han Sans', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs" {e}') for c, e in (('#ff4fa8', 'filter="url(#gl)"'), ('#2a0a50', 'stroke="#2a0a50" stroke-width="18" stroke-linejoin="round"'), (fill, '')))
+    b += fit(42, 166, 214, 'url(#t1)', 'JESUS', 530) + fit(612, 166, 214, 'url(#t2)', 'KILLS!', 546)
+    b += '<rect x="150" y="206" width="900" height="866" rx="52" fill="#ff4fa8" opacity=".55" filter="url(#gl)"/><rect x="154" y="210" width="892" height="858" rx="50" fill="url(#ed)"/><rect x="166" y="222" width="868" height="834" rx="40" fill="url(#ho)"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2" rx="3"/>' for r, c, n in runs()) + ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10:.1f}" width="10.2" height="20" rx="3"/>' for r, c in cells() if on(r + 1, c))
+    b += place(220, 259, 760, f'<g fill="#2b0f56">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#b8106f" d="{cores()}"/>')
+    b += '<rect x="190" y="1096" width="820" height="92" rx="46" fill="#160830" stroke="#ffd35c" stroke-width="4"/>' + text(600, 1162, 58, 'Do Hyeon', 400, '#ffe9b0', addr('stage'), 'text-anchor="middle"')
+    b += fit(120, 1346, 150, 'url(#t2)', 'REPENT BEFORE', 960) + fit(120, 1496, 150, 'url(#t2)', "IT'S TOO LATE!", 960)
+    return b + tg.confetti(5, 90, 20, 1180, 1210, 1640) + tg.crowd(9, 1770, '#2a0d55', k=1.5, low=2300) + tg.crowd(4, 1950, k=2, low=2300)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
