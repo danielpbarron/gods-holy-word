@@ -85,7 +85,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'babel': 'Saira+Stencil+One&family=IBM+Plex+Sans:wght@700',
         'goliath': 'Londrina+Solid:wght@900&family=Karla:wght@800',
         'spirits': 'Cinzel:wght@900&family=Gentium+Book+Plus:wght@700',
-        'ezekiel10': 'Limelight&family=Spectral:wght@800'}
+        'ezekiel10': 'Limelight&family=Spectral:wght@800',
+        'code': 'Share+Tech+Mono&family=JetBrains+Mono:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -648,9 +649,24 @@ def ezekiel10():
     return b + ''.join(ez.put(ez.fire(150, 190, s), x, 2110) for s, x in ((1, 80), (2, 330), (3, 600), (4, 860), (5, 1120)))
 
 
+
+def code():
+    import tract_falling as fc
+    b = f'<defs>{fc.defs()}{fc.PILLS}{fc.LIGHT}</defs><rect {ALL} fill="{fc.BLACK}"/>' + fc.rain(12, 14, 1200, -700, 2110, 40, 1.12, 1, .85)
+    b += '<circle cx="600" cy="80" r="620" fill="url(#lo)" opacity=".3"/>' + f'<rect x="30" y="-26" width="1140" height="238" fill="{fc.BLACK}" stroke="{fc.GREEN}" stroke-width="4"/>'
+    fit = lambda x, y, z, w, wide, c=fc.WHITE: text(x, y, z, 'Share Tech Mono', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs" stroke="{c}" stroke-width="5"')
+    b += f'<g style="filter:drop-shadow(0 0 12px {fc.GREEN})">' + fit(56, 176, 236, 'JESUS', 510) + fit(616, 176, 236, 'KILLS!', 530) + '</g>'
+    b += f'<rect x="138" y="206" width="924" height="866" fill="{fc.BLACK}" stroke="{fc.GREEN}" stroke-width="5"/><rect x="156" y="222" width="888" height="834" fill="#dcffe7"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="#02210d">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#063d1a" d="{cores()}"/>')
+    b += f'<rect x="150" y="1096" width="900" height="92" fill="{fc.BLACK}" stroke="{fc.GREEN}" stroke-width="4"/>' + text(600, 1160, 50, 'JetBrains Mono', 800, fc.PALE, addr('code'), 'text-anchor="middle"')
+    b += f'<rect x="60" y="1214" width="1080" height="290" fill="{fc.BLACK}" stroke="{fc.GREEN}" stroke-width="4"/>' + fit(90, 1336, 130, 'REPENT BEFORE', 1020, fc.GREEN) + fit(90, 1470, 130, "IT'S TOO LATE!", 1020, fc.GREEN)
+    return b + '<circle cx="600" cy="1800" r="420" fill="url(#lo)" opacity=".5"/>' + fc.put(fc.table(), 600, 1830, 1.9) + fc.put(fc.pill('pr', -10), 390, 1790, 1.75) + fc.put(fc.pill('pb', 10), 810, 1790, 1.75) + fc.put(fc.pill('pr', -24), 330, -440, 2.1) + fc.put(fc.pill('pb', 20), 860, -400, 2.1)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
