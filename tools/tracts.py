@@ -1981,6 +1981,29 @@ footer{background:#10112b;color:#d5dbe8;--b:#fff}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 55. The watchman (Daniel 2026-12-27: "please make a “watchmen (film)” themed tract"): a city in the rain in 1985 in rows of even panels, ink blots, a clock
+# with no hands (Mark 13:32: no one knows the day or the hour), and the watchman's tower and trumpet of Ezekiel 33:1-9. Our own art, no badge, no blood, nobody in
+# it, nothing from the comic or film. Drawings in tract_midnight.py.
+import tract_midnight as md
+LIB={}
+layers=bands([dstrip(md.wet(),340),dstrip(md.blots(),340),dstrip(md.clocks(),340),dstrip(md.watch(),340)],{'christmas-is-a-lie':dstrip(md.small(),180),'he-is-holy-gods':dstrip(md.drops(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true">'+md.grid([['b4','street','sword','umb','window','b3','lamp','tower','b2','puddle','lamp','fire','umb','c2','b5','street','trump','b1','window','sword','puddle','b4','lamp'],
+  ['lamp','fire','c2','b5','puddle','trump','b1','umb','sword','window','clock','street','b3','trump','b4','lamp','fire','umb','c2','tower','b2','street','window'],
+  ['puddle','b2','window','lamp','trump','street','fire','sword','b5','umb','trump','b1','tower','street','window','b3','puddle','c2','lamp','b4','sword','fire','umb']],-1229,146)+'</svg>')
+page('midnight','family=Antonio:wght@700&family=Barlow+Semi+Condensed:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#f5f0dc;color:#15101f;font:400 18px/1.45 "Barlow Semi Condensed",Arial,sans-serif}
+header{background:#f2d72e;padding-top:2.500svh}
+h1{font:700 min(35vw,18.500svh)/1.02 Antonio,Impact,sans-serif;letter-spacing:-.03em;color:#15101f}
+.say{background:#15101f;color:#f5f0dc;--b:#f2d72e;margin-top:1.600svh}
+.lay{--b:#15101f}.l0{background:#33215a;color:#efe8ff;--h:#f2d72e;--b:#fff}.l1{background:#f5f0dc;--h:#a81f26}.l2{background:#f2d72e;--h:#4a2c78}.l3{background:#15101f;color:#f0ead8;--h:#f08a44;--b:#fff}
+h2{font:700 clamp(31px,8.600vw,41px)/1.08 Antonio,Impact,sans-serif;letter-spacing:-.015em}
+.plain{background:#f2d72e;color:#15101f;--b:#8f141b;border:5px solid #15101f}.l2 .plain{background:#f5f0dc}
+#beware{background:#b8252c;color:#fff;--b:#f2d72e;border:6px solid #f5f0dc;outline:5px solid #15101f}#beware h2{font-size:clamp(84px,27vw,230px);line-height:1.02;color:#f2d72e}
+footer{background:#15101f;color:#f0ead8;--b:#fff;border-top:5px solid #f2d72e}
+@media(min-width:860px){body{font-size:19px}h1{font-size:min(15vw,23svh)}.say{margin-top:.8svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)

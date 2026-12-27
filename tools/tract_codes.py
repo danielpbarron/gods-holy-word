@@ -110,7 +110,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'arcade': 'Press+Start+2P&family=Chakra+Petch:wght@700',
         'diner': 'Bowlby+One&family=Figtree:wght@800',
         'levels': 'Saira+Stencil+One&family=Saira:wght@700',
-        'camper': 'Bungee&family=Rubik:wght@700'}
+        'camper': 'Bungee&family=Rubik:wght@700',
+        'midnight': 'Antonio:wght@700&family=Barlow+Semi+Condensed:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1081,9 +1082,22 @@ def camper():
     return b + f'<g transform="translate(0 1510) scale(1.35)"><svg x="-45" y="0" width="980" height="342" viewBox="-45 0 980 342">{cr.mid()}</svg></g><g transform="translate(0 1970) scale(1.35)"><svg x="-45" y="0" width="980" height="342" viewBox="-45 0 980 342">{cr.mid2()}</svg></g>'
 
 
+
+def midnight():
+    import tract_midnight as md
+    b = f'<rect x="-60" y="-760" width="1320" height="3000" fill="{md.YEL}"/>' + f'<rect x="-60" y="-760" width="1320" height="718" fill="{md.PALE}"/>' + md.grid([['street', 'b2', 'umb', 'lamp', 'window'], ['trump', 'puddle', 'clock', 'b5', 'tower']], -52, -640, 250, 284, 14) + md.grid([['b4', 'sword', 'b3', 'fire', 'b1']], -52, -938, 250, 284, 14) + f'<rect x="-60" y="-52" width="1320" height="10" fill="{md.INK}"/>'
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Antonio', 700, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(168, 214, 'JESUS KILLS!', 1090, md.INK)
+    b += f'<rect x="162" y="206" width="876" height="876" fill="#fffcee" stroke="{md.INK}" stroke-width="12"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{md.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#8f141b" d="{cores()}"/>')
+    b += f'<rect x="156" y="1098" width="888" height="82" fill="{md.INK}"/>' + text(600, 1158, 56, 'Barlow Semi Condensed', 700, md.YEL, addr('midnight'), 'text-anchor="middle"') + big(1328, 142, 'REPENT BEFORE', 980, '#8f141b') + big(1474, 142, "IT'S TOO LATE!", 980, '#8f141b')
+    return b + f'<rect x="-60" y="1512" width="1320" height="760" fill="{md.PALE}"/><rect x="-60" y="1504" width="1320" height="10" fill="{md.INK}"/>' + md.grid([['window', 'fire', 'tower', 'trump', 'lamp'], ['b1', 'umb', 'sword', 'b3', 'street'], ['puddle', 'b4', 'clock', 'b2', 'umb']], -52, 1530, 250, 284, 14)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
