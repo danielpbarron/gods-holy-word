@@ -9,9 +9,9 @@
     "directory": "./docs",
     "binding": "ASSETS",
     // Only these paths go to the Worker; every other request is a plain file from docs/.
-    // (/g/: links to shared groups of notes; /img/previews/: old picture addresses, which changed with each version of a page; audio/: clips, for iPhones;
+    // (/notes/: links to shared groups of notes, at first /g/; /img/previews/: old picture addresses, which changed with each version of a page; audio/: clips, for iPhones;
     //  /spanish/: the first addresses of the Spanish pages, which are forwarded to /espanol/)
-    "run_worker_first": ["/trackback/*", "/webmention", "/xmlrpc", "/xmlrpc.php", "/api/*", "/admin/*", "/g/*", "/img/previews/*", "/claude/*/audio/*",
+    "run_worker_first": ["/trackback/*", "/webmention", "/xmlrpc", "/xmlrpc.php", "/api/*", "/admin/*", "/notes/*", "/g/*", "/img/previews/*", "/claude/*/audio/*",
                          "/spanish", "/spanish/*", "/espanol/john", "/espanol/john/*"],
     // Chapters (john/3/) and articles (atc/<name>/) are folders with index.html; /john/3 redirects to /john/3/
     "html_handling": "auto-trailing-slash",

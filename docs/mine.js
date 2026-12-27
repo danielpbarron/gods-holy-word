@@ -12,7 +12,7 @@
 //   backup of that group alone, with share: 1; it never tells of the sender's other groups. Adding it changes nothing that the
 //   reader already has: a group of another person with a name already taken gets a number, and only the very same group
 //   (its id) is added to, so a newer file of it brings what is new.
-// - A group can also be put on the website and opened by its link, holygods.org/g/<id>, without accounts (Daniel 2026-12-27).
+// - A group can also be put on the website and opened by its link, holygods.org/notes/<id>, without accounts (Daniel 2026-12-27).
 //   worker/index.js keeps it. Only the copy made at that moment is there: later changes go up when the reader says so. The
 //   group then has link (the id), key (needed to change or remove it; never put it into anything that is shared) and sent
 //   (a mark of what was last put there).
@@ -128,7 +128,7 @@
     const bp = decodeURI(BASE.pathname);
     path = path.startsWith(bp) ? path.slice(bp.length) : path.replace(/^\//, '');
     path = path.replace(/index\.html$/, '');
-    return path === '404.html' || /^((home|english|search)\/)?$/.test(path) ? null : path;
+    return path === '404.html' || /^((home|english|search)\/|notes\/.*)?$/.test(path) ? null : path;
   }
   const root = () => document.querySelector('main .read');
   const title = () => document.title.replace(/ · (A True Church · )?God's Holy Word$/, '').replace(/^God's Holy Word$/, 'Home');
@@ -689,7 +689,7 @@
     document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   }
   // ---------- groups on the website ----------
-  const linkOf = g => new URL('g/' + g.link, BASE).href;
+  const linkOf = g => new URL('notes/' + g.link, BASE).href;
   async function net(method, id, body, key) {
     let res;
     try {
@@ -732,8 +732,8 @@
     try { news = await what(); } catch (e) { news = e.message; }
     asking = false; renderPanel();
   }
-  function closeLink() { linked = null; form = ''; history.replaceState(null, '', location.pathname); }
-  // holygods.org/g/<id> comes here as home/?group=<id>
+  function closeLink() { linked = null; form = ''; history.replaceState(null, '', BASE.pathname + 'home/'); }
+  // holygods.org/notes/<id> is the home page too (worker/index.js)
   async function openLink(id) {
     form = 'link'; renderPanel(); panel.scrollIntoView({block: 'start'});
     try {
@@ -995,6 +995,6 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
   watch();
   draw();
   renderPanel();
-  const opened = panel && new URLSearchParams(location.search).get('group');
+  const opened = panel && ((/\/notes\/([^/]+)$/.exec(location.pathname) || [])[1] || new URLSearchParams(location.search).get('group'));      // (?group= was the first address)
   if (opened) openLink(opened);
 })();

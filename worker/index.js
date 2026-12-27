@@ -37,7 +37,7 @@ export default {
       if (p === '/webmention') return await webmention(req, url, env);
       if (p === '/xmlrpc' || p === '/xmlrpc.php') return await pingback(req, env);
       if (p === '/api/groups' || p.startsWith('/api/groups/')) return await groups(req, url, env);
-      if (p.startsWith('/g/')) return groupLink(url) || env.ASSETS.fetch(req);
+      if (p.startsWith('/notes/') || p.startsWith('/g/')) return await groupLink(req, url, env);
       if (p === '/admin/groups' || p === '/admin/groups/') return await adminGroups(req, url, env);
       if (p === '/admin/trackbacks' || p === '/admin/trackbacks/') return await admin(req, url, env);
     } catch (e) {
@@ -56,7 +56,7 @@ export default {
 //   GET    /api/groups/<id>   the group
 //   PUT    /api/groups/<id>   the group again, changed (header X-Group-Key)
 //   DELETE /api/groups/<id>   (header X-Group-Key)
-//   GET    /g/<id>            the link people share; opens it on the home page
+//   GET    /notes/<id>        the link people share: the home page, which opens the group (/g/<id> for its first minutes)
 // The browser checks every part of what it gets, since anyone can put anything here.
 const GROUP_BYTES = 500_000;
 const GROUP_ID = /^[A-Za-z0-9]{12}$/;
@@ -71,10 +71,15 @@ function randomId(n) {
   return out;
 }
 
-function groupLink(url) {
-  const id = url.pathname.slice(3).replace(/\/$/, '');
-  if (!GROUP_ID.test(id)) return null;
-  return new Response(null, { status: 302, headers: { Location: `${url.origin}/home/?group=${id}`, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } });
+// The home page itself, so the address stays; its links ("../style.css") work from /notes/<id> as they do from /home/.
+async function groupLink(req, url, env) {
+  const [, id, slash] = url.pathname.match(/^\/(?:notes|g)\/([^/]*)(\/?)/);
+  if (!GROUP_ID.test(id)) return env.ASSETS.fetch(req);
+  if (slash || url.pathname.startsWith('/g/')) return Response.redirect(`${url.origin}/notes/${id}`, 301);
+  const page = await env.ASSETS.fetch(new Request(new URL('/home/', url), { method: req.method }));
+  const headers = new Headers(page.headers);
+  headers.set('X-Robots-Tag', 'noindex'); headers.delete('ETag');
+  return new Response(page.body, { status: page.status, headers });
 }
 
 // the group in a request, as it is kept; or what is wrong with it
@@ -138,7 +143,7 @@ async function adminGroups(req, url, env) {
 li{margin:.8em 0}small{display:block;opacity:.75}button{font:inherit;padding:.3em 1em}</style></head><body>
 <h1>Shared groups of notes (${all.length})</h1>
 <p>Groups that readers put on the website. Removing one stops its link; whoever already added it keeps their copy. The list can be a minute behind.</p>
-<ul>${all.map(({ name, metadata: m }) => `<li><a href="/g/${esc(name.slice(2))}">${esc(m.name)}</a>
+<ul>${all.map(({ name, metadata: m }) => `<li><a href="/notes/${esc(name.slice(2))}">${esc(m.name)}</a>
 <small>${esc(m.count)} saved · made ${esc(m.made.slice(0, 10))} · changed ${esc(m.at.slice(0, 10))}</small>
 <form method="post"><input type="hidden" name="id" value="${esc(name.slice(2))}"><button>Remove</button></form></li>`).join('\n')}</ul>
 </body></html>`;
