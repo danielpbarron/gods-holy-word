@@ -1267,6 +1267,37 @@ footer{background:#100e13;color:#f4ead4;padding:28px 20px 46px;display:grid;gap:
 ''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# ---- 30. Falling code (Daniel 2026-12-27: "please make a “the matrix” themed tract"): green Hebrew and Greek letters coming down a dark screen, a red
+# pill and a blue one. Our own art, nothing from the film. Drawings in tract_falling.py.
+import tract_falling as fc
+LIB={}
+hall=dstrip('<g>'+fc.hallway()+'</g>',340)
+skyline=dstrip(fc.rain(4,-890,1790,-10,230,20,1.25,3,.75)+fc.city(3,342),340)
+ring=dstrip('<g opacity=".9">'+fc.telephone().join(('<g transform="translate(552 176)">','</g>'))+'</g>'+fc.L('M-900 178H1800',fc.MID,2),190)
+halt=dstrip(fc.ripples(((300,70,1.1),(500,150,1.35),(330,236,.9),(40,190,1.2),(-240,90,1.1),(-520,210,1.3),(780,80,1.1),(1010,200,1.3),(1290,110,1.1),(1560,210,1.2)),300),300)
+both=dstrip(fc.rain(9,-890,1790,-10,240,20,1.2,2,.8)+hp(fc.pill('pr',-14),354,120,.95)+hp(fc.pill('pb',12),546,124,.95),240)
+opened=dstrip(fc.doorway(),360)
+layers=bands([hall,skyline,ring,opened],{'christmas-is-a-lie':halt,'he-is-holy-gods':both})
+front=f'<div class="rain far"></div><div class="rain"></div><svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>{fc.defs()}{fc.PILLS}{fc.LIGHT}</defs>'+fc.C(450,400,330,'url(#lo)').replace('/>','opacity=".55"/>')+fc.floor(470,180,n=30)+hp(fc.table(),450,430)+hp(fc.pill('pr',-10),345,408,.92)+hp(fc.pill('pb',10),555,408,.92)+'</svg>'
+page('code','family=Share+Tech+Mono&family=JetBrains+Mono:ital,wght@0,500;0,800;1,500&family=Noto+Sans+Hebrew:wght@600','''
+body{background:#010603;color:#c9f7d6;font:500 16px/1.5 "JetBrains Mono",ui-monospace,monospace}[lang=he]{font-family:"Noto Sans Hebrew",sans-serif}em,i{font-style:italic}b{font-weight:800;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#010603;text-align:center;padding:5svh 10px 0}
+.rain{position:absolute;left:0;right:0;top:-900px;bottom:0;background:RAIN 50% 0;animation:fall 34s linear infinite}.rain.far{background-image:FARR;animation-duration:70s}@keyframes fall{to{transform:translateY(900px)}}@media(prefers-reduced-motion:reduce){.rain{animation:none}}
+.scene{--k:min(62svh,640px);position:absolute;left:50%;bottom:-8px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(31vw,17svh)/.86 "Share Tech Mono",ui-monospace,monospace;letter-spacing:-.045em;color:#f2fff6;-webkit-text-stroke:.022em #f2fff6;text-shadow:0 0 .04em #35f07c,0 0 .14em #35f07c,0 0 .4em #17a24d,0 0 .1em #010603}h1 span{display:block}
+.say{position:relative;z-index:1;display:inline-block;background:#010603e8;border:1.500px solid #35f07c;color:#c9f7d6;padding:8px 13px 9px;margin-top:2.400svh;font:clamp(12.500px,3.480vw,24px)/1.3 "Share Tech Mono",ui-monospace,monospace;letter-spacing:-.025em;box-shadow:0 0 18px #17a24d88}.say p+p{font-size:14px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#35f07c;--b:#f2fff6;--r:#17a24d}.l0{background:#010603}.l1{background:#04150b}.l2{background:#c4f2d0;color:#03180b;--h:#03180b;--b:#03180b;--r:#118041}.l3{background:#010603}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.l2 .st{background:#010603;box-shadow:0 0 0 100vw #010603}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(25px,7.200vw,32px)/1.06 "Share Tech Mono",ui-monospace,monospace;letter-spacing:-.02em;color:var(--h);-webkit-text-stroke:.6px;margin:0 0 13px;padding:0 0 9px;text-wrap:balance;border-bottom:2px solid var(--r)}h2::after{content:"";display:inline-block;width:.48em;height:.78em;margin-left:.16em;background:var(--h);vertical-align:-.06em}
+.b>*+*{margin-top:12px}.cite{font-size:14.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:19px;line-height:1.3}.plain{text-align:center;font-size:16.500px;background:#010603;color:#c9f7d6;--b:#f2fff6;border:1.500px solid #35f07c;box-shadow:0 0 22px #17a24d66;padding:20px 18px 22px;margin:36px auto 8px;max-width:820px}.plain ul{text-align:left}
+#beware{background:#010603;color:#c9f7d6;--b:#f2fff6;border:3px solid #ff3b2a;box-shadow:0 0 26px #ff3b2a77;padding:22px 16px 26px;margin-top:46px}#beware h2{font-size:clamp(58px,19vw,170px);line-height:1;text-align:center;color:#ff4a38;-webkit-text-stroke:.02em;border:0;margin:0 0 12px;padding:0;text-shadow:0 0 .2em #ff3b2a99}#beware h2::after{display:none}#beware .c{text-align:center}
+footer{background:#010603;border-top:2px solid #17a24d;color:#c9f7d6;--b:#f2fff6;padding:28px 18px 46px;display:grid;gap:10px;text-align:center;font-size:15.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:17px}.cite{font-size:15px}h1{font-size:min(14vw,22svh);line-height:.95}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:.600svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 46px}#beware .b{max-width:46em;margin:auto}header{padding-top:4svh}.scene{--k:min(66svh,720px)}}
+'''.replace('RAIN',fc.sheet(3,420,900,20,14,0,.8)).replace('FARR',fc.sheet(8,300,900,14,14,3,.9)),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
