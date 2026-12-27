@@ -806,6 +806,59 @@ footer{background:#1a0508;color:#f5ecd9;padding:34px 20px 46px;display:grid;gap:
 @media(min-width:860px){.in{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin-top:44px}.plain,#beware{grid-column:1/-1}.plain{justify-self:center;max-width:900px;padding:34px 44px}.pn{padding:32px 36px 36px}#beware .b{max-width:42em;margin:auto}body{font-size:22px}.cite{font-size:19.500px}h1{font-size:min(15vw,22svh);line-height:1}h1 span{display:inline-block;padding:0 .08em}.st{width:1100px;margin-left:calc(50% - 550px)}}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
+# ---------- 17 a secret file (Daniel 2026-12-27: "a spy themed tract"). Black bars lie over the statements and draw back by themselves as they come
+# into view; without scripts, or for readers who want no motion, there are no bars. The drawings are ours, in tract_spy.py.
+import tract_spy as sp
+desk=dstrip(hp(sp.case(),690,150,1)+hp(sp.camera(),300,190,1.05)+hp(sp.glass(),470,190,.95)+hp(sp.key(),-60,210,1)+hp(sp.phones(),-330,180,1.3)+hp(sp.case(),1040,160,.9)+hp(sp.key(),900,270,.7)+hp(sp.glass(),1330,170,1)+hp(sp.camera(),-620,190,1),310)
+pic=lambda k,x,y,a,z=1.15:hp(sp.photo(k,a),x,y,z)
+wall_=[(-640,92),(-420,60),(-190,88),(60,58),(300,88),(450,48),(610,96),(850,60),(1080,92),(1320,56)]
+board=dstrip(''.join(pic(k,x,y+78,a) for (x,y),k,a in zip(wall_,('bridge','door','steps','street','door','steps','bridge','street','door','steps'),(4,-6,3,-4,-5,3,6,-3,5,-4)))+sp.string(wall_)+sp.string([(300,88),(420,330)])+sp.string([(610,96),(470,330)])+sp.string([(60,58),(170,330)])+sp.string([(850,60),(730,330)])+''.join(hp(sp.pin(),x,y) for x,y in wall_),300)
+alley=dstrip(sp.city(3,300,'#1b2a38','#e9b84a',lo=120,hi=250,share=.16)+sp.city(5,320,'#101a24','#ffd36a',lo=40,hi=150,share=.1)+sp.light(550,40,math.pi/2,.5,320,'#ffe9a0',.28)+'<ellipse cx="560" cy="318" rx="170" ry="15" fill="#ffe9a0" opacity=".45"/>'+sp.P('#05080b','M532 318L300 332L330 336L572 322Z')+hp(sp.agent(),562,320,.76)+hp(sp.lamp(278),516,320,1)+sp.light(1240,40,math.pi/2,.5,320,'#ffe9a0',.2)+hp(sp.lamp(278),1206,320)+sp.light(-160,40,math.pi/2,.5,320,'#ffe9a0',.2)+hp(sp.lamp(278),-194,320),322)
+safe=dstrip(''.join(sp.R(x,0,4,330,'#0e1a22') for x in range(-900,1800,150))+sp.R(-900,296,2700,40,'#0a141b')+hp(sp.vault(),450,160,.86)+sp.beams(6,26,0,330),330)
+listen=dstrip(''.join(sp.L(f'M{x} {160-h}V{160+h}','#2fae8f',6,'opacity=".55"') for x,h in ((x,abs(60*math.sin(x/37)*math.sin(x/91)+38*math.sin(x/17))*.9+5) for x in range(-890,1790,16)))+hp(sp.recorder(),450,200,1)+hp(sp.phones(),770,190,1.3)+hp(sp.phones(),110,190,1.3),310)
+sirens=dstrip(sp.light(180,330,-math.pi/2-.5,.09,620,o=.28)+sp.light(420,330,-math.pi/2+.42,.09,620,o=.28)+sp.light(900,330,-math.pi/2-.35,.09,620,o=.24)+sp.light(-300,330,-math.pi/2+.3,.09,620,o=.24)+sp.light(1300,330,-math.pi/2+.3,.09,620,o=.24)+sp.city(13,330,'#3a1016','#ffb347',lo=70,hi=210,share=.12)+sp.city(15,336,'#1a080b','#ffb347',lo=20,hi=110,share=.08),330)
+cuts={'christmas-is-a-lie':alley,'he-is-holy-gods':listen}; layers=''; k=0
+KIND=[['paper','card','wire'],['paper','card','wire','blue'],['night','blue','paper'],['paper','card']]
+for i,p in enumerate(panels):
+    x=''; n=0
+    for s in p:
+        if s['id'] in cuts: x+=cuts[s['id']]
+        kd='slip' if not s['t'] else KIND[i][n%len(KIND[i])]; n+=1
+        fix=f'<svg class="fix" viewBox="-60 -60 120 120" aria-hidden="true">{sp.pin() if i==1 else hp(sp.clip(),-4,4)}</svg>' if i==1 or n%3==1 else ''
+        x+=sec(s,f'pn {kd} r{k%4}',head=fix+(f'<h2>{topic(s["id"],s["t"])}</h2>' if s['t'] else '')); k+=1
+    layers+=f'<div class="lay l{i}">{[desk,board,safe,sirens][i]}<div class="in">{x}</div></div>'
+rough='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="3" seed="4" result="n"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 6.500" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in" result="a"/><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="2" seed="8" result="e"/><feDisplacementMap in="a" in2="e" scale="4"/></filter></svg>'
+page('spy','family=Saira+Stencil+One&family=Special+Elite&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#2a1c13;color:#1b1a18;font:400 17.500px/1.42 "Courier Prime",Courier,monospace}[lang=he]{font-family:"Frank Ruhl Libre",serif}[lang=el]{font-family:Georgia,serif}em,i{font-style:italic}b{font-weight:700}
+header{position:relative;min-height:100svh;overflow:hidden;background:radial-gradient(ellipse 90% 60% at 50% 34%,#b07a45,#5d3b22 60%,#23160e);display:grid;place-items:center;padding:52px 14px 40px;container-type:inline-size}
+.file{position:relative;width:min(94cqw,900px);height:min(82svh,660px);background:linear-gradient(100deg,#d9b777,#e8cc92 40%,#dcbb7d);border-radius:4px 12px 10px 4px;box-shadow:0 18px 40px #000a,inset 0 0 0 1px #b08d4f;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4svh;text-align:center;padding:20px 10px}
+.file:before{content:"";position:absolute;left:18px;top:-30px;width:42%;height:31px;background:#d9b777;border-radius:12px 12px 0 0;box-shadow:inset 0 1px 0 #f3deb0}.file:after{content:"";position:absolute;z-index:-1;left:4.500%;right:3.500%;top:4%;bottom:3.500%;background:#f6f1e3;border-radius:3px;transform:rotate(.900deg);box-shadow:0 2px 7px #0005}.file{z-index:0}
+h1{font:400 min(25.500cqw,17svh)/.9 "Saira Stencil One",Impact,sans-serif;color:#b81414;border:min(2.200cqw,13px) solid;border-radius:14px;padding:.12em .16em .1em;transform:rotate(-7deg);filter:url(#ink);text-transform:uppercase}
+.say{position:relative;background:#fbf7ea;padding:20px 18px 16px;box-shadow:0 4px 10px #0005;transform:rotate(1.500deg);font-size:clamp(17px,4.700cqw,25px);line-height:1.35;max-width:88%}.say p+p{font-size:16px}.say .cl{position:absolute;left:-10px;top:-34px;width:44px;height:70px}
+.obj{position:absolute;overflow:visible;pointer-events:none;filter:drop-shadow(5px 9px 5px #0008)}.o1{width:min(44cqw,300px);right:-4cqw;bottom:-3svh}.o2{width:min(26cqw,170px);left:4cqw;bottom:2svh}
+.lay{position:relative;padding:0 14px 76px;overflow-x:clip}.l0{background:linear-gradient(#1c110a,#4a2f1d 300px,#3a2417)}.l1{background:radial-gradient(#8a6236 1.200px,#0000 1.700px) 0 0/13px 17px,radial-gradient(#d3a86f 1px,#0000 1.600px) 5px 8px/19px 13px,#b98a55;box-shadow:inset 0 0 0 9px #4a2f1d}.l2{background:linear-gradient(#22333f,#13212b 300px,#0c161d)}.l3{background:linear-gradient(#5a0f16,#a32a1c 170px,#ce5a24 290px,#1a080b 336px,#12060a)}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{grid-column:1/-1;margin-top:-6px}.l1 .in .st{background:linear-gradient(#0d1a26,#2c4658);box-shadow:0 0 0 100vmax #0d1a26;clip-path:inset(0 -100vmax)}
+.in{display:grid;grid-template-columns:minmax(0,1fr);gap:38px;max-width:1140px;margin:40px auto 0}
+.pn{position:relative;padding:30px 20px 24px;box-shadow:0 5px 14px #0006}.r0{transform:rotate(-.700deg)}.r1{transform:rotate(.600deg)}.r2{transform:rotate(-.400deg)}.r3{transform:rotate(.900deg)}
+.fix{position:absolute;z-index:2;width:76px;height:76px;left:50%;margin-left:-38px;top:-32px}.l0 .fix,.l2 .fix,.l3 .fix{left:auto;right:16px;margin:0;top:-34px;width:62px;height:62px}
+.l1 .pn:before{content:"";position:absolute;z-index:1;left:50%;top:-52px;height:56px;border-left:3px solid #c01f1f;transform:rotate(9deg);transform-origin:50% 100%;filter:drop-shadow(2px 3px 0 #0003)}.l1 .r1:before,.l1 .r3:before{transform:rotate(-10deg)}
+.paper{background:#fbf7ea}.card h2{border-bottom:2px solid #d9534f;padding-bottom:7px}.card{background:repeating-linear-gradient(#0000 0 27px,#a9c4dc77 27px 28px),#fffdf4}.wire{background:#efd98f;border:2px solid #7a5a1c;outline:1px solid #7a5a1c;outline-offset:-8px}.blue{background:linear-gradient(#ffffff14 1px,#0000 1px) 0 0/22px 22px,linear-gradient(90deg,#ffffff14 1px,#0000 1px) 0 0/22px 22px,#163f73;color:#eef5ff;border:2px solid #9fc3ee}
+.night{background:repeating-linear-gradient(#0000 0 3px,#00000038 3px 4px),radial-gradient(#0f3d22,#06160d);color:#c8ffd6}.night:after,#beware:after{content:"";position:absolute;inset:9px;pointer-events:none;--c:#6dffa0;background:linear-gradient(var(--c),var(--c)) 0 0/26px 2px,linear-gradient(var(--c),var(--c)) 0 0/2px 26px,linear-gradient(var(--c),var(--c)) 100% 0/26px 2px,linear-gradient(var(--c),var(--c)) 100% 0/2px 26px,linear-gradient(var(--c),var(--c)) 0 100%/26px 2px,linear-gradient(var(--c),var(--c)) 0 100%/2px 26px,linear-gradient(var(--c),var(--c)) 100% 100%/26px 2px,linear-gradient(var(--c),var(--c)) 100% 100%/2px 26px;background-repeat:no-repeat}
+h2{font:400 clamp(22px,6.200vw,28px)/1.24 "Special Elite","Courier Prime",monospace;margin-bottom:14px}h2 a{background:linear-gradient(currentColor,currentColor) 100% 50%/0 100% no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:.06em .1em 0;margin-left:-.1em}
+.js h2:not(.on) a{background-size:100% 100%}.js h2.on a{transition:background-size .7s .25s cubic-bezier(.6,0,.3,1)}
+.b>*+*{margin-top:14px}.cite{font-size:16.500px;margin-top:4px}ul{padding-left:20px}.big{font-size:19px;line-height:1.34}.slip{text-align:center;font-size:18px;background:#fbf7ea}.slip ul{text-align:left;font-size:17px}
+#beware{background:#0c0607;color:#f6e8e0;transform:none}#beware:after{--c:#ff4a3a}#beware h2{font:400 clamp(64px,19.500vw,170px)/1 "Saira Stencil One",Impact,sans-serif;color:#ff4a3a;text-align:center;margin:6px 0 14px}#beware h2 a{padding:0;margin:0}#beware .c{text-align:center}
+footer{background:#12060a;color:#f1e6d6;padding:24px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16px}
+@media(min-width:860px){.in{grid-template-columns:repeat(2,minmax(0,1fr));gap:46px 40px;margin-top:50px}.slip,#beware{grid-column:1/-1}.slip{justify-self:center;max-width:900px;padding:34px 44px 28px}.pn{padding:38px 36px 32px}#beware .b{max-width:44em;margin:auto}body{font-size:19px}.cite{font-size:17.500px}.st{width:1100px;margin-left:calc(50% - 550px)}h1{font-size:min(15.500cqw,25svh)}.file{width:min(80cqw,1040px)}h1 span{display:inline-block;padding:0 .06em}.o1{width:min(17cqw,230px);right:1cqw;bottom:-2svh}.o2{width:150px;left:2cqw;bottom:4svh}}
+''',f'{rough}<header><div class="file">{H1}<div class="say"><svg class="cl" viewBox="-20 -56 48 124" aria-hidden="true">{sp.clip()}</svg>{"".join(cover)}</div></div><svg class="obj o2" viewBox="-34 -34 170 70" aria-hidden="true"><g transform="rotate(-14)">{sp.key()}</g></svg><svg class="obj o1" viewBox="-76 -76 240 240" aria-hidden="true">{sp.glass()}</svg></header><main>{layers}</main>{foot}',js='''<script>
+if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+document.documentElement.className='js';
+const o=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}}),{rootMargin:'0px 0px -14% 0px'});
+document.querySelectorAll('h2').forEach(h=>h.closest('#beware')?h.classList.add('on'):o.observe(h));
+addEventListener('beforeprint',()=>document.documentElement.className='')}
+</script>
+''')
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)

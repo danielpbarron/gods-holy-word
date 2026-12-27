@@ -78,7 +78,7 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'cards': 'Archivo:wdth,wght@100..125,400..900', 'list': 'Hanken+Grotesk:wght@600;800', 'newspaper': 'Playfair+Display:wght@900&family=Source+Serif+4:ital,opsz,wght@1,8..60,600',
         'stone': 'Cinzel:wght@700;900', 'road': 'Overpass:wght@700;900', 'neon': 'Tilt+Neon', 'letter': 'Permanent+Marker&family=Kalam:wght@700',
         'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers', 'blocks': 'Jersey+15', 'portal': 'Rubik+Wet+Paint&family=Slackey',
-        'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair'}
+        'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair', 'spy': 'Saira+Stencil+One&family=Special+Elite'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -446,9 +446,26 @@ def horses():
     return b
 
 
+def spy():
+    import tract_spy as sp
+    from tract_creatures import put
+    b = f'''<defs><radialGradient id="dk" gradientUnits="userSpaceOnUse" cx="600" cy="520" r="1350"><stop stop-color="#b07a45"/><stop offset=".55" stop-color="#5d3b22"/><stop offset="1" stop-color="#1f130c"/></radialGradient>
+<filter id="ink" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".02 .03" numOctaves="3" seed="4" result="n"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 6.600" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in" result="a"/><feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="2" seed="8" result="e"/><feDisplacementMap in="a" in2="e" scale="6"/></filter>
+<filter id="sh" x="-20%" y="-20%" width="150%" height="150%"><feDropShadow dx="8" dy="14" stdDeviation="10" flood-opacity=".5"/></filter></defs><rect {ALL} fill="url(#dk)"/>'''
+    b += ''.join(f'<path fill="none" stroke="#000" stroke-width="3" opacity=".16" d="M-20 {y}C300 {y+20} 800 {y-26} 1240 {y+8}"/>' for y in range(-660, 2100, 92))
+    b += f'<g filter="url(#sh)">{put(sp.case(), 330, -430, 1.55)}{put(sp.camera(), 900, -400, 1.35)}</g>'
+    b += '<g filter="url(#sh)"><path fill="#d3b06d" d="M14 -36Q14 -66 44 -66H430Q458 -66 466 -36H1160Q1186 -36 1186 -10V1560H14Z"/></g><path fill="#e6ca90" d="M14 -14H1186V1560H14Z"/><path fill="#f6f1e3" filter="url(#sh)" d="M46 8L1150 -2L1158 1530L40 1522Z"/>'
+    b += '<g filter="url(#ink)">' + text(600, 160, 196, 'Saira Stencil One', 400, '#b81414', 'JESUS KILLS!', 'text-anchor="middle" textLength="1060" lengthAdjust="spacingAndGlyphs" transform="rotate(-1.500 600 100)"') + '</g>'
+    b += '<rect x="166" y="222" width="868" height="836" fill="#fff" filter="url(#sh)"/>'
+    b += place(220, 262, 760, f'<path fill="#17191d" d="{" ".join(sq(r, c, .15) for r, c in cells())}"/><path fill="#17191d" fill-rule="evenodd" d="{rings()}"/><path fill="#b01212" d="{cores()}"/>')
+    b += put(sp.clip('#7f8993'), 120, 262, 1.5) + text(600, 1162, 52, 'Special Elite', 400, '#1b1a18', addr('spy'), 'text-anchor="middle"')
+    for y, w, s in ((1300, 960, 'REPENT BEFORE'), (1440, 960, "IT'S TOO LATE!")): b += f'<rect x="120" y="{y-104}" width="960" height="124" fill="#111" transform="rotate(-.6 600 {y})"/>' + text(600, y, 104, 'Special Elite', 400, '#fbf7ea', s, 'text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs"' + f' transform="rotate(-.6 600 {y})"')
+    return b + f'<g filter="url(#sh)">{put(sp.glass(), 850, 1690, 2)}<g transform="translate(170 1800) rotate(-18) scale(2.300)">{sp.key()}</g></g>'
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
