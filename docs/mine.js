@@ -690,8 +690,8 @@
   }
   // ---------- groups on the website ----------
   const linkOf = g => new URL('notes/' + g.link, BASE).href;
-  // the link with its copy button beside it, the icon above every page's title (Daniel 2026-12-27)
-  const linkLine = g => `<p class="lk"><a href="${esc(linkOf(g))}">${esc(linkOf(g).replace(/^https?:\/\//, ''))}</a><span class="cp"><button type="button" class="pb" data-act="copylink" aria-label="Copy link" title="Copy link">${ACTS.find(a => a[0] === 'link')[2]}</button><span class="pb-tip" role="status"></span></span></p>`;
+  // the link with its copy button beside it, the icon that copies selected words (Daniel 2026-12-27)
+  const linkLine = g => `<p class="lk"><a href="${esc(linkOf(g))}">${esc(linkOf(g).replace(/^https?:\/\//, ''))}</a><span class="cp"><button type="button" class="pb" data-act="copylink" aria-label="Copy link" title="Copy link">${ACTS.find(a => a[0] === 'copy')[2]}</button><span class="pb-tip" role="status"></span></span></p>`;
   async function net(method, id, body, key) {
     let res;
     try {
