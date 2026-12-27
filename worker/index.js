@@ -19,13 +19,15 @@
 // It also forwards the first addresses of the Spanish pages (see spanish() below).
 // Every other request is served from docs/ as before (wrangler.jsonc sends only these paths here).
 
+import { card } from './card.js';
+
 const SITE = 'https://holygods.org';
 const HOSTS = new Set(['holygods.org', 'www.holygods.org']);
 const MAX_PENDING = 300;
 const MAX_FETCH = 1_500_000;
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const p = url.pathname;
     try {
@@ -37,7 +39,7 @@ export default {
       if (p === '/webmention') return await webmention(req, url, env);
       if (p === '/xmlrpc' || p === '/xmlrpc.php') return await pingback(req, env);
       if (p === '/api/groups' || p.startsWith('/api/groups/')) return await groups(req, url, env);
-      if (p.startsWith('/notes/') || p.startsWith('/g/')) return await groupLink(req, url, env);
+      if (p.startsWith('/notes/') || p.startsWith('/g/')) return await groupLink(req, url, env, ctx);
       if (p === '/admin/groups' || p === '/admin/groups/') return await adminGroups(req, url, env);
       if (p === '/admin/trackbacks' || p === '/admin/trackbacks/') return await admin(req, url, env);
     } catch (e) {
@@ -56,6 +58,7 @@ export default {
 //   GET    /api/groups/<id>   the group
 //   PUT    /api/groups/<id>   the group again, changed (header X-Group-Key)
 //   DELETE /api/groups/<id>   (header X-Group-Key)
+//   GET    /notes/<id>.png    its preview card for chat apps: a Bible with the group's name on a sticky note (card.js)
 //   GET    /notes/<id>        the link people share: the home page, which opens the group (/g/<id> for its first minutes)
 // The browser checks every part of what it gets, since anyone can put anything here.
 const GROUP_BYTES = 500_000;
@@ -72,14 +75,38 @@ function randomId(n) {
 }
 
 // The home page itself, so the address stays; its links ("../style.css") work from /notes/<id> as they do from /home/.
-async function groupLink(req, url, env) {
-  const [, id, slash] = url.pathname.match(/^\/(?:notes|g)\/([^/]*)(\/?)/);
-  if (!GROUP_ID.test(id)) return env.ASSETS.fetch(req);
-  if (slash || url.pathname.startsWith('/g/')) return Response.redirect(`${url.origin}/notes/${id}`, 301);
-  const page = await env.ASSETS.fetch(new Request(new URL('/home/', url), { method: req.method }));
+async function groupLink(req, url, env, ctx) {
+  const [, id, more] = url.pathname.match(/^\/(?:notes|g)\/([^/.]*)(.*)/);
+  if (!GROUP_ID.test(id) || !/^(\/|\.png)?$/.test(more)) return env.ASSETS.fetch(req);
+  if (more === '/' || url.pathname.startsWith('/g/')) return Response.redirect(`${url.origin}/notes/${id}`, 301);
+  const m = (await env.TB.getWithMetadata('g:' + id)).metadata;
+  if (more) return m ? await cardOf(m.name, url, env, ctx) : new Response('Not found', { status: 404 });
+  const page = await env.ASSETS.fetch(new Request(new URL('/home/', url)));
   const headers = new Headers(page.headers);
-  headers.set('X-Robots-Tag', 'noindex'); headers.delete('ETag');
-  return new Response(page.body, { status: page.status, headers });
+  headers.set('X-Robots-Tag', 'noindex'); headers.set('Cache-Control', 'no-cache'); headers.delete('ETag'); headers.delete('Content-Length');
+  const html = await page.text();
+  return new Response(m ? withCard(html, `${url.origin}/notes/${id}`, m, await hash(m.name)) : html, { status: page.status, headers });
+}
+
+// the home page's preview tags, changed to the group's
+function withCard(html, link, { name, count }, mark) {
+  const tags = [['og:title', name], ['og:description', `${count} saved ${count === 1 ? 'highlight, note or bookmark' : 'highlights, notes and bookmarks'} in God's Holy Word. Open the group to read it or add it to your own notes.`],
+    ['og:url', link], ['og:image', `${link}.png?v=${mark.slice(0, 10)}`], ['og:image:width', '1200'], ['og:image:height', '630'], ['og:image:alt', `A closed Bible with a sticky note on its cover: ${name}`]]
+    .map(([k, v]) => `<meta property="${k}" content="${esc(v)}">`).join('\n') + '\n<meta name="twitter:card" content="summary_large_image">';
+  return html.replace(/<!--lp-->[\s\S]*?<!--\/lp-->/, () => tags)
+    .replace(/<title>[^<]*<\/title>/, () => `<title>${esc(name)} · God's Holy Word</title>`)
+    .replace(/<link rel="canonical"[^>]*>/, () => `<link rel="canonical" href="${esc(link)}">`);
+}
+
+// The card is drawn once for a name and then kept for a while by Cloudflare; whether the group is still there is asked each time.
+async function cardOf(name, url, env, ctx) {
+  const store = globalThis.caches && caches.default, key = `${url.origin}/notes/card/2/${await hash(name)}.png`;      // (another number when the look changes)
+  const kept = store && await store.match(key);
+  const headers = { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=3600', 'X-Robots-Tag': 'noindex' };
+  if (kept) return new Response(kept.body, { headers });
+  const png = await card(name, env, url.origin);
+  if (store) ctx.waitUntil(store.put(key, new Response(png, { headers: { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=2592000' } })));
+  return new Response(png, { headers });
 }
 
 // the group in a request, as it is kept; or what is wrong with it

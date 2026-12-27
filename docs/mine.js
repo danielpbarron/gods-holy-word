@@ -690,8 +690,8 @@
   }
   // ---------- groups on the website ----------
   const linkOf = g => new URL('notes/' + g.link, BASE).href;
-  // the link with its copy button beside it (Daniel 2026-12-27)
-  const linkLine = g => `<p class="lk"><a href="${esc(linkOf(g))}">${esc(linkOf(g).replace(/^https?:\/\//, ''))}</a><button type="button" class="btn" data-act="copylink" aria-label="Copy link">Copy</button></p>`;
+  // the link with its copy button beside it, the icon above every page's title (Daniel 2026-12-27)
+  const linkLine = g => `<p class="lk"><a href="${esc(linkOf(g))}">${esc(linkOf(g).replace(/^https?:\/\//, ''))}</a><span class="cp"><button type="button" class="pb" data-act="copylink" aria-label="Copy link" title="Copy link">${ACTS.find(a => a[0] === 'link')[2]}</button><span class="pb-tip" role="status"></span></span></p>`;
   async function net(method, id, body, key) {
     let res;
     try {
@@ -715,10 +715,10 @@
   function linkAct(act) {
     if (!['makelink', 'update', 'unlink', 'copylink', 'sendlink', 'takelink'].includes(act)) return false;
     const g = groupOf(view);
-    if (act === 'copylink') {      // said on the button itself
+    if (act === 'copylink') {
       toClipboard(linkOf(g), ok => {
-        const b = panel.querySelector('[data-act="copylink"]'); if (!b) return;
-        b.textContent = ok ? 'Copied' : 'Could not copy'; clearTimeout(linkAct.t); linkAct.t = setTimeout(() => { b.textContent = 'Copy'; }, 1800);
+        const tip = panel.querySelector('.lk .pb-tip'); if (!tip) return;
+        tip.textContent = ok ? 'Link copied' : 'Could not copy'; clearTimeout(linkAct.t); linkAct.t = setTimeout(() => { tip.textContent = ''; }, 1800);
       });
       return true;
     }
@@ -967,7 +967,7 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-home{margin:34px 0 24px;font:16px/1.45 var(--ui)}
 .mine-home h2{margin:0;text-align:center;font:300 30px/1.2 var(--title);letter-spacing:.02em}
 .mine-home .grp{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:14px}
-.mine-home .lk{display:flex;flex:1 1 100%;justify-content:center;align-items:center;gap:8px;margin:10px 0 0;font-size:15px}.mine-home .grp .lk{margin:0}.mine-home .lk a{overflow-wrap:anywhere}.mine-home .lk .btn{flex:none;min-width:74px;min-height:36px;padding:0 10px;font-size:15px}
+.mine-home .cp{position:relative}.mine-home .cp .pb-tip{right:0}.mine-home .lk{display:flex;flex:1 1 100%;justify-content:center;align-items:center;gap:2px;margin:10px 0 0;font-size:15px}.mine-home .grp .lk{margin:0}.mine-home .lk a{overflow-wrap:anywhere}.mine-home .lk .pb svg{width:24px;height:24px}
 .mine-home .grp .btn:disabled{opacity:.5}.mine-home .grp .or{margin-top:8px;color:var(--mute);font-size:15px}
 .mine-home .grp .btn{min-height:40px;font-size:15px}.mine-home .grp>p{flex:1 1 100%;margin:0;text-align:center;overflow-wrap:anywhere}
 .mine-home select{flex:0 1 auto;max-width:100%;height:40px;padding:0 8px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink);font:600 16px/1.3 var(--ui);text-overflow:ellipsis}

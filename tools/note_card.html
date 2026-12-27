@@ -1,0 +1,31 @@
+<!DOCTYPE html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Cormorant+SC:wght@600&display=block" rel="stylesheet">
+<style>*{margin:0}body{width:1200px;height:630px;overflow:hidden}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+<linearGradient id="cover" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a2418"/><stop offset=".45" stop-color="#3a1a11"/><stop offset="1" stop-color="#27100a"/></linearGradient>
+<linearGradient id="spine" x1="0" x2="1"><stop offset="0" stop-color="#1c0a06"/><stop offset=".35" stop-color="#5c3022"/><stop offset=".7" stop-color="#3b1b12"/><stop offset=".86" stop-color="#1d0b07"/><stop offset="1" stop-color="#3f1e14"/></linearGradient>
+<linearGradient id="gilt" x1="0" x2="1"><stop offset="0" stop-color="#8a6420"/><stop offset=".5" stop-color="#e6c66f"/><stop offset="1" stop-color="#b98d36"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3da92"/><stop offset="1" stop-color="#c79a3f"/></linearGradient>
+<linearGradient id="note" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4dc62"/><stop offset=".16" stop-color="#fbe87a"/><stop offset="1" stop-color="#fdec86"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="16"/></filter><filter id="b2"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="1200" height="630" fill="#dbe5f1"/>
+<g transform="rotate(2.2 600 700)">
+<rect x="238" y="52" width="752" height="900" rx="16" fill="#3b4a60" opacity=".55" filter="url(#blur)" transform="translate(14 18)"/>
+<!-- back cover, page edges, front cover -->
+<rect x="226" y="40" width="760" height="900" rx="20" fill="#200d08"/>
+<rect x="240" y="52" width="736" height="900" rx="6" fill="url(#gilt)"/>
+<g stroke="#8d6926" stroke-width="1.2" opacity=".7"><path d="M964 60V900M968 60V900M972 60V900M250 55H970"/></g>
+<rect x="214" y="58" width="746" height="900" rx="16" fill="url(#cover)"/>
+<path d="M230 58h52v900h-68V74a16 16 0 0 1 16-16z" fill="url(#spine)"/>
+<rect x="306" y="80" width="632" height="900" rx="10" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<rect x="316" y="90" width="612" height="900" rx="6" fill="none" stroke="#c79a3f" stroke-width="1.2"/>
+<text x="622" y="166" text-anchor="middle" font-family="Cormorant SC" font-weight="600" font-size="66" letter-spacing="2" fill="url(#gold)">God’s Holy Word</text>
+</g>
+<!-- the sticky note: its paper is 460 x 396, turned about its middle (worker/card.js has the same middle and angle) -->
+<g transform="translate(608 405) rotate(-5)">
+<path d="M-222 -180H232L236 206Q30 196 -214 214Z" fill="#000" opacity=".55" filter="url(#b2)" transform="translate(4 6)"/>
+<path d="M-230 -198H230V170Q226 192 206 198H-230Z" fill="url(#note)"/>
+<path d="M230 166Q214 178 190 198Q222 196 230 166Z" fill="#d9bd45"/>
+</g>
+</svg>
