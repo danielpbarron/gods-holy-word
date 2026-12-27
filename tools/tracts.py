@@ -1915,6 +1915,28 @@ footer{background:#120b2e;color:#cfeaff;--b:#fff}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 52. The diner (Daniel 2026-12-27: "please make a “seinfeld (show)” themed tract"): New York in the 1990s: a corner diner, a red booth, a brick wall with a
+# microphone, a door and its buzzer, and the loud shapes of those years; all of it vanity (Ecclesiastes 1:2). Our own art, nothing from the show. Drawings in
+# tract_diner.py.
+import tract_diner as di
+LIB={}
+layers=bands([dstrip(di.booth(),340),dstrip(di.stage(),340),dstrip(di.door(),340),dstrip(di.corner(),340)],{'christmas-is-a-lie':dstrip(di.shapes(),180),'he-is-holy-gods':dstrip(di.cups(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+di.DEFS+'</defs>'+di.skyline(560,-1300,2300,1.5)+'<rect x="-1300" y="552" width="3600" height="100" fill="#3a3658"/><path stroke="#1c1a2e" stroke-width="6" d="M-1300 552H2300"/>'+''.join(f'<rect x="{x}" y="596" width="80" height="9" fill="#fff4dc"/>' for x in range(-1290,2300,160))
+  +hp(di.diner(),450,552,.8)+di.L('M392 340V300M508 340V300',di.INK,9)+'<rect x="352" y="172" width="196" height="138" rx="16" fill="#1c1a2e" stroke="#d9252a" stroke-width="8"/>'+hp(di.cup(di.PINK),446,248,1.08)+hp(di.cab(),300,612,.95)+''.join(hp(di.cab(),x,612,1.1) for x in (-120,980,1560,-820))+'</svg>')
+page('diner','family=Bowlby+One&family=Figtree:ital,wght@0,400;0,800;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#fff4dc;color:#1c1a2e;font:400 17px/1.5 Figtree,Arial,sans-serif;--bw:800}
+header{background:linear-gradient(#1a1f5c,#5a3a9c 65%,#e06a8c);padding-top:3.500svh}
+h1{font:400 min(22vw,13.500svh)/.98 "Bowlby One",Impact,sans-serif;letter-spacing:-.02em;color:#ffc928;-webkit-text-stroke:.08em #1c1a2e;paint-order:stroke fill;text-shadow:.05em .07em 0 #d9252a;transform:rotate(-3deg)}
+.say{background:#fff4dc;color:#1c1a2e;--b:#c4161c;border:4px solid #1c1a2e;box-shadow:6px 6px 0 #1fa39a;margin-top:2.600svh}
+.lay{--b:#1c1a2e}.l0{background:#fff4dc;--h:#c4161c}.l1{background:#ffd9c2;--h:#8a2a16}.l2{background:#2447a8;color:#eef3ff;--h:#ffc928;--b:#fff}.l3{background:#ffc928;--h:#b01219}
+h2{font:400 clamp(23px,6.300vw,30px)/1.1 "Bowlby One",Impact,sans-serif;letter-spacing:-.02em}
+.plain{background:#fffaf0;color:#1c1a2e;--b:#c4161c;border:4px solid #1c1a2e;box-shadow:9px 9px 0 #ff6fa3}
+#beware{background:#d9252a;color:#fff;--b:#ffe27a;border:5px solid #1c1a2e;box-shadow:10px 10px 0 #1fa39a}#beware h2{font-size:clamp(46px,14.200vw,160px);line-height:1.05;color:#ffc928}
+footer{background:#1c1a2e;color:#fff4dc;--b:#fff}
+@media(min-width:860px){body{font-size:18px}h1{font-size:min(10vw,18svh);transform:rotate(-1.500deg)}.say{margin-top:1.800svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
