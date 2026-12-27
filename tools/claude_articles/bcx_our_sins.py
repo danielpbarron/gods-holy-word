@@ -87,7 +87,7 @@ P('It is for God to say what the price is, and He has said it: "with precious bl
 
 H('VIII', '"I Don\'t Consent To That"')
 P('They think that taking this gift would be wicked. God, they suppose, may have left it in the Bible as a test, to see who would be bad enough to accept:')
-Q(say('T9', 'Like some somebody tells me they\'re the sinless person who died and was tortured for you and so you can just give all your sins to that person. And I\'d be like, I don\'t I don\'t consent to that. Like that seems unjust. It seems like it would make me a bad person.', who='',
+Q(say('T9', 'Like somebody tells me they\'re the sinless person who died and was tortured for you and so you can just give all your sins to that person. And I\'d be like, I don\'t I don\'t consent to that. Like that seems unjust. It seems like it would make me a bad person.', who='',
       words=('Like some somebody tells me', 'would make me a bad person')))
 P('It would be unjust to seize some innocent man and punish him for what others did. That is not what happened. In "Tract 8" Malcolm Collins did say that Jesus was unwilling, but in "Tract 9" he took it back, and there he was right: ' + inl('T9', 'I think this makes it clear it was a voluntary sacrifice') + '. "No one takes it from me, but I lay it down of myself" (John 10:18).')
 P('And He is not some third man who has nothing to do with it. A mere man could not do this for another:')
