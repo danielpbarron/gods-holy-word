@@ -110,7 +110,7 @@ SUB('A', '"All prophets have to be dead"')
 P('The Collinses have made another test. They saw that anyone could stand up and say that he is a prophet, so they made a rule:')
 Q(say('leave', 'All prophets have to be dead. That’s just a rule. You cannot say that someone is a prophet, and you should not look for prophetic wisdom from an individual who’s not dead. That is just not the way God communicates. God will only communicate through dead prophets.',
       words=('All prophets have to be dead', 'God will only communicate through dead prophets')))
-P('By that rule no one could have listened to Moses, or to Jeremiah, or to Christ, until it was too late. And in the very chapter that he quotes from, a few verses before the ones he quotes, Joshua speaks of men who honored the prophets once they were dead:')
+P('By that rule, the people to whom God sent Moses, and Jeremiah, and Christ should not have listened to them while they were there speaking. We still listen to them now, but God commanded those people to listen then. And in the very chapter that he quotes from, a few verses before the ones he quotes, Joshua speaks of men who honored the prophets once they were dead:')
 Q(S('Matthew 23:29-31'))
 P('We do have a prophet who was dead. He is the one whom Moses promised, and God said of Him, "the man who does not listen to my word that he speaks in my name, I myself will seek it from him" (Deuteronomy 18:19). But He is not dead now:')
 Q(S('Revelation 1:17-18'))
