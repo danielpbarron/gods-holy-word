@@ -23,6 +23,7 @@ window.GHW_T = {
   'Saving in: {0}': 'Se guarda en: {0}', 'Not saving in a group': 'No se guarda en ningún grupo',
   'In the group: {0}': 'En el grupo: {0}', 'In the groups: {0}': 'En los grupos: {0}',
   'Note deleted': 'Nota borrada', 'Highlight deleted': 'Resaltado borrado', 'Bookmark deleted': 'Marcador borrado', 'Undo': 'Deshacer',
+  'In a group you put on the website: whoever has its link may see it.': 'En un grupo que pusiste en el sitio: quien tenga el enlace puede verlo.',
   'Added to the group': 'Añadida al grupo', 'Taken out of the group': 'Quitada del grupo',
   'This browser did not let the site save it. Private browsing or a storage setting may be blocking it.':
     'Este navegador no dejó que el sitio lo guardara. Puede impedirlo la navegación privada o un ajuste de almacenamiento.',
