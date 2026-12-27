@@ -1544,6 +1544,40 @@ footer{background:#1d1512;color:#fbeccb;--b:#fff;padding:28px 20px 46px;display:
 ''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# ---- 38. Ducts (Daniel 2026-12-27: "please make a “brazil (film)” themed tract"): a gray office state of ducts, tubes and stamped forms, one patch of sky.
+# Our own art, nothing from the film. Drawings in tract_ducts.py.
+import tract_ducts as du
+LIB={}
+rows=dstrip(du.office(),340)
+pipes=dstrip(du.ducts(),340)
+triplicate=dstrip(du.forms(),190)
+papers=dstrip(du.files(),340)
+post=dstrip(du.tubes(),190)
+open_sky=dstrip(du.sky(),340)
+layers=bands([rows,pipes,papers,open_sky],{'christmas-is-a-lie':triplicate,'he-is-holy-gods':post})
+front=('<svg class="wall" viewBox="-350 0 1600 900" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><defs>'+du.DEFS+onlib()[6:-7]+'</defs>'+du.well(900)+'</svg><svg class="scene" viewBox="0 0 900 440" aria-hidden="true">'
+  +''.join(du.duct(d,w,c) for d,w,c in (('M-1300 60H120C230 60 250 160 250 240V460',78,du.STONE),('M2200 90H790C690 90 660 180 660 260V460',78,du.PALE),('M-1300 210H40C110 210 120 300 120 460',60,du.MOSS),('M2200 240H880C800 240 790 320 790 460',60,du.STONE)))
+  +''.join(du.collar(*q) for q in ((60,60,90,86),(250,270,0,86),(860,90,90,86),(660,290,0,86),(-300,60,90,86),(1240,90,90,86)))+hp(du.gauge(40,40),668,196)+hp(du.gauge(32,-60),236,190)
+  +du.R(-1300,372,3500,80,'#6e7a74')+du.L('M-1300 372H2200',du.INK,6)+du.R(-1300,362,3500,18,du.PALE)+du.L('M-1300 360H2200M-1300 381H2200',du.INK,5)+''.join(hp(du.form(du.PAPER,k,i),x,250+i*3%7,.68) for i,(x,k) in enumerate(((-60,1),(-230,0),(960,1),(1150,0),(-520,1),(1420,1))))+hp(du.machine(1),450,362,2.05)+'</svg>')
+page('ducts','family=Saira+Stencil+One&family=Zilla+Slab:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#2c3538;color:#14181a;font:400 18.500px/1.47 "Zilla Slab",Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#39464a;text-align:center;padding:4svh 8px 0}
+.wall{position:absolute;inset:0;width:100%;height:100%}.scene{--k:min(40svh,400px);position:absolute;left:50%;bottom:-3px;height:var(--k);width:calc(var(--k)*2.0455);margin-left:calc(var(--k)*-1.0227);overflow:visible}
+h1{position:relative;z-index:1;display:inline-block;font:400 min(25.500vw,14.500svh)/.96 "Saira Stencil One",Impact,sans-serif;color:#a8322a;background:radial-gradient(circle at 14px 14px,#14181a 5px,transparent 6px),radial-gradient(circle at calc(100% - 14px) 14px,#14181a 5px,transparent 6px),radial-gradient(circle at 14px calc(100% - 14px),#14181a 5px,transparent 6px),radial-gradient(circle at calc(100% - 14px) calc(100% - 14px),#14181a 5px,transparent 6px),#ece6d2;border:5px solid #14181a;outline:7px solid #7d8b89;padding:.12em .2em .14em}h1 span{display:block}
+.say{position:relative;z-index:1;display:table;margin:3.400svh auto 0;background:#ece6d2;--b:#14181a;border:3px solid #14181a;padding:7px 13px 8px;font-size:clamp(14px,4.100vw,25px);line-height:1.25}.say p+p{font-size:15.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#a8322a;--b:#14181a}.l0{background:#ece6d2}.l1{background:#2c3538;color:#e2e6dc;--h:#e2c27c;--b:#fff}.l2{background:#c9d2c4;--h:#8c261f}.l3{background:#d8f0fa;--h:#1d5f92}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.lay>.st{box-shadow:0 5px 0 #14181a}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:12px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(24px,6.600vw,31px)/1.06 "Saira Stencil One",Impact,sans-serif;color:var(--h);margin:0 0 12px;padding:9px 0 8px;border-top:3px solid currentColor;border-bottom:1.500px solid currentColor;text-wrap:balance}
+.b>*+*{margin-top:12px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.3}.plain{text-align:center;font-size:19px;background:#ece6d2;color:#14181a;--b:#a8322a;border:3px solid #14181a;box-shadow:7px 7px 0 -1px #c3d6de,7px 7px 0 2px #14181a,14px 14px 0 -1px #e4b9b4,14px 14px 0 2px #14181a;padding:20px 18px;margin:40px 14px 26px 0;max-width:820px}.plain ul{text-align:left}
+#beware{background:#ece6d2;color:#14181a;--b:#a8322a;border:4px solid #14181a;outline:9px solid #b08a45;padding:14px 16px 26px;margin:60px 9px 14px;box-shadow:0 0 0 12px #14181a}#beware h2{font-size:clamp(46px,14.800vw,150px);line-height:1;text-align:center;border:8px double #a8322a;color:#a8322a;margin:8px 0 18px;padding:6px 0;transform:rotate(-2deg)}#beware .c{text-align:center}
+footer{background:#14181a;color:#e2e6dc;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19.500px}.cite{font-size:17.500px}h1{font-size:min(12vw,21svh)}h1 span{display:inline-block;padding:0 .12em}.say{margin-top:3svh}.plain{margin:44px auto 34px}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:28px 50px 40px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(48svh,520px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
