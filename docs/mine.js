@@ -263,10 +263,24 @@
     const el = drawn(id)[0] || (all().some(x => x.id === id && x.k === 'p') ? root() : null);
     if (!el) return;
     try { sessionStorage.removeItem('ghw-mine-go'); } catch (e) {}
-    if (el !== root()) setTimeout(() => {
-      el.scrollIntoView({block: 'center'});
+    if (el !== root()) bring(id);
+  }
+  // Bring a saved place to the middle of the screen. It is looked up again each time, because the page may have been drawn
+  // anew since (articles are, when their footnotes get their back links). Letters and pictures that arrive late move the
+  // text, so it is done again after them, unless the reader has begun to move about the page.
+  function bring(id) {
+    let moved = false;
+    const EV = ['pointerdown', 'touchstart', 'wheel', 'keydown'], stop = () => { moved = true; EV.forEach(t => removeEventListener(t, stop, true)); };
+    EV.forEach(t => addEventListener(t, stop, {capture: true, passive: true}));
+    const to = () => { const el = !moved && drawn(id)[0]; if (el) el.scrollIntoView({block: 'center'}); };
+    setTimeout(() => {
+      to();
       document.querySelectorAll(`[data-mine="${CSS.escape(id)}"]`).forEach(m => { m.classList.add('mine-flash'); setTimeout(() => m.classList.remove('mine-flash'), 1800); });
     }, 60);
+    const loaded = document.readyState === 'complete' ? Promise.resolve() : new Promise(ok => addEventListener('load', ok, {once: true}));
+    const fonts = document.fonts ? document.fonts.ready : Promise.resolve();
+    fonts.then(() => setTimeout(to, 80));
+    loaded.then(() => fonts).then(() => setTimeout(() => { to(); stop(); }, 120));
   }
   let pend = null;
   const mo = new MutationObserver(ms => { if (busy || ms.every(m => m.target.closest('.pagerow'))) return; clearTimeout(pend); pend = setTimeout(draw, 40); });
