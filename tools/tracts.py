@@ -1,8 +1,8 @@
-"""Writes the six tract pages, docs/tract/<name>/ (Daniel 2026-12-26), from the words of docs/atc/tract/index.html, and stops
+"""Writes the tract pages, docs/tract/<name>/ (Daniel 2026-12-26), from the words of docs/atc/tract/index.html, and stops
 if a page's words differ from it. Run by tools/cachebust.py; when the tract changes, change docs/atc/tract/ only.
 The list page docs/tract/index.html is written by hand. The QR codes and pictures on it: tools/tract_pictures.py.
 The addresses are in QR codes people have saved: never change them."""
-import json, os, re, random, sys
+import json, math, os, re, random, sys
 import hostmove
 from bs4 import BeautifulSoup, NavigableString
 D=os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','docs'))
@@ -16,7 +16,7 @@ TOPIC={
  'jesus-hates-people':'godhateseveryone/',
  'jesus-loves-people':'godislove/',
  'jesus-is-angry':'fathersloveletter/#ii-not-an-angry-god',
- 'hell-is-eternal':'hell/#ii-the-pain',
+ 'hell-is-eternal':'hell/#hell-is-eternal',
  'most-people-go-to-hell':'hell/#iii-the-people',
  'he-who-sins-is-of-the-devil':'whatmustido/#iii-true-salvation',
  'all-will-be-judged-by-works':'statement/#vi-judgment',
@@ -36,7 +36,7 @@ TOPIC={
  'self-love-self-esteem-is-no-virtue':'stanley/#v-a-lover-of-himself',
  'god-jesus-hates-divorce':'divorce/#viii-god-hates-divorce',
  'men-do-not-seek-god':'franklingraham/#i-the-false-gospel-of-the-void',
- 'women-are-to-be-silent-in-church':'women/#iii-submission',
+ 'women-are-to-be-silent-in-church':'women/#submission-in-the-church',
  'false-teachers-are-in-church':'falseteachers/',
  'jesus-creates-evil':'letusreason/#vii-the-origin-of-evil',
  'jesus-causes-people-to-sin':'macwars/#i-the-cause-of-evil',
@@ -62,6 +62,14 @@ TOPIC={
  'true-pastors-expose-false-teachers':'falseteachers/#v-silence',
  'beware':'articles/#false-teachers',
 }
+# The article about each false teacher named under BEWARE (Daniel 2026-12-26). Chuck Swindoll, TBN and CBN have none.
+TEACHERS={'James Dobson':'dobson/','John MacArthur':'macarthur/','Greg Laurie':'laurie/','Billy Graham':'graham/','Dave Hunt':'davehunt/',
+ 'Charles Stanley':'stanley/','Pat Robertson':'patrobertson/','Chuck Smith':'smith1/','Miles McPherson':'miles/','Paul Washer':'paulwasher/',
+ 'Fred Phelps':'godhatesphelps/','Steven Anderson':'stevenanderson/','John Hagee':'hagee/','T.D. Jakes':'jakes/','Tony Evans':'evans/',
+ 'David Jeremiah':'drjeremiah/','Jack Hayford':'hayford/','David Cloud':'cloud/','J. Vernon McGee':'mcgee/','Ray Comfort':'raycomfort/',
+ 'Les Feldick':'feldick/','Joel Osteen':'joelosteen/','Hank Hanegraaff':'hank/','Paul Chappell':'chappell/','Rick Warren':'rickwarren/',
+ 'Charles <b>Spurgeon</b>':'spurgeon/','Early Church Fathers':'earlychurchfathers/',
+ 'Chuck Swindoll':'../claude/swindoll/','TBN':'../claude/tbn/','CBN':'../claude/cbn/'}   # written by Claude
 def topic(key,html): return f'<a class="h" href="../../{A}{TOPIC[key]}">{html}</a>'
 def problems():
     """Statements without an article, and links whose page or place on the page is gone."""
@@ -71,7 +79,7 @@ def problems():
         if not os.path.isfile(f): return False
         if f not in ids: ids[f]=set(re.findall(r'\bid="([^"]+)"',open(f,encoding='utf8').read()))
         return not frag or frag in ids[f]
-    links={a['href'][6:] for a in body.select('a') if a['href'].startswith('../../')}|{A+x for x in TOPIC.values()}
+    links={a['href'][6:] for a in body.select('a') if a['href'].startswith('../../')}|{A+x for x in [*TOPIC.values(),*TEACHERS.values()]}
     for l in sorted(links):
         if ':~:' in l: continue
         p,_,fr=l.partition('#')
@@ -100,6 +108,10 @@ for e in els[2:]:
     panels[-1][-1]['b'].append(str(e))
 for p in panels:
     for s in p: s['b']='\n'.join(s['b'])
+for name,to in TEACHERS.items():
+    b=panels[-1][-1]['b']
+    if b.count(name)!=1: sys.exit(f'tools/tracts.py: {name} is not in the tract once')
+    panels[-1][-1]['b']=b.replace(name,f'<a class="who" href="../../{(A+to).replace(A+"../","")}">{name}</a>')
 aside=soup.select_one('aside.correction p').decode_contents()
 foot='<footer><p>'+aside+'</p><p>A True Church · <a href="../../atc/TRACT.pdf">The printed tract (PDF)</a></p></footer>'
 H1='<h1>'+topic('JESUS KILLS!','<span>JESUS</span> <span>KILLS!</span>')+'</h1>'
@@ -120,7 +132,7 @@ def page(name,fonts,css,html,scheme='only light',js=''):
 <style>
 :root{{color-scheme:{scheme}}}*{{box-sizing:border-box;min-width:0}}html{{-webkit-text-size-adjust:100%}}
 body,h1,h2,p,blockquote,ul{{margin:0;padding:0}}a{{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}}
-h1 span{{display:block}}.h{{text-decoration:none}}.cite{{display:block}}[lang=he]{{font-size:1.3em}}
+h1 span{{display:block}}.h,.who{{text-decoration:none}}.b p .who{{color:inherit}}.cite{{display:block}}[lang=he]{{font-size:1.3em}}
 {css}
 </style></head><body>
 {html}
@@ -161,7 +173,7 @@ for p in panels:
         c='yell' if not s['t'] else cols[i%6]; i+= 1 if s['t'] else 0
         h.append(sec(s,c,head=(f'<div class="hw">{fit(s["id"],s["t"])}</div>' if s['t'] else '')))
 page('poster','family=Anton&family=Archivo:ital,wght@0,400;0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@500','''
-body{background:#000;font:500 18px/1.45 Archivo,Arial,sans-serif}
+html{overflow-x:clip}body{background:#000;font:500 18px/1.45 Archivo,Arial,sans-serif}
 header{background:#e10600;color:#fff;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:14px 16px 26px;container-type:inline-size}
 h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:none}
 h1{color:#000;line-height:1.08;margin-top:-.05em}h1 span{font-size:min(43.5cqw,41svh);white-space:nowrap}
@@ -330,6 +342,605 @@ footer{border-top:5px double #141414;margin-top:26px;padding-top:16px;font-size:
 @media(min-width:700px){.cols{columns:2;column-gap:36px;column-rule:1px solid #141414}.cols article{break-inside:avoid}h1 span{display:inline}h1{font-size:14.4cqw}.pg{padding:20px 36px 56px}.cols{margin-top:6px}.bew{padding:28px 40px}.wide ul{max-width:40em;margin:auto}.bew .b{max-width:44em;margin:auto}}
 @media(min-width:1040px){.cols{columns:3}}
 ''',f'<div class="pg"><header>{H1}{"".join(cover)}</header><main>{"".join(nh)}</main>{foot}</div>')
+
+# ---------- 7 granite tablets, the words cut into the stone
+def grain(freq,seed,rgb,a): return f"""url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='{freq}' numOctaves='4' seed='{seed}' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 {rgb} 0 0 0 0 {rgb} 0 0 0 0 {rgb} 0 0 0 2.4 -1'/%3E%3C/filter%3E%3Crect width='360' height='360' filter='url(%23n)' opacity='{a}'/%3E%3C/svg%3E")"""
+def crack(sd):
+    r=random.Random(sd); x=r.uniform(30,70); d=f'M{x:.0f} 0'; y=0
+    while y<100:
+        y+=r.uniform(6,16); x+=r.uniform(-9,9); d+=f'L{x:.1f} {min(y,100):.0f}'
+        if r.random()<.3: d+=f'l{r.uniform(-12,12):.1f} {r.uniform(4,9):.1f}M{x:.1f} {y:.0f}'
+    return f'<svg class="crack" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="{d}"/><path d="{d}"/></svg>'
+h=[]
+for i,s in enumerate(allS):
+    x=sec(s,f'slab g{i%3}'+(' arch' if i%5==0 and s['t'] else ''))
+    if s['id'] in ('hell-is-eternal','suicide-hell','false-teachers-are-in-church','jesus-kills-babies'): x=x.replace('>','>'+crack(i),1)
+    h.append(x)
+page('stone','family=Cinzel:wght@700;900&family=Spectral:ital,wght@0,500;0,700;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#17181a '''+grain('.02 .035',4,'.32','.8')+''';color:#17181a;font:500 19px/1.42 Spectral,Georgia,serif;padding:18px 12px 50px}
+.slab{position:relative;background-color:#a5a49f;background-image:linear-gradient(160deg,#ffffff4d,#0000 34%,#00000038),'''+grain('.7',2,'.12','.55')+','+grain('.012 .02',9,'.95','.45')+''';border-radius:7px 10px 6px 12px;padding:30px 24px 34px;box-shadow:inset 3px 4px 3px #ffffff80,inset -4px -6px 5px #00000080,0 10px 22px #000c;text-shadow:0 1px 0 #ffffff8c}
+.g1{background-color:#97989a;border-radius:12px 5px 11px 7px}.g2{background-color:#aca599;border-radius:5px 12px 9px 6px}
+main{display:grid;gap:16px;max-width:1180px;margin:16px auto 0;align-items:start}
+h1,h2{font-family:Cinzel,Georgia,serif;font-weight:900;color:#1d1e20;text-shadow:0 2px 1px #ffffffa6,0 -1px 1px #000}
+header{max-width:760px;margin:auto;text-align:center;border-radius:50% 50% 8px 10px/27% 27% 8px 10px!important;min-height:calc(100svh - 50px);display:flex;flex-direction:column;justify-content:center;gap:34px;container-type:inline-size;padding-top:60px!important}
+h1{font-size:29cqw;line-height:.98;letter-spacing:-.03em}h1 span+span{font-size:.95em}header p{font-size:22px;line-height:1.35}header p+p{font-size:18px;margin-top:8px}
+h2{font-size:clamp(25px,7vw,32px);line-height:1.12;margin-bottom:16px;padding-bottom:14px;box-shadow:0 1px 0 #ffffff8c,0 2px 0 #0000,inset 0 -2px 0 #0000008c;overflow-wrap:break-word}
+.arch{border-radius:50% 50% 8px 8px/110px 110px 8px 8px;padding-top:74px}.arch h2{text-align:center}
+.b>*+*{margin-top:14px}.cite{font-size:17px;margin-top:3px}b{font-weight:700}ul{padding-left:20px}.big{font-size:23px;line-height:1.3}.plain{text-align:center;font-size:21px}.plain ul{text-align:left;font-size:19px}[lang=he]{font-family:"Frank Ruhl Libre",serif;font-weight:700}
+.slab>*{position:relative}.slab>.crack{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.crack path{fill:none;stroke:#0000008c;stroke-width:1.6;vector-effect:non-scaling-stroke}.crack path+path{stroke:#ffffff59;transform:translateX(.5px)}
+#beware{text-align:center}#beware h2{font-size:clamp(48px,15vw,120px)}
+footer{color:#d3d1ca;text-align:center;max-width:700px;margin:34px auto 0;display:grid;gap:10px;font-size:17px;padding:0 12px}
+@media(min-width:760px){body{font-size:21px;padding:34px 34px 60px}main{grid-template-columns:1fr 1fr;gap:26px;margin-top:26px;align-items:stretch}.slab{padding:38px 40px 42px}.arch{padding-top:90px}.plain,#beware{grid-column:1/-1}#beware .b{max-width:44em;margin:auto}h2{font-size:32px}h1{font-size:22cqw}}
+''',f'<header class="slab">{H1}<div>{"".join(cover)}</div></header><main>{"".join(h)}</main>{foot}')
+
+# ---------- 8 road signs beside a highway at dusk
+STOP={'repent-before-its-too-late','most-people-go-to-hell','suicide-hell','false-teachers-are-in-church','god-creates-people-for-hell'}
+DIAMOND={'hell-is-eternal','jesus-is-angry','true-believers-judge','christmas-is-a-lie','men-do-not-seek-god','fire-breathing-dragons','jesus-mocks-people','jesus-kills-babies','beware'}
+other=['green','white','orange','blue','green','brown']; h=[]; k=0
+for s in allS:
+    if not s['t']: c='white'
+    elif s['id'] in STOP: c='stop'
+    elif s['id'] in DIAMOND: c='dia'
+    else: c=other[k%6]; k+=1
+    x=sec(s,'sg '+c,head=f'<div class="hd"><h2>{topic(s["id"],s["t"])}</h2></div>' if s['t'] else ''); h.append(x)
+dusk=f'''<svg class="scene" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>
+<linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2350"/><stop offset=".45" stop-color="#7b3b73"/><stop offset=".8" stop-color="#f0743e"/><stop offset="1" stop-color="#ffd07a"/></linearGradient></defs>
+<rect width="800" height="640" fill="url(#sk)"/><circle cx="400" cy="622" r="70" fill="#fff0b8"/>
+<path fill="#4a2856" d="{ridge(800,1000,585,26,12,3)}"/><path fill="#251a38" d="{ridge(800,1000,632,12,16,8)}"/>
+<path fill="#1b1a24" d="M0 650H800V1000H0Z"/><path fill="#34343c" d="M388 640H412L900 1000H-100Z"/>
+<path fill="#f4f1e6" d="M386 640L-130 1000H-90L388 640ZM414 640L930 1000H890L412 640Z"/>
+<path fill="#ffc61a" d="M399 655h2l1 12h-4ZM398 680h4l2 20h-8ZM395 722h10l4 34h-18ZM390 790h20l7 58h-34ZM381 896h38l12 104h-62Z"/></svg>'''
+page('road','family=Overpass:ital,wght@0,600;0,800;0,900;1,600&family=Frank+Ruhl+Libre:wght@700','''
+body{font:600 18px/1.4 Overpass,Arial,sans-serif;color:#fff;background:#34343c}
+header{position:relative;height:100svh;min-height:600px;overflow:hidden;padding:7svh 14px 0}.scene{position:absolute;inset:0;width:100%;height:100%}
+.gan{position:relative;max-width:640px;margin:auto;container-type:inline-size}
+.gan:before,.gan:after{content:"";position:absolute;top:-10svh;bottom:-34svh;width:12px;left:5%;background:linear-gradient(90deg,#5b6068,#c9cdd2 45%,#555a61)}.gan:after{left:auto;right:5%}
+.brd{position:relative;z-index:1;background:#00704a;border-radius:18px;padding:22px 16px 20px;box-shadow:inset 0 0 0 5px #00704a,inset 0 0 0 9px #fff,0 12px 30px #0008;text-align:center}
+h1,h2{font-weight:900;letter-spacing:-.02em}h1{font-size:25.5cqw;line-height:.95;padding-top:.12em}
+header p{font-size:clamp(19px,5.2cqw,27px);line-height:1.25;margin-top:6px}header p+p{font-size:17px}header b,b{font-weight:800}
+main{position:relative;padding:50px 14px 70px;background:linear-gradient(90deg,#1b1a24 0 7px,#f4f1e6 7px 12px,#0000 12px calc(100% - 12px),#f4f1e6 calc(100% - 12px) calc(100% - 7px),#1b1a24 calc(100% - 7px)),#34343c}
+.sg{position:relative;max-width:460px;margin:0 auto 74px;filter:drop-shadow(0 8px 12px #0009)}
+.sg:before{content:"";position:absolute;top:10px;bottom:-46px;left:calc(50% - 7px);width:14px;background:radial-gradient(circle,#2c2f34 2.2px,#0000 2.6px) center/14px 22px,linear-gradient(90deg,#6d7279,#c3c7cc 45%,#5c6168)}
+.sg>*{position:relative}.hd,.b{background:var(--c);color:var(--t);border-radius:14px;box-shadow:inset 0 0 0 4px var(--c),inset 0 0 0 7px var(--t);padding:24px 24px 20px}
+.b{padding:22px 24px;margin-top:8px}h2{font-size:clamp(28px,8.4vw,38px);line-height:1.02;text-align:center;overflow-wrap:break-word}
+.green{--c:#00704a;--t:#fff}.white{--c:#fff;--t:#111}.orange{--c:#ff8a1f;--t:#111}.blue{--c:#0a4da2;--t:#fff}.brown{--c:#6a3b1c;--t:#fff}.stop{--c:#c1121f;--t:#fff}.dia{--c:#ffcb05;--t:#111}
+.stop .b{--c:#fff;--t:#111}.stop .hd{width:320px;height:320px;margin:auto;padding:0 26px;border-radius:0;display:grid;place-content:center;box-shadow:none;background:#fff;clip-path:polygon(29.3% 0,70.7% 0,100% 29.3%,100% 70.7%,70.7% 100%,29.3% 100%,0 70.7%,0 29.3%);isolation:isolate}
+.stop .hd:before{content:"";position:absolute;inset:7px;background:#c1121f;clip-path:inherit;z-index:-1}
+.dia .hd{width:340px;height:340px;margin:auto;padding:0 76px;display:grid;place-content:center;background:none;box-shadow:none;isolation:isolate}
+.dia .hd:before{content:"";position:absolute;inset:50px;transform:rotate(45deg);background:#ffcb05;border-radius:18px;box-shadow:inset 0 0 0 5px #ffcb05,inset 0 0 0 9px #111;z-index:-1}
+.stop h2{font-size:34px}.dia h2{font-size:31px;margin-inline:-14px}#beware h2{font-size:42px;margin-inline:-20px}#fire-breathing-dragons h2{font-size:29px;margin-inline:-20px}
+.b>*+*{margin-top:14px}.cite{font-size:16px;margin-top:5px}ul{padding-left:18px}li+li{margin-top:8px}.plain{text-align:center}.plain ul{text-align:left}.big{font-size:22px;line-height:1.25}
+footer{background:#1b1a24;padding:34px 20px 50px;text-align:center;font-size:16px;display:grid;gap:10px}
+@media(min-width:1000px){main{padding:70px max(5vw,calc(50vw - 640px));background:linear-gradient(90deg,#1b1a24 0 7px,#f4f1e6 7px 12px,#0000 12px calc(100% - 12px),#f4f1e6 calc(100% - 12px) calc(100% - 7px),#1b1a24 calc(100% - 7px)),repeating-linear-gradient(#ffc61a 0 60px,#0000 60px 130px) center/10px 100% no-repeat,#34343c}.sg{width:44%;margin:0 0 90px;max-width:none}.sg:nth-child(even){margin-left:56%;margin-top:-120px}.sg:nth-child(odd):not(:first-child){margin-top:-120px}h2{font-size:42px}body{font-size:20px}.stop h2{font-size:34px}.dia h2{font-size:31px}}
+''',f'<header>{dusk}<div class="gan"><div class="brd">{H1}{"".join(cover)}</div></div></header><main>{"".join(h)}</main>{foot}')
+
+# ---------- 9 neon signs on a brick wall at night
+tube=['#ff3355','#28e0ff','#ffb01f','#5dff7a','#ff5fd2','#9d8bff']
+flame='M50 96C22 96 12 74 20 54C26 40 34 38 34 20C48 28 52 40 50 50C58 46 60 34 57 24C76 38 88 58 82 74C78 90 66 96 50 96ZM50 92C38 90 36 78 44 68C48 63 50 60 50 54C60 64 66 76 60 86C58 90 54 92 50 92'
+sword='M50 4L58 16V66H42V16ZM28 66H72M50 66V90M44 92H56M50 16V60'
+arrow='M50 6V84M24 60L50 88L76 60'
+bolt2='M58 4L26 54H48L38 96L76 40H54L66 4Z'
+crown='M12 80V30L32 52L50 18L68 52L88 30V80ZM12 90H88'
+snake='M22 88C60 96 88 84 74 68C62 56 26 62 26 44C26 28 60 30 74 24M74 24C70 10 86 6 90 18C92 28 80 30 74 24M90 18L98 16M83 16v2'
+book='M50 24C40 14 22 14 8 18V80C22 76 40 76 50 86C60 76 78 76 92 80V18C78 14 60 14 50 24ZM50 24V86'
+tree='M50 6L28 38H38L20 64H34L12 88H88L66 64H80L62 38H72ZM8 8L92 96'
+eye='M4 50C26 18 74 18 96 50C74 82 26 82 4 50ZM50 34A16 16 0 1 0 50 66A16 16 0 1 0 50 34'
+heart='M50 88C8 58 6 34 18 22C32 10 46 20 50 32C54 20 68 10 82 22C94 34 92 58 50 88Z'
+ICON={'repent-before-its-too-late':arrow,'jesus-god-is-to-be-feared':bolt2,'jesus-loves-people':heart,'jesus-is-angry':bolt2,'hell-is-eternal':flame,'most-people-go-to-hell':arrow,'he-who-sins-is-of-the-devil':snake,'all-scripture-is-to-be-believed':book,'believers-contend-i-e-fight':sword,'suicide-hell':flame,'christmas-is-a-lie':tree,'true-believers-love':heart,'fire-breathing-dragons':flame,'jesus-kills-babies':sword,'jesus-deceives-people':eye,'jesus-is-god':crown,'jesus-is-the-word-of-god':book,'beware':eye}
+h=[]
+for i,s in enumerate(allS):
+    ic=f'<svg class="ic" viewBox="-4 -4 108 108" aria-hidden="true"><path d="{ICON[s["id"]]}"/><path d="{ICON[s["id"]]}"/></svg>' if s['id'] in ICON else ''
+    x=sec(s,f'n k{i%3}'); h.append(x.replace('<section ',f'<section style="--n:{tube[i%6]};--m:{tube[(i+2)%6]}" ',1).replace('<h2>',ic+'<h2>',1))
+page('neon','family=Tilt+Neon&family=Quicksand:wght@500;700&family=Frank+Ruhl+Libre:wght@500','''
+body{color:#fbf3f6;font:500 19px/1.5 Quicksand,Arial,sans-serif;background-color:#1a0f14;background-image:radial-gradient(120% 420px at 50% 0,#ff33552e,#0000),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='64'%3E%3Crect width='120' height='64' fill='%23100a0d'/%3E%3Cg fill='%23261419'%3E%3Crect x='1' y='1' width='57' height='29' rx='2'/%3E%3Crect x='61' y='1' width='58' height='29' rx='2' fill='%232b171c'/%3E%3Crect x='-29' y='33' width='57' height='29' rx='2' fill='%23221216'/%3E%3Crect x='31' y='33' width='57' height='29' rx='2'/%3E%3Crect x='91' y='33' width='57' height='29' rx='2' fill='%23221216'/%3E%3C/g%3E%3C/svg%3E");background-size:auto,90px 48px}
+h1,h2{font-family:"Tilt Neon",Quicksand,sans-serif;font-weight:400;color:color-mix(in srgb,var(--n) 22%,#fff);text-shadow:0 0 3px var(--n),0 0 11px var(--n),0 0 26px var(--n),0 0 60px var(--n)}
+header{--n:#ff3355;min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:44px;padding:34px 18px;text-align:center;container-type:inline-size}
+h1{font-size:min(29cqw,34svh);line-height:1}h1 span+span{--n:#28e0ff;color:#e2fbff;text-shadow:0 0 3px var(--n),0 0 11px var(--n),0 0 26px var(--n),0 0 60px var(--n);animation:f 7s infinite}
+@keyframes f{0%,41%,44%,47%,100%{opacity:1}42%,45.5%{opacity:.35}}
+header>div{max-width:680px;margin:0 auto}header p{font-size:clamp(20px,5.4cqw,28px);line-height:1.35}header p+p{font-size:18px;margin-top:8px}b{font-weight:700;color:#fff}
+main{max-width:1240px;margin:auto;padding:0 16px 40px;display:grid;gap:64px 44px}
+.n{position:relative;background:radial-gradient(90% 260px at 50% 60px,color-mix(in srgb,var(--n) 17%,#0000),#0000)}
+.k0{border:4px solid color-mix(in srgb,var(--m) 35%,#fff);border-radius:26px;box-shadow:0 0 6px var(--m),0 0 22px var(--m),inset 0 0 6px var(--m),inset 0 0 22px var(--m);padding:30px 20px}
+.k1,.k2{padding:8px 6px}.k2 h2:after{content:"";display:block;height:5px;border-radius:3px;margin:18px 0 6px;background:#fff;background:color-mix(in srgb,var(--m) 30%,#fff);box-shadow:0 0 6px var(--m),0 0 20px var(--m)}
+h2{font-size:clamp(34px,9.6vw,50px);line-height:1.1;margin-bottom:18px;overflow-wrap:break-word}.k1 h2,.k1 .ic{text-align:center;margin-inline:auto}
+.ic{display:block;width:104px;height:104px;margin-bottom:16px;overflow:visible}.ic path{fill:none;stroke:var(--m);stroke-width:9;stroke-linejoin:round;stroke-linecap:round;opacity:.5;filter:blur(5px)}.ic path+path{stroke:color-mix(in srgb,var(--m) 25%,#fff);stroke-width:3.4;opacity:1;filter:none}
+.b{background:#120a0dcc;border-radius:12px;padding:4px 8px}.b>*+*{margin-top:15px}.cite{font-size:17px;margin-top:4px;color:color-mix(in srgb,var(--n) 45%,#fff)}ul{padding-left:20px}.big{font-size:24px;line-height:1.3}.plain{text-align:center}.plain ul{text-align:left}
+#beware h2{font-size:clamp(64px,19vw,170px);text-align:center}#beware .ic{margin:auto}
+footer{background:#0c0709;padding:34px 20px 50px;text-align:center;display:grid;gap:10px;font-size:17px}
+@media(min-width:900px){main{grid-template-columns:1fr 1fr;gap:80px 70px;padding:0 40px 60px}.plain,#beware{grid-column:1/-1;width:100%;max-width:900px;margin:auto}h1{font-size:min(25cqw,36svh)}body{font-size:20px}}
+@media(prefers-reduced-motion:reduce){h1 span+span{animation:none}}
+''',f'<header>{H1}<div>{"".join(cover)}</div></header><main>{"".join(h)}</main>{foot}',scheme='only dark')
+
+# ---------- 10 written by hand on notebook paper
+ring='<svg class="mk ring" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path d="M150 8C90 -2 12 8 5 46C0 86 70 98 120 95C172 92 200 74 195 44C190 16 130 4 70 10"/></svg>'
+under='<svg class="mk und" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8C50 3 120 3 198 6C130 8 70 11 28 16"/></svg>'
+h=[]; k=0
+for p in panels:
+    x=''
+    for s in p:
+        if s['t']:
+            m=['hl','un','','ri'][k%4]; k+=1
+            if m=='ri' and len(s['txt'])>22: m='un'
+            t=f'<span class="t {m}">{topic(s["id"],s["t"])}{ring if m=="ri" else under if m=="un" else ""}</span>'
+            x+=sec(s,'r' if k%3==0 else '',head=f'<h2>{t}</h2>')
+        else: x+=sec(s)
+    h.append(f'<div class="sheet"><div class="in">{x}</div></div>')
+page('letter','family=Permanent+Marker&family=Kalam:wght@400;700&family=Frank+Ruhl+Libre:wght@500','''
+body{--l:32px;background:#6b4a30 repeating-linear-gradient(92deg,#0000 0 38px,#0000001c 38px 40px,#ffffff08 40px 71px);color:#1b2f8a;font:400 21px/var(--l) Kalam,"Comic Sans MS",cursive;padding:10px 0 40px}
+.sheet{position:relative;max-width:820px;margin:0 auto 22px;background:radial-gradient(circle at 17px 50%,#5a3e28 7px,#00000040 8px,#0000 9.5px) 0 0/34px 288px repeat-y,linear-gradient(90deg,#0000 46px,#e8515f 46px 48px,#0000 48px),linear-gradient(#0000 calc(var(--l) - 1.5px),#9cc3e6 calc(var(--l) - 1.5px)) 0 0/100% var(--l),#fdfcf4;box-shadow:0 5px 16px #0008}
+.in{padding:var(--l) 16px calc(var(--l)*2) 60px}
+header .in{min-height:calc(var(--l)*20);container-type:inline-size}
+h1{font:400 min(29cqw,150px)/1 "Permanent Marker",Kalam,cursive;color:#d3121f;transform:rotate(-3deg);padding:var(--l) 0 calc(var(--l)*1);height:calc(var(--l)*9);display:flex;flex-direction:column;justify-content:center}
+header p{font-size:25px}header p+p{font-size:21px}
+b{font-weight:700}h2{font:400 27px/var(--l) "Permanent Marker",Kalam,cursive;color:#14204f;margin:0 0 0;padding-top:0}.r h2{color:#d3121f}
+section{padding-bottom:calc(var(--l)*2)}.t{position:relative;display:inline-block}.hl .h{background:linear-gradient(175deg,#0000 12%,#fff04c 14% 84%,#0000 86%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 6px;margin-left:-6px}
+.mk{position:absolute;pointer-events:none;overflow:visible}.mk path{fill:none;stroke:#d3121f;stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke}.r .mk path{stroke:#1b2f8a}.ring{left:-12px;top:-7px;width:calc(100% + 24px);height:calc(100% + 14px)}.und{left:0;bottom:-11px;width:100%;height:13px}
+.un,.ri{margin-bottom:0}section:has(.un) .b,section:has(.ri) .b{padding-top:var(--l)}
+.b>*+*{margin-top:var(--l)}[lang=he],[lang=el]{line-height:1}.cite{font-size:20px}.cite a,.b p a{color:#0c6b3c}ul{list-style:none}li:before{content:"→ "}.big{font-size:25px}
+#beware h2{font-size:64px;line-height:calc(var(--l)*3)}
+footer{color:#fff;max-width:760px;margin:auto;padding:14px 20px;display:grid;gap:8px;font-size:18px;line-height:1.45}
+@media(min-width:760px){body{--l:36px;font-size:24px;padding-top:34px}.in{padding-left:84px;padding-right:50px}.sheet{background-position:0 0,16px 0,0 0}h2{font-size:33px}.cite{font-size:22px}.sheet:nth-child(odd){transform:rotate(.35deg)}.sheet:nth-child(even){transform:rotate(-.3deg)}}
+''',f'<header class="sheet"><div class="in">{H1}{"".join(cover)}</div></header><main>{"".join(h)}</main>{foot}')
+
+# ---------- 11 a text conversation: the statement in blue, Scripture answers in gray
+h=[sec(s,'',tag='section') for s in allS]
+page('chat','family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,600;0,14..32,700;1,14..32,400&family=Frank+Ruhl+Libre:wght@500','''
+body{background:#d9dee6;color:#000;font:400 17.5px/1.36 Inter,-apple-system,Helvetica,Arial,sans-serif}
+.ph{max-width:600px;margin:auto;background:#fff;min-height:100svh}
+.bar{position:sticky;top:0;z-index:2;background:#f7f7f9ee;backdrop-filter:blur(14px);border-bottom:1px solid #d3d3d8;display:grid;justify-items:center;gap:4px;padding:10px 0 9px;font-size:13px;font-weight:600}
+.av{width:50px;height:50px;border-radius:50%;background:linear-gradient(#ff6a3d,#b3000c);display:grid;place-items:center}.av svg{width:27px;fill:#fff}
+.th{padding:20px 14px 34px;display:flex;flex-direction:column}
+h1,h2{font-weight:700;letter-spacing:-.02em;color:#fff}
+h1{margin-bottom:14px}h1 a{display:grid;justify-items:end;gap:5px}h1 span{background:#0a6cff;border-radius:34px;padding:.12em .3em .16em;font-size:clamp(58px,18.5vw,104px);line-height:1;letter-spacing:-.05em}h1 span+span{border-bottom-right-radius:8px}
+h2{align-self:flex-end;background:#0a6cff;border-radius:22px 22px 6px 22px;padding:11px 17px 12px;font-size:23px;line-height:1.14;max-width:86%;margin:30px 0 10px}
+section,.b,.first{display:flex;flex-direction:column}.b,.first{gap:4px;align-items:flex-start}
+.b>*,.first>*{background:#e9e9ec;border-radius:20px;padding:10px 15px 11px;max-width:88%;overflow-wrap:break-word}.b>*:last-child,.first>*:last-child{border-bottom-left-radius:6px}
+.cite{font-size:15.5px;color:#45454d;margin-top:4px}b{font-weight:600}.first p:first-child{font-size:20px}ul{list-style:none}.b>ul{background:none;padding:0;display:grid;gap:4px;justify-items:start}li{background:#e9e9ec;border-radius:20px;padding:10px 15px 11px}
+.plain{margin-top:30px}.big{font-size:20px}#beware h2{font-size:46px;background:#e01b24}
+#hell-is-eternal h2,#most-people-go-to-hell h2,#suicide-hell h2{background:#e01b24}
+.dots{align-self:flex-start;display:flex;gap:5px;background:#e9e9ec;border-radius:20px;padding:14px 16px;margin-top:22px}.dots i{width:9px;height:9px;border-radius:50%;background:#8b8b93;animation:d 1.3s infinite}.dots i+i{animation-delay:.18s}.dots i+i+i{animation-delay:.36s}@keyframes d{0%,60%,100%{opacity:.35}30%{opacity:1}}
+footer{border-top:1px solid #d3d3d8;color:#45454d;font-size:15px;padding:20px 20px 44px;display:grid;gap:8px;text-align:center}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){main h2,main .b>*{animation:pop both;animation-timeline:view();animation-range:entry 0% entry 70px}main h2{transform-origin:100% 100%}main .b>*{transform-origin:0 100%}@keyframes pop{from{transform:scale(.86)}to{transform:none}}}}
+@media(prefers-reduced-motion:reduce){.dots i{animation:none}}
+@media(min-width:760px){.ph{margin:30px auto;border-radius:38px;box-shadow:0 0 0 12px #111,0 24px 60px #0007;overflow:clip}body{padding:12px 0}}
+''',f'<div class="ph"><div class="bar" data-extra><span class="av"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="{flame.split("ZM")[0]}Z"/></svg></span>A True Church</div><div class="th">{H1}<div class="first">{"".join(cover)}</div><main>{"".join(h)}</main><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div></div>{foot}</div>')
+
+# ---------- 12 comic book
+def burst(sd,n=17,lo=.74,fill='#ffe11a',edge='#111'):
+    r=random.Random(sd); q=[]
+    for i in range(n*2):
+        a=math.pi*i/n; k=r.uniform(.93,1) if i%2==0 else r.uniform(lo-.05,lo+.04); q.append(f'{50+49*k*math.cos(a):.1f},{50+49*k*math.sin(a):.1f}')
+    return f'<svg class="bu" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="{" ".join(q)}" fill="{fill}" stroke="{edge}" stroke-width="5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>'
+fl=lambda x,y,s,c='#ff7a12',d='#ffe11a':f'<g transform="translate({x} {y}) scale({s})"><path fill="{c}" d="M50 100C18 100 4 74 14 50C20 36 32 32 30 6C48 16 54 32 52 44C60 38 62 26 58 16C82 34 96 58 88 76C82 92 68 100 50 100Z"/><path fill="{d}" d="M50 98C36 96 30 82 40 68C46 60 48 56 48 50C62 62 72 76 64 88C60 95 56 98 50 98Z"/></g>'
+man=lambda x,y,s,c='#111':f'<g transform="translate({x} {y}) scale({s})" fill="{c}"><circle cx="0" cy="-44" r="8"/><path d="M-10 -34H10L13 -8L8 -8L7 -22L8 12H2L0 -8L-2 12H-8L-7 -22L-8 -8H-13Z"/></g>'
+rays=lambda c,x=150,y=70,R=1500:''.join(f'<path stroke="none" fill="{c}" d="M{x} {y}L{x+R*math.cos(a/10*3.14159):.0f} {y+R*math.sin(a/10*3.14159):.0f}L{x+R*math.cos((a+.9)/10*3.14159):.0f} {y+R*math.sin((a+.9)/10*3.14159):.0f}Z"/>' for a in range(0,20,2))
+zig='M158 -4L112 62L142 60L104 122L118 118L84 160L172 84L142 88L190 28L160 32L186 -4Z'
+ART={
+ 'repent-before-its-too-late':('#1d6fd6',rays('#4c97ee')+'<circle cx="150" cy="72" r="54" fill="#fff"/><path fill="none" stroke-width="7" d="M150 72L131 38M150 72L147 47"/><path fill="none" d="M150 22v9M150 113v9M200 72h-9M100 72h9"/><circle cx="150" cy="72" r="6" fill="#111"/>'),
+ 'jesus-god-is-to-be-feared':('#3b2a7a','<path fill="#55419f" d="M-5 30C40 0 70 40 110 20S200 0 230 24S290 10 310 26V-5H-5Z"/><path fill="#fff" d="'+zig+'"/><path fill="#111" d="M-5 145V122H40V104H62V128H96V112H120V145M190 145V118H214V100H240V126H270V110H305V145"/>'),
+ 'jesus-loves-people':('#ffd9e2',rays('#ffb4c5')+'<path fill="#e3172a" d="M150 126C84 84 84 46 104 30C124 16 146 28 150 48C154 28 176 16 196 30C216 46 216 84 150 126Z"/>'),
+ 'jesus-is-angry':('#e3172a',rays('#ff5a3c')+'<path fill="#ffe11a" d="'+zig+'"/>'),
+ 'hell-is-eternal':('#7a0d10',fl(-10,20,1.3)+fl(80,-4,1.5)+fl(200,14,1.35)+fl(40,60,.9,'#ffe11a','#fff')+fl(160,62,.85,'#ffe11a','#fff')),
+ 'most-people-go-to-hell':('#ff9a2e','<path fill="#7a0d10" d="M170 145V80L186 88L200 74L214 90L232 72L250 90L272 74L305 86V145Z"/>'+fl(172,50,.7)+fl(228,40,.8)+'<path fill="#fff" d="M-5 126H172V145H-5Z"/>'+man(24,112,1)+man(50,114,.95)+man(76,112,1)+man(102,114,.95)+man(128,112,1)+man(154,114,1)),
+ 'he-who-sins-is-of-the-devil':('#8fd14a','<path fill="none" stroke-width="26" d="M20 120C90 140 170 128 150 100C130 76 70 84 78 56C86 32 160 44 214 40"/><path fill="none" stroke="#1c8a3c" stroke-width="18" d="M20 120C90 140 170 128 150 100C130 76 70 84 78 56C86 32 160 44 214 40"/><path fill="#1c8a3c" d="M206 24C232 14 262 28 266 44C254 58 226 60 206 54Z"/><circle cx="238" cy="34" r="5" fill="#ffe11a"/><path fill="none" stroke="#e3172a" d="M264 46L284 50M284 50L296 44M284 50L294 60"/>'),
+ 'all-will-be-judged-by-works':('#ffe11a','<path fill="none" stroke-width="7" d="M150 14V122M112 124H188M70 40L230 24"/><path fill="none" d="M70 40L46 88H94ZM230 24L206 72H254Z"/><path fill="#1d6fd6" d="M40 88H100C96 108 44 108 40 88ZM200 72H260C256 92 204 92 200 72Z"/>'),
+ 'all-scripture-is-to-be-believed':('#1d6fd6',rays('#4c97ee')+'<path fill="#fff" d="M150 40C122 22 84 24 58 32V116C84 108 122 108 150 124C178 108 216 108 242 116V32C216 24 178 22 150 40Z"/><path fill="none" d="M150 40V124M74 50C96 44 116 46 134 54M74 68C96 62 116 64 134 72M74 86C96 80 116 82 134 90M226 50C204 44 184 46 166 54M226 68C204 62 184 64 166 72M226 86C204 80 184 82 166 90"/>'),
+ 'believers-contend-i-e-fight':('#e3172a',rays('#ff5a3c')+'<g transform="rotate(62 150 70)"><path fill="#fff" d="M150 -36L162 -18V100H138V-18Z"/><path fill="none" d="M150 -16V92"/><path fill="#ffe11a" d="M118 100H182V112H118ZM143 112H157V146H143Z"/></g>'),
+ 'suicide-hell':('#111',fl(60,14,1.2)+fl(140,24,1.1)+fl(20,60,.8)+fl(210,56,.8)),
+ 'christmas-is-a-lie':('#bfe6ff','<path fill="#1c8a3c" d="M150 8L116 50H130L104 82H122L92 116H208L178 82H196L170 50H184Z"/><path fill="#8a5a2a" d="M140 116H160V136H140Z"/><circle cx="142" cy="62" r="6" fill="#ffe11a"/><circle cx="164" cy="88" r="6" fill="#e3172a"/><circle cx="126" cy="100" r="6" fill="#ffe11a"/><path fill="none" stroke-width="20" d="M88 14L212 128M212 14L88 128"/><path fill="none" stroke="#e3172a" stroke-width="12" d="M88 14L212 128M212 14L88 128"/>'),
+ 'most-debt-is-ungodly':('#8fd14a','<circle cx="214" cy="84" r="42" fill="#333"/><path fill="none" stroke-width="13" d="M20 40L176 78"/><path fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="16 8" d="M20 40L176 78"/><path fill="none" stroke="#fff" d="M194 62C202 54 212 52 220 54"/>'),
+ 'god-jesus-hates-divorce':('#ffd9e2','<path fill="none" stroke-width="20" d="M136 38A36 36 0 1 0 136 100M164 100A36 36 0 1 0 164 38"/><path fill="none" stroke="#ffc61a" stroke-width="12" d="M136 38A36 36 0 1 0 136 100M164 100A36 36 0 1 0 164 38"/><path fill="#fff" d="M156 4L140 62L154 64L138 136L166 58L152 56L170 4Z"/>'),
+ 'false-teachers-are-in-church':('#ffe11a','<path fill="#fff" d="M90 60C70 50 72 24 94 24C100 6 130 4 140 14C156 0 186 4 190 20C216 16 226 42 210 58C224 78 208 98 196 98H104C84 98 76 76 90 60Z"/><path fill="#666" d="M112 46L104 26L128 36H172L196 26L188 46C196 74 176 96 160 124H140C124 96 104 74 112 46Z"/><path fill="#ffe11a" d="M122 56L142 64L126 68ZM178 56L158 64L174 68Z"/><path fill="#111" d="M142 104H158L150 114Z"/><path fill="#fff" d="M128 88L133 100L138 90ZM172 88L167 100L162 90Z"/>'),
+ 'fire-breathing-dragons':('#ff9a2e','<path fill="#1c8a3c" d="M-5 145V70C20 30 60 22 84 34L90 16L104 34L120 20L128 40C156 40 184 52 190 66C176 74 150 74 138 76C156 82 170 88 178 98C150 108 110 104 88 98C70 108 66 130 66 145Z"/><circle cx="118" cy="52" r="6" fill="#ffe11a"/><path fill="#fff" d="M150 75L156 86L162 74ZM168 72L173 82L178 69Z"/><path fill="#e3172a" d="M186 82L236 40L228 64L290 44L262 78L305 88L258 98L282 124L230 106L232 128Z"/><path fill="#ffe11a" d="M192 84L230 66L228 80L260 82L230 92L240 106Z"/>'),
+ 'jesus-kills-babies':('#111','<path fill="#fff" d="'+zig+'"/>'),
+ 'jesus-deceives-people':('#3b2a7a',rays('#55419f')+'<path fill="#fff" d="M60 72C96 22 204 22 240 72C204 122 96 122 60 72Z"/><circle cx="150" cy="72" r="33" fill="#1d6fd6"/><circle cx="150" cy="72" r="15" fill="#111"/>'),
+ 'spirit-of-god-is-seven-spirits':('#3b2a7a',''.join(fl(10+40*i,60-abs(3-i)*-6,.42) for i in range(7))),
+ 'jerusalem-is-god':('#1d6fd6',rays('#4c97ee')+'<path fill="#ffe11a" d="M50 122V60H66V72H82V60H98V40H112V52H126V40H140V22H160V40H174V52H188V40H202V60H218V72H234V60H250V122Z"/><path fill="#111" d="M136 122V96C136 78 164 78 164 96V122Z"/><path fill="#fff" d="M20 145C10 120 44 108 60 122C74 104 110 106 120 122C140 106 172 108 184 122C204 104 236 108 244 122C270 110 292 124 284 145Z"/>'),
+ 'jesus-is-god':('#e3172a',rays('#ff5a3c')+'<path fill="#ffe11a" d="M84 112V42L116 74L150 22L184 74L216 42V112ZM84 112H216V128H84Z"/>'),
+ 'jesus-is-the-word-of-god':('#ffe11a','<path fill="#fff" d="M150 40C122 22 84 24 58 32V116C84 108 122 108 150 124C178 108 216 108 242 116V32C216 24 178 22 150 40Z"/><path fill="#e3172a" d="M58 32L58 116L70 113V30Z"/><path fill="none" d="M150 40V124M80 52C100 48 118 50 134 56M80 72C100 68 118 70 134 76M226 52C204 48 184 50 166 56M226 72C204 68 184 70 166 76"/>'),
+ 'true-pastors-expose-false-teachers':('#8fd14a','<path fill="#e3172a" d="M76 58L176 14V126L76 84Z"/><path fill="#fff" d="M52 56H78V86H52Z"/><path fill="#111" d="M84 90L96 130H114L104 96Z"/><path fill="none" stroke-width="7" d="M200 40L244 22M204 70H256M200 100L244 118"/>'),
+}
+SCENE={'jesus-god-is-to-be-feared','hell-is-eternal','most-people-go-to-hell','suicide-hell','fire-breathing-dragons'}   # drawn to the edges
+col=['#ffe11a','#6cc6ff','#ff7a5c','#fff','#b6e36a','#ffc1d4']; h=[]
+for i,s in enumerate(allS):
+    a=''
+    if s['id'] in ART:
+        c,d=ART[s['id']]; a=f'<svg class="art" viewBox="0 0 300 140" preserveAspectRatio="xMidYMid {'slice' if s['id'] in SCENE else 'meet'}" aria-hidden="true"><rect x="-1200" y="-100" width="2700" height="340" fill="{c}" stroke="none"/>{d}</svg>'
+    n=len(BeautifulSoup(s['b'],'html.parser').get_text()); x=sec(s,'pn'+(' wd' if n>300 else ''))
+    h.append(x.replace('<section ',f'<section style="--c:{col[i%6]}" ',1).replace('>',f'>{a}',1))
+night='''<svg class="scene" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="800" height="1000" fill="#1d3f9e"/>'''+rays('#2c5bd0',400,420,1500)+f'''<g stroke="#111" stroke-width="7" stroke-linejoin="round"><path fill="#fff" d="M640 -20L560 170L622 160L520 400L700 130L636 142L730 -20Z"/><path fill="#fff" d="M130 -20L170 150L118 146L230 390L212 210L262 216L210 -20Z"/>
+<path fill="#e3172a" d="M-20 1020V800H50V730H120V820H170V690H250V790H310V840H370V740H440V810H500V680H590V790H640V720H710V810H820V1020Z"/><path fill="#111" d="M-20 1020V880H80V840H150V900H230V850H300V910H400V860H470V900H560V840H650V900H720V860H820V1020Z"/></g><g fill="#ffe11a">{"".join(f'<rect x="{x}" y="{y}" width="14" height="20"/>' for x,y in [(66,760),(90,760),(190,720),(215,720),(190,755),(390,770),(414,770),(520,710),(550,710),(520,745),(660,750),(685,750),(20,900),(100,866),(250,880),(420,890),(590,870),(610,870),(750,890)])}</g></svg>'''
+page('comic','family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#fff;color:#111;font:700 18.5px/1.36 "Comic Neue","Comic Sans MS",cursive;padding:10px}b{color:#c20d1c}
+header{position:relative;border:5px solid #111;height:calc(100svh - 20px);min-height:580px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:12px;container-type:inline-size}
+.scene{position:absolute;inset:0;width:100%;height:100%}header:after{content:"";position:absolute;inset:0;background:radial-gradient(circle,#0b1d5c 1.7px,#0000 2.1px) 0 0/9px 9px;opacity:.45;pointer-events:none;-webkit-mask:linear-gradient(#000,#0000 65%);mask:linear-gradient(#000,#0000 65%)}
+.pow{position:relative;z-index:1;margin:auto -14px;display:grid;place-items:center;padding:23cqw 0 21cqw}.bu{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+h1,h2{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:.045em}
+h1{position:relative;font-size:min(32cqw,300px);line-height:.88;color:#e3172a;text-align:center;transform:rotate(-7deg);-webkit-text-stroke:min(3cqw,22px) #111;paint-order:stroke fill;padding-right:.06em}
+.cap{position:relative;z-index:1;background:#fff8c9;border:4px solid #111;padding:10px 14px;font-size:clamp(18px,5cqw,26px);line-height:1.25}.cap p+p{font-size:17px}
+main{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.pn{flex:1 1 100%;border:5px solid #111;background:radial-gradient(circle,#00000024 1.8px,#0000 2.2px) 0 0/9px 9px,var(--c);display:flex;flex-direction:column;overflow:hidden}
+.art{display:block;width:100%;height:170px;border-bottom:5px solid #111;stroke:#111;stroke-width:4.5;stroke-linejoin:round;stroke-linecap:round}
+h2{font-size:clamp(34px,10vw,44px);line-height:.98;padding:16px 14px 0;color:#fff;-webkit-text-stroke:7px #111;paint-order:stroke fill;transform:rotate(-1.4deg);transform-origin:0 100%;overflow-wrap:break-word}.pn:nth-child(3n) h2{color:#ffe11a}.pn:nth-child(4n) h2{transform:rotate(1deg)}
+.b{margin:14px 12px 12px;background:#fff;border:3.5px solid #111;border-radius:16px;padding:14px 15px}.pn:nth-child(even) .b{border-radius:0;background:#fff8c9}.b>*+*{margin-top:13px}
+.cite{font-size:17px;margin-top:4px}ul{padding-left:20px}.big{font-size:23px;line-height:1.2}.plain{justify-content:center;text-align:center}.plain ul{text-align:left}
+#beware h2{font-size:clamp(84px,25vw,190px);text-align:center;color:#e3172a;-webkit-text-stroke-width:12px}#beware .c{text-align:center}
+footer{border:5px solid #111;margin-top:10px;padding:18px;display:grid;gap:8px;text-align:center;font-size:17px}
+@media(min-width:760px){.art{height:200px}body,main{gap:14px}body{padding:16px;max-width:1300px;margin:auto}.pn{flex:1 1 30%}.wd{flex-basis:46%}.plain,#beware{flex-basis:100%}.pow{width:min(88%,980px);margin:auto;padding:12cqw 0 11cqw}h1{font-size:min(21cqw,27svh)}.cap{align-self:center}.pow{padding:9svh 0 8svh}header{height:calc(100svh - 32px)}#beware .b{max-width:46em;margin-inline:auto}}
+''',f'<header>{night}<div class="pow">{burst(5,19,.8)}{H1}</div><div class="cap">{"".join(cover)}</div></header><main>{"".join(h)}</main>{foot}')
+
+# ---------- 13 a world of blocks: down from the grass through stone and deep rock to the lava
+import tract_blocks as tb
+PIC={'repent-before-its-too-late':'clock','jesus-god-is-to-be-feared':'bolt','jesus-loves-people':'heart','jesus-is-angry':'flame','hell-is-eternal':'flame','most-people-go-to-hell':'skull','he-who-sins-is-of-the-devil':'snake','all-scripture-is-to-be-believed':'book','love-the-truth-to-be-saved':'book','true-believers-love':'heart','believers-contend-i-e-fight':'sword','suicide-hell':'skull','christmas-is-a-lie':'tree','most-debt-is-ungodly':'coin','men-do-not-seek-god':'eye','fire-breathing-dragons':'flame','jesus-kills-babies':'sword','god-creates-people-for-hell':'flame','god-creates-people-for-heaven':'crown','jesus-deceives-people':'eye','spirit-of-god-is-seven-spirits':'torch','jerusalem-is-god':'crown','jesus-is-god':'crown','jesus-is-the-word-of-god':'book','true-pastors-expose-false-teachers':'torch','beware':'skull'}
+pix=lambda n:f'<i class="i i-{n}" aria-hidden="true"></i>'
+grounds=[('dirt',['stone','dirt']),('stone',['coal','iron','coal']),('deep',['gold','gem','ruby']),('nether',['glow','lava'])]
+layers=''; k=0
+for i,p in enumerate(panels):
+    x=''
+    for s in p:
+        c=['sign','inv','book','tip'][k%4] if s['t'] else 'note'; k+=1 if s['t'] else 0
+        x+=sec(s,c,head=f'<h2>{pix(PIC[s["id"]]) if s["id"] in PIC else ""}{topic(s["id"],s["t"])}</h2>' if s['t'] else '')
+    layers+=f'<div class="lay l{i}">{f"""<div class="seam s{i}"></div>""" if i else ""}<div class="in">{x}</div></div>'
+B1=''.join(f'<span><img src="{tb.png(tb.lettering(w,[b]))}" alt=""><i class="v">{w}</i></span> ' for w,b in (('JESUS','stone'),('KILLS!','red'))).strip()
+cl='<svg class="cl" viewBox="0 0 1000 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#fff" d="M40 60h40v-20h80v20h60v20h40v20H20V80h20zM420 120h40v-20h100v20h40v20h-20v20H400v-20h20zM720 40h60V20h80v20h80v20h20v20H700V60h20z"/><path fill="#d8e8f8" d="M20 100h240v10H20zM400 160h180v10H400zM700 80h260v10H700z"/></svg>'
+page('blocks','family=VT323&family=Jersey+15&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#1b1b1f;font:400 24px/1.16 VT323,"Courier New",monospace;color:#1a1a1a}i{font-style:normal}[lang=he]{font-family:"Frank Ruhl Libre",serif;font-size:1.1em}[lang=el]{font-family:Georgia,serif;font-size:.8em}img,.lay,.land,.seam,.i,.sign,.end{image-rendering:pixelated}
+.v{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}em,.b i:not(.i){font-style:italic}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#5b9df0,#a9d2ff 70%);text-align:center;padding:5svh 12px 0}
+.sun{position:absolute;top:43svh;right:max(30px,8vw);width:76px;height:76px;background:#fff6b0;box-shadow:inset 0 0 0 9px #ffe25a,0 0 0 14px #ffffff38,0 0 0 32px #ffffff1f}.cl{position:absolute;left:0;top:2svh;width:100%;height:34svh;opacity:.92}
+.land{position:absolute;left:0;right:0;bottom:0;height:576px;background:url('''+tb.png(tb.landscape())+''') 50% 100%/1920px 576px repeat-x}
+h1{position:relative;z-index:1}h1 span{display:block}h1 img{display:block;margin:0 auto;width:auto;height:min(23.4vw,15.5svh)}h1 span+span{margin-top:-.3svh}
+.say{position:relative;z-index:1;color:#fff;font-size:clamp(25px,6.9vw,38px);line-height:1.1;margin-top:2svh;text-shadow:2px 2px 0 #222}.say p+p{font-size:22px;margin-top:2px}.say p{background:#000a;display:table;margin:0 auto;padding:3px 10px}
+.bar{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:grid;grid-template-columns:repeat(9,38px);background:#555;border:3px solid #111;box-shadow:inset 0 0 0 2px #999}.bar b{height:38px;border:3px solid #777;border-right-color:#444;border-bottom-color:#444;background:#8b8b8b;display:grid;place-items:center}.bar b:nth-child(3){outline:4px solid #fff;z-index:1}.bar .i{width:24px;height:24px}
+.i{display:block;width:48px;height:48px;background:0 0/100% 100% no-repeat}'''+''.join(f'.i-{n}{{background-image:url({tb.icon(n)})}}' for n in tb.ART)+'''
+.lay{position:relative;padding:34px 14px 66px;background-size:384px 384px;background-position:50% 0}.l0{background-image:linear-gradient(#0000,#0003),url('''+tb.png(tb.ground(31,*grounds[0],share=.06))+''');background-size:auto,384px}'''
++''.join(f'.l{i}{{background-image:url({tb.png(tb.ground(31+i,*grounds[i]))})}}.s{i}{{background-image:url({tb.png(tb.seam(40+i,grounds[i-1][0],grounds[i][0]))})}}' for i in (1,2,3))+'''
+.seam{position:absolute;left:0;right:0;top:-48px;height:96px;background-size:1152px 96px;background-position:50% 0}
+.in{position:relative;display:grid;gap:26px;max-width:1160px;margin:auto}.l1 .in,.l2 .in,.l3 .in{padding-top:44px}
+h2{font:400 clamp(35px,9.8vw,46px)/.9 "Jersey 15",VT323,monospace;display:flex;gap:14px;align-items:center;margin-bottom:14px;overflow-wrap:anywhere}h2 a{overflow-wrap:break-word}h2 .i{flex:none}
+.b>*+*{margin-top:14px}.cite{font-size:21px;margin-top:4px}b{font-weight:700}ul{padding-left:20px;list-style:square}.big{font-size:28px;line-height:1.12}
+section{padding:20px 18px 22px}
+.sign{background:linear-gradient(#c79f67b0,#c79f67b0),url('''+tb.png(tb.lay([['plank','plank'],['plank','plank']]))+''') 0 0/128px 128px;border:6px solid #59381a;box-shadow:inset 0 0 0 3px #d9b27a,0 9px 0 #0006;color:#1c0f04}
+.inv{background:#c6c6c6;border:3px solid #111;box-shadow:inset 4px 4px 0 #fff,inset -4px -4px 0 #555,0 9px 0 #0006}.inv h2 .i{background-color:#8b8b8b;box-shadow:inset 3px 3px 0 #373737,inset -3px -3px 0 #fff;width:60px;height:60px;background-size:42px 42px;background-position:50% 50%}
+.book{background:#f7efd8;border:9px solid #7a1f1a;box-shadow:inset 0 0 0 4px #d8c79c,0 0 0 3px #111,0 12px 0 #0006;margin:3px}.book h2{color:#7a1f1a}
+.tip{background:#13061ff2;color:#eee;border:3px solid #111;box-shadow:inset 0 0 0 4px #5a1fb0,0 9px 0 #0006}.tip h2{color:#ffe14d;text-shadow:3px 3px 0 #4a3d00}.tip .cite{color:#7df3ee}
+.note{background:#000c;color:#fff;text-align:center;border:3px solid #fff8;font-size:26px}.note ul{text-align:left}.note .c{text-align:center}
+#beware{background:#16060a;color:#fff;border:6px solid #e0201b;box-shadow:0 0 0 4px #111,0 0 50px #ff6a00}#beware h2{color:#ff4436;text-shadow:4px 4px 0 #4a0806;font-size:clamp(80px,26vw,170px);flex-direction:column;gap:0}#beware h2 .i{width:.8em;height:.8em}#beware .c{text-align:center}#beware .cite{color:#7df3ee}
+.end{height:144px;background:url('''+tb.png(tb.lay([['lava']*4]*2))+''') 0 0/288px 144px;border-top:6px solid #ffd83a;animation:fl 9s steps(48) infinite}@keyframes fl{to{background-position:288px 0}}
+footer{background:#1b1b1f;color:#e8e8e8;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:21px}
+@media(min-width:860px){.in{grid-template-columns:1fr 1fr;gap:34px}.note,#beware{grid-column:1/-1}.note{justify-self:center;max-width:900px}#beware .b{max-width:44em;margin:auto}section{padding:26px 28px 30px}body{font-size:27px}.cite{font-size:23px}.sun{top:22px}h1 img{height:min(13vw,17svh)}}
+@media(prefers-reduced-motion:reduce){.end{animation:none}}
+''',f'<header><div class="sun"></div>{cl}<div class="land"></div><h1>{topic("JESUS KILLS!",B1)}</h1><div class="say">{"".join(cover)}</div><div class="bar" aria-hidden="true">'+''.join(f'<b>{pix(n)}</b>' for n in ['sword','book','flame','heart','skull','torch','crown','eye','clock'])+f'</div></header><main>{layers}</main><div class="end"></div>{foot}')
+
+# ---------- 14 through a green portal: starry space, a garage lab, another planet (Daniel 2026-12-27: "a rick and morty themed
+# tract"; the look is that kind of cartoon's, the drawings are our own: no characters, logo or lettering from the show)
+def blob(cx,cy,rad,sd,n=40,wob=.05,sq=1):
+    """A closed wobbly outline."""
+    r=random.Random(sd); ph=[(r.uniform(0,6.3),r.uniform(.4,1)) for _ in range(4)]; q=[]
+    for i in range(n):
+        a=math.tau*i/n; k=1+wob*sum(w*math.sin((j+3)*a+f) for j,(f,w) in enumerate(ph)); q.append((cx+rad*k*math.cos(a),cy+sq*rad*k*math.sin(a)))
+    mid=lambda a,b:((a[0]+b[0])/2,(a[1]+b[1])/2); m=mid(q[-1],q[0]); d=f'M{m[0]:.0f} {m[1]:.0f}'
+    for i in range(n): e=mid(q[i],q[(i+1)%n]); d+=f'Q{q[i][0]:.0f} {q[i][1]:.0f} {e[0]:.0f} {e[1]:.0f}'
+    return d+'Z'
+def arm(turn,r0,r1,wide,sd,twist=2.3):
+    """One arm of the swirl, thick in the middle and pointed at its ends."""
+    r=random.Random(sd); a,b=[],[]
+    for i in range(19):
+        t=i/18; an=turn+twist*math.pi*t; rad=r0+(r1-r0)*t**.8; w=wide*math.sin(math.pi*t)**.7*(1+r.uniform(-.14,.14))*(.4+.6*t)
+        a.append(((rad+w)*math.cos(an),(rad+w)*math.sin(an))); b.append(((rad-w)*math.cos(an),(rad-w)*math.sin(an)))
+    q=a+b[::-1]; mid=lambda p,q:((p[0]+q[0])/2,(p[1]+q[1])/2); m=mid(q[-1],q[0]); d=f'M{m[0]:.0f} {m[1]:.0f}'
+    for i in range(len(q)): e=mid(q[i],q[(i+1)%len(q)]); d+=f'Q{q[i][0]:.0f} {q[i][1]:.0f} {e[0]:.0f} {e[1]:.0f}'
+    return d+'Z'
+def portal(cls='portal'):
+    r=random.Random(3); drops=''.join(f'<circle cx="{k*math.cos(a):.0f}" cy="{k*math.sin(a):.0f}" r="{r.uniform(3,11):.0f}"/>' for a,k in ((r.uniform(0,6.3),r.uniform(272,310)) for _ in range(26)))
+    arms=lambda n,c,r0,r1,w,sd,o=0:f'<path fill="{c}" d="{"".join(arm(math.tau*i/n+o,r0,r1,w,sd+i) for i in range(n))}"/>'
+    return (f'<svg class="{cls}" viewBox="-320 -320 640 640" aria-hidden="true"><circle r="312" fill="url(#pg)"/><g fill="#8dfc4a">{drops}</g><path fill="#37b51f" d="{blob(0,0,268,5)}"/><path fill="#6fe832" d="{blob(0,0,250,6)}"/>'
+            f'<g class="spin">{arms(5,"#3fc022",20,238,19,30)}{arms(5,"#b6ff6e",12,240,13,40,.6)}{arms(4,"#f0ffc4",6,190,7,50,.25)}<path fill="#f4ffd6" d="{blob(0,0,30,8,20,.08)}"/></g></svg>')
+DEF='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="pg"><stop offset=".78" stop-color="#6dff2e" stop-opacity=".75"/><stop offset="1" stop-color="#6dff2e" stop-opacity="0"/></radialGradient><linearGradient id="bm" x2="0" y2="1"><stop stop-color="#c9ff7a"/><stop offset="1" stop-color="#c9ff7a" stop-opacity="0"/></linearGradient></defs></svg>'
+def stars(sd,n,w,h):
+    r=random.Random(sd); o=''
+    for i in range(n):
+        x,y,k=r.uniform(8,w-8),r.uniform(8,h-8),r.uniform(1,2.6); c=r.choice(['#fff','#fff','#ffe9a8','#a9e8ff','#ffb8e6'])
+        o+=f"<circle cx='{x:.0f}' cy='{y:.0f}' r='{k:.1f}' fill='{c}'/>" if i%6 else f"<path fill='{c}' d='M{x:.0f} {y-9:.0f}q1.500 7.500 9 9q-7.500 1.500-9 9q-1.500-7.500-9-9q7.500-1.500 9-9z'/>"
+    return ('url("data:image/svg+xml,'+f"<svg xmlns='http://www.w3.org/2000/svg' width='{w}' height='{h}'>{o}</svg>".replace('<','%3C').replace('>','%3E').replace('#','%23')+'")')
+K='#17122e'; G=f'stroke="{K}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"'
+def flask(x,y,s,c,kind=0,tilt=0):
+    body=['M-9 -92C-8 -74 -9 -62 -10 -56C-22 -44 -44 -14 -41 -4C-38 3 38 3 41 -4C44 -14 21 -44 10 -56C8 -64 9 -76 9 -92Z','M-10 -92C-9 -80 -10 -72 -10 -66C-44 -56 -46 -4 -18 0C-6 2 8 2 18 0C46 -4 44 -56 10 -66C10 -74 9 -82 10 -92Z','M-15 -92C-14 -60 -15 -30 -14 -12C-13 2 13 2 14 -12C15 -34 14 -62 15 -92Z'][kind]
+    fill=['M-31 -26C-18 -31 -4 -20 10 -26C20 -30 27 -27 30 -26C37 -17 42 -9 41 -4C38 3 -38 3 -41 -4C-42 -9 -37 -18 -31 -26Z','M-35 -36C-22 -42 -6 -30 8 -36C20 -41 30 -38 35 -36C38 -18 32 -2 18 0C8 2 -6 2 -18 0C-32 -2 -38 -18 -35 -36Z','M-14 -58C-6 -63 4 -53 14 -58C15 -40 14 -24 14 -12C13 2 -13 2 -14 -12C-15 -26 -14 -42 -14 -58Z'][kind]
+    return f'<g transform="translate({x} {y}) rotate({tilt}) scale({s})"><path fill="#e9fbffcc" {G} d="{body}"/><path fill="{c}" d="{fill}"/><path fill="none" {G} d="{body}M-16 -93C-8 -96 8 -95 16 -92"/><circle cx="-6" cy="-12" r="4" fill="#fff" opacity=".8"/><circle cx="7" cy="-20" r="2.600" fill="#fff" opacity=".8"/></g>'
+def world(x,y,rad,c,d,ring='',sd=1):
+    R=f'<path fill="none" stroke="{K}" stroke-width="17" d="M{x-rad*1.7:.0f} {y+rad*.35:.0f}C{x-rad*1.2:.0f} {y+rad*.95:.0f} {x+rad*1.5:.0f} {y+rad*.1:.0f} {x+rad*1.65:.0f} {y-rad*.45:.0f}"/><path fill="none" stroke="{ring}" stroke-width="8" d="M{x-rad*1.7:.0f} {y+rad*.35:.0f}C{x-rad*1.2:.0f} {y+rad*.95:.0f} {x+rad*1.5:.0f} {y+rad*.1:.0f} {x+rad*1.65:.0f} {y-rad*.45:.0f}"/>' if ring else ''
+    return f'<path fill="{c}" {G} d="{blob(x,y,rad,sd,18,.02)}"/><path fill="{d}" d="{blob(x-rad*.35,y-rad*.3,rad*.2,sd+1,10,.1)}{blob(x+rad*.3,y+rad*.42,rad*.26,sd+2,10,.1)}{blob(x+rad*.42,y-rad*.4,rad*.12,sd+3,10,.1)}"/>{R}'
+def stalk(x,y,h,c,look=0,s=1):
+    """A plant with an eye."""
+    return (f'<g transform="translate({x} {y}) scale({s})"><path fill="none" stroke="{K}" stroke-width="17" stroke-linecap="round" d="M0 4C-18 {-h*.3:.0f} 16 {-h*.6:.0f} 0 {-h}"/><path fill="none" stroke="{c}" stroke-width="8" stroke-linecap="round" d="M0 4C-18 {-h*.3:.0f} 16 {-h*.6:.0f} 0 {-h}"/>'
+            f'<path fill="{c}" {G} d="M-4 {-h*.35:.0f}C-34 {-h*.35-26:.0f} -46 {-h*.35-4:.0f} -48 {-h*.35+8:.0f}C-32 {-h*.35+14:.0f} -16 {-h*.35+10:.0f} -4 {-h*.35:.0f}Z"/><path fill="{c}" {G} d="{blob(0,-h-18,31,h,14,.05)}"/><circle cx="{look*.4}" cy="{-h-18}" r="19" fill="#fff" {G}/><circle cx="{look}" cy="{-h-17}" r="6.500" fill="{K}"/></g>')
+def saucer(x,y,s): return f'<g transform="translate({x} {y}) rotate(-7) scale({s})"><path fill="url(#bm)" opacity=".7" d="M-38 24L-86 190L92 190L40 24Z"/><path fill="#bdf4ff" {G} d="M-42 -4C-44 -58 40 -62 44 -4Z"/><path fill="#a8a3bd" {G} d="M-96 8C-70 -18 72 -20 98 6C74 40 -70 42 -96 8Z"/><path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M-24 -20C-24 -34 -14 -41 -6 -42"/><g fill="#ffe14d" {G}><circle cx="-56" cy="11" r="8"/><circle cx="-18" cy="17" r="8"/><circle cx="22" cy="17" r="8"/><circle cx="60" cy="10" r="8"/></g></g>'
+def strip(name,sky,art): return f'<svg class="st {name}" viewBox="0 0 800 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect x="-800" width="2400" height="230" fill="{sky}"/>{art}</svg>'
+board=lambda y:f'<path fill="#a9713f" {G} d="M-820 {y}C-300 {y-4} 300 {y+5} 1620 {y-2}V{y+17}C1000 {y+21} 200 {y+14} -820 {y+18}Z"/>'
+jars=[flask(250,150,1.05,'#6fe832',0),flask(330,150,.9,'#ff5fb4',1),flask(392,150,1,'#ffd83a',2),flask(450,150,1.2,'#35c9ff',0),flask(545,150,1,'#ff7a2e',1)]
+more=''.join(flask(x,150,s,c,k) for x,s,c,k in ((-330,1,'#ff5fb4',0),(-240,.9,'#6fe832',2),(-150,1.1,'#ffd83a',1),(-40,1,'#35c9ff',0),(60,.9,'#ff7a2e',2),(150,1.1,'#b07bff',1),(640,.9,'#6fe832',2),(730,1.1,'#ff5fb4',0),(840,1,'#35c9ff',1),(950,1,'#ffd83a',0),(1060,.9,'#6fe832',1),(1130,1,'#ff7a2e',2)))
+lab=strip('lab','#8fb5ad','<g stroke="#7da39b" stroke-width="6">'+''.join(f'<path d="M{x} 0V230"/>' for x in range(-760,1600,110))+'</g>'+more+''.join(jars)+board(150)+f'<path fill="none" {G} d="M180 168V230M620 168V230"/>')
+tools=strip('lab','#8fb5ad','<g stroke="#7da39b" stroke-width="6">'+''.join(f'<path d="M{x} 0V230"/>' for x in range(-760,1600,110))+'</g>'
+  +f'<g id="tl"><path fill="#c9c9d6" {G} d="M250 36C232 44 230 70 248 78L246 150C246 164 268 164 268 150L266 78C284 70 282 44 264 36V60H250Z"/><path fill="#ff5a3c" {G} d="M330 90H352V160C352 170 330 170 330 160Z"/><path fill="#c9c9d6" {G} d="M336 90V34L341 26L346 34V90Z"/><path fill="#a9713f" {G} d="M424 70H440L444 160C444 168 420 168 420 160Z"/><path fill="#8d8aa5" {G} d="M396 36C420 30 450 32 472 42L470 68C446 62 420 62 398 68Z"/><path fill="#ffe14d" {G} d="M528 84C528 40 590 40 590 84C590 104 574 108 574 124H544C544 108 528 104 528 84Z"/><path fill="#c9c9d6" {G} d="M546 126H572V146H546Z"/><path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M542 80C542 68 548 62 556 60"/></g><use href="#tl" x="420"/><use href="#tl" x="-420"/><use href="#tl" x="840"/>'+board(190))
+hill=lambda c,y,sd:f'<path fill="{c}" {G} d="M-820 240V{y}'+''.join(f'Q{x+100} {y-random.Random(sd+x).uniform(16,62):.0f} {x+200} {y+random.Random(sd+x+1).uniform(-8,14):.0f}' for x in range(-820,1620,200))+'V240Z"/>'
+alien=strip('ali','#ff9ec4',world(610,60,34,'#ffe9a8','#e8c46a',sd=4)+world(190,54,20,'#b9f0ff','#7cc7de',sd=9)+world(-160,70,40,'#c9b6ff','#9c82e8','#ffe14d',sd=5)+world(1010,64,38,'#9dffb8','#52cf7d','#ff5fb4',sd=6)+hill('#b85cc9',176,7)+''.join(stalk(x,206,h,c,l) for x,h,c,l in ((290,70,'#4fd1a1',7),(400,104,'#ffb02e',-6),(520,62,'#4fd1a1',-8),(40,90,'#ffb02e',6),(-190,70,'#4fd1a1',8),(740,96,'#4fd1a1',-7),(930,66,'#ffb02e',-8),(1130,92,'#4fd1a1',-8)))+hill('#7a3aa8',214,20))
+space=strip('spc','none',world(196,120,50,'#ff8a5c','#d95f36','#ffe14d',sd=2)+saucer(470,90,.8)+world(690,130,30,'#7fe3ff','#38a9d6',sd=3)+world(-120,90,44,'#c9b6ff','#9c82e8',sd=5)+world(980,100,52,'#9dffb8','#52cf7d','#ff5fb4',sd=6))
+drip=lambda c,sd:'<svg class="drip" viewBox="0 0 1200 70" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path fill="'+c+f'" stroke="{K}" stroke-width="5" d="M-1210 -8V18'+''.join(f'q{9} {(q:=random.Random(sd+x).uniform(16,46)):.0f} {20} {q:.0f}q{11} 0 {17} {-q:.0f}q{6} {-9} {13} 0' for x in range(-1210,2410,50))+'V-8Z"/></svg>'
+ST={'flask':flask(50,98,.98,'#6fe832',0),'round':flask(50,98,.98,'#ff5fb4',1),'world':f'<g transform="translate(50 50) scale(.86) translate(-50 -50)">{world(50,50,33,"#ff8a5c","#d95f36","#ffe14d",sd=2)}</g>','eye':stalk(56,96,46,'#4fd1a1',-6),'saucer':saucer(50,52,.5).replace('opacity=".7"','opacity="0"'),
+ 'fire':f'<path fill="#ff7a2e" {G} d="M50 95C20 95 8 74 18 52C23 40 33 36 31 12C47 20 53 34 51 48C58 42 60 32 57 22C80 38 92 60 84 78C78 91 66 95 50 95Z"/><path fill="#ffe14d" d="M50 90C38 88 34 76 42 64C47 57 49 53 49 48C61 60 69 73 62 83C59 88 55 90 50 90Z"/>','bolt':f'<path fill="#ffe14d" {G} d="M62 5L22 55H45L34 96L80 41H55L72 5Z"/>','heart':f'<path fill="#ff4a5c" {G} d="M50 90C8 58 6 34 20 22C33 11 46 20 50 33C54 20 68 11 81 22C95 34 92 58 50 90Z"/>'}
+STK={'repent-before-its-too-late':'saucer','jesus-god-is-to-be-feared':'bolt','jesus-loves-people':'heart','jesus-is-angry':'bolt','hell-is-eternal':'fire','he-who-sins-is-of-the-devil':'eye','love-the-truth-to-be-saved':'flask','works-must-be-present':'round','true-believers-love':'heart','suicide-hell':'fire','christmas-is-a-lie':'flask','self-love-self-esteem-is-no-virtue':'eye','men-do-not-seek-god':'world','jesus-creates-evil':'bolt','fire-breathing-dragons':'fire','god-creates-people-for-hell':'fire','jesus-deceives-people':'eye','he-is-holy-gods':'world','there-is-only-one-god':'world','jesus-died-for-all-men':'heart','jesus-was-virgin-born-twice':'saucer','true-pastors-expose-false-teachers':'flask'}
+cut={'christmas-is-a-lie':tools,'he-is-holy-gods':alien}; layers=''; k=0
+for i,p in enumerate(panels):
+    x=''
+    for s in p:
+        if s['id'] in cut: x+=cut[s['id']]
+        ic=f'<svg class="stk" viewBox="0 0 100 100" aria-hidden="true">{ST[STK[s["id"]]]}</svg>' if s['id'] in STK else ''
+        x+=sec(s,f'pn c{k%6} w{k%4}',head=f'<h2>{ic}{topic(s["id"],s["t"])}</h2>' if s['t'] else ''); k+=1
+    layers+=f'<div class="lay l{i}">{[space,lab,alien,""][i]}{drip(["#1d1650","#1d1650","#8fb5ad","#f08ab8"][i],60+i) if i else ""}<div class="in">{x}</div></div>'
+page('portal','family=Rubik+Wet+Paint&family=Slackey&family=Mali:ital,wght@0,500;0,700;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#1d1650;color:#17122e;font:500 18px/1.42 Mali,"Comic Sans MS",cursive}[lang=he]{font-family:"Frank Ruhl Libre",serif}[lang=el]{font-family:Georgia,serif}
+header{position:relative;min-height:100svh;overflow:hidden;background:'''+stars(1,70,420,420)+''',radial-gradient(circle at 50% 46%,#4a2f9c,#1d1650 60%,#120d38);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3svh;padding:20px 14px;text-align:center;container-type:inline-size}
+.po{position:relative;display:grid;place-items:center;width:min(100cqw,76svh);aspect-ratio:1}.portal{position:absolute;inset:-5%;width:110%;height:110%}.spin{animation:sp 26s linear infinite}@keyframes sp{to{transform:rotate(-360deg)}}
+h1{position:relative;font:400 min(27cqw,20svh)/.94 "Rubik Wet Paint",Slackey,cursive;color:#fff36b;-webkit-text-stroke:min(3.6cqw,2.7svh) #17122e;paint-order:stroke fill;transform:rotate(-4deg)}h1 span+span{color:#ff5fb4}
+.say{position:relative;background:#fff;border:4px solid #17122e;border-radius:255px 25px 225px 25px/25px 225px 25px 255px;padding:12px 22px;font-size:clamp(18px,5cqw,25px);line-height:1.3}.say p+p{font-size:16.5px}
+.lay{position:relative;padding:0 14px 70px;overflow-x:clip}.l0{background:'''+stars(2,70,420,420)+''',#1d1650}.l1{background:repeating-linear-gradient(90deg,#8fb5ad 0 104px,#7da39b 104px 110px)}.l2{background:linear-gradient(#7a3aa8,#5a2a8c)}.l3{background:linear-gradient(#43c425,#218a14)}
+.st{display:block;width:920px;height:264px;margin:0 0 0 calc(50% - 460px);overflow:visible}.in .st{grid-column:1/-1;margin-top:10px}
+.drip{position:absolute;top:0;left:0;width:100%;height:58px}.l3{padding-top:84px}
+.in{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;max-width:1140px;margin:22px auto 0}
+.pn{position:relative;background:var(--c);border:4px solid #17122e;padding:22px 20px 24px;box-shadow:5px 7px 0 #17122e70}
+.w0{border-radius:255px 22px 225px 22px/22px 225px 22px 255px}.w1{border-radius:22px 225px 22px 255px/255px 22px 225px 22px}.w2{border-radius:26px 190px 30px 210px/200px 26px 190px 24px}.w3{border-radius:200px 30px 180px 28px/26px 190px 30px 210px}
+.c0{--c:#c9f8ff}.c1{--c:#fff6ae}.c2{--c:#ffd6ea}.c3{--c:#dcffc0}.c4{--c:#e8deff}.c5{--c:#ffe2c0}
+h2{font:400 clamp(24px,6.7vw,32px)/1.14 Slackey,cursive;display:flex;align-items:center;gap:12px;margin-bottom:14px}h2 a{overflow-wrap:break-word}.stk{flex:none;width:70px;height:70px;overflow:visible}
+.b>*+*{margin-top:14px}.cite{font-size:16.5px;margin-top:4px}b{font-weight:700}ul{padding-left:20px}.big{font-size:21px;line-height:1.3}.plain{text-align:center;font-size:19px}.plain ul{text-align:left;font-size:18px}
+#beware{background:#17122e;color:#fff;border-color:#b6ff6e;box-shadow:0 0 40px #b6ff6e}#beware h2{font:400 clamp(48px,16.500vw,170px)/1 "Rubik Wet Paint",Slackey,cursive;color:#8dfc4a;justify-content:center}#beware .c{text-align:center}
+.out{position:relative;background:linear-gradient(#218a14,#120d38);display:grid;place-items:center;overflow:hidden;height:300px;margin-top:-1px}.out .portal{position:relative;inset:auto;width:290px;height:290px}
+footer{background:#120d38;color:#fff;padding:26px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16px}
+@media(min-width:860px){.in{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin-top:34px}.plain,#beware{grid-column:1/-1}.plain{justify-self:center;max-width:900px}#beware .b{max-width:44em;margin:auto}.pn{padding:30px 34px 34px}body{font-size:20px}.cite{font-size:18px}.po{width:min(64cqw,74svh)}h1{font-size:min(19cqw,24svh);-webkit-text-stroke-width:min(2.4cqw,3svh)}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+''',f'{DEF}<header><div class="po">{portal()}{H1}</div><div class="say">{"".join(cover)}</div></header><main>{layers}</main><div class="out">{portal()}</div>{foot}')
+
+# ---------- 15 dinosaurs, with behemoth and leviathan (Daniel 2026-12-27). Nothing in it may suggest an age before man: a man stands beside
+# behemoth, "which I made along with you" (Job 40:15). The drawings are ours, in tract_creatures.py.
+import tract_creatures as tc
+def dstrip(art,h=330): return f'<svg class="st" viewBox="0 0 900 {h}" aria-hidden="true">{art}</svg>'
+def many(i,seed,y,c,s,step,x0=-760,x1=1640,dy=8):
+    r=random.Random(seed); o=''; x=x0
+    while x<x1: o+=tc.use(i,round(x),round(y+r.uniform(-dy,dy)),round(s*r.uniform(.8,1.15),2),c,r.choice((1,-1))); x+=step*r.uniform(.7,1.3)
+    return o
+river=dstrip(tc.hills('#8fbf7a',190,3)+many('pa',4,214,'#5f9a5c',.62,330)+tc.hills('#6aa35a',250,5)+tc.put(tc.behemoth(),400,300,.78)+tc.put(tc.man(),592,300,.78)+many('fa',6,300,'#3d7a45',.5,190)+tc.waves('#4aa3b5',300,7)+tc.waves('#2f8297',314,8)+tc.use('re',215,322,.95,'#3c7a3a')+tc.use('re',820,324,1,'#3c7a3a',-1)+tc.use('re',-120,324,1,'#3c7a3a')+tc.use('re',1130,322,.9,'#3c7a3a'))
+herd=dstrip(tc.hills('#d9b56a',170,8)+many('pa',9,190,'#8aa05a',.5,360)+tc.hills('#c79a4c',240,12)+tc.put(tc.plated(),610,292,.78,-1)+tc.put(tc.horned(),285,316,.82)+tc.put(tc.horned('#9c8a4a','#6f6130','#e6d79c','#7d6d36'),1130,300,.7,-1)+tc.put(tc.plated('#7d8f4a','#5a6a30','#e0dca0','#647438','#c94f2c'),-250,306,.75)+many('fa',10,326,'#7b8a3c',.45,170))
+sky=dstrip(tc.put(tc.flyer(),300,130,.95)+tc.put(tc.flyer('#5a4a6a','#8a789c'),610,80,.55,-1)+tc.put(tc.flyer('#5a4a6a','#8a789c'),-160,90,.7)+tc.put(tc.flyer(),1080,110,.85,-1)+many('fa',11,296,'#7b8a3c',.75,150)+many('pa',12,300,'#6d7f38',.8,420),310)
+sea=dstrip(tc.waves('#2f8297',215,12)+tc.put(tc.leviathan(),430,262,.86)+tc.waves('#23718a',250,14)+tc.waves('#185a72',284,15),330)
+hunt=dstrip(tc.hills('#a8482a',190,30)+many('pa',31,210,'#7a2e22',.62,300)+tc.hills('#7a2e22',262,33)+tc.put(tc.rex(),470,308,.86)+tc.put(tc.rex('#7d5a34','#573b1e','#e0c08a','#573b1e'),1180,304,.7,-1)+tc.put(tc.rex('#7d5a34','#573b1e','#e0c08a','#573b1e'),-230,304,.7)+many('fa',34,326,'#4a1c1c',.6,150))
+fish=lambda x,y,s,c,fl=1:tc.put(f'<path fill="{c}" d="{tc.limb([(-34,0,3),(-14,0,11),(10,0,13),(34,0,4)])}M-30 0L-56 -17Q-48 0 -56 17Z"/><circle cx="22" cy="-3" r="2.500" fill="#fff"/>',x,y,s,fl)
+deep=dstrip(tc.put(tc.leviathan('#3c8a6a','#e6dca6','#27664c','#f0b23c',False),440,250,.72,-1)+fish(700,110,.8,'#f0b23c')+fish(770,160,.6,'#f0b23c')+fish(640,190,.55,'#ff8a5c')+fish(-60,120,.9,'#ff8a5c',-1)+fish(1020,130,.9,'#f0b23c',-1)+fish(1090,190,.6,'#ff8a5c',-1)+''.join(tc.use('re',x,316,1.1,c) for x,c in ((60,'#1f7a6a'),(820,'#2a8f78'),(-200,'#2a8f78'),(1040,'#1f7a6a'),(-420,'#1f7a6a'),(1300,'#2a8f78')))+tc.hills('#0f4257',300,41,up=14),330)
+b64=lambda s:'url("data:image/svg+xml,'+s.replace('"',"'").replace('<','%3C').replace('>','%3E').replace('#','%23')+'")'
+back=lambda c:b64(f'<svg xmlns="http://www.w3.org/2000/svg" width="64" height="26"><path fill="{c}" d="M2 26Q3 8 16 0Q28 9 30 26ZM33 26Q34 15 44 9Q54 16 56 26Z"/></svg>')
+scale=lambda c,w=28:b64(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{w}" viewBox="0 0 28 28"><g fill="none" stroke="{c}" stroke-width="2"><path d="M0 0Q0 14 14 14Q28 14 28 0M-14 14Q-14 28 0 28Q14 28 14 14Q14 28 28 28Q42 28 42 14"/></g></svg>')
+PET={'repent-before-its-too-late':(tc.flyer(),50,62,.25),'jesus-god-is-to-be-feared':(tc.rex(),47,92,.24),'hell-is-eternal':(f'<path fill="#ff7a1f" d="{tc.limb([(0,0,24),(-4,-30,26),(10,-62,13),(0,-92,1)])}{tc.limb([(-16,-8,14),(-26,-40,9),(-22,-66,1)])}{tc.limb([(18,-8,14),(30,-36,8),(32,-58,1)])}"/><path fill="#ffd23a" d="{tc.limb([(0,4,14),(2,-20,14),(6,-48,1)])}"/>',50,82,.85),'believers-contend-ie-fight':(tc.horned(),48,88,.25),'fire-breathing-dragons':(tc.leviathan(fire=False),64,76,.165),'most-people-go-to-hell':(tc.track('#5a3a1c'),50,82,1.4)}
+cutd={'christmas-is-a-lie':sky,'he-is-holy-gods':deep}; layers=''; k=0
+for i,p in enumerate(panels):
+    x=''
+    for s in p:
+        if s['id'] in cutd: x+=cutd[s['id']]
+        ic=''
+        if s['id'] in PET: g,a,b,z=PET[s['id']]; ic=f'<svg class="pet" viewBox="0 0 100 100" aria-hidden="true">{tc.put(g,a,b,z)}</svg>'
+        x+=sec(s,f'pn c{k%5}',head=f'<h2>{ic}{topic(s["id"],s["t"])}</h2>' if s['t'] else ''); k+=1
+    layers+=f'<div class="lay l{i}">{[river,herd,sea,hunt][i]}<div class="in">{x}</div></div>'
+front=(f'<svg class="scene" viewBox="0 0 900 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>{tc.plants()}</defs>'+tc.hills('#f0b45c',210,50,low=600)+tc.put(tc.behemoth('#c98f45','#b57d38','#d9a55a','#bd8540'),240,312,.55)+many('pa',51,268,'#e6ab50',.56,250)
+  +tc.hills('#7fa04a',330,52,low=600)+many('pa',53,370,'#5c8a45',1,390)+tc.hills('#4f7f3f',430,54,low=600)+tc.put(tc.rex(),415,520,1.02)+many('fa',55,540,'#2f6338',1.05,120)+many('fa',56,580,'#1d4a2c',1.3,130,dy=14)+'</svg>')
+page('dinosaurs','family=Rammetto+One&family=Bree+Serif&family=Signika:wght@400;700&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#5f9a5c;color:#2a1d0e;font:400 19px/1.42 Signika,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}[lang=el]{font-family:Georgia,serif}em,i{font-style:italic}
+header{position:relative;height:100svh;min-height:620px;overflow:hidden;background:radial-gradient(circle at 74% 47%,#fff3b8 0 72px,#ffe08a 73px 74px,#ffd98a00 230px),linear-gradient(#f7cf7a,#fbe3a4 60%);text-align:center;padding:5.500svh 10px 0}
+.scene{--k:min(62svh,560px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.607);margin-left:calc(var(--k)*-.8035);overflow:visible}
+h1{position:relative;font:400 min(22.500vw,14svh)/1 "Rammetto One",cursive;filter:drop-shadow(2px 0 0 #fff6da) drop-shadow(-2px 0 0 #fff6da) drop-shadow(0 2px 0 #fff6da) drop-shadow(0 -2px 0 #fff6da) drop-shadow(0 5px 0 #2f4a1e)}h1 span{display:block;color:#0000;-webkit-background-clip:text;background-clip:text;background-image:'''+scale('#2f5a2a')+''',linear-gradient(#7fb04a,#3d7a35)}h1 a{color:inherit}h1 span+span{background-image:'''+scale('#7a1c10')+''',linear-gradient(#e8622e,#b02a16)}
+.say{position:relative;z-index:1;font-size:clamp(20px,5.600vw,30px);line-height:1.25;margin-top:2svh;font-weight:700}.say p+p{font-size:17px;font-weight:400}
+.lay{position:relative;padding:0 14px 76px;overflow-x:clip}.l0{background:linear-gradient(#1d4a2c 0,#1d4a2c 4px,#cfe6b8 5px,#cfe6b8 200px,#2f8297 332px,#2f8297 420px,#3f7a4c 760px)}.l1{background:linear-gradient(#f3dfa2 0,#f3dfa2 180px,#c79a4c 330px,#b98a3e)}.l2{background:linear-gradient(#bfe3e0 0,#bfe3e0 180px,#185a72 330px,#0f4257)}.l3{background:linear-gradient(#ffb45c 0,#f58a42 180px,#4a1c1c 330px,#2e1016)}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible}.in .st{grid-column:1/-1;margin-top:-30px}
+.in{display:grid;grid-template-columns:minmax(0,1fr);gap:62px;max-width:1140px;margin:52px auto 0}
+.pn{position:relative;background:#fdf3d7;border-radius:10px 10px 16px 16px;padding:0 18px 20px;box-shadow:0 6px 0 #0003}.pn:before{content:"";position:absolute;left:14px;right:14px;top:-25px;height:26px;background:var(--p) 50% 0/64px 26px round}
+.c0{--h:#4d7a3a;--s:'''+scale('#5f9148')+''';--p:'''+back('#e2643c')+'''}.c1{--h:#a8472a;--s:'''+scale('#c25c3a')+''';--p:'''+back('#f0b23c')+'''}.c2{--h:#1f6f78;--s:'''+scale('#32878f')+''';--p:'''+back('#e2643c')+'''}.c3{--h:#8a5a1f;--s:'''+scale('#a5722f')+''';--p:'''+back('#4d8a7c')+'''}.c4{--h:#6a4560;--s:'''+scale('#83597a')+''';--p:'''+back('#f0b23c')+'''}
+h2{font:400 clamp(24px,6.700vw,31px)/1.12 "Bree Serif",serif;color:#fff8e4;background:var(--s),var(--h);margin:0 -18px 16px;padding:14px 18px;border-radius:10px 10px 0 0;display:flex;align-items:center;gap:12px;text-shadow:0 0 4px var(--h),0 0 4px var(--h),0 0 6px var(--h),0 0 6px var(--h)}.pet{flex:none;width:76px;height:76px;background:#fdf3d7;border-radius:50%;border:3px solid #fff8e4;overflow:hidden}
+.b>*+*{margin-top:14px}.cite{font-size:17px;margin-top:4px}b{font-weight:700}ul{padding-left:20px}.big{font-size:22px;line-height:1.3}.plain{text-align:center;font-size:20px;padding-top:20px}.plain ul{text-align:left}
+#beware{background:#1c0c0c;color:#fdf0d0}#beware h2{background:none;font:400 clamp(46px,14.500vw,130px)/1.1 "Rammetto One",cursive;color:#ff6a2e;justify-content:center;text-shadow:none;padding:24px 0 6px;margin-bottom:8px}#beware .c{text-align:center}
+.end{display:block;width:100%;height:210px;background:#2e1016}footer{background:#1d4a2c;color:#fdf3d7;padding:20px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@media(min-width:860px){.in{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 36px}.plain,#beware{grid-column:1/-1}.plain{justify-self:center;max-width:900px;padding:30px 40px}#beware .b{max-width:44em;margin:auto}#beware{padding-bottom:40px}body{font-size:20.500px}.cite{font-size:18px}h1{font-size:min(11.400vw,17svh)}h1 span{display:inline-block;padding:0 .08em}.st{width:1100px;margin-left:calc(50% - 550px)}header{background:radial-gradient(circle at 78% 44%,#fff3b8 0 90px,#ffe08a 91px 92px,#ffd98a00 330px),linear-gradient(#f7cf7a,#fbe3a4 60%)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main><svg class="end" viewBox="0 0 900 210" preserveAspectRatio="xMidYMax slice" aria-hidden="true">{many("fa",61,170,"#3a2a1c",1.1,130)}{many("fa",62,205,"#1d4a2c",1.25,110)}</svg>{foot}')
+
+# ---------- 16 the horses of Zechariah 1 (Daniel 2026-12-27: "a horse themed tract", "there's also horses in zechariah 1, and they are God").
+# Darwin's article is docs/atc/horses/. The pictures: Zechariah 1:8 at the top, 1:10, the chariots of 6:1-3, the horses of fire of 2 Kings 2:11,
+# Habakkuk 3:15 (the sea), and the white horses of Revelation 19:14. Each panel has the color of one of the horses.
+import tract_horses as th
+LIB={}
+def once(art,*a):
+    """Each horse and branch is written once in the page and used many times."""
+    k=(art.__name__,repr(a)); LIB.setdefault(k,(f'h{len(LIB)}',art(*a))); return f'<use href="#{LIB[k][0]}"/>'
+head=lambda k,i=1: once(th.head,k,i%2+1 if k in (th.WHITE,) else 1,.9)
+steed=lambda k,g,i=1: once(th.horse,k,g,1)
+sprig=lambda i,leaf,light: once(th.myrtle,i%4+1,leaf,light,'#f6efe0',250,(40,-36,22,-24)[i%4])
+hp=tc.put
+def night(sd,n,w=900,h=330,x0=-900,x1=1800):
+    r=random.Random(sd); return ''.join(f'<circle cx="{r.uniform(x0,x1):.0f}" cy="{r.uniform(0,h):.0f}" r="{r.choice((1,1,1.5,2.2))}" fill="{r.choice(("#fff","#dfe4ff","#ffe9b8"))}"/>' for _ in range(n))
+DAPPLE=('#9d9fb4','#6d6f88','#d5d7e4','#4e5068','#5d5f78')
+def herdline(y,row): return ''.join(hp(steed(k,g,i+1),x,y+dy,s) for i,(k,g,x,dy,s) in enumerate(row))
+earth=dstrip(night(1,170,h=190)+tc.hills('#25305f',190,3)+tc.hills('#1c2650',232,5)+herdline(258,((th.SORREL,'walk',-420,0,.62),(th.RED,'walk',-140,-6,.62),(th.WHITE,'walk',130,-4,.62),(th.WHITE,'walk',760,-6,.62),(th.RED,'walk',1040,0,.62),(th.SORREL,'walk',1330,-4,.62)))+tc.hills('#141c3f',276,7)+herdline(312,((th.SORREL,'walk',320,2,.84),(th.RED,'walk',548,0,.84)))+tc.hills('#0e1430',318,9,up=8))
+def mount(x,w,h,c,l): return f'<path fill="{c}" d="M{x-w} 340L{x-w*.62:.0f} {340-h*.55:.0f}L{x-w*.4:.0f} {340-h*.62:.0f}L{x-w*.12:.0f} {340-h}L{x+w*.1:.0f} {340-h*.9:.0f}L{x+w*.34:.0f} {340-h*.6:.0f}L{x+w*.62:.0f} {340-h*.5:.0f}L{x+w} 340Z"/><path fill="{l}" d="M{x-w*.12:.0f} {340-h}L{x+w*.1:.0f} {340-h*.9:.0f}L{x+w*.34:.0f} {340-h*.6:.0f}L{x+w*.62:.0f} {340-h*.5:.0f}L{x+w} 340L{x+w*.4:.0f} 340L{x+w*.16:.0f} {340-h*.45:.0f}L{x+w*.02:.0f} {340-h*.6:.0f}Z"/>'
+bronze=dstrip(mount(130,330,300,'#7a4a1e','#c08a3e')+mount(800,340,310,'#6e421a','#b67f36')+mount(-520,300,220,'#5d3716','#8f6028')+mount(1420,300,230,'#5d3716','#8f6028')+''.join(hp(once(th.chariot,'#8a5524','#e2b052',k),x,316-d,s) for k,x,d,s in ((th.WHITE,-60,14,.5),(DAPPLE,-330,14,.5),(th.BLACK,230,10,.66),(th.RED,540,2,.8)))+tc.hills('#3a2114',320,12,up=8))
+flame=dstrip(tc.P('#d23a0c',''.join(tc.limb([(x,330,30),(x-20,290,24),(x+6,250-h*.4,13),(x-10,215-h,1)]) for x,h in ((x,random.Random(x).uniform(0,60)) for x in range(-880,1780,44))))+tc.P('#ff8a1f',''.join(tc.limb([(x,336,24),(x-12,304,17),(x+6,276-h*.3,9),(x-4,250-h*.6,1)]) for x,h in ((x,random.Random(x+1).uniform(0,50)) for x in range(-860,1780,38))))+hp(th.chariot('#ff8a1f','#ffe45c',th.FIRE),330,268,.86)+hp(once(th.horse,th.FIRE,'run',5,True),610,290,.98)+hp(once(th.horse,th.FIRE,'run',5,True),-140,270,.7)+hp(once(th.horse,th.FIRE,'run',5,True),1030,280,.8)
+  +tc.P('#ffd84a',''.join(tc.limb([(x,340,15),(x-6,322,10),(x+4,302-h*.3,1)]) for x,h in ((x,random.Random(x+2).uniform(0,50)) for x in range(-860,1780,30)))))
+foam=lambda x,y,s:hp(tc.P('#e6f4f2',tc.limb([(-70,8,1),(-40,-8,9),(-8,-2,11),(26,-10,10),(64,6,1)])),x,y,s)
+surf=dstrip(tc.waves('#1d5a6c',186,14)+hp(steed(th.WHITE,'run'),150,262,.8)+hp(steed(th.SORREL,'run'),-190,270,.8)+hp(steed(th.WHITE,'run'),1010,268,.85)+tc.waves('#17495c',244,16)+hp(steed(th.RED,'run'),470,300,1.12)+''.join(foam(x,y,s) for x,y,s in ((400,290,1),(560,284,.9),(110,250,.7),(960,256,.8),(-240,256,.7),(230,262,.5)))+tc.waves('#103748',292,17))
+three=dstrip(night(5,90,h=300)+hp(head(th.WHITE,4),345,90,.5)+hp(head(th.SORREL,5),440,96,.54)+hp(head(th.RED,6),532,100,.6)+tc.hills('#0f3142',318,3,up=16)+''.join(hp(sprig(i,'#1c5a48','#3a8a6a'),x,336,.6) for i,(x,b) in enumerate(((330,-20),(385,10),(655,24),(740,-14),(250,-30),(150,20),(860,18),(40,-10),(960,26),(-90,16),(1080,-18),(-220,-16),(1200,16)))))
+rays=lambda cx,cy,n,L,c,o:f'<g fill="{c}" opacity="{o}">'+''.join(f'<path d="M{cx} {cy}L{cx+L*math.cos(a-.045):.0f} {cy+L*math.sin(a-.045):.0f}L{cx+L*math.cos(a+.045):.0f} {cy+L*math.sin(a+.045):.0f}Z"/>' for a in (math.tau*i/n for i in range(n)))+'</g>'
+puff=lambda c,y,sd,R:tc.P(c,''.join(tc.limb([(x-R,y+q,R*.62),(x,y-R*.3+q,R),(x+R,y+q,R*.62)]) for x,q in ((x,random.Random(sd+x).uniform(-12,16)) for x in range(-900,1800,int(R*1.5)))))
+heaven=dstrip(rays(450,60,28,1500,'#fff1c2',.35)+''.join(hp(head(th.WHITE,i+11),x,y,s) for i,(x,y,s) in enumerate(((120,120,.42),(870,120,.42),(-160,110,.42),(1150,110,.42),(270,104,.48),(1010,100,.48),(0,100,.48),(360,92,.55),(1280,100,.5),(500,84,.66))))+puff('#e8d9c8',292,3,46)+puff('#c9a9a0',318,8,40)+tc.P('#4a0f14','M-900 336H1800V360H-900Z'),330)
+cuth={'christmas-is-a-lie':flame,'he-is-holy-gods':three}; layers=''; k=0
+for i,p in enumerate(panels):
+    x=''
+    for s in p:
+        if s['id'] in cuth: x+=cuth[s['id']]
+        x+=sec(s,f'pn c{k%4}',head=f'<h2>{topic(s["id"],s["t"])}</h2>' if s['t'] else ''); k+=1
+    layers+=f'<div class="lay l{i}">{[earth,bronze,surf,heaven][i]}<div class="in">{x}</div></div>'
+moon='<circle cx="640" cy="60" r="34" fill="#f6efd6"/><circle cx="640" cy="60" r="60" fill="#f6efd6" opacity=".12"/><circle cx="640" cy="60" r="100" fill="#f6efd6" opacity=".07"/>'
+front=('<svg class="scene" viewBox="0 0 900 560" aria-hidden="true">'+night(9,240,h=420)+tc.hills('#222b5c',330,21,low=620,up=60,step=210)+tc.hills('#1a2249',400,22,low=620,up=50,step=190)
+  +''.join(hp(head(k,i+21),x,y,s) for i,(k,x,y,s) in enumerate(((th.WHITE,-330,260,.4),(th.SORREL,-190,250,.44),(th.RED,-60,232,.48),(th.WHITE,95,205,.55),(th.SORREL,235,170,.64),(th.WHITE,342,135,.74))))+hp(head(th.RED,1),500,118,.95)
+  +''.join(hp(sprig(i,'#174a3c','#2f7a5e'),x,590,round(L/250,2),1 if (b>0)==(i%2==0) else -1) for i,(x,L,b) in enumerate(((250,230,-30),(300,170,20),(590,150,-14),(650,270,30),(705,200,-20),(770,330,34),(850,250,-26),(930,340,30),(1010,240,-20),(1100,310,26),(1190,230,-20),(1290,300,24),(190,190,24),(120,260,-26),(40,200,20),(-50,270,-24),(-150,210,18),(-240,280,-20),(-340,220,20),(-440,270,-18),(-540,220,16),(1400,240,-18),(1500,300,20))))
+  +''.join(hp(sprig(i,'#103529','#1f5c48'),x,600,round(L/250,2)) for i,(x,L,b) in enumerate((x,random.Random(x).uniform(110,170),random.Random(x+9).uniform(-26,26)) for x in range(-800,1700,62)))+'</svg>')
+front=front.replace('aria-hidden="true">','aria-hidden="true"><defs>'+''.join(f'<g id="{i}">{a}</g>' for i,a in LIB.values())+'</defs>',1)
+page('horses','family=Bellefair&family=Alegreya:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#10163a;color:#f5ecd9;font:500 20px/1.4 Alegreya,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#0b1030,#1f2a63 62%,#141b45);text-align:center;padding:4svh 10px 0}
+.scene{--k:min(64svh,600px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.607);margin-left:calc(var(--k)*-.8035);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(27vw,15svh)/.86 Bellefair,serif;color:#f5ecd9;-webkit-text-stroke:.018em currentColor;text-shadow:0 0 .2em #0b1030}h1 span{display:block}h1 span+span{color:#ea4a30}
+.say{position:relative;z-index:1;font-size:clamp(19px,5.250vw,30px);line-height:1.22;margin-top:1.200svh;text-shadow:0 0 8px #0b1030,0 0 8px #0b1030}.say p+p{font-size:18px}
+.lay{position:relative;padding:0 14px 76px;overflow-x:clip}.l0{background:linear-gradient(#0b1030,#1f2a63 240px,#0e1430 340px,#141b45)}.l1{background:linear-gradient(#e8a052,#c8703a 150px,#3a2114 330px,#24140e)}.l2{background:linear-gradient(#8fb8b8,#3f8090 170px,#103748 330px,#0a2636)}.l3{background:linear-gradient(#ffe7a8,#f0b86a 150px,#c9a9a0 300px,#4a0f14 336px,#2a080c)}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{grid-column:1/-1;margin-top:-6px}
+.in{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;max-width:1140px;margin:34px auto 0}
+.pn{position:relative;background:var(--g);color:var(--t);padding:24px 22px 26px;outline:1.500px solid var(--r);outline-offset:-8px;box-shadow:0 6px 18px #0006}
+.c0{--g:#f3ead8;--t:#231a1c;--r:#b3271c;--h:#9c1c14}.c1{--g:#7c1712;--t:#fbeedd;--r:#e9a65a;--h:#ffd58a}.c2{--g:#e3b67a;--t:#2a1608;--r:#7a3f16;--h:#5e2408}.c3{--g:#14131d;--t:#f0ebe2;--r:#8d8ba6;--h:#f3ead8}
+h2{font:400 clamp(28px,7.600vw,36px)/1.06 Bellefair,serif;color:var(--h);-webkit-text-stroke:.014em currentColor;margin-bottom:14px}
+.b>*+*{margin-top:13px}.cite{font-size:18px;margin-top:3px}ul{padding-left:20px}.big{font-size:23px;line-height:1.28}.plain{text-align:center;font-size:21px}.plain ul{text-align:left}
+#beware{--g:#14060a;--t:#f8e9da;--r:#ea4a30}#beware h2{font-size:clamp(72px,21vw,170px);line-height:1;text-align:center;color:#ea4a30}#beware .c{text-align:center}
+footer{background:#1a0508;color:#f5ecd9;padding:34px 20px 46px;display:grid;gap:10px;text-align:center;font-size:18px}
+@media(min-width:860px){.in{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin-top:44px}.plain,#beware{grid-column:1/-1}.plain{justify-self:center;max-width:900px;padding:34px 44px}.pn{padding:32px 36px 36px}#beware .b{max-width:42em;margin:auto}body{font-size:22px}.cite{font-size:19.500px}h1{font-size:min(15vw,22svh);line-height:1}h1 span{display:inline-block;padding:0 .08em}.st{width:1100px;margin-left:calc(50% - 550px)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+# ---------- 17 a secret file (Daniel 2026-12-27: "a spy themed tract"). Black bars lie over the statements and draw back by themselves as they come
+# into view; without scripts, or for readers who want no motion, there are no bars. The drawings are ours, in tract_spy.py.
+import tract_spy as sp
+desk=dstrip(hp(sp.case(),690,150,1)+hp(sp.camera(),300,190,1.05)+hp(sp.glass(),470,190,.95)+hp(sp.key(),-60,210,1)+hp(sp.phones(),-330,180,1.3)+hp(sp.case(),1040,160,.9)+hp(sp.key(),900,270,.7)+hp(sp.glass(),1330,170,1)+hp(sp.camera(),-620,190,1),310)
+pic=lambda k,x,y,a,z=1.15:hp(sp.photo(k,a),x,y,z)
+wall_=[(-640,92),(-420,60),(-190,88),(60,58),(300,88),(450,48),(610,96),(850,60),(1080,92),(1320,56)]
+board=dstrip(''.join(pic(k,x,y+78,a) for (x,y),k,a in zip(wall_,('bridge','door','steps','street','door','steps','bridge','street','door','steps'),(4,-6,3,-4,-5,3,6,-3,5,-4)))+sp.string(wall_)+sp.string([(300,88),(420,330)])+sp.string([(610,96),(470,330)])+sp.string([(60,58),(170,330)])+sp.string([(850,60),(730,330)])+''.join(hp(sp.pin(),x,y) for x,y in wall_),300)
+alley=dstrip(sp.city(3,300,'#1b2a38','#e9b84a',lo=120,hi=250,share=.16)+sp.city(5,320,'#101a24','#ffd36a',lo=40,hi=150,share=.1)+sp.light(550,40,math.pi/2,.5,320,'#ffe9a0',.28)+'<ellipse cx="560" cy="318" rx="170" ry="15" fill="#ffe9a0" opacity=".45"/>'+sp.P('#05080b','M532 318L300 332L330 336L572 322Z')+hp(sp.agent(),562,320,.76)+hp(sp.lamp(278),516,320,1)+sp.light(1240,40,math.pi/2,.5,320,'#ffe9a0',.2)+hp(sp.lamp(278),1206,320)+sp.light(-160,40,math.pi/2,.5,320,'#ffe9a0',.2)+hp(sp.lamp(278),-194,320),322)
+safe=dstrip(''.join(sp.R(x,0,4,330,'#0e1a22') for x in range(-900,1800,150))+sp.R(-900,296,2700,40,'#0a141b')+hp(sp.vault(),450,160,.86)+sp.beams(6,26,0,330),330)
+listen=dstrip(''.join(sp.L(f'M{x} {160-h}V{160+h}','#2fae8f',6,'opacity=".55"') for x,h in ((x,abs(60*math.sin(x/37)*math.sin(x/91)+38*math.sin(x/17))*.9+5) for x in range(-890,1790,16)))+hp(sp.recorder(),450,200,1)+hp(sp.phones(),770,190,1.3)+hp(sp.phones(),110,190,1.3),310)
+sirens=dstrip(sp.light(180,330,-math.pi/2-.5,.09,620,o=.28)+sp.light(420,330,-math.pi/2+.42,.09,620,o=.28)+sp.light(900,330,-math.pi/2-.35,.09,620,o=.24)+sp.light(-300,330,-math.pi/2+.3,.09,620,o=.24)+sp.light(1300,330,-math.pi/2+.3,.09,620,o=.24)+sp.city(13,330,'#3a1016','#ffb347',lo=70,hi=210,share=.12)+sp.city(15,336,'#1a080b','#ffb347',lo=20,hi=110,share=.08),330)
+cuts={'christmas-is-a-lie':alley,'he-is-holy-gods':listen}; layers=''; k=0
+KIND=[['paper','card','wire'],['paper','card','wire','blue'],['night','blue','paper'],['paper','card']]
+for i,p in enumerate(panels):
+    x=''; n=0
+    for s in p:
+        if s['id'] in cuts: x+=cuts[s['id']]
+        kd='slip' if not s['t'] else KIND[i][n%len(KIND[i])]; n+=1
+        fix=f'<svg class="fix" viewBox="-60 -60 120 120" aria-hidden="true">{sp.pin() if i==1 else hp(sp.clip(),-4,4)}</svg>' if i==1 or n%3==1 else ''
+        x+=sec(s,f'pn {kd} r{k%4}',head=fix+(f'<h2>{topic(s["id"],s["t"])}</h2>' if s['t'] else '')); k+=1
+    layers+=f'<div class="lay l{i}">{[desk,board,safe,sirens][i]}<div class="in">{x}</div></div>'
+rough='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="3" seed="4" result="n"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 6.500" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in" result="a"/><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="2" seed="8" result="e"/><feDisplacementMap in="a" in2="e" scale="4"/></filter></svg>'
+page('spy','family=Saira+Stencil+One&family=Special+Elite&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#2a1c13;color:#1b1a18;font:400 17.500px/1.42 "Courier Prime",Courier,monospace}[lang=he]{font-family:"Frank Ruhl Libre",serif}[lang=el]{font-family:Georgia,serif}em,i{font-style:italic}b{font-weight:700}
+header{position:relative;min-height:100svh;overflow:hidden;background:radial-gradient(ellipse 90% 60% at 50% 34%,#b07a45,#5d3b22 60%,#23160e);display:grid;place-items:center;padding:52px 14px 40px;container-type:inline-size}
+.file{position:relative;width:min(94cqw,900px);height:min(82svh,660px);background:linear-gradient(100deg,#d9b777,#e8cc92 40%,#dcbb7d);border-radius:4px 12px 10px 4px;box-shadow:0 18px 40px #000a,inset 0 0 0 1px #b08d4f;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4svh;text-align:center;padding:20px 10px}
+.file:before{content:"";position:absolute;left:18px;top:-30px;width:42%;height:31px;background:#d9b777;border-radius:12px 12px 0 0;box-shadow:inset 0 1px 0 #f3deb0}.file:after{content:"";position:absolute;z-index:-1;left:4.500%;right:3.500%;top:4%;bottom:3.500%;background:#f6f1e3;border-radius:3px;transform:rotate(.900deg);box-shadow:0 2px 7px #0005}.file{z-index:0}
+h1{font:400 min(25.500cqw,17svh)/.9 "Saira Stencil One",Impact,sans-serif;color:#b81414;border:min(2.200cqw,13px) solid;border-radius:14px;padding:.12em .16em .1em;transform:rotate(-7deg);filter:url(#ink);text-transform:uppercase}
+.say{position:relative;background:#fbf7ea;padding:20px 18px 16px;box-shadow:0 4px 10px #0005;transform:rotate(1.500deg);font-size:clamp(17px,4.700cqw,25px);line-height:1.35;max-width:88%}.say p+p{font-size:16px}.say .cl{position:absolute;left:-10px;top:-34px;width:44px;height:70px}
+.obj{position:absolute;overflow:visible;pointer-events:none;filter:drop-shadow(5px 9px 5px #0008)}.o1{width:min(44cqw,300px);right:-4cqw;bottom:-3svh}.o2{width:min(26cqw,170px);left:4cqw;bottom:2svh}
+.lay{position:relative;padding:0 14px 76px;overflow-x:clip}.l0{background:linear-gradient(#1c110a,#4a2f1d 300px,#3a2417)}.l1{background:radial-gradient(#8a6236 1.200px,#0000 1.700px) 0 0/13px 17px,radial-gradient(#d3a86f 1px,#0000 1.600px) 5px 8px/19px 13px,#b98a55;box-shadow:inset 0 0 0 9px #4a2f1d}.l2{background:linear-gradient(#22333f,#13212b 300px,#0c161d)}.l3{background:linear-gradient(#5a0f16,#a32a1c 170px,#ce5a24 290px,#1a080b 336px,#12060a)}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{grid-column:1/-1;margin-top:-6px}.l1 .in .st{background:linear-gradient(#0d1a26,#2c4658);box-shadow:0 0 0 100vmax #0d1a26;clip-path:inset(0 -100vmax)}
+.in{display:grid;grid-template-columns:minmax(0,1fr);gap:38px;max-width:1140px;margin:40px auto 0}
+.pn{position:relative;padding:30px 20px 24px;box-shadow:0 5px 14px #0006}.r0{transform:rotate(-.700deg)}.r1{transform:rotate(.600deg)}.r2{transform:rotate(-.400deg)}.r3{transform:rotate(.900deg)}
+.fix{position:absolute;z-index:2;pointer-events:none;width:76px;height:76px;left:50%;margin-left:-38px;top:-32px}.l0 .fix,.l2 .fix,.l3 .fix{left:auto;right:16px;margin:0;top:-34px;width:62px;height:62px}
+.l1 .pn:before{content:"";position:absolute;pointer-events:none;z-index:1;left:50%;top:-52px;height:56px;border-left:3px solid #c01f1f;transform:rotate(9deg);transform-origin:50% 100%;filter:drop-shadow(2px 3px 0 #0003)}.l1 .r1:before,.l1 .r3:before{transform:rotate(-10deg)}
+.paper{background:#fbf7ea}.card h2{border-bottom:2px solid #d9534f;padding-bottom:7px}.card{background:repeating-linear-gradient(#0000 0 27px,#a9c4dc77 27px 28px),#fffdf4}.wire{background:#efd98f;border:2px solid #7a5a1c;outline:1px solid #7a5a1c;outline-offset:-8px}.blue{background:linear-gradient(#ffffff14 1px,#0000 1px) 0 0/22px 22px,linear-gradient(90deg,#ffffff14 1px,#0000 1px) 0 0/22px 22px,#163f73;color:#eef5ff;border:2px solid #9fc3ee}
+.night{background:repeating-linear-gradient(#0000 0 3px,#00000038 3px 4px),radial-gradient(#0f3d22,#06160d);color:#c8ffd6}.night:after,#beware:after{content:"";position:absolute;inset:9px;pointer-events:none;--c:#6dffa0;background:linear-gradient(var(--c),var(--c)) 0 0/26px 2px,linear-gradient(var(--c),var(--c)) 0 0/2px 26px,linear-gradient(var(--c),var(--c)) 100% 0/26px 2px,linear-gradient(var(--c),var(--c)) 100% 0/2px 26px,linear-gradient(var(--c),var(--c)) 0 100%/26px 2px,linear-gradient(var(--c),var(--c)) 0 100%/2px 26px,linear-gradient(var(--c),var(--c)) 100% 100%/26px 2px,linear-gradient(var(--c),var(--c)) 100% 100%/2px 26px;background-repeat:no-repeat}
+h2{font:400 clamp(22px,6.200vw,28px)/1.24 "Special Elite","Courier Prime",monospace;margin-bottom:14px}h2 a{background:linear-gradient(currentColor,currentColor) 100% 50%/0 100% no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:.06em .1em 0;margin-left:-.1em}
+.js h2:not(.on) a{background-size:100% 100%}.js h2.on a{transition:background-size .7s .25s cubic-bezier(.6,0,.3,1)}
+.b>*+*{margin-top:14px}.cite{font-size:16.500px;margin-top:4px}ul{padding-left:20px}.big{font-size:19px;line-height:1.34}.slip{text-align:center;font-size:18px;background:#fbf7ea}.slip ul{text-align:left;font-size:17px}
+#beware{background:#0c0607;color:#f6e8e0;transform:none}#beware:after{--c:#ff4a3a}#beware h2{font:400 clamp(64px,19.500vw,170px)/1 "Saira Stencil One",Impact,sans-serif;color:#ff4a3a;text-align:center;margin:6px 0 14px}#beware h2 a{padding:0;margin:0}#beware .c{text-align:center}
+footer{background:#12060a;color:#f1e6d6;padding:24px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16px}
+@media(min-width:860px){.in{grid-template-columns:repeat(2,minmax(0,1fr));gap:46px 40px;margin-top:50px}.slip,#beware{grid-column:1/-1}.slip{justify-self:center;max-width:900px;padding:34px 44px 28px}.pn{padding:38px 36px 32px}#beware .b{max-width:44em;margin:auto}body{font-size:19px}.cite{font-size:17.500px}.st{width:1100px;margin-left:calc(50% - 550px)}h1{font-size:min(15.500cqw,25svh)}.file{width:min(80cqw,1040px)}h1 span{display:inline-block;padding:0 .06em}.o1{width:min(17cqw,230px);right:1cqw;bottom:-2svh}.o2{width:150px;left:2cqw;bottom:4svh}}
+''',f'{rough}<header><div class="file">{H1}<div class="say"><svg class="cl" viewBox="-20 -56 48 124" aria-hidden="true">{sp.clip()}</svg>{"".join(cover)}</div></div><svg class="obj o2" viewBox="-34 -34 170 70" aria-hidden="true"><g transform="rotate(-14)">{sp.key()}</g></svg><svg class="obj o1" viewBox="-76 -76 240 240" aria-hidden="true">{sp.glass()}</svg></header><main>{layers}</main>{foot}',js='''<script>
+if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+document.documentElement.className='js';
+const o=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}}),{rootMargin:'0px 0px -14% 0px'});
+document.querySelectorAll('h2').forEach(h=>h.closest('#beware')?h.classList.add('on'):o.observe(h));
+addEventListener('beforeprint',()=>document.documentElement.className='')}
+</script>
+''')
+
+# ---------- 18 stage lights (Daniel 2026-12-27: "a kpop demon hunters themed tract"): a concert at night. What it leaves out, and why, is at the top of tract_stage.py.
+import tract_stage as tg
+moonlit='<circle cx="330" cy="82" r="150" fill="#ffd9f0" opacity=".09"/><circle cx="330" cy="82" r="62" fill="#ffe9d6"/>'
+people=dstrip(tg.beams(3,-10,17,330)+tg.crowd(5,150,'#2a1250',k=.7)+tg.crowd(6,235,'#160830',k=1.05),330)
+seoul=dstrip(night(12,120,h=170)+moonlit+tc.P('#3c1a66','M-900 340V210Q-700 130 -500 200T-100 190Q160 60 420 150T900 190Q1100 120 1300 190T1800 180V340Z')+hp(tg.tower('#22104a','#ff9ad2'),520,176,.95)+sp.city(23,300,'#2a1250','#ffcf70',lo=50,hi=150,share=.3)+sp.city(27,322,'#170a33','#ff9ad2',lo=14,hi=80,share=.16)
+  +''.join(hp(tg.roof(w,'#0d0620','#c86bff'),x,y) for x,y,w in ((450,300,120),(660,312,84),(240,312,84),(-160,304,110),(1080,304,110),(-560,308,120),(1480,308,120))),330)
+music=dstrip('<defs><linearGradient id="eq" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="60" y2="300"><stop stop-color="#ffd35c"/><stop offset=".5" stop-color="#ff4fa8"/><stop offset="1" stop-color="#9a5cff"/></linearGradient></defs>'+tg.bars(4,300,230)+''.join(hp(tg.speaker(),x,302,s) for x,s in ((210,1),(690,1),(-150,1.1),(1050,1.1),(-560,1),(1460,1)))+tg.R(-900,300,2700,10,'#6b3fb0'),312)
+blades=dstrip('<defs>'+tg.DEFS+'</defs>'+tg.flames(3,330,190,'#4a1a86')+''.join(f'<g transform="translate({x} {y}) rotate({180+a}) scale({s})">{tg.sword(c)}</g>' for x,y,a,s,c,t in ((450,34,0,.62,tg.GOLD,tg.PINK),(330,30,-7,.5,tg.PINK,tg.VIOLET),(570,30,7,.5,tg.PINK,tg.VIOLET),(150,20,-4,.46,tg.CYAN,tg.PINK),(750,20,4,.46,tg.CYAN,tg.PINK),(-90,30,-6,.5,tg.PINK,tg.VIOLET),(990,30,6,.5,tg.PINK,tg.VIOLET),(-330,20,3,.46,tg.GOLD,tg.PINK),(1230,20,-3,.46,tg.GOLD,tg.PINK),(-560,30,-4,.5,tg.CYAN,tg.PINK),(1460,30,4,.5,tg.CYAN,tg.PINK)))+tg.flames(5,334,110,'#2a0d55')+tg.flames(8,340,60,'#13062b'),335)
+lamps=dstrip(''.join(hp(tg.lantern(c),x,y,s) for x,y,s,c in ((450,150,1.15,'#ff4fa8'),(310,190,.85,'#ffb347'),(590,190,.85,'#9a5cff'),(170,140,.95,'#ff7ad0'),(730,140,.95,'#ffb347'),(30,190,.8,'#9a5cff'),(870,190,.8,'#ff4fa8'),(-120,150,1,'#ffb347'),(1020,150,1,'#ff7ad0'),(-280,190,.85,'#ff4fa8'),(1180,190,.85,'#9a5cff'),(-440,140,.95,'#9a5cff'),(1340,140,.95,'#ffb347'))),300)
+finale=dstrip(''.join(tg.burst(*a) for a in ((450,110,95,tg.GOLD),(250,160,60,tg.PINK),(640,150,66,tg.CYAN),(60,90,80,tg.VIOLET),(850,90,80,tg.PINK),(-200,140,90,tg.GOLD),(1120,140,90,tg.GOLD),(-480,100,80,tg.CYAN),(1390,100,80,tg.VIOLET)))+tg.confetti(7,150,-880,1780,10,270)+tg.crowd(15,275,'#0d0620',k=.95),330)
+cutg={'christmas-is-a-lie':music,'he-is-holy-gods':lamps}; layers=''; k=0
+for i,p in enumerate(panels):
+    x=''
+    for s in p:
+        if s['id'] in cutg: x+=cutg[s['id']]
+        x+=sec(s,f'pn {("glass","card","gold")[k%3] if s["t"] else "glass"}',head=f'<h2>{topic(s["id"],s["t"])}</h2>' if s['t'] else ''); k+=1
+    layers+=f'<div class="lay l{i}">{[people,seoul,blades,finale][i]}<div class="in">{x}</div></div>'
+front=('<svg class="scene" viewBox="0 0 900 560" aria-hidden="true"><defs>'+tg.DEFS+'</defs>'+tg.beams(1,-330,13,1000,-500,1400,.2)+'<ellipse cx="450" cy="446" rx="330" ry="46" fill="#ff4fa8" opacity=".35"/>'+tg.beams(2,440,9,900,-300,1200,.16,False)
+  +tg.P('#3a1670','M-900 560V452Q450 404 1800 452V560Z')+tg.L('M-900 452Q450 404 1800 452','#ff9ad2',6)+tg.L('M-900 470Q450 422 1800 470','#9a5cff',4)+''.join(tg.C(x,447-23*(1-((x-450)/1350)**2)+26,6,'#fff3bd') for x in range(-870,1800,48))
+  +'<g class="mid">'+''.join(f'<g transform="translate({x} {y}) rotate({180+a}) scale({s})">{tg.sword(c)}</g>' for x,y,a,s,c,t in ((x,y,a,s,c,0) for x,y,a,s,c in ((312,206,-17,.54,tg.CYAN),(588,206,17,.54,tg.CYAN),(450,176,0,.63,tg.GOLD))))+'</g><g class="wide">'+''.join(f'<g transform="translate({x} {y}) rotate({180+a}) scale({s})">{tg.sword(c)}</g>' for x,y,a,s,c in ((10,60,-9,.9,tg.PINK),(-130,90,-15,.8,tg.CYAN),(890,60,9,.9,tg.PINK),(1030,90,15,.8,tg.CYAN)))+'</g>'+'<ellipse cx="450" cy="430" rx="120" ry="17" fill="#fff" opacity=".5"/>'+tg.crowd(9,500,k=1.05,low=640)+'</svg>')
+page('stage','family=Black+Han+Sans&family=Do+Hyeon&family=Gothic+A1:wght@500;800&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#0d0620;color:#f6eeff;font:500 17.500px/1.5 "Gothic A1",sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}[lang=el]{font-family:Georgia,serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(ellipse 90% 60% at 50% 74%,#b03aa0,#4a1a86 45%,#0000 80%),linear-gradient(#120729,#2a1060 60%,#0d0620);text-align:center;padding:4.500svh 10px 0}
+.wide{display:none}.scene{--k:min(66svh,620px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.607);margin-left:calc(var(--k)*-.8035);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(27.500vw,16.500svh)/.88 "Black Han Sans",Impact,sans-serif;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 14px #ff4fa8) drop-shadow(0 4px 0 #3a0f6b)}h1 span{display:block;color:#0000;background:linear-gradient(172deg,#fff 18%,#ffc2e6 38%,#ff4fa8 56%,#b45cff 82%);-webkit-background-clip:text;background-clip:text;padding:.04em 0}h1 a{color:inherit}h1 span+span{background-image:linear-gradient(172deg,#fffbe0 18%,#ffd35c 44%,#ff9a3c 64%,#ff4fa8 90%)}
+.say{position:relative;z-index:1;font-size:clamp(15.500px,4.300vw,28px);line-height:1.35;margin-top:1.200svh;text-shadow:0 0 6px #120729,0 0 10px #120729,0 0 14px #120729}.say p+p{font-size:16px}
+.lay{position:relative;padding:0 14px 76px;overflow-x:clip}.l0{background:linear-gradient(#5a2196,#a03a9c 150px,#160830 300px,#1d0c3f)}.l1{background:linear-gradient(#2a1060,#b0408f 260px,#0d0620 332px,#1b0b3a)}.l2{background:linear-gradient(#ffd9a0,#e0569c 120px,#6a2aa8 230px,#13062b 334px,#1f0d45)}.l3{background:linear-gradient(#1a0a3a,#5a2196 240px,#0d0620 334px)}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{grid-column:1/-1}
+.in{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;max-width:1140px;margin:30px auto 0}
+.pn{position:relative;padding:24px 20px 26px;border-radius:20px;border:2.500px solid #0000}
+.glass{background:linear-gradient(#241048,#1a0b38) padding-box,linear-gradient(135deg,#ff4fa8,#9a5cff 50%,#6fe7ff) border-box;box-shadow:0 0 22px #ff4fa840}.glass h2{color:#ffb3dc}
+.card{background:linear-gradient(120deg,#ffe3f3,#f0e4ff 30%,#dff4ff 55%,#fff3d6 80%,#ffe3f3) padding-box,linear-gradient(135deg,#fff,#d9a8ff,#fff) border-box;color:#26113f;box-shadow:0 8px 22px #0007}.card h2{color:#a3107a}
+.gold{background:radial-gradient(circle at 0 50%,#0000 11px,#ffd98a 12px) 0 0/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 11px,#ffd98a 12px) 100% 0/51% 100% no-repeat;border:0;border-radius:12px;color:#2b1205;padding:26px 24px 28px}.gold:before{content:"";position:absolute;inset:8px 18px;border:1.500px dashed #a8561c;border-radius:6px;pointer-events:none}.gold h2{color:#8a1458}
+h2{font:400 clamp(26px,7.200vw,33px)/1.1 "Do Hyeon","Gothic A1",sans-serif;margin-bottom:13px}
+.b>*+*{margin-top:13px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:20px;line-height:1.36}.plain{text-align:center;font-size:18.500px}.plain ul{text-align:left}
+#beware{background:linear-gradient(#0d0620,#0d0620) padding-box,linear-gradient(135deg,#ffd35c,#ff4fa8,#9a5cff) border-box;color:#f6eeff;border-radius:20px;border:3px solid #0000;box-shadow:0 0 44px #ff4fa880}#beware:before{content:none}#beware h2{font:400 clamp(54px,17.500vw,190px)/1 "Black Han Sans",Impact,sans-serif;text-align:center;color:#ff4fa8;text-shadow:0 0 22px #ff4fa8a0;margin-bottom:8px}#beware .c{text-align:center}
+footer{background:#0d0620;color:#f6eeff;padding:26px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16px}
+@media(min-width:860px){.in{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:40px}.plain,#beware{grid-column:1/-1}.plain{justify-self:center;max-width:900px;padding:32px 44px}.pn{padding:32px 36px 34px}#beware .b{max-width:44em;margin:auto}body{font-size:19px}.cite{font-size:17.500px}h1{font-size:min(17vw,25svh)}h1 span{display:inline-block;padding:.04em .08em}.st{width:1100px;margin-left:calc(50% - 550px)}.wide{display:inline}.mid{display:none}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+# ---------- 19 the horses of Revelation (Daniel 2026-12-27: "please also make your first horse idea into a tract"): the white horse and the armies of
+# heaven (19:11-16), then a part of the page for each of the four horses (6:1-8), and the sixth seal (6:12-13). An old engraving on parchment, set in
+# columns like an old Bible, to look nothing like the Zechariah tract (16). No rider is drawn; the drawings are in tract_revelation.py.
+import tract_revelation as tv
+LIB={}
+rsteed=lambda k,x,y,s,w='':f'<g transform="translate({x} {y}) scale({s})">{once(tv.steed,k,0,0,1,w)}</g>'
+rcloud=lambda y,sd,s,c='#fffaf0',ink=tv.INK:''.join(f'<g transform="translate({x} {round(y+random.Random(sd+x).uniform(-9,14)*s)}) scale({round(s*random.Random(x).uniform(.9,1.12),2)})">{once(tv.cloud,0,0,1,j%3+1,c,ink)}</g>' for j,x in enumerate(range(-950,1851,round(185*s))))
+first=dstrip(tv.lines(6,250,tv.INK,11,seed=4,o=.35)+rcloud(215,3,.6)+tv.ground(292,'#efe3c6',tv.INK,2)+rsteed(tv.SNOW,430,300,1.02)+hp(tv.cut(tv.crown()),470,62,.72)+hp(tv.cut(tv.bow()),600,120,.85)+hp(tv.dust(0,0,1,'#fffaf0',tv.INK),720,292,-.6) +rsteed(tv.SNOW,-260,298,.9)+rsteed(tv.SNOW,1190,298,.9),340)
+second=dstrip(tv.lines(6,240,'#2a0606',9,seed=6,o=.55)+tv.P('#5e0d0d','M-900 262'+'l40 -26l22 14l30 -44l26 38l36 -20l30 30l44 -14l42 22'*10+'V340H-900Z')+tv.ground(296,'#4a0a0a','#e9b9a0',5)+rsteed(tv.CRIMSON,440,304,1.06,'w')+f'<g transform="translate(330 118) rotate(-62) scale(.82)">{tv.cut(tv.blade(),"w")}</g>'+rsteed(tv.CRIMSON,-250,300,.9,'w')+rsteed(tv.CRIMSON,1180,300,.9,'w'),340)
+third=dstrip(tv.lines(6,250,'#cfc6b4',10,seed=8,o=.3)+tv.ground(292,'#2a2724','#cfc6b4',7)+rsteed(tv.JET,430,300,1.04,'w')+hp(tv.scales(),470,96,.78)+rsteed(tv.JET,-260,298,.9,'w')+rsteed(tv.JET,1190,298,.9,'w'),340)
+fourth=dstrip(tv.lines(6,240,'#2c3720',10,seed=9,o=.45)+''.join(f'<g transform="translate({x} {y}) scale({k})">{once(tv.cloud,0,0,1,2,"#3a4627","#10150a")}</g>' for x,y,k in ((860,110,.8),(1080,80,1),(1330,90,1),(1560,80,1),(760,190,.8),(960,190,1),(1210,180,1.1),(1480,190,1.1),(660,262,.7),(840,262,1),(1080,262,1.1),(1340,262,1.1),(1600,262,1.1),(-880,190,1),(-880,262,1)))+tv.ground(296,'#8e9a66','#1d2416',11)+rsteed(tv.PALE,410,304,1.04)+tv.hades(-900,-330,330)+rsteed(tv.PALE,-430,304,.9)+''.join(hp(tv.cut(tv.skull()),x,y,s) for x,y,s in ((566,66,.8),(730,140,1),(850,110,.9),(980,80,1),(1120,140,.8),(-760,120,.9))),340)
+hosts=dstrip(tv.glory(450,20,110,1500,'#2a0606',150,seed=5,o=.5)+rsteed(tv.SNOW,150,150,.46)+rsteed(tv.SNOW,420,146,.46)+rsteed(tv.SNOW,700,152,.46)+rsteed(tv.SNOW,980,148,.46)+rsteed(tv.SNOW,-130,152,.46)+rsteed(tv.SNOW,1260,150,.46)+rsteed(tv.SNOW,-420,148,.46)+rcloud(190,21,.55)+rsteed(tv.SNOW,300,258,.68)+rsteed(tv.SNOW,630,262,.68)+rsteed(tv.SNOW,970,258,.68)+rsteed(tv.SNOW,-50,260,.68)+rsteed(tv.SNOW,1310,260,.68)+rsteed(tv.SNOW,-400,258,.68)+rcloud(300,27,.75),350)
+seal=dstrip(tv.lines(6,300,'#cfc6b4',10,seed=12,o=.22)+tv.glory(330,130,78,170,'#cfc6b4',48,seed=3,o=.8)+'<circle cx="330" cy="130" r="70" fill="#000" stroke="#f0e7d6" stroke-width="4"/><circle cx="585" cy="110" r="58" fill="#a51717" stroke="#f0e7d6" stroke-width="4"/>'+tv.L('M556 78q30 -14 52 4M548 104q36 -14 70 2M552 130q30 12 58 -2','#5e0d0d',3)+''.join(tv.star(x,y,s,'#e8c25a',60) for x,y,s in ((230,240,1),(420,250,1.3),(500,210,.8),(660,250,1.1),(760,190,1.4),(130,180,1.2),(20,240,1),(880,250,1),(-120,200,1.3),(1010,200,1.2),(-260,240,.9),(1150,240,1),(-400,190,1.2),(1300,190,1.3))),300)
+cutr={'christmas-is-a-lie':hosts,'he-is-holy-gods':seal}; layers=''
+for i,p in enumerate(panels):
+    x=''; run=''
+    wrap=lambda r:f'<div class="cols">{r}</div>' if r else ''
+    for s in p:
+        if s['id'] in cutr: x+=wrap(run)+cutr[s['id']]; run=''
+        h=sec(s,'v',head=f'<h2>{topic(s["id"],s["t"])}</h2>' if s['t'] else '')
+        if s['t'] and s['id']!='beware': run+=h
+        else: x+=wrap(run)+h; run=''
+    x+=wrap(run); layers+=f'<div class="lay l{i}">{[first,second,third,fourth][i]}<div class="in">{x}</div></div>'
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs>'+tv.glory(450,250,120,1500,tv.INK,168,seed=2,o=.62)+'<circle cx="450" cy="250" r="235" fill="url(#blaze)"/>'
+  +''.join(rsteed(tv.SNOW,x,y,.36) for x,y in ((60,250),(840,250),(-160,262),(1060,262),(-390,250),(1290,250)))+rcloud(286,41,.5)+''.join(rsteed(tv.SNOW,x,y,.52) for x,y in ((95,352),(815,350),(-150,356),(1060,356),(-400,350),(1310,350)))+rcloud(400,47,.68)
+  +rsteed(tv.SNOW,462,520,1.32)+'<circle cx="455" cy="262" r="120" fill="url(#blaze)"/>'+rcloud(585,53,1)+rcloud(660,59,1.15)+'</svg>').replace('@@',tv.DEFS+''.join(f'<g id="{i}">{a}</g>' for i,a in LIB.values()))
+page('revelation','family=Germania+One&family=EB+Garamond:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#efe2c4;color:#17120e;font:500 20px/1.4 "EB Garamond",Garamond,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(circle at 50% 62%,#fff7dc,#f3dfa9 45%,#e2bf78);text-align:center;padding:4svh 10px 0}
+.scene{--k:min(72svh,680px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(27vw,16.500svh)/.84 "Germania One",Impact,serif;color:#9c1414;filter:drop-shadow(2px 0 0 #fff7dc) drop-shadow(-2px 0 0 #fff7dc) drop-shadow(0 2px 0 #fff7dc) drop-shadow(0 -2px 0 #fff7dc)}h1 span{display:block}h1 span+span{color:#17120e}
+.say{position:relative;z-index:1;display:inline-block;background:#fff7dc;border:solid #17120e;border-width:2px 0;outline:1px solid #17120e;outline-offset:3px;outline-width:1px 0;padding:6px 12px 7px;margin-top:1.600svh;font-size:clamp(15px,4.700vw,29px);line-height:1.2;padding-inline:8px;max-width:none;margin-inline:-6px}.say p+p{font-size:17.500px}
+.lay{position:relative;padding:0 18px 64px;overflow-x:clip;--r:#9c1414}.l0{background:linear-gradient(#e9d7ad,#f6efdf 340px)}.l1{background:linear-gradient(#e07a50,#c4402a 180px,#8e1616 340px,#7c1111);color:#fdf1e0;--r:#f3c66a}.l2{background:linear-gradient(#4a4640,#24211e 340px,#141210);color:#f0e7d6;--r:#e8c25a}.l3{background:linear-gradient(#e3e7b8,#c3cb92 340px,#aeb87d);color:#1a2112;--r:#1f2a14}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:34px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:26px 0 0;break-inside:avoid}.v:not(.plain)+.v:not(.plain){margin-top:26px;border-top:2px solid var(--r);box-shadow:0 -4px 0 -3px var(--r)}
+h2{font:400 clamp(27px,7.400vw,34px)/1.06 "Germania One",serif;color:var(--r);margin-bottom:11px}.l3 h2{color:#5c1010}
+.b>*+*{margin-top:12px}.cite{font-size:18px;margin-top:3px}ul{padding-left:20px}.big{font-size:23px;line-height:1.28}.plain{text-align:center;font-size:21px;border:solid var(--r);border-width:3px 0;padding:18px 8px;margin:30px auto 8px;max-width:820px;position:relative}.plain:before{content:"";position:absolute;inset:3px 0;border:solid var(--r);border-width:1px 0;pointer-events:none}.plain ul{text-align:left}
+#beware{background:#17120e;color:#f6efdf;border:4px double #d9a531;padding:20px 20px 28px;margin-top:40px;box-shadow:none}#beware h2{font-size:clamp(76px,23vw,190px);line-height:.95;text-align:center;color:#d9281c}#beware .c{text-align:center}
+footer{background:#17120e;color:#f6efdf;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:18px}
+@media(min-width:860px){.cols{columns:2;column-gap:64px;column-rule:1.500px solid var(--r);margin-top:20px}.v:first-child{padding-top:4px}.cols .v{padding-top:20px}body{font-size:21.500px}.cite{font-size:19px}h1{font-size:min(16vw,24svh);line-height:.95}h1 span{display:inline-block;padding:0 .08em}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:30px 60px 40px}#beware .b{max-width:44em;margin:auto}.scene{--k:min(70svh,760px)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 def apply_all():
     b=problems()

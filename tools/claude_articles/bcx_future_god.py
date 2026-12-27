@@ -1,5 +1,5 @@
 # Builds docs/claude/basedcamp/future-god/index.html: their main teaching, that God is what mankind will become.
-import os, sys
+import os, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bcx import *
 
@@ -12,7 +12,8 @@ H('I', 'What They Teach')
 P('In "Tract 6" Malcolm Collins says it in two sentences:')
 Q(say('T6', 'God is what humanity is destined to become millions of years from now. An entity so powerful, it lives outside of time and guides its own creation.'))
 P('In "Tract 9" he says the Bible teaches this:')
-Q(say('T9', 'we believe that God revealed in the Bible is the entity that mankind eventually becomes millions of years in the future and that the Bible is actually pretty clear about this.'))
+# as he says it (Daniel heard it, 2026-12-26); the show's transcript has "that God", and the link looks for its words
+Q(say('T9', 'we believe the God revealed in the Bible is the entity that mankind eventually becomes millions of years in the future and that the Bible is actually pretty clear about this.', words=('we believe that God revealed in', 'is actually pretty clear about this.')))
 P('Their website gives the same answer to the question "What do Techno-Puritans believe God is?"')
 Q(web('faq/', 'God is a real, physical entity that humanity is in the process of becoming: the descendants of man hundreds of millions of years from now, who need not relate to time as we do.', 'technopuritan.com'))
 P('In "Tract 1" he put it another way, that ' + inl('T1', 'we do not believe that one day man becomes God, but that one day man unites with a God that exists outside of time.', words='we do not believe that one day man becomes God') +
@@ -49,7 +50,7 @@ P('Their argument for unbelievers goes like this. If mankind goes on for a milli
 Q(say('atheism', 'Like, you basically need to add MacGuffins to propose a future in which humanity a million years from now isn\'t closer to what the religious call a god than what you would call a human.'))
 P('Look at what he means by a god:')
 Q(say('atheism', 'Okay, they are entities that you can beseech. They can listen to your prayers and they can augment probabilities of future outcomes. Well, an AI lattice around Earth might be able to do that in 100 years, in 200 years.'))
-P('That is not God. God does not "augment probabilities." He says, "My counsel will stand, and I will do all my pleasure" (Isaiah 46:10). A man with great power is still a man. The ruler of Tyre had power, wisdom and riches, and he thought they made him a god. God told him,')
+P('That is not God. God does not "augment probabilities." He says, "My counsel will stand, and I will do all my pleasure" (Isaiah 46:10). A man with great power is still a man. The ruler of Tyre had power, wisdom and riches, and he thought that they made him God. God told him,')
 Q(S('Ezekiel 28:2'))
 P('And He asked him, "Will you still say, \'I am Gods,\' before the one who kills you?" (Ezekiel 28:9). Men were created and God was not, and no number of years changes the one into the other. (God is a Man Himself, but not a created one; see section VI below.) To those who think He is only more of what they are, God says, "You thought that I was altogether like you" (Psalm 50:21).')
 P('Nor has God promised men the future they are counting on. He has told us how this world ends:')
@@ -74,8 +75,10 @@ Q(say('T9', 'Well, if our interpretation of God is correct in that he is what ma
 P('This is the text:')
 Q(S('Genesis 1:26-27', keep=['“our image” - ', 'God, who is One God (Deuteronomy 6:4)']))
 P('His argument is that the Hebrew word for "created" in verse 27 need not be past. He says that if the writer had meant that man was already made, there were ' + inl('T9', 'three three easy ways they could have done that') + '. Moses used all three.')
-P('<b>1.</b> ' + inl('T9', 'They could have used the narrative past form called or something which is commonly used in Hebrew to describe sequential past events.') +
-  ' They did. Verse 27 begins with that form, וַיִּבְרָא (vayyivrâ\'), "So he created." It is the same form as "And Gods, he said" in verse 3, and it carries the story all through the chapter. The two other times the verse says "he created," it uses the other form (בָּרָא, bârâ\'), telling more about what the first one has already said was done.')
+# Daniel 2026-12-26: he says "wayyiqtol" (the show's transcript leaves the word out, the written tract has it), and the note on the Hebrew word
+SEEN = own('<a href="../../../genesis/1/#~hl=og:%s">See this word in the Hebrew of Genesis 1:27</a>.' % urllib.parse.quote('וַיִּבְרָ֨א'))
+P('<b>1.</b> ' + inl('T9', 'They could have used the narrative past form called wayyiqtol or something which is commonly used in Hebrew to describe sequential past events.', words=('They could have used the narrative', 'Hebrew to describe sequential past events.')) +
+  ' They did. Verse 27 begins with that form, וַיִּבְרָא (vayyivrâ\'), "So he created."' + SEEN + ' It is the same form as "And Gods, he said" in verse 3, and it carries the story all through the chapter. The two other times the verse says "he created," it uses the other form (בָּרָא, bârâ\'), telling more about what the first one has already said was done.')
 P('<b>2.</b> ' + inl('T9', 'They could have used the perfect tense with a specific temporal marker like on that day or then that would have locked it in the past.') + ' They did:')
 Q(S('Genesis 5:1-2'))
 P('<b>3.</b> ' + inl('T9', 'Or they could have used adverbs or phrases that specifically indicate completion like finished or completed.') +
@@ -99,7 +102,17 @@ P('"Is it not from the mouth of the Most High that the bad and the good go out?"
   '"the death will be no more, nor mourning nor crying nor pain will be any more" (Revelation 21:4). To the man who finds fault with this, God says, "O man, who are you who answers back to the God?" (Romans 9:20).')
 P('They say too that God must get better. Of those who say that God is perfect and so cannot improve, he says,')
 Q(say('T9', 'I frankly find this argument insane. Something incapable of improving itself is definitionally not perfect because that is something it can\'t do.'))
-P('Whatever can still get better is not yet perfect. God says, "For I, Yehvah, do not change" (Malachi 3:6), and Joshua says, "your father who is in the heavens is perfect" (Matthew 5:48). He says "is." And who would God get His improvement from? "Who has directed the Spirit of Yehvah, or as his counselor has taught him?" (Isaiah 40:13).')
+# Daniel 2026-12-26: "God has the power to improve Himself, as nothing is impossible with Him. it just so happens He needs no improvement."
+# and on Titus 1:2 and 2 Timothy 2:13: "reality is manifested by His speech, so that any lie He tells becomes truth. He still causes
+# deception by causing lies to be told, so it cannot be said this is a power He lacks."
+CANNOT = own('Scripture says that God "cannot lie" (Titus 1:2), and that "he cannot deny himself" (2 Timothy 2:13). This does not mean that there is a power He lacks. '
+  'What is real is made by His speech. "For he spoke, and it was" (Psalm 33:9). Whatever He says becomes the truth, and so no word of His can be a lie. Darwin Fish writes, '
+  '"It is true that God cannot lie, but when You are the Truth (John 14:6), and everything You say becomes reality (Hebrews 1:3; Colossians 1:16), this reality (Titus 1:2) is not a limiting factor" '
+  '(<a class="art" href="../../../atc/hank/#~hl=everything%20You%20say%20becomes%20reality">Hank Hanegraaff</a>). '
+  'And God does cause men to be deceived, by causing others to tell them lies. He gave "a spirit of deception into the mouth" of Ahab\'s prophets (1 Kings 22:23). He says, "And the prophet, if he is deceived and speaks a word, I Yehvah have deceived that prophet" (Ezekiel 14:9). '
+  'Paul says that He "will send them a working of deception, for them to believe the lie" (2 Thessalonians 2:11). See ' + AS('deception', 'i-via-satan', 'Yehvah Is The Cause Of Deception, section I') + '.')
+P('But God does not lack the power to improve Himself, "because with God nothing shall be impossible" (Luke 1:37).' + CANNOT + ' He does not do it, because He needs no improvement. '
+  'Whatever needs to get better is not yet perfect. God says, "For I, Yehvah, do not change" (Malachi 3:6), and Joshua says, "your father who is in the heavens is perfect" (Matthew 5:48). He says "is." And who would God get His improvement from? "Who has directed the Spirit of Yehvah, or as his counselor has taught him?" (Isaiah 40:13).')
 Q(S('Romans 11:34-36'))
 P('They have this backward. They say that God is from man, and through man. Paul says that all things are from Him, and through Him, and unto Him.')
 

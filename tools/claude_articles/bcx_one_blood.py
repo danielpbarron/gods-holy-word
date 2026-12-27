@@ -64,7 +64,7 @@ H('V', 'The Last Enemy')
 P('Evolution works by death. The weak die, the strong have children, and in this way one kind of creature is supposed to turn into another. Malcolm Collins says of the bloodshed in nature,')
 Q(say('backup', 'I look at this idea of red and tooth and claw, and I think that that is the, the, the gift that God has given us that allows us to improve which is the ability to suffer and die and improve intergenerationally.',
       words=('I look at this idea of', 'suffer and die and improve intergenerationally')))
-P('And in "Tract 2" he says that ' + inl('T2', 'It was through trials read in tooth and claw that God raised us to glory', words=('It was through trials read in', 'that God raised us to glory')) + '. The Scripture does not call death a gift. It calls death an enemy, and Christ came to destroy it:')
+P('And in "Tract 2" he says that ' + inl('T2', 'It was through trials red in tooth and claw that God raised us to glory', words=('It was through trials read in', 'that God raised us to glory')) + '. The Scripture does not call death a gift. It calls death an enemy, and Christ came to destroy it:')
 Q(S('1 Corinthians 15:21-26'))
 P('Death did not raise man to glory. Man was made in glory, "in image of Gods" (Genesis 1:27), and death is what brought him down. It has a day on which it began and a man through whom it came:')
 Q(S('Romans 5:12', keep=['The initial death']))
@@ -125,7 +125,7 @@ P('Somewhere on the way from Joshua to Adam the people would have to stop and th
 P('His other reason is that Tubal-Cain worked in bronze and iron (Genesis 4:22), long before the archaeologists think that anyone could. From this he concludes that ' + inl('numbers', 'we are not talking about a literal chain of descendants here', words='talking about a literal chain of descendants') + '. This is how he reads. When Moses says one thing and the archaeologists say another, it never comes into his mind that the archaeologists could be wrong.')
 
 H('X', 'All The High Mountains')
-P('If there had been any men who did not come from Adam, that would still not help him, because of the flood. After it there was nobody left in the world but the eight who had been in the ark. Moses says of the sons of Noah, "and from these the earth was dispersed" (Genesis 9:19). So he has to do away with the flood as well. He says that it was a way of marking a new chapter in a story:')
+P('If there had been any men who did not come from Adam, that would still not help him, because of the flood. After it there was nobody left in the world but the eight who had been in the ark. Moses says of the sons of Noah, "and from these all the earth was dispersed" (Genesis 9:19). So he has to do away with the flood as well. He says that it was a way of marking a new chapter in a story:')
 Q(say('numbers', 'It, it, it wasn’t meant to be read as a real thing.', words='meant to be read as a real thing'))
 Q(say('numbers', 'Now, note the story does say it wiped out all animals. There’s just no way that’s possible.', words=('note the story does say it', 'just no way')))
 P('This is what the story does say:')

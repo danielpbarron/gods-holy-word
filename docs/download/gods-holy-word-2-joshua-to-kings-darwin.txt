@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-25 from https://holygods.org
+Generated 2026-12-26 from https://holygods.org
 File 2 of 6: Joshua to 2 Kings, Darwin Fish's translation
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -172,7 +172,7 @@ Joshua 1:14 Your women, your little ones, and your livestock shall dwell in the 
 Joshua 1:15 until Yehvah gives your brethren rest, as you; and they also possess the land which Yehvah your Gods gives to them. And you shall return to the land of your possession, and you shall possess what Moses, servant of Yehvah, gave to you over the Jordan toward the rising of the sun.”
 
 Joshua 1:16 And they answered Joshua saying, “All that you command us we will do, and to all that you send us we will go.
-Joshua 1:17 According to all that we listened to Moses, just as we listened to him. Only, Yehvah your Gods be with you, just as he was with Moses.
+Joshua 1:17 According to all that we listened to Moses, so we will listen to you. Only, Yehvah your Gods be with you, just as he was with Moses.
 Joshua 1:18 Any man who rebels against your mouth and does not hear your words to all that you have commanded him, shall be put to death. Only be strong and courageous.”
 
 Footnotes to Joshua 1 (Darwin Fish):
@@ -352,7 +352,7 @@ Footnotes to Joshua 5 (Darwin Fish):
 Web page: https://holygods.org/joshua/6/
 
 Joshua 6:1 And Jericho was shut and shut up[1] from before sons of Israel. None went out and none came in.
-Joshua 6:2 And Yehvah said to Joshua, “I have given in your hand Jericho and her king, the mighty men of valor.
+Joshua 6:2 And Yehvah said to Joshua, “See, I have given in your hand Jericho and her king, the mighty men of valor.
 Joshua 6:3 And you shall go around the city, all the men of war, surrounding the city one time. Thus, you shall do six days.
 Joshua 6:4 And seven priests shall carry seven rams' horns before the ark, and on the seventh day they shall go around the city seven times; and the priests shall blow on the horns.
 Joshua 6:5 And it shall be, in the horn of the ram dragging on in your hearing the sound of the horn, all the people shall shout a great shout, and the wall of the city shall fall beneath itself. And the people shall go up each before him.”
@@ -420,7 +420,7 @@ Joshua 7:17 And he brought the family of Judah, and he caught the family of the 
 Joshua 7:18 And he brought his house to the men and Achan, son of Carmi, son of Zabdi, son of Zerah to the tribe of Judah, was caught.[12]
 
 Joshua 7:19 And Joshua said to Achan, “My son, put, please, glory to Yehvah, Gods of Israel, and give to him thanks. And declare, please, for me, what you did. Do not hide from me.”
-Joshua 7:20 And Achan answered and said, “Truly, I have sinned against Yehvah, Gods of Israel, and according to this and according to this I have done.
+Joshua 7:20 And Achan answered Joshua and said, “Truly, I have sinned against Yehvah, Gods of Israel, and according to this and according to this I have done.
 Joshua 7:21 And I saw in the spoil a cloak of Shinar,[13] a good one,[14] and two hundred shekels of silver, and one tongue[15] of gold, its weight 50 shekels. And I desired them and took them. And behold them, hidden in the land in the midst of my tent, and the silver is beneath it.”
 
 Joshua 7:22 And Joshua sent messengers and they ran to the tent. And behold, it was hidden in his tent and the silver beneath it.
@@ -468,7 +468,7 @@ Joshua 8:11 And all the people of the war who were with him went up and drew nea
 Joshua 8:12 And he took about 5000 men and put them, an ambush, between House of God and the Ai, from sea to the city.
 Joshua 8:13 And they set the people, all the camp[4] who was from north to the city, and his rear guard[5] from sea to the city. And Joshua walked[6] that night in the midst of the valley.
 
-Joshua 8:14 And it was, when the king of the Ai saw, so they hurried and rose early and the men of the city went out to meet Israel to the battle, he and his people to the appointed place before the plain. And he did not know that an ambush was against him behind the city.
+Joshua 8:14 And it was, when the king of the Ai saw, so they hurried and rose early and the men of the city went out to meet Israel to the battle, he and all his people to the appointed place before the plain. And he did not know that an ambush was against him behind the city.
 Joshua 8:15 And Joshua and all Israel were beaten[7] before them and fled the way of the wilderness.
 Joshua 8:16 And all the people that were in the city[8] called together to pursue after them, and they pursued after Joshua and were drawn away from the city.
 Joshua 8:17 And there was not left a man in the Ai, or House of God, who did not go out after Israel. And they left the city open and pursued after Israel.
@@ -765,7 +765,7 @@ Joshua 13:7 And now, divide this land in a possession to nine of the tribes and 
 
 Joshua 13:8 With him[12] the Reubenite and the Gadite took their possession which Moses gave to them beyond the Jordan toward sunrise, just as Moses, servant of Yehvah, gave to them.
 Joshua 13:9 From Aroer which is upon the edge of brook Arnon, and the city that is in the midst of the brook, and all the plain of Medeba unto Dibon,
-Joshua 13:10 and all cities of Sihon, king of the Amorite, who reigned in Heshbon unto border of Ammon,
+Joshua 13:10 and all cities of Sihon, king of the Amorite, who reigned in Heshbon unto border of the sons of Ammon,
 Joshua 13:11 and the Gilead, and border of the Geshurite and the Maachathite, and all Mount Hermon, and all the Bashan unto Salcah,
 Joshua 13:12 all the kingdom of Og in the Bashan, who reigned in Ashtaroth and in Edrei. He was left from the remnant of the Rephaim.[13] And Moses struck them and dispossessed them.
 
@@ -1410,7 +1410,7 @@ Joshua 21:41 All the cities of the Levities among possession of sons of Israel w
 Joshua 21:42 These cities were city, city, and her open lands and around her, thus to all these cities.[21]
 
 Joshua 21:43 And Yehvah gave to Israel all the land he swore to give to their fathers, and they possessed her and dwelt in her.
-Joshua 21:44 And Yehvah gave to them rest round about, according to what he swore to their fathers, and not a man stood before them from all their enemies. All their enemies Yehvah gave in their hand.
+Joshua 21:44 And Yehvah gave to them rest round about, according to all that he swore to their fathers, and not a man stood before them from all their enemies. All their enemies Yehvah gave in their hand.
 Joshua 21:45 Not a word fell from all the good word Yehvah spoke to house of Israel. It all came in.
 
 Footnotes to Joshua 21 (Darwin Fish):
@@ -1674,7 +1674,7 @@ Footnotes to Judges 1 (Darwin Fish):
 === Judges 2 (Darwin Fish) ===
 Web page: https://holygods.org/judges/2/
 
-Judges 2:1 And messenger[1] of Yehvah went up from the Gilgal to the Weeping[2] and said, “I brought you up from Egypt and brought you to the land that I swore to your fathers and said, 'I will not break my covenant with you.
+Judges 2:1 And messenger[1] of Yehvah went up from the Gilgal to the Weeping[2] and said, “I brought you up from Egypt and brought you to the land that I swore to your fathers and said, 'I will not break my covenant with you forever.
 Judges 2:2 And you shall not cut a covenant with the inhabitants of this land. Their altars you shall tear down.' And you did not listen to my voice. What[3] is this you have done?'
 Judges 2:3 So also, I said, 'I will not drive them out from before you. And they will be to you for sides,[4] and their Gods will be to for a snare.'”
 
@@ -2054,14 +2054,14 @@ Judges 6:30 And the men of the city said to Joash, “Bring out your son and he 
 Judges 6:31 And Joash said to all who stood against him, “Will you contend for the Baal? Would you save him? Let him who contends for him be put to death by the morning. If he is Gods,[11] let him contend for himself, for his altar was torn down!”
 Judges 6:32 And he called him in that day Jerubbaal,[12] saying, “Let the Baal contend against him, because he tore down his altar.”
 
-Judges 6:33 And all Midian, and Amalek, and sons of East gathered together and camped in valley of Jezreel.
+Judges 6:33 And all Midian, and Amalek, and sons of East gathered together and crossed over and camped in valley of Jezreel.
 Judges 6:34 And spirit of Yehvah clothed[13] Gideon, and he blew in the horn. And Abiezer[14] assembled behind him.
 Judges 6:35 And he sent messengers in all Manasseh who also assembled behind him. And he sent messengers in Asher and in Zebulun and in Naphtali, and they went up to meet them.
 
 Judges 6:36 And Gideon said to the Gods, “If you[15] save Israel by my hand just as you spoke,
 Judges 6:37 behold, I put the fleece of wool on the threshing floor. If dew is upon the fleece alone and upon all the earth dry, so I will know that you will save Israel by my hand just as you said.”
 Judges 6:38 And it was so. And he arose early the next day and squeezed the fleece and dew drained out from the fleece, the bowl full of water.
-Judges 6:39 And Gideon said to the Gods, “Let not your[16] anger burn against me, and let me speak just once more. Let me test, please, only the once in the fleece. Let it be, please, dry alone, and upon all the earth let there be dew.”
+Judges 6:39 And Gideon said to the Gods, “Let not your[16] anger burn against me, and let me speak just once more. Let me test, please, only the once in the fleece. Let it be, please, dry upon the fleece alone, and upon all the earth let there be dew.”
 Judges 6:40 And the Gods, he did so in that night. And it was dry to the fleece alone, and upon all the earth was dew.
 
 Footnotes to Judges 6 (Darwin Fish):
@@ -2091,7 +2091,7 @@ Judges 7:3 And now, call please, in the ears of the people saying, 'Who is fearf
 
 Judges 7:4 And Yehvah said to Gideon, “Still the people are many. Bring them down to the water, and I will refine him[5] for you there. And it shall be, when I say to you, 'This one shall go with you,' he shall go with you. And everyone where I say to you, 'This one shall not go with you,' he shall not go.”
 Judges 7:5 And the people went down to the water. And Yehvah said to Gideon, “Everyone who laps with his tongue from the water just as the dog laps, you shall put him alone, and everyone who bows down upon his knees to drink.”
-Judges 7:6 And the number of those who lapped in their hand to their mouth was three hundred men. And the rest of the people bowed down on their knees to drink water.
+Judges 7:6 And the number of those who lapped in their hand to their mouth was three hundred men. And all the rest of the people bowed down on their knees to drink water.
 Judges 7:7 And Yehvah said to Gideon, “By the three hundred men who lapped I will save you, and I will give Midian in your hand. So, let all the people go each to his place.”
 Judges 7:8 And all the people took in their hand provision and their horns. And he sent every man of Israel each to his tent, and he retained the three hundred men. And camp of Midian was below him in the valley.
 
@@ -2275,7 +2275,7 @@ Judges 9:48 And Abimelech went up to mount Zalmon,[28] he and all the people who
 Judges 9:49 And all the people also cut each one a branch. And they went after Abimelech and set them against the stronghold. And they set on fire the stronghold above them, and so men of Shechem's tower died, about a thousand men and women.
 
 Judges 9:50 And Abimelech went to Thebez[30] and encamped against Thebez and captured her.
-Judges 9:51 And there was a strong tower in the midst of the city, and all the men and the women and the lords of the city fled there and shut themselves in. And they went up upon the top of the tower.
+Judges 9:51 And there was a strong tower in the midst of the city, and all the men and the women and all the lords of the city fled there and shut themselves in. And they went up upon the top of the tower.
 Judges 9:52 And Abimelech went unto the tower and fought against it and drew near to the entrance of the tower to burn it with fire.
 Judges 9:53 And one woman cast an upper millstone upon Abimelech's head, and it crushed his skull.
 Judges 9:54 And he quickly called to the young man carrying his things and said to him, “Draw your sword and kill me, lest they say about me, 'A woman killed him.'”[31] And his young man pierced him, and he died.
@@ -2511,7 +2511,7 @@ Web page: https://holygods.org/judges/14/
 
 Judges 14:1 And Samson went down to Timnah and saw a woman in Timnah from daughters of Philistines.
 Judges 14:2 And he went up and told his father and his mother. And he said, “I saw a woman in Timnah from daughters of Philistines. And now, get her for me for a woman.”
-Judges 14:3 And his father and his mother said to him, “There is not among daughters of your brethren and among all my people a woman that you go to take a woman from foreskinned Philistines?” And Samson said, “Get her for me, for she is right[1] in my eyes.”
+Judges 14:3 And his father and his mother said to him, “There is not among daughters of your brethren and among all my people a woman that you go to take a woman from foreskinned Philistines?” And Samson said to his father, “Get her for me, for she is right[1] in my eyes.”
 Judges 14:4 And his father and his mother did not know that it was from Yehvah, for he was seeking an occasion from Philistines. And at that time Philistines were ruling in Israel.
 
 Judges 14:5 And Samson went down, and his father and his mother, to Timnah, and they came unto vineyards of Timnah, and behold, a young lion roaring to meet him.
@@ -2626,7 +2626,7 @@ Judges 16:26 And Samson said to the boy who held his hand, “Let me rest and fe
 Judges 16:27 And the house was full of the men and the women and there were all lords of Philistines and upon the roof about three thousand men and women who were looking at the laughing of Samson.
 
 Judges 16:28 And Samson called to Yehvah and said, “Lords Yehovih,[13] remember me, please, and strengthen me, please, only this time, the Gods. And let me avenge, one vengeance for my two eyes from Philistines.”
-Judges 16:29 And Samson grasped the two middle pillars that the house was established upon, one with his right and one with his left.
+Judges 16:29 And Samson grasped the two middle pillars that the house was established upon, and he braced himself upon them, one with his right and one with his left.
 Judges 16:30 And Samson said, “Let my soul die with Philistines.” And he pushed in strength and the house fell upon the lords and upon all the people who were in it. And there were surely more who died in his death than died in his life.
 
 Judges 16:31 And his brethren went down, and all house of his father, and they carried him and brought up and buried him between Zorah and Eshtaol in grave of Rest his father. And he judged Israel twenty years.
@@ -2701,7 +2701,7 @@ Judges 18:14 And the five men who had gone to spy out the land of Lion answered 
 
 Judges 18:15 And they turned aside there and went into the house of the Levite boy, Micah's house, and they asked him how he was doing.[8]
 Judges 18:16 And the six hundred men who were from sons of Dan were girded with their weapons of war standing at the entrance of the gate.
-Judges 18:17 And the five men who had gone to spy out the land went in there to take the carved image and the ephod and the teraphim[7] and the molded image. And the priest was standing at the entrance of the gate, and the six hundred men who were girded with the weapons of war.
+Judges 18:17 And the five men who had gone to spy out the land went up, went in there to take the carved image and the ephod and the teraphim[7] and the molded image. And the priest was standing at the entrance of the gate, and the six hundred men who were girded with the weapons of war.
 Judges 18:18 And these went into Micah's house and took carved image[9] and the ephod and the teraphim and the molded image. And the priest said to them, “What are you doing?”
 
 Judges 18:19 And they said to him, “Be quiet. Put your hand upon your mouth and go with us, and be for us for a father and for a priest. Is it good, you being a priest for one man's house, or you being a priest for a tribe and for a family in Israel?”
@@ -2880,7 +2880,7 @@ Judges 21:1 And men of Israel swore in the Lookout saying, “Each from us will 
 Judges 21:2 And the people came to House of God and stayed there until the evening before the Gods. And they lifted up their voice and wept weeping greatly.
 Judges 21:3 And they said, “Why, Yehvah Gods of Israel, was this in Israel, one tribe to be lacking today from Israel?”
 
-Judges 21:4 And it was on the next day, and the people rose early and built an altar and offered burnt offerings and peace offerings.
+Judges 21:4 And it was on the next day, and the people rose early and built there an altar and offered burnt offerings and peace offerings.
 Judges 21:5 And sons of Israel said, “Who did not go up in the assembly from all tribes of Israel to Yehvah?” For the great oath was to him who did not go up to Yehvah at Lookout saying, “Dying he shall die.”
 Judges 21:6 And sons of Israel were sorry for Benjamin his brother and said, “One tribe from Israel today was cut down.”
 
@@ -3136,7 +3136,7 @@ Web page: https://holygods.org/1-samuel/1/
 1 Samuel 1:17 And Eli answered and said, “Go in peace, and Gods of Israel give your request that you have asked from him.”
 1 Samuel 1:18 And she said, “Let your maidservant find grace in your eyes.” And the woman went her way and ate, and her face was no longer sad.[21]
 
-1 Samuel 1:19 And they rose early in the morning and worshiped Yehvah. And returned and went to their house, to Height. And Elkanah knew Hannah his woman, and Yehvah remembered her.
+1 Samuel 1:19 And they rose early in the morning and worshiped before Yehvah. And returned and went to their house, to Height. And Elkanah knew Hannah his woman, and Yehvah remembered her.
 1 Samuel 1:20 And it was to the circuit of the days, so Hannah conceived and bore a son. And she called his name Samuel,[22] because she asked for him from Yehvah.
 
 1 Samuel 1:21 And the man Elkanah went up and all his house to sacrifice to Yehvah the sacrifice of the days and his vow.
@@ -3258,7 +3258,7 @@ Web page: https://holygods.org/1-samuel/3/
 1 Samuel 3:9 And Eli said to Samuel, “Go, lie down. And it shall be, if he calls to you, so you shall say, 'Speak, Yehvah, for your servant is listening.'” And Samuel went and lie down in his place.
 
 1 Samuel 3:10 And Yehvah came and stood and called as in other times, “Samuel, Samuel.” And Samuel said, “Speak, for your servant is listening.”
-1 Samuel 3:11 And Yehvah said to Samuel, “Behold, I am doing a thing in Israel that everyone who hears it his ears will tingle.[2]
+1 Samuel 3:11 And Yehvah said to Samuel, “Behold, I am doing a thing in Israel that everyone who hears it his two ears will tingle.[2]
 1 Samuel 3:12 In that day, I will raise up to Eli all that I have spoken to his house, beginning and finishing.
 1 Samuel 3:13 And I have declared to him that I am judging his house forever in the iniquity that he knows, for his sons cursed themselves; and he did not restrain[3] them.
 1 Samuel 3:14 And therefore, I swore to the house of Eli, the iniquity of the house of Eli shall not be atoned for by sacrifice or by offering forever.”
@@ -3403,7 +3403,7 @@ Web page: https://holygods.org/1-samuel/7/
 1 Samuel 7:4 And the sons of Israel put away the Baals and the Ashtaroths and served Yehvah only.
 
 1 Samuel 7:5 And Samuel said, “Gather all Israel to the Lookout,[4] and I will pray for you to Yehvah.
-1 Samuel 7:6 And they gathered to the Lookout, and drew water, and poured out before Yehvah, and fasted on that day. And they said, “We have sinned against Yehvah.” And Samuel judged the sons of Israel at the Lookout.
+1 Samuel 7:6 And they gathered to the Lookout, and drew water, and poured out before Yehvah, and fasted on that day. And they said there, “We have sinned against Yehvah.” And Samuel judged the sons of Israel at the Lookout.
 1 Samuel 7:7 And Philistines heard that the sons of Israel had gathered to the Lookout. And the lords of Philistines went up to Israel. And the sons of Israel heard and were afraid of Philistines.
 
 1 Samuel 7:8 And the sons of Israel said to Samuel, “Do not be silent from crying out to Yehvah our Gods for us, so he may save us from the hand of Philistines!”
@@ -3632,7 +3632,7 @@ Web page: https://holygods.org/1-samuel/12/
 1 Samuel 12:17 Is it not wheat harvest today? I will call to Yehvah, and he will give sounds[11] and rain. And you will know and see that your bad is much that you have done in Yehvah's eyes to ask for yourselves a king.”
 1 Samuel 12:18 And Samuel called to Yehvah, and Yehvah gave sounds and rain on that day. And all the people were very afraid of Yehvah and Samuel.
 
-1 Samuel 12:19 And the people said to Samuel, “Pray on behalf of your servants to Yehvah your Gods, and do not let us die. For we have added upon all our sins the bad to ask for us a king.”
+1 Samuel 12:19 And all the people said to Samuel, “Pray on behalf of your servants to Yehvah your Gods, and do not let us die. For we have added upon all our sins the bad to ask for us a king.”
 1 Samuel 12:20 And Samuel said to the people, “Do not fear. You have done all this bad. Yet, do not turn aside from after Yehvah and serve Yehvah in all your heart.
 1 Samuel 12:21 And do not turn aside for after the emptiness which they do not profit and do not deliver, for they are empty.
 1 Samuel 12:22 For Yehvah will not forsake his people on account of his great name. For Yehvah is pleased to make you his people for himself.
@@ -4244,7 +4244,7 @@ Footnotes to 1 Samuel 21 (Darwin Fish):
 === 1 Samuel 22 (Darwin Fish) ===
 Web page: https://holygods.org/1-samuel/22/
 
-1 Samuel 22:1 And David went and escaped to a cave of Adullam. And his brothers and all his father's house heard and went down to him there.
+1 Samuel 22:1 And David went from there and escaped to a cave of Adullam. And his brothers and all his father's house heard and went down to him there.
 1 Samuel 22:2 And everyone who was distressed, and everyone who had a creditor,[1] and everyone bitter of soul, gathered together to him, and he was over them for a leader. And they were with him, about four hundred men.
 
 1 Samuel 22:3 And David went from there to Moab's Lookout, and he said to Moab's king, “Please let my father and mother come with you until I know what Gods, he does to me.”
@@ -4298,7 +4298,7 @@ Web page: https://holygods.org/1-samuel/23/
 1 Samuel 23:1 And they declared to David, saying, “Behold, Philistines are fighting against Keilah, and the y are plundering the threshing floors.”
 1 Samuel 23:2 And David asked in Yehvah, saying, “Should I go and strike against these Philistines?” And Yehvah said to David, “Go and strike against the Philistines, and you shall save Keilah.”
 1 Samuel 23:3 And David's men said to him, “Behold, we are afraid here in Judah, and how much more when we go to Keilah to Philistines' battlelines!”
-1 Samuel 23:4 And David once again asked in Yehvah, and Yehvah answered and said, “Arise, go down to Keilah, for I will give Philistines in your hand.”
+1 Samuel 23:4 And David once again asked in Yehvah, and Yehvah answered him and said, “Arise, go down to Keilah, for I will give Philistines in your hand.”
 1 Samuel 23:5 And David and his men went to Keilah and fought against the Philistines and drove their cattle and struck them, a great slaughter. And David saved Keilah's inhabitants.
 
 1 Samuel 23:6 And it was, when Abiathar, son of Ahimelech, fled to David to Keilah, he came down with a ephod in his hand.
@@ -4412,7 +4412,7 @@ Web page: https://holygods.org/1-samuel/25/
 1 Samuel 25:19 And she said to her young men, “Pass over before me. Behold, I will come after you.” And to her man, Fool, she did not tell.
 
 1 Samuel 25:20 And it was, she rode upon the donkey and came down in cover of the hill. And behold, David and his men were coming down to meet her, and she met them.
-1 Samuel 25:21 And David said, “Surely in vain I guarded all this one has in the wilderness and nothing was missed from all that he had. And he has returned bad for good.
+1 Samuel 25:21 And David said, “Surely in vain I guarded all this one has in the wilderness and nothing was missed from all that he had. And he has returned to me bad for good.
 1 Samuel 25:22 Thus shall Gods, he do to David's enemies and thus again, if I leave from all that is his, who urinates on a wall,[18] till the morning.”
 
 1 Samuel 25:23 And Abigail saw David and hurried and went down from upon the donkey and fell to David's nostrils[19] upon her face and bowed herself to earth
@@ -4530,7 +4530,7 @@ Web page: https://holygods.org/1-samuel/27/
 1 Samuel 27:3 And David dwelt with Achish in Winepress, and his men, each his household, David and his two women, Ahinoam the Jezreelite, and Abigail, woman of Fool, the Carmelitess.[3]
 1 Samuel 27:4 And it was told to Saul that David fled to Winepress, and he did not continue to seek him.
 
-1 Samuel 27:5 And David said to Achish, “Please, if I have found favor in your eyes, let them give to me a place of the cities of the field, and I shall dwell there. And why should your servant dwell in the royal city with you?”
+1 Samuel 27:5 And David said to Achish, “Please, if I have found favor in your eyes, let them give to me a place in one of the cities of the field, and I shall dwell there. And why should your servant dwell in the royal city with you?”
 1 Samuel 27:6 And Achish gave him on that day Ziklag, therefore Ziklag has been to Judah's kings unto this day.
 1 Samuel 27:7 And the number of days that David dwelt in Philistines' field was days[4] and four months.
 
@@ -4571,7 +4571,7 @@ Web page: https://holygods.org/1-samuel/28/
 1 Samuel 28:13 And the king said to her, “Do not fear. So, what do you see?” And the woman said to Saul, “Gods,[5] I see, going up[6] from the earth?”
 1 Samuel 28:14 And he said to her, “What is his form?” And she said, “An old man is coming up wrapped with a robe.” And Saul knew that he was Samuel. And he knelt down nostrils to earth and bowed.
 
-1 Samuel 28:15 And Samuel said to Saul, “Why have you disturbed me to cause me to come up?” And Saul said, “I am very distressed, and Philistines are fighting against me. And Gods, he has turned aside from upon me and does not answer either by the hand of the prophets nor dreams. So, I have called to you to make known to me what I should do.”
+1 Samuel 28:15 And Samuel said to Saul, “Why have you disturbed me to cause me to come up?” And Saul said, “I am very distressed, and Philistines are fighting against me. And Gods, he has turned aside from upon me and does not answer me anymore either by the hand of the prophets nor dreams. So, I have called to you to make known to me what I should do.”
 1 Samuel 28:16 And Samuel said, “And why ask me? So, Yehvah has turned aside from over you, and he is your foe.[7]
 1 Samuel 28:17 And Yehvah will do for himself just as he spoke in my hand, and Yehvah will tear the kingdom from your hand and give her to your friend,[8] to David.
 1 Samuel 28:18 Because, you did not listen to Yehvah's voice, and you did not do his burning anger against Amalek. Therefore, Yehvah has done this thing to you this day.
@@ -4640,7 +4640,7 @@ Web page: https://holygods.org/1-samuel/30/
 1 Samuel 30:8 And David asked in Yehvah, saying, “Shall I pursue after this troop? Shall I overtake him?”[2] And he said to him, “Pursue, for you shall surely overtake and surely deliver.”
 
 1 Samuel 30:9 And David went, he and six hundred men who were with him. And they came to the brook Besor, and those left behind stayed.
-1 Samuel 30:10 And David, he and four hundred men, pursued, and two hundred, who were too faint to cross the brook Besor, stayed.
+1 Samuel 30:10 And David, he and four hundred men, pursued, and two hundred men, who were too faint to cross the brook Besor, stayed.
 
 1 Samuel 30:11 And they found an Egyptian man in the field, and they took him to David. And they gave to him bread, and he ate, and water to drink.
 1 Samuel 30:12 And they gave to him a piece of a cake of figs and two bunches of raisins, and he ate and his spirit returned[3] to him; for he had not eaten bread nor drank water for three days and three nights.
@@ -4750,7 +4750,7 @@ Web page: https://holygods.org/2-samuel/1/
 2 Samuel 1:21 The mountains at Gilboa, no dew and no rain upon you, nor fields of offerings. For there mighty ones' shields were cast away, Saul's shield not anointed in the oil.
 2 Samuel 1:22 From blood of slain ones, from fat of mighty ones, Jonathan's bow did not turn back, and Saul's sword did not return empty.
 2 Samuel 1:23 Saul and Jonathan were the beloved ones and the pleasant ones in their lives, and in their deaths they were not divided. They were swifter than eagles, mightier than lions.
-2 Samuel 1:24 Daughters of Israel, weep to Saul, the one who clothed you, scarlet with luxury, ornaments of gold upon your clothing.
+2 Samuel 1:24 Daughters of Israel, weep to Saul, the one who clothed you, scarlet with luxury, who put up ornaments of gold upon your clothing.
 2 Samuel 1:25 How the mighty ones have fallen in the midst of the battle. Jonathan, slain upon your high places.
 2 Samuel 1:26 Distress is to me, over you, my brother Jonathan. You were very pleasant to me. Your love was more wonderful to me than love of women.
 2 Samuel 1:27 How mighty ones have fallen, and weapons of war have perished.”
@@ -4867,7 +4867,7 @@ Web page: https://holygods.org/2-samuel/3/
 2 Samuel 3:29 May it whirl[20] upon Joab's head and to all his father's house. And from Joab's let there not be cut off a discharge and a leper and one who grabs on the spindle[21] and who falls by the sword, and lacks bread.”
 2 Samuel 3:30 And Joab and Abishai his brother killed Abner, because he killed Asahel their brother in Gibeon in the battle.
 
-2 Samuel 3:31 And David said to Joab and to all the people who were with him, “Tear your clothes and gird on sackcloth and lament for Abner.” And the king went after the coffin.
+2 Samuel 3:31 And David said to Joab and to all the people who were with him, “Tear your clothes and gird on sackcloth and lament for Abner.” And the king David went after the coffin.
 2 Samuel 3:32 And they buried Abner in Hebron. And the king lifted up his voice and wept at Abner's grave, and all the people wept.
 2 Samuel 3:33 And the king recited to Abner and said, “As the death of a fool Abner died?
 2 Samuel 3:34 Your hands were not bound. Your feet not drawn near to fetters. As falling before sons of injustice[22] you fell.” And all the people began to weep again over him.
@@ -4987,8 +4987,8 @@ Footnotes to 2 Samuel 5 (Darwin Fish):
 === 2 Samuel 6 (Darwin Fish) ===
 Web page: https://holygods.org/2-samuel/6/
 
-2 Samuel 6:1 And David gathered every chosen one in Israel, thirty thousand.
-2 Samuel 6:2 And David, and all who were with him from Judah's Lords, arose and went to bring up from there the ark of the Gods, whose name has been called, name of Yehvah of hosts, inhabiting the cherubs above him.
+2 Samuel 6:1 And David gathered again every chosen one in Israel, thirty thousand.
+2 Samuel 6:2 And David, and all the people who were with him from Judah's Lords, arose and went to bring up from there the ark of the Gods, whose name has been called, name of Yehvah of hosts, inhabiting the cherubs above him.
 2 Samuel 6:3 And they caused the ark of the Gods to ride on a new cart, and they carried it from Abinadab's house, which was on the hill. And Uzza[1] and Ahio,[2] sons of Abinadab, were driving the new cart.
 
 2 Samuel 6:4 And they carried it from Abinadab's house which was on the hill with the ark of the Gods, and Ahio went before the ark.
@@ -5000,7 +5000,7 @@ Web page: https://holygods.org/2-samuel/6/
 2 Samuel 6:9 And David feared Yehvah on that day and said, “How can Yehvah's ark come to me?”
 2 Samuel 6:10 And David was unwilling to take for himself Yehvah's ark unto David's city. And David turned it aside to Obed-Edom's[9] house, the Gittite.
 
-2 Samuel 6:11 And the ark stayed at Obed-Edom's house, the Gittite, three months. And Yehvah blessed Obed-Edom and all his house.
+2 Samuel 6:11 And the ark of Yehvah stayed at Obed-Edom's house, the Gittite, three months. And Yehvah blessed Obed-Edom and all his house.
 2 Samuel 6:12 And it was told to David the king, saying, “Yehvah has blessed Obed-Edom's house and all that he has, because of the ark of the Gods.” And David went and brought up the ark of the Gods from Obed-Edom's house to David's city in gladness.
 
 2 Samuel 6:13 And it was, when those carrying Yehvah's ark took six steps, so they sacrificed oxen and fatlings.[10]
@@ -5009,11 +5009,11 @@ Web page: https://holygods.org/2-samuel/6/
 2 Samuel 6:16 And Yehvah's ark was coming into David's city, and Michal, Saul's daughter, looked down through the window and saw David the king leaping and dancing before Yehvah; and she despised him in her heart.
 
 2 Samuel 6:17 And they brought Yehvah's ark in and placed it in his place in the midst of the tent where David pitched it. And David offered up burnt offerings and peace offerings before Yehvah.
-2 Samuel 6:18 And David finished the burnt offerings and peace offerings and blessed the people in Yehvah of hosts' name.
+2 Samuel 6:18 And David finished offering up the burnt offerings and peace offerings and blessed the people in Yehvah of hosts' name.
 2 Samuel 6:19 And he distributed to all the people, to the multitude of Israel to both man and woman to each, one loaf of bread and one eshpar[11] and one raisin cake. And all the people each went to his house.
 
 2 Samuel 6:20 And David returned to bless his house, and Michal, Saul's daughter, went out to meet David. And she said, “How Israel's king was honored today when he uncovered himself today in the eyes of maid-servants, his servants, as the uncovering of one of the empty[12] uncovers.”
-2 Samuel 6:21 And David said to Michal, “Before Yehvah, who has chosen me, instead of your father, commanding me to be ruler over Yehvah's people, over Israel. And I will play before Yehvah.
+2 Samuel 6:21 And David said to Michal, “Before Yehvah, who has chosen me, instead of your father and of all his house, commanding me to be ruler over Yehvah's people, over Israel. And I will play before Yehvah.
 2 Samuel 6:22 And I will be slighted more than this and be low in my own eyes. And with the maid-servants of whom you spoke, with them I will be honored.”
 2 Samuel 6:23 And Michal, Saul's daughter, had no child unto the day of her death.[13]
 
@@ -5206,7 +5206,7 @@ Web page: https://holygods.org/2-samuel/11/
 2 Samuel 11:11 And Uriah said to David, “The ark and Israel and Judah are dwelling in huts, and my lord Joab and my lord's servants are encamped upon the face of the field. And I, I will go in to my house to eat and to drink and to lay with my woman? Your life and the life of your soul, if I do this thing!”
 2 Samuel 11:12 And David said to Uriah, “Stay on this also today and tomorrow.[7] I will send you.” And Uriah stayed in Jerusalem on that day and the next.[8]
 
-2 Samuel 11:13 And David called for him and he ate and drank and he made him drunk.[9] And he went out in the evening to lay down in his bed with his lords' servants, and he did not go down to his house.
+2 Samuel 11:13 And David called for him and he ate before him and drank and he made him drunk.[9] And he went out in the evening to lay down in his bed with his lords' servants, and he did not go down to his house.
 2 Samuel 11:14 And it was, in the morning, so David wrote a letter to Joab and sent it in Uriah's hand.
 2 Samuel 11:15 And he wrote in the letter, saying, “Set Uriah to the forefront of the hardest battle and turn back from after him and let him be stricken and die.”
 
@@ -5323,7 +5323,7 @@ Web page: https://holygods.org/2-samuel/13/
 2 Samuel 13:18 And upon her was a full length robe,[7] for thus the daughters of the king wore the virgin robes.[8] And his servant brought her outside and bolted the door after her.
 2 Samuel 13:19 And Tamar put ashes upon her head and tore the full length robe that was upon her and put her hand upon her head and went away and cried out.
 2 Samuel 13:20 And Absalom her brother said to her, “Has Amnon your brother been with you? And now my sister, quiet down. He is your brother. Do not put this thing with your heart.” And Tamar was desolate and dwelt in Absalom her brother's house.
-2 Samuel 13:21 And David heard all these things and was very angry.
+2 Samuel 13:21 And the king David heard all these things and was very angry.
 2 Samuel 13:22 And Absalom did not speak with Amnon either bad or good, for Absalom hated Amnon; because he humiliated Tamar his sister.
 
 2 Samuel 13:23 And it was, after two full years,[9] so they were shearing for Absalom in Baal Hazor near Ephraim. And Absalom invited all the king's sons.
@@ -5397,7 +5397,7 @@ Web page: https://holygods.org/2-samuel/14/
 
 2 Samuel 14:25 And there was not in all Israel a man as handsome as Absalom, very praised. From the sole of his foot to the crown of his head, there was no blemish in him.
 2 Samuel 14:26 And when he shaved[4] his head at the end of every year (which he shaved because it was heavy upon him, so he shaved it), so the hair of his head weighed two hundred shekels, according to the stone of the king.
-2 Samuel 14:27 And to Absalom were born three sons[5] and one daughter.[6] And her name was Tamar. She was of beautiful appearance.
+2 Samuel 14:27 And to Absalom were born three sons[5] and one daughter.[6] And her name was Tamar. She was a woman of beautiful appearance.
 2 Samuel 14:28 And Absalom dwelt in Jerusalem two full years[7] and did not see the king's face.
 
 2 Samuel 14:29 And Absalom sent to Joab to send him to the king, and he was unwilling to come to him. And he sent again a second time, and he was unwilling to come.
@@ -5488,7 +5488,7 @@ Web page: https://holygods.org/2-samuel/16/
 2 Samuel 16:4 And the king said to Ziba, “Behold, all that belongs to Mephibosheth is yours.” And Ziba said to the king, “I bow. I have found favor in your eyes, my lord the king.”
 
 2 Samuel 16:5 And David the king came unto Young Men.[1] And from there came out a man from the family of Saul's house and his name was Shimei, son of Gera, coming out and continually cursing.[2]
-2 Samuel 16:6 And he threw stones at David and all the king's servants and all the people. And all the mighty men were on his right and his left.
+2 Samuel 16:6 And he threw stones at David and all the servants of the king David and all the people. And all the mighty men were on his right and his left.
 2 Samuel 16:7 And thus Shimei said in his cursing, “Go out, go out, the man of blood and the man of Belial!
 2 Samuel 16:8 Yehvah is returning upon you all the blood of Saul's house, where you have reigned instead of him. And Yehvah has given the kingdom into the hand of Absalom your son. And look at you in your bad, for you are a man of blood.”
 
@@ -5506,7 +5506,7 @@ Web page: https://holygods.org/2-samuel/16/
 2 Samuel 16:19 And the second, to whom should I serve? Should I not be before his son, just as I served before your father? So, I will be before you.”
 
 2 Samuel 16:20 And Absalom said to Ahithophel, “Give for you[6] counsel. What should we do?”
-2 Samuel 16:21 And Ahithophel said, “Go in to your father's concubines whom he set to keep the house. And all Israel will hear that you are repulsive to your father, and the hands of all who are with you will be strengthened.”
+2 Samuel 16:21 And Ahithophel said to Absalom, “Go in to your father's concubines whom he set to keep the house. And all Israel will hear that you are repulsive to your father, and the hands of all who are with you will be strengthened.”
 2 Samuel 16:22 And they pitched for Absalom the tent upon the roof, and Absalom went in to his father's concubines in the eyes of all Israel.
 2 Samuel 16:23 And Ahithophel's counsel that he gave in those days was just as he asked the word of the Gods, so was all Ahithophel's counsel both to David and to Absalom.
 
@@ -5634,7 +5634,7 @@ Web page: https://holygods.org/2-samuel/19/
 2 Samuel 19:1 [1] And it was told to Joab, “Behold, the king is weeping and mourning over Absalom.”
 2 Samuel 19:2 [1] So, the salvation on that day became to mourning for all the people, because the people heard on that day, saying, “The king is grieved over his son.”
 2 Samuel 19:3 [1] And the people on that day stole away[2] into the city, just as the humiliated people steal away in their fleeing in the battle.
-2 Samuel 19:4 [1] And the king covered his face and cried out with a loud voice, “My son, Absalom, Absalom, my son, my son.”
+2 Samuel 19:4 [1] And the king covered his face and the king cried out with a loud voice, “My son, Absalom, Absalom, my son, my son.”
 
 2 Samuel 19:5 [1] And Joab came in to the king at the house and said, “Today, you put to shame all your servants' faces who delivered your soul today, and your sons' and your daughters' soul, and your women's soul, and your concubine's soul,
 2 Samuel 19:6 [1] to love your haters and to hate your lovers. For you have declared today that you have no leaders or servants. For I know today that if Absalom lived and all of us today died, for then it would be right in your eyes.
@@ -5675,7 +5675,7 @@ Web page: https://holygods.org/2-samuel/19/
 2 Samuel 19:32 [1] And Barzillai was very old, a son of eighty years, and he supported the king in his sojourning in Two Camps, for he was a very great[5] man.
 2 Samuel 19:33 [1] And the king said to Barzillai, “You, cross over with me, and I will provide for you with me in Jerusalem.”
 2 Samuel 19:34 [1] And Barzillai said to the king, “For what are the days of years of my life that I should go up with the king to Jerusalem?
-2 Samuel 19:35 [1] I am a son of eighty years today. Do I know between good and bad? Can your servant taste what I eat and what I drink? Can I still hear the voice of male singers and female singers? So, why should your servant be for a burden to my lord the king?
+2 Samuel 19:35 [1] I am a son of eighty years today. Do I know between good and bad? Can your servant taste what I eat and what I drink? Can I still hear the voice of male singers and female singers? So, why should your servant be anymore for a burden to my lord the king?
 2 Samuel 19:36 [1] For a little your servant will cross over the Jordan with the king. So, why should the king repay me this repayment?”
 
 2 Samuel 19:37 [1] “Please, return your servant and let me die in my city with the grave of my father and my mother. And behold, your servant Chimham[6] shall cross over with my lord the king, and do for him what is good in your eyes.”
@@ -6088,7 +6088,7 @@ Web page: https://holygods.org/1-kings/1/
 
 1 Kings 1:28 And David the king answered and said, “Call for me for Bathsheba.” And she came in before the king and stood before the king.
 1 Kings 1:29 And the king swore and said, “Yehvah lives, who redeemed my soul from every distress.
-1 Kings 1:30 For just as I swore to you in Yehvah Gods of Israel, saying, 'For Solomon shall be king after me, and he shall sit on my throne instead of me.' For so I will do this day.”
+1 Kings 1:30 For just as I swore to you in Yehvah Gods of Israel, saying, 'For Solomon your son shall be king after me, and he shall sit on my throne instead of me.' For so I will do this day.”
 
 1 Kings 1:31 And Bathsheba bowed, nostrils to earth, and did homage to the king, and said, “May my lord David the king live forever.”
 1 Kings 1:32 And David the king said, “Call for me to Zadok the priest, and to Nathan the prophet, and to Benaiah son of Jehoiada.” And they came in before the king.
@@ -6267,7 +6267,7 @@ Web page: https://holygods.org/1-kings/4/
 1 Kings 4:9 Son of Deker in Makaz[13] and in Shaalbim and House of Sun and Elon House of Hanan,[14]
 1 Kings 4:10 Son of Kindness[15] in Arubboth,[16] to him were Sochoh and all Hepher's land,
 1 Kings 4:11 Son of Abinadab, every height of Dor (Taphath,[17] daughter of Solomon, was to him for a woman),
-1 Kings 4:12 Baana,[18] son of Ahilud, Taanach and Megiddo and all of House of Shean which is by Zaretan below Jezreel, from House of Shean unto Abel Meholah unto Jokmeam,[19]
+1 Kings 4:12 Baana,[18] son of Ahilud, Taanach and Megiddo and all of House of Shean which is by Zaretan below Jezreel, from House of Shean unto Abel Meholah unto beyond Jokmeam,[19]
 1 Kings 4:13 Son of Man[20] in Gilead Heights,[21] to him were villages of Jair, Son of Manasseh, that were in Gilead, to him were Argob's territory which is in the Bashan, sixty large cities with wall and bronze bar.
 1 Kings 4:14 Ahinadab,[22] son of Iddo,[23] to Two Camps,
 1 Kings 4:15 Ahimaaz in Naphtali (he also took Basemath, Solomon's daughter, for a woman),
@@ -6277,7 +6277,7 @@ Web page: https://holygods.org/1-kings/4/
 1 Kings 4:19 Man,[27] son of Uri, in Gilead's land, land of Sihon king of the Amorite and Og king of the Bashan, and one garrison[28] that was in the land.
 
 1 Kings 4:20 Judah and Israel were many, as numerous as the sand that is by the sea for multitude, eating and drinking and rejoicing.[29]
-1 Kings 4:21 [30] And Solomon was ruling in all the kingdoms from the river,[31] land of Philistines, and unto Egypt's border, tribute and workers with Solomon all days of his life.
+1 Kings 4:21 [30] And Solomon was ruling in all the kingdoms from the river,[31] land of Philistines, and unto Egypt's border, bringing tribute and workers with Solomon all days of his life.
 
 1 Kings 4:22 [30] And Solomon's bread for one day was thirty kors[32] of fine flour and sixty kors of meal,
 1 Kings 4:23 [30] ten fattened cattle, and twenty pastured cattle, and a hundred sheep, besides deer, and gazelle, and roebuck, and fattened fowl.
@@ -6289,7 +6289,7 @@ Web page: https://holygods.org/1-kings/4/
 1 Kings 4:28 [30] And, the barley and the straw for the horses and for the steeds they brought to the place that was there, each according to his judgment.
 
 1 Kings 4:29 [30] And Gods, he gave to Solomon very much wisdom and understanding and breadth of heart as the sand that is upon the seashore.
-1 Kings 4:30 [30] And Solomon's wisdom was greater than all sons of East and all of Egypt's wisdom.
+1 Kings 4:30 [30] And Solomon's wisdom was greater than the wisdom of all sons of East and all of Egypt's wisdom.
 1 Kings 4:31 [30] And he was wiser than all the Adam,[35] than Ethan[36] the Ezrahite,[37] and Heman,[38] and Chalcol,[39] and Darda,[40] sons of Mahol.[41] And his name was in all the nations roundabout.
 
 1 Kings 4:32 [30] And he spoke three thousand proverbs, and his songs were one thousand and five.
@@ -6358,7 +6358,7 @@ Web page: https://holygods.org/1-kings/5/
 1 Kings 5:11 [1] And Solomon gave Hiram twenty thousand kors of wheat, food for his house, and twenty kors of pressed oil. Thus Solomon was giving to Hiram year by year.
 1 Kings 5:12 [1] And Yehvah gave wisdom to Solomon, just as he spoke to him. And there was peace between Hiram and Solomon, and the two of them cut a covenant.
 
-1 Kings 5:13 [1] And Solomon brought up forced labor from all Israel, and the forced labor was thirty thousand men.
+1 Kings 5:13 [1] And the king Solomon brought up forced labor from all Israel, and the forced labor was thirty thousand men.
 1 Kings 5:14 [1] And he sent them to Lebanon, ten thousand changes in the month. They were a month in Lebanon, two months in his house. And Adoniram was over the forced labor.
 1 Kings 5:15 [1] And to Solomon were seventy thousand burden bearers and eighty thousand stonemasons in the mountain,
 1 Kings 5:16 [1] apart from the leaders of the officers for Solomon who were over the work, three thousand, and three hundred of the ones ruling among the people, the ones doing the work.
@@ -6608,7 +6608,7 @@ Web page: https://holygods.org/1-kings/8/
 1 Kings 8:45 so hear in the heavens their prayer and their supplication, and do their judgment.”[7]
 
 1 Kings 8:46 “When they sin against you (for there is no man that does not sin), and you are angry against them, and you give them up before an enemy, and their captors take them captive to the land of the enemy, distant or near,
-1 Kings 8:47 and they turn back to their heart in the land there where they are held captive, and they turn to you in the land of their captors, saying, 'We have sinned and committed iniquity. We have committed wickedness.'
+1 Kings 8:47 and they turn back to their heart in the land there where they are held captive, and they turn and plead to you in the land of their captors, saying, 'We have sinned and committed iniquity. We have committed wickedness.'
 1 Kings 8:48 And they turn to you in all their heart and in all their soul in their enemies' land where they took them captive, and they pray to you toward their land which you gave to their fathers, the city that you have chosen, and the house that I have built for your name,
 1 Kings 8:49 so hear their prayer and their supplication in the heavens, your fixed dwelling place, and do their judgment.
 1 Kings 8:50 And forgive your people who have sinned against you, and all their transgressions that they have transgressed against you. And give them to mercies before their captors, so they have mercy on them.”
@@ -7359,7 +7359,7 @@ Web page: https://holygods.org/1-kings/20/
 1 Kings 20:3 And he said to him, “Thus Ben-Hadad said, 'Your silver and your gold are mine, and your women and your sons, the good ones, are mine.'”
 1 Kings 20:4 And Israel's king answered and said, “According to your word, my lord the king, I am yours and all that I have.”
 
-1 Kings 20:5 And the messengers returned and said, “Thus said Ben-Hadad, 'Surely, I sent to you saying, “Your silver and your gold and your women and your sons you will give to me.”
+1 Kings 20:5 And the messengers returned and said, “Thus said Ben-Hadad, saying, 'Surely, I sent to you saying, “Your silver and your gold and your women and your sons you will give to me.”
 1 Kings 20:6 But about this time tomorrow, I will send my servants to you, and they will search through your house and your servants' houses. And it shall be, every desirable thing of your eyes they will put in their hand and take it.'”
 
 1 Kings 20:7 And Israel's king called for all the elders of the land and said, “Please know and see, for this one is seeking trouble.[1] For he sent to me for my women, and for my sons, and for my silver, and for my gold, and I did not withhold from him.”
@@ -7606,7 +7606,7 @@ Web page: https://holygods.org/2-kings/1/
 2 Kings 1:6 And they said to him, “A man came up to meet us and said to us, 'Go, return to the king who sent you and speak to him, “Thus Yehvah said, 'Is it because there is no Gods in Israel you sent to seek in Baal-Zebub, Gods of Ekron? Therefore, the bed which you went up there, you shall not come down from it. For you will surely die.'”'”
 
 2 Kings 1:7 And he spoke to them, “What judgment[5] was the man who went up to meet you and spoke to you these words?”
-2 Kings 1:8 And they said to him, “An owner of hair[6] and a leather belt girded on his loins.” And he said, “He is Elijah the Tishbite.”
+2 Kings 1:8 And they said to him, “A man, an owner of hair[6] and a leather belt girded on his loins.” And he said, “He is Elijah the Tishbite.”
 2 Kings 1:9 And he sent to him a ruler of fifty and his fifty, and he went up to him, and behold, he was sitting upon the top of the mountain. And he spoke to him, “Man of the Gods, the king said, 'Come down.'”
 2 Kings 1:10 And Elijahu answered and spoke to the ruler of the fifty, “And if I am a man of Gods, may fire come down from the heavens and consume you and your fifty.” And fire came down from the heavens and consumed him and his fifty.
 
@@ -8519,7 +8519,7 @@ Web page: https://holygods.org/2-kings/18/
 2 Kings 18:11 And Assyria's king exiled Israel to Assyria, and he placed them in Halah, and in Habor, River of Gozan, and cities of Media.
 2 Kings 18:12 Because, they did not listen to the voice of Yehvah their Gods, and they passed over his covenant with all that he commanded Moses, Yehvah's servant. So, they did not listen, and they did not do.
 
-2 Kings 18:13 And in the fourteenth year to Hezekiah, Sennacherib,[3] king of Assyria, came up against all of the fortified cities of Judah and seized them.
+2 Kings 18:13 And in the fourteenth year to king Hezekiah, Sennacherib,[3] king of Assyria, came up against all of the fortified cities of Judah and seized them.
 2 Kings 18:14 And Hezekiah, king of Judah, sent to Assyria's king at Lachish, saying, “I have sinned. Return from against me, with which you put upon me I will bear.” So, Assyria's king put upon Hezekiah, king of Judah, three hundred talents of silver, and thirty talents of gold.
 2 Kings 18:15 And Hezekiah gave all the silver that was found in Yehvah's house and in the treasuries of the king's house.
 
@@ -8622,7 +8622,7 @@ Web page: https://holygods.org/2-kings/19/
 2 Kings 19:35 And it was, on that night, and Yehvah's messenger went out and struck in Assyria's camp one hundred and eighty five thousand. And in the early morning they arose, and behold, all of them, dead corpses.
 2 Kings 19:36 And Sennacherib, king of Assyria, set out and went and returned and dwelt in Nineveh.
 
-2 Kings 19:37 And it was, he was worshiping in house of Nisroch[16] his gods, and Adrammelech and Sharezer[17] his sons[18] struck him with the sword. And they escaped to the land of Ararat. And Esar-Haddon[19] reigned in his place.
+2 Kings 19:37 And it was, he was worshiping in house of Nisroch[16] his gods, and Adrammelech and Sharezer[17] his sons[18] struck him with the sword. And they escaped to the land of Ararat. And Esar-Haddon[19] his son reigned in his place.
 
 Footnotes to 2 Kings 19 (Darwin Fish):
 [1] (2 Kings 19:2) יְשַׁעְיָהוּ (yesha`yâhu) “Isaiahu” (= salvation of Yah) – found about 53 times in OT. There is also with this same name a son of Jeduthun in 1 Chronicles 25:3, 15 (NKJV “Jeshaiah”; DARBY “Isaiah”), and a Levite in 1 Chronicles 26:25 (NKJV “Jeshaiah”; DARBY “Isaiah”). See also footnote for Jeshaiah in 1 Chronicles 3:21.
@@ -8696,7 +8696,7 @@ Web page: https://holygods.org/2-kings/21/
 
 2 Kings 21:9 And they did not listen. And Manasseh caused them to wander to do the bad more than the nations who Yehvah exterminated from before Israel's sons.
 2 Kings 21:10 And Yehvah spoke by the hand of his servants the prophets, saying,
-2 Kings 21:11 “Because of what Manasseh king of Judah has done, these abominations, doing worse than all what all the Amorites did who were before him, and causing Judah to sin with idols,
+2 Kings 21:11 “Because of what Manasseh king of Judah has done, these abominations, doing worse than all what all the Amorites did who were before him, and causing Judah also to sin with his idols,
 2 Kings 21:12 therefore, thus Yehvah Gods of Israel said, 'Behold, I am bringing bad upon Jerusalem and Judah, that whoever hears of it both his ears will tingle.
 2 Kings 21:13 I will stretch out over Jerusalem a line of Samaria and a level of Ahab's house, and I will wipe out Jerusalem, just as he wipes out the dish. He wipes out the dish and turns it upside down.
 2 Kings 21:14 And I will forsake the remnant of my inheritance and give them into the hand of their enemies. And they will be for booty and plunder for all their enemies.
@@ -8794,7 +8794,7 @@ Web page: https://holygods.org/2-kings/23/
 2 Kings 23:17 And he said, “What is this marker[7] that I see?” And the men of the city said to him, “The grave of the man of Gods who came from Judah and proclaimed these things that you did upon the altar of House of God.”
 2 Kings 23:18 And he said, “Let him rest to himself. Let no man disturb his bones.” And they let his bones be with the bones of the prophet who came from Samaria.
 
-2 Kings 23:19 And also, all the houses of the high places that were in the cities of Samaria that Judah's kings made to provoke to anger, Josiah took away. And he did to them according to the works that he did in House of God.
+2 Kings 23:19 And also, all the houses of the high places that were in the cities of Samaria that Judah's kings made to provoke to anger, Josiah took away. And he did to them according to all the works that he did in House of God.
 2 Kings 23:20 And he slaughtered all the priests of the high places that were there upon the altars, and he burned human[6] bones upon them, and returned to Jerusalem.
 
 2 Kings 23:21 And the king commanded all the people, saying, “Do the passover to Yehvah your Gods as it is written upon the book of this covenant.”
@@ -8861,7 +8861,7 @@ Web page: https://holygods.org/2-kings/24/
 2 Kings 24:12 And Jehoiachin king of Judah went out unto Babel's king, he, and his mother, and his servants, and his leaders, and his eunuchs, and Babel's king took him in eighth year of his reign.
 2 Kings 24:13 And he brought from there all treasuries of Yehvah's house, and the treasuries of the king's house, and cut up all the vessels of gold that Solomon Israel's king made in Yehvah's temple, just as Yehvah spoke.
 
-2 Kings 24:14 And he exiled all of Jerusalem, and all the leaders, and the mighty men of valor, ten thousand exiles, and all the craftsmen and the smiths. None remained, except the poor of the people of the land.
+2 Kings 24:14 And he exiled all of Jerusalem, and all the leaders, and all the mighty men of valor, ten thousand exiles, and all the craftsmen and the smiths. None remained, except the poor of the people of the land.
 2 Kings 24:15 And he exiled Jehoiachin to Babel, and the king's mother, and the kings women, and his eunuchs, and the fools[5] of the land, he brought exiles from Jerusalem to Babel.
 2 Kings 24:16 And all the men of valor,[6] seven thousand, and the craftsmen, and the smiths, one thousand, and mighty doers of war, so Babel's king brought them exiles to Babel.
 
@@ -8902,7 +8902,7 @@ Web page: https://holygods.org/2-kings/25/
 2 Kings 25:13 And the pillars of bronze, that of Yehvah's house, and the bases, and the sea of bronze that was in Yehvah's house Chaldeans broke in pieces and carried their bronze to Babel.
 2 Kings 25:14 And the pots, and the shovels, and the trimmers, and the pans, and all the vessels of bronze that they ministered with them, they took.
 2 Kings 25:15 And the fire-pans, and the bowls which were of gold gold[4] and silver silver,[5] captain of guards took.
-2 Kings 25:16 The pillars, the one sea, and the bases that Solomon made for Yehvah's house, there was no weight[6] to the bronze of all these vessels.
+2 Kings 25:16 The two pillars, the one sea, and the bases that Solomon made for Yehvah's house, there was no weight[6] to the bronze of all these vessels.
 2 Kings 25:17 Eighteen cubits high was the one pillar, and the capital upon it was bronze. And the height of the capital was three cubits. And the lattice, and the pomegranates upon the capital roundabout was all bronze. And like these was the second pillar upon the lattice.[7]
 
 2 Kings 25:18 And captain of guards took Seraiah the head priest, and Zephaniahu[8] a second priest, and the three keepers of the threshold.

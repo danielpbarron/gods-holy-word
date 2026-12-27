@@ -132,6 +132,7 @@ CLAUDE_LIST = {'False Churches': [('../claude/api-bible/', 'American Bible Socie
                                   ('../claude/orthodoxy/', 'Eastern Orthodoxy'), ('../claude/greek-orthodoxy/', 'Greek Orthodoxy')],
                'False Teachers': [('../claude/piper/', 'John Piper'),
                                   ('../claude/rob-mccoy/', 'Rob McCoy'),
+                                  ('../claude/swindoll/', 'Chuck Swindoll'), ('../claude/tbn/', 'TBN'), ('../claude/cbn/', 'CBN'),   # named in the tract
                                   ('../claude/godlogic/', 'GodLogic'),   # an ordained minister, though no pastor
                                   (FS + 'calvin-robinson/', 'Calvin Robinson'), (FS + 'curt-thomas/', 'Curt D. Thomas'),
                                   (FS + 'garland-hunt/', 'Garland Hunt'), (FS + 'gerald-johnson/', 'Gerald Johnson'),
