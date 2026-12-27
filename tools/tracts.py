@@ -1689,6 +1689,29 @@ footer{background:#2a120c;color:#f6e6c0;--b:#fff}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 42. Under the water, at /tract/shark/ (Daniel 2026-12-27: "please make a “jaws (film)” themed tract"): a sunny beach with a fin off it; then the page
+# sinks through the water to the dark. Our own art, nothing from the film; no swimmer, no blood. Drawings in tract_shark.py.
+import tract_shark as sk
+LIB={}
+layers=bands([dstrip(sk.below(),340),dstrip(sk.chase(),340),dstrip(sk.wreck(),340),dstrip(sk.deep(),340)],{'christmas-is-a-lie':dstrip(sk.minnows(),180),'he-is-holy-gods':dstrip(sk.gloom(),180)})
+umb=lambda x,y,s,a,b,t:hp(sk.brolly(a,b,t),x,y,s)
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+sk.DEFS+'</defs>'+sk.sun(640,196,58)+sk.wave(300,sk.NAVY,3,660,x0=-1300,x1=2200)+hp(sk.boat(),610,322,.62)+hp(sk.boat(),-420,322,.6)+hp(sk.boat(),1500,322,.6,-1)+sk.wave(320,sk.SEA,1,660,x0=-1300,x1=2200)+hp(sk.fin(),330,392,1.0)+hp(sk.fin(),1130,386,.7)+sk.wave(372,'#2f97a3',2,660,e=sk.AQUA,x0=-1300,x1=2200)+sk.wave(410,sk.AQUA,5,660,e=sk.FOAM,x0=-1300,x1=2200)
+  +sk.P(sk.SAND,'M-1300 470Q-300 430 450 462T2200 450V660H-1300Z')+sk.L('M-1300 470Q-300 430 450 462T2200 450',sk.FOAM,11)+umb(270,630,1.25,sk.RED,sk.FOAM,-9)+hp(sk.chair(),386,634,1.1)+hp(sk.tower(),620,612,1.0)+umb(820,630,1.2,sk.NAVY,sk.YELLOW,8)+umb(40,624,1.2,sk.ORANGE,sk.FOAM,-6)+umb(1080,628,1.2,sk.YELLOW,sk.RED,-7)+hp(sk.chair(sk.NAVY),1200,634,1.1)+umb(-220,628,1.2,sk.NAVY,sk.FOAM,7)+hp(sk.chair(sk.RED),-100,634,1.1)+umb(1360,628,1.2,sk.RED,sk.FOAM,9)+umb(-520,628,1.2,sk.RED,sk.YELLOW,-7)+umb(1640,628,1.2,sk.ORANGE,sk.FOAM,-7)+umb(-820,628,1.2,sk.ORANGE,sk.FOAM,7)
+  +''.join(hp(sk.gull(),x,y,s) for x,y,s in ((310,190,.9),(390,232,.7),(90,210,.8),(1010,190,.9),(-240,200,.9),(1320,230,.8)))+'</svg>')
+page('shark','family=Bowlby+One&family=Karla:ital,wght@0,400;0,800;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{--bw:800;background:#06121d;color:#0b1c2c;font:400 17.500px/1.48 Karla,Arial,sans-serif}
+header{background:linear-gradient(#e8742f,#f08a3c 25%,#f7c15e 62%);padding-top:4svh}
+h1{font:400 min(23.500vw,13.500svh)/.92 "Bowlby One",Impact,sans-serif;letter-spacing:-.02em;color:#fbf5de;-webkit-text-stroke:.1em #0b1c2c;paint-order:stroke fill;text-shadow:.045em .06em 0 #0b1c2c}
+.say{background:#0b1c2c;color:#fbf5de;--b:#ffd766;border-radius:8px}
+.lay{--b:#0b1c2c}.l0{background:#c9ebe4;--h:#b3261a}.l1{background:#7fc8c5;--h:#0b1c2c}.l2{background:#134a63;color:#e8f6f2;--h:#ffd766;--b:#fff}.l3{background:#06121d;color:#dcebec;--h:#ff7a5c;--b:#fff}
+h2{font:400 clamp(22px,6.100vw,29px)/1.12 "Bowlby One",Impact,sans-serif}h2::after{content:"";display:block;width:120px;height:12px;margin-top:9px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12'%3E%3Cpath fill='none' stroke='%23000' stroke-width='4' d='M-2 2Q6 14 12 4Q18 14 26 2'/%3E%3C/svg%3E") repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12'%3E%3Cpath fill='none' stroke='%23000' stroke-width='4' d='M-2 2Q6 14 12 4Q18 14 26 2'/%3E%3C/svg%3E") repeat-x}
+.plain{background:#fbf5de;color:#0b1c2c;--b:#b3261a;border:4px solid #0b1c2c;border-radius:10px;box-shadow:0 8px 0 #0b1c2c}
+#beware{background:#f4c13d;color:#0b1c2c;--b:#0b1c2c;border:6px solid #0b1c2c;border-radius:12px;box-shadow:0 0 0 4px #f4c13d}#beware h2{font-size:clamp(46px,14.500vw,150px);color:#d8392b;-webkit-text-stroke:.09em #0b1c2c;paint-order:stroke fill}#beware h2::after{content:none}
+footer{background:#030a12;color:#dcebec;--b:#fff}
+@media(min-width:860px){body{font-size:18.500px}h1{font-size:min(10.600vw,19svh);line-height:1}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
