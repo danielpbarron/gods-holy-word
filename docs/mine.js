@@ -8,6 +8,10 @@
 // - Named groups (Daniel 2026-12-27: "a new group called dec 27 bible study"): while a group is chosen, everything saved goes
 //   into it. The groups are in "ghw-mine-groups" ([{id, name, t}]), the chosen one's id in "ghw-mine-group", and an item
 //   has the ids of its groups in g, so it can be in several or none. All of them show on the pages, whichever is chosen.
+// - One group can be sent to someone else as a file, who adds it to their own notes (Daniel 2026-12-27). The file is like a
+//   backup of that group alone, with share: 1; it never tells of the sender's other groups. Adding it changes nothing that the
+//   reader already has: a group of another person with a name already taken gets a number, and only the very same group
+//   (its id) is added to, so a newer file of it brings what is new.
 // - Whatever is deleted can be had back (Daniel 2026-12-27, who had deleted his notes by accident): an Undo button shows for a
 //   while, and "Recently deleted" at the end of My Notes keeps it for 30 days, in "ghw-mine-gone" ([{id, at, x: the item}]).
 // Saved places are found again by their words (with the words around them), like share.js's links.
@@ -617,8 +621,57 @@
 
   // ---------- "My Notes": the list of everything saved, on the home page ----------
   const panel = document.querySelector('.mine-home');   // null on every other page
-  let tab = 'all', view = cur() ? cur().id : '', form = '', said = '';      // the kind and the group shown ('' is everything); form: new, rename, delete or pick; gone (what was deleted) or empty (asking whether to delete it for good)
+  let tab = 'all', view = cur() ? cur().id : '', form = '', said = '', news = '';      // the kind and the group shown ('' is everything); form: new, rename, delete, send or pick; news is said at the top, said at the bottom; gone (what was deleted) or empty (asking whether to delete it for good)
   function snippet(s, n) { s = s.replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n).replace(/\s\S*$/, '') + '…' : s; }
+  // A file may come from another person, so only what a saved thing is made of is taken from it, each part of the right kind
+  const str = (v, n = 20000) => typeof v === 'string' ? v.slice(0, n) : '';
+  const okId = v => typeof v === 'string' && /^[\w-]{1,60}$/.test(v);
+  function clean(x) {
+    if (!x || !okId(x.id) || !['p', 'b', 'h'].includes(x.k) || !str(x.u)) return null;
+    const it = {id: x.id, k: x.k, u: str(x.u), ti: str(x.ti), t: +x.t || Date.now()};
+    if (x.k !== 'p') {
+      if (!x.q || !str(x.q.x)) return null;
+      Object.assign(it, {q: {x: str(x.q.x, 1e6), pre: str(x.q.pre), suf: str(x.q.suf), o: +x.q.o || 0}, d: str(x.d, 1e6), ref: str(x.ref), v: /^\d+[\w-]*$/.test(x.v) ? String(x.v) : null});
+      if (x.k === 'h') it.c = /^[ypbon]$/.test(x.c) ? x.c : 'y';
+      if (x.og) it.og = 1;
+    }
+    if (str(x.n).trim()) it.n = str(x.n, 1e6);
+    if (Array.isArray(x.g)) it.g = x.g.filter(okId);
+    return it;
+  }
+  const cleanGroups = a => (Array.isArray(a) ? a : []).filter(g => g && okId(g.id) && str(g.name).trim()).map(g => ({id: g.id, name: str(g.name, 80).replace(/\s+/g, ' ').trim(), t: +g.t || Date.now()}));
+  const many = n => `${n} saved thing${n === 1 ? '' : 's'}`;
+  // the file of one group: [file, how many things are in it]
+  function groupFile(g) {
+    const items = all().filter(x => inGroup(x, g.id)).map(x => Object.assign({}, x, {g: [g.id]}));
+    const name = g.name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'group';
+    return new File([JSON.stringify({site: 'holygods.org', share: 1, saved: new Date().toISOString(), groups: [g], items}, null, 1)], `holygods-${name}.json`, {type: 'application/json'});
+  }
+  // only where the device can hand a file to other apps (phones mostly); everywhere else it is downloaded
+  const canSend = f => { try { return !!(navigator.canShare && navigator.canShare({files: [f]})); } catch (e) { return false; } };
+  function download(blob, name) {
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  }
+  // someone's group added to this reader's notes; what it did, in words
+  function takeGroup(g, items) {
+    const old = groups(), had = old.find(x => x.id === g.id), have = all(), byId = new Map(have.map(x => [x.id, x]));
+    let name = g.name, n = 2, add = 0, longer = 0;
+    while (!had && old.some(x => sameName(x.name, name))) name = `${g.name} (${n++})`;
+    // own: the reader had it before, in no group, so it stays when the group is deleted with its notes
+    for (const x of items) {
+      const id = g.id; let mine = byId.get(x.id);
+      if (mine && x.n && !(mine.n || '').includes(x.n)) { mine.n = !mine.n || x.n.includes(mine.n) ? x.n : mine.n + '\n\n' + x.n; longer++; }
+      // a page has one bookmark: the reader's own goes into the group too
+      if (!mine && x.k === 'p') mine = have.find(i => i.k === 'p' && i.u === x.u);
+      if (mine) { if (!inGroup(mine, id)) { if (!mine.g) mine.own = 1; mine.g = (mine.g || []).concat(id); add++; } }
+      else { x.g = [id]; have.push(x); byId.set(x.id, x); add++; }
+    }
+    if (!had && !save(old.concat({id: g.id, name, t: Date.now()}), GROUPS)) return '';
+    if (!save(have)) { if (!had) save(old, GROUPS); return ''; }
+    view = g.id; tab = 'all'; form = '';
+    return !had ? `Added the group “${name}” with ${many(add)}.` : add ? `Added ${many(add)} to “${had.name}”.` : longer ? `Brought “${had.name}” up to date.` : `You already have everything in “${had.name}”.`;
+  }
   // things under the names of their pages, in the order they come in
   function byPage(xs, one) {
     const pages = new Map(); xs.forEach(x => { if (!pages.has(x.u)) pages.set(x.u, []); pages.get(x.u).push(x); });
@@ -649,28 +702,31 @@
     const list = shown.length ? byPage(shown, x => row(x, pick ? 'pick' : view, g && inGroup(x, g.id)))
       : `<p class="empty">${items.length ? 'Nothing here yet.' : g && every.length ? 'This group is empty. ' + (now && now.id === g.id ? 'What you save from now on goes into it.' : '') : 'Select any words in Scripture or an article to highlight them, write a note on them, or bookmark that line. Use the bookmark button above a page\u2019s title to save the whole page.'}</p>`;
     const bar = gs.length ? `<select aria-label="Group">${[['', 'Everything', every.length], ...gs.map(x => [x.id, x.name, every.filter(i => inGroup(i, x.id)).length])].map(([id, n, k]) => `<option value="${esc(id)}"${id === view ? ' selected' : ''}>${esc(n)} (${k})</option>`).join('')}</select>` : '';
-    const top = form === 'new' ? nameForm('makegroup', '', 'Make group') + btn('noform', 'Cancel')
+    const addFile = '<label class="btn">Add a group file<input type="file" accept="application/json,.json" hidden></label>';
+    const file = form === 'send' ? groupFile(g) : null;
+    const top = form === 'new' ? nameForm('makegroup', '', 'Make group') + addFile + btn('noform', 'Cancel')
+      : form === 'send' ? `<p>This makes a file of “${esc(g.name)}” with ${many(items.length)}, your notes included. Whoever you send it to opens holygods.org, taps “Add a group file” under My Notes and picks the file.</p>${canSend(file) ? btn('sendfile', 'Share file', ' sv') : ''}${btn('savefile', 'Download file', canSend(file) ? '' : ' sv')}${btn('noform', 'Done')}`
       : form === 'rename' ? nameForm('namegroup', g.name, 'Save name') + btn('noform', 'Cancel')
-      : form === 'delete' ? `<p>Delete the group “${esc(g.name)}”? Only the group goes. What is in it stays under Everything.</p>${btn('dropgroup', 'Delete group', ' del')}${btn('noform', 'Keep it')}`
+      : form === 'delete' ? `<p>Delete the group “${esc(g.name)}”? What is in it stays under Everything, unless you delete its notes too. (Those in another group too, and those you had before you added the group, are kept.)</p>${btn('dropgroup', 'Delete group', ' del')}${items.length ? btn('dropall', 'Delete its notes too', ' del') : ''}${btn('noform', 'Keep it')}`
       : pick ? `<p>Tap what belongs in “${esc(g.name)}”.</p>${btn('noform', 'Done', ' sv')}`
-      : bar + btn('new', 'New group') + (g ? btn('pick', 'Add saved notes') + btn('rename', 'Rename') + btn('delete', 'Delete') : '');
+      : bar + btn('new', 'New group') + (g ? btn('pick', 'Add saved notes') + (items.length ? btn('send', 'Share group') : '') + btn('rename', 'Rename') + btn('delete', 'Delete') : addFile);
     // where new things go, said wherever it matters
     const ln = (act, label) => `<button type="button" class="ln" data-act="${act}">${label}</button>`;
     const lost = gone().length;
     const goes = form ? '' : now ? `<p class="now">New notes, highlights and bookmarks go into ${g && g.id === now.id ? 'this group' : `“${esc(now.name)}”`}. ${g && g.id !== now.id ? ln('here', 'Use this group instead') : ln('stop', 'Stop')}</p>`
       : g ? `<p class="now">${ln('here', 'Save new notes in this group')}</p>` : '';
     panel.innerHTML = `<h2>My Notes</h2>
-      <div class="grp">${top}</div>${goes}
+      ${news ? `<p class="now news" role="status">${esc(news)}</p>` : ''}<div class="grp">${top}</div>${goes}
       <div class="tabs" role="tablist">${tabs}</div><div class="list">${list}</div>${lost && !form ? `<p class="now">${ln('gone', `Recently deleted (${lost})`)}</p>` : ''}
       <div class="ft"><button type="button" class="btn" data-act="export"${every.length || gs.length ? '' : ' disabled'}>Download backup</button><label class="btn">Restore backup<input type="file" accept="application/json,.json" hidden></label><span class="msg" aria-live="polite">${esc(said)}</span></div>
       <p class="priv">Your bookmarks, highlights and notes are saved only in this browser on this device. No one else can see them. To keep them safe or move them to another device, download a backup.</p>`;
-    said = '';
+    said = news = '';
     const inp = panel.querySelector('.gnew input'); if (inp) { inp.focus(); inp.select(); }
   }
   // the buttons about groups; true when it was one of them
   function groupAct(act) {
     const name = () => panel.querySelector('.gnew input').value;
-    if (['new', 'rename', 'delete', 'pick'].includes(act)) { form = act; if (act === 'pick') tab = 'all'; }
+    if (['new', 'rename', 'delete', 'pick', 'send'].includes(act)) { form = act; if (act === 'pick') tab = 'all'; }
     else if (act === 'gone' || act === 'empty') form = act;
     else if (act === 'emptybin') { setBin([]); hideUndo(); }
     else if (act === 'noform') form = '';
@@ -681,8 +737,14 @@
       if (a.some(g => g.id !== view && sameName(g.name, n))) said = 'Another group already has that name.';
       else { a.find(g => g.id === view).name = n; save(a, GROUPS); form = ''; }
     }
-    else if (act === 'dropgroup') {
+    else if (act === 'savefile') { const f = groupFile(groupOf(view)); download(f, f.name); return true; }
+    else if (act === 'sendfile') { const f = groupFile(groupOf(view)); navigator.share({files: [f]}).catch(e => { if (e.name !== 'AbortError') download(f, f.name); }); return true; }
+    else if (act === 'dropgroup' || act === 'dropall') {
       const id = view;
+      if (act === 'dropall') {
+        const out = all().filter(x => inGroup(x, id) && x.g.length === 1 && !x.own), ids = new Set(out.map(x => x.id));
+        if (out.length && save(all().filter(x => !ids.has(x.id)))) { setBin(out.map(x => ({id: newId(), at: Date.now(), x})).concat(bin())); news = `Deleted the group and ${many(out.length)}. They are under Recently deleted for ${DAYS} days.`; }
+      }
       if (save(groups().filter(g => g.id !== id), GROUPS)) { save(all().map(x => { if (x.g) { x.g = x.g.filter(i => i !== id); if (!x.g.length) delete x.g; } return x; })); if (!cur()) setCur(''); }
       view = form = '';
     }
@@ -715,8 +777,7 @@
     }
     if (t.closest('[data-act="export"]')) {
       const blob = new Blob([JSON.stringify({site: 'holygods.org', saved: new Date().toISOString(), groups: groups(), items: all()}, null, 1)], {type: 'application/json'});
-      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'holygods-my-notes-' + new Date().toISOString().slice(0, 10) + '.json';
-      document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+      download(blob, 'holygods-my-notes-' + new Date().toISOString().slice(0, 10) + '.json');
     }
   });
   document.addEventListener('change', e => {
@@ -724,21 +785,25 @@
     if (!panel || !e.target.matches('.mine-home input[type=file]')) return;
     const f = e.target.files[0]; if (!f) return;
     f.text().then(s => {
-      const d = JSON.parse(s); const inc = (Array.isArray(d) ? d : d.items || []).filter(x => x && x.id && x.k && x.u);
+      const d = JSON.parse(s); const inc = (Array.isArray(d) ? d : d.items || []).map(clean).filter(Boolean), theirs = cleanGroups(d.groups);
+      if (d.share) {
+        if (!theirs.length) throw new Error('no group');
+        news = takeGroup(theirs[0], inc); redraw(); panel.scrollIntoView({block: 'nearest'}); return;
+      }
       // its groups come too; one with the name of a group already here becomes that group
-      const mine = groups(), id = {}, fresh = [];
-      (Array.isArray(d.groups) ? d.groups : []).filter(g => g && g.id && g.name).forEach(g => {
-        const had = mine.find(x => x.id === g.id) || mine.find(x => sameName(x.name, String(g.name)));
-        id[g.id] = had ? had.id : g.id; if (!had) { const n = {id: g.id, name: String(g.name), t: +g.t || Date.now()}; mine.push(n); fresh.push(n); }
+      const mine = groups(), id = Object.create(null), fresh = [];
+      theirs.forEach(g => {
+        const had = mine.find(x => x.id === g.id) || mine.find(x => sameName(x.name, g.name));
+        id[g.id] = had ? had.id : g.id; if (!had) { mine.push(g); fresh.push(g); }
       });
       if (fresh.length) save(mine, GROUPS);
-      inc.forEach(x => { const g = [...new Set((Array.isArray(x.g) ? x.g : []).map(i => id[i]).filter(Boolean))]; if (g.length) x.g = g; else delete x.g; });
+      inc.forEach(x => { const g = [...new Set((x.g || []).map(i => id[i]).filter(Boolean))]; if (g.length) x.g = g; else delete x.g; });
       const have = all(), byId = new Map(have.map(x => [x.id, x])); const add = inc.filter(x => !byId.has(x.id));
       let more = fresh.length;
       inc.forEach(x => { const h = byId.get(x.id); if (h && x.g) x.g.forEach(i => { if (!inGroup(h, i)) { h.g = (h.g || []).concat(i); more++; } }); });
       save(have.concat(add)); renderPanel(); draw();
       panel.querySelector('.msg').textContent = more && !add.length ? 'Restored the groups.' : add.length ? `Restored ${add.length} item${add.length === 1 ? '' : 's'}.` : 'Everything in that backup is already here.';
-    }).catch(() => { panel.querySelector('.msg').textContent = 'That file is not a backup from this site.'; });
+    }).catch(() => { news = 'That file is not a group or a backup from this site.'; renderPanel(); panel.scrollIntoView({block: 'nearest'}); });
   });
   window.addEventListener('hashchange', () => { closeCard(); hideBar(); });
   const redraw = () => { draw(); renderPanel(); };
@@ -787,6 +852,7 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-home .grp .btn{min-height:40px;font-size:15px}.mine-home .grp>p{flex:1 1 100%;margin:0;text-align:center;overflow-wrap:anywhere}
 .mine-home select{flex:0 1 auto;max-width:100%;height:40px;padding:0 8px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink);font:600 16px/1.3 var(--ui);text-overflow:ellipsis}
 .mine-home .now{margin:10px 0 0;text-align:center;font-size:15px;color:var(--mute);overflow-wrap:anywhere}
+.mine-home .news{color:var(--ink);font-weight:600}
 .mine-home .ln{border:0;background:none;padding:6px 4px;color:var(--acc);font:600 15px/1.4 var(--ui);cursor:pointer}
 .mine-home .pk{flex:1;display:flex;gap:10px;padding:9px 0;border:0;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
 .mine-home .tabs{display:flex;justify-content:center;gap:4px;margin-top:8px;border-bottom:1px solid var(--rule)}
