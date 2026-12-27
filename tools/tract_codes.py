@@ -86,7 +86,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'goliath': 'Londrina+Solid:wght@900&family=Karla:wght@800',
         'spirits': 'Cinzel:wght@900&family=Gentium+Book+Plus:wght@700',
         'ezekiel10': 'Limelight&family=Spectral:wght@800',
-        'code': 'Share+Tech+Mono&family=JetBrains+Mono:wght@800'}
+        'code': 'Share+Tech+Mono&family=JetBrains+Mono:wght@800',
+        'soap': 'Bowlby+One&family=Courier+Prime:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -664,9 +665,28 @@ def code():
     return b + '<circle cx="600" cy="1800" r="420" fill="url(#lo)" opacity=".5"/>' + fc.put(fc.table(), 600, 1830, 1.9) + fc.put(fc.pill('pr', -10), 390, 1790, 1.75) + fc.put(fc.pill('pb', 10), 810, 1790, 1.75) + fc.put(fc.pill('pr', -24), 330, -440, 2.1) + fc.put(fc.pill('pb', 20), 860, -400, 2.1)
 
 
+
+def soap():
+    import tract_soap as so
+    b = f'<defs>{so.DEFS}{noise("gr", ".5", 3, "0 0 0 0 .07 0 0 0 0 .07 0 0 0 0 .06 0 1 0 0 -.45")}{noise("st", ".004 .0015", 5, "0 0 0 0 .07 0 0 0 0 .07 0 0 0 0 .05 2.4 0 0 0 -1.1")}</defs><rect {ALL} fill="#7a7769"/><rect {ALL} filter="url(#st)"/><rect {ALL} filter="url(#gr)"/>'
+    b += so.L(''.join(f'M0 {y}H1200' for y in range(-560, 1500, 180)), '#4f4c42', 5, 'opacity=".6"') + so.put(so.pipe(0, x0=-20, x1=700, joints=(90, 330, 620)), 0, -640, 1.8) + so.put(so.bulb(190, 560), 600, -640, 1.25)
+    b += so.bubbles(8, 18, 60, 1140, -380, -110, 34)
+    b += f'<rect x="28" y="4" width="1144" height="222" rx="62" fill="{so.DEEP}"/><rect x="28" y="-24" width="1144" height="222" rx="62" fill="url(#so)"/><rect x="38" y="-14" width="1124" height="202" rx="54" fill="none" stroke="{so.SHINE}" stroke-width="5" opacity=".8"/>'
+    fit = lambda x, y, z, w, wide, c, k='': text(x, y, z, 'Bowlby One', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"{k}')
+    b += ''.join(fit(82, 154 + d, 176, 'JESUS', 500, c) + fit(622, 154 + d, 176, 'KILLS!', 496, c) for d, c in ((5, so.SHINE), (-4, '#6d1f38'), (0, '#a83a5b')))
+    b += f'<g transform="rotate(-.4 600 640)"><rect x="160" y="246" width="894" height="828" fill="{so.INK}" opacity=".5"/><rect x="150" y="234" width="900" height="828" fill="#fffdf6"/></g>' + ''.join(f'<rect x="-70" y="-20" width="140" height="40" fill="#d8cf9a" fill-opacity=".9" transform="translate({x} {y}) rotate({a})"/>' for x, y, a in ((160, 1056, 40), (1040, 1050, -42)))
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{so.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#6d1f38" d="{cores()}"/>')
+    b += f'<rect x="150" y="1100" width="900" height="88" fill="{so.PAPER}"/>' + text(600, 1160, 50, 'Courier Prime', 700, so.INK, addr('soap'), 'text-anchor="middle"')
+    b += f'<rect x="60" y="1226" width="1080" height="300" rx="70" fill="{so.DEEP}"/><rect x="60" y="1204" width="1080" height="300" rx="70" fill="url(#so)"/><rect x="70" y="1214" width="1060" height="280" rx="62" fill="none" stroke="{so.SHINE}" stroke-width="5" opacity=".8"/>'
+    b += ''.join(fit(110, 1334 + d, 104, 'REPENT BEFORE', 980, c) + fit(110, 1460 + d, 104, "IT'S TOO LATE!", 980, c) for d, c in ((4, so.SHINE), (-3, '#6d1f38'), (0, '#a83a5b')))
+    b += f'<rect x="-20" y="1720" width="1240" height="420" fill="{so.FLOOR}"/><rect x="-20" y="1716" width="1240" height="8" fill="{so.INK}"/><ellipse cx="600" cy="1890" rx="560" ry="100" fill="#d9cf6a" opacity=".3"/>'
+    return b + ''.join(so.put(so.bar(), x, y, 1.9) for x, y in ((385, 1800), (815, 1808), (600, 1650))) + so.put(so.suds(5, 480, 90, 60, 8, 28), 600, 1960, 2) + so.bubbles(4, 12, 80, 1120, 1540, 1680, 28)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

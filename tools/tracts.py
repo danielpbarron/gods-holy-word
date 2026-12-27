@@ -1298,6 +1298,44 @@ footer{background:#010603;border-top:2px solid #17a24d;color:#c9f7d6;--b:#f2fff6
 '''.replace('RAIN',fc.sheet(3,420,900,20,14,0,.8)).replace('FARR',fc.sheet(8,300,900,14,14,3,.9)),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# ---- 31. Soap (Daniel 2026-12-27: "please make a “fight club” themed tract"): the title pressed into a bar of pink soap, in a concrete basement under one
+# bare bulb. Our own art, nothing from the film. Drawings in tract_soap.py.
+import tract_soap as sp_
+LIB={}
+under=dstrip(sp_.basement(),340)
+blow=dstrip(hp(sp_.burst(),450,160)+hp(sp_.fist(),440,166,.95)+hp(sp_.fist('#a8744f','#6a432c'),460,166,.95,-1)+f'<path fill="#d8a27c" stroke="{sp_.INK}" stroke-width="4" d="M44 137H-930V204H44"/><path fill="#a8744f" stroke="{sp_.INK}" stroke-width="4" d="M856 137H1830V204H856"/>',320)
+sheets=dstrip(''.join(f'<g transform="translate({x} {24+(i*37)%22}) rotate({(-3,2,-1.5,3,-2)[i%5]})">{once(sp_.sheet,i%4+1)}</g>' for i,x in enumerate(range(-860,1800,186))),290)
+wash=dstrip(sp_.pipe(150,w=14)+''.join(hp(once(lambda s:sp_.bar()+hp(sp_.suds(s,250,64),0,78),i%3+2),x,82,.86) for i,x in enumerate(range(-790,1800,248)))+sp_.bubbles(6,60,-900,1800,6,60,12),180)
+goods=dstrip(hp(sp_.catalog(),0,246),256)
+hill=lambda c,y,a: f'<path fill="{c}" d="M-900 342V{y}Q-300 {y-a} 450 {y}T1800 {y-a/2:.0f}V342Z"/>'
+wires=''.join(sp_.L(f'M{x} 340V96M{x-34} 112H{x+34}M{x-28} 130H{x+28}','#23221b',7)+sp_.L(f'M{x-30} 108Q{x+160} 150 {x+320} 108M{x+30} 108Q{x+190} 160 {x+380} 108','#23221b',2) for x in (-840,-490,-140,210,690,1040,1390,1740))
+lone=dstrip(sp_.C(700,70,26,'#d8d2a8')+hill('#33312a',250,30)+wires+hp(once(sp_.house),462,304,.86)+hill('#1c1b15',314,8)+sp_.L(''.join(f'M{x} 318l{d} -{h}' for x,d,h in ((x,(x*7)%9-4,10+(x*13)%14) for x in range(-890,1800,17))),'#1c1b15',3),340)
+layers=bands([under,blow,sheets,lone],{'christmas-is-a-lie':goods,'he-is-holy-gods':wash})
+front=(f'<svg class="hang" viewBox="0 0 900 200" aria-hidden="true"><defs>{sp_.DEFS}{onlib()[6:-7]}</defs>'+sp_.pipe(6,joints=(-300,120,300,640,900,1300),drips=(350,))+hp(sp_.bulb(66,420),450,12)+'</svg>')
+low=(f'<svg class="scene" viewBox="0 0 900 260" aria-hidden="true"><path fill="{sp_.FLOOR}" d="M-1500 96H2400V262H-1500Z"/>'+sp_.L('M-1500 97H2400',sp_.INK,6)+'<ellipse cx="450" cy="180" rx="330" ry="58" fill="#d9cf6a" opacity=".3"/>'
+  +hp(sp_.bar(),350,120,.72)+hp(sp_.bar(),560,124,.72)+hp(sp_.bar(),455,66,.72)+hp(sp_.suds(5,420,90,60,8,28),455,196)+''.join(hp(sp_.shoes(),x,112,1.3,k) for x,k in ((150,1),(60,-1),(780,1),(880,-1),(-160,1),(1080,-1)))+sp_.bubbles(3,16,240,680,0,120,16)+'</svg>')
+grit='''url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='n' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='FREQ' numOctaves='4' seed='SEED' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 TINT 0 0 0 0 TINT 0 0 0 0 TINT KEYS'/%3E%3C/filter%3E%3Crect width='420' height='420' filter='url(%23n)'/%3E%3C/svg%3E")'''
+def gritty(freq,seed,tint,keys):
+    return grit.replace('FREQ',str(freq)).replace('SEED',str(seed)).replace('TINT',str(tint)).replace('KEYS',keys)
+page('soap','family=Bowlby+One&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#12110d;color:#12110d;font:400 18px/1.42 "Courier Prime",Courier,monospace}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(90vmax 70vmax at 50% 14%,#0000 0,#12110d99 100%),STAIN,GRIT,#7a7769;text-align:center;padding:23svh 12px 0}
+.hang{--k:min(24svh,230px);position:absolute;left:50%;top:0;height:var(--k);width:calc(var(--k)*4.500);margin-left:calc(var(--k)*-2.250);overflow:visible}
+.scene{--k:min(27svh,270px);position:absolute;left:50%;bottom:-4px;height:var(--k);width:calc(var(--k)*3.460);margin-left:calc(var(--k)*-1.730);overflow:visible}
+h1{position:relative;z-index:1;display:inline-block;font:400 min(20.500vw,11.400svh)/.98 "Bowlby One",Impact,sans-serif;letter-spacing:-.02em;color:#b84a6b;padding:.24em .4em .3em;border-radius:.62em;background:linear-gradient(#ffd3df,#f19ab4 22%,#d9708f);box-shadow:inset 0 0 0 .05em #ffd3dfaa,inset 0 0 0 .13em #f19ab4,inset 0 .03em 0 .17em #a8405f88,0 .24em 0 #a8405f,0 .42em .4em #12110dbb;text-shadow:0 -.02em .01em #6d1f38,0 .032em .01em #ffdbe5}h1 span{display:block}
+.say{position:relative;z-index:1;display:inline-block;background:#e9e6da;color:#12110d;padding:9px 14px 8px;margin-top:5.500svh;font-size:clamp(11.600px,3.180vw,24px);letter-spacing:-.025em;line-height:1.25;transform:rotate(-1.200deg);box-shadow:3px 5px 0 #12110d88}.say::before,.say::after{content:"";position:absolute;top:-9px;width:46px;height:17px;background:#d8cf9add}.say::before{left:-16px;transform:rotate(-34deg)}.say::after{right:-16px;transform:rotate(34deg)}.say p+p{font-size:14px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#12110d;--k:#f19ab4;--t:#12110d}.l0{background:GRIT,#b3af9f}.l1{background:TONER,#e9e6da}.l2{background:GRIT,#f0b3c4}.l3{background:GRIL,#1c1b15;color:#e9e6da;--h:#f19ab4;--k:#f19ab4}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.l1>.st{background:#4a4840;box-shadow:0 0 0 100vw #4a4840}.l2>.st{background:#6f6c60;box-shadow:0 0 0 100vw #6f6c60}.l2 .in .st{background:#3d3b32;box-shadow:0 0 0 100vw #3d3b32}.l3>.st{background:#5a574c;box-shadow:0 0 0 100vw #5a574c}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(21px,5.900vw,27px)/1.12 "Bowlby One",Impact,sans-serif;color:var(--h);margin:0 0 12px;text-wrap:balance}h2::after{content:"";display:block;width:64px;height:12px;border-radius:6px;margin-top:9px;background:linear-gradient(#ffd3df,#f19ab4 40%,#d9708f);box-shadow:0 3px 0 #a8405f}
+.b>*+*{margin-top:12px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.28}.plain{position:relative;text-align:center;font-size:18.500px;background:TONER,#e9e6da;color:#12110d;padding:26px 18px 22px;margin:40px auto 8px;max-width:820px;transform:rotate(-.700deg);box-shadow:5px 7px 0 #12110d66;border:1px solid #a8a493}.plain::before{content:"";position:absolute;top:-10px;left:50%;width:84px;height:20px;margin-left:-42px;background:#d8cf9add;transform:rotate(2deg)}.plain ul{text-align:left}
+#beware{position:relative;background:linear-gradient(#ffd3df,#f19ab4 60px,#f19ab4 70%,#e08aa5);color:#12110d;border-radius:44px;box-shadow:inset 0 0 0 5px #ffd3dfaa,0 18px 0 #a8405f,0 30px 34px #000;padding:30px 24px 38px;margin-top:48px}#beware h2{font-size:clamp(46px,14.500vw,140px);line-height:1;text-align:center;color:#b84a6b;margin:0 0 14px;text-shadow:0 -.02em .01em #6d1f38,0 .032em .01em #ffdbe5}#beware h2::after{display:none}#beware .c{text-align:center}
+footer{background:#12110d;color:#e9e6da;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19.500px}.cite{font-size:17.500px}h1{font-size:min(9.800vw,17svh);line-height:1}h1 span{display:inline-block;padding:0 .12em}#beware{padding:36px 60px 50px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(28svh,300px)}}
+'''.replace('STAIN',gritty('.006 .0025',4,.05,'2.6 0 0 0 -1.25')).replace('GRIT',gritty('.7',2,.07,'0 1.5 0 0 -.68')).replace('GRIL',gritty('.7',2,.6,'0 1 0 0 -.5')).replace('TONER',gritty('.35',7,.05,'0 7 0 0 -5.05')),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div>{low}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
