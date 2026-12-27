@@ -98,7 +98,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'desert': 'Knewave&family=Sansita:wght@800',
         'slime': 'Bungee&family=Chivo:wght@800',
         'circus': 'Rye&family=Old+Standard+TT:wght@700',
-        'shark': 'Bowlby+One&family=Karla:wght@800'}
+        'shark': 'Bowlby+One&family=Karla:wght@800',
+        'sword': 'Big+Shoulders+Display:wght@900&family=Barlow:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -887,9 +888,24 @@ def shark():
     return b + sk.put(sk.shark('#2c5568', '#5d8593', '#04101a', 5), 600, 1780, 2.15) + ''.join(sk.C(x, y, r, 'none', 'stroke="#bfe9e4" stroke-width="4" opacity=".7"') for x, y, r in ((90, 1620, 14), (120, 1570, 9), (60, 1540, 6), (1120, 2010, 12), (1090, 1960, 8)))
 
 
+
+def sword():
+    import tract_sword as sw
+    b = f'<defs>{sw.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{sw.YELLOW}"/><path fill="{sw.INK}" d="M-60 -760H34V2240H-60ZM50 -760H64V2240H50ZM1166 -760H1260V2240H1166ZM1136 -760H1150V2240H1136Z"/>'
+    b += sw.C(600, -390, 258, sw.RED) + f'<g transform="translate(362 -262) rotate(-28) scale(1.22)">{sw.sword(sw.INK, 6)}</g>'
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Big Shoulders Display', 900, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += f'<rect x="-60" y="-34" width="1320" height="226" fill="{sw.INK}"/>' + big(168, 236, 'JESUS KILLS!', 1090, sw.YELLOW)
+    b += f'<rect x="166" y="212" width="868" height="866" fill="#fffbe6" stroke="{sw.INK}" stroke-width="10"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{sw.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{sw.RED}" d="{cores()}"/>')
+    b += text(600, 1154, 54, 'Barlow', 700, sw.INK, addr('sword'), 'text-anchor="middle"')
+    b += f'<rect x="-60" y="1186" width="1320" height="300" fill="{sw.INK}"/>' + big(1322, 152, 'REPENT BEFORE', 1040, '#ffffff') + big(1462, 152, "IT'S TOO LATE!", 1040, '#ffffff')
+    return b + f'<g transform="translate(0 1500)"><rect x="-60" y="-14" width="1320" height="800" fill="url(#nt)"/>{sw.C(930, 130, 62, "#fff6d0")}{sw.put(sw.tree(), 280, 420, 1.5)}{sw.P(sw.SNOW, "M-60 410Q300 340 700 400T1260 380V800H-60Z")}{"".join(sw.C((i*197)%1200, 20+(i*83)%360, 4+i%3, sw.SNOW) for i in range(46))}</g>'
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

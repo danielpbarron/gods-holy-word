@@ -1712,6 +1712,27 @@ footer{background:#030a12;color:#dcebec;--b:#fff}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 43. The sword (Daniel 2026-12-27: "please make a “kill bill” themed tract"): yellow with black stripes, a drawn sword, screens lit blue, a garden in the
+# snow. Our own art, nothing from the film; nobody in it and no blood: the sword is the Lord's (Revelation 19:15). Drawings in tract_sword.py.
+import tract_sword as sw
+LIB={}
+layers=bands([dstrip(sw.screens(),340),dstrip(sw.grove(),340),dstrip(sw.garden(),340),dstrip(sw.rack(),340)],{'christmas-is-a-lie':dstrip(sw.stripes(),180),'he-is-holy-gods':dstrip(sw.tiles(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+sw.DEFS+'</defs>'+sw.C(450,330,212,sw.RED)+''.join(hp(sw.bamboo(760,'#d9a400',k=i),x,650,1.15) for i,x in enumerate((-60,-250,-330,-560,-760,960,1040,1240,1420,1700)))
+  +f'<g transform="translate(318 470) rotate(-40) scale(1.02)">{sw.sword(sw.INK,6)}</g></svg>')
+page('sword','family=Big+Shoulders+Display:wght@800;900&family=Barlow:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#0b0b0d;color:#0b0b0d;font:400 17.500px/1.48 Barlow,Arial,sans-serif}
+header{background:linear-gradient(90deg,#0b0b0d 26px,#ffd400 26px 36px,#0b0b0d 36px 44px,#ffd400 44px calc(100% - 44px),#0b0b0d calc(100% - 44px) calc(100% - 36px),#ffd400 calc(100% - 36px) calc(100% - 26px),#0b0b0d calc(100% - 26px));padding-top:2.500svh}
+h1{font:900 min(34vw,18.500svh)/.8 "Big Shoulders Display",Impact,sans-serif;letter-spacing:-.005em;color:#0b0b0d}
+.say{background:#0b0b0d;color:#fff;--b:#ffd400;margin-top:2.400svh}
+.lay{--b:#0b0b0d}.l0{background:#0c1738;color:#e8effc;--h:#ffd400;--b:#fff}.l1{background:#ffd400;--h:#0b0b0d}.l2{background:#f4f8ff;--h:#d0161c}.l3{background:#0b0b0d;color:#f2f2ee;--h:#ffd400;--b:#fff}
+h2{font:900 clamp(33px,9.200vw,43px)/.96 "Big Shoulders Display",Impact,sans-serif;padding-left:20px;border-left:7px solid var(--h);position:relative}h2::before{content:"";position:absolute;left:4px;top:0;bottom:0;width:4px;background:var(--h)}
+.plain{background:#0b0b0d;color:#fff;--b:#ffd400;border-top:9px solid #d0161c;border-bottom:9px solid #d0161c}
+#beware{background:linear-gradient(#0b0b0d 14px,#ffd400 14px 22px,#0b0b0d 22px 28px,#ffd400 28px calc(100% - 28px),#0b0b0d calc(100% - 28px) calc(100% - 22px),#ffd400 calc(100% - 22px) calc(100% - 14px),#0b0b0d calc(100% - 14px));color:#0b0b0d;--b:#0b0b0d;padding:44px 20px 50px}#beware h2{font-size:clamp(70px,25.5vw,240px);line-height:.86;color:#d0161c;border:0;padding:0}#beware h2::before{content:none}
+footer{background:#0b0b0d;color:#f2f2ee;--b:#fff;border-top:6px solid #ffd400}
+@media(min-width:860px){body{font-size:18.500px}h1{font-size:min(15vw,25svh)}.say{margin-top:1.600svh}#beware{padding:52px 60px 60px}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
