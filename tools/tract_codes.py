@@ -104,7 +104,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'swing': 'Bangers&family=Nunito:wght@800',
         'garland': 'Grenze+Gotisch:wght@900&family=Alegreya+Sans:wght@800',
         'camp': 'Caprasimo&family=Alegreya:wght@700',
-        'coin': 'Rokkitt:wght@900&family=Libre+Franklin:wght@700'}
+        'coin': 'Rokkitt:wght@900&family=Libre+Franklin:wght@700',
+        'radio': 'Rye&family=Vollkorn:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -989,9 +990,24 @@ def coin():
     return b + f'<g transform="translate(0 1480) scale(1.3)"><g transform="translate(-120 0)">{cn.mesa()}</g><rect x="-60" y="222" width="1100" height="500" fill="{cn.DUST}"/>{cn.brush(3, 60, 240, 90, 0, 940)}{put(cn.mill(), 480, 270, .95)}{cn.fence(332, 66, -60, 1000)}{put(cn.yucca(), 150, 340, .95)}{put(cn.yucca(), 790, 340, 1)}<rect x="-60" y="336" width="1100" height="300" fill="{cn.SHAD}"/></g>'
 
 
+
+def radio():
+    import math, tract_radio as rd
+    from tract_creatures import put
+    b = f'<defs>{rd.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="#f3d08a"/>' + ''.join(f'<path fill="{rd.GOLD}" opacity=".34" d="M600 -380L{600+3000*math.cos(a):.0f} {-380+3000*math.sin(a):.0f}L{600+3000*math.cos(a+.13):.0f} {-380+3000*math.sin(a+.13):.0f}Z"/>' for a in (i * math.tau / 24 for i in range(24)))
+    b += ''.join(put(rd.tower(330), x, -26, 1.05) for x in (140, 1060)) + put(rd.mike(), 600, -390, 1.55) + ''.join(put(rd.cotton(), x, -14, 1.1) for x in range(-40, 1260, 78)) + f'<rect x="-60" y="-22" width="1320" height="222" fill="{rd.CREAM}"/><path stroke="{rd.INK}" stroke-width="7" d="M-60 -22H1260M-60 200H1260"/>'
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Rye', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(148, 176, 'JESUS KILLS!', 1100, rd.RUST) + big(142, 176, 'JESUS KILLS!', 1100, rd.INK)
+    b += f'<rect x="160" y="218" width="880" height="868" fill="#fff8e6" stroke="{rd.INK}" stroke-width="10"/><rect x="176" y="234" width="848" height="836" fill="none" stroke="{rd.RUST}" stroke-width="4"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 268, 760, f'<g fill="{rd.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#8a2c10" d="{cores()}"/>')
+    b += text(600, 1160, 56, 'Vollkorn', 700, rd.INK, addr('radio'), 'text-anchor="middle"') + big(1302, 120, 'REPENT BEFORE', 1040, rd.RUST) + big(1440, 120, "IT'S TOO LATE!", 1040, rd.RUST)
+    return b + f'<g transform="translate(0 1500)"><rect x="-60" y="0" width="1320" height="760" fill="#b9803a"/><path stroke="{rd.INK}" stroke-width="8" d="M-60 0H1260"/><rect x="-80" y="440" width="1360" height="400" fill="{rd.DARK}" stroke="{rd.INK}" stroke-width="8"/><rect x="-80" y="416" width="1360" height="34" fill="{rd.BROWN}" stroke="{rd.INK}" stroke-width="8"/>{put(rd.radioset(), 600, 246, 1.6)}{put(rd.record(130), 190, 286)}{put(rd.record(130, rd.OLIVE), 1010, 286)}</g>'
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
