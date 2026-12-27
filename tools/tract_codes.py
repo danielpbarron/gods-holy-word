@@ -88,7 +88,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'ezekiel10': 'Limelight&family=Spectral:wght@800',
         'code': 'Share+Tech+Mono&family=JetBrains+Mono:wght@800',
         'soap': 'Bowlby+One&family=Courier+Prime:wght@700',
-        'masks': 'Abril+Fatface&family=Cormorant+Garamond:wght@700'}
+        'masks': 'Abril+Fatface&family=Cormorant+Garamond:wght@700',
+        'noir': 'Righteous&family=Libre+Caslon+Text:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -702,9 +703,28 @@ def masks():
     return b + ''.join(mk.put(mk.candelabra(), x, 2010, 1.25) for x in (235, 965)) + mk.put(mk.half('go', mk.RED, (mk.RED, mk.WINE)), 600, 1850, 1.5)
 
 
+
+def noir():
+    import tract_noir as no
+    hat, phone, camera, lamp, photo = no.shelf()
+    b = f'<defs>{no.DEFS}<linearGradient id="ev" x2="0" y2="1"><stop stop-color="#5e2c13"/><stop offset=".22" stop-color="#d98a32"/><stop offset=".3" stop-color="#f6c672"/><stop offset=".5" stop-color="#8a4a20"/><stop offset="1" stop-color="#24140c"/></linearGradient></defs><rect {ALL} fill="url(#ev)"/>'
+    b += no.C(330, -330, 74, '#fff3cc') + no.put(no.city(12, 0, '#8a4a20', None, 0, 1200, 60, 150), 0, 20, 1.6) + no.put(no.tower(0, '#6a3517', no.GLOW), 600, 0, 1.42) + no.put(no.city(3, 0, '#4a2413', no.AMBER, 0, 1200, 30, 92), 0, 20, 1.5) + ''.join(no.put(no.palm(h, s), x, 20, k) for x, h, s, k in ((110, 250, 1, 1.5), (215, 180, 4, 1.4), (1010, 260, 2, 1.5), (1120, 190, 6, 1.4)))
+    b += no.L(''.join(f'M0 {y}H1200' for y in range(-560, -30, 50)), no.INK, 16, 'opacity=".2"') + no.slats(6, 1240, 26, -712, '#e6c78f', '#6d4626', -20)
+    b += f'<rect x="-20" y="-40" width="1240" height="256" fill="{no.INK}"/><path stroke="{no.AMBER}" stroke-width="5" d="M-20 -38H1220M-20 214H1220"/>'
+    fit = lambda x, y, z, w, wide, c: text(x, y, z, 'Righteous', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += ''.join(fit(48 + d, 170 + d, 226, 'JESUS', 540, c) + fit(632 + d, 170 + d, 226, 'KILLS!', 516, c) for d, c in ((8, no.RUST), (4, no.RUST), (0, no.CREAM)))
+    b += f'<rect x="138" y="216" width="924" height="856" fill="{no.TAN}"/><rect x="150" y="228" width="900" height="832" fill="#fff6df"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{no.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{no.RUST}" d="{cores()}"/>')
+    b += f'<rect x="150" y="1096" width="900" height="92" fill="{no.INK}" stroke="{no.AMBER}" stroke-width="4"/>' + text(600, 1158, 46, 'Libre Caslon Text', 700, no.CREAM, addr('noir'), 'text-anchor="middle"')
+    b += fit(80, 1332, 138, 'REPENT BEFORE', 1040, no.GLOW) + fit(80, 1476, 138, "IT'S TOO LATE!", 1040, no.GLOW)
+    b += f'<rect x="-20" y="1880" width="1240" height="240" fill="{no.BROWN}"/><rect x="-20" y="1880" width="1240" height="26" fill="{no.SEPIA}"/><rect x="-20" y="1880" width="1240" height="8" fill="{no.TAN}"/>'
+    return b + no.put(lamp(), 960, 1950, 2.1) + no.put(phone(), 640, 1946, 2) + no.put(hat(), 320, 1920, 2) + no.put(photo(-6, 1), 470, 2060, 1.5) + no.put(photo(5, 0), 640, 2064, 1.5)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

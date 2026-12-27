@@ -1372,6 +1372,43 @@ footer{background:#0a0506;border-top:3px solid #d3a045;color:#f6ead0;padding:28p
 '''.replace('DAMA',dam('d3a045','.1')).replace('DAMB',dam('a8752a','.13')).replace('DAMC',dam('f0c765','.1')),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# ---- 33. Old Los Angeles (Daniel 2026-12-27: "please make a “chinatown (film)” themed tract"): a detective's window in 1937, in sepia and amber. Our own
+# art, nothing from the film. Drawings in tract_noir.py.
+import tract_noir as no
+LIB={}
+d_hat,d_phone,d_cam,d_lamp,d_photo=no.shelf()
+thing=lambda k: once(lambda k:{'hat':d_hat,'phone':d_phone,'camera':d_cam,'lamp':d_lamp}[k](),k)
+snap=lambda a,k: once(d_photo,a,k)
+groves=dstrip(no.grove(),340)
+works=dstrip(no.dam(),340)
+desk=dstrip(f'<path fill="{no.SEPIA}" d="M-900 186H1800V212H-900Z"/><path fill="{no.TAN}" d="M-900 186H1800v5H-900Z"/>'+''.join(hp(thing(k),x,188-(10 if k=='hat' else 0),s) for x,k,s in ((330,'phone',.95),(462,'hat',.86),(-10,'lamp',1),(140,'camera',1),(-250,'hat',.86),(-440,'phone',.95),(-640,'camera',1),(880,'camera',1),(1060,'hat',.86),(1240,'phone',.95),(1420,'lamp',1),(1620,'hat',.86)))+''.join(hp(snap(a,k),x,188) for x,a,k in ((604,-5,1),(690,4,0),(770,-3,1),(1530,4,0),(-820,-4,1),(-780,5,0))),212)
+bed=dstrip(no.river(),340)
+fruit=dstrip(''.join(no.P(no.LEAF if i%2 else '#7d8a3a',f'M{x} 60q{30*k} -44 64 {-20*k}q-20 34 -64 {20*k}Z') for i,(x,k) in enumerate((x,(-1)**i) for i,x in enumerate(range(-880,1800,54))))+no.L('M-900 64Q-450 40 0 64T900 64T1800 64',no.BROWN,8)+''.join(no.L(f'M{x} 58v26',no.BROWN,4)+no.C(x,112,34,no.ORANGE,f'stroke="{no.RUST}" stroke-width="3"')+no.L(f'M{x-20} 102q6 -14 18 -16','#ffd08a',5)+no.P(no.LEAF,f'M{x} 80q14 -16 32 -10q-12 14 -32 10Z') for x in range(-870,1800,88)),160)
+lights=dstrip(no.street()+hp(no.car(),440,326,.92),340)
+layers=bands([groves,works,bed,lights],{'christmas-is-a-lie':desk,'he-is-holy-gods':fruit})
+front=(f'<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>{no.DEFS}{no.orange_defs()}{onlib()[6:-7]}</defs>'+no.C(450,330,300,'url(#lm)')+no.C(560,300,46,'#fff3cc')+no.hills('#b5682a',400,5,54,640)+no.city(12,540,'#8a4a20',None,lo=60,hi=150)+hp(no.tower(0,'#6a3517',no.GLOW),450,540,.98)+no.city(3,540,'#4a2413',no.AMBER,lo=30,hi=92)
+  +''.join(hp(no.palm(h,s),x,560,k) for x,h,s,k in ((262,230,1,1.1),(318,170,4,1),(640,250,2,1.1),(-60,240,3,1.2),(60,180,5,1.1),(860,230,6,1.2),(990,190,7,1.1),(1180,240,8,1.2),(-300,230,9,1.2),(-460,180,2,1.1),(1360,190,3,1.1)))
+  +'<g class="sl">'+no.L(''.join(f'M-1200 {y}H2100' for y in range(-560,520,34)),no.INK,11,'opacity=".2"')+'</g>'
+  +f'<path fill="{no.BROWN}" d="M-1200 530H2100V642H-1200Z"/><path fill="{no.SEPIA}" d="M-1200 530H2100v16H-1200Z"/><path fill="{no.TAN}" d="M-1200 530H2100v5H-1200Z"/>'+hp(thing('hat'),328,578,1)+hp(thing('phone'),484,590,1.02)+hp(thing('lamp'),640,592,.98)+hp(thing('camera'),130,590,1.1)+hp(snap(-5,1),770,592,1.16)+hp(snap(4,0),862,594,1.16)+'</svg>')
+page('noir','family=Righteous&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#170d08;color:#24140b;font:400 17.500px/1.5 "Libre Caslon Text",Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:repeating-linear-gradient(#170d0833 0 11px,#0000 11px 34px),linear-gradient(#5e2c13,#c4742a 42%,#f4c06c 78%);text-align:center;padding:10.500svh 10px 0}
+.blind{position:absolute;inset:0 0 auto;height:8.500svh;background:repeating-linear-gradient(#e6c78f 0 7px,#b98a52 7px 9px,#3a2314 9px 11px);box-shadow:0 6px 0 #6d4626,0 8px 0 #f5e3bd,0 14px 20px #170d08aa}
+.scene{--k:min(66svh,660px);position:absolute;left:50%;bottom:-6px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(26.500vw,14.500svh)/.88 Righteous,"Broadway",sans-serif;letter-spacing:-.015em;color:#fbe9c4;text-shadow:.012em .012em 0 #8f3a18,.024em .024em 0 #8f3a18,.036em .036em 0 #8f3a18,.05em .05em 0 #170d08,.066em .066em 0 #170d08,.08em .08em .02em #170d08}h1 span{display:block}
+.say{position:relative;z-index:1;display:inline-block;background:#170d08;color:#f5e3bd;padding:7px 15px 8px;margin-top:2.400svh;font-size:clamp(13px,3.500vw,24px);line-height:1.3;border:1.500px solid #dd932c;outline:3px solid #170d08}.say p+p{font-size:14px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#8f3a18;--r:#dd932c}.l0{background:BLND,#f5e3bd}.l1{background:BLNL,#24140c;color:#f5e3bd;--h:#f8cd78}.l2{background:BLND,#dcb67a;--h:#6e2a10;--r:#8f3a18}.l3{background:BLNL,#170d08;color:#f5e3bd;--h:#f8cd78}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.l1 .in .st{background:#b5733a;box-shadow:0 0 0 100vw #b5733a}.l2 .in .st{background:#f5e3bd;box-shadow:0 0 0 100vw #f5e3bd}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(25px,7vw,32px)/1.06 Righteous,"Broadway",sans-serif;color:var(--h);margin:0 0 12px;padding-bottom:14px;text-wrap:balance;background:linear-gradient(var(--r) 0 0) 0 100%/110px 2px,linear-gradient(var(--r) 0 0) 0 calc(100% - 4px)/76px 2px,linear-gradient(var(--r) 0 0) 0 calc(100% - 8px)/42px 2px;background-repeat:no-repeat}
+.b>*+*{margin-top:12px}.cite{font-size:15.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:20.500px;line-height:1.32}.plain{text-align:center;font-size:18px;background:#f5e3bd;color:#24140b;padding:20px 18px 22px;margin:36px auto 8px;max-width:820px;border:7px solid #fff6df;box-shadow:0 7px 16px #00000088}.plain ul{text-align:left}
+#beware{background:#0f0805;color:#f5e3bd;border:3px solid #ff9a2e;border-radius:16px;box-shadow:0 0 22px #ff7a1e88,inset 0 0 22px #ff7a1e44;padding:24px 18px 28px;margin-top:46px}#beware h2{font-size:clamp(52px,17vw,160px);line-height:1;text-align:center;color:#fff0dc;background:none;margin:0 0 14px;padding:0;text-shadow:0 0 .05em #ff5a3a,0 0 .14em #ff5a3a,0 0 .34em #ff3a1e}#beware .c{text-align:center}
+footer{background:#170d08;border-top:3px solid #6d4626;color:#f5e3bd;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:18.500px}.cite{font-size:16.500px}h1{font-size:min(13vw,19svh);line-height:.98}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:.800svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 46px}#beware .b{max-width:46em;margin:auto}header{padding-top:9.500svh}.scene{--k:min(66svh,740px)}}
+'''.replace('BLND','repeating-linear-gradient(172deg,#6d46260f 0 26px,#0000 26px 60px)').replace('BLNL','repeating-linear-gradient(172deg,#f8cd7809 0 26px,#0000 26px 60px)'),f'<header>{front}<div class="blind"></div>{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
