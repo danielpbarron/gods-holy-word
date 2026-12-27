@@ -84,7 +84,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'eden': 'Elsie+Swash+Caps:wght@900&family=Alegreya:wght@800',
         'babel': 'Saira+Stencil+One&family=IBM+Plex+Sans:wght@700',
         'goliath': 'Londrina+Solid:wght@900&family=Karla:wght@800',
-        'spirits': 'Cinzel:wght@900&family=Gentium+Book+Plus:wght@700'}
+        'spirits': 'Cinzel:wght@900&family=Gentium+Book+Plus:wght@700',
+        'ezekiel10': 'Limelight&family=Spectral:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -631,10 +632,25 @@ def spirits():
     b += f'<rect x="-20" y="1206" width="1240" height="284" fill="{sv.GROUT}"/><path d="M-20 1208H1220M-20 1488H1220" stroke="{sv.GOLD}" stroke-width="6"/>' + fit(80, 1332, 132, 'REPENT BEFORE', 1040) + fit(80, 1456, 132, "IT'S TOO LATE!", 1040)
     return b + f'<g transform="translate(0 1492)">{sv.one_lampstand(620, -10, 1210, 600, 170, 380, 130, 24)}</g>'
 
+def ezekiel10():
+    import tract_ezekiel as ez
+    b = f'<defs>{ez.DEFS}<linearGradient id="tt" x2="0" y2="1"><stop stop-color="#fbe3a0"/><stop offset=".5" stop-color="#d9a63c"/><stop offset=".56" stop-color="#94651d"/><stop offset="1" stop-color="#fbe3a0"/></linearGradient></defs><rect {ALL} fill="{ez.INK}"/>'
+    b += ez.put(ez.throne(), 600, -330, 1.12) + ''.join(ez.put(ez.fire(130, 260, s), x, 0) for s, x in ((1, 90), (5, 600), (2, 1110))) + ''.join(ez.put(ez.cherub(), x, -28, .64) for x in (147, 449, 751, 1053)) + ''.join(ez.put(ez.wheel(), x, -62, .46) for x in (244, 546, 654, 956))
+    b += f'<rect x="-20" y="-14" width="1240" height="222" fill="{ez.INK}"/><path stroke="{ez.GOLD}" stroke-width="5" d="M-20 -12H1220"/><path stroke="{ez.GOLD}" stroke-width="2.5" d="M-20 -2H1220"/>'
+    fit = lambda x, y, z, w, wide: text(x, y, z, 'Limelight', 400, 'url(#tt)', w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += fit(50, 172, 212, 'JESUS', 530) + fit(634, 172, 212, 'KILLS!', 520)
+    b += ''.join(f'<rect x="{600-w}" y="{y}" width="{2*w}" height="{h}" fill="{c}"/>' for w, y, h, c in ((470, 204, 870, ez.GOLD), (464, 210, 858, ez.INK), (456, 218, 842, ez.GOLD), (452, 222, 834, ez.INK), (440, 232, 814, '#fff8e8')))
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{ez.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{ez.EMBER}" d="{cores()}"/>')
+    b += f'<rect x="190" y="1096" width="820" height="92" fill="{ez.DEEP}" stroke="{ez.GOLD}" stroke-width="4"/>' + text(600, 1160, 52, 'Spectral', 800, ez.LIT, addr('ezekiel10'), 'text-anchor="middle"')
+    b += fit(80, 1326, 132, 'REPENT BEFORE', 1040) + fit(80, 1466, 132, "IT'S TOO LATE!", 1040)
+    b += ez.fan(600, 1500, 0, 1100, '#2a1410', 41, 180, 360, .5) + ez.falling(1, 11, 20, 1180, 1690, 1810, (13, 20)) + ez.city(5, 1960, '#241a16', ez.GOLD, 2200, -40, 1240, 1.5, ez.LIT)
+    return b + ''.join(ez.put(ez.fire(150, 190, s), x, 2110) for s, x in ((1, 80), (2, 330), (3, 600), (4, 860), (5, 1120)))
+
 
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

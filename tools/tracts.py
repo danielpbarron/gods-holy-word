@@ -1096,7 +1096,7 @@ footer{background:#120a0a;color:#f7f3ea;padding:28px 20px 46px;display:grid;gap:
 
 # ---- 25. Garden of Eden (Daniel 2026-12-27: "please make a garden of eden themed tract"): Genesis 2-3 as an old printed wallpaper of leaves and fruit.
 # Drawings in tract_eden.py.
-import tract_eden as te
+import tract_eden as te, tract_ezekiel as ez  # the cherubs, with four faces and four wings (Ezekiel 1 and 10)
 LIB={}
 gt=lambda s,x,y,k=1.: hp(once(te.tree,s),x,y,k)
 ol=lambda s,x,y,k: hp(once(te.tree,s,'#0a211e','#0a211e',('#0f3029','#143f35','#0c2a26'),None,9,420,250,'#0a211e'),x,y,k)
@@ -1106,7 +1106,7 @@ belly=dstrip(te.P('#a8763a','M-900 180V120Q-300 96 250 112T1000 108T1800 118V180
 third=dstrip(te.P('#8f6030','M-900 340V290Q-300 262 250 280T1000 272T1800 288V340Z')+te.bramble(5,-960,1800,300,'#6b4526','#8a6238',190,8)+te.bramble(3,-900,1800,326,'#3a2414','#8a6238',110,9)+''.join(hp(te.thistle(h),x,330,1.1,m) for x,h,m in ((-700,120,1),(-520,90,-1),(-240,130,1),(-60,96,-1),(120,120,1),(292,128,1),(362,92,-1),(560,134,1),(632,96,-1),(800,120,1),(960,90,-1),(1180,130,1),(1400,100,-1),(1600,124,1))),340)
 life=dstrip(te.C(450,200,310,'url(#lt)')+hp(te.tree(9,'#a8741b','#f3cf6a',('#d9a531','#f3d57a','#a9c27a','#e8c050'),(te.FRUIT,),9,370,250,'#8a5c12'),450,420)+te.undergrowth(12,424,s=.8),420)
 sent=lambda c,d: hp(so.man(c,1,(26,-50),(-22,-42),skirt=2),0,0,1)+hp(so.man(d,1,(24,-46),(-26,-48),woman=True,skirt=3),-62,0,.93)
-fourth=dstrip(te.C(318,150,260,'url(#lt)')+''.join(ol(3,x,322,k) for x,k in ((-760,.9),(-470,.8),(-190,.86)))+hp(tt.cherub(),180,322,.72)+hp(tt.cherub(),456,322,.72)+hp(te.flaming_sword(),318,160,.82)+te.P('#5a3a22','M-900 340V318Q-200 300 500 316T1800 312V340Z')+te.bramble(6,760,1800,330,'#3a2414','#8a6238',70,6)+hp(sent('#2a1a10','#2a1a10'),617,326,.98),340)
+fourth=dstrip(te.C(298,150,260,'url(#lt)')+''.join(ol(3,x,322,k) for x,k in ((-760,.9),(-470,.8),(-190,.86)))+'<defs>'+ez.DEFS+'</defs>'+hp(once(ez.cherub),152,322,.52)+hp(once(ez.cherub),446,322,.52)+hp(once(ez.wheel),372,292,.31)+hp(once(ez.wheel),226,292,.31)+hp(te.flaming_sword(),298,150,.72)+te.P('#5a3a22','M-900 340V318Q-200 300 500 316T1800 312V340Z')+te.bramble(6,760,1800,330,'#3a2414','#8a6238',70,6)+hp(sent('#2a1a10','#2a1a10'),617,326,.98),340)
 layers=bands([first,second,third,fourth],{'christmas-is-a-lie':belly,'he-is-holy-gods':life})
 front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs>'+te.C(450,330,430,'url(#lt)').replace('/>','opacity=".5"/>')+''.join(gt(s,x,620,k) for s,x,k in ((4,-560,1.2),(4,-60,1.1),(4,960,1.1),(4,1460,1.2)))
   +hp(te.tree(3,fr=(te.FRUIT,),n=11,H=450,W=265),450,622,1.18)+hp(te.serpent(1.05),450,622,1.18)+te.undergrowth(4,636,s=1.05)+'</svg>').replace('@@',te.DEFS+onlib()[6:-7])
@@ -1229,6 +1229,42 @@ footer{background:#0a1630;color:#fbf4e2;padding:28px 20px 46px;display:grid;gap:
 @media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:20.500px}.cite{font-size:18px}h1{font-size:min(9vw,14svh)}h1 span{display:inline-block;padding:0 .12em}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:36px 60px 46px}#beware .b{max-width:44em;margin:auto}}
 '''.replace('PLAIN',sv.css(sv.plain(),180,180,sv.GROUT)).replace('BAND',sv.band()).replace('h1,#beware h2{background:#6b4410 STONES','h1{background:#6b4410 STONES',1).replace('STONES',sv.css(sv.gold(),90,90,'#6b4410'))
  .replace('.lay::before,.lay::after{','.lay::before{').replace('.lay::after{position:absolute;left:0;right:0;bottom:0;margin:0;height:0}',''),f'<header>{front}<div class="ins">{H1}<div class="say">{"".join(cover)}</div></div></header><main>{layers}</main>{foot}')
+
+
+# ---- 29. Ezekiel 10 (Daniel 2026-12-27: "please make an ezekiel 10 themed tract"): 1930s metalwork in black, gold and beryl. The cherubs are as
+# Ezekiel tells of them, with four faces and four wings. Drawings in tract_ezekiel.py.
+import tract_ezekiel as ez
+LIB={}
+ch=lambda x,y,k: hp(once(ez.cherub),x,y,k)
+wh=lambda x,y,k: hp(once(ez.wheel),x,y,k)
+first=dstrip(ez.fan(450,-40,0,1500,'#2a1410',61,180,360,.5)+ez.city(3,322,'#241a16',ez.GOLD,340,k=1.05,lit=ez.LIT)+ez.falling(1,26,-880,1780,96,250)+ez.falling(6,5,250,650,60,170,(12,18))+''.join(hp(once(ez.fire,60,90,s_),x,340) for s_,x in ((1,-700),(2,-330),(3,60),(4,330),(2,560),(1,860),(3,1200),(4,1580))),340)
+second=dstrip(ez.L(''.join(f'M{x} {y}l46 34l-26 10l52 40l-28 8l40 44' for x,y in ((-640,40),(-320,30),(170,-30),(610,-30),(1010,40),(1420,30))),ez.LIT,5)+''.join(wh(x,168,1.02) for x in (108,336,564,792))+ez.P(ez.GOLD,'M-900 312H1800V318H-900ZM-900 324H1800V327H-900Z'),330)
+hand_=dstrip(''.join(hp(once(ez.fire,170,260,s_),x,300) for s_,x in ((7,560),))+''.join(hp(once(ez.fire,96,150,s_),x,300) for s_,x in ((2,-700),(3,-420),(1,-120),(4,120),(3,880),(2,1140),(1,1420)))+hp(ez.reaching(),470,166,1.02)+ez.P(ez.OLD,'M-900 300V294H1800V300Z'),300)
+third=dstrip(ez.C(450,190,360,'url(#gl)')+ez.fan(450,250,60,1400,ez.LIT,47,0,180,.4).replace('/>',' opacity=".28"/>')+hp(ez.house(),450,322,1.02)+ez.clouds(3,318)+ez.clouds(5,344,r=50)+''.join(ez.cloud(x,y,r,ez.IVORY,'#d9bf86',4) for x,y,r in ((250,250,40),(214,196,34),(650,250,40),(690,196,34),(280,290,36),(620,290,36))),350)
+eyes=dstrip(''.join(ez.feather(x,196,90,184,40,('url(#em)',ez.EMBER)[i%2],ez.INK,(.84,.6,.36)) for i,x in enumerate(range(-890,1800,40))),170)
+fourth=dstrip(ez.C(450,96,300,'url(#gl)')+ez.fan(450,110,40,1400,ez.LIT,47,0,180,.4).replace('/>',' opacity=".3"/>')+ez.city(9,396,'#241a16',ez.OLD,430,k=.7)+hp(ez.gate(),450,424,1)+''.join(ch(x,y,k) for x,y,k in ((330,262,.42),(570,262,.42)))+''.join(wh(x,y,k) for x,y,k in ((238,236,.3),(662,236,.3)))+''.join(ch(x,y,k) for x,y,k in ((410,300,.46),(496,300,.46)))+wh(330,292,.32)+wh(576,292,.32)+ez.P(ez.GOLD,'M-900 424H1800V430H-900Z'),430)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':hand_,'he-is-holy-gods':eyes})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs>'+hp(ez.throne(),450,186,.86)+hp(once(ez.fire,150,240,5),450,636)+''.join(hp(once(ez.fire,100,170,s_),x,636) for s_,x in ((1,-420),(2,-90),(3,240),(4,660),(2,990),(1,1320)))
+  +'<g class="one">'+''.join(ch(x,612,.86) for x in (0,900,1350))+ch(450,616,.9)+''.join(wh(x,572,.68) for x in (262,638,1125,1560))+'</g><g class="four">'+''.join(ch(x,616,.84) for x in (-153,249,651,1053))+''.join(wh(x,580,.56) for x in (-26,376,524,926))+'</g></svg>').replace('@@',ez.DEFS+onlib()[6:-7])
+page('ezekiel10','family=Limelight&family=Spectral:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#100e13;color:#1c1714;font:500 18px/1.47 Spectral,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif;font-size:1.08em}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#100e13;text-align:center;padding:4.500svh 10px 0}
+.scene{--k:min(62svh,640px);position:absolute;left:50%;bottom:0;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(22.500vw,13.500svh)/1 Limelight,Georgia,serif;color:#d9a63c}h1 span{display:block}
+@supports(-webkit-background-clip:text) or (background-clip:text){h1 span{background:linear-gradient(#fbe3a0,#d9a63c 45%,#94651d 52%,#fbe3a0 88%);-webkit-background-clip:text;background-clip:text;color:transparent}}
+.four{display:none}
+.say{position:relative;z-index:1;display:inline-block;background:#100e13;color:#fbe3a0;padding:7px 16px 8px;margin-top:1.200svh;font-size:clamp(14.500px,4.100vw,25px);line-height:1.25;border:solid #d9a63c;border-width:2px 0;box-shadow:0 5px 0 #100e13,0 7px 0 #d9a63c,0 -5px 0 #100e13,0 -7px 0 #d9a63c}.say p+p{font-size:15.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#d9a63c;--b:#100e13;--e:#d9a63c}.l0{background:#17141b;color:#f4ead4;--h:#fbe3a0;--b:#5e1a10}.l1{background:#f4ead4;--h:#fbe3a0;--e:#0f4d4a;--b:#0f4d4a}.l2{background:#0f4d4a;color:#f4ead4;--h:#fbe3a0;--b:#100e13}.l3{background:#f4ead4;--h:#fbe3a0;--e:#a3240f;--b:#a3240f}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.lay>.st,.in .st{background:#100e13;box-shadow:0 0 0 100vw #100e13}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(21px,6vw,27px)/1.16 Limelight,Georgia,serif;color:var(--h);background:linear-gradient(90deg,var(--b) 0 calc(100% - 22px),transparent 0 calc(100% - 18px),var(--b) 0 calc(100% - 12px),transparent 0 calc(100% - 8px),var(--b) 0 calc(100% - 5px),transparent 0);display:table;padding:8px 38px 9px 18px;margin:0 0 13px -18px;text-wrap:balance}h2 a{display:block}
+.b>*+*{margin-top:12px}.cite{font-size:15.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21.500px;line-height:1.28}.plain{text-align:center;font-size:19px;background:#100e13;color:#fbe3a0;border:2px solid #d9a63c;box-shadow:0 0 0 5px #100e13,0 0 0 7px #d9a63c;padding:20px 18px 22px;margin:42px auto 14px;max-width:820px}.plain ul{text-align:left}
+#beware{background:#100e13;color:#f4ead4;border:2px solid #d9a63c;box-shadow:0 0 0 5px #100e13,0 0 0 7px #d9a63c;padding:26px 18px 30px;margin-top:52px}#beware h2{display:block;font-size:clamp(44px,14vw,130px);line-height:1;text-align:center;color:#ff9a2e;background:none;margin:0 0 14px;padding:0}#beware .c{text-align:center}
+footer{background:#100e13;color:#f4ead4;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}h2{margin-left:0}body{font-size:19.500px}.cite{font-size:17px}h1{font-size:min(11vw,17svh)}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:.6svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:36px 60px 46px}#beware .b{max-width:44em;margin:auto}header{padding-top:2.500svh}.scene{--k:min(68svh,740px)}.one{display:none}.four{display:inline}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
 def apply_all():
