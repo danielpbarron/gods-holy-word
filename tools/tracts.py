@@ -1801,6 +1801,30 @@ footer{background:#24384f;color:#fffdf5;--b:#fff}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 47. Scout camp (Daniel 2026-12-27: "please make a “moonrise kingdom (film)” themed tract"): an island in 1965 as a picture book would have it, with tents, a
+# lighthouse, a drawn map and sewn badges, then the storm and the flood (Matthew 7:24-27). Our own art, nobody in it, nothing from the film. Drawings: tract_camp.py.
+import tract_camp as cp
+LIB={}
+layers=bands([dstrip(cp.isle(),340),dstrip(cp.camp(),340),dstrip(cp.storm(),340),dstrip(cp.flood(),340)],{'christmas-is-a-lie':dstrip(cp.badges(),180),'he-is-holy-gods':dstrip(cp.kit(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+cp.DEFS+'</defs>'
+  +''.join(f'<path fill="#fbf1d3" stroke="#3a2a1a" stroke-width="4" d="M{x} {y}h{150}c26 -4 24 -38 -4 -38c0 -32 -46 -38 -56 -12c-18 -18 -52 -4 -46 20c-34 -8 -62 18 -44 30Z"/>' for x,y in ((230,250),(560,190),(-160,180),(-520,260),(980,240),(1340,170),(1760,250),(-1000,190)))
+  +'<path fill="#b9b56a" stroke="#3a2a1a" stroke-width="4" d="M-1400 470Q-700 380 -100 440T860 420T2300 450V660H-1400Z"/>'+''.join(hp(cp.pine('#7f8c45',170),x,480-(i%3)*8,.9+(i%2)*.3) for i,x in enumerate(range(-1290,2250,86)) if not 330<x<570)
+  +'<path fill="#7d8f3e" stroke="#3a2a1a" stroke-width="5" d="M-1400 530Q-500 470 450 500T2300 520V660H-1400Z"/>'+hp(cp.light(330),450,520,1.12)
+  +''.join(hp(cp.tent(),x,600,s) for x,s in ((300,.95),(604,.95),(20,1.15),(900,1.15),(-320,1.2),(1230,1.2),(-680,1.2),(1580,1.2)))+'</svg>')
+page('camp','family=Caprasimo&family=Alegreya:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#f0dca8;color:#3a2a1a;font:400 18px/1.46 Alegreya,Georgia,serif;--bw:700}
+header{background:linear-gradient(#f3c65a,#fbe9b8);padding-top:3.500svh}
+h1{font:400 min(25vw,14.500svh)/.92 Caprasimo,Georgia,serif;color:#c8432c;-webkit-text-stroke:.09em #fbf1d3;paint-order:stroke fill;filter:drop-shadow(0 .035em 0 #3a2a1a)}
+.say{background:#7d8f3e;color:#fff;--b:#fff;border:3px solid #3a2a1a;outline:3px dashed #fbf1d3;outline-offset:-9px;padding:11px 22px 12px;border-radius:12px;margin-top:2svh;background:#4a5f34}
+.lay{--b:#24180c}.l0{background:#f0dca8;--h:#b5371f}.l1{background:#dcd7a2;--h:#3f5228}.l2{background:#2c3a40;color:#eae4cc;--h:#f3c65a;--b:#fff}.l3{background:#33605f;color:#f0eedc;--h:#ffdf86;--b:#fff}
+h2{font:400 clamp(25px,6.900vw,33px)/1.05 Caprasimo,Georgia,serif}
+.plain{background:#fbf1d3;color:#3a2a1a;--b:#b5371f;border:4px solid #3a2a1a;outline:3px dashed #c2a25a;outline-offset:-13px;border-radius:14px;padding:26px 24px}
+#beware{background:#c8432c;color:#fff8e4;--b:#ffe98a;border:5px solid #3a2a1a;outline:3px dashed #fbf1d3;outline-offset:-16px;border-radius:18px}#beware h2{font-size:clamp(52px,16.500vw,170px);line-height:1;color:#ffe08a}
+footer{background:#3a2a1a;color:#f0dca8;--b:#fff}
+@media(min-width:860px){body{font-size:19px}h1{font-size:min(11.500vw,20svh)}.say{margin-top:1.400svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
