@@ -1892,6 +1892,29 @@ footer{background:#22373a;color:#dcece2;--b:#fff}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 51. Arcade (Daniel 2026-12-27: "please make a “scott pilgrim vs. the world” themed tract"): an old fighting game in a city under snow, in square dots, with
+# strength bars, hearts, coins and an hourglass: a man dies once, and then the judgment (Hebrews 9:27). Our own dots, no fighters, no added words, nothing from
+# the film. Drawings in tract_arcade.py.
+import tract_arcade as ac
+LIB={}
+layers=bands([dstrip(ac.lives(),340),dstrip(ac.round1(),340),dstrip(ac.coins(),340),dstrip(ac.over(),340)],{'christmas-is-a-lie':dstrip(ac.hearts(),180),'he-is-holy-gods':dstrip(ac.snow(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" shape-rendering="crispEdges" aria-hidden="true">'+ac.city(-1300,2300,560,11,14,20,8)+ac.ground(550,100,-1300,2300,14)
+  +ac.bar(226,92,26,.9)+ac.bar(466,92,26,0,1)+ac.dots(ac.GLASS,9,450,300)+ac.dots(ac.SWORD,14,330,574)+ac.dots(ac.GUITAR,12,570,578)+''.join(ac.dots(ac.LAMP,15,x,592) for x in (110,790,-420,1330))
+  +''.join(ac.dots(o,u,x,y) for o,u,x,y in ((ac.HEART,12,330,232),(ac.HEART,12,-60,300),(ac.EMPTY,12,570,232),(ac.EMPTY,12,960,300),(ac.COIN,12,-660,340),(ac.COIN,12,1580,340)))+ac.flakes(3,330,-1300,2300,0,560,8)+'</svg>')
+page('arcade','family=Press+Start+2P&family=Chakra+Petch:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#120b2e;color:#fff;font:400 17px/1.5 "Chakra Petch",Arial,sans-serif}
+header{background:linear-gradient(#22124f 0 12.500%,#2f1759 0 25%,#3a1c64 0 37.500%,#48216e 0 50%,#552679 0 62.500%,#622b84 0 75%,#6f308f 0);padding-top:5svh}
+h1{font:400 min(15.200vw,10.500svh)/1.2 "Press Start 2P",monospace;letter-spacing:-.03em;color:#ffe03a;text-shadow:.06em .06em 0 #ff5fa8,.12em .12em 0 #e8197d,.18em .18em 0 #120b2e}
+.say{background:#120b2e;color:#fff;--b:#5fd4f4;border:4px solid #fff;box-shadow:0 0 0 4px #120b2e;margin-top:2.600svh}
+.lay{--b:#fff}.l0{background:#120b2e;color:#f0eaff;--h:#ff7fb8}.l1{background:#cfeaff;color:#120b2e;--h:#b3105c;--b:#120b2e}.l2{background:#22124f;color:#f0eaff;--h:#ffe03a}.l3{background:#4a0d24;color:#ffeaf0;--h:#ffb84a}
+h2{font:400 clamp(16px,4.500vw,21px)/1.45 "Press Start 2P",monospace;letter-spacing:-.04em}
+.plain{background:#120b2e;color:#fff;--b:#ffe03a;border:4px solid #fff;box-shadow:0 0 0 4px #120b2e,inset 0 0 0 4px #ff5fa8}
+#beware{background:#e8203a;color:#fff;--b:#ffe03a;border:6px solid #fff;box-shadow:0 0 0 6px #120b2e}#beware h2{font-size:clamp(30px,11vw,110px);line-height:1.3;color:#ffe03a;text-shadow:.08em .08em 0 #120b2e}
+footer{background:#120b2e;color:#cfeaff;--b:#fff}
+@media(min-width:860px){body{font-size:18px}h1{font-size:min(7.600vw,14svh)}.say{margin-top:2.400svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
