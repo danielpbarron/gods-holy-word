@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-25 from https://holygods.org
+Generated 2026-12-26 from https://holygods.org
 File 5 of 6: Matthew to Romans, Darwin Fish's translation
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -420,7 +420,7 @@ Matthew 5:10 Blessed are those who are persecuted because of righteousness, for 
 Matthew 5:11 Blessed are you when they reproach you and persecute and say every evil word against you falsely because of me.
 Matthew 5:12 Rejoice and be glad, for your reward is great in the heavens; for in like manner they persecuted the prophets who were before you."
 
-Matthew 5:13 You are the salt[13] of the earth, but if the salt becomes tasteless, how will it become salty? It is good for nothing, except to be thrown outside and trampled[14] by men.
+Matthew 5:13 You are the salt[13] of the earth, but if the salt becomes tasteless, how will it become salty? It is good for nothing any longer, except to be thrown outside and trampled[14] by men.
 Matthew 5:14 You are the light of the world. A city set on a hill is not able to be hidden.
 Matthew 5:15 Nor do they light a lamp and set it under the basket, but upon a lampstand, and it shines for all those in the house.
 Matthew 5:16 So let your light shine before men,[15] that they may see your good works and glorify your father who is in the heavens.
@@ -3309,7 +3309,7 @@ Footnotes to Mark 9 (Darwin Fish):
 === Mark 10 (Darwin Fish) ===
 Web page: https://holygods.org/mark/10/
 
-Mark 10:1 And arising from there he comes into the areas of Judea through the other side of the Jordan, and crowds again gathered to him, and as had been his custom, he taught them.
+Mark 10:1 And arising from there he comes into the areas of Judea through the other side of the Jordan, and crowds again gathered to him, and as had been his custom, he taught them again.
 Mark 10:2 And coming, Pharisees asked him if it was lawful for a man to divorce a wife, testing him.
 
 Mark 10:3 And answering he said to them, "What did Moses command you?"
@@ -3519,7 +3519,7 @@ Mark 12:23 In the resurrection, when they arise, whose[12] wife will she be? For
 Mark 12:24 And answering, Joshua said to them, “Because of this, are you not deceived, not knowing the writings nor the power of God?
 Mark 12:25 For when they are raised out of the dead, neither do they marry nor are they given in marriage, but are like the messengers in the heavens.
 Mark 12:26 But concerning the dead, that they raise, did you not read in the book of Moses, at the bush, as God spoke to him, saying, 'I am the God of Abraham and the God of Isaac and the God of Jacob'?
-Mark 12:27 God is not of the dead, but of the living. You, then, are much deceived.”
+Mark 12:27 God is not of the dead, but God of the living. You, then, are much deceived.”
 
 Mark 12:28 And one of the scribes coming near, hearing them arguing, seeing that he answered them well, questioned him, “What is the first commandment of all?”
 
@@ -4007,7 +4007,7 @@ Luke 1:61 And they said to her, “There is no one among your relatives who is c
 Luke 1:62 Now they made signs to his father - what he was wanting to call him.
 Luke 1:63 And asking for a tablet he wrote saying, “His name is John.” And they all marveled.
 Luke 1:64 And immediately his mouth was opened,[55] and his tongue, and he spoke praising God.
-Luke 1:65 And fear came upon all who dwelt around them, and in the entire hill country of Judea these things were discussed.
+Luke 1:65 And fear came upon all who dwelt around them, and in the entire hill country of Judea all these things were discussed.
 
 Luke 1:66 And all those who heard these things kept them in their hearts saying, “Who then will this child be?”[56] And the hand of the Lord was with him.
 
@@ -9338,7 +9338,7 @@ Acts 12:10 And passing by a first guard and a second, he came upon the iron gate
 
 Acts 12:11 And the Peter, coming to himself, said, “Now, I know truly, that Lord sent his messenger and delivered me out of hand of Herod and all of the expectation of the people of the Jews.”
 Acts 12:12 And realizing so, he came upon the house of Mary, the mother of John, the one surnamed Mark,[5] where many were gathered and praying.
-Acts 12:13 And the Peter knocking at the door of the gate, a servant girl answered named Rhoda.[6]
+Acts 12:13 And the Peter knocking at the door of the gate, a servant girl came to answer named Rhoda.[6]
 Acts 12:14 And recognizing the voice of the Peter, from the joy, she did not open the gate, but running in she announced the Peter stood before the gate.
 Acts 12:15 But they said to her, “You are mad.” But she was insisting that it was so. And they were saying, “It is his messenger.”
 Acts 12:16 But the Peter continued knocking. And opening they saw him and were amazed.
@@ -9770,7 +9770,7 @@ Acts 17:10 And immediately during the night, the brethren sent the Paul and the 
 Acts 17:11 And these were more noble[8] than those in Thessalonica. They received the word with all readiness, daily examining the writings,[9] if they have[10] these things so.
 Acts 17:12 Therefore, many of them believed, and of the Greeks not a few prominent women and men.
 Acts 17:13 And when the Jews from the Thessalonica knew that also in the Berea the word of the God was proclaimed by the Paul, they came there shaking[11] the crowds.
-Acts 17:14 And then immediately, the brethren sent out the Paul toward the sea, and both the Silas and the Timothy remained there.
+Acts 17:14 And then immediately, the brethren sent out the Paul to go toward the sea, and both the Silas and the Timothy remained there.
 Acts 17:15 And those escorting the Paul led him unto Athens.[12] And receiving a command to the Silas and Timothy, that, as soon as possible to come to him, they departed.
 
 Acts 17:16 And while the Paul was waiting for them in the Athens, his spirit was being provoked in him, seeing the city is given over to idolatry.[13]
@@ -10866,7 +10866,7 @@ Romans 5:12 Therefore, just as through one man the sin entered into the world, a
 Romans 5:13 For until law, sin was in the world, but sin is not charged, not having law.
 Romans 5:14 But, the death reigned from Adam until Moses, even upon those who did not sin upon the likeness of the transgression of Adam,[8] who is a type[9] of the one coming.
 
-Romans 5:15 But, the trespass is not like the gift. For if, by the trespass of the one the many died, much more did the grace of the God and the gift in grace by the one man, Joshua Christ, abound to the many.
+Romans 5:15 But, not as the trespass, so also the gift. For if, by the trespass of the one the many died, much more did the grace of the God and the gift in grace by the one man, Joshua Christ, abound to the many.
 Romans 5:16 And the gift is not as through the one who sinned, for indeed judgment was from one unto condemnation, but the gift was from many trespasses[10] unto justification.
 Romans 5:17 For if by the one trespass the death reigned through the one, much more those receiving the abundance of the grace and the gift of the righteousness will reign in life through the one, Joshua Christ.
 
@@ -11186,7 +11186,7 @@ Romans 11:1 I say then, the God did not push away[1] his people, did he? May it 
 Romans 11:2 The God did not push away his people whom he foreknew. Or have you not known what the writing says in Elijah how he pleads with the God against the Israel, saying,
 Romans 11:3 “Lord, they killed your prophets and tore down your altars, and I left alone; and they seek my soul.”[2]
 
-Romans 11:4 But, what is the divine response to him? “I left for myself seven thousand men who did not bow a knee to the Baal.”[3]
+Romans 11:4 But, what says the divine response to him? “I left for myself seven thousand men who did not bow a knee to the Baal.”[3]
 Romans 11:5 So then, also in the now time[4] has a remnant been[5] according to election of grace.
 Romans 11:6 And if by grace, it is no longer from works, otherwise the grace is no longer grace. And if from works, it is no longer grace. Otherwise, the work is no longer work.
 

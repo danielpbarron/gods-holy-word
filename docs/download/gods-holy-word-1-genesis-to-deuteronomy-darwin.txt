@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-25 from https://holygods.org
+Generated 2026-12-26 from https://holygods.org
 File 1 of 6: Genesis to Deuteronomy, Darwin Fish's translation
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -323,7 +323,7 @@ Footnotes to Genesis 2 (Darwin Fish):
 Web page: https://holygods.org/genesis/3/
 
 Genesis 3:1 And the serpent[1] was more crafty[2] than all the life of the field which Yehvah Gods had made. And he said[3] to the woman, “Has indeed Gods, he said, ‘You shall not eat from every tree of the garden.’?”[4]
-Genesis 3:2 And the woman said[5] to the serpent, “From the trees of the garden we may eat,[6]
+Genesis 3:2 And the woman said[5] to the serpent, “From the fruit of the trees of the garden we may eat,[6]
 Genesis 3:3 but from the tree which is in the midst of the garden Gods, he has said, ‘You[7] shall not eat from it nor touch it lest you die.’”
 Genesis 3:4 And the serpent said to the woman, “There will be no dying you will die.
 Genesis 3:5 For Gods, he knows that in the day you eat from it, and your eyes will be opened and you will be like Gods knowing[8] good and bad.”
@@ -552,7 +552,7 @@ Genesis 6:17 And behold, I am bringing flood waters upon the earth to destroy fr
 Genesis 6:18 But I will establish my covenant with you, and you shall go into the ark, you and your sons and your woman with you and your sons' women[38] with you.
 Genesis 6:19 And from every life, from all flesh, two from all you shall bring into the ark to keep alive with you. They will be male and female.
 Genesis 6:20 From the flying creature according to its kind and from the beast according to its kind, from everything that creeps upon the ground according to its kind, two from all shall come to you to be alive.
-Genesis 6:21 And you shall take for yourself from all that is eaten and gather it for yourself. And it shall be for you and for them to eat.”[39]
+Genesis 6:21 And you shall take for yourself from all food that is eaten and gather it for yourself. And it shall be for you and for them to eat.”[39]
 Genesis 6:22 And Noach did according to all that Gods, he commanded him, so he did.[40]
 
 Footnotes to Genesis 6 (Darwin Fish):
@@ -616,7 +616,7 @@ Genesis 7:10 And after 7 days, the waters of the flood came upon the earth.
 
 Genesis 7:11 In the 600th year[12] of the life of Noach, in the second month[13] on the 17th day of the month, on this day, all the springs of the great deep were broken[14] up and the windows[15] of the heavens were opened.[16]
 Genesis 7:12 And the rain was upon the earth 40 days and 40 nights.
-Genesis 7:13 On this same[17] day, Noach (and Shem and Ham and Japheth, Noach’s woman and the three women of his sons with them) went into the ark,
+Genesis 7:13 On this same[17] day, Noach (and Shem and Ham and Japheth, the sons of Noach, and Noach’s woman and the three women of his sons with them) went into the ark,
 Genesis 7:14 they and every life according to its kind and every beast according to its kind and every creeping creature that creeps upon the earth according to its kind and every flying creature according to its kind, every bird, every wing.[18]
 Genesis 7:15 And they came to Noach to the ark 2, 2, from every flesh in which was the spirit of life.[19]
 Genesis 7:16 Those that entered, male and female from every flesh, went as God commanded him. And Yehvah closed it[20] behind him.
@@ -725,7 +725,7 @@ Genesis 9:16 And the bow will be in the cloud and I will see it to remember[15] 
 Genesis 9:17 And Gods, he said to Noach, “This is the sign of the covenant which I have established between me and all flesh that is upon the earth.[17]
 
 Genesis 9:18 And the sons of Noach who came out from the ark were Shem, Ham, and Japheth. And Ham was the father of Canaan[18].
-Genesis 9:19 These were the three sons of Noach, and from these[19] the earth was dispersed.[20]
+Genesis 9:19 These were the three sons of Noach, and from these[19] all the earth was dispersed.[20]
 Genesis 9:20 And Noach began to be a man of the ground and planted a vineyard.
 Genesis 9:21 And he drank from the wine and became drunk and became uncovered in his tent.[21]
 Genesis 9:22 And Ham, the father of Canaan, saw the nakedness of his father and told his two brothers outside.
@@ -1448,7 +1448,7 @@ Genesis 19:29 And it came to pass, in Gods destroying[17] the cities of the plai
 
 Genesis 19:30 And Lot went up from Zoar and dwelt in the mountains and his two daughters were with him; for he was afraid to dwell in Zoar. And he dwelt in a cave,[19] he and his two daughters.
 
-Genesis 19:31 And the firstborn said to the younger, “Our father is old and there is no man to come upon us as is the way of all the earth.
+Genesis 19:31 And the firstborn said to the younger, “Our father is old and there is no man in the earth to come upon us as is the way of all the earth.
 Genesis 19:32 Come, let us make our father drink wine and we will lie with him and we will keep alive seed from our father.”[20]
 
 Genesis 19:33 So they caused their father to drink that night and the firstborn came and lay with her father. And he did not know when she lay down and when she rose up.
@@ -1686,7 +1686,7 @@ Genesis 23:13 and spoke to Ephron in the ears of the people of the land saying, 
 Genesis 23:14 And Ephron answered Abraham saying to him,
 Genesis 23:15 “My lord, hear me. The land is 400 shekels[9] of silver. What is that between me and you. So, bury your dead.”
 
-Genesis 23:16 And Abraham listened to Ephron and weighed out for Ephron the silver which he spoke in the hearing of the sons of Heth, 400 shekels of silver, currency of the merchant.
+Genesis 23:16 And Abraham listened to Ephron and Abraham weighed out for Ephron the silver which he spoke in the hearing of the sons of Heth, 400 shekels of silver, currency of the merchant.
 Genesis 23:17 So the field of Ephron which was in Machpelah which was before Mamre, the field and the cave which was in it and all the trees which were in the field which were in all its surrounding border, was deeded
 Genesis 23:18 to Abraham for purchase in the eyes of the sons of Heth, all who entered the gate of his city.
 
@@ -2040,7 +2040,7 @@ Genesis 27:37 And Isaac answered and said to Esau, "Look, I have appointed him m
 
 Genesis 27:38 And Esau said to his father, "Do you have just one blessing my father? Bless me, also me, my father." And Esau lifted up his voice and wept.[8]
 
-Genesis 27:39 And Isaac his father answered him, "Look, from the fat of the earth your dwelling shall be, and from the dew of the heavens from above.
+Genesis 27:39 And Isaac his father answered and said to him, "Look, from the fat of the earth your dwelling shall be, and from the dew of the heavens from above.
 Genesis 27:40 And by your sword you shall live, and you shall serve your brother. And it will be, when you become restless, you shall break his yoke from your neck."
 
 Genesis 27:41 And Esau bore a grudge against Jacob, because of the blessing with which his father blessed him. And Esau said in his heart, "The days of mourning my father are drawing near. Then I will kill Jacob my brother."[9]
@@ -2341,7 +2341,7 @@ Genesis 31:37 Although you have felt through all my articles, what did you find 
 Genesis 31:38 These twenty years I have been with you. Your ewes and your female goats have not miscarried, and the rams of your flocks I have not eaten.
 Genesis 31:39 The torn[19] I did not bring to you. I missed it.[20] You sought it from my hand, stolen by day or stolen by night.
 Genesis 31:40 There I was. In the day the drought[21] consumed me, and the frost in the night, and my sleep departed from my eyes.
-Genesis 31:41 This has been for me twenty years in your house. I served you 14 years for your daughters and six years for your flock, and you changed my wages ten times.
+Genesis 31:41 This has been for me twenty years in your house. I served you 14 years for your two daughters and six years for your flock, and you changed my wages ten times.
 Genesis 31:42 If Gods of my father, the Gods of Abraham and the dread of Isaac, he had not been for me, surely now you would have sent me away empty. Gods, he has seen my affliction and the toil of my hands and judged last night."
 
 Genesis 31:43 And White answered and said to Jacob, "The daughters are my daughters and the children are my children and the flock is my flock and all that you see is mine. And to my daughters, what shall I do to these today, or to their children which they have borne?
@@ -2553,7 +2553,7 @@ Genesis 34:26 And they killed Donkey and Shechem his son by a sword's mouth,[12]
 Genesis 34:27 The sons of Israel came upon the slain and plundered the city, because they had defiled their sister.
 Genesis 34:28 And they took their flocks and their herds and their donkeys and what was in the city and what was in the field.
 Genesis 34:29 And they took captive all their wealth and all their children and all their women, and they plundered all that was in the house.
-Genesis 34:30 And Jacob said to Simeon and Levi, "You have troubled me, to make me stink[13] among the inhabitant[14] of the land, among the Canaanite and the Perizzite, and I am few in number.[15] And they will attack me, and I will be exterminated, me and my house."[16]
+Genesis 34:30 And Jacob said to Simeon and Levi, "You have troubled me, to make me stink[13] among the inhabitant[14] of the land, among the Canaanite and the Perizzite, and I am few in number.[15] And they will gather against me and attack me, and I will be exterminated, me and my house."[16]
 Genesis 34:31 And they said, "Should he treat our sister like a harlot?"
 
 Footnotes to Genesis 34 (Darwin Fish):
@@ -2957,7 +2957,7 @@ Genesis 39:17 And she spoke to him according to these same words saying, "The He
 Genesis 39:18 And it came to pass, when I raised my voice and cried out, he left his garment beside me and fled outside."
 
 Genesis 39:19 So it was, when his lords heard the words of his woman which she spoke to him saying, "According to these things your servant did to me," that his anger burned.
-Genesis 39:20 So Joseph's lords took him and gave him to the prison house,[2] a place where the king's prisoners were imprisoned.
+Genesis 39:20 So Joseph's lords took him and gave him to the prison house,[2] a place where the king's prisoners were imprisoned. And he was there in the prison house.
 
 Genesis 39:21 And Yehvah was with Joseph and extended kindness to him and gave him favor in the eyes of the warden of the prison house.
 Genesis 39:22 And the warden of the prison house put in Joseph's hand all the prisoners that were in the prison house, and all that was done there, he was the one who did it.
@@ -3018,7 +3018,7 @@ Web page: https://holygods.org/genesis/41/
 
 Genesis 41:1 And it came to pass, at the end of two full years,[1] that Pharaoh had a dream; and behold he stood by the river.[2]
 Genesis 41:2 And behold,[3] from the river came up seven beautiful[4] looking cows, fat of flesh,[5] and they grazed in the reeds.[6]
-Genesis 41:3 And behold, seven other cows came up after them from the river, bad[7] looking and thin of flesh, and they stood beside the bank of the river.
+Genesis 41:3 And behold, seven other cows came up after them from the river, bad[7] looking and thin of flesh, and they stood beside the cows on the bank of the river.
 Genesis 41:4 And the bad looking, thin of flesh cows ate up the seven beautiful looking and fat cows. And Pharaoh awoke.
 
 Genesis 41:5 And he slept and dreamed a second time. And behold, seven heads of grain came up on one stalk, fat and good.
@@ -3067,7 +3067,7 @@ Genesis 41:40 You shall be over my house and upon your mouth all my people shall
 
 Genesis 41:41 And Pharaoh said to Joseph, “See, I have set you over all the land of Egypt.”
 Genesis 41:42 And Pharaoh removed his signet ring from his hand and put it on Joseph’s hand. And he clothed him in garments of fine linen, and put a chain of gold around his neck.
-Genesis 41:43 And he made him ride in the second chariot which he had, and they cried out, “Avrekh;”[27] and he set him over all the land of Egypt.
+Genesis 41:43 And he made him ride in the second chariot which he had, and they cried out before him, “Avrekh;”[27] and he set him over all the land of Egypt.
 Genesis 41:44 And Pharaoh said to Joseph, “I am Pharaoh, and apart from you no man may lift up his hand and foot in all the land of Egypt.”[28]
 
 Genesis 41:45 And Pharaoh called Joseph’s name Zaphnath-Paaneah.[29] And he gave him Asenath,[30] the daughter of Poti-Pherah,[31] priest of On,[32] for a woman. And Joseph went out over all the land of Egypt.
@@ -3855,7 +3855,7 @@ Exodus 2:10 And the boy grew and she brought him to Pharaoh’s daughter and he 
 Exodus 2:11 And it came to pass in those days, when Moses had grown, he went out to his brethren, and looked upon their burdens. And he saw an Egyptian man striking a Hebrew man from his brothers.
 Exodus 2:12 And he turned this way and that way[11] and saw that there was no one, so he struck the Egyptian and hid him in the sand.[12]
 Exodus 2:13 And he went out the next day, and behold, two Hebrew men were fighting. And he said to the guilty one, “Why are you striking your companion?”
-Exodus 2:14 And he said, “Who appointed you a prince and judge over us? Do you intend to kill me as you killed the Egyptian?” So Moses feared and said, “Surely the matter is known.”
+Exodus 2:14 And he said, “Who appointed you for a man, a prince and judge over us? Do you intend to kill me as you killed the Egyptian?” So Moses feared and said, “Surely the matter is known.”
 Exodus 2:15 When Pharaoh heard about this matter, he sought to kill Moses. So Moses fled from the face of Pharaoh, and dwelt in the land of Midian; and sat down by a well.
 
 Exodus 2:16 Now the priest of Midian[13] had seven daughters. And they came and drew water and filled the troughs to water their father’s flock.
@@ -4163,7 +4163,7 @@ Exodus 7:7 And Moses was the son of 80 years and Aaron was the son of 83 years w
 Exodus 7:8 And Yehvah spoke to Moses and to Aaron saying,
 Exodus 7:9 “When Pharaoh speaks to you saying, ‘Show a miracle for yourselves,’ then you shall say to Aaron, ‘Take your rod and cast it before Pharaoh, and let it become a serpent.’”
 
-Exodus 7:10 So Moses and Aaron went in to Pharaoh and did just as Yehvah commanded. And Aaron cast his rod before Pharaoh and before his servants and it became a serpent.
+Exodus 7:10 So Moses and Aaron went in to Pharaoh and did so, just as Yehvah commanded. And Aaron cast his rod before Pharaoh and before his servants and it became a serpent.
 Exodus 7:11 And Pharaoh called for the wise men and sorcerers,[5] and the magicians[6] of Egypt also did so with their enchantments.
 Exodus 7:12 And they each threw down his rod and they became serpents.[7] But Aaron’s rod swallowed up their rods.[8]
 Exodus 7:13 And Pharaoh’s heart grew hard, and he did not listen to them as Yehvah had said.
@@ -4395,7 +4395,7 @@ Exodus 11:6 And there will be a great outcry in all the land of Egypt, which the
 Exodus 11:7 But for the sons of Israel, not a dog shall move its tongue, against man or beast, that you may know that Yehvah distinguishes between Egypt and the sons of Israel.
 Exodus 11:8 And all these your servants shall go down to me and bow down to me saying, “Leave, you and all the people who are at your feet!” And afterwards, I will leave.’” And he went out from Pharaoh in burning[2] anger.
 
-Exodus 11:9 And Yehvah said to Moses, “Pharaoh will not listen to you, in order to multiply my wonders[3] in Egypt.
+Exodus 11:9 And Yehvah said to Moses, “Pharaoh will not listen to you, in order to multiply my wonders[3] in the land of Egypt.
 Exodus 11:10 So Moses and Aaron did all these wonders[4] before Pharaoh, and Yehvah hardened Pharaoh’s heart; and he did not send the sons of Israel away from his land.
 
 Footnotes to Exodus 11 (Darwin Fish):
@@ -5319,7 +5319,7 @@ Exodus 25:21 And you shall put the propitiatory upon the ark, on the top, and yo
 Exodus 25:22 And I will meet with you[21] there, and I will speak with you from upon the propitiatory from between the two cherubs[22] which are upon the ark of the testimony about everything that I command you for the sons of Israel.
 
 Exodus 25:23 And you shall make a table of acacia wood, two cubits its length, and one cubit its width, and a cubit and a half its height.
-Exodus 25:24 And you shall overlay it with pure gold, and you shall make a border all around.
+Exodus 25:24 And you shall overlay it with pure gold, and you shall make for it a border of gold all around.
 Exodus 25:25 And you shall make for it a rim a handbreadth all around, and you shall make a border of gold for its rim all around.
 Exodus 25:26 And you shall make for it four rings of gold, and shall put the rings upon the four corners where its four legs are.
 Exodus 25:27 The rings shall be close to the rim for housings[23] for the poles to carry the table.
@@ -5452,7 +5452,7 @@ Exodus 27:9 And you shall make the court[6] of the the dwelling, for the south s
 Exodus 27:10 and its twenty pillars and their twenty bases of bronze. The hooks of the pillars and their bands shall be silver.
 Exodus 27:11 And likewise, for the sides along the north, hangings a hundred long, and its twenty pillars and their twenty bronze bases, the hooks of the pillars and their bands shall be silver.
 Exodus 27:12 And the width of the court for the sea[8] side shall have hangings of fifty cubits with their ten pillars and their ten bases.
-Exodus 27:13 And the width for the side toward the east toward the sunrise shall be fifty cubits,
+Exodus 27:13 And the width of the court for the side toward the east toward the sunrise shall be fifty cubits,
 Exodus 27:14 and fifteen cubits of hangings for the side with their three pillars and their three bases,
 Exodus 27:15 and for the second side, fifteen cubits of hangings with their three pillars and their three bases.
 Exodus 27:16 And for the gate of the court there shall be a screen twenty cubits, violet, and purple, and scarlet thread, fine woven linen, a work of a variegator,[9] with their four pillars and their four bases.
@@ -5488,7 +5488,7 @@ Exodus 28:6 and they shall make the ephod of gold, violet, and purple, scarlet t
 Exodus 28:7 It shall have two shoulder pieces joined to its two ends, and so it shall be joined.
 Exodus 28:8 And its skillfully woven band of the ephod, which is upon it, shall be like its work from it,[3] gold, violet, and purple, and scarlet thread, and fine woven linen.
 Exodus 28:9 And you shall take two onyx stones, and engrave upon them the names of the sons of Israel,[4]
-Exodus 28:10 six of their names upon the one stone, and the remaining six upon the second stone, according to their birth.
+Exodus 28:10 six of their names upon the one stone, and the names of the remaining six upon the second stone, according to their birth.
 Exodus 28:11 The work of an engraver of stone, an engraving of a signet, you shall engrave the two stones with the names of the sons of Israel. You shall make them to be set in settings of gold.
 Exodus 28:12 And you shall put the two stones upon the shoulders of the ephod, memorial stones for the sons of Israel. And Aaron shall carry their names before Yehvah upon his two shoulders for a memorial.
 
@@ -6044,7 +6044,7 @@ Exodus 36:12 Fifty loops he made on the one curtain, and fifty loops he made on 
 Exodus 36:13 And he made fifty hooks of gold, and joined the curtains one to another with the hooks, and it became one the dwelling.[4]
 
 Exodus 36:14 And he made curtains of goats hair for the tent above the the dwelling. Eleven curtains he made them.
-Exodus 36:15 The one curtain was thirty cubits long, and the other curtain four cubits, one size for the eleven curtains.
+Exodus 36:15 The one curtain was thirty cubits long, and four cubits the width of the one curtain, one size for the eleven curtains.
 Exodus 36:16 And he joined five of the curtains by themselves, and six curtains by themselves.
 Exodus 36:17 And he made fifty loops upon the edge of the outmost curtain at the junction, and fifty loops he made upon the edge of the second adjoining curtain.
 Exodus 36:18 And he made fifty bronze hooks to join the tent to be one.
@@ -6053,7 +6053,7 @@ Exodus 36:19 And he made a covering for the tent of reddened ram’s skins, and 
 Exodus 36:20 And he made boards for the the dwelling of acacia wood standing up.
 Exodus 36:21 Ten cubits long was the board, and a cubit and a half wide, one board.
 Exodus 36:22 Two hands per one board joining one to another, thus he made for all the boards of the the dwelling.
-Exodus 36:23 And he made boards for the dwelling, twenty for the south side southward.
+Exodus 36:23 And he made boards for the dwelling, twenty boards for the south side southward.
 Exodus 36:24 And forty bases[5] of silver he made under twenty of the boards, two bases under one board for its two hands, and two bases under the other board for its two hands.
 Exodus 36:25 And for the second side of the the dwelling, for the north side, he made twenty boards,
 Exodus 36:26 and forty of their bases of silver, two bases under the one board and two bases under the other board.
@@ -6220,7 +6220,7 @@ Exodus 39:13 And the fourth row was beryl, onyx, and jasper enclosed in settings
 Exodus 39:14 And the stones were according to the names of the sons of Israel. They were twelve, according to their names, the engravings of a signet, each according to its name, according to the twelve tribes.
 
 Exodus 39:15 And they made upon the breastpiece braided chains, a work of a cord of pure gold.
-Exodus 39:16 And they made two settings of gold and two rings, and put the two rings upon the two ends of the breastpiece.
+Exodus 39:16 And they made two settings of gold and two rings of gold, and put the two rings upon the two ends of the breastpiece.
 Exodus 39:17 And they put the two cords of gold upon the two rings upon the ends of the breastpiece.
 Exodus 39:18 And the two ends and the two cords they put upon the two settings, and put them upon the shoulders of the ephod on the front of its face.
 Exodus 39:19 And they made two rings of gold, and put them upon the two ends of the breastpiece upon its edge which was on the inward side of the ephod.
@@ -6269,7 +6269,7 @@ Footnotes to Exodus 39 (Darwin Fish):
 Web page: https://holygods.org/exodus/40/
 
 Exodus 40:1 And Yehvah spoke to Moses saying,
-Exodus 40:2 “On the first day of the month[1] you shall set up dwelling of tent of meeting.
+Exodus 40:2 “On the day of the first month, on the first of the month[1] you shall set up dwelling of tent of meeting.
 Exodus 40:3 And you shall put there the ark of the testimony,[2] and you shall cover the ark with the curtain.[3]
 Exodus 40:4 And you shall bring in the table and arrange its order, and bring in the lampstand, and cause its lamps to go up.[4]
 Exodus 40:5 And you shall set the gold incense altar before the ark of the testimony, and put up the screen of the door to the dwelling.
@@ -7303,7 +7303,7 @@ Leviticus 15:20 And whatever she lies upon in her impurity shall be unclean, and
 Leviticus 15:21 And whoever touches her bed shall wash his clothes and bathe in the water and be unclean until the evening.
 Leviticus 15:22 And whoever touches any item that she sat upon shall wash his clothes and bathe in the water and be unclean until the evening.
 Leviticus 15:23 And if it is upon the bed or upon the item which she is sitting upon, in its touching it, it shall be unclean until the evening.
-Leviticus 15:24 And if a man indeed lies with her[10] and she has her impurity upon her, then he shall be unclean seven days, and every bed which he lies upon shall be unclean.'
+Leviticus 15:24 And if a man indeed lies with her[10] and her impurity is upon him, then he shall be unclean seven days, and every bed which he lies upon shall be unclean.'
 
 Leviticus 15:25 'And a woman that indeed her blood discharges many days not in her time of impurity[11] or when she discharges beyond her impurity, the days of her unclean discharge shall be as the days of her impurity. She is unclean.
 Leviticus 15:26 Every bed that she lies upon all the days of her discharge shall be as the bed of her impurity to her, and every item that she sits upon shall be unclean. It shall be as the uncleanness of her impurity.
@@ -7963,7 +7963,7 @@ Leviticus 25:1 And Yehvah spoke to Moses on Mount Sinai[1] saying,
 Leviticus 25:2 “Speak to the sons of Israel and say to them that, 'You shall go to the land which I am giving you and the land shall rest, a sabbath to Yehvah.
 Leviticus 25:3 Six years you shall sow your field, and six years you shall prune your vineyard; and you shall gather its yield.
 Leviticus 25:4 And on the seventh year it shall be a sabbath observance for the land, a sabbath to Yehvah. Your field you shall not sow, and your vineyard you shall not prune.[2]
-Leviticus 25:5 What grows up of itself of your harvest you shall not harvest, and the grapes of your separate one[3] you shall not cut off. It is a sabbath observance for the land.
+Leviticus 25:5 What grows up of itself of your harvest you shall not harvest, and the grapes of your separate one[3] you shall not cut off. It is a year of sabbath observance for the land.
 Leviticus 25:6 And the sabbath of the land shall be for you for food, for you and for your servant and for your maidservant and for your employee and for your sojourner and for the strangers with you,
 Leviticus 25:7 and for your beast and for the one who lives in your land. All its yield shall be for food.'
 
@@ -8678,7 +8678,7 @@ Numbers 7:45 one young bull, son of an oxen, one ram, one lamb, son of his year,
 Numbers 7:46 one buck of goats for a sin offering,
 Numbers 7:47 and for the sacrifice of the peace offerings, two oxen, five rams, five he-goats, five lambs, sons of a year. This was the offering of Eliasaph, son of Deuel.
 
-Numbers 7:48 On the seventh day, leader of Ephriam, Elishama, son of Ammihud,
+Numbers 7:48 On the seventh day, leader of the sons of Ephriam, Elishama, son of Ammihud,
 Numbers 7:49 his offering was one silver platter a hundred and thirty from its shekel, one silver bowl, seventy shekel in the shekel of the holy place, both of them filled with fine flour mixed in the oil for a grain offering,
 Numbers 7:50 one gold pan of ten filled with incense,
 Numbers 7:51 one young bull, son of an oxen, one ram, one lamb, son of his year, for a burnt offering,
@@ -8757,7 +8757,7 @@ Numbers 8:12 And the Levites shall lay their hands upon the head of the young bu
 Numbers 8:13 “And you shall cause the Levites to stand before Aaron and before his sons, and you shall wave them, a wave offering to Yehvah.
 Numbers 8:14 And you shall separate the Levites from the midst of the sons of Israel, and the Levites shall be mine.
 Numbers 8:15 And afterwards the Levites shall go to serve the tent of meeting, and you shall cleanse them and wave them, a wave offering.
-Numbers 8:16 For they are surely given to me from the midst of Israel instead of one who opens[4] each womb, every firstborn from the sons of Israel, for me to take them for myself.
+Numbers 8:16 For they are surely given to me from the midst of the sons of Israel instead of one who opens[4] each womb, every firstborn from the sons of Israel, for me to take them for myself.
 Numbers 8:17 For every firstborn is mine in the sons of Israel, in man and in beast. In the day I struck every firstborn in the land of Egypt I sanctified them to myself.
 Numbers 8:18 I have taken the Levites instead of every firstborn in the sons of Israel.
 Numbers 8:19 And I have given the Levites, gifts to Aaron and his sons, in the midst of the sons of Israel to serve the service of the sons of Israel in the tent of meeting and to atone for the sons of Israel. And there will not be in the sons of Israel a striking in the drawing near of the sons of Israel to the holy place.”
@@ -8769,7 +8769,7 @@ Numbers 8:22 And afterward the Levites went in to serve their service in the ten
 Numbers 8:23 And Yehvah spoke to Moses saying,
 Numbers 8:24 “This is what is for the Levite from a son of twenty five years and above, he shall go in to perform service[5] in the service of the tent of meeting.
 Numbers 8:25 And from a son of fifty years he shall return from performing the service and shall not serve anymore.
-Numbers 8:26 And he shall serve his brethren in the tent of meeting to keep a charge, and a service he shall not serve. Thus, you shall do to the Levites.”
+Numbers 8:26 And he shall serve his brethren in the tent of meeting to keep a charge, and a service he shall not serve. Thus, you shall do to the Levites in their charges.”
 
 Footnotes to Numbers 8 (Darwin Fish):
 [1] (Numbers 8:4) Hebrews 8:5
@@ -8800,7 +8800,7 @@ Numbers 9:13 'And that man who is clean and in a way he is not and ceases to do 
 
 Numbers 9:14 'And when a stranger sojourns with you and does the passover to Yehvah according to the statute of the passover and its judgment, so shall be one statute for you and for the stranger and for the native of the land.'”
 
-Numbers 9:15 And in the day of the raising of the dwelling, the cloud covered the dwelling to the tent of the testimony, and in the evening there was as an appearance of fire until morning.
+Numbers 9:15 And in the day of the raising of the dwelling, the cloud covered the dwelling to the tent of the testimony, and in the evening there was upon the dwelling as an appearance of fire until morning.
 Numbers 9:16 So, it was always. The cloud covered it and the appearance of fire at night.
 Numbers 9:17 And according to the going up of the cloud from upon the tent, after that the sons of Israel journeyed. And in the place where the dwelling was there, the cloud was there, the sons of Israel camped.
 Numbers 9:18 Upon the mouth of Yehvah the sons of Israel journeyed, and upon the mouth of Yehvah they camped, all the days where the cloud dwelt upon the dwelling they camped.
@@ -8838,7 +8838,7 @@ Numbers 10:12 And the sons of Israel journeyed to their travels from the wildern
 Numbers 10:13 And they journeyed for the first time upon the mouth of Yehvah by the hand of Moses.
 
 Numbers 10:14 And the banner of the camp of the sons of Judah journeyed first according to their armies, and over his army Nahshon, son of Amminadab,
-Numbers 10:15 and over the army of the tribes of Issachar, Nethanel, son of Zuar,
+Numbers 10:15 and over the army of the tribes of the sons of Issachar, Nethanel, son of Zuar,
 Numbers 10:16 and over the army of the tribe of the sons of Zebulun, Eliab, son of Helon.
 Numbers 10:17 And the dwelling was taken down, and the sons of Gershon journeyed, and the sons of Merari[4] carried the dwelling.
 
@@ -8885,7 +8885,7 @@ Web page: https://holygods.org/numbers/11/
 
 Numbers 11:1 And it was, when the people complained, it was bad in the ears of Yehvah. And Yehvah heard, and his anger burned. And the fire of Yehvah burned in them, and consumed in the end of the camp.
 Numbers 11:2 And the people cried out to Moses, and Moses prayed to Yehvah; and the fire was quenched.
-Numbers 11:3 And he called that place Taberah,[1] because the fire of Yehvah burned in them.
+Numbers 11:3 And he called the name of that place Taberah,[1] because the fire of Yehvah burned in them.
 
 Numbers 11:4 And the collection which was in his midst desired desire and returned, and the sons of Israel also wept, and said, “Who will cause us to eat flesh?
 Numbers 11:5 We remember the fish which we ate in Egypt freely, the cucumbers, and the melons, and the leek,[2] and the onions, and the garlics.[3]
@@ -8984,7 +8984,7 @@ Web page: https://holygods.org/numbers/13/
 
 Numbers 13:1 And Yehvah spoke to Moses saying,
 Numbers 13:2 “Send out for yourself men, and they shall spy out the land of Canaan which I am giving to the sons of Israel. One man, one man according to the tribe of his fathers', you shall send every leader among them.”
-Numbers 13:3 And Moses sent them from the wilderness of Paran upon the mouth of Yehvah. All of them were heads of the sons of Israel.
+Numbers 13:3 And Moses sent them from the wilderness of Paran upon the mouth of Yehvah. All of them were men, heads of the sons of Israel.
 
 Numbers 13:4 And these are their names according to tribe: Reuben, Shammua[1] son of Zaccur;[2]
 Numbers 13:5 to the tribe of Simeon, Shaphat,[3] son of Hori;
@@ -9343,7 +9343,7 @@ Numbers 18:3 And they shall keep your charge and the charge of all of the tent, 
 Numbers 18:4 And they shall be joined with you and keep the charge of the tent of meeting, to all the service of the tent. And a stranger shall not come near to you.
 Numbers 18:5 And you shall keep the charge of the holy place and the charge of the altar, and there shall not be still wrath upon the sons of Israel.”
 
-Numbers 18:6 “And I, behold, I take your brethren from the midst of the sons of Israel for you a gift given to Yehvah to serve the service of the tent of meeting.
+Numbers 18:6 “And I, behold, I take your brethren the Levites from the midst of the sons of Israel for you a gift given to Yehvah to serve the service of the tent of meeting.
 Numbers 18:7 And you and your sons with you shall keep your priesthood for everything of the altar and inside the curtain, and you shall serve. I give your priesthood, a gift of service, and the stranger who comes near shall die.”
 
 Numbers 18:8 And Yehvah spoke to Aaron, “And I, behold, I give to you charge of my heave offerings for all the holy things of the sons of Israel I give them for anointing,[2] for you and your sons for a statute forever.
@@ -9356,7 +9356,7 @@ Numbers 18:13 The first fruits of all that is in their land which they bring to 
 Numbers 18:14 Every devoted thing in Israel shall be for you.”
 
 Numbers 18:15 “Everything that opens the womb to all flesh which they bring to Yehvah in man[5] and in beast will be for you. Yet, you shall surely redeem the firstborn of the man and the firstborn of the unclean beast you shall redeem.
-Numbers 18:16 And one redeemed from a son of a month you shall redeem, in your estimate five shekels in the shekel of the holy place. It is twenty gerah.[6]
+Numbers 18:16 And one redeemed from a son of a month you shall redeem, in your estimate silver, five shekels in the shekel of the holy place. It is twenty gerah.[6]
 Numbers 18:17 Yet, a firstborn of an ox or a firstborn of a lamb or a firstborn of a goat shall not be redeemed. They are holy. You shall sprinkle their blood upon the altar and their fat you shall burn a fire offering for a soothing aroma to Yehvah.
 Numbers 18:18 And their flesh shall be for you as the breast of the wave offering and as the right thigh shall be for you.
 Numbers 18:19 All the heave offerings of the holy things which the sons of Israel raise up to Yehvah I give to you and to your sons and to your daughters with you for a statute forever. It is a covenant of salt forever before Yehvah for you and for your seed with you.”
@@ -9778,7 +9778,7 @@ Numbers 25:11 “Phinehas, son of Eleazer son of Aaron the priest, has turned ba
 Numbers 25:12 Therefore, say to him, 'I give to him my covenant of peace.
 Numbers 25:13 And it will be to him and to his seed hereafter a covenant of an everlasting priesthood, because he was jealous for his Gods and atoned for the sons of Israel.'”[8]
 
-Numbers 25:14 And the name of the man struck, who was struck with the Midianite, Zimri,[9] son of Salu, a leader of a house of a father for the Simonites.
+Numbers 25:14 And the name of the man of Israel struck, who was struck with the Midianite, Zimri,[9] son of Salu, a leader of a house of a father for the Simonites.
 Numbers 25:15 And the name of the woman struck, the Midianite, Cozbi,[10] daughter of Rock.[11] He was head of a people[12] of a father's house in Midian.
 
 Numbers 25:16 And Yehvah spoke to Moses saying,
@@ -9989,7 +9989,7 @@ Web page: https://holygods.org/numbers/28/
 Numbers 28:1 And Yehvah spoke to Moses saying,
 Numbers 28:2 “Command the sons of Israel and say to them, 'My offering, my bread, for my fire offerings[1] my soothing aroma[2] you shall be careful to offer me at its appointed time.'
 Numbers 28:3 And you shall say to them, 'This is the fire offering which you shall offer to Yehvah: two perfect lambs sons of a year for the continual daily burnt offering.
-Numbers 28:4 And you shall do the lamb in the morning, and the second lamb you shall do between the evenings,
+Numbers 28:4 And you shall do the one lamb in the morning, and the second lamb you shall do between the evenings,
 Numbers 28:5 and a tenth of the ephah of fine flour for the grain offering mixed in a fourth of the hin in beaten oil,
 Numbers 28:6 a continual burnt offering which was made on mount Sinai for a soothing aroma a fire offering to Yehvah,
 Numbers 28:7 and its drink offering a fourth of the hin for the one lamb in the holy place, the drink offering of strong drink[3] poured out to Yehvah.
@@ -10435,7 +10435,7 @@ Numbers 34:15 The two tribes and the half tribe have received their inheritance 
 Numbers 34:16 And Yehvah spoke to Moses saying,
 Numbers 34:17 “These are the names of the men who shall allot for you the land: Eleazar the priest and Joshua son of Nun.
 Numbers 34:18 And one leader, one leader from a tribe shall receive for an inheritance the land.
-Numbers 34:19 And these are the men for the tribe of Judah: Caleb son of Jephunneh;
+Numbers 34:19 And these are the names of the men for the tribe of Judah: Caleb son of Jephunneh;
 Numbers 34:20 and for the tribe of the sons of Simeon, Samuel son of Ammihud;
 Numbers 34:21 for the tribe of Benjamin, Elidad[18] son of Chislon;[19]
 Numbers 34:22 and for the tribe of the sons of Dan, leader Bukki[20] son of Jogli;[21]
@@ -10503,7 +10503,7 @@ Numbers 35:17 And if he strikes him with a stone in hand where he may die by it,
 Numbers 35:18 Or, he strikes him with an object of wood in hand where he may die by it, and he does die, he is a killer. The killer shall surely be put to death.
 Numbers 35:19 The avenger of blood shall put to death the killer. When he encounters him, he shall put him to death.
 Numbers 35:20 And if in hatred he pushes him or throws at him while lying in wait and he dies,
-Numbers 35:21 or in enmity he strikes him with his hand and he dies, the striker shall surely die. He is a killer. The avenger of blood shall put him to death when he encounters him.
+Numbers 35:21 or in enmity he strikes him with his hand and he dies, the striker shall surely die. He is a killer. The avenger of blood shall put the killer to death when he encounters him.
 
 Numbers 35:22 And if in suddenness, not in enmity, he pushes him, or he throws anything at him, not lying in wait,
 Numbers 35:23 or with any stone, not seeing, by which he dies, and he causes it to fall upon him and he dies, he is not an enemy to him. And he was not seeking his harm
@@ -10616,7 +10616,7 @@ Deuteronomy 1:36 except Caleb son of Jephunneh, he will see it. And to him I giv
 
 Deuteronomy 1:37 “Also, Yehvah was angry with me on your account saying, 'Also, you will not go in there.
 Deuteronomy 1:38 Joshua son of Nun, who stands before you, he shall go in there. Encourage him, for he will cause Israel to inherit it.
-Deuteronomy 1:39 And your children which you said will be for plunder, and your sons who do not know good and bad, they will come in there and to them I will give it. And they will possess it.
+Deuteronomy 1:39 And your children which you said will be for plunder, and your sons who do not know today good and bad, they will come in there and to them I will give it. And they will possess it.
 Deuteronomy 1:40 And you, turn for yourselves and journey to the wilderness, the way of the Sea of Reeds.'”
 
 Deuteronomy 1:41 “And you answered and said to me, 'We have sinned against Yehvah. We will go up and fight according to all that Yehvah our Gods commanded us.' And you girded on each his items of war and made light[20] to go up to the mountain.
@@ -10651,7 +10651,7 @@ Footnotes to Deuteronomy 1 (Darwin Fish):
 Web page: https://holygods.org/deuteronomy/2/
 
 Deuteronomy 2:1 “And we turned and journeyed to the wilderness by way of the Sea of Reeds just as Yehvah spoke to me. And we went around Mount Seir many days.
-Deuteronomy 2:2 And Yehvah said to me,
+Deuteronomy 2:2 And Yehvah said to me, saying,
 Deuteronomy 2:3 'You have gone around this mountain much. Turn for yourselves to the north
 Deuteronomy 2:4 and command the people saying, “You are passing by the border of your brethren, sons of Esau, who dwell in Seir.[1] And they will fear you, so be very guarded.
 Deuteronomy 2:5 Do not contend with them, for I have not given to you from their land even a footstep. Because, a possession to Esau I have given mount Seir.
@@ -10737,7 +10737,7 @@ Deuteronomy 3:13 And the rest of the Gilead and all of the Bashan, kingdom of Og
 Deuteronomy 3:14 Jair son of Manasseh took every region of Argob unto the border of the Geshurites[18] and the Maachathites,[19] and called them, the Bashan, after his name, village of[20] Jair, unto this day.
 Deuteronomy 3:15 And to Machir I gave the Gilead.
 Deuteronomy 3:16 And to the Reubenites and to the Gadites I gave from the Gilead and unto the brook Arnon, middle of the brook and border, and unto Jabbok the brook, border of the sons of Ammon,
-Deuteronomy 3:17 and the plain and the Jordan and the border of Chinnereth[21] and unto the sea of the plain,[22] sea of the salt, under the slopes of the Pisgah.”[23]
+Deuteronomy 3:17 and the plain and the Jordan and the border of Chinnereth[21] and unto the sea of the plain,[22] sea of the salt, under the slopes of the Pisgah eastward.”[23]
 
 Deuteronomy 3:18 “And I commanded you at that time saying, 'Yehvah your Gods has given to you this land to possess it. You shall cross over armed before your brethren, sons of Israel, all sons of valor.
 Deuteronomy 3:19 Only your women and your children and your livestock (I know you have much livestock) shall dwell in your cities, which I have given you,
@@ -10956,7 +10956,7 @@ Deuteronomy 6:9 And you shall write them upon doorposts of your house and in you
 
 Deuteronomy 6:10 “And it shall be when Yehvah your Gods brings you into the land that he swore to your fathers, to Abraham, to Isaac, and to Jacob, to give to you great and good cities that you did not build,
 Deuteronomy 6:11 and houses filled of all good which you did not fill, and dug wells which you did not dig, vineyards and olive trees which you did not plant, so you shall eat and be satisfied.
-Deuteronomy 6:12 Take heed to yourself, lest you forget Yehvah who brought you from Egypt from a house of slavery.
+Deuteronomy 6:12 Take heed to yourself, lest you forget Yehvah who brought you from the land of Egypt from a house of slavery.
 Deuteronomy 6:13 Yehvah your Gods you shall fear, and him you shall serve and in his name you shall swear.[7]
 Deuteronomy 6:14 You shall not go after other gods[8] from gods of the peoples who are around you.
 Deuteronomy 6:15 For a jealous God is Yehvah your Gods in your midst, lest the anger of Yehvah your Gods burn against you and exterminate you from upon the face of the ground.”
@@ -11292,7 +11292,7 @@ Deuteronomy 13:5 [1] And that prophet or the dreamer of that dream shall be kill
 Deuteronomy 13:6 [1] “If your brother, son of your mother, or your son or your daughter or the woman of your bosom or your friend, who is as your soul, entices you in secret saying, 'Let us walk and serve other Gods' whom you and your fathers have not known,
 Deuteronomy 13:7 [1] from the Gods of the peoples who are around you, the ones near to you or far from you from the end of the earth and unto the end of the earth,
 Deuteronomy 13:8 [1] you shall not yield to him; and you shall not listen to him. And your eyes shall not have pity upon him, and you shall not spare; and you shall not cover[5] over him.
-Deuteronomy 13:9 [1] For killing you shall kill him. Your hand shall be against him in the beginning to put him to death and the hand of the people in the thereafter.
+Deuteronomy 13:9 [1] For killing you shall kill him. Your hand shall be against him in the beginning to put him to death and the hand of all the people in the thereafter.
 Deuteronomy 13:10 [1] And you shall stone him with the stones[6] and he shall die, because he sought to entice you from upon Yehvah your Gods who brought you from a land of Egypt from a house of slaves.
 Deuteronomy 13:11 [1] And all Israel shall hear and fear and not again do as this bad thing in your midst.”
 
@@ -11350,7 +11350,7 @@ Deuteronomy 14:25 so you shall give in the silver and confine the silver in your
 Deuteronomy 14:26 And you shall give the silver in all that your soul desires in the cattle and in the flock and in the wine and in the strong drink and in all that your soul asks you, and you shall eat there before Yehvah your Gods; and you and your house shall rejoice.
 Deuteronomy 14:27 And the Levite who is in your gates you shall not forsake him, for he has no portion or inheritance with you.
 Deuteronomy 14:28 At the end of three years you shall bring all the tithe of your product in that year and give it rest in your gates.
-Deuteronomy 14:29 And the Levite, because he has no portion or inheritance with you, and the stranger and the orphan and the widow who are in your gates, so they may eat and be satisfied; so that Yehvah your Gods may bless you in all the work of your hand that you do.”
+Deuteronomy 14:29 And the Levite shall come, because he has no portion or inheritance with you, and the stranger and the orphan and the widow who are in your gates, so they may eat and be satisfied; so that Yehvah your Gods may bless you in all the work of your hand that you do.”
 
 Footnotes to Deuteronomy 14 (Darwin Fish):
 [1] (Deuteronomy 14:1) See also Leviticus 19:28 and similar prohibition for the priests in Leviticus 21:5. See also Deuteronomy 26:14.
@@ -11383,7 +11383,7 @@ Deuteronomy 15:10 Giving you shall give to him, and your heart shall not be bad 
 Deuteronomy 15:11 For the poor shall not cease from the midst of the land.[4] Therefore, I command you saying, 'Opening you shall open your hand to your brother, to your poor, and to your needy in your land.'”
 
 Deuteronomy 15:12 “If your brother is sold to you, the Hebrew man or the Hebrew woman, and he serves you six years, so in the seventh year you shall send him away free from being with you.[5]
-Deuteronomy 15:13 And when you send him away from being with you, you shall not send him away empty.
+Deuteronomy 15:13 And when you send him away free from being with you, you shall not send him away empty.
 Deuteronomy 15:14 And supplying you shall supply for him from your flock and from your threshing floor and from your wine vat with which Yehvah your Gods has blessed you. You shall give to him.
 Deuteronomy 15:15 And you shall remember that you were a slave in a land of Egypt, and Yehvah your Gods redeemed you. Therefore, I command you this word today.
 Deuteronomy 15:16 And it shall be, if he says to you, 'I will not go out from being with you,' because he loves you and your house, for it is good for him being with you.
@@ -11415,7 +11415,7 @@ Deuteronomy 16:4 Leaven shall not be seen among you in all your territory seven 
 Deuteronomy 16:5 “You are not able to sacrifice the passover in one of your gates which Yehvah your Gods gives to you.
 Deuteronomy 16:6 But, at the place which Yehvah your Gods chooses to establish his name there you shall sacrifice the passover in the evening as the sun is going in at the time of your going out from Egypt.
 Deuteronomy 16:7 And you shall cook and eat in which the place Yehvah your Gods chooses, and in the morning you shall turn and go to your tents.
-Deuteronomy 16:8 Six days you shall eat unleavened bread, and in the seventh is a sacred assembly to Yehvah your Gods. You shall do no work.”
+Deuteronomy 16:8 Six days you shall eat unleavened bread, and in the seventh day is a sacred assembly to Yehvah your Gods. You shall do no work.”
 
 Deuteronomy 16:9 “Seven weeks you shall count for yourself. Beginning at the sickle in the standing grain you shall begin to count seven weeks.
 Deuteronomy 16:10 And you shall do a feast of weeks[5] to Yehvah your Gods, a tribute of a freewill offering of your hand which you shall give according to how Yehvah your Gods has blessed you.
@@ -11554,7 +11554,7 @@ Deuteronomy 19:13 Your eye shall not pity him,[5] and you shall burn out the blo
 Deuteronomy 19:14 “You shall not displace the border of your neighbor which were first bordered in your inheritance which you inherited in the land which Yehvah your Gods is giving to you to possess it.
 Deuteronomy 19:15 One witness shall not rise up against a man for any iniquity or for any sin in any sin which he sins. Upon the mouth of two witnesses or upon the mouth of three witnesses a matter shall rise up.”[6]
 
-Deuteronomy 19:16 “If a violent[7] witness rises up to answer against him of turning aside,[8]
+Deuteronomy 19:16 “If a violent[7] witness rises up against a man to answer against him of turning aside,[8]
 Deuteronomy 19:17 so the two men who have the dispute shall stand before Yehvah, before the priests, and the judges who are there in those days;
 Deuteronomy 19:18 and the judges shall seek good. And behold, a witness of falsehood. The witness of falsehood answered against his brother.
 Deuteronomy 19:19 So, you shall do to him just as he purposed to do to his brother, and you shall burn out the bad from your midst.
@@ -12346,7 +12346,7 @@ Deuteronomy 33:16 and from the excellence of earth and her fullness and goodwill
 Deuteronomy 33:17 Firstborn of his ox, honor to him, and horns of a rhino,[22] with his horns he will thrust peoples together to ends of the earth. And they are tens of thousands[23] of Ephraim, and they are thousands of Manasseh.”[24]
 
 Deuteronomy 33:18 And to Zebulun he said, “Rejoice, Zebulun, in your going out, and Issachar in your tents.
-Deuteronomy 33:19 They shall call peoples to a mountain. They shall sacrifice sacrifices of righteousness, for they shall suck[25] in abundance of seas and hidden treasures of sand.”
+Deuteronomy 33:19 They shall call peoples to a mountain. There they shall sacrifice sacrifices of righteousness, for they shall suck[25] in abundance of seas and hidden treasures of sand.”
 
 Deuteronomy 33:20 And to Gad he said, “Blessed is he who enlarges Gad. As a lion dwells and tears arm and even crown.
 Deuteronomy 33:21 He perceived first for himself, for there a portion of one who decrees is covered.[26] And he came with heads of people. He did the righteousness of Yehvah and his judgments with Israel.”

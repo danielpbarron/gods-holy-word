@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-25 from https://holygods.org
+Generated 2026-12-26 from https://holygods.org
 File 6 of 6: 1 Corinthians to Revelation, Claude's renderings
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -2196,7 +2196,7 @@ Galatians 6:17 From now on, let no one cause me troubles, for I bear in my body 
 Galatians 6:18 The grace of our lord Joshua Christ be with your spirit, brethren. Amen.[17]
 
 Footnotes to Galatians 6 (Claude's rendering, not Darwin Fish's):
-[1] (Galatians 6:1) προληφθῇ (prolêphthê) - "is overtaken" - more literally "is taken before" - CT spells it προλημφθῇ (prolêmphthê). παραπτώματι (paraptômati) "trespass" - see TT Romans 5:15 ("the trespass is not like the gift"). καταρτίζετε (katartizete) "restore" - more literally "mend," "make complete" - see 1 Corinthians 1:10 and 2 Corinthians 13:11. πρᾳότητος (praotêtos) "gentleness" - see Galatians 5:23; CT spells it πραΰτητος (prautêtos), as HF footnotes.
+[1] (Galatians 6:1) προληφθῇ (prolêphthê) - "is overtaken" - more literally "is taken before" - CT spells it προλημφθῇ (prolêmphthê). παραπτώματι (paraptômati) "trespass" - see TT Romans 5:15 ("not as the trespass, so also the gift"). καταρτίζετε (katartizete) "restore" - more literally "mend," "make complete" - see 1 Corinthians 1:10 and 2 Corinthians 13:11. πρᾳότητος (praotêtos) "gentleness" - see Galatians 5:23; CT spells it πραΰτητος (prautêtos), as HF footnotes.
 [2] (Galatians 6:2) ἀναπληρώσατε (anaplêrôsate) - "fulfill" - KJV "fulfil" - imperative - CT ἀναπληρώσετε (anaplêrôsete), future, "you will fulfill," as HF footnotes - so BSB. τὸν νόμον τοῦ χριστοῦ (ton nomon tou christou) "the law of the Christ" - see 1 Corinthians 9:21 and TT John 13:34 ("A new commandment I give to you, that you love one another"). See TT Romans 15:1 ("we who are able ought to bear the weaknesses of those unable").
 [3] (Galatians 6:3) φρεναπατᾷ (phrenapata) - "he deceives" - more literally "he deceives the mind" - only found here in the NT. CT has the order φρεναπατᾷ ἑαυτόν (phrenapata heauton). See TT Romans 12:3 ("not to think more highly than is necessary to think").
 [4] (Galatians 6:5) φορτίον (phortion) - "load" - so NAS; KJV "burden" - see TT Matthew 11:30 ("my burden is light"). βάρη (barê) "burdens" in verse 2 is a different word. See TT Romans 14:12 ("each of us shall give a word about himself to the God") and 2:6 ("who will render each according to his work").

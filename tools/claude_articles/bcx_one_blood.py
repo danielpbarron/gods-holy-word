@@ -125,7 +125,7 @@ P('Somewhere on the way from Joshua to Adam the people would have to stop and th
 P('His other reason is that Tubal-Cain worked in bronze and iron (Genesis 4:22), long before the archaeologists think that anyone could. From this he concludes that ' + inl('numbers', 'we are not talking about a literal chain of descendants here', words='talking about a literal chain of descendants') + '. This is how he reads. When Moses says one thing and the archaeologists say another, it never comes into his mind that the archaeologists could be wrong.')
 
 H('X', 'All The High Mountains')
-P('If there had been any men who did not come from Adam, that would still not help him, because of the flood. After it there was nobody left in the world but the eight who had been in the ark. Moses says of the sons of Noah, "and from these the earth was dispersed" (Genesis 9:19). So he has to do away with the flood as well. He says that it was a way of marking a new chapter in a story:')
+P('If there had been any men who did not come from Adam, that would still not help him, because of the flood. After it there was nobody left in the world but the eight who had been in the ark. Moses says of the sons of Noah, "and from these all the earth was dispersed" (Genesis 9:19). So he has to do away with the flood as well. He says that it was a way of marking a new chapter in a story:')
 Q(say('numbers', 'It, it, it wasn’t meant to be read as a real thing.', words='meant to be read as a real thing'))
 Q(say('numbers', 'Now, note the story does say it wiped out all animals. There’s just no way that’s possible.', words=('note the story does say it', 'just no way')))
 P('This is what the story does say:')
