@@ -108,7 +108,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'radio': 'Rye&family=Vollkorn:wght@700',
         'ward': 'Archivo+Black&family=Archivo:wght@700',
         'arcade': 'Press+Start+2P&family=Chakra+Petch:wght@700',
-        'diner': 'Bowlby+One&family=Figtree:wght@800'}
+        'diner': 'Bowlby+One&family=Figtree:wght@800',
+        'levels': 'Saira+Stencil+One&family=Saira:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1052,9 +1053,22 @@ def diner():
     return b + f'<g transform="translate(0 1480)"><g transform="scale(1.55)">{di.shapes(480, -40, 820, 3, di.YEL, 112)}</g><rect x="-60" y="-5" width="1320" height="10" fill="{di.INK}"/></g>'
 
 
+
+def levels():
+    import tract_levels as lv
+    b = f'<defs>{lv.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{lv.CON}"/><g transform="translate(-60 -720) scale(1.4667)">{lv.wall(2000, 0, 900)}</g><g transform="translate(-126 -640) scale(1.6)"><svg width="1000" height="300" viewBox="0 20 1000 300" y="-20">{lv.window()}</svg></g>' + f'<rect x="-60" y="-160" width="1320" height="2400" fill="{lv.DARK}"/>' + ''.join(lv.P(lv.LAMP if i % 2 else lv.INK, f'M{x} -172h40l-18 30h-40Z') for i, x in enumerate(range(-60, 1280, 40)))
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Saira Stencil One', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(140, 212, 'JESUS KILLS!', 1090, lv.LAMP)
+    b += f'<rect x="160" y="204" width="880" height="880" rx="30" fill="#fbf3dc" stroke="{lv.RUST}" stroke-width="14"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{lv.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#7e3410" d="{cores()}"/>')
+    b += text(600, 1160, 54, 'Saira', 700, lv.GLOW, addr('levels'), 'text-anchor="middle"') + big(1304, 138, 'REPENT BEFORE', 1000, '#f0884a') + big(1440, 138, "IT'S TOO LATE!", 1000, '#f0884a')
+    return b + f'<g transform="translate(0 1490) scale(1.34)">{lv.shaft(-50, 950, 0, 620, 150, 230, 448)}</g><rect x="-60" y="1482" width="1320" height="14" fill="{lv.INK}"/>'
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

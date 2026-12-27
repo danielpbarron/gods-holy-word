@@ -1937,6 +1937,27 @@ footer{background:#1c1a2e;color:#fff4dc;--b:#fff}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 53. Under the ground (Daniel 2026-12-27: "please make a “silo (show)” themed tract"): a vast round shaft of concrete with one winding stair, level under
+# level to the machine at the bottom, and at the top a smeared window on a dead hill (2 Corinthians 4:4). Our own art, nothing from the show. Drawings in
+# tract_levels.py.
+import tract_levels as lv
+LIB={}
+layers=bands([dstrip(lv.window(),340),dstrip(lv.homes(),340),dstrip(lv.farm(),340),dstrip(lv.machine(),340)],{'christmas-is-a-lie':dstrip(lv.lamps(),180),'he-is-holy-gods':dstrip(lv.pipes(),180)})
+front='<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+lv.DEFS+'</defs>'+lv.shaft(-1300,2300,60,660,150,230)+'</svg>'
+page('levels','family=Saira+Stencil+One&family=Saira:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#2a2720;color:#ece4cf;font:400 16.500px/1.52 Saira,Arial,sans-serif}
+header{background:linear-gradient(#5d584a,#4a463a);padding-top:3.500svh}
+h1{font:400 min(27vw,16svh)/.92 "Saira Stencil One",Impact,sans-serif;color:#ffcf5c;text-shadow:0 0 .22em rgba(255,207,92,.45),.03em .04em 0 #15130f}
+.say{background:#15130f;color:#ffe9a6;--b:#ffcf5c;border:3px solid #9c4a22;margin-top:1.800svh}
+.lay{--b:#fff}.l0{background:#c9bd9c;color:#1c1912;--h:#7e3410;--b:#1c1912}.l1{background:#5d584a;color:#f6efdc;--h:#ffcf5c}.l2{background:#2f3b20;color:#eef0d8;--h:#c8e07a}.l3{background:#1c130c;color:#efdfc8;--h:#f0884a}
+h2{font:400 clamp(27px,7.600vw,36px)/1 "Saira Stencil One",Impact,sans-serif}
+.plain{background:#15130f;color:#ffe9a6;--b:#ffcf5c;border:4px solid #8a8370;border-radius:18px}
+#beware{background:#ffcf5c;color:#15130f;--b:#7e2c08;border:16px solid;border-image:repeating-linear-gradient(-45deg,#15130f 0 14px,#ffcf5c 14px 28px) 16}#beware h2{font-size:clamp(54px,17vw,180px);line-height:.95;color:#15130f}
+footer{background:#15130f;color:#c9bd9c;--b:#fff}
+@media(min-width:860px){body{font-size:17.500px}h1{font-size:min(12vw,21svh)}.say{margin-top:1.200svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
