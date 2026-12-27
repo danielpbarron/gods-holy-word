@@ -28,7 +28,7 @@ EPS = {   # key: (transcript address, how the episode is named)
  'T12': ('we-need-more-sins-sins-rules-that', 'Tract 12'),
  'T13': ('sins-arent-equal-ranking-activities', 'Tract 13'),
  'T24': ('did-abraham-f-jews-through-child', 'Tract 24'),
- 'cartoon': ('ai-movie-to-brainwash-our-kids-about', 'the cartoon for their children'),
+ 'cartoon': ('ai-movie-to-brainwash-our-kids-about', 'the cartoon “AI Movie to Brainwash Our Kids About History &amp; Religion”'),   # Daniel 2026-12-27: its YouTube title
  'evolution': ('how-evolution-proves-the-bible', '“How Evolution Proves the Bible”'),
  'atheism': ('a-novel-argument-against-atheism', '“A Novel Argument Against Atheism”'),
  'evola': ('julius-evola-and-super-fascism-the', '“Julius Evola and Super-Fascism”'),
