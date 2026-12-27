@@ -163,8 +163,9 @@ WHO WROTE WHAT (read this first)
         f'{his} articles are by DARWIN FISH of A True Church (www.atruechurch.info, www.800howtrue.com), mirrored on holygods.org. '
         'Each one says "AUTHOR: Darwin Fish" and gives the address of the original.',
         "This file holds only Darwin Fish's articles." if darwin_only or not claudes else
-        f"{claudes} articles were written by CLAUDE (a LLM made by Anthropic) in the manner of Darwin Fish's articles. Each one says "
-        '"AUTHOR: Claude". They are NOT Darwin Fish\'s work and must not be quoted as his.') + """
+        (f"{claudes} articles were" if claudes > 1 else "One article was") + " written by CLAUDE (a LLM made by Anthropic) in the manner of "
+        "Darwin Fish's articles. " + ("Each one says" if claudes > 1 else "It says") + ' "AUTHOR: Claude". ' +
+        ("They are" if claudes > 1 else "It is") + " NOT Darwin Fish's work and must not be quoted as his.") + """
 
 Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA. 1-800-HOW-TRUE.
 We love correction (Proverbs 12:1). If anything here is wrong, please tell us: feedback@atruechurch.info.
