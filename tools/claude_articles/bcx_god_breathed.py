@@ -138,7 +138,8 @@ P('Malcolm Collins says, ' + webi(T26[0], 'Mark never tells us what the final lo
 Q(S('Luke 23:46'))
 P('John, who was standing there (John 19:26), adds, "It is finished!" (John 19:30). He said all of it.')
 SUB('G', 'Galilee and Jerusalem')
-P('He says that Luke has the Lord appear only around Jerusalem, and that He ascends ' + webi(T27[0], 'into heaven on that same Easter day') + '. Luke does not say that it was the same day, and he wrote a second book that says how long it was: "through forty days appearing to them" (Acts 1:3). In forty days they saw Him in Jerusalem (John 20:19), by the sea of Tiberias (John 21:1), and on the mountain in Galilee (Matthew 28:16), and He ascended from the Olive Grove (Acts 1:12).')
+# Daniel 2026-12-27, on "he wrote a second book": 'who are you talking about here?'
+P('Malcolm Collins says that Luke has the Lord appear only around Jerusalem, and that He ascends ' + webi(T27[0], 'into heaven on that same Easter day') + '. Luke does not say that it was the same day, and in his second book, Acts, he says how long it was: "through forty days appearing to them" (Acts 1:3). In forty days they saw Him in Jerusalem (John 20:19), by the sea of Tiberias (John 21:1), and on the mountain in Galilee (Matthew 28:16), and He ascended from the Olive Grove (Acts 1:12).')
 SUB('H', 'Divorce')
 P('He says that ' + webi(T26[0], 'Matthew adds except for fornication', words='except for fornication') + ', where Mark has no exception. A rule is often given without its exception, as Darwin\'s footnote here says:')
 Q(S('Mark 10:11', keep=["Joshua's words here exemplify"]))
