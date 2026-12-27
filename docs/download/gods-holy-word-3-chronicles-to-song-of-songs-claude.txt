@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-25 from https://holygods.org
+Generated 2026-12-26 from https://holygods.org
 File 3 of 6: 1 Chronicles to Song of Songs, Claude's renderings
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -1503,7 +1503,7 @@ Footnotes to 1 Chronicles 13 (Claude's rendering, not Darwin Fish's):
 [1] (1 Chronicles 13:3) The ark had remained at Town of Forests (Kiriath Jearim) about twenty years and more, from the days of Samuel (1 Samuel 7:1-2). See 1 Samuel 14:18, where the LXX has “ephod” for “ark.”
 [2] (1 Chronicles 13:5) שִׁיחוֹר מִצְרַיִם (shiychor mitsrayim) “Shihor of Egypt,” the brook of Egypt, the southern border. See Joshua 13:3; Isaiah 23:3; Jeremiah 2:18.
 [3] (1 Chronicles 13:6) בַּעֲלָתָה (ba`alâtâh) “to Baalah,” another name for Town of Forests (Joshua 15:9-10). 2 Samuel 6:2 has “Judah's Lords” (Darwin).
-[4] (1 Chronicles 13:6) “And David, and all who were with him from Judah's Lords, arose and went to bring up from there the ark of the Gods, whose name has been called, name of Yehvah of hosts, inhabiting the cherubs above him.” (2 Samuel 6:2, Darwin Fish)
+[4] (1 Chronicles 13:6) “And David, and all the people who were with him from Judah's Lords, arose and went to bring up from there the ark of the Gods, whose name has been called, name of Yehvah of hosts, inhabiting the cherubs above him.” (2 Samuel 6:2, Darwin Fish)
 [5] (1 Chronicles 13:7) The ark was to be carried on the shoulders of the Levites with poles (Exodus 25:12-15; Numbers 4:15; 7:9; 1 Chronicles 15:2, 13-15).
 [6] (1 Chronicles 13:8) 2 Samuel 6:5 has “with all fir woods” (בְּכֹל עֲצֵי בְרוֹשִׁים (bekhol `atsê veroshiym)) where Chronicles has “with all strength” (בְּכָל עֹז (bekhâl `oz)), as also in verse 8 of 2 Samuel 6:14 (“in all strength”).
 [7] (1 Chronicles 13:9) כִּידֹן (kiydon) “Chidon” (= dart, javelin, as in 1 Samuel 17:6, 45). 2 Samuel 6:6 has “Nachon's threshing floor” (Darwin).
@@ -3684,7 +3684,7 @@ Web page: https://holygods.org/2-chronicles/32/
 
 Footnotes to 2 Chronicles 32 (Claude's rendering, not Darwin Fish's):
 [1] (2 Chronicles 32:1) וְהָאֱמֶת (vehâ'emet) “and the truth” (KJV “and the establishment thereof”; YLT “and this truth”), here Hezekiahu's faithfulness of 31:20, “he did the good and the right and the truth before Yehvah his Gods.”
-[2] (2 Chronicles 32:1) 2 Kings 18:13 (Darwin), “in the fourteenth year to Hezekiah, Sennacherib, king of Assyria, came up against all of the fortified cities of Judah and seized them.” Chronicles leaves out the tribute of 2 Kings 18:14-16.
+[2] (2 Chronicles 32:1) 2 Kings 18:13 (Darwin), “in the fourteenth year to king Hezekiah, Sennacherib, king of Assyria, came up against all of the fortified cities of Judah and seized them.” Chronicles leaves out the tribute of 2 Kings 18:14-16.
 [3] (2 Chronicles 32:5) Darwin, “the Millo” (1 Kings 9:15). See 1 Chronicles 11:8.
 [4] (2 Chronicles 32:7) Compare Elisha's words in 2 Kings 6:16 (Darwin), “Do not fear, for there are more with us than with them.”
 [5] (2 Chronicles 32:8) זְרוֹעַ בָּשָׂר (zeroa` bâsâr) “an arm of flesh.” Compare Jeremiah 17:5, “Cursed is the man who trusts in man and makes flesh his arm” (NKJV “his strength”).
@@ -5494,7 +5494,7 @@ Esther 6:14 While they were still speaking with him, the king's eunuchs arrived,
 Footnotes to Esther 6 (Claude's rendering, not Darwin Fish's):
 [1] (Esther 6:1) נָדְדָה שְׁנַת הַמֶּלֶךְ (nâdedâh shenat hammelekh) “the king's sleep fled” (KJV “could not the king sleep”; YLT “hath the sleep of the king fled away”). Compare Genesis 31:40 and Daniel 6:18.
 [2] (Esther 6:2) See 2:21-23. בִּגְתָנָא (bigtânâ') “Bigthana,” the Bigthan of 2:21.
-[3] (Esther 6:8) Compare Genesis 41:42-43 (Darwin), “And he clothed him in garments of fine linen … And he made him ride in the second chariot which he had, and they cried out, ‘Avrekh;’” and 1 Kings 1:33, “and have Solomon my son ride my female mule.”
+[3] (Esther 6:8) Compare Genesis 41:42-43 (Darwin), “And he clothed him in garments of fine linen … And he made him ride in the second chariot which he had, and they cried out before him, ‘Avrekh;’” and 1 Kings 1:33, “and have Solomon my son ride my female mule.”
 [4] (Esther 6:12) Darwin, “and weeping and his head covered” (2 Samuel 15:30).
 [5] (Esther 6:13) Compare Genesis 12:3 (Darwin), “And I will bless those who bless you and those that curse you, I will curse.”
 
