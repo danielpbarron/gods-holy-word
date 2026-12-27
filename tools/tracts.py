@@ -1614,6 +1614,40 @@ footer{background:#120d14;color:#fff8e4;--b:#ffc928;padding:28px 20px 46px;displ
 ''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# ---- 40. Slime (Daniel 2026-12-27: "please make a “ghostbusters” themed tract"): an old fire station at night, green slime, two beams, a storm over a tower.
+# Our own art, nothing from the film, no ghosts and no men with gadgets: it is Christ who casts out demons. Drawings in tract_slime.py.
+import tract_slime as sm
+LIB={}
+row=dstrip(sm.street(),340)
+river=dstrip(sm.under(),340)
+rays=dstrip(sm.beams(),190)
+cards_=dstrip(sm.drawers(),340)
+taxis=dstrip(sm.cabs(),190)
+squall=dstrip(sm.storm(),340)
+layers=bands([river,cards_,row,squall],{'christmas-is-a-lie':rays,'he-is-holy-gods':taxis})
+front=('<svg class="drip" viewBox="0 0 900 200" aria-hidden="true">'+sm.slime(-1300,2200,30,17,14,86,40,-300)+'</svg><svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+sm.DEFS+onlib()[6:-7]+'</defs>'+sm.C(640,70,58,sm.PAPER)+sm.city(560,x0=-1300,x1=2200,lo=180,hi=380,seed=5)
+  +''.join(hp(sm.house(w,h,c,i),x,600,1.3) for i,(x,w,h,c) in enumerate(((96,134,262,'#6a4436'),(630,128,282,'#7a4a3a'),(800,130,240,'#5a3a40'),(974,130,290,'#6a4436'),(1148,140,250,'#7a4a3a'),(1334,130,280,'#5a3a40'),(1508,150,250,'#6a4436'),(1708,140,290,'#7a4a3a'),(-82,132,290,'#7a4a3a'),(-262,134,246,'#5a3a40'),(-444,136,286,'#6a4436'),(-628,136,250,'#7a4a3a'),(-812,136,288,'#5a3a40'),(-1000,140,250,'#6a4436'))))
+  +hp(sm.station(),450,600,1.3)+sm.R(-1300,598,3500,50,'#23253a')+sm.L('M-1300 598H2200',sm.INK,5)+''.join(hp(sm.lamp(170),x,622,1.35) for x in (-40,-420,-800,930,1310,1690))+f'<g transform="translate(450 {600-1.3*334:.0f}) scale(1.3)">{sm.slime(-150,150,4,8,18,92,25,-8)}</g></svg>')
+page('slime','family=Bungee&family=Titan+One&family=Chivo:ital,wght@0,400;0,800;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#0c0d16;color:#0c0d16;font:400 17px/1.5 Chivo,Arial,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#0c0d16,#3a3f86 80%);text-align:center;padding:15svh 6px 0}
+.drip{--k:min(16svh,150px);position:absolute;left:50%;top:0;height:var(--k);width:calc(var(--k)*4.5);margin-left:calc(var(--k)*-2.25);overflow:visible}
+.scene{--k:min(54svh,540px);position:absolute;left:50%;bottom:-4px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(25.500vw,13.500svh)/.9 Bungee,Impact,sans-serif;letter-spacing:-.02em;color:#fff;-webkit-text-stroke:.12em #0c0d16;paint-order:stroke fill;text-shadow:.05em .075em 0 #c8281e}h1 span{display:block}
+.say{position:relative;z-index:1;display:table;margin:2svh auto 0;background:#ffdf7a;--b:#0c0d16;border:4px solid #0c0d16;padding:6px 12px 7px;font-size:clamp(13.500px,3.850vw,24px);line-height:1.28}.say p+p{font-size:14.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#8c1a12;--b:#0c0d16}.l0{background:#0c0d16;color:#e9ecf4;--h:#6fe02a;--b:#fff}.l1{background:#f3ead2}.l2{background:#a8ef6e;--h:#0c0d16}.l3{background:#241038;color:#f4e6f4;--h:#ff9ad4;--b:#fff}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.lay>.st{box-shadow:0 6px 0 #0c0d16}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:12px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(23px,6.300vw,30px)/1.1 "Titan One",Impact,sans-serif;color:var(--h);margin:0 0 12px;text-wrap:balance}h2::after{content:"";display:block;width:112px;height:15px;margin-top:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='112' height='15'%3E%3Cpath fill='%2350c414' d='M0 0H112V4A5 5 0 0 1 102 4A5 5 0 0 0 92 4V9A5 5 0 0 1 82 9V5A5 5 0 0 0 72 5A5 5 0 0 1 62 5A5 5 0 0 0 52 5V10A5 5 0 0 1 42 10V4A5 5 0 0 0 32 4V7A5 5 0 0 1 22 7V4A5 5 0 0 0 12 4A6 6 0 0 1 0 4Z'/%3E%3C/svg%3E") no-repeat}
+.b>*+*{margin-top:12px}.cite{font-size:15px;margin-top:3px}ul{padding-left:20px}.big{font-size:20px;line-height:1.32}.plain{text-align:center;font-size:17.500px;background:#fff;color:#0c0d16;--b:#8c1a12;border:4px solid #0c0d16;border-top:22px solid #c8281e;box-shadow:0 0 0 4px #0c0d16;padding:18px 18px 20px;margin:42px 4px 12px;max-width:820px}.plain ul{text-align:left}
+#beware{background:linear-gradient(#6fe02a,#3fa516);color:#0c0d16;--b:#0c0d16;border:6px solid #0c0d16;border-radius:30px 34px 60px 48px/34px 30px 46px 62px;box-shadow:inset 10px 12px 0 -4px #c8ff6a;padding:24px 20px 30px;margin:46px 0 10px}#beware h2{font-family:Bungee,Impact,sans-serif;font-size:clamp(46px,14.200vw,150px);line-height:1;text-align:center;color:#fff;-webkit-text-stroke:.12em #0c0d16;paint-order:stroke fill;margin:0 0 14px}#beware h2::after{content:none}#beware .c{text-align:center}
+footer{background:#0c0d16;color:#e9ecf4;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:18px}.cite{font-size:16px}header{padding-top:12svh}h1{font-size:min(11.500vw,20svh)}h1 span{display:inline-block;padding:0 .12em}.say{margin-top:1.400svh}.plain{margin:44px auto 16px}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:32px 60px 44px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(56svh,620px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
