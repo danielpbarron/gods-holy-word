@@ -858,7 +858,7 @@ def draw(names):
     for n in names:
         im = Image.open(file(n)).convert('RGB')
         im.resize((540, 1271), Image.LANCZOS).save(re.sub(r'\.png$', '-small.jpg', file(n)), quality=86)
-        if os.path.getsize(file(n)) > 5_000_000: im.quantize(256).save(file(n), optimize=True)   # the granite, in gray grain; bands would show in a glow
+        if os.path.getsize(file(n)) > 5_000_000: im = im.convert('RGB'); im.quantize(palette=im.quantize(256, method=Image.Quantize.FASTOCTREE, kmeans=2), dither=Image.Dither.FLOYDSTEINBERG).save(file(n), optimize=True)   # painted ones and the granite: 256 colors, mixed in fine dots so that no bands show
 
 
 def check(names):
