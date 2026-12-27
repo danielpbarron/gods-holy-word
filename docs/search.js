@@ -1,6 +1,7 @@
 // The search page, search/?q=... (Daniel 2026-12-19): the box in every page's header opens it. Every word typed must appear, whole
 // or partial, in any order, in Scripture and in the articles, like Bible Gateway. A reference ("John 3:16") never gets
-// here: refs.js, loaded first, goes to the passage.
+// here: refs.js, loaded first, goes to the passage. Words with a book or chapter ("faith in hebrews 11"; GHW.scope in
+// refs.js) are searched in that place only, without the articles (Daniel 2026-12-27).
 (() => {
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -90,13 +91,13 @@ function run(text, qw) {
   }
   return best;
 }
-function altHits(V, ALT, ts, skip, q) {
+function altHits(V, ALT, ts, skip, q, inside) {
   const ws = ts.flatMap(t => t.w ? t.t.split(' ').map(x => ({t: x, w: true})) : [t]);
   const qw = fold(q.replace(/["“”„]/g, ' ')).trim().split(' ');
   const phrases = ts.filter(t => t.w && t.t.includes(' ')), ki = ALT.t.indexOf('KJV');
   const out = [];
   V.v.forEach((x, i) => {
-    if (skip.has(i)) return;
+    if (skip.has(i) || !inside(x)) return;
     const own = ws.map(t => has(x[4], t));
     if (own.every(Boolean)) return;
     const row = ALT.v[i], names = [];
@@ -116,12 +117,12 @@ function altHits(V, ALT, ts, skip, q) {
 // searches, and none are listed when even the best has few (p goes from 0 to 1, for a verse with every word; "pope" is close
 // to nothing in Scripture). Text in quotes stays exact: a verse must have it, here or in the KJV.
 const NEAR_UNDER = 10, NEAR_MOST = 50;
-async function nearHits(V, ts, q, skip) {
+async function nearHits(V, ts, q, skip, inside) {
   if (ts.every(t => t.q)) return [];
   const ALT = await loadAlt(), k = ALT.t.indexOf('KJV'), exact = ts.filter(t => t.q);
   const typed = fold(q.replace(/["“”„]/g, ' ').replace(/([\p{L}\p{N}])['’‘]s(?![\p{L}\p{N}])/giu, '$1')).trim().split(' ');
   const n = new Set(typed).size, least = n > 1 ? .5 : .4, part = n > 1 ? Math.min(.45 + .05 * n, .7) : .6;
-  const all = await GHW.near.find(V.v.map(x => x[4]), i => ALT.v[i][k], typed);
+  const all = await GHW.near.find(V.v.map(x => x[4]), i => ALT.v[i][k], typed, i => inside(V.v[i]));
   if (!all.length) return [];
   const best = Math.max(...all.map(h => h.p)), enough = best < least ? Infinity : best * part;
   return all.filter(h => h.p >= enough && !skip.has(h.i) && exact.every(t => has(V.v[h.i][4], t) || has(ALT.v[h.i][k], t))).slice(0, NEAR_MOST);
@@ -257,35 +258,38 @@ async function show() {
   const q = shown = asked();
   document.title = `${q ? q + ' · ' : ''}Search · God's Holy Word`;
   const box = document.getElementById('q'); if (document.activeElement !== box) box.value = q;
-  let ts = terms(q), sq = q, spell = '';
+  const sc = GHW.scope(q), tail = sc ? ' in ' + sc.name : '';
+  const inside = x => !sc || V.b[x[0]] === sc.b && (!sc.c || x[1] >= sc.c && x[1] <= sc.to);
+  const typed = sc ? sc.words : q;
+  let ts = terms(typed), sq = typed, spell = '';
   const top = '<div class="read search"><h1 class="book">Search</h1>';
-  if (!ts.length) { app.innerHTML = top + '<p class="sum">Type words to find in Scripture and the articles, or a reference like Joshua 24:19. Words match partly (vessel also finds vessels); put a word or phrase in quotes to find exactly that ("vessel").</p></div>'; return; }
+  if (!ts.length) { app.innerHTML = top + '<p class="sum">Type words to find in Scripture and the articles, or a reference like Joshua 24:19. Words match partly (vessel also finds vessels); put a word or phrase in quotes to find exactly that ("vessel"). To search one book or chapter, add it: faith in Hebrews, or faith in Hebrews 11.</p></div>'; return; }
   app.innerHTML = top + '<p class="loading">Searching…</p></div>';
   window.scrollTo(0, 0);
   let V, A;
   try { [V, A] = await loadSearch(); } catch (e) { app.innerHTML = top + '<p class="loading">Could not load the search data.</p></div>'; return; }
   if (asked() !== q) return; // a newer search has started
   // a word found nowhere is likely misspelled: search the nearest word instead, and say so (Daniel 2026-12-20, "shepard")
-  const fx = await spellFix(V, A, ts, q);
+  const fx = await spellFix(V, A, ts, typed);
   if (asked() !== q) return;
   if (fx) {
     sq = fx.q; ts = terms(sq);
-    spell = `<p class="spell">Showing results for <a href="?q=${encodeURIComponent(sq)}">${fx.html}</a>. Search instead for <a href="?q=${encodeURIComponent(fx.orig)}">${esc(fx.orig)}</a>.</p>`;
+    spell = `<p class="spell">Showing results for <a href="?q=${encodeURIComponent(sq + tail)}">${fx.html}${tail}</a>. Search instead for <a href="?q=${encodeURIComponent(fx.orig + tail)}">${esc(fx.orig + tail)}</a>.</p>`;
   }
   // Scripture results, closest first (Daniel 2026-12-20): the words as typed, then the longest run of them standing
   // together in order, then Bible order
   const qw = fold(sq.replace(/["“”„]/g, ' ')).trim().split(' '), phr = ' ' + qw.join(' ') + ' ';
-  const vh = V.v.filter(x => ts.every(t => has(x[4], t)));
+  const vh = V.v.filter(x => inside(x) && ts.every(t => has(x[4], t)));
   if (qw.length > 1) vh.splice(0, vh.length, ...vh.map((x, i) => ({x, i, p: x[4].includes(phr) ? 1 : 0, r: run(x[4], qw)}))
     .sort((a, b) => b.p - a.p || b.r - a.r || a.i - b.i).map(o => o.x));
-  const ah = A.filter(a => ts.every(t => has(a.ft, t) || has(a.fx, t)))
+  const ah = sc ? [] : A.filter(a => ts.every(t => has(a.ft, t) || has(a.fx, t)))
     .map(a => ({a, ...closeness(a, ts, sq), s: ts.reduce((n, t) => n + count(a.fx, t) + 20 * count(a.ft, t), 0)}))
     .sort((p, q) => q.is - p.is || q.ph - p.ph || q.near - p.near || q.ti - p.ti || p.pos - q.pos || p.w - q.w || q.s - p.s).map(p => p.a);
   const skip = new Set(vh.map(x => V.v.indexOf(x)));
   let dh = [], near = null;
-  if (vh.length < ALT_UNDER) {
-    try { const ALT = await loadAlt(); if (asked() !== q) return; dh = altHits(V, ALT, ts, skip, sq); } catch (e) { dh = []; }
-    if (vh.length + dh.length < NEAR_UNDER) near = nearHits(V, ts, sq, new Set([...skip, ...dh.map(h => h.i)])).catch(() => []);
+  if (vh.length < (sc ? 1 : ALT_UNDER)) { // in one book or chapter a few verses are no sign that something is missing
+    try { const ALT = await loadAlt(); if (asked() !== q) return; dh = altHits(V, ALT, ts, skip, sq, inside); } catch (e) { dh = []; }
+    if (vh.length + dh.length < NEAR_UNDER) near = nearHits(V, ts, sq, new Set([...skip, ...dh.map(h => h.i)]), inside).catch(() => []);
   }
   const list = n => n.length < 3 ? n.join(' and ') : n.slice(0, -1).join(', ') + ' and ' + n[n.length - 1];
   const verse = (x, names, at) => { const s = V.b[x[0]], [name, , his] = GHW.BOOKS[s], d = his || (V.his || []).includes(`${s} ${x[1]}:${x[2]}`);
@@ -293,12 +297,20 @@ async function show() {
   const dverse = h => verse(V.v[h.i], h.names), nverse = h => verse(V.v[h.i], null, h.at);
   const hits = (k, all, html) => { lists[k] = [all, html];
     return `<ol class="hits" id="h${k}">${all.slice(0, SHOW[k]).map(x => html(x)).join('')}</ol>${all.length > SHOW[k] ? `<button type="button" class="btn more" data-more="${k}">${k === 'n' ? `Show ${all.length - SHOW.n} more` : `Show all ${all.length.toLocaleString()}`}</button>` : ''}`; };
-  const few = `${vh.length ? 'Few verses' : 'No verses'} in this translation have ${ts.length > 1 ? 'all of those words' : ts[0].t.includes(' ') ? 'those words' : 'that word'}`;
+  const few = `${vh.length ? 'Few verses' : 'No verses'} in ${sc ? sc.name : 'this translation'} have ${ts.length > 1 ? 'all of those words' : ts[0].t.includes(' ') ? 'those words' : 'that word'}`;
   const dym = dh.length ? `<div class="dym"><h3>Did you mean ${dh.length === 1 ? 'this verse' : 'one of these verses'}?</h3><p class="dsum">${few}, but ${dh.length === 1 ? 'this one has' : 'these have'} ${ts.length > 1 || ts[0].t.includes(' ') ? 'them' : 'it'} in another translation's wording. Shown here as this translation reads.</p>${hits('d', dh, dverse)}</div>` : '';
   const art = a => { const sn = snippet(a.x, ts);
     return `<li><a class="at" href="${GHW.ROOT}${a.u}${sn.word ? '#:~:text=' + encodeURIComponent(sn.word) : ''}">${marks(a.t, ts)}</a>${a.u.startsWith('claude/') ? ' <span class="by">(by Claude)</span>' : ''}<span class="vt">${sn.html}</span></li>`; };
   const plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? '' : 's'}`;
-  app.innerHTML = top + spell + `<p class="sum"><a href="#" data-jump="s-scripture">${plural(vh.length, 'verse')}</a> and <a href="#" data-jump="s-articles">${plural(ah.length, 'article')}</a> with ${ts.length > 1 ? 'all of ' : ''}${ts.map(t => `“${esc(t.t)}”${t.w ? ' (whole word' + (t.t.includes(' ') ? 's' : '') + ')' : ''}`).join(', ')}</p>
+  const what = `${ts.length > 1 ? 'all of ' : ''}${ts.map(t => `“${esc(t.t)}”${t.w ? ' (whole word' + (t.t.includes(' ') ? 's' : '') + ')' : ''}`).join(', ')}`;
+  if (sc) {
+    // the way back to a search of everything; and "faith in acts" may have been meant as words, if a verse has them
+    const all = GHW.ref(sq) ? `"${sq}"` : sq, asWords = sc.typed && `${sc.words} in "${sc.typed}"`, wn = asWords ? V.v.filter(x => terms(asWords).every(t => has(x[4], t))).length : 0;
+    const over = sc.over ? `<p class="sum">${GHW.BOOKS[sc.b][0]} has ${GHW.BOOKS[sc.b][1]} chapters, not ${sc.over}, so this is the whole book.</p>` : '';
+    app.innerHTML = top + spell + over + `<p class="sum">${plural(vh.length, 'verse')} in ${sc.name} with ${what}</p>
+  <p class="sum wide"><a href="?q=${encodeURIComponent(all)}">Search all of Scripture and the articles for ${esc(sq)}</a>${wn ? `<br><a href="?q=${encodeURIComponent(asWords)}">${wn === 1 ? '1 verse has' : wn.toLocaleString() + ' verses have'} the words “${esc(q.trim())}”</a>` : ''}</p>
+  <h2 class="t" id="s-scripture"><a href="${GHW.ROOT}${GHW.page(sc.b, sc.c)}">${sc.name}</a></h2>${vh.length ? hits('v', vh, x => verse(x)) : `<p class="none">No verses found${dh.length ? ' in this translation' : ''}.</p>`}${dym}${near ? '<p class="none" id="near" role="status">Looking for the verses closest in meaning…</p>' : ''}</div>`;
+  } else app.innerHTML = top + spell + `<p class="sum"><a href="#" data-jump="s-scripture">${plural(vh.length, 'verse')}</a> and <a href="#" data-jump="s-articles">${plural(ah.length, 'article')}</a> with ${what}</p>${vh.length > SHOW.v ? `<p class="sum tip">To search one book or chapter, add it: <a href="?q=${encodeURIComponent(sq + ' in Hebrews')}">${esc(sq)} in Hebrews</a></p>` : ''}
   <h2 class="t" id="s-scripture">Scripture</h2>${vh.length ? hits('v', vh, x => verse(x)) : `<p class="none">No verses found${dh.length ? ' in this translation' : ''}.</p>`}${dym}${near ? '<p class="none" id="near" role="status">Looking for the verses closest in meaning…</p>' : ''}
   <h2 class="t" id="s-articles">Articles</h2>${ah.length ? hits('a', ah, art) : '<p class="none">No articles found.</p>'}</div>`;
   app.querySelectorAll('[data-jump]').forEach(l => l.addEventListener('click', e => { e.preventDefault(); document.getElementById(l.dataset.jump).scrollIntoView({block: 'start'}); }));
@@ -330,7 +342,7 @@ function find(q) {
 }
 document.querySelector('header.top form').addEventListener('submit', e => { e.preventDefault(); find(document.getElementById('q').value); });
 app.addEventListener('click', e => {
-  const a = e.target.closest('.spell a'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  const a = e.target.closest('.spell a, .wide a, .tip a'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault(); find(new URLSearchParams(a.search).get('q'));
 });
 addEventListener('popstate', () => { if (asked() !== shown) show(); });
