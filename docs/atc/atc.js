@@ -1,5 +1,18 @@
 // Footnote popovers for the mirrored articles, like the Bible chapters
 (() => {
+  // Web and email addresses written out in the text are never split with a hyphen (class addr, see article.css)
+  const ADDR = /(?:https?:\/\/|www\.)[^\s<>"“”]+|[\w.+-]+@[\w-]+(?:\.[\w-]+)+|\b[\w-]+(?:\.[\w-]+)*\.(?:com|org|net|info|edu|gov)\b(?:\/[^\s<>"“”]*)?/gi;
+  const body = document.querySelector('.art .body');
+  if (body) {
+    const w = document.createTreeWalker(body, NodeFilter.SHOW_TEXT), found = [];
+    while (w.nextNode()) if (w.currentNode.data.search(ADDR) >= 0 && !w.currentNode.parentElement.closest('script,style,textarea')) found.push(w.currentNode);
+    for (const t of found) for (const m of [...t.data.matchAll(ADDR)].reverse()) {
+      const s = document.createElement('span'); s.className = m[0].length > 30 ? 'addr long' : 'addr';
+      const r = document.createRange(); r.setStart(t, m.index); r.setEnd(t, m.index + m[0].length); r.surroundContents(s);
+    }
+  }
+})();
+(() => {
   let pop = null, from = null;
   const close = () => { if (pop) { pop.remove(); pop = null; } };
   document.addEventListener('click', e => {
