@@ -1779,6 +1779,28 @@ footer{background:#140c26;color:#f7ecff;--b:#fff}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 46. Flower garlands (Daniel 2026-12-27: "please make a “midsommar (film)” themed tract"): a meadow at noon, wreaths, painted boards, and the yellow wooden
+# house that burns at the end: worship that looks lovely and is not God's (Deuteronomy 12:31). Our own art and patterns, no real runes, nothing from the film.
+# Drawings in tract_garland.py.
+import tract_garland as gl
+LIB={}
+layers=bands([dstrip(gl.table(),340),dstrip(gl.painted(),340),dstrip(gl.fieldhouse(),340),dstrip(gl.burning(),340)],{'christmas-is-a-lie':dstrip(gl.rope(),180),'he-is-holy-gods':dstrip(gl.border(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+gl.DEFS+'</defs><path fill="#b5dc92" d="M-1300 470Q-700 380 -100 460T900 440T2300 460V640H-1300Z"/>'+''.join(hp(gl.house(),x,560,.8) for x in (-420,1300))
+  +'<circle cx="450" cy="296" r="188" fill="#d8f0fa"/><path fill="#b5dc92" d="M268 344Q450 290 632 344A188 188 0 0 1 268 344Z"/>'+hp(gl.house(),450,436,1)+hp(gl.wreath(196,2,1.45),450,296)+gl.meadow(-1300,2200,590,8,96,40,150)+'</svg>')
+page('garland','family=Grenze+Gotisch:wght@700;900&family=Alegreya+Sans:ital,wght@0,400;0,800;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#f3efe2;color:#24384f;font:400 18.500px/1.46 "Alegreya Sans",Arial,sans-serif;--bw:800}
+header{background:linear-gradient(#7cc6ee,#e6f6fb 80%);padding-top:2.500svh}
+h1{font:900 min(33vw,18svh)/.82 "Grenze Gotisch",Georgia,serif;color:#d63a34;-webkit-text-stroke:.07em #fffdf5;paint-order:stroke fill}
+.say{background:#fffdf5;color:#24384f;--b:#d63a34;border:3px solid #3f6fd0;outline:3px solid #ffcf2e;margin-top:2.200svh}
+.lay{--b:#142436}.l0{background:#fffdf5;--h:#c22c27}.l1{background:repeating-linear-gradient(#f3efe2 0 32px,#e6e0cd 32px 34px);--h:#2c55ad}.l2{background:#dcefc4;--h:#c22c27}.l3{background:#4a1f12;color:#ffeedd;--h:#ffcf2e;--b:#fff}
+h2{font:900 clamp(35px,9.800vw,46px)/.92 "Grenze Gotisch",Georgia,serif}
+.plain{background:#fffdf5;color:#24384f;--b:#c22c27;border:9px solid #3f6fd0;outline:3px solid #ffcf2e;outline-offset:-15px;padding:26px 24px}
+#beware{background:linear-gradient(#e23a1c,#a81f12);color:#fff;--b:#ffe14a;border:9px solid #ffcf2e}#beware h2{font-size:clamp(58px,18.5vw,230px);line-height:.85;color:#ffe14a}
+footer{background:#24384f;color:#fffdf5;--b:#fff}
+@media(min-width:860px){body{font-size:19.500px}h1{font-size:min(14.500vw,24svh)}.say{margin-top:1.600svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)

@@ -101,7 +101,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'shark': 'Bowlby+One&family=Karla:wght@800',
         'sword': 'Big+Shoulders+Display:wght@900&family=Barlow:wght@700',
         'submarine': 'Jost:wght@600;900',
-        'swing': 'Bangers&family=Nunito:wght@800'}
+        'swing': 'Bangers&family=Nunito:wght@800',
+        'garland': 'Grenze+Gotisch:wght@900&family=Alegreya+Sans:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -937,9 +938,26 @@ def swing():
     return b + f'<g transform="translate(0 1560)"><rect x="-60" y="60" width="1320" height="700" fill="url(#st)"/><path fill="{sg.GOLD}" stroke="{sg.INK}" stroke-width="6" d="M-60 -10H1260V40{"q-37.5 46 -75 0"*18}Z"/><rect x="-80" y="380" width="1360" height="400" fill="#5b2c12" stroke="{sg.INK}" stroke-width="7"/>{put(sg.bass(), 210, 410, 1.12)}{put(sg.drum(), 520, 404, 1.45)}<g transform="translate(910 250) rotate(-20) scale(1.5)">{sg.trumpet()}</g></g>'
 
 
+
+def garland():
+    import tract_garland as gl
+    from tract_creatures import put
+    b = f'<defs>{gl.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{gl.BOARD}"/>' + ''.join(f'<rect x="-60" y="{y}" width="1320" height="4" fill="#d9d3c0"/>' for y in range(-740, 2200, 64)) + '<rect x="-60" y="-760" width="1320" height="760" fill="url(#gs)"/>' + gl.P('#b5dc92', 'M-60 -170Q300 -240 700 -180T1260 -200V10H-60Z')
+    b += '<circle cx="600" cy="-340" r="226" fill="#d8f0fa"/>' + gl.P('#b5dc92', 'M380 -290Q600 -350 820 -290A226 226 0 0 1 380 -290Z') + put(gl.house(), 600, -178, 1.15) + put(gl.wreath(232, 2, 1.7), 600, -340)
+    b += gl.meadow(-60, 370, -40, 3, 11, 50, 170) + gl.meadow(840, 1260, -40, 4, 11, 50, 170) + f'<rect x="-60" y="-30" width="1320" height="240" fill="{gl.BOARD}"/><rect x="-60" y="-34" width="1320" height="9" fill="{gl.BLUE}"/>'
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Grenze Gotisch', 900, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(150, 236, 'JESUS KILLS!', 1100, gl.RED)
+    b += f'<rect x="162" y="208" width="876" height="874" fill="{gl.WHITE}" stroke="{gl.BLUE}" stroke-width="13"/><rect x="178" y="224" width="844" height="842" fill="none" stroke="{gl.YEL}" stroke-width="6"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{gl.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#c22c27" d="{cores()}"/>')
+    b += text(600, 1160, 54, 'Alegreya Sans', 800, gl.INK, addr('garland'), 'text-anchor="middle"') + big(1310, 166, 'REPENT BEFORE', 1020, gl.BLUE) + big(1450, 166, "IT'S TOO LATE!", 1020, gl.BLUE)
+    b += ''.join(gl.swag(x, x + 440, 1530, 90, x + 700, 1.7) for x in (-60, 380, 820)) + f'<g transform="translate(0 1560)"><rect x="-60" y="150" width="1320" height="600" fill="#ff9d4a"/><rect x="-60" y="150" width="1320" height="13" fill="{gl.BLUE}"/>{gl.P("#9a4a1c", "M-60 400Q500 360 1260 410V760H-60Z")}{put(gl.house(1), 600, 520, 1.25)}{"".join(put(gl.fire(170, 80+(i*37)%60, i), x, 540) for i, x in enumerate(range(-40, 1260, 130)))}<rect x="-60" y="530" width="1320" height="300" fill="#5a2a12"/></g>'
+    return b
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
