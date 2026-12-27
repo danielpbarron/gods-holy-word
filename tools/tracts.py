@@ -1094,6 +1094,41 @@ footer{background:#120a0a;color:#f7f3ea;padding:28px 20px 46px;display:grid;gap:
 ''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# ---- 25. Garden of Eden (Daniel 2026-12-27: "please make a garden of eden themed tract"): Genesis 2-3 as an old printed wallpaper of leaves and fruit.
+# Drawings in tract_eden.py.
+import tract_eden as te
+LIB={}
+gt=lambda s,x,y,k=1.: hp(once(te.tree,s),x,y,k)
+ol=lambda s,x,y,k: hp(once(te.tree,s,'#0a211e','#0a211e',('#0f3029','#143f35','#0c2a26'),None,9,420,250,'#0a211e'),x,y,k)
+first=dstrip(ta.P('#2f6b45','M-900 340V132Q-300 96 200 112T900 108T1800 130V340Z')+''.join(hp(once(te.tree,s,'#5a3a22','#8a5f38',(te.LEAF,'#3f7d4b',te.FRESH,te.PALE),f_,7,300,180,'#1c5243'),x,y,k) for s,x,y,k,f_ in ((2,-640,150,.62,None),(5,-380,146,.7,(te.GOLD,'#fff0b0',te.FRUIT)),(2,-120,142,.66,None),(5,120,140,.7,(te.GOLD,'#fff0b0',te.FRUIT)),(2,300,138,.62,None),(5,610,138,.64,(te.GOLD,'#fff0b0',te.FRUIT)),(2,800,140,.7,None),(5,1050,142,.66,(te.GOLD,'#fff0b0',te.FRUIT)),(2,1300,146,.7,None),(5,1560,146,.66,(te.GOLD,'#fff0b0',te.FRUIT))))+hp(te.river(),0,126,1)+te.undergrowth(3,336,s=.6),340)
+second=dstrip(te.C(450,190,330,'url(#lt)')+te.C(450,190,190,'url(#lt)')+''.join(ol(3,x,330,k) for x,k in ((-760,.8),(-420,.9),(-90,.78),(190,.86),(712,.86),(990,.8),(1320,.9),(1660,.8)))+te.undergrowth(8,344,cs=('#0f3029','#143f35','#1c5243'),flowers=False),340)
+belly=dstrip(te.P('#a8763a','M-900 180V120Q-300 96 250 112T1000 108T1800 118V180Z')+tw.snake([(700,120),(640,96),(575,128),(510,92),(445,126),(385,94),(330,112),(290,100)],'#d9c23a','#1d3b2a',12,te.FRUIT)+te.L('M720 132H760M205 118H240M180 128H196M236 132H262M770 122H784','#e8c78c',4),180)
+third=dstrip(te.P('#8f6030','M-900 340V290Q-300 262 250 280T1000 272T1800 288V340Z')+te.bramble(5,-960,1800,300,'#6b4526','#8a6238',190,8)+te.bramble(3,-900,1800,326,'#3a2414','#8a6238',110,9)+''.join(hp(te.thistle(h),x,330,1.1,m) for x,h,m in ((-700,120,1),(-520,90,-1),(-240,130,1),(-60,96,-1),(120,120,1),(292,128,1),(362,92,-1),(560,134,1),(632,96,-1),(800,120,1),(960,90,-1),(1180,130,1),(1400,100,-1),(1600,124,1))),340)
+life=dstrip(te.C(450,200,310,'url(#lt)')+hp(te.tree(9,'#a8741b','#f3cf6a',('#d9a531','#f3d57a','#a9c27a','#e8c050'),(te.FRUIT,),9,370,250,'#8a5c12'),450,420)+te.undergrowth(12,424,s=.8),420)
+sent=lambda c,d: hp(so.man(c,1,(26,-50),(-22,-42),skirt=2),0,0,1)+hp(so.man(d,1,(24,-46),(-26,-48),woman=True,skirt=3),-62,0,.93)
+fourth=dstrip(te.C(318,150,260,'url(#lt)')+''.join(ol(3,x,322,k) for x,k in ((-760,.9),(-470,.8),(-190,.86)))+hp(tt.cherub(),180,322,.72)+hp(tt.cherub(),456,322,.72)+hp(te.flaming_sword(),318,160,.82)+te.P('#5a3a22','M-900 340V318Q-200 300 500 316T1800 312V340Z')+te.bramble(6,760,1800,330,'#3a2414','#8a6238',70,6)+hp(sent('#2a1a10','#2a1a10'),617,326,.98),340)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':belly,'he-is-holy-gods':life})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs>'+te.C(450,330,430,'url(#lt)').replace('/>','opacity=".5"/>')+''.join(gt(s,x,620,k) for s,x,k in ((4,-560,1.2),(4,-60,1.1),(4,960,1.1),(4,1460,1.2)))
+  +hp(te.tree(3,fr=(te.FRUIT,),n=11,H=450,W=265),450,622,1.18)+hp(te.serpent(1.05),450,622,1.18)+te.undergrowth(4,636,s=1.05)+'</svg>').replace('@@',te.DEFS+onlib()[6:-7])
+page('eden','family=Elsie+Swash+Caps:wght@900&family=Elsie:wght@900&family=Alegreya:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+:root{--p:PAPA}body{background:#0c2a26;color:#1d2a1c;font:500 19.500px/1.42 Alegreya,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#0c2a26 var(--p) 50% 0;text-align:center;padding:5svh 10px 0}
+.scene{--k:min(66svh,660px);position:absolute;left:50%;bottom:-6px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:900 min(23vw,13.500svh)/.92 "Elsie Swash Caps",Georgia,serif;color:#f3cf6a;text-shadow:0 3px 0 #7a4a1c,0 5px 14px #06201c}h1 span{display:block}
+.say{position:relative;z-index:1;display:inline-block;background:#f6ecd2;color:#1d2a1c;padding:7px 16px 9px;margin-top:2svh;font-size:clamp(15.500px,4.400vw,27px);line-height:1.2;border-radius:3px;box-shadow:0 0 0 4px #0c2a26,0 0 0 6px #e3ab3f}.say p+p{font-size:16.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#a8281e}.l0{background:#f6ecd2 PAPB 50% 0}.l1{background:#143f35 PAPC 50% 0;color:#f6ecd2;--h:#f3cf6a}.l2{background:#e2bf84 PAPD 50% 0;--h:#7a1f16}.l3{background:#f3e3b4 PAPE 50% 0;--h:#7a1f16}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.l0>.st{background:#f0cf83;box-shadow:0 0 0 100vw #f0cf83}.l1>.st{background:#0a211e;box-shadow:0 0 0 100vw #0a211e}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:900 clamp(26px,7.200vw,33px)/1.08 Elsie,Georgia,serif;color:var(--h);-webkit-text-stroke:.5px;margin:0 0 12px;padding-bottom:9px;text-wrap:balance;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='12'%3E%3Cpath d='M1 6H60' stroke='%236f9a4a' stroke-width='2.5'/%3E%3Cpath d='M58 6Q70 -3 84 3Q74 8 58 6ZM58 6Q68 14 80 10Q72 5 58 6Z' fill='%236f9a4a'/%3E%3Ccircle cx='89' cy='6' r='4.500' fill='%23c8352a'/%3E%3C/svg%3E") 0 100% no-repeat}
+.b>*+*{margin-top:12px}.cite{font-size:17px;margin-top:3px}ul{padding-left:20px}.big{font-size:23px;line-height:1.28}.plain{text-align:center;font-size:20.500px;background:#0c2a26;color:#f6ecd2;padding:22px 20px 24px;margin:36px auto 8px;max-width:820px;border-radius:3px;box-shadow:0 0 0 4px #0c2a26,0 0 0 6px #e3ab3f}.plain ul{text-align:left}
+#beware{background:#0c2a26 var(--p) 50% 0;color:#f6ecd2;padding:28px 20px 34px;margin-top:46px;border:solid #e3ab3f;border-width:3px 0}#beware h2{font-size:clamp(52px,16vw,150px);line-height:1;text-align:center;color:#f3cf6a;background:none;margin:0 0 12px;padding:0;text-shadow:0 4px 0 #7a4a1c}#beware .c{text-align:center}
+footer{background:#0c2a26;color:#f6ecd2;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:18px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:21px}.cite{font-size:18.500px}h1{font-size:min(12vw,18svh);line-height:1}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:1.500svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:36px 60px 46px}#beware .b{max-width:44em;margin:auto}header{padding-top:4svh}.scene{--k:min(70svh,760px)}}
+'''.replace('PAPA',te.paper('#164a3f','#123d34','#1b5548',('#2a6654','#1a5043','#3a7a62'))).replace('PAPB',te.paper('#e9ddb6','#ece2c0','#e2d5aa',('#f0dcbc','#ecd3b2','#e6c98a'),vein='#d9cb9c')).replace('PAPC',te.paper('#1a4d41','#18473c','#1f5649',('#245f50','#1c5144','#2d6b59'))).replace('PAPD',te.paper('#d6b174','#d9b479','#d2aa6b',thorns=True,vein='#cda25f')).replace('PAPE',te.paper('#ebd798','#eddaa0','#e4cd88',('#efd08a','#e8c67a','#e3ab3f'),vein='#dcc07a')),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
