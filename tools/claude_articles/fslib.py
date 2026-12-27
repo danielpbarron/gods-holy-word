@@ -55,29 +55,39 @@ def _ref_sub(m):
 
 _TAIL = _re_mod.compile(r'(\s*(?:[;,]|,?\s+and)\s+)(\d+):(\d+)((?:[-–]\d+)?)(?![\w:])')
 
+# A further verse of the same chapter ("Psalm 73:3, 12, 17"); a number that counts something ("13:23, 100 men") is left.
+_VTAIL = _re_mod.compile(r'(\s*(?:,|,?\s+and)\s+)(\d{1,3})((?:[-\u2013]\d+)?)(?=\s*[),;.]|,?\s+and\s+\d)(?![\w:])')
+
 _CTAIL = _re_mod.compile(r'(\s*(?:,|,?\s+and)\s+)(\d{1,3})(?![\w:])')
 
-def _tails(text, sl):
-    """After a reference to book `sl`, link following chapter:verse references ("; 2:1, and 38:7")."""
+def _tails(text, sl, ch=None, last=None):
+    """After a reference to book `sl` (chapter `ch`, ending at verse `last`), link the chapter:verse references that
+    follow ("; 2:1, and 38:7") and the further verses of the same chapter (", 12, 17")."""
     out, pos = [], 0
     while sl:
         m = _TAIL.match(text, pos)
-        if not m: break
-        ch, v = m.group(2), m.group(3)
-        out.append(m.group(1) + f'<a class="ref" href="../../#{sl}-{ch}-{v}">{ch}:{v}{m.group(4)}</a>')
+        if m:
+            ch, v = m.group(2), m.group(3)
+            out.append(m.group(1) + f'<a class="ref" href="../../#{sl}-{ch}-{v}">{ch}:{v}{m.group(4)}</a>')
+            last = int(m.group(4)[1:] or v)
+        else:
+            m = _VTAIL.match(text, pos) if ch else None
+            if not m or int(m.group(2)) <= last: break
+            out.append(m.group(1) + f'<a class="ref" href="../../#{sl}-{ch}-{m.group(2)}">{m.group(2)}{m.group(3)}</a>')
+            last = int(m.group(3)[1:] or m.group(2))
         pos = m.end()
     return ''.join(out), pos
 
 def _linktext(text, sl):
-    """Link references in a run of text; sl = book slug of a reference just before it, if any."""
+    """Link references in a run of text; sl = book slug, chapter and last verse of a reference just before it, if any."""
     out, pos = [], 0
-    head, pos = _tails(text, sl)
+    head, pos = _tails(text, *(sl or (None,)))
     out.append(head)
     for m in _REF.finditer(text, pos):
         out.append(text[pos:m.start()]); out.append(_ref_sub(m)); pos = m.end()
         b = 'Psalms' if m.group(1) == 'Psalm' else m.group(1)
         if m.group(3) and b not in _ONE_CH:
-            t, pos = _tails_from(text, pos, common.slug(b))
+            t, pos = _tails_from(text, pos, common.slug(b), m.group(2), int(_re_mod.search(r'\d+$', m.group(0)).group(0)))
             out.append(t)
         elif not m.group(3) and not m.group(5) and b not in _ONE_CH:   # Genesis 2 and 3
             while True:
@@ -87,8 +97,8 @@ def _linktext(text, sl):
     out.append(text[pos:])
     return ''.join(out)
 
-def _tails_from(text, pos, sl):
-    t, p = _tails(text[pos:], sl)
+def _tails_from(text, pos, *after):
+    t, p = _tails(text[pos:], *after)
     return t, pos + p
 
 def linkify(html):
@@ -98,8 +108,8 @@ def linkify(html):
         if tok.startswith('<'):
             m = _re_mod.match(r'<(/?)(a|blockquote|h1|h2|h3|section|script|style|title|head)\b', tok)
             if m: skip += -1 if m.group(1) else 1
-            r = _re_mod.match(r'<a class="ref" href="[^"]*#([a-z0-9-]+?)-\d+-\d+"', tok)
-            if r: sl = r.group(1)
+            r = _re_mod.match(r'<a class="ref" href="[^"]*#([a-z0-9-]+?)-(\d+)-(\d+)"', tok)
+            if r: sl = r.group(1), r.group(2), int(r.group(3))
             elif not (m and m.group(1) and m.group(2) == 'a'): sl = None
             out.append(tok)
         else:
@@ -123,6 +133,7 @@ def finish(name, title, short, sub):
                  short, f'''Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists, otherwise Claude's rendering; a footnote is kept only where it bears on the point. Quotations of the episode are from Claude\'s own transcription of <a href="{EP[0]}">its audio</a> (the show publishes no transcript), each linked to its moment in the audio.''', sub=sub)
     p = f'{common.ROOT}/claude/fallenstate/{name}/index.html'
     s = linkify(open(p, encoding='utf-8').read()).replace('"../../', '"../../../').replace('"@@C/', '"../../').replace('"@@FS/', '"../')
+    s = s.replace('href="atc/', 'href="../../../atc/')   # article links in Darwin's notes, written from the site's top page
     s = prune_notes(s)
     open(p, 'w', encoding='utf-8').write(s)
 
@@ -209,7 +220,7 @@ def prune_notes(s):
 def fn(html):
     """A footnote of the article's own, placed inline; it joins the list at the end and is always kept."""
     common.NOTE_ID[0] += 1; nid = common.NOTE_ID[0]
-    common.ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{common.roman(nid)}</a><div><p data-own="1">{html}</p></div></li>')
+    common.ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{common.roman(nid)}</a><div><p data-own="1">{linkify(html)}</p></div></li>')
     return f'<sup class="fn"><a href="#n-{nid}" id="r-{nid}">{common.roman(nid)}</a></sup>'
 
 
