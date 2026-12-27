@@ -81,7 +81,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair', 'spy': 'Saira+Stencil+One&family=Special+Elite', 'stage': 'Black+Han+Sans&family=Do+Hyeon',
         'revelation': 'Germania+One&family=EB+Garamond:wght@800',
         'ark': 'Alfa+Slab+One&family=Vollkorn:wght@800', 'temple': 'Gloock&family=Crimson+Pro:wght@800', 'wilderness': 'Rakkas&family=Cabin:wght@700', 'sodom': 'Rubik+Dirt&family=Barlow+Condensed:wght@800',
-        'eden': 'Elsie+Swash+Caps:wght@900&family=Alegreya:wght@800'}
+        'eden': 'Elsie+Swash+Caps:wght@900&family=Alegreya:wght@800',
+        'babel': 'Saira+Stencil+One&family=IBM+Plex+Sans:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -583,10 +584,26 @@ def eden():
     b += te.P('#2f6b45', 'M-20 2200V1770Q300 1700 600 1716T1220 1760V2200Z') + ''.join(te.put(te.tree(s, fr=(te.GOLD, '#fff0b0', te.FRUIT), n=7, H=300, W=180), x, y, .86) for s, x, y in ((5, 130, 1780), (8, 1070, 1776))) + f'<g transform="translate(600 1730) scale(1.5 1.9) translate(-450 0)">{te.river()}</g>'
     return b + te.undergrowth(3, 2110, -40, 1240, 1.3)
 
+def babel():
+    import tract_babel as bb
+    g, gy, ga = bb.tower(); W = bb.LINE
+    b = f'<defs><pattern id="gr" width="100" height="100" patternUnits="userSpaceOnUse"><path fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="1.5" d="M20 0V100M40 0V100M60 0V100M80 0V100M0 20H100M0 40H100M0 60H100M0 80H100"/><path fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="2" d="M0 0V100M0 0H100"/></pattern></defs><rect {ALL} fill="{bb.BLUE}"/><rect {ALL} fill="url(#gr)"/>'
+    b += bb.L('M-20 -74H1220M600 0V-690', W, 2, 'opacity=".5" stroke-dasharray="34 10 6 10"') + bb.put(g, 600, -92, 1.36) + bb.put(bb.poles(-30, 0, -104, 56, W), 600 - ga * .62, -92 + (gy + 70 + ga * .2) * 1.36, 1.36) + bb.put(bb.hoist(W, bb.BLUE), 600 + ga * .7, -92 + (gy + 70 + ga * .19) * 1.36, 1.36) + bb.dimension(192, 1008, -8) + bb.upright(-92, -92 + gy * 1.36, 1090)
+    b += ''.join(bb.put(bb.man(W, 1, (26, -52)), x, -46, .6, k) for x, k in ((300, 1), (370, 1), (820, -1), (900, -1), (60, 1), (1150, -1)))
+    fit = lambda x, y, z, fill, w, wide: text(x, y, z, 'Saira Stencil One', 400, fill, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += fit(56, 172, 206, '#fff', 'JESUS', 520) + fit(628, 172, 206, '#fff', 'KILLS!', 520)
+    b += f'<rect x="136" y="202" width="928" height="870" fill="{bb.TAR}"/><clipPath id="cw"><rect x="142" y="208" width="916" height="858"/></clipPath><g clip-path="url(#cw)">{bb.wall(1070, 37, 5, x0=140, x1=1070, bw=66, bh=20, cut=False)}</g><rect x="168" y="230" width="864" height="816" fill="#f7ecd2" stroke="{bb.TAR}" stroke-width="5"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{bb.TAR}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#a8401f" d="{cores()}"/>')
+    b += f'<rect x="190" y="1096" width="820" height="92" fill="{bb.BLUE}" stroke="{W}" stroke-width="4"/>' + text(600, 1160, 52, 'IBM Plex Sans', 700, '#fff', addr('babel'), 'text-anchor="middle"')
+    b += fit(96, 1330, 140, '#fff', 'REPENT BEFORE', 1008) + fit(96, 1466, 140, '#fff', "IT'S TOO LATE!", 1008)
+    b += bb.scatter(4, 34, 40, 1160, 1540, 1760, '#fff', (.4, .95), .9, 120) + bb.wall(2220, 10, 3, x0=-20, x1=1230, bw=92, bh=32)
+    return b + ''.join(bb.put(bb.man(bb.TAR, 1, (34, -66), (-20, -46)), x, 1902, 1.9, k) for x, k in ((130, -1), (480, 1), (760, -1), (1080, 1))) + bb.put(bb.pile(bb.BRICK, bb.TAR, 3, 4), 622, 1902, 1.5)
+
 
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
