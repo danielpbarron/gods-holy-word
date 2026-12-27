@@ -35,8 +35,14 @@ Q(S('Luke 22:70-71'))
 SUB('B', 'In the temple, when they took up stones')
 P('When Joshua said, "I and the father are one" (John 10:30), the Jews took up stones, "because you, being a man, make yourself God" (John 10:33). "Tract 10" says that He was ' +
   inl('T10', 'correcting them here, pointing out there is no blasphemy in what he is saying') + '. There was no blasphemy because it was true. Read what He answered:')
-Q(S('John 10:34-36'))
-P('He says there in so many words that He said it: "Son of God I am." His argument is from the less to the greater. If the Scripture can call men gods because the word of God came to them, how much more may He be called the Son of God, whom the Father sanctified and <i>sent into the world</i>? '
+Q(S('John 10:34-36', keep=['Psalm 82:6 (see also verses 1-7)']))
+# Daniel 2026-12-27: Scripture does not say that the word of God coming to them is why they are called gods. "man's creator is a god. man is made in the
+# image of a god. therefore, man is also a god." And: "just as the statue isn't the living thing it looks like, man is not immortal or from everlasting as his Creator is."
+GODS = own('Man\'s Creator is a God, and He made man in His own image (Genesis 1:26-27), and so man is a god. In the same way, Adam "begot in his own likeness, as his own image" (Genesis 5:3), and his son Seth was a man, as he was. '
+  '(The same reasoning shows that God is a Man; see ' + AS('lordisaman', 'ii-two-men', 'The Lord Is A Man, section II') + '.) But man is not God as his Creator is God. A statue looks like a man, but it is not alive as the man is. So too man is not immortal or from everlasting, as the One is who made him. '
+  'God says to those whom He calls gods, "Nevertheless you will die like man" (Psalm 82:7). But He is "the only one having immortality" (1 Timothy 6:16), and of Him it is said, "from everlasting to everlasting you are God" (Psalm 90:2). '
+  'There are "many gods and many lords, yet to us there is one God, the father, out of whom are all things" (1 Corinthians 8:5-6).')
+P('He says there in so many words that He said it: "Son of God I am." His argument is from the less to the greater. God called men gods, "and the writing is not able to be destroyed" (John 10:35), so it means what it says (see ' + AS('hermeneutics', 'i-literal', 'Our Hermeneutics, section I') + ').' + GODS + ' If it is no blasphemy for the Scripture to call men gods, how much less is it blasphemy when He whom the Father sanctified and <i>sent into the world</i> says that He is the Son of God? '
   'He did not tell them that they had misheard Him, and they did not take it so. "Therefore, they sought again to seize him" (John 10:39). And just before this He had said of His sheep, "I give them eternal life, and they shall by no means perish forever; and no one will snatch them out of my hand" (John 10:28). No mere man can say that.')
 SUB('C', 'With His disciples')
 P('The third is where He says, "I am in the father and the father is in me" (John 14:11). They answer that He is in believers too, and so,')
