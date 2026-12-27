@@ -1578,6 +1578,42 @@ footer{background:#14181a;color:#e2e6dc;--b:#fff;padding:28px 20px 46px;display:
 ''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# ---- 39. Desert road (Daniel 2026-12-27: "please make a “fear and loathing in las vegas” themed tract"): a red convertible, bats in a blazing sky, melting neon,
+# a casino carpet, thrown ink. Our own art, nothing from the film, book or its drawings; no drink and no drugs. Drawings in tract_desert.py.
+import tract_desert as ds
+LIB={}
+hiway=dstrip(ds.road(),340)
+melt=dstrip(ds.neon(),340)
+table=dstrip(ds.dice(),190)
+whirl=dstrip(ds.carpet(),340)
+crawl=dstrip(ds.lizards(),190)
+sundown=dstrip(ds.end(),340)
+layers=bands([melt,whirl,hiway,sundown],{'christmas-is-a-lie':table,'he-is-holy-gods':crawl})
+bats_=''.join(hp(ds.bat(s),x,y) for x,y,s in ((300,96,.62),(620,60,.74),(560,150,.5),(286,210,.46),(640,232,.56),(80,60,.9),(860,120,.8),(-160,140,1),(1080,60,1),(-420,60,.8),(1330,150,.8),(1560,70,1),(-680,150,1)))
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+ds.DEFS+onlib()[6:-7]+'</defs>'+''.join(ds.P(ds.SUN,f'M450 300L{ds.f(450+2600*math.cos(a))} {ds.f(300+2600*math.sin(a))}L{ds.f(450+2600*math.cos(a+.11))} {ds.f(300+2600*math.sin(a+.11))}Z').replace('/>',' opacity=".5"/>') for a in [-math.pi+i*.224 for i in range(15)])
+  +ds.C(450,300,150,ds.WHITE)+ds.P(ds.PLUM,'M-1200 316L-900 250L-700 312L-380 262L-60 316H190L250 268L340 274L380 316H560L640 256L720 262L790 316L1100 250L1400 316L1700 256L2100 316V350H-1200Z')+ds.R(-1200,312,3300,340,ds.SAND)+bats_
+  +''.join(hp(ds.cactus(h),x,y) for x,y,h in ((262,392,130),(668,372,110),(20,440,190),(930,430,180),(-300,390,150),(-560,440,190),(1230,390,150),(1500,440,200)))
+  +ds.P(ds.INK,'M-1200 440Q-800 380 -400 436T300 428T900 424T1500 440T2100 420V652H-1200Z')+ds.P(ds.SUN,''.join(f'M{x} {588+(12 if i%2 else -6)}l84 {-10 if i%2 else 10}v15l-84 {10 if i%2 else -10}Z' for i,x in enumerate(range(-1200,2100,168))))
+  +hp(ds.L('M190 -20h90M186 -44h150M194 -66h80',ds.WHITE,6),452,560)+hp(ds.car(),446,556,1.2)+hp(ds.splat(18,3),256,300)+hp(ds.splat(26,8),640,300)+'</svg>')
+page('desert','family=Knewave&family=Sansita:ital,wght@0,400;0,800;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#ff7a1a;color:#120d14;font:400 18px/1.46 Sansita,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#e8281e,#ff7a1a 40%,#ffd84a 72%);text-align:center;padding:3.500svh 6px 0}
+.scene{--k:min(66svh,640px);position:absolute;left:50%;bottom:-4px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;display:inline-block;font:400 min(27vw,16svh)/.92 Knewave,Impact,sans-serif;color:#fff8e4;-webkit-text-stroke:.13em #120d14;paint-order:stroke fill;transform:rotate(-5deg);padding:.05em .1em}h1 span{display:block}h1 span:last-child{transform:translateX(.08em) rotate(2deg)}
+.say{position:relative;z-index:1;display:table;margin:2svh auto 0;background:#120d14;color:#fff8e4;--b:#ffc928;padding:8px 16px 9px;font-size:clamp(14px,4.100vw,26px);line-height:1.25;clip-path:polygon(0 8%,4% 0,30% 5%,61% 0,97% 4%,100% 12%,98.500% 55%,100% 94%,70% 97%,38% 100%,3% 96%,1.500% 52%)}.say p+p{font-size:15px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#e8281e;--b:#120d14}.l0{background:#1c0a2a;color:#fff8e4;--h:#ff6aa6;--b:#ffc928}.l1{background:#ffc928;--h:#b3150d}.l2{background:#fff8e4;--h:#0b7f7b}.l3{background:#120d14;color:#fff8e4;--h:#ffc928;--b:#ff9a4a}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.lay>.st{box-shadow:0 7px 0 #120d14}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:12px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(27px,7.600vw,36px)/1.02 Knewave,Impact,sans-serif;color:var(--h);margin:0 0 12px;text-wrap:balance;transform:rotate(-1.500deg);transform-origin:0 100%}h2::after{content:"";display:block;width:150px;height:9px;margin-top:8px;background:currentColor;clip-path:polygon(0 60%,14% 10%,46% 34%,72% 0,100% 40%,78% 62%,52% 52%,30% 100%,8% 72%)}
+.b>*+*{margin-top:12px}.cite{font-size:16px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.3}.plain{text-align:center;font-size:19px;background:#fff8e4;color:#120d14;--b:#b3150d;padding:28px 24px;margin:36px auto 10px;max-width:820px;clip-path:polygon(0 3%,9% 0,27% 3%,50% 0,78% 4%,100% 0,98% 30%,100% 62%,97.500% 100%,70% 97%,44% 100%,18% 97%,1% 100%,2.500% 60%)}.plain ul{text-align:left}
+#beware{background:#e8281e;color:#fff;--b:#ffe07a;padding:32px 24px 38px;margin:48px -4px 6px;clip-path:polygon(0 2%,8% 0,22% 2%,43% 0,66% 2.500%,84% 0,100% 2%,98% 22%,100% 47%,97.500% 71%,100% 98%,81% 100%,60% 97.500%,37% 100%,14% 98%,0 100%,2.500% 66%,0 38%)}#beware h2{font-size:clamp(64px,21vw,190px);line-height:.95;text-align:center;color:#ffc928;-webkit-text-stroke:.12em #120d14;paint-order:stroke fill;transform:rotate(-4deg);transform-origin:50% 50%;margin:0 0 16px}#beware h2::after{content:none}#beware .c{text-align:center}
+footer{background:#120d14;color:#fff8e4;--b:#ffc928;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19px}.cite{font-size:17px}h1{font-size:min(15vw,25svh)}h1 span{display:inline-block!important;padding:0 .1em}.say{margin-top:1svh}.st{width:1100px;margin-left:calc(50% - 550px)}h1{transform:rotate(-3deg)}#beware{padding:44px 70px 54px}#beware h2{font-size:150px;margin-bottom:34px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(66svh,700px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
