@@ -1204,6 +1204,33 @@ footer{background:#191416;color:#f5e9d0;padding:28px 20px 46px;display:grid;gap:
 ''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# ---- 28. Seven Spirits of God (Daniel 2026-12-27: "please make a seven spirits of God themed tract"): a mosaic of small stones, after Revelation 4:5,
+# Exodus 25:31-37, Zechariah 3:9 and 4:2-10, and docs/atc/sevenspirits/. Drawings in tract_spirits.py.
+import tract_spirits as sv
+layers=bands([dstrip(sv.one_lampstand(),350),dstrip(sv.seven_eyes(),330),dstrip(sv.all_the_earth(),360),dstrip(sv.before_the_throne(h=420,cy=-120,y=392,tall=120,fire=128),420)],{'christmas-is-a-lie':dstrip(sv.two_olives(),320),'he-is-holy-gods':dstrip(sv.seven_flames(),190)})
+front='<svg class="scene" viewBox="0 0 900 1100" preserveAspectRatio="xMidYMax meet" aria-hidden="true">'+sv.before_the_throne(-560,1460,1100,cy=548,y=1062,gap=62,tall=126,fire=122,size=10)+'</svg>'
+page('spirits','family=Cinzel:wght@800;900&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#0a1630;color:#14264a;font:400 19px/1.45 "Gentium Book Plus",Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#0a1630 PLAIN;text-align:center;padding:4svh 10px 0}
+.scene{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ins{position:relative;z-index:1;display:inline-block;background:#0a1630;padding:14px 18px 14px;border:3px solid #e6b035;box-shadow:0 0 0 9px #0a1630,0 0 0 11px #a8741c}
+h1{font:900 min(20vw,12svh)/1 Cinzel,Georgia,serif;letter-spacing:-.02em;color:#e6b035}h1 span{display:block}
+@supports(-webkit-background-clip:text) or (background-clip:text){h1,#beware h2{background:#6b4410 STONES;-webkit-background-clip:text;background-clip:text;color:transparent}}
+.say{color:#fff8e0;margin-top:1.200svh;font-size:clamp(14.500px,4vw,24px);line-height:1.25}.say p+p{font-size:15.500px}
+.lay{position:relative;padding:0 18px 66px;overflow-x:clip;--h:#17376f}.lay::before,.lay::after{content:"";display:block;height:36px;margin:0 -18px;background:BAND 50% 0}.lay::after{position:absolute;left:0;right:0;bottom:0;margin:0;height:0}.l0{background:#f7f0dc}.l1{background:#10254d;color:#fbf4e2;--h:#f8d977}.l2{background:#ecd9a6}.l3{background:#0e463c;color:#fbf4e2;--h:#f8d977}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw);background:#0a1630;box-shadow:0 0 0 100vw #0a1630}.in .st{margin-top:44px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:900 clamp(22px,6.200vw,28px)/1.12 Cinzel,Georgia,serif;color:var(--h);margin:0 0 12px;padding-bottom:16px;text-wrap:balance;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='9'%3E%3Cpath fill='%23cf3518' d='M0 0h9v9H0zM13 0h9v9h-9zM26 0h9v9h-9zM39 0h9v9h-9zM52 0h9v9h-9zM65 0h9v9h-9zM78 0h9v9h-9z'/%3E%3Cpath fill='%23ffb93d' d='M2.500 2.500h4v4h-4zM15.500 2.500h4v4h-4zM28.500 2.500h4v4h-4zM41.500 2.500h4v4h-4zM54.500 2.500h4v4h-4zM67.500 2.500h4v4h-4zM80.500 2.500h4v4h-4z'/%3E%3C/svg%3E") 0 100% no-repeat}
+.b>*+*{margin-top:12px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:22px;line-height:1.28}.plain{text-align:center;font-size:20px;background:#0a1630;color:#fbf4e2;border:3px solid #e6b035;box-shadow:0 0 0 7px #0a1630,0 0 0 9px #a8741c;padding:20px 18px 22px;margin:44px auto 14px;max-width:820px}.plain ul{text-align:left}
+#beware{background:#0a1630;color:#fbf4e2;border:3px solid #e6b035;box-shadow:0 0 0 7px #0a1630,0 0 0 9px #a8741c;padding:26px 18px 30px;margin-top:52px}#beware h2{font-size:clamp(46px,14vw,130px);line-height:1;text-align:center;color:#e6b035;margin:0 0 14px;padding:0}#beware .c{text-align:center}
+footer{background:#0a1630;color:#fbf4e2;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@supports(-webkit-background-clip:text) or (background-clip:text){#beware h2{background:#6b4410 STONES;-webkit-background-clip:text;background-clip:text;color:transparent}}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:20.500px}.cite{font-size:18px}h1{font-size:min(9vw,14svh)}h1 span{display:inline-block;padding:0 .12em}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:36px 60px 46px}#beware .b{max-width:44em;margin:auto}}
+'''.replace('PLAIN',sv.css(sv.plain(),180,180,sv.GROUT)).replace('BAND',sv.band()).replace('h1,#beware h2{background:#6b4410 STONES','h1{background:#6b4410 STONES',1).replace('STONES',sv.css(sv.gold(),90,90,'#6b4410'))
+ .replace('.lay::before,.lay::after{','.lay::before{').replace('.lay::after{position:absolute;left:0;right:0;bottom:0;margin:0;height:0}',''),f'<header>{front}<div class="ins">{H1}<div class="say">{"".join(cover)}</div></div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)

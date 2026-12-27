@@ -33,6 +33,7 @@ const SHAPE = {
   eden: 'header{height:420px;min-height:0;padding:16px 0 0}h1{font-size:88px;line-height:1;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:19px;margin-top:6px;padding:3px 14px 5px}.say p+p{font-size:14px}.scene{--k:320px;bottom:-6px}',
   babel: 'header{height:420px;min-height:0;padding:20px 0 0}h1{font-size:92px;line-height:1;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:18px;margin-top:8px;padding:3px 14px 5px}.say p+p{font-size:13px}.scene{--k:262px}',
   goliath: 'header{height:420px;min-height:0;padding:6px 0 0}h1{font-size:128px;line-height:.95;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:19px;margin-top:0;padding:7px 20px 8px}.say p+p{font-size:14px}.scene{--k:300px}',
+  spirits: 'header{height:420px;min-height:0;padding:20px 0 0}h1{font-size:74px;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.ins{padding:6px 18px 8px}.say{font-size:18px;margin-top:0}.say p+p{font-size:13px}.scene{height:600px;top:auto;bottom:-14px}',
 };
 // The card of the list page, /tract/: five of the designs as phone screens (Daniel 2026-12-26; he keeps adding designs, so it
 // doesn't try to show them all). They were chosen by hand to look as different from one another as possible side by side.
