@@ -95,7 +95,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'stripes': 'Londrina+Solid:wght@900&family=Bitter:wght@800',
         'lanes': 'Shrikhand&family=Jost:wght@700',
         'ducts': 'Saira+Stencil+One&family=Zilla+Slab:wght@700',
-        'desert': 'Knewave&family=Sansita:wght@800'}
+        'desert': 'Knewave&family=Sansita:wght@800',
+        'slime': 'Bungee&family=Chivo:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -834,9 +835,26 @@ def desert():
     return b + ds.put(ds.car(), 600, 1960, 2.6)
 
 
+
+def slime():
+    import tract_slime as sm
+    b = f'<defs>{sm.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="url(#ng)"/>' + sm.slime(-80, 1290, -640, 23, 20, 110, 92, -780)
+    b += sm.C(1010, -300, 70, sm.PAPER) + f'<g transform="translate(600 -60)">{"".join(sm.put(g, x, 0, 1.14) for g, x in ((sm.house(190, 290, "#6a4436", 1), -400), (sm.house(190, 270, "#7a4a3a", 2), 186), (sm.house(190, 250, "#5a3a40", 3), -616), (sm.house(190, 300, "#5a3a40", 4), 402)))}{sm.put(sm.station(), 0, 0, 1.2)}</g><g transform="translate(600 -461) scale(1.2)">{sm.slime(-150, 150, 4, 8, 14, 60, 25, -8)}</g>'
+    b += f'<rect x="-60" y="-66" width="1320" height="2300" fill="{sm.INK}"/>' + sm.slime(-80, 1290, 1560, 31, 30, 230, 92, 1500)
+    t = lambda y, z, w, wide, c, k=600: ''.join(text(k + d, y + d * 1.3, z, 'Bungee', 400, e, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"') for d, e in ((8, sm.RED), (0, c)))
+    b += t(164, 214, 'JESUS KILLS!', 1100, '#ffffff')
+    b += f'<rect x="146" y="214" width="908" height="864" rx="26" fill="{sm.GREEN}"/><rect x="164" y="232" width="872" height="828" rx="14" fill="#fbfff2"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{sm.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#8c1a12" d="{cores()}"/>')
+    b += f'<rect x="146" y="1100" width="908" height="88" fill="{sm.GLOW}"/>' + text(600, 1160, 45, 'Chivo', 800, sm.INK, addr('slime'), 'text-anchor="middle"')
+    b += t(1322, 126, 'REPENT BEFORE', 1100, sm.GREEN) + t(1456, 126, "IT'S TOO LATE!", 1060, sm.GREEN)
+    q = 'M-60 2160V1900' + ''.join(f'q55 {-34 if i%2 else -26} 110 0t110 0' for i in range(6)) + 'V2160Z'
+    return b + sm.pool(q, 9) + ''.join(sm.C(x, y, r, sm.LIME, f'stroke="{sm.DEEP}" stroke-width="6"') for x, y, r in ((160, 1990, 26), (420, 2050, 18), (700, 1970, 30), (930, 2040, 20), (1090, 1960, 16)))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
