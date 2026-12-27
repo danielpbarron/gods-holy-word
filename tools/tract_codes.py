@@ -77,7 +77,7 @@ ALL = f'x="{X}" y="{Y}" width="{W}" height="{H}"'
 FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@700;900', 'scroll': 'Frank+Ruhl+Libre:wght@500;700;900',
         'cards': 'Archivo:wdth,wght@100..125,400..900', 'list': 'Hanken+Grotesk:wght@600;800', 'newspaper': 'Playfair+Display:wght@900&family=Source+Serif+4:ital,opsz,wght@1,8..60,600',
         'stone': 'Cinzel:wght@700;900', 'road': 'Overpass:wght@700;900', 'neon': 'Tilt+Neon', 'letter': 'Permanent+Marker&family=Kalam:wght@700',
-        'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers'}
+        'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers', 'blocks': 'Jersey+15', 'portal': 'Rubik+Wet+Paint&family=Slackey'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -342,8 +342,71 @@ def comic():
     return b + text(600, 1171, 56, 'Bangers', 400, '#111', addr('comic'), 'text-anchor="middle" letter-spacing="2" transform="rotate(-1.4 600 1155)"')
 
 
+def blocks():
+    import tract_blocks as tb
+    k = 75; wide = 22; rnd = random.Random(4); rows = []
+    pic = lambda rows_, x, y, w, h: f'<image href="{tb.png(rows_)}" x="{x}" y="{y}" width="{w}" height="{h}" preserveAspectRatio="none" style="image-rendering:pixelated"/>'
+    for i in range(15):   # the ground below the code: grass, earth, stone with ores, dark stone, fire
+        near = lambda a, b, at: a if i + rnd.choice((0, 0, 1)) < at else b
+        row = []
+        for j in range(wide):
+            n = 'grass' if i == 0 else near('dirt', near(rnd.choice(['stone'] * 9 + ['coal', 'iron', 'gold']), rnd.choice(['deep'] * 9 + ['gem', 'ruby']), 9), 3)
+            row.append('lava' if i >= 12 else n)
+        rows.append(row)
+    b = f'<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#3f7fe0"/><stop offset=".7" stop-color="#a9d2ff"/></linearGradient></defs><rect {ALL} fill="url(#sky)"/>'
+    b += '<rect x="820" y="-590" width="190" height="190" fill="#fff3a0" opacity=".45"/><rect x="850" y="-560" width="130" height="130" fill="#fff6b8"/><rect x="872" y="-538" width="86" height="86" fill="#ffe45c"/>'
+    cloud = lambda x, y, *r: ''.join(f'<rect x="{x+a*k}" y="{y+c*38}" width="{w*k}" height="38" fill="#fff" opacity=".92"/>' for a, c, w in r)
+    b += cloud(70, -480, (1, 0, 3), (0, 1, 6), (1, 2, 4)) + cloud(700, -290, (1, 0, 3), (0, 1, 5)) + cloud(-120, -190, (0, 0, 3), (0, 1, 5))
+    leaf, log = tb.lay([[None, 'leaves', None]] + [['leaves'] * 3] * 5), tb.lay([['log']] * 5)
+    for x in (-60, 1035): b += pic(log, x + 75, 675, 75, 375) + pic(leaf, x, 225, 225, 450)
+    b += pic(tb.lay(rows), 600 - wide * k // 2, 1050, wide * k, 15 * k)
+    t = tb.lettering('JESUS', ['stone']); u = tb.lettering('KILLS!', ['red']); hh = 172; a, c = len(t[0]) * hh / len(t), len(u[0]) * hh / len(u); s = (1120 - 40) / (a + c)
+    b += pic(t, 40, 4, a * s, hh) + pic(u, 80 + a * s, 4, c * s, hh)
+    b += '<path fill="#59381a" d="M175 215H1025V1069H175Z"/><path fill="#c79f67" d="M187 227H1013V1057H187Z"/><path fill="#f7f1e2" d="M199 239H1001V1045H199Z"/>'
+    d = lambda o, f: ''.join(f(col * 10, r * 10) for r, col in cells())
+    b += place(220, 262, 760, f'<path fill="#23232b" d="{" ".join(sq(r, c, .15) for r, c in cells())}"/><path fill="#474755" d="{d(0, lambda x, y: f"M{x} {y}h10v2h-8v8h-2z")}"/><path fill="#0b0b10" d="{d(0, lambda x, y: f"M{x+10} {y+10}h-10v-1.500h8.500v-8.500h1.500z")}"/>'
+               f'<path fill="#23232b" fill-rule="evenodd" d="{rings()}"/><path fill="#a80f0f" d="{cores()}"/>')
+    b += f'<rect x="150" y="1096" width="900" height="100" fill="#59381a"/><rect x="160" y="1106" width="880" height="80" fill="#d2ab74"/>' + text(600, 1164, 60, "'Jersey 15'", 400, '#1c0f04', addr('blocks'), 'text-anchor="middle"')
+    y = 1262
+    for w in ('REPENT BEFORE', "IT'S TOO LATE!"):
+        t = tb.lettering(w, ['quartz'] * 3); ww = 940; h = ww * len(t) / len(t[0]); b += pic(t, 130, y, ww, h); y += h + 26
+    return b
+
+
+def portal():
+    s = open(D + '/portal/index.html').read(); K = '#17122e'
+    def art(cls):
+        i = s.index(f'<svg class="{cls}"'); return re.sub(r'^<svg[^>]*>', '', s[i:s.index('</svg>', i)])
+    defs = re.search(r'<defs>.*?</defs>', s, re.S)[0]; rnd = random.Random(12)
+    b = defs + f'<defs><radialGradient id="sp" gradientUnits="userSpaceOnUse" cx="600" cy="640" r="1500"><stop stop-color="#4a2f9c"/><stop offset=".62" stop-color="#1d1650"/><stop offset="1" stop-color="#120d38"/></radialGradient></defs><rect {ALL} fill="url(#sp)"/>'
+    for i in range(230):
+        x, y, r = rnd.uniform(5, 1195), rnd.uniform(-690, 1750), rnd.uniform(2, 5); c = rnd.choice(['#fff', '#fff', '#ffe9a8', '#a9e8ff', '#ffb8e6'])
+        b += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r:.1f}" fill="{c}"/>' if i % 7 else f'<path fill="{c}" d="M{x:.0f} {y-20:.0f}q3 17 20 20q-17 3-20 20q-3-17-20-20q17-3 20-20z"/>'
+    sky = re.sub(r'^<rect[^>]*>', '', art('st spc'))
+    b += f'<g transform="translate(-160 -640) scale(1.7)">{sky}</g>'
+    b += f'<g transform="translate(600 600) scale(2.45)">{art("portal")}</g>'
+    goo = lambda x, y, z, col, w, wide: text(x, y, z, 'Rubik Wet Paint', 400, col, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs" stroke="{K}" stroke-width="30" stroke-linejoin="round" paint-order="stroke"')
+    b += '<g transform="rotate(-2 600 100)">' + goo(38, 158, 196, '#fff36b', 'JESUS', 530) + goo(612, 158, 196, '#ff5fb4', 'KILLS!', 556) + '</g>'
+    b += f'<path fill="#fff" stroke="{K}" stroke-width="13" stroke-linejoin="round" d="M176 246C420 226 800 238 1018 230C1040 470 1016 800 1030 1040C800 1058 420 1040 172 1052C158 800 186 480 176 246Z"/>'
+    pill = lambda x, y, w, h: f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="3"/>'
+    body = ''.join(pill(c * 10, r * 10 - .1, n * 10, 10.2) for r, c, n in runs())
+    for c in range(N):   # joined downward too, so that the squares run together like wet paint
+        r = 0
+        while r < N:
+            e = r
+            while on(e, c): e += 1
+            if e - r > 1: body += pill(c * 10 - .1, r * 10, 10.2, (e - r) * 10)
+            r = max(e, r + 1)
+    eye = ''.join(f'<rect x="{x*10+5}" y="{y*10+5}" width="60" height="60" rx="5" fill="none" stroke="{K}" stroke-width="10"/><rect x="{x*10+20}" y="{y*10+20}" width="30" height="30" rx="5" fill="#1c7a10"/>' for x, y in FINDERS)
+    b += place(220, 260, 760, f'<g fill="{K}">{body}</g>{eye}')
+    b += f'<path fill="#fff36b" stroke="{K}" stroke-width="9" d="M150 1098C420 1086 800 1100 1052 1090C1062 1130 1046 1160 1054 1196C800 1206 400 1192 146 1202C156 1160 140 1130 150 1098Z"/>' + text(600, 1166, 47, 'Slackey', 400, K, addr('portal'), 'text-anchor="middle"')
+    b += '<g transform="rotate(-2 600 1400)">' + goo(110, 1392, 140, '#8dfc4a', 'REPENT BEFORE', 980) + goo(110, 1546, 140, '#8dfc4a', "IT'S TOO LATE!", 980) + '</g>'
+    ali = re.sub(r'^<rect[^>]*>', '', art('st ali'))
+    return b + f'<g transform="translate(-280 1560) scale(2.200)">{ali}</g><rect x="0" y="2050" width="1200" height="60" fill="#7a3aa8"/>'
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
-        'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic}
+        'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
