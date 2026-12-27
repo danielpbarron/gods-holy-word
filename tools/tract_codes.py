@@ -80,7 +80,7 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers', 'blocks': 'Jersey+15', 'portal': 'Rubik+Wet+Paint&family=Slackey',
         'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair', 'spy': 'Saira+Stencil+One&family=Special+Elite', 'stage': 'Black+Han+Sans&family=Do+Hyeon',
         'revelation': 'Germania+One&family=EB+Garamond:wght@800',
-        'ark': 'Alfa+Slab+One&family=Vollkorn:wght@800', 'temple': 'Gloock&family=Crimson+Pro:wght@800', 'wilderness': 'Rakkas&family=Cabin:wght@700'}
+        'ark': 'Alfa+Slab+One&family=Vollkorn:wght@800', 'temple': 'Gloock&family=Crimson+Pro:wght@800', 'wilderness': 'Rakkas&family=Cabin:wght@700', 'sodom': 'Rubik+Dirt&family=Barlow+Condensed:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -552,9 +552,25 @@ def wilderness():
     return b
 
 
+def sodom():
+    import tract_sodom as so
+    b = f'''<defs>{so.DEFS}<linearGradient id="sk" x2="0" y2="1"><stop stop-color="#210606"/><stop offset=".5" stop-color="#5a100a"/><stop offset=".85" stop-color="#b52a10"/></linearGradient></defs><rect {ALL} fill="url(#sk)"/><circle cx="600" cy="1750" r="900" fill="url(#hot)"/>'''
+    b += so.hail(7, 34, -620, 1500, 0, 1250, s0=16, s1=32) + so.town(12, -130, '#260c0b', '#120506', so.SULFUR, -60, 1260, 1.5, 0, True) + so.flames(2, -110, 170, so.RED, -60, 1260, 80) + so.flames(5, -90, 110, so.ORANGE, -60, 1260, 70) + so.flames(6, -70, 60, so.SULFUR, -60, 1260, 56)
+    b += '<path d="M-20 -62L1220 -92V214L-20 204Z" fill="#120a0a"/>'
+    fit = lambda x, y, z, fill, w, wide, e='': f'<g transform="rotate(-1.2 600 {y}) skewX(-5)">' + ''.join(text(x + y * .087 + d, y + d, z, 'Rubik Dirt', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"') for d, c in ((12, '#210606'), (8, '#8f1308'), (6, '#8f1308'), (4, '#d3200f'), (2, '#d3200f'), (0, fill))) + '</g>'
+    b += fit(44, 152, 196, so.SULFUR, 'JESUS', 530) + fit(620, 152, 196, so.SULFUR, 'KILLS!', 530)
+    b += f'<path d="M140 200L1056 200V1078H140Z" fill="{so.RED}"/><rect x="156" y="216" width="884" height="846" fill="#fff6d8"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{so.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#b8180a" d="{cores()}"/>')
+    b += f'<path d="M206 1096H1024L994 1188H176Z" fill="{so.INK}"/>' + text(600, 1163, 68, 'Barlow Condensed', 800, so.SULFUR, addr('sodom'), 'text-anchor="middle"')
+    b += so.town(4, 1800, '#260c0b', '#120506', so.SULFUR, -60, 1260, 1.7, 2200, True) + so.flames(2, 1880, 300, so.RED, -60, 1260, 90) + so.flames(5, 1900, 200, so.ORANGE, -60, 1260, 80) + so.flames(6, 1930, 120, so.SULFUR, -60, 1260, 66)
+    b += '<path d="M-20 2200V2010Q300 1950 640 1990T1220 1940V2200Z" fill="#0d0606"/>' + so.put(so.salt(), 300, 2010, 1.35) + ''.join(so.put(so.man('#0d0606', 1, (30, -50), (-22, -42), woman=w, skirt=2 * w), x, y, k) for x, y, k, w in ((920, 1974, 2, 0), (790, 1984, 1.7, 1), (670, 1992, 1.65, 1)))
+    return b + fit(96, 1330, 142, '#fff6d8', 'REPENT BEFORE', 1000) + fit(96, 1468, 142, '#fff6d8', "IT'S TOO LATE!", 1000)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

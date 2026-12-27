@@ -29,6 +29,7 @@ const SHAPE = {
   ark: 'header{height:420px;min-height:0;padding:22px 0 0}h1{font-size:86px;line-height:1.1;white-space:nowrap}h1 span{display:inline-block;padding:0 .1em}.say{font-size:20px;margin-top:4px;padding:3px 12px 4px}.say p+p{font-size:15px}.scene{--k:380px;bottom:-60px}',
   temple: 'header{height:420px;min-height:0;padding:4px 0 0}h1{font-size:104px;line-height:1.05;white-space:nowrap}h1 span{display:inline-block;padding:0 .1em}.say{font-size:20px;margin-top:0;padding:6px 14px 7px}.say p+p{font-size:15px}.scene{--k:345px;bottom:-54px}',
   wilderness: 'header{height:420px;min-height:0;padding:0}h1{font-size:114px;line-height:.96;white-space:nowrap}h1 span{display:inline-block;padding:0 .1em}.say{font-size:20px;margin-top:0;padding:4px 14px 5px}.say p+p{font-size:15px}.scene{--k:345px;bottom:-10px}',
+  sodom: 'header{height:420px;min-height:0;padding:26px 0 0}h1{font-size:94px;line-height:1;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:20px;margin-top:10px;padding:4px 16px 5px}.say p+p{font-size:15px}.scene{--k:400px;bottom:-6px}',
 };
 // The card of the list page, /tract/: five of the designs as phone screens (Daniel 2026-12-26; he keeps adding designs, so it
 // doesn't try to show them all). They were chosen by hand to look as different from one another as possible side by side.
