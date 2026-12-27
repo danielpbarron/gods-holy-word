@@ -98,7 +98,9 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'desert': 'Knewave&family=Sansita:wght@800',
         'slime': 'Bungee&family=Chivo:wght@800',
         'circus': 'Rye&family=Old+Standard+TT:wght@700',
-        'shark': 'Bowlby+One&family=Karla:wght@800'}
+        'shark': 'Bowlby+One&family=Karla:wght@800',
+        'sword': 'Big+Shoulders+Display:wght@900&family=Barlow:wght@700',
+        'submarine': 'Jost:wght@600;900'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -887,9 +889,40 @@ def shark():
     return b + sk.put(sk.shark('#2c5568', '#5d8593', '#04101a', 5), 600, 1780, 2.15) + ''.join(sk.C(x, y, r, 'none', 'stroke="#bfe9e4" stroke-width="4" opacity=".7"') for x, y, r in ((90, 1620, 14), (120, 1570, 9), (60, 1540, 6), (1120, 2010, 12), (1090, 1960, 8)))
 
 
+
+def sword():
+    import tract_sword as sw
+    b = f'<defs>{sw.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{sw.YELLOW}"/><path fill="{sw.INK}" d="M-60 -760H34V2240H-60ZM50 -760H64V2240H50ZM1166 -760H1260V2240H1166ZM1136 -760H1150V2240H1136Z"/>'
+    b += sw.C(600, -390, 258, sw.RED) + f'<g transform="translate(362 -262) rotate(-28) scale(1.22)">{sw.sword(sw.INK, 6)}</g>'
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Big Shoulders Display', 900, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += f'<rect x="-60" y="-34" width="1320" height="226" fill="{sw.INK}"/>' + big(168, 236, 'JESUS KILLS!', 1090, sw.YELLOW)
+    b += f'<rect x="166" y="212" width="868" height="866" fill="#fffbe6" stroke="{sw.INK}" stroke-width="10"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{sw.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{sw.RED}" d="{cores()}"/>')
+    b += text(600, 1154, 54, 'Barlow', 700, sw.INK, addr('sword'), 'text-anchor="middle"')
+    b += f'<rect x="-60" y="1186" width="1320" height="300" fill="{sw.INK}"/>' + big(1322, 152, 'REPENT BEFORE', 1040, '#ffffff') + big(1462, 152, "IT'S TOO LATE!", 1040, '#ffffff')
+    return b + f'<g transform="translate(0 1500)"><rect x="-60" y="-14" width="1320" height="800" fill="url(#nt)"/>{sw.C(930, 130, 62, "#fff6d0")}{sw.put(sw.tree(), 280, 420, 1.5)}{sw.P(sw.SNOW, "M-60 410Q300 340 700 400T1260 380V800H-60Z")}{"".join(sw.C((i*197)%1200, 20+(i*83)%360, 4+i%3, sw.SNOW) for i in range(46))}</g>'
+
+
+
+def submarine():
+    import tract_diver as dv
+    from tract_creatures import put
+    b = f'<defs>{dv.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{dv.SKY}"/><rect x="-60" y="-560" width="1320" height="2800" fill="url(#dg)"/>' + dv.B('#8fd0dc', 'M-60 -560' + 'q30 -26 60 0t60 0' * 11 + 'V-520H-60Z', 6)
+    b += dv.bubbles(4, 34, 20, 1180, -480, 1200) + put(dv.little(), 150, -440, 1.5) + put(dv.little(dv.MINT, dv.RED), 1050, -440, 1.5, -1) + put(dv.horse(), 130, -210, 1.35) + put(dv.horse(), 1070, -210, 1.35, -1) + put(dv.sub(), 590, -240, 1.75)
+    big = lambda y, z, w, wide, c, k: text(600, y, z, 'Jost', 900, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs" stroke="{dv.INK}" stroke-width="{k}" stroke-linejoin="round" paint-order="stroke"')
+    b += big(160, 186, 'JESUS KILLS!', 1090, dv.YEL, 24)
+    b += f'<rect x="156" y="206" width="888" height="876" rx="60" fill="{dv.CREAM}" stroke="{dv.INK}" stroke-width="8"/><rect x="170" y="220" width="860" height="848" rx="48" fill="none" stroke="{dv.RED}" stroke-width="10"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{dv.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{dv.RED}" d="{cores()}"/>')
+    b += f'<rect x="196" y="1100" width="808" height="80" rx="40" fill="{dv.YEL}" stroke="{dv.INK}" stroke-width="7"/>' + text(600, 1156, 50, 'Jost', 800, dv.INK, addr('submarine'), 'text-anchor="middle"')
+    b += big(1306, 122, 'REPENT BEFORE', 1020, '#ffffff', 18) + big(1436, 122, "IT'S TOO LATE!", 1020, '#ffffff', 18)
+    return b + f'<g transform="translate(0 1340)">{dv.floor(420)}<rect x="-60" y="600" width="1320" height="300" fill="#f2dfae"/></g>' + ''.join(put(o, 600 + d * x, y, s, d) for d in (1, -1) for o, x, y, s in ((dv.coral(dv.PINK, 210), 230, 1780, 1), (dv.weed('#2f9b7e', 260), 370, 1784, 1), (dv.coral(dv.ORG, 260), 510, 1790, 1))) + put(dv.crab(), 600, 1740, 1.7)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
