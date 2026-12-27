@@ -109,7 +109,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'ward': 'Archivo+Black&family=Archivo:wght@700',
         'arcade': 'Press+Start+2P&family=Chakra+Petch:wght@700',
         'diner': 'Bowlby+One&family=Figtree:wght@800',
-        'levels': 'Saira+Stencil+One&family=Saira:wght@700'}
+        'levels': 'Saira+Stencil+One&family=Saira:wght@700',
+        'camper': 'Bungee&family=Rubik:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1066,9 +1067,23 @@ def levels():
     return b + f'<g transform="translate(0 1490) scale(1.34)">{lv.shaft(-50, 950, 0, 620, 150, 230, 448)}</g><rect x="-60" y="1482" width="1320" height="14" fill="{lv.INK}"/>'
 
 
+
+def camper():
+    import tract_camper as cr
+    b = f'<defs>{cr.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{cr.SPACE}"/>' + cr.stars(5, 190, -50, 1250, -740, 1480) + ''.join(f'<g transform="translate({x} {y})">{cr.planet(r, c, k, g)}</g>' for x, y, r, c, k, g in ((170, -540, 84, cr.TEAL, '#ffcb2d', 1), (1050, -150, 80, cr.RED, '#a81812', 0), (1080, -600, 50, cr.CREAM, '#d8bf90', 0)))
+    b += f'<g transform="translate(640 -330) rotate(-13) scale(1.95)">{cr.camper()}</g>'
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Bungee', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(166, 176, 'JESUS KILLS!', 1090, cr.RED) + big(155, 176, 'JESUS KILLS!', 1090, cr.YEL)
+    b += f'<rect x="158" y="206" width="884" height="876" rx="44" fill="{cr.CREAM}" stroke="{cr.ORG}" stroke-width="14"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{cr.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#a81812" d="{cores()}"/>')
+    b += text(600, 1158, 54, 'Rubik', 700, cr.WHITE, addr('camper'), 'text-anchor="middle"') + big(1298, 116, 'REPENT BEFORE', 1020, cr.YEL) + big(1430, 116, "IT'S TOO LATE!", 1020, cr.YEL)
+    return b + f'<g transform="translate(0 1510) scale(1.35)"><svg x="-45" y="0" width="980" height="342" viewBox="-45 0 980 342">{cr.mid()}</svg></g><g transform="translate(0 1970) scale(1.35)"><svg x="-45" y="0" width="980" height="342" viewBox="-45 0 980 342">{cr.mid2()}</svg></g>'
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
