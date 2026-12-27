@@ -87,7 +87,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'spirits': 'Cinzel:wght@900&family=Gentium+Book+Plus:wght@700',
         'ezekiel10': 'Limelight&family=Spectral:wght@800',
         'code': 'Share+Tech+Mono&family=JetBrains+Mono:wght@800',
-        'soap': 'Bowlby+One&family=Courier+Prime:wght@700'}
+        'soap': 'Bowlby+One&family=Courier+Prime:wght@700',
+        'masks': 'Abril+Fatface&family=Cormorant+Garamond:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -684,9 +685,26 @@ def soap():
     return b + ''.join(so.put(so.bar(), x, y, 1.9) for x, y in ((385, 1800), (815, 1808), (600, 1650))) + so.put(so.suds(5, 480, 90, 60, 8, 28), 600, 1960, 2) + so.bubbles(4, 12, 80, 1120, 1540, 1680, 28)
 
 
+
+def masks():
+    import tract_masks as mk
+    b = f'<defs>{mk.DEFS}<linearGradient id="tt" x2="0" y2="1"><stop stop-color="#fff0bd"/><stop offset=".55" stop-color="#e2b257"/><stop offset="1" stop-color="#a8752a"/></linearGradient></defs><rect {ALL} fill="{mk.NIGHT}"/>' + mk.checks(1760, 360, 600, -20, 1220, step=260, rows=7)
+    b += mk.C(600, -300, 640, 'url(#cg)') + mk.C(600, 1700, 700, 'url(#cg)') + ''.join(mk.put(mk.curtain(0, 330, 2500, 8, .4, 3), x, -640, 1, k) for x, k in ((-10, 1), (1210, -1)))
+    b += ''.join(mk.put(mk.candle(h, w), x, -40, 1.5) for x, h, w in ((330, 90, 24), (392, 50, 26), (808, 56, 26), (872, 96, 24))) + mk.put(mk.fullface(), 600, -262, 1.32) + mk.valance(-20, 1220, -560, 5, 76)
+    fit = lambda x, y, z, w, wide: text(x, y, z, 'Abril Fatface', 400, 'url(#tt)', w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    panel = lambda y, h: f'<rect x="36" y="{y}" width="1128" height="{h}" fill="{mk.BLACK}" stroke="{mk.GOLD}" stroke-width="6"/><rect x="48" y="{y+12}" width="1104" height="{h-24}" fill="none" stroke="{mk.GOLD}" stroke-width="2"/>'
+    b += panel(-36, 244) + fit(74, 164, 198, 'JESUS', 520) + fit(640, 164, 198, 'KILLS!', 486)
+    b += f'<rect x="138" y="204" width="924" height="872" fill="{mk.GOLD}"/><rect x="146" y="212" width="908" height="856" fill="{mk.BLACK}"/><rect x="154" y="220" width="892" height="840" fill="#fffaf0"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="#1a0509">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{mk.RED}" d="{cores()}"/>')
+    b += f'<rect x="150" y="1096" width="900" height="92" fill="{mk.CREAM}" stroke="{mk.GOLD}" stroke-width="5"/>' + text(600, 1160, 58, 'Cormorant Garamond', 700, mk.BLACK, addr('masks'), 'text-anchor="middle"')
+    b += panel(1216, 304) + fit(84, 1350, 122, 'REPENT BEFORE', 1032) + fit(84, 1480, 122, "IT'S TOO LATE!", 1032)
+    return b + ''.join(mk.put(mk.candelabra(), x, 2010, 1.25) for x in (235, 965)) + mk.put(mk.half('go', mk.RED, (mk.RED, mk.WINE)), 600, 1850, 1.5)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
