@@ -50,7 +50,7 @@ P('Their argument for unbelievers goes like this. If mankind goes on for a milli
 Q(say('atheism', 'Like, you basically need to add MacGuffins to propose a future in which humanity a million years from now isn\'t closer to what the religious call a god than what you would call a human.'))
 P('Look at what he means by a god:')
 Q(say('atheism', 'Okay, they are entities that you can beseech. They can listen to your prayers and they can augment probabilities of future outcomes. Well, an AI lattice around Earth might be able to do that in 100 years, in 200 years.'))
-P('That is not God. God does not "augment probabilities." He says, "My counsel will stand, and I will do all my pleasure" (Isaiah 46:10). A man with great power is still a man. The ruler of Tyre had power, wisdom and riches, and he thought they made him a god. God told him,')
+P('That is not God. God does not "augment probabilities." He says, "My counsel will stand, and I will do all my pleasure" (Isaiah 46:10). A man with great power is still a man. The ruler of Tyre had power, wisdom and riches, and he thought that they made him God. God told him,')
 Q(S('Ezekiel 28:2'))
 P('And He asked him, "Will you still say, \'I am Gods,\' before the one who kills you?" (Ezekiel 28:9). Men were created and God was not, and no number of years changes the one into the other. (God is a Man Himself, but not a created one; see section VI below.) To those who think He is only more of what they are, God says, "You thought that I was altogether like you" (Psalm 50:21).')
 P('Nor has God promised men the future they are counting on. He has told us how this world ends:')
