@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-26 from https://holygods.org
+Generated 2026-12-27 from https://holygods.org
 This file holds all 66 books: Darwin Fish's 18, and Claude's renderings of the other 48.
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -29600,7 +29600,7 @@ Psalms 2:2 The kings of the earth take their stand,
 Psalms 2:3 “Let us tear apart their bonds,
     and cast away their cords from us.”
 Psalms 2:4 He who sits in the heavens laughs.
-    My Lords mocks them.[2]
+    My Lords, he mocks them.[2]
 Psalms 2:5 Then he speaks to them in his anger,
     and terrifies them in his burning.
 Psalms 2:6 “But I have set my king
@@ -31173,7 +31173,7 @@ Psalms 37:11 But the humble will inherit the land,
     and will delight themselves upon abundance of peace.[2]
 Psalms 37:12 The wicked plots against the righteous,
     and gnashes his teeth upon him.
-Psalms 37:13 My Lords laughs at him,
+Psalms 37:13 My Lords, he laughs at him,
     for he sees that his day is coming.
 Psalms 37:14 The wicked have drawn the sword and bent their bow,
     to make the afflicted and needy fall,
@@ -31401,7 +31401,7 @@ Psalms 40:16 [1] Let all who seek you exult and be glad in you.
     Let those who love your salvation say continually,
     “Yehvah be magnified.”
 Psalms 40:17 [1] But I am afflicted and needy.
-    My Lords thinks of me.
+    My Lords, he thinks of me.
     You are my help and my deliverer.
     My Gods, do not delay.
 
@@ -31994,7 +31994,7 @@ Psalms 54:3 [1] For strangers have risen up against me,
     and ruthless men have sought my soul.
     They have not set Gods before them. Selah.
 Psalms 54:4 [1] Behold, Gods is my helper.
-    My Lords is with those who uphold my soul.
+    My Lords, he is with those who uphold my soul.
 Psalms 54:5 [1] He will return the bad to my watchful enemies.
     In your truth, put an end to them.[3]
 Psalms 54:6 [1] With a freewill offering I will sacrifice to you.
@@ -32578,7 +32578,7 @@ Psalms 68:9 [1] A rain of free gifts you shed abroad, Gods.
     You established your inheritance when it was weary.
 Psalms 68:10 [1] Your living things dwelt in it.
     In your goodness you prepared for the afflicted, Gods.
-Psalms 68:11 [1] My Lords gives the word.
+Psalms 68:11 [1] My Lords, he gives the word.
     The women who bring good news are a great host:[5]
 Psalms 68:12 [1] “Kings of armies flee, they flee,
     and she who stays at home divides the plunder.
@@ -32593,7 +32593,7 @@ Psalms 68:16 [1] Why do you look with envy, you mountains of peaks,
     at the mountain Gods has desired for his dwelling?
     Indeed, Yehvah will dwell there forever.
 Psalms 68:17 [1] The chariots of Gods are two myriads, thousands upon thousands.
-    My Lords is among them, Sinai in the holy place.
+    My Lords, he is among them, Sinai in the holy place.
 Psalms 68:18 [1] You have gone up on high.
     You have taken captivity captive.
     You have received gifts among men,
@@ -34990,8 +34990,8 @@ Psalms 110:3 Your people will be freewill offerings in the day of your army,
 Psalms 110:4 Yehvah has sworn and will not relent:
     “You are a priest forever
     after the order of Melchizedek.”[2]
-Psalms 110:5 My Lords upon your right hand
-    has struck through kings in the day of his anger.
+Psalms 110:5 My Lords upon your right hand,
+    he has struck through kings in the day of his anger.
 Psalms 110:6 He will judge among the nations.
     He has filled them with corpses.
     He has struck through the head over a wide land.
@@ -36059,7 +36059,7 @@ Psalms 135:3 Praise Yah, for Yehvah is good.
 Psalms 135:4 For Yah has chosen Jacob for himself,
     Israel for his special treasure.[1]
 Psalms 135:5 For I know that Yehvah is great,
-    and our Lords is above all gods.[2]
+    and our Lords, he is above all gods.[2]
 Psalms 135:6 Whatever Yehvah pleased, he has done,
     in the heavens and in the earth,
     in the seas and all the deeps.
@@ -40454,7 +40454,7 @@ Isaiah 4:3 And it will be that he who is left in Zion,
     and he who remains in Jerusalem,
     will be called holy,
     everyone who is written for life in Jerusalem,
-Isaiah 4:4 when my Lords has washed away the filth of the daughters of Zion,
+Isaiah 4:4 when my Lords, he has washed away the filth of the daughters of Zion,
     and has rinsed the blood of Jerusalem from her midst
     by a spirit of judgment and by a spirit of burning.
 Isaiah 4:5 Then Yehvah will create over every dwelling place of Mount Zion
@@ -40699,7 +40699,7 @@ Isaiah 8:5 And Yehvah spoke to me again, saying,
 Isaiah 8:6 “Because this people has rejected
     the waters of Shiloah that go gently,
     and rejoices in Rezin and the son of Remaliahu,[3]
-Isaiah 8:7 therefore, behold, my Lords is bringing up against them
+Isaiah 8:7 therefore, behold, my Lords, he is bringing up against them
     the waters of the River, mighty and many,
     the king of Assyria and all his glory.
     And it will go up over all its channels
@@ -40800,7 +40800,7 @@ Isaiah 9:7 [1] Of the increase of his government and of peace
     from now and forever.
     The zeal of Yehvah of hosts will do this.[6]
 
-Isaiah 9:8 [1] My Lords has sent a word in Jacob,
+Isaiah 9:8 [1] My Lords, he has sent a word in Jacob,
     and it has fallen in Israel.
 Isaiah 9:9 [1] And all the people will know it,
     Ephraim and the inhabitant of Samaria,
@@ -40824,7 +40824,7 @@ Isaiah 9:15 [1] The elder and the man of rank, he is the head,
     and the prophet who teaches falsehood, he is the tail.
 Isaiah 9:16 [1] And those who guide this people lead them astray,
     and those who are guided by them are swallowed up.
-Isaiah 9:17 [1] Therefore my Lords does not rejoice over their young men,
+Isaiah 9:17 [1] Therefore my Lords, he does not rejoice over their young men,
     nor have compassion on their fatherless and widows,
     for everyone is godless and an evildoer,
     and every mouth speaks folly.
@@ -40891,7 +40891,7 @@ Isaiah 10:10 As my hand has found the kingdoms of the idols,
 Isaiah 10:11 shall I not do to Jerusalem and her images
     as I have done to Samaria and her idols?”
 
-Isaiah 10:12 And it will be, when my Lords has finished all his work in Mount Zion and in Jerusalem, I will punish the fruit of the greatness of heart of the king of Assyria and the glory of his haughty looks.
+Isaiah 10:12 And it will be, when my Lords, he has finished all his work in Mount Zion and in Jerusalem, I will punish the fruit of the greatness of heart of the king of Assyria and the glory of his haughty looks.
 
 Isaiah 10:13 For he says,
     “By the strength of my hand I have done it,
@@ -42117,7 +42117,7 @@ Isaiah 28:1 Woe to the crown of pride of the drunkards of Ephraim,
     and to the fading flower of his glorious beauty,
     which is upon the head of the fat valley
     of those overcome with wine!
-Isaiah 28:2 Behold, my Lords has one strong and mighty,
+Isaiah 28:2 Behold, my Lords, he has one strong and mighty,
     like a storm of hail, a destroying tempest,
     like a storm of mighty waters overflowing.
     He will cast it down to the earth with the hand.
@@ -44090,7 +44090,7 @@ Isaiah 49:13 Sing for joy, heavens, and rejoice, earth!
     For Yehvah has comforted his people,
     and will have compassion on his afflicted.
 Isaiah 49:14 But Zion said, “Yehvah has forsaken me,
-    and my Lords has forgotten me.”
+    and my Lords, he has forgotten me.”
 Isaiah 49:15 “Can a woman forget her nursing child,
     and have no compassion on the son of her womb?
     Even these may forget,
@@ -50116,14 +50116,14 @@ Lamentations 1:14 “The yoke of my transgressions is bound;
     by his hand they are woven together.
     They have come up upon my neck;
     he has made my strength stumble.
-    My Lords has given me into the hands
+    My Lords, he has given me into the hands
     of those I am not able to stand before.[12]
 
-Lamentations 1:15 “My Lords has rejected all my mighty men
+Lamentations 1:15 “My Lords, he has rejected all my mighty men
     in my midst.
     He has called an appointed time against me
     to break my young men.
-    My Lords has trodden as a winepress
+    My Lords, he has trodden as a winepress
     the virgin daughter of Judah.[13]
 
 Lamentations 1:16 “For these things I weep;
@@ -50196,14 +50196,14 @@ Footnotes to Lamentations 1 (Claude's rendering, not Darwin Fish's):
 === Lamentations 2 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/lamentations/2/
 
-Lamentations 2:1 How my Lords in his anger
-    clouds over the daughter of Zion!
+Lamentations 2:1 How my Lords, in his anger,
+    he clouds over the daughter of Zion!
     He has cast down from the heavens to the earth
     the beauty of Israel,
     and has not remembered his footstool
     in the day of his anger.[1]
 
-Lamentations 2:2 My Lords has swallowed up,
+Lamentations 2:2 My Lords, he has swallowed up,
     and has not pitied, all the dwellings of Jacob.
     He has thrown down in his wrath
     the strongholds of the daughter of Judah.
@@ -50223,7 +50223,7 @@ Lamentations 2:4 He has bent his bow like an enemy;
     In the tent of the daughter of Zion
     he has poured out his fury like fire.
 
-Lamentations 2:5 My Lords has become like an enemy;
+Lamentations 2:5 My Lords, he has become like an enemy;
     he has swallowed up Israel.
     He has swallowed up all her palaces;
     he has destroyed his strongholds,
@@ -50237,7 +50237,7 @@ Lamentations 2:6 And he has done violence to his booth, as a garden;
     and has spurned in the indignation of his anger
     king and priest.[5]
 
-Lamentations 2:7 My Lords has rejected his altar;
+Lamentations 2:7 My Lords, he has rejected his altar;
     he has abhorred his sanctuary.
     He has delivered into the enemy's hand
     the walls of her palaces.
@@ -50454,7 +50454,7 @@ Lamentations 3:34 To crush under his feet
 Lamentations 3:35 to turn aside the judgment of a man
     before the face of the Most High,
 Lamentations 3:36 to subvert a man in his cause,
-    my Lords does not see it.[11]
+    my Lords, he does not see it.[11]
 
 Lamentations 3:37 Who is this who said, and it was,
     if my Lords did not command it?[12]
@@ -50537,7 +50537,7 @@ Footnotes to Lamentations 3 (Claude's rendering, not Darwin Fish's):
 [8] (Lamentations 3:24) Compare Numbers 18:20; Psalm 16:5; 73:26; 119:57.
 [9] (Lamentations 3:30) Matthew 5:39 (Darwin), “But whoever slaps you upon your right cheek, turn to him the other also.” Compare Isaiah 50:6.
 [10] (Lamentations 3:32) Written חסדו (chasdô) “his kindness”; read חֲסָדָיו (chasâdâyv) “his kindnesses.”
-[11] (Lamentations 3:36) Verses 34-36 are one sentence. “My Lords does not see it” (KJV “the Lord approveth not”) may also be read as a question, “Does not my Lords see it?” that is, he does not approve it.
+[11] (Lamentations 3:36) Verses 34-36 are one sentence. “My Lords, he does not see it” (KJV “the Lord approveth not”) may also be read as a question, “My Lords, does he not see it?” that is, he does not approve it.
 [12] (Lamentations 3:37) Genesis 1:3 (Darwin), “And Gods, he said, ‘Let there be light, and there was light.’” Compare Psalm 33:9.
 [13] (Lamentations 3:38) Compare Isaiah 45:7 and Amos 3:6. See MacArthur Wars Against The Truth <https://holygods.org/atc/macwars/#i-the-cause-of-evil>, section I, and Calvinism & Arminianism, Neither Are In The Truth <https://holygods.org/atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend>, section I.
 [14] (Lamentations 3:39) Written חטאו (chet'ô) “his sin”; read חֲטָאָיו (chatâ'âyv) “his sins” (so NAS; KJV “the punishment of his sins”).
@@ -56439,7 +56439,7 @@ Amos 7:4 Thus Lords Yehvih showed me: and behold, Lords Yehvih was calling to co
 Amos 7:5 And I said, “Lords Yehvih, cease, please! How shall Jacob stand? For he is small.”
 Amos 7:6 Yehvah relented concerning this. “This also shall not be,” said Lords Yehvih.
 
-Amos 7:7 Thus he showed me: and behold, my Lords was standing upon a wall made by a plumb line, with a plumb line in his hand.[5]
+Amos 7:7 Thus he showed me: and behold, my Lords, he was standing upon a wall made by a plumb line, with a plumb line in his hand.[5]
 Amos 7:8 And Yehvah said to me, “What do you see, Amos?” And I said, “A plumb line.” And my Lords said,
 
 Amos 7:8 (continued) Behold, I am setting a plumb line in the midst of my people Israel;
