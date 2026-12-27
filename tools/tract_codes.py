@@ -80,7 +80,7 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers', 'blocks': 'Jersey+15', 'portal': 'Rubik+Wet+Paint&family=Slackey',
         'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair', 'spy': 'Saira+Stencil+One&family=Special+Elite', 'stage': 'Black+Han+Sans&family=Do+Hyeon',
         'revelation': 'Germania+One&family=EB+Garamond:wght@800',
-        'ark': 'Alfa+Slab+One&family=Vollkorn:wght@800', 'temple': 'Gloock&family=Crimson+Pro:wght@800'}
+        'ark': 'Alfa+Slab+One&family=Vollkorn:wght@800', 'temple': 'Gloock&family=Crimson+Pro:wght@800', 'wilderness': 'Rakkas&family=Cabin:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -534,9 +534,27 @@ def temple():
     return b + ''.join(tt.put(tt.bowed(c), 600 + k * x, y, z, -k) for k in (-1, 1) for x, y, z, c in ((60, 2030, 1.1, '#7a1f3a'), (180, 2034, 1.1, '#3a1f52'), (300, 2030, 1.1, '#5a2a14'), (420, 2034, 1.1, '#2a1658'), (540, 2030, 1.1, '#7a1f3a'), (110, 2088, 1.4, '#2a1658'), (260, 2092, 1.4, '#5a2a14'), (410, 2088, 1.4, '#7a1f3a'), (560, 2092, 1.4, '#3a1f52')))
 
 
+def wilderness():
+    import tract_wilderness as tw
+    rows = lambda y, k, step, skip=(0, 0): ''.join(tw.put(tw.tent(*tw.TENTS[i % 4]), x, y + (i % 2) * 14 * k, k) for i, x in enumerate(range(-30, 1290, step)) if not skip[0] < x < skip[1])
+    b = f'''<defs>{tw.DEFS}<linearGradient id="sk" x2="0" y2="1"><stop stop-color="#0b2029"/><stop offset=".55" stop-color="#14323f"/><stop offset=".72" stop-color="#4a3a48"/><stop offset=".84" stop-color="#c65c38"/></linearGradient></defs><rect {ALL} fill="url(#sk)"/>''' + tw.stars(1, 190, -690, 1500, 0, 1200)
+    b += ''.join(tw.smoke(x, y, k, i, '#2a1a2c', '#54343c') for i, (x, y, k) in enumerate(((250, -560, 1.2), (950, -570, 1.2), (90, -450, 1), (1120, -450, 1), (420, -640, 1.1), (800, -640, 1.1)), 1)) + tw.put(tw.sinai(), 600, -120, 1.12) + tw.dunes(-150, '#3a2230', '#28161f', 5, -50, 1300, -60, 20) + ''.join(tw.put(tw.tent(*tw.TENTS[i % 4]), x, -66, .7) for i, x in enumerate(range(10, 1250, 98)))
+    b += '<rect x="-20" y="-64" width="1240" height="34" fill="#28161f"/>'
+    for c, e in (('#0b2029', 'stroke="#0b2029" stroke-width="22" stroke-linejoin="round"'), (0, '')):
+        fit = lambda x, y, z, fill, w, wide: text(x, y, z, 'Rakkas', 400, c or fill, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs" {e}')
+        b += fit(56, 158, 226, '#ffd98a', 'JESUS', 520) + fit(628, 158, 226, '#ff8a35', 'KILLS!', 520)
+    b += '<path d="M150 206H1050V1072H150Z" fill="#c4602f"/><path d="M164 220H1036V1058H164Z" fill="#fff3d8"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="#14283a">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#a8301c" d="{cores()}"/>')
+    b += '<rect x="190" y="1096" width="820" height="92" rx="6" fill="#f6e6c4"/>' + text(600, 1161, 56, 'Cabin', 700, '#2e1712', addr('wilderness'), 'text-anchor="middle"')
+    b += tw.mesas(1760, '#4a2a3a', '#33192c', 3, -100, 1300, 2300, 170) + tw.dunes(1790, '#7a3a30', '#542428', 2, -100, 1300, 2300) + rows(1810, .8, 104, (420, 780)) + rows(1880, 1.05, 134, (300, 900)) + tw.put(tw.pillar_fire(560, 56), 600, 1800) + tw.put(tw.dwelling(), 600, 1985, 1.8) + tw.dunes(2010, '#8f4a30', '#6b3026', 9, -100, 1300, 2300, 10) + rows(2070, 1.5, 180)
+    for c, e in (('#0b2029', 'stroke="#0b2029" stroke-width="22" stroke-linejoin="round"'), ('#ffd98a', '')): b += ''.join(text(90, y, 156, 'Rakkas', 400, c, w, f'textLength="1020" lengthAdjust="spacingAndGlyphs" {e}') for y, w in ((1316, 'REPENT BEFORE'), (1444, "IT'S TOO LATE!")))
+    return b
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
