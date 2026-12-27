@@ -177,7 +177,7 @@ P('When we read in the news of a father who has killed his child, we are filled 
 Q(say('T24', 'I\'m gonna argue that you should feel this for Abraham.', words='gonna argue that you should feel this for Abraham'))
 P('He says that Abraham should have refused God, and that God was hoping that he would. God said something else to him when it was over:')
 Q(S('Genesis 22:16-18', keep=[]))
-P('"Because you did this thing." "Because you took heed to my voice." It is not hard to find out what God thought of it. Abraham did not think that God was a monster. He was "reckoning that the God is able to raise even from the dead" (Hebrews 11:19). The Collinses would have us teach our children to obey God only when He agrees with us, and that is not obedience to anyone but ourselves.')
+P('"Because you did this thing." "Because you took heed to my voice." It is not hard to find out what God thought of it. Abraham did not think that God was a monster. He was "considering that the God is able to raise even from the dead" (Hebrews 11:19). The Collinses would have us teach our children to obey God only when He agrees with us, and that is not obedience to anyone but ourselves.')
 see('being-tested', 'By Faith Abraham, Being Tested')
 
 H('XX', '"Culling The Weak"')
