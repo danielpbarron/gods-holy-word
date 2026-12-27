@@ -123,7 +123,7 @@ Q(say('T5', 'And I\'m like, I don\'t believe that God is the type of entity that
 P('And Simone Collins,')
 Q(say('trolling', 'who has the gumption to believe that God is personally offended by you messing up God who made you?', who='Simone Collins'))
 P('David did, and God wrote it down for us: "Against you, you only, I have sinned, and done the bad in your eyes" (Psalm 51:4). Joshua taught His disciples to ask, "And forgive us our debts" (Matthew 6:12), and He said that the man who went home justified was the one who would not even lift his eyes to heaven, but prayed, "God, be merciful to me, the sinner!" (Luke 18:13).')
-P('They think it ' + inl('T9', 'ridiculous', words=('being able to pray to Jesus right before you die', 'I always thought was ridiculous')) + ' that a man could pray to Jesus right before he dies and be forgiven. There was one who did. He had no time left to make anything right, and no children to live for. He said, "Remember me, Lord, when you come in your kingdom," and He said to him, "Truly I say to you, today with me you shall be in the paradise" (Luke 23:42-43).')
+P('They think it ' + inl('T9', 'ridiculous', words=('being able to pray to Jesus right before you die', 'I always thought was ridiculous')) + ' that a man could pray to Jesus right before he dies and be forgiven. There was one who did. He was a criminal with only hours left to live. He feared God, he confessed that he was getting what he deserved, and he rebuked the other condemned man (Luke 23:40-41). Then he said, "Remember me, Lord, when you come in your kingdom," and He said to him, "Truly I say to you, today with me you shall be in the paradise" (Luke 23:42-43).')
 Q(S('1 John 1:8-10'))
 
 H('XII', 'Conclusion')
