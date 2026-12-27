@@ -56,6 +56,7 @@ const SHAPE = {
   radio: 'header{height:420px;min-height:0;padding:14px 0 0}h1{font-size:88px;line-height:1.05;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:8px;padding:3px 12px 4px}.say p+p{font-size:12px}.scene{--k:300px;bottom:-18px}',
   ward: 'header{height:420px;min-height:0;padding:14px 0 0}h1{font-size:92px;line-height:1;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:6px;padding:3px 12px 4px}.say p+p{font-size:12px}.scene{--k:300px;bottom:-14px}',
   arcade: 'header{height:420px;min-height:0;padding:22px 0 0}h1{font-size:58px;line-height:1.2;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:12px;padding:3px 12px 4px}.say p+p{font-size:12px}.scene{--k:330px;bottom:-14px}',
+  diner: 'header{height:420px;min-height:0;padding:14px 0 0}h1{font-size:84px;line-height:1.05;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:10px;padding:3px 12px 4px}.say p+p{font-size:12px}.scene{--k:300px;bottom:-18px}',
   ezekiel10: 'header{height:420px;min-height:0;padding:10px 0 0}h1{font-size:92px;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:4px;padding:2px 14px 3px}.say p+p{font-size:13px}.scene{--k:270px}.one{display:none}.four{display:inline}',
 };
 // The card of the list page, /tract/: five of the designs as phone screens (Daniel 2026-12-26; he keeps adding designs, so it
