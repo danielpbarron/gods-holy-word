@@ -49,7 +49,8 @@ What the pages do in the browser: `app.js` runs a chapter (footnotes, marking th
 `search.js` and `near.js` the search page (see "Search"), `refs.js` reads references and old addresses, `share.js` makes links
 to selected words, and `mine.js` is My Notes. A reader's notes, highlights and bookmarks can be kept in named groups (Daniel
 2026-12-27): while a group is chosen, everything saved goes into it. One group can be sent to someone as a file and added to their own notes, or put on
-the website and opened by a link (`holygods.org/notes/<id>`, kept by `worker/index.js`; Daniel can remove any at `/admin/groups`). How they are stored is at the top of `mine.js`. Passages mentioned in a note are links (`mentions` in `refs.js`).
+the website and opened by a link (`holygods.org/notes/<id>`, kept by `worker/index.js`, which also
+draws the link's preview card, a Bible with the group's name on a sticky note: `worker/card.js`, `tools/note_card.py`; Daniel can remove any at `/admin/groups`). How they are stored is at the top of `mine.js`. Passages mentioned in a note are links (`mentions` in `refs.js`).
 
 The header is the same on every page: the site name, a search button and a menu button. `tools/searchbox.py` writes it
 into each page (change the markup or the menu's links there), `docs/header.js` opens the search box and the menu, and
