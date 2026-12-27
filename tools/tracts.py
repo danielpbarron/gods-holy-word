@@ -992,6 +992,39 @@ h2{font:400 clamp(21px,5.900vw,26px)/1.16 "Alfa Slab One",Rockwell,serif;color:v
 ''',f'<header>{sky}{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}<div class="fire" style="background:#d5dfb9">{fire}</div></main>{foot}')
 
 
+# ---------- 21 Solomon's temple (Daniel 2026-12-27: "a solomon's temple themed tract"), from 1 Kings 6-8 and 2 Chronicles 3-7: the reader comes to the
+# front of the house, through the court (altar, sea, basins), the temple with its lampstands and cedar walls, the curtain, and the inner sanctuary with
+# the cherubs and the ark in the thick darkness; it ends with the house burned, as Yehvah warned (1 Kings 9:6-8). Drawings in tract_temple.py.
+import tract_temple as tt
+LIB={}
+first=dstrip(tt.stones(-900,214,2700,60,3,'#d9c8a2')+tt.R(-900,206,2700,10,tt.GOLD)+tt.R(-900,274,2700,70,'#c9b68c')+tt.L(''.join(f'M{x} 274L{450+(x-450)*1.5:.0f} 344' for x in range(-560,1500,70))+'M-900 300H1800','#a08a5c',1.6)+hp(tt.altar(),344,318,.78)+hp(once(tt.sea),564,316,.8)+''.join(hp(once(tt.basin),x,312,.9) for x in (735,850,965,1080,1195,170,60,-50,-160,-270)),340)
+second=dstrip(once(tt.wall,-900,0,2700,300)+tt.R(-900,300,2700,44,'#b98a2c')+tt.L(''.join(f'M{x} 300L{450+(x-450)*1.5:.0f} 344' for x in range(-560,1500,70)),'#7a5514',1.6)+''.join(hp(once(tt.lampstand),x,322,1.12) for x in (330,-120,-345,-570,780,1005,1230,1455,-795,105))+hp(once(tt.incense),450,326,1.05)+hp(once(tt.table),572,324,.95),340)
+veil=dstrip(once(tt.curtain,-912,1848,300),300)
+third=dstrip('<circle cx="450" cy="180" r="230" fill="url(#glo)" opacity=".28"/>'+hp(once(tt.cherubs),450,262,.61)+hp(tt.covenant(),450,262,.61)+once(tt.wall,-900,0,1155,270,'#1c0f08')+once(tt.wall,645,0,1155,270,'#1c0f08')+tt.R(-900,262,2700,10,'url(#gd)'),272)
+glory=dstrip('<circle cx="450" cy="130" r="240" fill="url(#glo)" opacity=".8"/>'+''.join(tt.cloud(x,y,s,k,'#1f1512',tt.GOLD) for x,y,s,k in ((-560,70,1.2,1),(-250,60,1.3,2),(60,70,1.2,3),(850,66,1.2,4),(1160,60,1.3,5),(1480,70,1.2,6),(210,120,1.1,7),(690,124,1.1,8),(-420,170,1.4,1),(-60,180,1.4,2),(290,206,1.2,3),(610,206,1.2,5),(960,180,1.4,4),(1320,176,1.4,6))),262)
+fourth=dstrip(''.join(tt.smoke(x,y,s,k) for x,y,s,k in ((-500,80,1.2,1),(-180,50,1.3,2),(160,70,1.2,3),(440,30,1.3,4),(760,66,1.2,5),(1080,50,1.3,6),(1420,80,1.2,7)))+hp(tt.ruin(),462,316,.86)+tt.P('#1b0f0a','M-900 344V310'+'q40 -14 80 -4t60 2t90 -6t70 8'*9+'V344Z')+''.join(tt.R(x,y,26,14,'#57483c',f'stroke="{tt.INK}" stroke-width="2" transform="rotate({a} {x} {y})"') for x,y,a in ((120,312,-12),(60,318,20),(-80,314,8),(-240,318,-20),(700,314,14),(790,318,-9),(930,312,22),(1100,318,-14))),340)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':veil,'he-is-holy-gods':glory})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs>'+tt.rays(450,250,60,1500,tt.GOLD,84,.42)+'<circle cx="450" cy="280" r="330" fill="url(#glo)"/>'+tt.cloud(360,214,1.05,1)+tt.cloud(540,222,1.05,2)
+  +tt.stones(-900,440,2700,118,3,'#d9c8a2')+tt.R(-900,430,2700,12,'url(#gd)')+tt.R(-900,556,2700,100,'#c9b68c')+tt.L(''.join(f'M{x} 556L{450+(x-450)*1.6:.0f} 650' for x in range(-900,1810,75))+'M-900 584H1800M-900 618H1800','#a08a5c',1.8)
+  +hp(tt.house(),450,556,1.16)+hp(once(tt.pillar),358,566,1.16)+hp(once(tt.pillar),542,566,1.16)+tt.cloud(450,540,.5,3)+''.join(hp(once(tt.bowed,c),450+k*x,y,z,k*-1) for k in (-1,1) for x,y,z,c in ((170,606,.78,'#3a1f52'),(250,604,.78,'#7a1f3a'),(330,606,.78,'#2a1658'),(410,604,.78,'#5a2a14'),(490,606,.78,'#3a1f52'),(570,604,.78,'#7a1f3a'),(650,606,.78,'#2a1658'),(120,636,1,'#5a2a14'),(215,638,1,'#1f1136'),(315,636,1,'#7a1f3a'),(415,638,1,'#3a1f52'),(515,636,1,'#5a2a14'),(615,638,1,'#1f1136')))+'</svg>').replace('@@',tt.DEFS+onlib()[6:-7])
+page('temple','family=Gloock&family=Crimson+Pro:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#1b0f0a;color:#f9ecd0;font:500 20px/1.4 "Crimson Pro",Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#1f1136,#43235f 45%,#8a4a5a 75%,#d9a05a);text-align:center;padding:4.500svh 10px 0}
+.scene{--k:min(66svh,650px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(24vw,14.500svh)/.92 Gloock,Didot,serif;letter-spacing:.01em}h1 span{display:block;background:linear-gradient(#fff6cf 18%,#f0c964 48%,#b67d1c 62%,#f7dc8a 84%);-webkit-background-clip:text;background-clip:text;color:transparent}h1{filter:drop-shadow(0 3px 0 #1f1136) drop-shadow(0 0 10px #1f1136)}
+.say{position:relative;z-index:1;display:inline-block;background:#1f1136;color:#fbeec6;border:2px solid #d9a531;box-shadow:inset 0 0 0 3px #1f1136,inset 0 0 0 4px #d9a531;padding:8px 12px 9px;margin:1.800svh -6px 0;font-size:clamp(15px,4.600vw,29px);line-height:1.2}.say p+p{font-size:17px}
+.lay{position:relative;padding:0 14px 60px;overflow-x:clip;--r:#f3cf6a;--g:#d9a531;--c:#3f1c0d}.l0{background:linear-gradient(#e9dcbb,#f3ead5 340px,#eadfc3);color:#24140c;--r:#7a1f2c;--g:#a8741b;--c:#fbf5e6}.l1{background:linear-gradient(#5a2a14,#4a200e 340px,#35160a)}.l2{background:linear-gradient(#0d0805,#140c08 60%,#0d0805);--c:#0d0805}.l3{background:linear-gradient(#5e1f10,#8a2f14 200px,#3a120b 420px,#1b0f0a);--c:#2a0f09;--g:#c9562a;--r:#ffb25a}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:40px}
+.in{max-width:1100px;margin:0 auto}.cols{padding-top:6px}
+.v{position:relative;margin-top:22px;break-inside:avoid;background:var(--c);border:2px solid var(--g);box-shadow:inset 0 0 0 4px var(--c),inset 0 0 0 5px var(--g);padding:24px 20px 22px}
+h2{font:400 clamp(24px,6.600vw,30px)/1.1 Gloock,Didot,serif;color:var(--r);margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid var(--g);text-align:center;text-wrap:balance;-webkit-text-stroke:.5px currentColor}
+.b>*+*{margin-top:12px}.cite{font-size:18px;margin-top:3px}ul{padding-left:20px}.big{font-size:23px;line-height:1.28}.plain{text-align:center;font-size:21px;background:linear-gradient(120deg,#c08a26,#f7dc8a 40%,#e0b044 65%,#b67d1c);color:#24140c;border-color:#24140c;box-shadow:inset 0 0 0 3px #d9a531,inset 0 0 0 4px #24140c;max-width:820px;margin:26px auto 4px}.plain ul{text-align:left}
+#beware{background:#0d0805;border:3px solid #d9441c;box-shadow:inset 0 0 0 5px #0d0805,inset 0 0 0 6px #d9441c;padding:26px 22px 30px;margin-top:36px}#beware h2{font-size:clamp(56px,17vw,160px);line-height:1;color:#f0522a;border:0;padding:0}#beware .c{text-align:center}
+footer{background:#0d0805;color:#f9ecd0;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:18px}
+@media(min-width:860px){.cols{columns:2;column-gap:28px;margin-top:22px;padding:0}.cols .v{margin:0 0 26px;padding:28px 28px 26px}body{font-size:21.500px}.cite{font-size:19px}h1{font-size:min(11.500vw,21svh);line-height:1}h1 span{display:inline-block;padding:0 .12em}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 44px}#beware .b{max-width:44em;margin:auto}header{padding-top:3svh}.scene{--k:min(68svh,760px)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
