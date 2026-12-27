@@ -169,7 +169,9 @@ P('The rulers in Jerusalem said the same of the same man:')
 Q(S('Acts 4:13'))
 P('God chose him for it. "But the God chose the foolish things of the world so that he might put to shame the wise" (1 Corinthians 1:27). It opens with a blessing on him who reads it (Revelation 1:3), and it closes with this:')
 Q(S('Revelation 22:19'))
-P('He gives another reason: ' + inl('T6', 'just you read it and it doesn\'t feel true') + '. This is the real one. It stands behind the rest of what we have seen, for they keep what feels true to them, and they are sure of themselves. In "Tract 1" he says, ' + inl('T1', 'we\'re smarter than the early Christians') + '. Joshua thanked His Father "that you hid these things from wise and prudent, and revealed them to babes" (Luke 10:21).')
+# Daniel 2026-12-27: we do not endorse the "early church fathers"; the coordinator's draft, with his yes.
+FATHERS = own('He does not say which early Christians he means. We do not defend the men called the "early church fathers," for they taught the tradition of men (see ' + A('earlychurchfathers', '"Early Church Fathers" were Catholic') + '). What is wrong is his reason. He faults them for not being clever enough, and not for leaving the Scripture. And if he means to include the apostles, they did not see what they saw by being smart: "to us the God revealed them through his spirit" (1 Corinthians 2:10).')
+P('He gives another reason: ' + inl('T6', 'just you read it and it doesn\'t feel true') + '. This is the real one. It stands behind the rest of what we have seen, for they keep what feels true to them, and they are sure of themselves. In "Tract 1" he says, ' + inl('T1', 'we\'re smarter than the early Christians') + '.' + FATHERS + ' Joshua thanked His Father "that you hid these things from wise and prudent, and revealed them to babes" (Luke 10:21).')
 Q(S('Proverbs 3:5-7'))
 
 H('XI', '"The Bible Needs To Be Updated"')
