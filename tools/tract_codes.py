@@ -93,7 +93,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'clock': 'Russo+One&family=Chakra+Petch:wght@700',
         'bats': 'Germania+One&family=Grenze:wght@800',
         'stripes': 'Londrina+Solid:wght@900&family=Bitter:wght@800',
-        'lanes': 'Shrikhand&family=Jost:wght@700'}
+        'lanes': 'Shrikhand&family=Jost:wght@700',
+        'ducts': 'Saira+Stencil+One&family=Zilla+Slab:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -795,9 +796,28 @@ def lanes():
     return b + '<ellipse cx="700" cy="2046" rx="120" ry="18" opacity=".4"/>' + ln.put(ln.ball(118, ln.TEAL, 3), 690, 1934)
 
 
+
+def ducts():
+    import tract_ducts as du
+    b = f'<defs>{du.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="#39464a"/>' + du.put(du.well(620), -200, -760, 1.78)
+    b += ''.join(du.duct(d, w, c) for d, w, c in (('M-80 -330H60C190 -330 170 -120 170 0V300C170 420 62 380 62 520V1300C62 1500 200 1480 200 1640V2140', 104, du.STONE), ('M1280 -420H1170C1030 -420 1060 -200 1060 -60V300C1060 420 1140 420 1140 560V1330C1140 1500 1010 1500 1010 1660V2140', 104, du.PALE)))
+    b += du.collar(170, -160, 0, 114) + du.collar(1060, -180, 0, 114) + du.collar(62, 1240, 0, 114) + du.collar(1140, 1240, 0, 114) + du.put(du.gauge(56, 40), 62, 640) + du.put(du.gauge(56, -50), 1140, 780)
+    bolt = lambda x, y: du.C(x, y, 9, du.INK)
+    b += f'<rect x="8" y="-54" width="1184" height="258" fill="{du.INK}"/><rect x="16" y="-46" width="1168" height="242" fill="{du.STONE}"/><rect x="28" y="-34" width="1144" height="218" fill="{du.PAPER}" stroke="{du.INK}" stroke-width="6"/>' + ''.join(bolt(x, y) for x in (52, 1148) for y in (-12, 162))
+    b += text(76, 154, 214, 'Saira Stencil One', 400, du.RED, 'JESUS', 'textLength="500" lengthAdjust="spacingAndGlyphs"') + text(632, 154, 214, 'Saira Stencil One', 400, du.RED, 'KILLS!', 'textLength="492" lengthAdjust="spacingAndGlyphs"')
+    b += ''.join(f'<rect x="{170+k*16}" y="{226+k*12}" width="860" height="836" fill="{c}" stroke="{du.INK}" stroke-width="5"/>' for k, c in ((2, '#e4b9b4'), (1, '#c3d6de'))) + f'<rect x="164" y="220" width="864" height="840" fill="#fbf8ec" stroke="{du.INK}" stroke-width="6"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(216, 260, 760, f'<g fill="{du.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#7c231d" d="{cores()}"/>')
+    b += f'<rect x="150" y="1100" width="900" height="92" fill="{du.PAPER}" stroke="{du.INK}" stroke-width="7"/>' + text(600, 1163, 48, 'Zilla Slab', 700, du.INK, addr('ducts'), 'text-anchor="middle"')
+    b += f'<rect x="20" y="1220" width="1160" height="288" fill="{du.PAPER}" stroke="{du.INK}" stroke-width="7"/>' + ''.join(bolt(x, y) for x in (46, 1154) for y in (1246, 1482))
+    t = lambda y, w, wide: text(600, y, 132, 'Saira Stencil One', 400, du.RED, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += t(1352, 'REPENT BEFORE', 1040) + t(1480, "IT'S TOO LATE!", 1000)
+    return b + du.R(-60, 1960, 1320, 200, '#6e7a74') + du.R(-60, 1944, 1320, 30, du.PALE, f'stroke="{du.INK}" stroke-width="7"') + du.put(du.machine(1), 600, 1944, 2.9)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
