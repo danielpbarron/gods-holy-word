@@ -103,7 +103,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'submarine': 'Jost:wght@600;900',
         'swing': 'Bangers&family=Nunito:wght@800',
         'garland': 'Grenze+Gotisch:wght@900&family=Alegreya+Sans:wght@800',
-        'camp': 'Caprasimo&family=Alegreya:wght@700'}
+        'camp': 'Caprasimo&family=Alegreya:wght@700',
+        'coin': 'Rokkitt:wght@900&family=Libre+Franklin:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -974,9 +975,23 @@ def camp():
     return b + ''.join(put(cp.badge(k, c, r), 150 + (i % 4) * 300, 160 + (i // 4) * 280, 2.4) for i, (k, c, r) in enumerate(((0, cp.GREEN, cp.MUST), (3, '#3d4f66', cp.MUST), (1, cp.TEAL, cp.CREAM), (5, cp.BROWN, cp.MUST), (4, cp.MUST, cp.RED), (7, cp.TEAL, cp.MUST), (2, cp.RED, cp.MUST), (6, cp.RED, cp.CREAM)))) + '</g>'
 
 
+
+def coin():
+    import tract_coin as cn
+    from tract_creatures import put
+    b = f'<defs>{cn.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{cn.SKY}"/><rect x="-60" y="-760" width="1320" height="2900" fill="url(#cs)"/>' + put(cn.coin(236), 600, -372) + ''.join(f'<path fill="none" stroke="{cn.INK}" stroke-width="7" stroke-linecap="round" d="{d}"/>' for d in ('M300 -500Q276 -376 306 -250M250 -470Q230 -376 254 -290M900 -500Q924 -376 894 -250M950 -470Q970 -376 946 -290',))
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Rokkitt', 900, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(150, 252, 'JESUS KILLS!', 1090, cn.INK)
+    b += f'<rect x="162" y="208" width="876" height="872" fill="#fff6e4" stroke="{cn.INK}" stroke-width="10"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{cn.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#7e2c14" d="{cores()}"/>')
+    b += f'<rect x="162" y="1098" width="876" height="82" fill="{cn.INK}"/>' + text(600, 1156, 50, 'Libre Franklin', 700, cn.GLOW, addr('coin'), 'text-anchor="middle"') + big(1316, 172, 'REPENT BEFORE', 1010, '#8c2f0e') + big(1452, 172, "IT'S TOO LATE!", 1010, '#8c2f0e')
+    return b + f'<g transform="translate(0 1480) scale(1.3)"><g transform="translate(-120 0)">{cn.mesa()}</g><rect x="-60" y="222" width="1100" height="500" fill="{cn.DUST}"/>{cn.brush(3, 60, 240, 90, 0, 940)}{put(cn.mill(), 480, 270, .95)}{cn.fence(332, 66, -60, 1000)}{put(cn.yucca(), 150, 340, .95)}{put(cn.yucca(), 790, 340, 1)}<rect x="-60" y="336" width="1100" height="300" fill="{cn.SHAD}"/></g>'
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

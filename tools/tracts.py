@@ -1825,6 +1825,27 @@ footer{background:#3a2a1a;color:#f0dca8;--b:#fff}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 48. The coin (Daniel 2026-12-27: "please make a “no country for old men” themed tract"): west Texas in 1980: a plain, a windmill, a far storm, a motel's sign,
+# and a coin that falls as Yehvah decides (Proverbs 16:33). Our own art, nobody in it, nothing bloody, nothing from the film. Drawings in tract_coin.py.
+import tract_coin as cn
+LIB={}
+layers=bands([dstrip(cn.counter(),340),dstrip(cn.plain(),340),dstrip(cn.storm(),340),dstrip(cn.motel(),340)],{'christmas-is-a-lie':dstrip(cn.tosses(),180),'he-is-holy-gods':dstrip(cn.wire(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+cn.DEFS+'</defs>'+hp(cn.coin(196),450,330)+'<g transform="translate(0 266) scale(1.2)">'+cn.mesa()+'</g><g transform="translate(1100 290) scale(1.1)">'+cn.mesa()+'</g><path fill="#c98f52" d="M-1300 540Q0 518 900 536T2300 530V660H-1300Z"/>'
+  +cn.brush(3,190,548,80,-1300,2200)+hp(cn.mill(),250,590,1.05)+''.join(hp(cn.mill(),x,590,1.1) for x in (1240,-560))+cn.fence(628,64,-1300,2300)+''.join(hp(cn.yucca(),x,634,s) for x,s in ((640,1.1),(960,1.3),(40,1.2),(-260,1.2),(1500,1.3)))+'</svg>')
+page('coin','family=Rokkitt:wght@900&family=Libre+Franklin:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#e3bd84;color:#1d1512;font:400 16.500px/1.5 "Libre Franklin",Arial,sans-serif}
+header{background:linear-gradient(#d9642a,#f0a24e 55%,#fbdc9c);padding-top:3svh}
+h1{font:900 min(29vw,17svh)/.8 Rokkitt,Georgia,serif;letter-spacing:-.02em;color:#1d1512}
+.say{background:#1d1512;color:#f6e2bd;--b:#ffc65c;margin-top:3svh}
+.lay{--b:#1d1512}.l0{background:#e3bd84;--h:#8c2f0e}.l1{background:#f6e2bd;--h:#8c2f0e}.l2{background:#3c3a44;color:#efe4d0;--h:#ffc65c;--b:#fff}.l3{background:#241a22;color:#efe0cc;--h:#f58a4a;--b:#fff}
+h2{font:900 clamp(33px,9vw,43px)/.9 Rokkitt,Georgia,serif;letter-spacing:-.01em}
+.plain{background:#a8431c;color:#fff4e2;--b:#ffdc94;border-top:6px solid #1d1512;border-bottom:6px solid #1d1512}
+#beware{background:#ffc65c;color:#1d1512;--b:#8c2f0e;border:7px solid #1d1512;outline:7px solid #a8431c}#beware h2{font-size:clamp(54px,17.200vw,220px);line-height:.82;color:#8c2f0e}
+footer{background:#1d1512;color:#e3bd84;--b:#fff;margin-top:0}
+@media(min-width:860px){body{font-size:17.500px}h1{font-size:min(12.800vw,25svh)}.say{margin-top:2svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
