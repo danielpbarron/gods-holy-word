@@ -181,7 +181,7 @@ view, and what is saved on them has `og: 1` and is seen only in this view.
 ## Clips of quotes in the articles
 
 Quotes from shows in Claude's articles have a play button (`docs/play.js`), so a reader hears the words without leaving the page.
-The page itself only has a plain link with `data-clip="audio/<name>.mp3"`; the script puts the button there when the browser says it
+The page itself only has a plain link with `data-clip="audio/<name>.mp3"`; the script puts the button before the words (at the start of a block quote) when the browser says it
 can play the clip, and follows the link when a clip doesn't start. So nobody sees a button that doesn't work.
 
 - `tools/play_clips.py` (run by `tools/cachebust.py`) marks the links. Links to a clip itself (`href="audio/..."`) are marked as they
