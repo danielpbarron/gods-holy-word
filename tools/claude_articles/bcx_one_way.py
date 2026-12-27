@@ -23,7 +23,7 @@ P('What they say about the Lord Himself, that He was only a man and a prophet am
 H('II', '"The Him Here Could Be Any Believer"')
 P('Malcolm Collins knows the verse at the top of this page. In "Tract 10" he reads it out and says what he thinks it means:')
 Q(say('T10', 'he clearly means when read in context, that the only way to God is through true believers, not literally just him.'))
-Q(say('T10', 'What he’s saying here in context is that yes, the only path to God is through him, which The him here could be any believer, because we all have God in us the same way Jesus did, in Jesus own words. Which means that Jesus literally, i. e. Christianity literally, is not the only path to God, so long as it is one of the other true religions.',
+Q(say('T10', 'What he’s saying here in context is that yes, the only path to God is through him, which the him here could be any believer, because we all have God in us the same way Jesus did, in Jesus’s own words, which means that Jesus literally, i.e. Christianity literally, is not the only path to God, so long as it is one of the other true religions.',
       words=('yes, the only pass to God is through him', 'so long as it is one of the other true religions')))
 P('He asks us to read it in context, so here is the context. It is the night before the cross. Joshua has told them that He is going to His Father, and that they know the way. Thomas says that they do not:')
 Q(S('John 14:5-9'))
@@ -48,7 +48,7 @@ Q(S('Zechariah 14:9'))
 
 H('IV', '"Tesseract God"')
 P('Islam says that Christ is not the Son of God, and the Bible says that He is. How can both be from God? Malcolm Collins answers with a picture. A tesseract is a cube with one more dimension than ours, and no one in our world could see more of it than its shadow. God, he says, is like that, and each religion is one of the shadows:')
-Q(say('T1', 'When people see contradictions between them, it is like pointing out that a cube leaves multiple irreconcilable two dimensional shadows. They are only irreconcilable because you assume the shape you are trying to create. out of them is two rather than three dimensions.',
+Q(say('T1', 'When people see contradictions between them, it is like pointing out that a cube leaves multiple irreconcilable two dimensional shadows. They are only irreconcilable because you assume the shape you are trying to create out of them is two rather than three dimensions.',
       words=('When people see contradictions between them', 'multiple irreconcilable two dimensional shadows')))
 P('A cube can have a square shadow and a six-sided one. But neither shadow says anything about the other. The Quran does. These lines are quoted in Darwin Fish\'s article ' + AS('quran', 'iii-the-false-god-of-the-quran', 'The Quran') + ':')
 Q('<blockquote class="tp"><p>Allah is One God: Glory be to Him: (Far Exalted is He) above having a son. (Quran 4:171)</p></blockquote>')
@@ -62,7 +62,7 @@ P('The Scripture does speak of shadows. The feasts and the new moons and the Sab
 
 H('V', '"Overly Capricious"')
 P('Why does he think that there must have been other prophets? He gives the reason in many episodes:')
-Q(say('hippy', 'It would seem very capricious for God to give a message that you needed to know to be saved to people in Ancient Israel and then not have that message spread to people in the Americas for, like, a thousand years. Or, you know, all of the people who would have lived and died before that message was released. That seems overly capricious to me.',
+Q(say('hippy', 'It would seem very capricious for God to give a message that you needed to know to be saved to people in ancient Israel and then not have that message spread to people in the Americas for, like, a thousand years. Or, you know, all of the people who would have lived and died before that message was released. That seems overly capricious to me.',
       words=('It would seem very capricious for God', 'That seems overly capricious to me')))
 Q(say('split', 'Couldn’t we at least have one Jesus per continent or have Jesus teleport between the various continents to give the revelation in multiple places?'))
 P('And this is how he settles it:')
@@ -96,7 +96,7 @@ Q(S('1 John 5:13'))
 
 H('VI', 'Test The Spirits')
 P('He says that Christ promised us more prophets:')
-Q(say('T1', 'Quote, Therefore I send you prophets and wise men and scribes, some of whom you will kill and crucify, some of whom you will flog in your synagogues and persecute from town to town, end quote. So take the prophets like Joseph Smith or Muhammad, who Many might say we should not include within the Abrahamic pantheon. Does this not seem like a prophetic description of them, both killed by other followers of the Abrahamic tradition?',
+Q(say('T1', 'Quote, Therefore I send you prophets and wise men and scribes, some of whom you will kill and crucify, some of whom you will flog in your synagogues and persecute from town to town, end quote. So take the prophets like Joseph Smith or Muhammad, who many might say we should not include within the Abrahamic pantheon. Does this not seem like a prophetic description of them, both killed by other followers of the Abrahamic tradition?',
       words=('So take the prophets like Joseph Smith or Muhammad', 'by other followers of the Abrahamic tradition')))
 P('He stops in the middle of the sentence. Joshua is speaking to the scribes and Pharisees in Jerusalem, and He goes on to say when it would happen, and to whom:')
 Q(S('Matthew 23:34-36', keep=['Acts 26:11']))
@@ -139,7 +139,7 @@ H('VIII', '"It Adds One Book To The Bible"')
 P('That is how their website answers the question of what their Bible is:')
 Q(web('faq/', 'It adds one book to the Bible. William Winwood Reade’s The Martyrdom of Man (1872). Revelation is not accepted as scripture.', 'technopuritan.com', words='It adds one book to the Bible.'))
 P('Malcolm Collins says that they see Reade\'s book ' + inl('T8', 'as sort of canonical within our larger biblical canon') + '. How does he know that it is from God? He says that there was one way for God to show him:')
-Q(say('T6', 'the only way he could prove to me the text was actually directly inspired by him was to include something totally unfakeable. That anyone could independently verify, like a detailed prediction of future events in a widely printed yet somehow almost entirely forgotten Victorian work.',
+Q(say('T6', 'the only way he could prove to me the text was actually directly inspired by him was to include something totally unfakeable that anyone could independently verify, like a detailed prediction of future events in a widely printed yet somehow almost entirely forgotten Victorian work.',
       words=('the only way he could prove to me the text', 'almost entirely forgotten Victorian work')))
 P('Reade wrote in 1872 of three inventions to come: a new force in place of steam, machines that fly, and food made by chemistry. The cartoon says, ' + inl('cartoon', 'Every one of them came true.') + ' So let us give him the inventions, and read what God said to Israel about a prophet whose sign comes true:')
 Q(S('Deuteronomy 13:1-3'))

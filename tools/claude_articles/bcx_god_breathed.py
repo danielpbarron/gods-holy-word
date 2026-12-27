@@ -15,7 +15,7 @@ Q(web('faq/', 'Mark and the Q sayings source are treated as the most reliable; L
 P('Malcolm Collins says that ' + inl('offices', 'we think Matthew is foolish') + '. He says that you may believe the Bible and still hold that things did not happen as it says:')
 Q(say('golden', 'Like, the historical reality being slightly different or having slight inconsistencies with what’s written doesn’t make the Bible spiritually untrue.'))
 P('Of the last book in the Bible he says, ' + inl('T6', 'I do not think the book of revelations is inspired by God') + '. And Simone Collins says of what the Bible teaches about right and wrong,')
-Q(say('gay', 'I think a lot of biblical norms, which have, are more like bits of dust that were picked up by the rolling meatball. That is the Bible.', who='Simone Collins',
+Q(say('gay', 'I think a lot of biblical norms, which have, are more like bits of dust that were picked up by the rolling meatball that is the Bible.', who='Simone Collins',
       words=('I think a lot of biblical norms', 'picked up by the rolling meatball')))
 P('He also says that their view of these books ' + webi(T26[0], 'isn’t like a test of faith') + '. Joshua says that it is:')
 Q(S('John 12:48'))

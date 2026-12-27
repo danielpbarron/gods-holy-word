@@ -13,11 +13,11 @@ H('I', 'What They Teach')
 P('They call it "sin transference," and Malcolm Collins says of it,')
 Q(say('infants', 'While he may have died for our sins, we do not believe in sin transference. Our sins do not get transferred to him.'))
 P('Simone Collins had just said it more plainly:')
-Q(say('infants', 'And we don’t think that Jesus died for our sins. Or at least I don’t.', who='Simone Collins'))
+Q(say('infants', 'And we don’t think that Jesus died for our sins, or at least I don’t.', who='Simone Collins', words='And we don’t think that Jesus died for our sins. Or at least I don’t.'))
 P('In "Tract 8" he says what he thinks of a God who would lay our sins on Jesus:')
 Q(say('T8', 'I\'m like, , , that sounds like a malevolent entity to me.'))
 P('What do they have instead? Each man must take away his own sin:')
-Q(say('T8', 'No individual can sacrifice another to relieve themselves of their own sin. Only in your own martyrdom in your own sacrifice. Can your sin be forgiven?'))
+Q(say('T8', 'No individual can sacrifice another to relieve themselves of their own sin. Only in your own martyrdom, in your own sacrifice, can your sin be forgiven.', words='No individual can sacrifice another to relieve themselves of their own sin. Only in your own martyrdom in your own sacrifice. Can your sin be forgiven?'))
 P('"For the word of the cross is foolishness to those who are perishing, but to us who are being saved it is power of God" (1 Corinthians 1:18).')
 
 H('II', '"It\'s Never Sent To God"')
@@ -36,7 +36,7 @@ P('"As far as the east is from the west, so far has he removed our transgression
 
 H('III', '"The God Of Blood Magic And Animal Sacrifice"')
 P('They go further. The sacrifices themselves, they say, were for a false god who got into the Bible:')
-Q(say('T8', 'And yes, I am very confident in my stance that the God of blood magic and animal sacrifice and gold and gemstones and. All of that.', words=('And yes, I am very confident', 'and gold and gemstones')))
+Q(say('T8', 'And yes, I am very confident in my stance that the God of blood magic and animal sacrifice and gold and gemstones and all of that.', words=('And yes, I am very confident', 'and gold and gemstones')))
 P('He goes on that this god ' + inl('T8', 'is not the real God or a benevolent entity') + '. This is blasphemy. Leviticus opens with, "Yehvah spoke to him from the tent of meeting saying" (Leviticus 1:1), and it is Yehvah who says of the blood, "I have given it to you upon the altar to atone upon your souls" (Leviticus 17:11). '
   'Nor did Moses bring it in. "Yehvah looked to Abel and his offering" (Genesis 4:4), and He smelled the soothing aroma of Noah\'s (Genesis 8:21).')
 P('For proof they say that the ritual ' + inl('T8', 'Does not work', words=('This ritual. Does not work',)) + ', because the men who refused to go into Canaan were not cleared by it, and died in the wilderness. But God never gave an offering for what those men did. He says so in the next chapter. For the one who sins unintentionally there is a sin offering, "and it shall be forgiven to him" (Numbers 15:28).')

@@ -6,7 +6,7 @@ SC = 'Simone Collins'
 
 Q(S('John 17:3', keep=[]))
 P('Joshua Christ said this to His father on the night when He was taken. (Joshua is the same name as Jesus.) He says what eternal life is. It is to know God, and to know the one whom God sent. Malcolm Collins, who teaches a religion of his own with his wife Simone on the podcast <i>Based Camp</i>, says that it cannot be done:')
-Q(say('T4', 'man as he exists Now cannot have a relationship with God.'))
+Q(say('T4', 'man as he exists now cannot have a relationship with God.', words='man as he exists Now cannot have a relationship with God.'))
 P('If he is right, then nobody alive has eternal life. This article answers what they teach about knowing God, praying to Him, and worshipping Him. ' + HOW)
 
 H('I', 'What They Teach')
@@ -68,7 +68,7 @@ P('He has met people who quote three words of that to mean that God approves of 
 
 H('V', '"The Ability To Quote Unquote, Talk To God"')
 P('"Tract 4" says that what it has taught about images matters most to those who')
-Q(say('T4', 'think they have the ability to quote unquote, talk to God. That they have a personal relationship with God, the thing they are talking to is not God, it is themselves',
+Q(say('T4', 'think they have the ability to quote unquote, talk to God, that they have a personal relationship with God, the thing they are talking to is not God, it is themselves',
       words=('think they have the ability to', 'is not God, it is themselves')))
 P('He has seen this happen. He tells of a woman who ' + inl('T4', 'always listened to her husband, except when God told her otherwise', words='listened to her husband, except when God told her otherwise') + ', and what God told her was always what she wanted to hear. There were prophets like that in Israel. "They speak a vision of their own heart, not from the mouth of Yehvah" (Jeremiah 23:16). If somebody says that God has told him to do what the Scripture forbids, then he is lying or he is deceived.')
 P('But Jeremiah did not say that nobody can tell the difference. There is a mouth of Yehvah, and it had spoken to him. Malcolm Collins says that there is no telling:')
@@ -107,7 +107,7 @@ P('But some of what is on that list is in the Scripture, and God is pleased with
 P('Then they come to gladness. Simone Collins asks who can say that being close to God feels like something ecstatic, or joyful, and her husband answers,')
 Q(say('T5', 'Oh, I\'m almost certain it doesn\'t.', words='m almost certain it doesn'))
 P('What it does feel like, he says, is what you feel when you have reached a goal:')
-Q(say('T5', 'The closest you will ever be to God in terms of like feeling God in you is when you have set. Logical goals for yourself', words='The closest you will ever be to God in terms of like feeling'))
+Q(say('T5', 'The closest you will ever be to God in terms of like feeling God in you is when you have set logical goals for yourself', words='The closest you will ever be to God in terms of like feeling'))
 P('We do not have to guess about this. We have it from people who were near Him. David says,')
 Q(S('Psalm 16:11', keep=[]))
 P('"But as for me, the nearness of Gods is good for me" (Psalm 73:28). The disciples in Antioch had just seen Paul and Barnabas driven out of the place, and they "were full of joy and holy spirit" (Acts 13:52). Peter writes to people who are suffering that they "rejoice greatly with joy inexpressible and glorified" (1 Peter 1:8). At Philippi Paul and Silas were beaten with many blows, and their feet were made fast in the wood. They had reached no goal that day. "And about midnight, Paul and Silas, praying, were singing hymns to the God, and the prisoners were listening to them" (Acts 16:25).')
