@@ -188,32 +188,25 @@ footer{background:#000;color:#fff;padding:32px 16px 48px;font-size:16px;display:
 header{display:grid;grid-template-columns:1fr;}h1 span{font-size:min(40cqw,39svh)}}
 ''',f'<header>{H1}<div>{"".join(cover)}</div></header><main>{"".join(h)}</main>{foot}')
 
-# ---------- 2 scroll, read sideways
+# ---------- 2 scroll, unrolled downward (it read sideways until 2026-12-27; Daniel: "have it scroll up and down instead of left and right")
 NAME='<div class="name" lang="he" dir="rtl" aria-hidden="true" data-extra>יְהוֹשֻׁעַ</div>'
 page('scroll','family=Frank+Ruhl+Libre:wght@400;500;700;900','''
-html,body{height:100%}body{background:#1d120b;color:#21140b;font:400 19px/1.42 "Frank Ruhl Libre",Georgia,serif;overflow:hidden}
-.sheet{height:100svh;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
-.roll{display:flex;width:max-content;height:100%;padding:20px 0}
-.rod{flex:none;width:44px;position:relative;margin:-8px 0;border-radius:9px;background:linear-gradient(90deg,#3a1d0c,#a4683a 32%,#d19a62 44%,#7c4722 72%,#2d1508);box-shadow:0 0 22px #000a}
-.rod:before,.rod:after{content:"";position:absolute;left:-7px;right:-7px;height:26px;border-radius:7px;background:linear-gradient(90deg,#2d1508,#8d5529 32%,#c48b53 44%,#66381a 72%,#241006)}.rod:before{top:14px}.rod:after{bottom:14px}
-.skin{height:100%;background-color:#e9d3a4;background-image:linear-gradient(#7a4a1a59,#0000 7%,#0000 93%,#7a4a1a59),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .03' numOctaves='5' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .26 0 0 0 0 .08 0 0 0 .9 -.28'/%3E%3C/filter%3E%3Crect width='420' height='420' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");padding:34px 0}
-.text{height:100%;column-width:calc(100vw - 64px);column-gap:36px;column-fill:auto;margin:0 32px;width:calc(100vw - 64px);column-rule:1px solid #8a5a2a40}
-.start{height:calc(100svh - 110px);display:flex;flex-direction:column;justify-content:center;text-align:center;break-after:column;gap:16px;padding-right:36px}
+body{background:#1d120b;color:#21140b;font:400 19px/1.42 "Frank Ruhl Libre",Georgia,serif;overflow-x:hidden}
+.roll{max-width:860px;margin:0 auto;padding:14px 10px 24px}
+.rod{height:44px;position:relative;z-index:1;border-radius:9px;background:linear-gradient(#3a1d0c,#a4683a 32%,#d19a62 44%,#7c4722 72%,#2d1508);box-shadow:0 0 22px #000a}
+.rod:before,.rod:after{content:"";position:absolute;top:-7px;bottom:-7px;width:26px;border-radius:7px;background:linear-gradient(#2d1508,#8d5529 32%,#c48b53 44%,#66381a 72%,#241006)}.rod:before{left:12px}.rod:after{right:12px}
+.skin{margin:0 12px;background-color:#e9d3a4;background-image:linear-gradient(90deg,#7a4a1a59,#0000 7%,#0000 93%,#7a4a1a59),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='n' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .03' numOctaves='5' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .26 0 0 0 0 .08 0 0 0 .9 -.28'/%3E%3C/filter%3E%3Crect width='420' height='420' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+.text{max-width:640px;margin:0 auto;padding:0 24px 40px}
+.start{min-height:calc(100svh - 58px);display:flex;flex-direction:column;justify-content:center;text-align:center;gap:16px;padding:24px 0}
 .name{font-size:clamp(92px,27vw,190px);line-height:1.2;font-weight:700;color:#160b05}
 h1{font-size:clamp(50px,15vw,92px);line-height:.98;font-weight:900;color:#8f1d0f}
 .start p{font-size:clamp(16px,4.4vw,20px)}.start b{font-weight:700}
-section{margin-bottom:26px}h2{font-size:23px;line-height:1.15;font-weight:900;color:#8f1d0f;break-after:avoid;margin-bottom:8px}
-.b>*{margin-bottom:10px;orphans:3;widows:3}.cite{font-size:16px;color:#4f3018;margin-top:3px}b{font-weight:700}ul{padding-left:20px}
+section{margin-bottom:34px}h2{font-size:25px;line-height:1.15;font-weight:900;color:#8f1d0f;margin-bottom:8px}
+.b>*{margin-bottom:10px}.cite{font-size:16px;color:#4f3018;margin-top:3px}b{font-weight:700}ul{padding-left:20px}
 p.c [lang=he]{display:inline-block;font-size:1.7em;line-height:1.5;font-weight:500}.big{font-size:21px}
 footer p{margin-bottom:12px;font-size:17px}
-@media(min-width:700px){.text{column-width:360px;column-gap:64px;margin:0 60px;width:360px}.rod{width:64px}.name{font-size:min(22svh,150px)}h1{font-size:min(11svh,84px)}.roll{padding:34px 0}.start{height:calc(100svh - 138px);padding-right:0}}
-''',f'<div class="sheet" tabindex="0"><div class="roll"><div class="rod"></div><div class="skin"><div class="text" id="tx"><div class="start">{NAME}{H1}<div>{"".join(cover)}</div></div>'+''.join(sec(s) for p in panels for s in p)+foot+'</div></div><div class="rod"></div></div></div>',js='''<script>{
-const s=document.querySelector('.sheet'),t=document.getElementById('tx'),k=t.parentElement;
-// the columns run on past the text box, so the parchment is made as wide as they reach
-const size=()=>{const r=[...t.lastElementChild.getClientRects()].pop(),m=parseFloat(getComputedStyle(t).marginRight);k.style.width=Math.ceil(r.right-k.getBoundingClientRect().left+m)+'px'};
-size();addEventListener('resize',size);document.fonts&&document.fonts.ready.then(size);
-s.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){s.scrollLeft+=e.deltaY;e.preventDefault()}},{passive:false});
-}</script>''')
+@media(min-width:700px){body{font-size:21px}.roll{padding:24px 24px 40px}.rod{height:60px}.rod:before{left:18px}.rod:after{right:18px}.skin{margin:0 26px}.text{padding-bottom:64px}.name{font-size:min(24svh,190px)}h1{font-size:min(13svh,100px)}h2{font-size:29px}.cite{font-size:17px}.big{font-size:23px}section{margin-bottom:44px}.start{min-height:calc(100svh - 84px)}}
+''',f'<div class="roll"><div class="rod"></div><div class="skin"><div class="text"><div class="start">{NAME}{H1}<div>{"".join(cover)}</div></div>'+''.join(sec(s) for p in panels for s in p)+foot+'</div></div><div class="rod"></div></div>')
 
 # ---------- 3 one statement a screen
 pal=[('#5b0f1a','#ffd9cf'),('#f2b705','#1a1200'),('#0d3b66','#e8f4ff'),('#f4ebe1','#5b0f1a'),('#1f1147','#f3c6ff'),('#ff5a36','#1c0500'),('#06302b','#c9ffe9'),('#c9b6ff','#1f1147'),('#101010','#ff7a59'),('#9fe0d0','#06302b')]
