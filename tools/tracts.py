@@ -1757,6 +1757,28 @@ footer{background:#ffd21f;color:#17313f;--b:#17313f}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 45. Swing club (Daniel 2026-12-27: "please make a “the mask (film)” themed tract"): a loud cartoon of a jazz club: a green whirlwind, a yellow suit, a hat
+# with a feather, and our own carved mask of wood, the hypocrite's (Matthew 23:27-28). No green face, nothing from the film. Drawings in tract_swing.py.
+import tract_swing as sg
+LIB={}
+layers=bands([dstrip(sg.band(),340),dstrip(sg.masks(),340),dstrip(sg.street(),340),dstrip(sg.hats(),340)],{'christmas-is-a-lie':dstrip(sg.ties(),180),'he-is-holy-gods':dstrip(sg.notes(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+sg.DEFS+'</defs>'+sg.skyline(560,-1300,2200,1.25)+'<rect x="-1300" y="556" width="3600" height="90" fill="#2a1550"/><path stroke="#140c26" stroke-width="6" d="M-1300 556H2300"/>'+''.join(f'<rect x="{x}" y="596" width="90" height="10" fill="#ffe01b"/>' for x in range(-1290,2300,170))
+  +hp(sg.whirl(470),450,618,1)+f'<g transform="translate(452 128) rotate(-9) scale(1.12)">{sg.hat()}</g>'+hp(sg.note(),292,330,1.4)+hp(sg.note(sg.RED,1),616,360,1.5)+f'<g transform="translate(300 470) rotate(-24)">{sg.bin_()}</g><g transform="translate(596 500) rotate(34)">{sg.bin_()}</g>'
+  +''.join(hp(o,x,y,s) for o,x,y,s in ((sg.note(sg.CREAM),90,330,1.7),(sg.note(sg.LIME,1),850,290,1.7),(sg.bass(),-120,606,1.15),(sg.drum(),1040,604,1.2),(sg.bass(),1290,606,1.15),(sg.drum(),-400,604,1.2),(sg.note(),-300,330,1.8),(sg.note(sg.RED,1),1180,240,1.8)))+'</svg>')
+page('swing','family=Bangers&family=Nunito:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#5a1e8c;color:#140c26;font:500 17.500px/1.48 Nunito,Arial,sans-serif;--bw:800}
+header{background:repeating-conic-gradient(from 0deg at 50% 62%,#5a1e8c 0 9deg,#7a2aa8 9deg 18deg);padding-top:3.500svh}
+h1{font:400 min(31vw,17.500svh)/.9 Bangers,Impact,sans-serif;letter-spacing:.02em;color:#ffe01b;-webkit-text-stroke:.09em #140c26;paint-order:stroke fill;text-shadow:.03em .07em 0 #ee2737;transform:rotate(-4deg)}
+.say{background:#ee2737;color:#fff;--b:#ffe01b;border:4px solid #140c26;transform:rotate(1.500deg);margin-top:3.500svh}
+.lay{--b:#140c26}.l0{background:#fff6d6;--h:#c8102e}.l1{background:#ffe01b;--h:#5a1e8c}.l2{background:#5a1e8c;color:#f7ecff;--h:#a6f03c;--b:#fff}.l3{background:#c4f27a;--h:#8c1226}
+h2{font:400 clamp(34px,9.400vw,44px)/1 Bangers,Impact,sans-serif;letter-spacing:.03em}
+.plain{background:#140c26;color:#fff;--b:#ffe01b;border:5px solid #a6f03c;border-radius:26px 6px}
+#beware{background:repeating-linear-gradient(90deg,#ffe01b 0 28px,#e2b600 28px 32px);color:#140c26;--b:#8c1226;border:7px solid #140c26}#beware h2{font-size:clamp(84px,27vw,230px);line-height:.95;color:#ee2737;-webkit-text-stroke:.07em #140c26;paint-order:stroke fill}
+footer{background:#140c26;color:#f7ecff;--b:#fff}
+@media(min-width:860px){body{font-size:18.500px}h1{font-size:min(14vw,24svh);transform:rotate(-2deg)}.say{margin-top:2.400svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
