@@ -47,6 +47,7 @@ const SHAPE = {
   slime: 'header{height:420px;min-height:0;padding:56px 0 0}h1{font-size:92px;line-height:1;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:8px;padding:3px 12px 4px}.say p+p{font-size:12px}.drip{--k:80px}.scene{--k:228px;bottom:-4px}',
   circus: 'header{height:420px;min-height:0;padding:22px 0 0}h1{font-size:88px;line-height:1;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:8px;padding:3px 12px 4px}.say p+p{font-size:12px}.scene{--k:262px;bottom:-4px}',
   shark: 'header{height:420px;min-height:0;padding:20px 0 0}h1{font-size:84px;line-height:1;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:10px;padding:3px 12px 4px}.say p+p{font-size:12px}.scene{--k:330px;bottom:-4px}',
+  sword: 'header{height:420px;min-height:0;padding:12px 0 0}h1{font-size:138px;line-height:.9;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:8px;padding:3px 12px 4px}.say p+p{font-size:12px}.scene{--k:290px;bottom:-34px}',
   ezekiel10: 'header{height:420px;min-height:0;padding:10px 0 0}h1{font-size:92px;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:4px;padding:2px 14px 3px}.say p+p{font-size:13px}.scene{--k:270px}.one{display:none}.four{display:inline}',
 };
 // The card of the list page, /tract/: five of the designs as phone screens (Daniel 2026-12-26; he keeps adding designs, so it
