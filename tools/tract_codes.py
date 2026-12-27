@@ -96,7 +96,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'lanes': 'Shrikhand&family=Jost:wght@700',
         'ducts': 'Saira+Stencil+One&family=Zilla+Slab:wght@700',
         'desert': 'Knewave&family=Sansita:wght@800',
-        'slime': 'Bungee&family=Chivo:wght@800'}
+        'slime': 'Bungee&family=Chivo:wght@800',
+        'circus': 'Rye&family=Old+Standard+TT:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -852,9 +853,25 @@ def slime():
     return b + sm.pool(q, 9) + ''.join(sm.C(x, y, r, sm.LIME, f'stroke="{sm.DEEP}" stroke-width="6"') for x, y, r in ((160, 1990, 26), (420, 2050, 18), (700, 1970, 30), (930, 2040, 20), (1090, 1960, 16)))
 
 
+
+def circus():
+    import tract_circus as cu, math
+    b = f'<defs>{cu.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{cu.CREAM}"/>' + ''.join(cu.P('#f3d48a', f'M600 -240L{cu.f(600+2600*math.cos(a))} {cu.f(-240+2600*math.sin(a))}L{cu.f(600+2600*math.cos(a+.13))} {cu.f(-240+2600*math.sin(a+.13))}Z') for a in [i * .2618 for i in range(24)])
+    b += cu.put(cu.tent(7, 520, 330), 150, -50) + cu.put(cu.tent(7, 520, 330), 1050, -50) + cu.put(cu.tent(11, 860, 560), 600, -44) + cu.put(cu.hoop(112, 26, 3), 600, -200)
+    b += f'<rect x="-60" y="-62" width="1320" height="2300" fill="{cu.INK}"/><path stroke="{cu.GOLD}" stroke-width="7" d="M-60 -56H1260"/>'
+    t = lambda y, z, w, wide, c: ''.join(text(600 + d, y + d, z, 'Rye', 400, e, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"') for d, e in ((8, cu.RED), (0, c)))
+    b += t(156, 190, 'JESUS KILLS!', 1090, cu.CREAM)
+    b += f'<rect x="146" y="212" width="908" height="868" fill="{cu.GOLD}"/><rect x="156" y="222" width="888" height="848" fill="{cu.RED}"/><rect x="170" y="236" width="860" height="820" fill="#fffaea"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{cu.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{cu.RED}" d="{cores()}"/>')
+    b += f'<rect x="146" y="1102" width="908" height="86" fill="{cu.GOLD}"/>' + text(600, 1163, 54, 'Old Standard TT', 700, cu.INK, addr('circus'), 'text-anchor="middle"')
+    b += t(1318, 118, 'REPENT BEFORE', 1080, cu.GOLD) + t(1452, 118, "IT'S TOO LATE!", 1040, cu.GOLD)
+    return b + f'<g transform="translate(-6 1560) scale(1.35)">{cu.put(cu.elephant(), 110, 330, 1.25)}{cu.put(cu.elephant(), 440, 330, 1.25)}{cu.put(cu.elephant(), 770, 330, 1.25)}</g><path fill="{cu.OCHRE}" d="M-60 2005H1260V2200H-60Z"/>'
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

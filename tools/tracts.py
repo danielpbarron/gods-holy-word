@@ -1648,6 +1648,47 @@ footer{background:#0c0d16;color:#e9ecf4;--b:#fff;padding:28px 20px 46px;display:
 ''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# The page layout the film designs from no. 41 on share; each design's own rules come after it and win.
+FILM='''[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:var(--bw,700);color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;text-align:center;padding:4svh 8px 0}
+.scene{--k:min(56svh,560px);position:absolute;left:50%;bottom:-4px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1}h1 span{display:block}
+.say{position:relative;z-index:1;display:table;margin:1.800svh auto 0;padding:6px 12px 7px;font-size:clamp(14px,3.950vw,25px);line-height:1.28}.say p+p{font-size:15px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:12px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{color:var(--h);margin:0 0 12px;text-wrap:balance}
+.b>*+*{margin-top:12px}.cite{font-size:.9em;margin-top:3px}ul{padding-left:20px}.big{font-size:1.16em;line-height:1.3}.plain{text-align:center;padding:20px 18px 22px;margin:42px 4px 12px;max-width:820px}.plain ul{text-align:left}
+#beware{padding:24px 20px 30px;margin:46px 0 10px}#beware h2{line-height:1;text-align:center;margin:0 0 14px}#beware .c{text-align:center}
+footer{padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}h1 span{display:inline-block;padding:0 .12em}.plain{margin:44px auto 16px}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 46px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(60svh,640px)}}
+'''
+
+
+# ---- 41. Circus bill (Daniel 2026-12-27: "please make a “the greatest showman” themed tract"): an old printed bill in red, cream and gold, a big top,
+# rings of fire, elephants, wagons, one light on an empty ring. Our own art, nothing from the film. Drawings in tract_circus.py.
+import tract_circus as cu
+LIB={}
+layers=bands([dstrip(cu.fire(),340),dstrip(cu.bigtop(),340),dstrip(cu.seats(),340),dstrip(cu.ring(),340)],{'christmas-is-a-lie':dstrip(cu.parade(),190),'he-is-holy-gods':dstrip(cu.wagons(),190)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+cu.DEFS+'</defs>'+''.join(cu.P('#f3d48a',f'M450 330L{cu.f(450+2600*math.cos(a))} {cu.f(330+2600*math.sin(a))}L{cu.f(450+2600*math.cos(a+.13))} {cu.f(330+2600*math.sin(a+.13))}Z') for a in [-math.pi+i*.2618 for i in range(13)])
+  +cu.P(cu.OCHRE,'M-1300 640V560Q450 520 2200 560V640Z')+''.join(hp(cu.tent(5,240,h),x,574) for x,h in ((60,220),(840,220),(1150,240),(-250,240),(-560,220),(1460,220)))+hp(cu.tent(11,620,500),450,600)
+  +hp(cu.hoop(96,26,3),450,492)+''.join(hp(cu.wagon(c,k),x,628,.95) for x,c,k in ((150,cu.BLUE,1),(752,cu.RED,0),(1010,cu.OCHRE,1),(-110,cu.OCHRE,0),(1270,cu.BLUE,1),(-370,cu.RED,1),(1530,cu.RED,0),(-630,cu.BLUE,0)))+'</svg>')
+page('circus','family=Rye&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#741410;color:#2a120c;font:400 18.500px/1.42 "Old Standard TT",Georgia,serif}
+header{background:#f6e6c0;padding-top:3.200svh}header::after{content:"";position:absolute;inset:8px;border:5px double #b8241c;pointer-events:none;z-index:2}
+h1{font:400 min(22.500vw,13.500svh)/.92 Rye,Georgia,serif;color:#b8241c;text-shadow:.028em .028em 0 #f6e6c0,.055em .055em 0 #2a120c}
+.say{background:#2a120c;color:#f6e6c0;--b:#ffcf5a;border:3px solid #e2a72e;outline:3px solid #2a120c}
+.lay{--h:#b8241c;--b:#2a120c}.l0{background:#2a120c;color:#f6e6c0;--h:#f2bd4a;--b:#fff}.l1{background:#f6e6c0}.l2{background:#e9bd58;--h:#741410}.l3{background:#741410;color:#f9ecd0;--h:#ffcf5a;--b:#fff}
+.lay>.st{box-shadow:0 7px 0 #e2a72e}
+h2{font:400 clamp(24px,6.500vw,31px)/1.12 Rye,Georgia,serif}h2::before{content:"";display:block;width:132px;height:14px;margin-bottom:9px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='14'%3E%3Cpath fill='%23e2a72e' stroke='%232a120c' d='M0 5H50L58 1L66 7L74 1L82 5H132V9H82L74 13L66 7L58 13L50 9H0Z'/%3E%3C/svg%3E") no-repeat}
+.plain{background:#fff6dc;color:#2a120c;--b:#b8241c;border:4px solid #b8241c;outline:2px solid #b8241c;outline-offset:4px}
+#beware{background:#b8241c;color:#fff3d6;--b:#ffd76a;border:5px solid #e2a72e;outline:4px solid #2a120c}#beware h2{font-size:clamp(50px,15.500vw,160px);color:#ffcf5a;text-shadow:.03em .03em 0 #2a120c}#beware h2::before{content:none}
+footer{background:#2a120c;color:#f6e6c0;--b:#fff}
+@media(min-width:860px){body{font-size:20px}h1{font-size:min(10.600vw,19svh)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
