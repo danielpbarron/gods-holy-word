@@ -1846,6 +1846,28 @@ footer{background:#1d1512;color:#e3bd84;--b:#fff;margin-top:0}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 49. Old radio (Daniel 2026-12-27: "please make a “o brother, where art thou” themed tract"): Mississippi in the 1930s in sepia and gold: a microphone, a radio
+# tower, records, a handcar, cotton, and at the end the valley under water (Luke 17:26-27). Our own art, nobody in it, nothing from the film. Drawings: tract_radio.py.
+import math as mt, tract_radio as rd
+LIB={}
+layers=bands([dstrip(rd.parlor(),340),dstrip(rd.field(),340),dstrip(rd.station(),340),dstrip(rd.flood(),340)],{'christmas-is-a-lie':dstrip(rd.records(),180),'he-is-holy-gods':dstrip(rd.rows(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+rd.DEFS+'</defs>'+''.join(f'<path fill="#d99a24" opacity=".28" d="M450 300L{450+1900*mt.cos(a):.0f} {300+1900*mt.sin(a):.0f}L{450+1900*mt.cos(a+.13):.0f} {300+1900*mt.sin(a+.13):.0f}Z"/>' for a in (i*mt.tau/24 for i in range(24)))
+  +'<path fill="#b99a4a" d="M-1300 500Q-500 440 100 490T1100 480T2300 490V660H-1300Z"/>'+''.join(hp(rd.tower(300),x,530,1) for x in (-60,960,-620,1540))+''.join(hp(rd.cotton(),x+(r%2)*st/2,y,s) for r,(y,s,st) in enumerate(((530,.6,40),(580,1,68))) for x in range(-1290,2300,st))
+  +hp(rd.mike(),450,300,1.42)+''.join(hp(rd.cotton(),x,662,1.5) for x in range(-1280,2300,104))+'</svg>')
+page('radio','family=Rye&family=Vollkorn:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#f3d08a;color:#2a1a0c;font:400 17.500px/1.48 Vollkorn,Georgia,serif}
+header{background:linear-gradient(#e2a640,#f3d08a 60%,#fbeccb);padding-top:3.500svh}
+h1{font:400 min(24.500vw,14.500svh)/.96 Rye,Georgia,serif;color:#2a1a0c;text-shadow:.03em .035em 0 #f8ebc8,.05em .06em 0 #a23c1c}
+.say{background:#a23c1c;color:#fff6e0;--b:#ffdf90;border:3px solid #2a1a0c;margin-top:2.400svh}
+.lay{--b:#1c1006}.l0{background:#f8ebc8;--h:#962f12}.l1{background:#efd296;--h:#5b3a10}.l2{background:#4a2f16;color:#f6e6c4;--h:#f0b83c;--b:#fff}.l3{background:#5c5a38;color:#fbf3d8;--h:#ffe08a;--b:#fff}
+h2{font:400 clamp(24px,6.700vw,32px)/1.08 Rye,Georgia,serif}
+.plain{background:#f8ebc8;color:#2a1a0c;--b:#962f12;border:4px solid #2a1a0c;outline:2px solid #2a1a0c;outline-offset:-11px;padding:26px 24px}
+#beware{background:#a23c1c;color:#fff6e0;--b:#ffdf90;border:5px solid #2a1a0c;outline:2px solid #e9c166;outline-offset:-15px}#beware h2{font-size:clamp(48px,15.200vw,170px);line-height:1;color:#ffd87a}
+footer{background:#2a1a0c;color:#efd296;--b:#fff}
+@media(min-width:860px){body{font-size:18.500px}h1{font-size:min(11vw,20svh)}.say{margin-top:1.600svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
