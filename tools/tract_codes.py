@@ -14,8 +14,7 @@ ends about y -100, or y -20 if the phone centers the picture, and the player run
 within y -20 to 180 and the code within y 255 to 1025; the address and the rest sit below, behind the player. The two buttons at
 the bottom are at about y 1580 to 1750.
 Needs: pip install pillow segno zxing-cpp opencv-python-headless, the node Playwright, and Google Fonts."""
-import base64, json, os, random, re, subprocess, sys
-HERE = os.path.dirname(os.path.abspath(__file__))
+import json, os, random, re, subprocess, sys
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs', 'tract'))
 OUT = None
 file = lambda name: f'{OUT}/{name}.png' if OUT else f'{D}/{name}/qr.png'
@@ -91,11 +90,11 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'soap': 'Bowlby+One&family=Courier+Prime:wght@700',
         'masks': 'Abril+Fatface&family=Cormorant+Garamond:wght@700',
         'noir': 'Righteous&family=Libre+Caslon+Text:wght@700',
-        'clock': 'Russo+One&family=Barlow+Condensed:wght@700',
-        'bats': 'Oswald:wght@600',
+        'clock': 'Russo+One&family=Chakra+Petch:wght@700',
+        'bats': 'Germania+One&family=Grenze:wght@800',
         'stripes': 'Londrina+Solid:wght@900&family=Bitter:wght@800',
         'lanes': 'Shrikhand&family=Jost:wght@700',
-        'ducts': 'Barlow+Condensed:wght@700;800',
+        'ducts': 'Saira+Stencil+One&family=Zilla+Slab:wght@700',
         'desert': 'Knewave&family=Sansita:wght@800',
         'slime': 'Bungee&family=Chivo:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
@@ -732,22 +731,35 @@ def noir():
 
 
 def clock():
-    b = art('clock') + '<defs><filter id="so" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="30"/></filter><linearGradient id="nv" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="330"><stop stop-color="#0a1a5c"/><stop offset=".55" stop-color="#2a1160"/><stop offset="1" stop-color="#5a0f2e"/></linearGradient><linearGradient id="ry" x2="0" y2="1"><stop offset=".18" stop-color="#e0201c"/><stop offset=".55" stop-color="#ff7a1e"/><stop offset=".88" stop-color="#ffe94a"/></linearGradient></defs>'
-    b += '<rect x="176" y="222" width="848" height="844" rx="60" fill="#fff" filter="url(#so)"/><rect x="190" y="234" width="820" height="820" rx="30" fill="#fff"/>'
+    import tract_clock as ck
+    b = f'<defs>{ck.DEFS}<linearGradient id="ev" x2="0" y2="1"><stop stop-color="#0c1230"/><stop offset=".24" stop-color="#3a4a9a"/><stop offset=".5" stop-color="#1a2350"/><stop offset="1" stop-color="#070a18"/></linearGradient><linearGradient id="tt" x2="0" y2="1"><stop offset=".08" stop-color="#fff"/><stop offset=".3" stop-color="#8fb0e8"/><stop offset=".49" stop-color="#eaf2ff"/><stop offset=".51" stop-color="#26357a"/><stop offset=".64" stop-color="#8a4584"/><stop offset=".8" stop-color="#ff8a3e"/><stop offset="1" stop-color="#ffe08a"/></linearGradient></defs><rect {ALL} fill="url(#ev)"/>'
+    b += ck.C(600, -420, 620, 'url(#fl)', 'opacity=".8"') + ck.bolt(9, 1010, -720, 600, -510, 13, 5) + ck.put(ck.tower(), 600, 20, 1.01) + ck.C(600, -512, 70, 'url(#fl)')
+    b += f'<rect x="-20" y="-34" width="1240" height="250" fill="{ck.INK}"/><path stroke="{ck.MIST}" stroke-width="5" d="M-20 -32H1220M-20 214H1220"/>'
+    fit = lambda x, y, z, w, wide, c, k='': text(x, y, z, 'Russo One', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"{k}')
+    b += fit(46, 170, 218, 'JESUS', 546, 'url(#tt)', ' stroke="#fff" stroke-width="4"') + fit(640, 170, 218, 'KILLS!', 514, 'url(#tt)', ' stroke="#fff" stroke-width="4"')
+    b += f'<rect x="136" y="218" width="928" height="854" rx="22" fill="url(#dm)" stroke="{ck.INK}" stroke-width="4"/><rect x="152" y="230" width="896" height="830" rx="12" fill="#f8fbff" stroke="{ck.INK}" stroke-width="4"/>'
     body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
-    b += place(220, 264, 760, f'<g fill="url(#nv)"><path fill-rule="evenodd" d="{rings()}{cores()}"/><path d="' + ''.join(f'M{c*10-.1:.1f} {r*10-.1:.1f}h{n*10+.2:.1f}v10.2h-{n*10+.2:.1f}Z' for r, c, n in runs()) + '"/></g>')
-    b += text(600, 1160, 62, 'Barlow Condensed', 700, '#fff', addr('clock'), 'text-anchor="middle" letter-spacing="3" style="paint-order:stroke" stroke="#0a0618" stroke-width="18" stroke-linejoin="round"')
-    big = lambda y, w: '<g transform="translate(600 %d) skewX(-12) rotate(-2)">' % y + ''.join(text(x, z, 142, 'Russo One', 400, c, w, f'text-anchor="middle" textLength="1010" lengthAdjust="spacingAndGlyphs"{k}') for x, z, c, k in ((8, 9, '#060a22', ' stroke="#060a22" stroke-width="30" stroke-linejoin="round"'), (0, 0, '#7fd3f2', ' stroke="#7fd3f2" stroke-width="13" stroke-linejoin="round"'), (0, 0, 'url(#ry)', ''))) + '</g>'
-    return b + big(1338, 'REPENT BEFORE') + big(1484, "IT'S TOO LATE!")
+    b += place(220, 259, 760, f'<g fill="{ck.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#1f3a94" d="{cores()}"/>')
+    b += f'<rect x="150" y="1096" width="900" height="92" rx="12" fill="#05070f" stroke="{ck.MIST}" stroke-width="5"/>' + text(600, 1159, 50, 'Chakra Petch', 700, ck.AMBER, addr('clock'), 'text-anchor="middle"')
+    b += ck.put(ck.road(400, 40, 3), 600 - 450 * 1.42, 1545, 1.42)
+    return b + ''.join(fit(80, y, 130, t, 1040, c, k) for c, k in ((ck.INK, f' stroke="{ck.INK}" stroke-width="22" stroke-linejoin="round"'), (ck.AMBER, '')) for y, t in ((1326, 'REPENT BEFORE'), (1460, "IT'S TOO LATE!")))
 
 
 
 def bats():
-    b = art('bats') + '<defs><filter id="so" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="34"/></filter></defs><rect x="196" y="250" width="808" height="808" rx="40" fill="#ffcf6e" opacity=".95" filter="url(#so)"/>'
-    dark = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
-    cut = f'{dark}<path fill-rule="evenodd" d="{rings()}"/><path d="{cores()}"/>'
-    b += place(220, 264, 760, f'<g fill="#fff3c4" transform="translate(.7 .7)">{cut}</g><g fill="#06080f">{cut}</g>')
-    return b + text(600, 1130, 56, 'Oswald', 600, '#06080f', addr('bats'), 'text-anchor="middle" letter-spacing="2"')
+    import tract_bats as bt
+    b = f'<defs>{bt.DEFS}{noise("cl", ".003 .007", 11, "0 0 0 0 .42 0 0 0 0 .53 0 0 0 0 .58 2.6 0 0 0 -1.05", 5)}</defs><rect {ALL} fill="#0e151d"/><rect {ALL} filter="url(#cl)"/>'
+    b += '<path fill="url(#bm)" opacity=".3" d="M540 1720L-60 -60H1260L660 1720Z"/>' + ''.join(bt.put(bt.bat(k), x, y, s) for x, y, s, k in ((600, -330, 2.4, .5), (240, -470, 1.2, -.6), (960, -480, 1.3, .1), (180, -190, 1.1, .8), (1010, -180, 1.2, -.3))) + bt.flock(5, 26, 20, 1180, -680, -120, .8, 1.6)
+    b += bt.rain(8, 300, 0, 1260, -720, 2100, l=90) + f'<rect x="20" y="-46" width="1160" height="262" rx="120" fill="#f3f4dc" opacity=".35"/><rect x="34" y="-34" width="1132" height="240" rx="110" fill="#f8f9e6"/>'
+    fit = lambda x, y, z, w, wide, c: text(x, y, z, 'Germania One', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += fit(92, 172, 236, 'JESUS', 490, bt.INK) + fit(626, 172, 236, 'KILLS!', 482, bt.INK)
+    b += f'<rect x="138" y="216" width="924" height="856" fill="url(#st)" stroke="{bt.INK}" stroke-width="6"/><rect x="152" y="230" width="896" height="830" fill="#f4f6e6" stroke="{bt.INK}" stroke-width="4"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{bt.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#24384a" d="{cores()}"/>')
+    b += f'<rect x="150" y="1096" width="900" height="92" fill="{bt.INK}" stroke="{bt.STONE}" stroke-width="5"/>' + text(600, 1160, 60, 'Grenze', 800, bt.LAMP, addr('bats'), 'text-anchor="middle"')
+    b += bt.put(bt.skyline(3, 0, '#2c4152', 260, 460, -20, 640, 0, '#1f2e3a'), 0, 2060, 1.95) + bt.put(bt.skyline(17, 0, '#17242f', 60, 150, -20, 640), 0, 2110, 1.95)
+    b += ''.join(fit(80, y, 144, t, 1040, c).replace('<text', f'<text{k}') for c, k in ((bt.INK, f' stroke="{bt.INK}" stroke-width="26" stroke-linejoin="round"'), (bt.LAMP, '')) for y, t in ((1332, 'REPENT BEFORE'), (1472, "IT'S TOO LATE!")))
+    return b + bt.put(bt.gargoyle(), 880, 2000, 2.3) + f'<rect x="-20" y="2000" width="1240" height="130" fill="#33434f" stroke="{bt.INK}" stroke-width="6"/>' + bt.put(bt.searchlight(), 260, 2000, 1.9)
 
 
 
@@ -787,20 +799,23 @@ def lanes():
 
 
 
-def art(n):
-    """A picture made in tools/art3d, 1428 x 3360, behind the whole code image."""
-    return f'<image x="{X}" y="{Y}" width="{W}" height="{H}" preserveAspectRatio="none" href="data:image/jpeg;base64,{base64.b64encode(open(f"{HERE}/tract_art/{n}-code.jpg","rb").read()).decode()}"/>'
-
 def ducts():
-    b = art('ducts') + '<defs><filter id="so" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="26"/></filter><linearGradient id="pn" x2="1" y2="1"><stop stop-color="#cfdcfa"/><stop offset=".5" stop-color="#f4f8ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>'
-    b += '<rect x="150" y="262" width="924" height="834" fill="#01030f" opacity=".85" filter="url(#so)"/><rect x="160" y="226" width="880" height="836" fill="url(#pn)"/>'
-    dark = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs()); tags = ''.join(f'<rect x="{(c+m)*10+3.2:.1f}" y="{r*10+4.4:.1f}" width="3.600" height="3.200"/>' for r, c, n in runs() for m in range(n))
-    b += place(220, 264, 760, f'<g fill="#070c2a">{dark}<path fill-rule="evenodd" d="{rings()}"/></g><g fill="#2f4690">{tags}</g><path fill="#c81e22" d="{cores()}"/>')
-    t = lambda x, y, z, w, k='': text(x, y, z, 'Barlow Condensed', 700, '#f4f8ff', w, 'text-anchor="middle"' + k)
-    g = lambda x: f'<g filter="url(#so)" opacity=".95">{x}{x}</g>{x}'
-    b += g(text(600, 1150, 62, 'Barlow Condensed', 700, '#f4f8ff', addr('ducts'), 'text-anchor="middle" letter-spacing="3" style="paint-order:stroke" stroke="#050926" stroke-width="16" stroke-linejoin="round"'))
-    big = lambda y, w, wide: text(609, y + 8, 170, 'Barlow Condensed', 800, '#2f7fd0', w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs" style="paint-order:stroke" stroke="#050926" stroke-width="22" stroke-linejoin="round"') + text(600, y, 170, 'Barlow Condensed', 800, '#ff3e3a', w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
-    return b + big(1330, 'REPENT BEFORE', 1040) + big(1478, "IT'S TOO LATE!", 1040)
+    import tract_ducts as du
+    b = f'<defs>{du.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="#39464a"/>' + du.put(du.well(620), -200, -760, 1.78)
+    b += ''.join(du.duct(d, w, c) for d, w, c in (('M-80 -330H60C190 -330 170 -120 170 0V300C170 420 62 380 62 520V1300C62 1500 200 1480 200 1640V2140', 104, du.STONE), ('M1280 -420H1170C1030 -420 1060 -200 1060 -60V300C1060 420 1140 420 1140 560V1330C1140 1500 1010 1500 1010 1660V2140', 104, du.PALE)))
+    b += du.collar(170, -160, 0, 114) + du.collar(1060, -180, 0, 114) + du.collar(62, 1240, 0, 114) + du.collar(1140, 1240, 0, 114) + du.put(du.gauge(56, 40), 62, 640) + du.put(du.gauge(56, -50), 1140, 780)
+    bolt = lambda x, y: du.C(x, y, 9, du.INK)
+    b += f'<rect x="8" y="-54" width="1184" height="258" fill="{du.INK}"/><rect x="16" y="-46" width="1168" height="242" fill="{du.STONE}"/><rect x="28" y="-34" width="1144" height="218" fill="{du.PAPER}" stroke="{du.INK}" stroke-width="6"/>' + ''.join(bolt(x, y) for x in (52, 1148) for y in (-12, 162))
+    b += text(76, 154, 214, 'Saira Stencil One', 400, du.RED, 'JESUS', 'textLength="500" lengthAdjust="spacingAndGlyphs"') + text(632, 154, 214, 'Saira Stencil One', 400, du.RED, 'KILLS!', 'textLength="492" lengthAdjust="spacingAndGlyphs"')
+    b += ''.join(f'<rect x="{170+k*16}" y="{226+k*12}" width="860" height="836" fill="{c}" stroke="{du.INK}" stroke-width="5"/>' for k, c in ((2, '#e4b9b4'), (1, '#c3d6de'))) + f'<rect x="164" y="220" width="864" height="840" fill="#fbf8ec" stroke="{du.INK}" stroke-width="6"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(216, 260, 760, f'<g fill="{du.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#7c231d" d="{cores()}"/>')
+    b += f'<rect x="150" y="1100" width="900" height="92" fill="{du.PAPER}" stroke="{du.INK}" stroke-width="7"/>' + text(600, 1163, 48, 'Zilla Slab', 700, du.INK, addr('ducts'), 'text-anchor="middle"')
+    b += f'<rect x="20" y="1220" width="1160" height="288" fill="{du.PAPER}" stroke="{du.INK}" stroke-width="7"/>' + ''.join(bolt(x, y) for x in (46, 1154) for y in (1246, 1482))
+    t = lambda y, w, wide: text(600, y, 132, 'Saira Stencil One', 400, du.RED, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += t(1352, 'REPENT BEFORE', 1040) + t(1480, "IT'S TOO LATE!", 1000)
+    return b + du.R(-60, 1960, 1320, 200, '#6e7a74') + du.R(-60, 1944, 1320, 30, du.PALE, f'stroke="{du.INK}" stroke-width="7"') + du.put(du.machine(1), 600, 1944, 2.9)
+
 
 
 def desert():
@@ -858,7 +873,7 @@ def draw(names):
     for n in names:
         im = Image.open(file(n)).convert('RGB')
         im.resize((540, 1271), Image.LANCZOS).save(re.sub(r'\.png$', '-small.jpg', file(n)), quality=86)
-        if os.path.getsize(file(n)) > 5_000_000: im = im.convert('RGB'); im.quantize(palette=im.quantize(256, method=Image.Quantize.FASTOCTREE, kmeans=2), dither=Image.Dither.FLOYDSTEINBERG).save(file(n), optimize=True)   # painted ones and the granite: 256 colors, mixed in fine dots so that no bands show
+        if os.path.getsize(file(n)) > 5_000_000: im.quantize(256).save(file(n), optimize=True)   # the granite, in gray grain; bands would show in a glow
 
 
 def check(names):
