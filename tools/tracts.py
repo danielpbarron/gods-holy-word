@@ -1443,6 +1443,40 @@ footer{background:#070a18;border-top:3px solid #5b6fae;color:#dfe6f2;--b:#fff;pa
 ''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# ---- 35. City of bats (Daniel 2026-12-27: "please make a “batman” themed tract"): a dark city of pointed towers in the rain, the title in a searchlight's
+# beam on the clouds, and real bats. Our own art, no emblem. Drawings in tract_bats.py.
+import tract_bats as bt
+LIB={}
+perch=dstrip(bt.heights(),340)
+lane=dstrip(bt.alley(),340)
+asleep=dstrip(f'<path fill="{bt.NIGHT}" d="M-900 0H1800V180H-900Z"/>'+bt.L(''.join(f'M{x} {y}h40' for y in range(30,180,26) for x in range(-890+(y*3)%60,1800,120)),'#17222e',4)+f'<path fill="#33434f" stroke="{bt.INK}" stroke-width="3" d="M-910 -6H1810V22H-910Z"/>'+''.join(hp(once(bt.hung),x,22,1+(i*7%5)*.05) for i,x in enumerate(range(-880,1800,67)) if i%7!=3)+hp(once(bt.bat,.5),1080,110,.8)+hp(once(bt.bat,.5),-300,112,.8),180)
+span_=dstrip(bt.bridge(),340)
+moon=dstrip('<path fill="url(#ni)" d="M-900 -140H1800V200H-900Z"/>'+bt.C(560,86,62,'url(#mo)')+hp(once(bt.bat,-.4),392,128,.84)+hp(once(bt.bat,.7),292,64,.56)+hp(once(bt.bat,.1),606,140,.5)+hp(once(bt.bat,.7),492,50,.4)+''.join(hp(once(bt.bat,k),x,y,s) for x,y,s,k in ((90,130,.7,.4),(810,80,.6,-.6),(980,140,.8,.7),(-140,70,.7,-.4),(-400,130,.8,.1),(-690,80,.6,.7),(1240,70,.6,.1),(1520,130,.75,-.6)))+bt.flock(3,40,-880,1780,14,180,.3,.7),200)
+out=dstrip(bt.cave(),340)
+layers=bands([perch,lane,span_,out],{'christmas-is-a-lie':asleep,'he-is-holy-gods':moon})
+front=('<div class="beam"></div><svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+bt.DEFS+onlib()[6:-7]+'</defs>'+'<path fill="url(#bm)" d="M414 470L-240 -740H1140L486 470Z" opacity=".34"/>'+bt.skyline(3,600,'#2c4152',150,330,-1200,2100,0,'#1f2e3a')+'<path fill="url(#mi)" d="M-1200 330H2100V642H-1200Z"/>'+bt.skyline(17,642,'#17242f',110,240,-1200,2100)
+  +f'<path fill="url(#st)" stroke="{bt.INK}" stroke-width="4" d="M330 642V566H570V642Z"/><path fill="#33434f" stroke="{bt.INK}" stroke-width="4" d="M314 566V550H586V566Z"/>'+hp(bt.searchlight(),450,550,1)+''.join(hp(once(bt.bat,k),x,y,s) for x,y,s,k in ((300,300,.86,.6),(602,352,.7,-.4),(566,214,.52,.2),(330,420,.42,-.7),(130,330,.8,.1),(790,280,.9,.7),(980,400,.7,-.4),(-40,260,.7,-.7)))+bt.flock(9,30,-700,1600,170,440,.3,.7)
+  +hp(bt.gargoyle(),40,644,1.2)+hp(bt.gargoyle(),860,644,1.2,-1)+bt.rain(8,420,-1100,2000,-330,630)+'</svg>')
+clouds='''url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='500'%3E%3Cfilter id='n' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006 .014' numOctaves='5' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .53 0 0 0 0 .58 2.6 0 0 0 -1.05'/%3E%3C/filter%3E%3Crect width='900' height='500' filter='url(%23n)'/%3E%3C/svg%3E")'''
+page('bats','family=Germania+One&family=Grenze:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#05070b;color:#dfe6dc;font:500 20.500px/1.36 Grenze,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#0a0f1600 40%,#1b2a37 80%),CLOUDS 50% 0,#0e151d;text-align:center;padding:6.500svh 8px 0}
+.beam{position:absolute;left:50%;top:1.500svh;width:min(104vw,86svh);height:45svh;margin-left:calc(min(104vw,86svh)*-.5);border-radius:50%;background:CLOUDS 50% 0/700px,radial-gradient(closest-side,#fdfdf0,#f3f4dc 72%,#dfe3c6 90%,#dfe3c600);background-blend-mode:soft-light;box-shadow:0 0 90px #f3efc966}
+.scene{--k:min(66svh,660px);position:absolute;left:50%;bottom:-6px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(29vw,15.500svh)/.84 "Germania One",Impact,sans-serif;letter-spacing:-.01em;color:#0b1016}h1 span{display:block}
+.say{position:relative;z-index:1;color:#0b1016;--b:#0b1016;margin:1.600svh auto 0;font-size:clamp(15px,4.200vw,27px);line-height:1.12}.say p+p{font-size:16px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#f3efc9;--b:#fff;--r:#8a3324}.l0{background:#17222e}.l1{background:#d5ddd6;color:#0e151d;--h:#16242f;--b:#05070b}.l2{background:#2a3a49}.l3{background:#0a0e13}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(28px,7.800vw,35px)/1.02 "Germania One",Impact,sans-serif;color:var(--h);margin:0 0 12px;padding-bottom:16px;text-wrap:balance;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='11'%3E%3Cpath fill='%23GG' d='M0 0H22V2C16 2 11 5 11 11C11 5 6 2 0 2Z'/%3E%3C/svg%3E") 0 100%/22px 11px repeat-x}
+.b>*+*{margin-top:11px}.cite{font-size:18.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:24px;line-height:1.24}.plain{text-align:center;font-size:21.500px;background:#f0f2de;color:#0b1016;--b:#0b1016;padding:24px 22px 26px;margin:36px auto 8px;max-width:820px;border-radius:50px/28px;box-shadow:0 0 34px #f3efc966}.plain ul{text-align:left}
+#beware{background:#05070b;color:#dfe6dc;border:3px solid #51626f;outline:1px solid #51626f;outline-offset:5px;padding:24px 18px 28px;margin-top:50px}#beware h2{font-size:clamp(64px,21vw,190px);line-height:.95;text-align:center;color:#f3efc9;background:none;margin:0 0 12px;padding:0;text-shadow:0 0 .3em #f3efc955}#beware .c{text-align:center}
+footer{background:#05070b;border-top:3px solid #33434f;color:#dfe6dc;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:19px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:22px}.cite{font-size:19.500px}header{padding-top:5svh}.beam{width:min(96vw,150svh);height:42svh;margin-left:calc(min(96vw,150svh)*-.5)}h1{font-size:min(14vw,23svh);line-height:.95}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:0}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 46px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(66svh,740px)}}
+'''.replace('CLOUDS',clouds).replace('GG','6d7f8a'),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
