@@ -38,6 +38,7 @@ const SHAPE = {
   soap: 'header{height:420px;min-height:0;padding:112px 0 0}.hang{--k:130px}h1{font-size:86px;white-space:nowrap}h1 span{display:inline-block;padding:0 .1em}.say{font-size:16px;margin-top:34px;padding:5px 14px 4px}.say p+p{font-size:12px}.scene{--k:96px;bottom:-26px}',
   masks: 'header{height:420px;min-height:0;padding:50px 0 0}.top{--k:52px}.side{width:150px}h1{font-size:104px;line-height:.95;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:19px;margin-top:0;padding:3px 14px 5px}.say p+p{font-size:13px}.scene{--k:272px;bottom:-12px}',
   noir: 'header{height:420px;min-height:0;padding:38px 0 0}.blind{height:30px}h1{font-size:118px;line-height:1;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:0;padding:3px 14px 4px}.say p+p{font-size:12px}.scene{--k:330px;bottom:-10px}',
+  clock: 'header{height:420px;min-height:0;padding:10px 0 0}h1{font-size:112px;line-height:1;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:16px;margin-top:0;padding:2px 14px 3px}.say p+p{font-size:12px}.scene{--k:334px;bottom:-6px}',
   ezekiel10: 'header{height:420px;min-height:0;padding:10px 0 0}h1{font-size:92px;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:4px;padding:2px 14px 3px}.say p+p{font-size:13px}.scene{--k:270px}.one{display:none}.four{display:inline}',
 };
 // The card of the list page, /tract/: five of the designs as phone screens (Daniel 2026-12-26; he keeps adding designs, so it

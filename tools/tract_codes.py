@@ -89,7 +89,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'code': 'Share+Tech+Mono&family=JetBrains+Mono:wght@800',
         'soap': 'Bowlby+One&family=Courier+Prime:wght@700',
         'masks': 'Abril+Fatface&family=Cormorant+Garamond:wght@700',
-        'noir': 'Righteous&family=Libre+Caslon+Text:wght@700'}
+        'noir': 'Righteous&family=Libre+Caslon+Text:wght@700',
+        'clock': 'Russo+One&family=Chakra+Petch:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -722,9 +723,25 @@ def noir():
     return b + no.put(lamp(), 960, 1950, 2.1) + no.put(phone(), 640, 1946, 2) + no.put(hat(), 320, 1920, 2) + no.put(photo(-6, 1), 470, 2060, 1.5) + no.put(photo(5, 0), 640, 2064, 1.5)
 
 
+
+def clock():
+    import tract_clock as ck
+    b = f'<defs>{ck.DEFS}<linearGradient id="ev" x2="0" y2="1"><stop stop-color="#0c1230"/><stop offset=".24" stop-color="#3a4a9a"/><stop offset=".5" stop-color="#1a2350"/><stop offset="1" stop-color="#070a18"/></linearGradient><linearGradient id="tt" x2="0" y2="1"><stop offset=".08" stop-color="#fff"/><stop offset=".3" stop-color="#8fb0e8"/><stop offset=".49" stop-color="#eaf2ff"/><stop offset=".51" stop-color="#26357a"/><stop offset=".64" stop-color="#8a4584"/><stop offset=".8" stop-color="#ff8a3e"/><stop offset="1" stop-color="#ffe08a"/></linearGradient></defs><rect {ALL} fill="url(#ev)"/>'
+    b += ck.C(600, -420, 620, 'url(#fl)', 'opacity=".8"') + ck.bolt(9, 1010, -720, 600, -510, 13, 5) + ck.put(ck.tower(), 600, 20, 1.01) + ck.C(600, -512, 70, 'url(#fl)')
+    b += f'<rect x="-20" y="-34" width="1240" height="250" fill="{ck.INK}"/><path stroke="{ck.MIST}" stroke-width="5" d="M-20 -32H1220M-20 214H1220"/>'
+    fit = lambda x, y, z, w, wide, c, k='': text(x, y, z, 'Russo One', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"{k}')
+    b += fit(46, 170, 218, 'JESUS', 546, 'url(#tt)', ' stroke="#fff" stroke-width="4"') + fit(640, 170, 218, 'KILLS!', 514, 'url(#tt)', ' stroke="#fff" stroke-width="4"')
+    b += f'<rect x="136" y="218" width="928" height="854" rx="22" fill="url(#dm)" stroke="{ck.INK}" stroke-width="4"/><rect x="152" y="230" width="896" height="830" rx="12" fill="#f8fbff" stroke="{ck.INK}" stroke-width="4"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{ck.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#1f3a94" d="{cores()}"/>')
+    b += f'<rect x="150" y="1096" width="900" height="92" rx="12" fill="#05070f" stroke="{ck.MIST}" stroke-width="5"/>' + text(600, 1159, 50, 'Chakra Petch', 700, ck.AMBER, addr('clock'), 'text-anchor="middle"')
+    b += ck.put(ck.road(400, 40, 3), 600 - 450 * 1.42, 1545, 1.42)
+    return b + ''.join(fit(80, y, 130, t, 1040, c, k) for c, k in ((ck.INK, f' stroke="{ck.INK}" stroke-width="22" stroke-linejoin="round"'), (ck.AMBER, '')) for y, t in ((1326, 'REPENT BEFORE'), (1460, "IT'S TOO LATE!")))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

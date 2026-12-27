@@ -1409,6 +1409,40 @@ footer{background:#170d08;border-top:3px solid #6d4626;color:#f5e3bd;padding:28p
 '''.replace('BLND','repeating-linear-gradient(172deg,#6d46260f 0 26px,#0000 26px 60px)').replace('BLNL','repeating-linear-gradient(172deg,#f8cd7809 0 26px,#0000 26px 60px)'),f'<header>{front}<div class="blind"></div>{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
 
 
+# ---- 34. Clock tower (Daniel 2026-12-27: "please make a “back to the future” themed tract"): chrome lettering, lightning on a clock tower, two tracks of
+# fire. Our own art, nothing from the film; the time displays are blank, since no one knows the day (Mark 13:32). Drawings in tract_clock.py.
+import tract_clock as ck
+LIB={}
+CLOCKS,EIGHTIES=ck.clocks(),ck.eighties()
+tick=lambda i: once(lambda i,_:CLOCKS[i],i,'clock'); toy=lambda i: once(lambda i,_:EIGHTIES[i],i,'toy')
+dashes=dstrip(ck.panel(),340)
+ticks=dstrip(f'<path fill="#2f4590" d="M-900 0H1800V262H-900Z"/>'+''.join(f'<path fill="#3a529f" d="M{x} 0h26v262h-26Z"/>' for x in range(-900,1800,52))+ck.C(450,140,300,'url(#fl)','opacity=".5"')+f'<path fill="#6d3a1c" stroke="{ck.INK}" stroke-width="4" d="M-910 234H1810V258H-910Z"/>'+''.join(hp(tick(i%6),x,234,.96) for i,x in zip([3,4,5,0,1,2,3,4,5,0,2,1,4,3,5,0,1,2],range(-840,1800,152))),264)
+toys=dstrip(ck.L(''.join(f'M-900 {y}H1800' for y in (170,182,198,220)),'#e23d6b',3,'opacity=".7"')+ck.L(''.join(f'M{450+i*60} 160L{450+i*150} 240' for i in range(-24,25)),'#e23d6b',2,'opacity=".6"')+''.join(hp(toy(i),x,206,.92) for i,x in zip([1,2,4,0,1,5,3,2,0,1,4,5,3,1,2],range(-800,1800,176))),240)
+main_st=dstrip(ck.town(),340)
+trail=dstrip('<path fill="#0b0e1c" d="M-900 70H1800V182H-900Z"/>'+ck.L('M-900 72H1800',ck.STEEL,3)+ck.tongues(5,-900,104,1800,104,26,26,150)+ck.tongues(8,-900,168,1800,168,34,34,130),182)
+gone=dstrip(ck.road(),340)
+layers=bands([dashes,ticks,main_st,gone],{'christmas-is-a-lie':toys,'he-is-holy-gods':trail})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+ck.DEFS+onlib()[6:-7]+'</defs>'+ck.C(450,190,420,'url(#fl)','opacity=".8"')+ck.P('#1a2350',''.join(f'M{x} 566V{566-h}h{w}V566Z' for x,h,w in ((x,30+(x*13)%70,50+(x*7)%40) for x in range(-1200,2100,62))))
+  +ck.bolt(9,700,-520,450,142,8,6)+f'<path fill="#0d1022" d="M-1200 560H2100V642H-1200Z"/><path fill="{ck.STEEL}" d="M-1200 560H2100v3H-1200Z"/>'+''.join(ck.C(x,520,20,'#16264a')+ck.C(x-16,536,20,'#16264a')+ck.C(x+16,536,20,'#16264a')+ck.L(f'M{x} 560V540','#0d1022',6) for x in (214,686,140,760,60,850,-60,980,-240,1160))
+  +hp(ck.tower(),450,562,.79)+ck.C(450,142,46,'url(#fl)')+ck.tongues(2,268,640,405,572,26,7,20)+ck.tongues(3,632,640,495,572,26,7,20)+'</svg>')
+page('clock','family=Russo+One&family=Chakra+Petch:ital,wght@0,500;0,700;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#070a18;color:#dfe6f2;font:500 18px/1.42 "Chakra Petch",system-ui,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(60vmax 22vmax at 20% 0,#3d4f93,#0000),radial-gradient(70vmax 26vmax at 85% 8%,#4a5a9f,#0000),linear-gradient(#0c1230,#26357a 60%,#5a5aa8 90%);text-align:center;padding:5svh 10px 0}
+.scene{--k:min(66svh,660px);position:absolute;left:50%;bottom:-6px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(25vw,14svh)/.94 "Russo One",Impact,sans-serif;letter-spacing:-.01em;filter:drop-shadow(0 .025em 0 #070a18) drop-shadow(0 .03em .05em #070a18)}h1 span{display:block;color:#dfe6f2;background:linear-gradient(#fff 14%,#8fb0e8 34%,#eaf2ff 49%,#1c2a63 51%,#7a3f7e 62%,#ff8a3e 76%,#ffe08a 88%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;-webkit-text-stroke:.018em #fff}
+.say{position:relative;z-index:1;display:inline-block;background:#05070f;color:#ffb52e;--b:#ffcf6a;padding:8px 14px 9px;margin-top:2.200svh;font-size:clamp(14px,3.950vw,25px);line-height:1.25;border:3px solid #a9b8dc;border-radius:8px;box-shadow:0 0 0 2px #070a18,0 0 20px #ffb52e55}.say p+p{font-size:14.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#ffb52e;--b:#fff}.l0{background:#141a30}.l1{background:linear-gradient(90deg,#fff3,#fff0 20%,#fff4 45%,#fff0 70%,#fff3),#d3dbea;color:#0d1230;--h:#1f3a94;--b:#070a18}.l2{background:linear-gradient(#ffd992,#ffc37a);color:#1d1230;--h:#8a1f4a;--b:#1d1230}.l3{background:#070a18}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.l1 .in .st{background:#1a1440;box-shadow:0 0 0 100vw #1a1440}.l2 .in .st,.l3>.st{background:#141a40;box-shadow:0 0 0 100vw #141a40}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(23px,6.400vw,29px)/1.1 "Russo One",Impact,sans-serif;color:var(--h);margin:0 0 12px;padding-bottom:13px;text-wrap:balance;background:linear-gradient(90deg,#ff3b30 28px,#0000 28px 36px,#12b84a 36px 64px,#0000 64px 72px,#ff9f12 72px 100px,#0000 100px) 0 100%/100% 5px no-repeat}
+.b>*+*{margin-top:12px}.cite{font-size:16px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.28}.plain{text-align:center;font-size:18.500px;background:#05070f;color:#6dffa0;--b:#b6ffcf;padding:20px 18px 22px;margin:36px auto 8px;max-width:820px;border:5px solid #8e9ab4;border-radius:12px;box-shadow:0 0 0 2px #070a18,inset 0 0 26px #3dff7a22}.plain ul{text-align:left}
+#beware{background:#0a0508;color:#f6dfe0;border:5px solid #8e9ab4;border-radius:14px;box-shadow:0 0 0 2px #000,inset 0 0 40px #ff3b3033;padding:22px 16px 28px;margin-top:46px}#beware h2{font-size:clamp(50px,15.500vw,150px);line-height:1;text-align:center;color:#ff4a3e;background:none;margin:0 0 14px;padding:0;text-shadow:0 0 .18em #ff3b30aa}#beware .c{text-align:center}
+footer{background:#070a18;border-top:3px solid #5b6fae;color:#dfe6f2;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19px}.cite{font-size:17px}h1{font-size:min(12vw,19svh);line-height:1}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:.600svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 46px}#beware .b{max-width:48em;margin:auto}header{padding-top:3svh}.scene{--k:min(70svh,760px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
