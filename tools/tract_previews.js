@@ -25,6 +25,7 @@ const SHAPE = {
   horses: 'header{height:420px;min-height:0;padding:8px 0 0}h1{font-size:124px;line-height:1;white-space:nowrap}h1 span{display:inline-block;padding:0 10px}.say{font-size:26px;margin-top:0}.say p+p{font-size:18px}.scene{--k:330px;left:48%;bottom:-92px}',
   spy: 'header{height:420px;min-height:0;padding:32px 0 12px}.file{width:740px;height:366px;gap:26px;padding:10px}h1{font-size:104px;white-space:nowrap;transform:rotate(-4deg);border-width:9px}h1 span{display:inline-block;padding:0 6px}.say{font-size:21px;padding:14px 26px 10px;max-width:none}.say p+p{font-size:16px}.o1{width:130px;right:0;bottom:-26px}.o2{width:120px;left:8px;bottom:10px}',
   stage: 'header{height:420px;min-height:0;padding:14px 0 0}h1{font-size:136px;line-height:.88}h1 span{display:block}.say{font-size:22px;margin-top:4px}.say p+p{font-size:16px}.scene{--k:400px;bottom:-40px}.mid{display:none}.wide{display:inline}',
+  revelation: 'header{height:420px;min-height:0;padding:12px 0 0}h1{font-size:128px;line-height:.92}h1 span{display:inline-block;padding:0 .08em}.say{font-size:20px;margin-top:4px;padding:3px 12px 4px}.say p+p{font-size:15px}.scene{--k:350px;bottom:-60px}',
 };
 // The card of the list page, /tract/: five of the designs as phone screens (Daniel 2026-12-26; he keeps adding designs, so it
 // doesn't try to show them all). They were chosen by hand to look as different from one another as possible side by side.
