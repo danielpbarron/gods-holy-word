@@ -1336,6 +1336,42 @@ footer{background:#12110d;color:#e9e6da;padding:28px 20px 46px;display:grid;gap:
 '''.replace('STAIN',gritty('.006 .0025',4,.05,'2.6 0 0 0 -1.25')).replace('GRIT',gritty('.7',2,.07,'0 1.5 0 0 -.68')).replace('GRIL',gritty('.7',2,.6,'0 1 0 0 -.5')).replace('TONER',gritty('.35',7,.05,'0 7 0 0 -5.05')),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div>{low}</header><main>{layers}</main>{foot}')
 
 
+# ---- 32. Masks (Daniel 2026-12-27: "please make an “eyes wide shut” themed tract"): empty masks of gold and white, red velvet, candles and a dark great
+# hall. Our own art, nothing from the film. Drawings in tract_masks.py.
+import tract_masks as mk
+LIB={}
+hall=dstrip(mk.hall(),340)
+FANS=((mk.RED,mk.WINE),('#1c1416','#6a585a'),('#1f4a3a','#0d2a20'),('#e9dcc4','#a88a5a'))
+hung=lambda i,x,k=1.: mk.L(f'M{x-128*k:.0f} 172Q{x-150*k:.0f} 90 {x-126*k:.0f} -4M{x+128*k:.0f} 172Q{x+150*k:.0f} 90 {x+126*k:.0f} -4',mk.RED,5)+hp(once(lambda i:mk.half(('go','bk','go','iv')[i],('#8e1020','#1f6a4a','#1f4a7a','#8e1020')[i],FANS[i]),i%4),x,232,k)
+walls=dstrip(f'<path fill="{mk.NIGHT}" d="M-900 0H1800V340H-900Z"/>'+''.join(f'<path fill="#1d0c10" d="M{x} 0h44v340h-44Z"/>' for x in range(-900,1800,88))+''.join(mk.C(x,190,260,'url(#cg)','opacity=".55"') for x in (-400,450,1300))+''.join(hung(i,x,.98) for i,x in enumerate((-882,-549,-216,117,450,783,1116,1449,1782))),340)
+row_=dstrip(''.join(hp(once(mk.candle,h,w),x,212) for x,h,w in ((x,random.Random(x).randrange(44,132),random.Random(x+1).choice((16,20,24,28))) for x in range(-880,1800,46)))+f'<path fill="url(#go)" d="M-900 210H1800V220H-900Z"/>',222)
+parted=dstrip(f'<path fill="{mk.BLACK}" d="M-900 0H1800V340H-900Z"/>'+mk.C(450,200,330,'url(#cg)')+hp(once(mk.fullface),450,184,.84)+hp(once(mk.fullface,'bk'),-240,190,.8)+hp(once(mk.fullface,'go',mk.GOLD,'#1f4a3a',False),1140,190,.8)+''.join(hp(once(mk.curtain,0,250,326,9,.5),x,0,1,k) for x,k in ((-600,1),(100,-1),(796,1),(1490,-1),(-610,-1),(1500,1)))+hp(once(mk.curtain,0,250,326,9,.72),110,0)+hp(once(mk.curtain,0,250,326,9,.72),790,0,1,-1)+hp(once(mk.valance,-900,1800,0,18,42),0,8),346)
+post=dstrip(''.join(hp(once((mk.letter,mk.key,mk.beak)[i%3]),x+(26 if i%3==2 else 0),100-(8 if i%3==2 else 0),(1,.9,.66)[i%3]) for i,x in enumerate(range(-855,1800,217))),200)
+shut=dstrip(f'<path fill="#0b0a14" d="M-900 0H1800V340H-900Z"/>'+night(6,110,h=200)+mk.C(640,60,30,mk.LIT)+mk.C(628,54,26,'#0b0a14')+f'<path fill="#15101a" d="M-900 340V210Q-700 120 -560 200T-200 180T60 170Q200 90 330 180T640 170Q800 90 960 180T1300 170T1800 160V340Z"/>'+f'<path fill="#2e2422" d="M-900 200H242V326H-900ZM658 200H1800V326H658Z"/><path fill="#5a4a46" d="M-900 190H242V206H-900ZM658 190H1800V206H658Z"/>'+''.join(mk.L(f'M{x} 188v-34m-6 10l6 -14l6 14','#b98a3a',4) for x in [*range(-880,230,30),*range(676,1800,30)])+hp(mk.gate(),450,326,.98)+f'<path fill="{mk.BLACK}" d="M-900 324H1800V342H-900Z"/>',340)
+layers=bands([hall,walls,parted,shut],{'christmas-is-a-lie':row_,'he-is-holy-gods':post})
+front=(f'<svg class="side" viewBox="0 0 250 640" preserveAspectRatio="none" aria-hidden="true">{mk.curtain(0,250,622,8,.42,3)}</svg><svg class="side r" viewBox="0 0 250 640" preserveAspectRatio="none" aria-hidden="true">{mk.curtain(0,250,622,8,.42,3)}</svg>'
+  f'<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>{mk.DEFS}{onlib()[6:-7]}</defs>'+mk.checks(520,122)+mk.C(450,350,400,'url(#cg)').replace('/>','opacity=".8"/>')+hp(mk.candelabra(),30,600,1.05)+hp(mk.candelabra(),870,600,1.05)+''.join(hp(mk.candle(h,w),x,600) for x,h,w in ((256,120,24),(292,76,28),(644,84,28),(608,58,22),(326,46,22),(680,130,24)))+hp(mk.fullface(),450,430,1.12)+'</svg>'
+  f'<svg class="top" viewBox="0 0 900 100" aria-hidden="true">{hp("<use href=chr34#vachr34/>".replace("chr34",chr(34)),0,0)}<defs><g id="va">{mk.valance(-1800,2700,8,18,36)}</g></defs></svg>')
+dam=lambda c,o: f'''url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='132'%3E%3Cg fill='none' stroke='%23{c}' stroke-opacity='{o}' stroke-width='2' stroke-linecap='round'%3E%3Cg id='a'%3E%3Cpath d='M48 14C60 26 60 40 48 54C36 40 36 26 48 14ZM48 54C48 66 30 70 26 58C24 50 34 46 36 53M48 54C48 66 66 70 70 58C72 50 62 46 60 53M48 24V44'/%3E%3C/g%3E%3Cuse href='%23a' x='48' y='66'/%3E%3Cuse href='%23a' x='-48' y='66'/%3E%3C/g%3E%3C/svg%3E")'''
+page('masks','family=Abril+Fatface&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#0a0506;color:#f6ead0;font:500 20.500px/1.36 "Cormorant Garamond",Garamond,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif;font-size:1.15em}em,i{font-style:italic}b{font-weight:700;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(70vmax 60vmax at 50% 60%,#3d0710,#160a0d 60%,#0a0506);text-align:center;padding:13svh 10px 0}
+.side{position:absolute;left:-2vw;top:0;height:100%;width:clamp(80px,26vw,420px)}.side.r{left:auto;right:-2vw;transform:scaleX(-1)}.top{--k:min(12svh,110px);position:absolute;left:50%;top:0;height:var(--k);width:calc(var(--k)*9);margin-left:calc(var(--k)*-4.500);overflow:visible}
+.scene{--k:min(62svh,620px);position:absolute;left:50%;bottom:-4px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(24vw,13svh)/.9 "Abril Fatface",Didot,"Bodoni MT",serif;color:#f0c765;text-shadow:0 1px 0 #fff0bd,0 3px 0 #7d5419,0 0 26px #0a0506,0 0 14px #0a0506,0 6px 12px #000}h1 span{display:block}
+.say{position:relative;z-index:1;display:inline-block;background:#f6ead0;color:#1d0c10;--b:#1d0c10;padding:6px 16px 8px;margin-top:2.200svh;font-size:clamp(16px,4.550vw,28px);line-height:1.18;box-shadow:inset 0 0 0 3px #f6ead0,inset 0 0 0 4.500px #a8752a,0 6px 18px #000}.say p+p{font-size:16.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#f0c765;--b:#fff6e0;--r:#d3a045}.l0{background:DAMA,#1c0b0f}.l1{background:DAMB,#f4e8cd;color:#1d0c10;--h:#8e1020;--b:#1d0c10;--r:#a8752a}.l2{background:DAMC,#5e0b18;--r:#f0c765}.l3{background:DAMA,#0d0709}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.l1 .in .st{background:#160a0d;box-shadow:0 0 0 100vw #160a0d}.l2 .in .st{background:#2c060c;box-shadow:0 0 0 100vw #2c060c}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(26px,7.200vw,33px)/1.08 "Abril Fatface",Didot,"Bodoni MT",serif;color:var(--h);margin:0 0 11px;padding-bottom:14px;text-wrap:balance;background:radial-gradient(5px 5px at 50px 50%,var(--r) 98%,#0000),linear-gradient(90deg,var(--r) 38px,#0000 38px 62px,var(--r) 62px 100px,#0000 100px) 0 50%/100% 2px no-repeat;background-size:100% 10px,100% 2px;background-position:0 100%,0 calc(100% - 4px);background-repeat:no-repeat}
+.b>*+*{margin-top:11px}.cite{font-size:18.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:24px;line-height:1.25}.plain{text-align:center;font-size:21.500px;background:#f6ead0;color:#1d0c10;--b:#1d0c10;padding:24px 22px 26px;margin:36px auto 8px;max-width:820px;box-shadow:inset 0 0 0 5px #f6ead0,inset 0 0 0 7px #a8752a,0 8px 20px #0a050699}.plain ul{text-align:left}
+#beware{background:DAMB,#f4e8cd;color:#1d0c10;--b:#8e1020;padding:30px 22px 32px;margin-top:46px;box-shadow:inset 0 0 0 7px #f4e8cd,inset 0 0 0 10px #a8752a,0 0 0 4px #d3a045}#beware h2{font-size:clamp(54px,17vw,160px);line-height:1;text-align:center;color:#8e1020;background:none;margin:0 0 10px;padding:0}#beware .c{text-align:center}
+footer{background:#0a0506;border-top:3px solid #d3a045;color:#f6ead0;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:19px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:22px}.cite{font-size:19.500px}header{padding-top:12svh}h1{font-size:min(11vw,18svh);line-height:1}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:1svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:36px 60px 46px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(62svh,680px)}}
+'''.replace('DAMA',dam('d3a045','.1')).replace('DAMB',dam('a8752a','.13')).replace('DAMC',dam('f0c765','.1')),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
