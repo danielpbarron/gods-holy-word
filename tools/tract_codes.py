@@ -83,7 +83,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'ark': 'Alfa+Slab+One&family=Vollkorn:wght@800', 'temple': 'Gloock&family=Crimson+Pro:wght@800', 'wilderness': 'Rakkas&family=Cabin:wght@700', 'sodom': 'Rubik+Dirt&family=Barlow+Condensed:wght@800',
         'eden': 'Elsie+Swash+Caps:wght@900&family=Alegreya:wght@800',
         'babel': 'Saira+Stencil+One&family=IBM+Plex+Sans:wght@700',
-        'goliath': 'Londrina+Solid:wght@900&family=Karla:wght@800'}
+        'goliath': 'Londrina+Solid:wght@900&family=Karla:wght@800',
+        'spirits': 'Cinzel:wght@900&family=Gentium+Book+Plus:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -616,10 +617,24 @@ def goliath():
     b += gl.P('#c8923e', 'M-20 2220V1880L300 1850L700 1884L1220 1856V2220Z') + ''.join(gl.put(gl.fleeing(gl.INK), x, y, 1) for x, y in ((880, 1874), (980, 1880), (1080, 1872), (1170, 1876))) + gl.put(gl.david(False, False), 470, 1950, 2.3) + gl.put(gl.sword(), 580, 1718, 1.75)
     return b + gl.put(gl.fallen(), 600, 2046, 1.9)
 
+def spirits():
+    import tract_spirits as sv
+    b = f'<defs><pattern id="ni" width="180" height="180" patternUnits="userSpaceOnUse">{sv.plain()}</pattern><pattern id="go" width="90" height="90" patternUnits="userSpaceOnUse" patternTransform="scale(1.15)">{sv.gold()}</pattern></defs><rect {ALL} fill="{sv.GROUT}"/><rect {ALL} fill="url(#ni)"/>'
+    b += f'<g transform="translate(0 -700)">{sv.before_the_throne(-10, 1210, 690, 600, 190, 652, 84, 92, 104, 1, 10)}</g>'
+    b += f'<rect x="-20" y="-10" width="1240" height="214" fill="{sv.GROUT}"/><path d="M-20 -8H1220M-20 202H1220" stroke="{sv.GOLD}" stroke-width="6"/>'
+    fit = lambda x, y, z, w, wide: text(x, y, z, 'Cinzel', 900, 'url(#go)', w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += fit(50, 170, 198, 'JESUS', 530) + fit(634, 170, 198, 'KILLS!', 516)
+    b += f'<rect x="132" y="204" width="936" height="870" fill="{sv.GROUT}"/><g transform="translate(132 204)">' + ''.join(f'<rect x="{x}" y="{y}" width="21" height="21" fill="{(sv.GOLD, sv.RED, sv.LIT, sv.BLUE)[(x + y) // 24 % 4]}"/>' for x in range(1, 930, 24) for y in range(1, 860, 24) if x < 20 or x > 905 or y < 20 or y > 838) + '</g><rect x="162" y="232" width="876" height="814" fill="#fff8e0"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{sv.NIGHT}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#b8301a" d="{cores()}"/>')
+    b += f'<rect x="190" y="1096" width="820" height="92" fill="{sv.GROUT}" stroke="{sv.GOLD}" stroke-width="5"/>' + text(600, 1160, 54, 'Gentium Book Plus', 700, '#fff8e0', addr('spirits'), 'text-anchor="middle"')
+    b += f'<rect x="-20" y="1206" width="1240" height="284" fill="{sv.GROUT}"/><path d="M-20 1208H1220M-20 1488H1220" stroke="{sv.GOLD}" stroke-width="6"/>' + fit(80, 1332, 132, 'REPENT BEFORE', 1040) + fit(80, 1456, 132, "IT'S TOO LATE!", 1040)
+    return b + f'<g transform="translate(0 1492)">{sv.one_lampstand(620, -10, 1210, 600, 170, 380, 130, 24)}</g>'
+
 
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

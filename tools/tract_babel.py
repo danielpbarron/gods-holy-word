@@ -104,7 +104,7 @@ def trowel(): return B('#a9adb0', TAR, 'M0 0L52 -12L48 12Z', 2) + L('M0 0H-14Q-1
 def basket(c='#c08a4a', e=TAR): return B(c, e, 'M-30 -34L-22 0H22L30 -34Z', 2.4) + L('M-26 -20H26M-24 -9H24M-14 -34L-11 0M0 -34V0M14 -34L11 0', e, 1.5) + L('M-28 -34Q0 -70 28 -34', c, 5)
 def wall(y, rows, seed, c=BRICK, e=TAR, x0=-900, x1=1800, bw=58, bh=20, cut=True):
     """Courses of brick with the black mortar between; the top course has gaps in it."""
-    r = random.Random(seed); cs = (c, c, '#c2613a', '#a34627', '#ad4c33'); b = f'<path fill="{e}" d="M{x0} {y}H{x1}V{y-(rows-1)*(bh+4)}H{x0}Z"/>'; g = {k: '' for k in set(cs)}
+    r = random.Random(seed); cs = (c, c, '#c2613a', '#a34627', '#ad4c33'); b = f'<path fill="{e}" d="M{x0} {y}H{x1}V{y-(rows-1)*(bh+4)}H{x0}Z"/>'; g = {k: '' for k in dict.fromkeys(cs)}
     for i in range(rows):
         x = x0 - (i % 2) * bw / 2
         while x < x1:

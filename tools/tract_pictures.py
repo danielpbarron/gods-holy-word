@@ -2,7 +2,7 @@
 when a design's look changes, with the names of the designs, or none for all. The QR codes are drawn by tools/tract_codes.py. Needs the node Playwright."""
 import json, os, subprocess, sys
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs', 'tract'))
-NAMES = ['poster', 'mountain', 'scroll', 'cards', 'list', 'newspaper', 'stone', 'road', 'neon', 'letter', 'chat', 'comic', 'blocks', 'portal', 'dinosaurs', 'horses', 'spy', 'stage', 'revelation', 'ark', 'temple', 'wilderness', 'sodom', 'eden', 'babel', 'goliath']
+NAMES = ['poster', 'mountain', 'scroll', 'cards', 'list', 'newspaper', 'stone', 'road', 'neon', 'letter', 'chat', 'comic', 'blocks', 'portal', 'dinosaurs', 'horses', 'spy', 'stage', 'revelation', 'ark', 'temple', 'wilderness', 'sodom', 'eden', 'babel', 'goliath', 'spirits']
 SHOOT = """
 const {chromium}=require('playwright'),fs=require('fs');(async()=>{const j=JSON.parse(fs.readFileSync(0,'utf8')),b=await chromium.launch();
 const c=await b.newContext({viewport:{width:390,height:780},deviceScaleFactor:1.6});
