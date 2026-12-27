@@ -100,7 +100,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'circus': 'Rye&family=Old+Standard+TT:wght@700',
         'shark': 'Bowlby+One&family=Karla:wght@800',
         'sword': 'Big+Shoulders+Display:wght@900&family=Barlow:wght@700',
-        'submarine': 'Jost:wght@600;900'}
+        'submarine': 'Jost:wght@600;900',
+        'swing': 'Bangers&family=Nunito:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -920,9 +921,25 @@ def submarine():
     return b + f'<g transform="translate(0 1340)">{dv.floor(420)}<rect x="-60" y="600" width="1320" height="300" fill="#f2dfae"/></g>' + ''.join(put(o, 600 + d * x, y, s, d) for d in (1, -1) for o, x, y, s in ((dv.coral(dv.PINK, 210), 230, 1780, 1), (dv.weed('#2f9b7e', 260), 370, 1784, 1), (dv.coral(dv.ORG, 260), 510, 1790, 1))) + put(dv.crab(), 600, 1740, 1.7)
 
 
+
+def swing():
+    import math, tract_swing as sg
+    from tract_creatures import put
+    b = f'<defs>{sg.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{sg.PUR}"/>' + ''.join(sg.P('#7a2aa8', f'M600 640L{600+2400*math.cos(a):.0f} {640+2400*math.sin(a):.0f}L{600+2400*math.cos(a+.13):.0f} {640+2400*math.sin(a+.13):.0f}Z') for a in (i * math.tau / 24 for i in range(24)))
+    b += f'<g transform="translate(590 -270) rotate(-7) scale(2.7)">{sg.hat()}</g>' + put(sg.note(sg.LIME), 130, -480, 1.7) + put(sg.note(sg.CREAM, 1), 1030, -520, 1.8) + put(sg.note(sg.RED, 1), 120, -170, 1.4)
+    big = lambda y, z, w, wide, c, k: text(600, y, z, 'Bangers', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs" stroke="{sg.INK}" stroke-width="{k}" stroke-linejoin="round" paint-order="stroke"')
+    b += f'<g transform="rotate(-2 600 90)">{big(178, 238, "JESUS KILLS!", 1090, sg.RED, 26)}{big(166, 238, "JESUS KILLS!", 1090, sg.YEL, 24)}</g>'
+    b += f'<rect x="158" y="210" width="884" height="872" rx="26" fill="{sg.CREAM}" stroke="{sg.INK}" stroke-width="10"/><rect x="172" y="224" width="856" height="844" rx="16" fill="none" stroke="{sg.GRN}" stroke-width="9"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{sg.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#a81226" d="{cores()}"/>')
+    b += f'<rect x="196" y="1102" width="808" height="80" fill="{sg.YEL}" stroke="{sg.INK}" stroke-width="7"/>' + text(600, 1158, 52, 'Nunito', 800, sg.INK, addr('swing'), 'text-anchor="middle"')
+    b += big(1322, 146, 'REPENT BEFORE', 960, sg.LIME, 20) + big(1466, 146, "IT'S TOO LATE!", 960, sg.LIME, 20)
+    return b + f'<g transform="translate(0 1560)"><rect x="-60" y="60" width="1320" height="700" fill="url(#st)"/><path fill="{sg.GOLD}" stroke="{sg.INK}" stroke-width="6" d="M-60 -10H1260V40{"q-37.5 46 -75 0"*18}Z"/><rect x="-80" y="380" width="1360" height="400" fill="#5b2c12" stroke="{sg.INK}" stroke-width="7"/>{put(sg.bass(), 210, 410, 1.12)}{put(sg.drum(), 520, 404, 1.45)}<g transform="translate(910 250) rotate(-20) scale(1.5)">{sg.trumpet()}</g></g>'
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
