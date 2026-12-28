@@ -112,8 +112,8 @@ Edit `docs/translations/index.html` by hand when a translation is started, finis
 
 ## Thank you (`thanks/`)
 
-An unlisted page (Daniel 2026-12-27) with the site's features and who suggested each. Edit `docs/thanks/index.html` by hand:
-when a feature is added, add a line with the person who suggested it. Nothing on the site links to it.
+The site's features and who suggested each (Daniel 2026-12-27). Edit `docs/thanks/index.html` by hand: when a feature is added,
+add a line with the person who suggested it, with `class="other"` when that is not Daniel, so that it stands out. Only the About page links to it.
 
 ## Spanish (`espanol/`)
 
