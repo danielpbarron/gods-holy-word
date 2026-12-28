@@ -13,16 +13,16 @@ H('I', 'What They Teach')
 P('They call it "sin transference," and Malcolm Collins says of it,')
 Q(say('infants', 'While he may have died for our sins, we do not believe in sin transference. Our sins do not get transferred to him.'))
 P('Simone Collins had just said it more plainly:')
-Q(say('infants', 'And we don’t think that Jesus died for our sins. Or at least I don’t.', who='Simone Collins'))
+Q(say('infants', 'And we don’t think that Jesus died for our sins, or at least I don’t.', who='Simone Collins', words='And we don’t think that Jesus died for our sins. Or at least I don’t.'))
 P('In "Tract 8" he says what he thinks of a God who would lay our sins on Jesus:')
 Q(say('T8', 'I\'m like, , , that sounds like a malevolent entity to me.'))
 P('What do they have instead? Each man must take away his own sin:')
-Q(say('T8', 'No individual can sacrifice another to relieve themselves of their own sin. Only in your own martyrdom in your own sacrifice. Can your sin be forgiven?'))
+Q(say('T8', 'No individual can sacrifice another to relieve themselves of their own sin. Only in your own martyrdom, in your own sacrifice, can your sin be forgiven.', words='No individual can sacrifice another to relieve themselves of their own sin. Only in your own martyrdom in your own sacrifice. Can your sin be forgiven?'))
 P('"For the word of the cross is foolishness to those who are perishing, but to us who are being saved it is power of God" (1 Corinthians 1:18).')
 
 H('II', '"It\'s Never Sent To God"')
 P('Their main argument is from the scapegoat of Leviticus 16. The Hebrew word there is <i>azazel</i>, which they take for the name of a demon:')
-Q(say('T8', 'the only place we find it happening is when the send transference is being sent to Azazel. It\'s never sent to God. There is no sin transference ritual for God.',
+Q(say('T8', 'the only place we find it happening is when the sin transference is being sent to Azazel. It\'s never sent to God. There is no sin transference ritual for God.',
       words=('the only place', 'transference ritual for God.')))
 P('It is all through Leviticus, and it is always for God. The first offering in the book, a burnt offering to Yehvah, begins this way:')
 Q(S('Leviticus 1:4', keep=['This indicates placing the sins']))
@@ -36,7 +36,7 @@ P('"As far as the east is from the west, so far has he removed our transgression
 
 H('III', '"The God Of Blood Magic And Animal Sacrifice"')
 P('They go further. The sacrifices themselves, they say, were for a false god who got into the Bible:')
-Q(say('T8', 'And yes, I am very confident in my stance that the God of blood magic and animal sacrifice and gold and gemstones and. All of that.', words=('And yes, I am very confident', 'and gold and gemstones')))
+Q(say('T8', 'And yes, I am very confident in my stance that the God of blood magic and animal sacrifice and gold and gemstones and all of that.', words=('And yes, I am very confident', 'and gold and gemstones')))
 P('He goes on that this god ' + inl('T8', 'is not the real God or a benevolent entity') + '. This is blasphemy. Leviticus opens with, "Yehvah spoke to him from the tent of meeting saying" (Leviticus 1:1), and it is Yehvah who says of the blood, "I have given it to you upon the altar to atone upon your souls" (Leviticus 17:11). '
   'Nor did Moses bring it in. "Yehvah looked to Abel and his offering" (Genesis 4:4), and He smelled the soothing aroma of Noah\'s (Genesis 8:21).')
 P('For proof they say that the ritual ' + inl('T8', 'Does not work', words=('This ritual. Does not work',)) + ', because the men who refused to go into Canaan were not cleared by it, and died in the wilderness. But God never gave an offering for what those men did. He says so in the next chapter. For the one who sins unintentionally there is a sin offering, "and it shall be forgiven to him" (Numbers 15:28).')
@@ -60,7 +60,7 @@ P('Of that verse "Tract 9" says that ' + inl('T9', 'This could simply mean that 
 H('V', 'The Lamb Of God Who Removes The Sin Of The World')
 P('To get around John the Baptist, "Tract 9" goes to the Greek. It says that the word for "take away" in John 1:29 ' + inl('T9', 'is a form of anaphero', words='which is a form of anaphero') + ', to carry up, and so,')
 Q(say('T9', 'it could also be saying that he is not taking away our sin but being sacrificed on the altar of our sin.', who=''))
-P('That is the opposite of what John said. And the Greek is wrong. The word in John 1:29 is not a form of <i>anapherô</i>. It is from <i>airô</i>, and it is what Joshua said at the tomb of Lazarus, "Remove the stone" (John 11:39). When they had done it, the stone was not there anymore. John says it once more in his letter: "that one was manifested so that he might remove our sins" (1 John 3:5).')
+P('That is the opposite of what John said, and "Tract 9" is mistaken about the Greek. The word in John 1:29 is not a form of <i>anapherô</i>. It is from <i>airô</i>, and it is what Joshua said at the tomb of Lazarus, "Remove the stone" (John 11:39). When they had done it, the stone was not there anymore. John says it once more in his letter: "that one was manifested so that he might remove our sins" (1 John 3:5).')
 P('<i>Anapherô</i> is in 1 Peter 2:24 and Hebrews 9:28, and it does mean to bear up. What He bore up, on the tree, in His body, was "our sins." To say that He only carried ' + inl('T9', 'the weight of our sinful condition', words='carrying the weight of our sinful condition') + ' is to put other words where God put those.')
 
 H('VI', '"Covenant Language, Not Transference Language"')
@@ -87,10 +87,15 @@ P('It is for God to say what the price is, and He has said it: "with precious bl
 
 H('VIII', '"I Don\'t Consent To That"')
 P('They think that taking this gift would be wicked. God, they suppose, may have left it in the Bible as a test, to see who would be bad enough to accept:')
-Q(say('T9', 'Like some somebody tells me they\'re the sinless person who died and was tortured for you and so you can just give all your sins to that person. And I\'d be like, I don\'t I don\'t consent to that. Like that seems unjust. That seems like it would make me a bad person.', who='',
+# Daniel 2026-12-27: 'i think he says "Like somebody" (he pauses between some and body)'; "give it a footnote"
+SOMEBODY = own('The show\'s transcript has "some somebody." In the recording he says the word once, with a short pause between "some" and "body."')
+Q(say('T9', 'Like somebody' + SOMEBODY + ' tells me they\'re the sinless person who died and was tortured for you and so you can just give all your sins to that person. And I\'d be like, I don\'t I don\'t consent to that. Like that seems unjust. It seems like it would make me a bad person.', who='',
       words=('Like some somebody tells me', 'would make me a bad person')))
-P('It would be unjust to seize some innocent man and punish him for what others did. That is not what happened. In "Tract 8" Malcolm Collins did say that Jesus was unwilling, but in "Tract 9" he took it back, and there he was right: ' + inl('T9', 'I think this makes it clear it was a voluntary sacrifice') + '. "No one takes it from me, but I lay it down of myself" (John 10:18).')
-P('And He is not some third man who has nothing to do with it. A mere man could not do this for another:')
+# Daniel 2026-12-27, on "That is not what happened": 'it is technically what happened, but still under romans 11:36'
+P('An innocent man was seized and punished for what others did. That is what happened. One of the men crucified beside Him said, "But this one did nothing wrong" (Luke 23:41), and Isaiah says, "For the transgression of my people the stroke was upon him" (Isaiah 53:8). The men who did it did evil. They took Him "by lawless hands" (Acts 2:23).')
+P('But God was the cause of it, as He is of everything: "Because, from him and through him and unto him are all things" (Romans 11:36). Joshua was "delivered by the determined counsel and foreknowledge of God" (Acts 2:23), and those who gathered against Him did "whatever your hand and your counsel determined to be" (Acts 4:28). (See ' + AS('calvinarmin', 'i-total-depravity-or-free-will-calvinists-contend', 'Calvinism &amp; Arminianism, section I') + '.) Does that make God unjust, as Malcolm Collins supposes? "There is not unrighteousness with the God, is there? May it not be!" (Romans 9:14).')
+P('And Joshua was willing. In "Tract 8" Malcolm Collins did say that He was not, but in "Tract 9" he took it back, and there he was right: ' + inl('T9', 'I think this makes it clear it was a voluntary sacrifice') + '. "No one takes it from me, but I lay it down of myself" (John 10:18).')
+P('Nor is He some third man who has nothing to do with it. A mere man could not do this for another:')
 Q(S('Psalm 49:7-8'))
 P('"But Gods will redeem my soul from the hand of sheol" (Psalm 49:15). The One we sinned against is the One who paid. "God was in Christ reconciling a world to himself, not accounting their trespasses to them" (2 Corinthians 5:19). The Collinses teach that Jesus is only a man, and so they cannot see it (see <a href="../only-a-man/">The Son Of The Living God</a>).')
 P('Peter did not consent either, twice. When Joshua said that He must suffer and be killed, Peter told Him, "This shall by no means be to you," and He answered, "Get behind me, Satan!" (Matthew 16:22-23). When He stooped to wash Peter\'s feet, Peter refused again:')
@@ -101,7 +106,7 @@ H('IX', '"Only In Your Own Martyrdom"')
 P('In place of the blood of Christ they put our own lives, spent for our children\'s sake, one generation after another:')
 Q(say('T0', 'Only through generational martyrdom can God\'s son, representing all of us, but also God, because we will eventually become God, remove mankind\'s flaws that prevent us from joining with God.'))
 P('It is good to give up one\'s life for others. He left us "a pattern" (1 Peter 2:21), and "we ought to lay down the souls on behalf of the brethren" (1 John 3:16). But no one\'s sin was ever taken away by it. "If I deliver my body so that I will be burned, but do not have love, I am profited nothing" (1 Corinthians 13:3). We cannot pay with our lives, for our lives are what is unclean: "all our righteousnesses are like a garment of menstruations" (Isaiah 64:6). '
-  'And if we could, then He died for no reason. "For if righteousness is through law, then Christ died for nothing" (Galatians 2:21).')
+  'And if we could, then He died for no reason. "For if righteousness is through law, then Christ died for nothing" (Galatians 2:21). See <a href="../by-grace/">By Grace You Have Been Saved</a>.')
 P('They have the generations of men offering themselves, century after century, and never finishing. That is the priests of the old covenant all over again:')
 Q(S('Hebrews 10:11-14'))
 
@@ -118,7 +123,7 @@ Q(say('T5', 'And I\'m like, I don\'t believe that God is the type of entity that
 P('And Simone Collins,')
 Q(say('trolling', 'who has the gumption to believe that God is personally offended by you messing up God who made you?', who='Simone Collins'))
 P('David did, and God wrote it down for us: "Against you, you only, I have sinned, and done the bad in your eyes" (Psalm 51:4). Joshua taught His disciples to ask, "And forgive us our debts" (Matthew 6:12), and He said that the man who went home justified was the one who would not even lift his eyes to heaven, but prayed, "God, be merciful to me, the sinner!" (Luke 18:13).')
-P('They think it ' + inl('T9', 'ridiculous', words=('being able to pray to Jesus right before you die', 'I always thought was ridiculous')) + ' that a man could pray to Jesus right before he dies and be forgiven. There was one who did. He had no time left to make anything right, and no children to live for. He said, "Remember me, Lord, when you come in your kingdom," and He said to him, "Truly I say to you, today with me you shall be in the paradise" (Luke 23:42-43).')
+P('They think it ' + inl('T9', 'ridiculous', words=('being able to pray to Jesus right before you die', 'I always thought was ridiculous')) + ' that a man could pray to Jesus right before he dies and be forgiven. There was one who did. He was a criminal with only hours left to live. He feared God, he confessed that he was getting what he deserved, and he rebuked the other condemned man (Luke 23:40-41). Then he said, "Remember me, Lord, when you come in your kingdom," and He said to him, "Truly I say to you, today with me you shall be in the paradise" (Luke 23:42-43).')
 Q(S('1 John 1:8-10'))
 
 H('XII', 'Conclusion')

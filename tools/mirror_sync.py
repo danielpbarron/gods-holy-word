@@ -58,6 +58,8 @@ def links(h, base):
 def crawl(resume=False):
     if not resume and os.path.isdir(RAW): import shutil; shutil.rmtree(RAW)
     os.makedirs(RAW, exist_ok=True)
+    # a resumed run keeps the dates the interrupted one noted for the pages it already has
+    dates = json.load(open(f'{TMP}/crawl.json')).get('modified', {}) if resume and os.path.exists(f'{TMP}/crawl.json') else {}
     seen, failed, missing, assets = set(), [], [], collections.Counter()
     q = collections.deque(['home.html', 'index.html', 'mischome.html', 'falseteachershome.html'])
     # every page the mirror already has is checked too, even if nothing links to it any more
@@ -75,7 +77,8 @@ def crawl(resume=False):
         p = q.popleft()
         if p in seen: continue
         seen.add(p)
-        if os.path.exists(f'{RAW}/{fname(p)}'):  # fetched by an earlier, interrupted run
+        have = os.path.exists(f'{RAW}/{fname(p)}')
+        if have:  # fetched by an earlier, interrupted run
             b = open(f'{RAW}/{fname(p)}', 'rb').read()
         else: b = get(BASE + urllib.parse.quote(p), f'{RAW}/{fname(p)}')
         if b is None:
@@ -90,10 +93,11 @@ def crawl(resume=False):
             if not path or path.startswith(SKIP_DIRS) or ' ' in path: continue
             if path.lower().endswith(('.html', '.htm')): q.append(path)
             else: assets[path] += 1
-        time.sleep(1)
+        if not have: time.sleep(1)
+    dates.update({p: LASTMOD[BASE + urllib.parse.quote(p)] for p in seen if BASE + urllib.parse.quote(p) in LASTMOD})
     json.dump({'when': time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), 'pages': sorted(seen), 'failed': failed, 'missing': missing,
                'assets': sorted(assets), 'home800': s800 is not None,
-               'modified': {p: LASTMOD[BASE + urllib.parse.quote(p)] for p in seen if BASE + urllib.parse.quote(p) in LASTMOD}}, open(f'{TMP}/crawl.json', 'w'), indent=1)
+               'modified': dates}, open(f'{TMP}/crawl.json', 'w'), indent=1)
     print(len(seen) - len(failed) - len(missing), 'pages fetched,', len(failed), 'failed (bot check),', len(missing), 'not found')
 
 # ---------- comparing Darwin's page with the mirrored one (by words, so markup changes don't count) ----------

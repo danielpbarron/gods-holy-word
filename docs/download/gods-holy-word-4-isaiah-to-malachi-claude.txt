@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-25 from https://holygods.org
+Generated 2026-12-27 from https://holygods.org
 File 4 of 6: Isaiah to Malachi, Claude's renderings
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -481,7 +481,7 @@ Isaiah 4:3 And it will be that he who is left in Zion,
     and he who remains in Jerusalem,
     will be called holy,
     everyone who is written for life in Jerusalem,
-Isaiah 4:4 when my Lords has washed away the filth of the daughters of Zion,
+Isaiah 4:4 when my Lords, he has washed away the filth of the daughters of Zion,
     and has rinsed the blood of Jerusalem from her midst
     by a spirit of judgment and by a spirit of burning.
 Isaiah 4:5 Then Yehvah will create over every dwelling place of Mount Zion
@@ -726,7 +726,7 @@ Isaiah 8:5 And Yehvah spoke to me again, saying,
 Isaiah 8:6 “Because this people has rejected
     the waters of Shiloah that go gently,
     and rejoices in Rezin and the son of Remaliahu,[3]
-Isaiah 8:7 therefore, behold, my Lords is bringing up against them
+Isaiah 8:7 therefore, behold, my Lords, he is bringing up against them
     the waters of the River, mighty and many,
     the king of Assyria and all his glory.
     And it will go up over all its channels
@@ -827,7 +827,7 @@ Isaiah 9:7 [1] Of the increase of his government and of peace
     from now and forever.
     The zeal of Yehvah of hosts will do this.[6]
 
-Isaiah 9:8 [1] My Lords has sent a word in Jacob,
+Isaiah 9:8 [1] My Lords, he has sent a word in Jacob,
     and it has fallen in Israel.
 Isaiah 9:9 [1] And all the people will know it,
     Ephraim and the inhabitant of Samaria,
@@ -851,7 +851,7 @@ Isaiah 9:15 [1] The elder and the man of rank, he is the head,
     and the prophet who teaches falsehood, he is the tail.
 Isaiah 9:16 [1] And those who guide this people lead them astray,
     and those who are guided by them are swallowed up.
-Isaiah 9:17 [1] Therefore my Lords does not rejoice over their young men,
+Isaiah 9:17 [1] Therefore my Lords, he does not rejoice over their young men,
     nor have compassion on their fatherless and widows,
     for everyone is godless and an evildoer,
     and every mouth speaks folly.
@@ -918,7 +918,7 @@ Isaiah 10:10 As my hand has found the kingdoms of the idols,
 Isaiah 10:11 shall I not do to Jerusalem and her images
     as I have done to Samaria and her idols?”
 
-Isaiah 10:12 And it will be, when my Lords has finished all his work in Mount Zion and in Jerusalem, I will punish the fruit of the greatness of heart of the king of Assyria and the glory of his haughty looks.
+Isaiah 10:12 And it will be, when my Lords, he has finished all his work in Mount Zion and in Jerusalem, I will punish the fruit of the greatness of heart of the king of Assyria and the glory of his haughty looks.
 
 Isaiah 10:13 For he says,
     “By the strength of my hand I have done it,
@@ -2144,7 +2144,7 @@ Isaiah 28:1 Woe to the crown of pride of the drunkards of Ephraim,
     and to the fading flower of his glorious beauty,
     which is upon the head of the fat valley
     of those overcome with wine!
-Isaiah 28:2 Behold, my Lords has one strong and mighty,
+Isaiah 28:2 Behold, my Lords, he has one strong and mighty,
     like a storm of hail, a destroying tempest,
     like a storm of mighty waters overflowing.
     He will cast it down to the earth with the hand.
@@ -4117,7 +4117,7 @@ Isaiah 49:13 Sing for joy, heavens, and rejoice, earth!
     For Yehvah has comforted his people,
     and will have compassion on his afflicted.
 Isaiah 49:14 But Zion said, “Yehvah has forsaken me,
-    and my Lords has forgotten me.”
+    and my Lords, he has forgotten me.”
 Isaiah 49:15 “Can a woman forget her nursing child,
     and have no compassion on the son of her womb?
     Even these may forget,
@@ -8388,7 +8388,7 @@ Footnotes to Jeremiah 32 (Claude's rendering, not Darwin Fish's):
 [1] (Jeremiah 32:1) Written בשנת; read בַּשָּׁנָה (basshânâh), “in the year of” against “in the year.” About 587 B.C., the year before the city fell (52:5-6, 52:12, 52:29).
 [2] (Jeremiah 32:4) Written עינו; read עֵינָיו (`ênâyv), “his eye” against “his eyes.” Fulfilled in 39:5-7 and 52:9-11.
 [3] (Jeremiah 32:7) The law of Leviticus 25:25 (Darwin), “and his redeemer, the one near, comes to him, so he may redeem his brother's item.”
-[4] (Jeremiah 32:9) Literally “seven shekels and ten the silver.” Compare Genesis 23:16 (Darwin), “and weighed out for Ephron the silver ... shekels of silver,” and Matthew 27:7-10.
+[4] (Jeremiah 32:9) Literally “seven shekels and ten the silver.” Compare Genesis 23:16 (Darwin), “and Abraham weighed out for Ephron the silver ... shekels of silver,” and Matthew 27:7-10.
 [5] (Jeremiah 32:12) Baruch the scribe appears here first; see 36:4 and chapter 45.
 [6] (Jeremiah 32:17) לֹא יִפָּלֵא (lo' yippâlê') “nothing is too wondrous” (KJV “there is nothing too hard”; YLT “there is nothing too wonderful”), the word of Genesis 18:14 (Darwin), “Is anything too difficult for Yehvah?” Compare verse 27 and Luke 1:37.
 [7] (Jeremiah 32:18) Exodus 20:6 (Darwin), “And doing lovingkindness to thousands to those who love me.” הָאֵל הַגָּדוֹל הַגִּבּוֹר (hâ'êl haggâdol haggibbor) “the great God, the Mighty One,” as Deuteronomy 10:17 and Isaiah 9:6, “Mighty God.”
@@ -10003,7 +10003,7 @@ Footnotes to Jeremiah 52 (Claude's rendering, not Darwin Fish's):
 [17] (Jeremiah 52:17) 2 Kings 25:13 (Darwin), “And the pillars of bronze, that of Yehvah's house, and the bases, and the sea of bronze that was in Yehvah's house Chaldeans broke in pieces and carried their bronze to Babel.” Compare 27:19-22.
 [18] (Jeremiah 52:18) 2 Kings 25:14 (Darwin), “And the pots, and the shovels, and the trimmers, and the pans, and all the vessels of bronze that they ministered with them, they took.”
 [19] (Jeremiah 52:19) 2 Kings 25:15 (Darwin), “And the fire-pans, and the bowls which were of gold gold and silver silver, captain of guards took.” “Gold gold” and “silver silver” repeat the Hebrew: what was gold, as gold, and what was silver, as silver.
-[20] (Jeremiah 52:20) 2 Kings 25:16 (Darwin), “The pillars, the one sea, and the bases that Solomon made for Yehvah's house, there was no weight to the bronze of all these vessels.” Only Jeremiah names the twelve cattle (1 Kings 7:25). The LXX has “twelve bronze cattle under the sea.”
+[20] (Jeremiah 52:20) 2 Kings 25:16 (Darwin), “The two pillars, the one sea, and the bases that Solomon made for Yehvah's house, there was no weight to the bronze of all these vessels.” Only Jeremiah names the twelve cattle (1 Kings 7:25). The LXX has “twelve bronze cattle under the sea.”
 [21] (Jeremiah 52:21) Written קומה; read קוֹמַת (qomat). 2 Kings 25:17 (Darwin), “Eighteen cubits high was the one pillar, and the capital upon it was bronze.” Compare 1 Kings 7:15.
 [22] (Jeremiah 52:22) 2 Kings 25:17 (Darwin), “And the height of the capital was three cubits. And the lattice, and the pomegranates upon the capital roundabout was all bronze. And like these was the second pillar upon the lattice.” Kings has three cubits; Jeremiah and 1 Kings 7:16 have five.
 [23] (Jeremiah 52:23) רוּחָה (ruchah), “toward the wind,” that is, on the sides, facing outward. Ninety-six could be seen from the sides, of a hundred in all.
@@ -10143,14 +10143,14 @@ Lamentations 1:14 “The yoke of my transgressions is bound;
     by his hand they are woven together.
     They have come up upon my neck;
     he has made my strength stumble.
-    My Lords has given me into the hands
+    My Lords, he has given me into the hands
     of those I am not able to stand before.[12]
 
-Lamentations 1:15 “My Lords has rejected all my mighty men
+Lamentations 1:15 “My Lords, he has rejected all my mighty men
     in my midst.
     He has called an appointed time against me
     to break my young men.
-    My Lords has trodden as a winepress
+    My Lords, he has trodden as a winepress
     the virgin daughter of Judah.[13]
 
 Lamentations 1:16 “For these things I weep;
@@ -10223,14 +10223,14 @@ Footnotes to Lamentations 1 (Claude's rendering, not Darwin Fish's):
 === Lamentations 2 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/lamentations/2/
 
-Lamentations 2:1 How my Lords in his anger
-    clouds over the daughter of Zion!
+Lamentations 2:1 How my Lords, in his anger,
+    he clouds over the daughter of Zion!
     He has cast down from the heavens to the earth
     the beauty of Israel,
     and has not remembered his footstool
     in the day of his anger.[1]
 
-Lamentations 2:2 My Lords has swallowed up,
+Lamentations 2:2 My Lords, he has swallowed up,
     and has not pitied, all the dwellings of Jacob.
     He has thrown down in his wrath
     the strongholds of the daughter of Judah.
@@ -10250,7 +10250,7 @@ Lamentations 2:4 He has bent his bow like an enemy;
     In the tent of the daughter of Zion
     he has poured out his fury like fire.
 
-Lamentations 2:5 My Lords has become like an enemy;
+Lamentations 2:5 My Lords, he has become like an enemy;
     he has swallowed up Israel.
     He has swallowed up all her palaces;
     he has destroyed his strongholds,
@@ -10264,7 +10264,7 @@ Lamentations 2:6 And he has done violence to his booth, as a garden;
     and has spurned in the indignation of his anger
     king and priest.[5]
 
-Lamentations 2:7 My Lords has rejected his altar;
+Lamentations 2:7 My Lords, he has rejected his altar;
     he has abhorred his sanctuary.
     He has delivered into the enemy's hand
     the walls of her palaces.
@@ -10481,7 +10481,7 @@ Lamentations 3:34 To crush under his feet
 Lamentations 3:35 to turn aside the judgment of a man
     before the face of the Most High,
 Lamentations 3:36 to subvert a man in his cause,
-    my Lords does not see it.[11]
+    my Lords, he does not see it.[11]
 
 Lamentations 3:37 Who is this who said, and it was,
     if my Lords did not command it?[12]
@@ -10564,7 +10564,7 @@ Footnotes to Lamentations 3 (Claude's rendering, not Darwin Fish's):
 [8] (Lamentations 3:24) Compare Numbers 18:20; Psalm 16:5; 73:26; 119:57.
 [9] (Lamentations 3:30) Matthew 5:39 (Darwin), “But whoever slaps you upon your right cheek, turn to him the other also.” Compare Isaiah 50:6.
 [10] (Lamentations 3:32) Written חסדו (chasdô) “his kindness”; read חֲסָדָיו (chasâdâyv) “his kindnesses.”
-[11] (Lamentations 3:36) Verses 34-36 are one sentence. “My Lords does not see it” (KJV “the Lord approveth not”) may also be read as a question, “Does not my Lords see it?” that is, he does not approve it.
+[11] (Lamentations 3:36) Verses 34-36 are one sentence. “My Lords, he does not see it” (KJV “the Lord approveth not”) may also be read as a question, “My Lords, does he not see it?” that is, he does not approve it.
 [12] (Lamentations 3:37) Genesis 1:3 (Darwin), “And Gods, he said, ‘Let there be light, and there was light.’” Compare Psalm 33:9.
 [13] (Lamentations 3:38) Compare Isaiah 45:7 and Amos 3:6. See MacArthur Wars Against The Truth <https://holygods.org/atc/macwars/#i-the-cause-of-evil>, section I, and Calvinism & Arminianism, Neither Are In The Truth <https://holygods.org/atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend>, section I.
 [14] (Lamentations 3:39) Written חטאו (chet'ô) “his sin”; read חֲטָאָיו (chatâ'âyv) “his sins” (so NAS; KJV “the punishment of his sins”).
@@ -15453,7 +15453,7 @@ Footnotes to Hosea 12 (Claude's rendering, not Darwin Fish's):
 [10] (Hosea 12:9) Exodus 20:2 (Darwin), “I am Yehvah your Gods who brought you out from the land of Egypt from the house slavery.” The appointed feast is the feast of huts, Leviticus 23:42 (Darwin), “In huts you shall dwell seven days.”
 [11] (Hosea 12:10) “Give parables” (KJV “used similitudes”) is אֲדַמֶּה ('adammeh), “I liken,” “I use likenesses.” Compare Hebrews 1:1 (this series), “In many portions and in many ways long ago the God, having spoken to the fathers in the prophets.”
 [12] (Hosea 12:11) “Heaps” is גַּלִּים (gallîym), a play on Gilgal and on Galeed in Gilead, Genesis 31:48 (Darwin), “This heap is a witness between me and you today.” Therefore, its name was called Galeed.”
-[13] (Hosea 12:12) Genesis 28:5 (Darwin), “and he went to Padan Aram.” Genesis 29:20 (Darwin), “So Jacob served seven years for Rachel, and in his love for her, they were in his eyes as a few days.” Genesis 31:41 (Darwin), “I served you 14 years for your daughters and six years for your flock.”
+[13] (Hosea 12:12) Genesis 28:5 (Darwin), “and he went to Padan Aram.” Genesis 29:20 (Darwin), “So Jacob served seven years for Rachel, and in his love for her, they were in his eyes as a few days.” Genesis 31:41 (Darwin), “I served you 14 years for your two daughters and six years for your flock.”
 [14] (Hosea 12:13) The prophet is Moses, Deuteronomy 18:15 (Darwin), “Yehvah your Gods shall raise up a prophet from your midst from your brethren like me. You shall listen to him.” “Kept” (KJV “was he preserved”; YLT “watched”) is נִשְׁמָר (nishmâr), the verb of verse 12, “he kept sheep.” Compare Deuteronomy 34:10.
 [15] (Hosea 12:14) “His Lords” (KJV “his Lord”) is אֲדֹנָיו ('adônâyv), the plural of majesty, as in Darwin's “my Lords” (Judges 6:22).
 
@@ -15704,7 +15704,7 @@ Footnotes to Joel 1 (Claude's rendering, not Darwin Fish's):
 [7] (Joel 1:8) “Husband” is בַּעַל (ba`al), “owner,” rendered “husband” as in Exodus 21:22 (Darwin), “as the woman’s husband puts upon him.” She was betrothed and he died before the marriage; compare Deuteronomy 22:23-24.
 [8] (Joel 1:10) Deuteronomy 11:14 (Darwin), “And you will gather your grain and your new wine and your fresh oil.” Compare Hosea 2:8-9 (this series).
 [9] (Joel 1:12) “Dried up” is הוֹבִישׁ (hôvîysh), and “be ashamed” in verse 11 is the same word in sound, הֹבִישׁוּ (hôvîyshû); the play runs through verses 10-17. “The sons of Adam,” as Darwin renders בְּנֵי אָדָם (benêy 'âdâm), e.g. Deuteronomy 32:8 (Darwin), “in his dividing sons of Adam.”
-[10] (Joel 1:14) “Sacred assembly” (KJV, NAS “a solemn assembly”; YLT “a restraint”) is עֲצָרָה (`atsârâh), as Deuteronomy 16:8 (Darwin), “and in the seventh is a sacred assembly to Yehvah your Gods.”
+[10] (Joel 1:14) “Sacred assembly” (KJV, NAS “a solemn assembly”; YLT “a restraint”) is עֲצָרָה (`atsârâh), as Deuteronomy 16:8 (Darwin), “and in the seventh day is a sacred assembly to Yehvah your Gods.”
 [11] (Joel 1:15) “Destruction from the Almighty” is כְּשֹׁד מִשַּׁדַּי (keshod mishadday), a play on sound; Isaiah 13:6 (this series), “Howl, for the day of Yehvah is near,” has the same line. “Almighty” as Genesis 17:1 (Darwin), “I am God Almighty.”
 [12] (Joel 1:17) “Seeds,” “shrivel,” and “clods” are words found only here, and their sense is uncertain.
 [13] (Joel 1:20) “Long for” (KJV “cry also unto thee”; NAS “pant for Thee”) is תַּעֲרוֹג (ta`arôg), as Psalm 42:1 (this series), “As a deer pants over the stream beds of water.”
@@ -16466,7 +16466,7 @@ Amos 7:4 Thus Lords Yehvih showed me: and behold, Lords Yehvih was calling to co
 Amos 7:5 And I said, “Lords Yehvih, cease, please! How shall Jacob stand? For he is small.”
 Amos 7:6 Yehvah relented concerning this. “This also shall not be,” said Lords Yehvih.
 
-Amos 7:7 Thus he showed me: and behold, my Lords was standing upon a wall made by a plumb line, with a plumb line in his hand.[5]
+Amos 7:7 Thus he showed me: and behold, my Lords, he was standing upon a wall made by a plumb line, with a plumb line in his hand.[5]
 Amos 7:8 And Yehvah said to me, “What do you see, Amos?” And I said, “A plumb line.” And my Lords said,
 
 Amos 7:8 (continued) Behold, I am setting a plumb line in the midst of my people Israel;
@@ -16953,7 +16953,7 @@ Footnotes to Jonah 4 (Claude's rendering, not Darwin Fish's):
 [5] (Jonah 4:6) “A plant” (so NAS; KJV, YLT “a gourd”) is קִיקָיוֹן (qîyqâyôn), found only in this chapter; perhaps the castor oil plant, or a gourd. “To deliver him from his bad,” לְהַצִּיל לוֹ מֵרָעָתוֹ (lehatsiyl lo mêrâ`âto), his discomfort, and his evil temper (verse 1).
 [6] (Jonah 4:8) “Scorching” (KJV “vehement”; YLT “cutting”) is חֲרִישִׁית (charîyshîyth), found only here. Genesis 41:6 (Darwin), “thin and scorched by the east wind.” “Asked his soul to die,” as 1 Kings 19:4 (Darwin), “And he asked his soul to die.”
 [7] (Jonah 4:10) “A son of a night” (so YLT; KJV “which came up in a night”), in one night.
-[8] (Jonah 4:11) “Twelve ten-thousands” (KJV “sixscore thousand”; YLT “twelve myriads”) is שְׁתֵּים עֶשְׂרֵה רִבּוֹ (shettêym `esrêh ribbo), a hundred and twenty thousand. “Who do not know between their right hand and their left,” as Deuteronomy 1:39 (Darwin), “and your sons who do not know good and bad.” The book ends with Yehvah's question. Matthew 20:15 (Darwin), “Is your eye evil because I am good?”
+[8] (Jonah 4:11) “Twelve ten-thousands” (KJV “sixscore thousand”; YLT “twelve myriads”) is שְׁתֵּים עֶשְׂרֵה רִבּוֹ (shettêym `esrêh ribbo), a hundred and twenty thousand. “Who do not know between their right hand and their left,” as Deuteronomy 1:39 (Darwin), “and your sons who do not know today good and bad.” The book ends with Yehvah's question. Matthew 20:15 (Darwin), “Is your eye evil because I am good?”
 
 
 ########################################################################
@@ -17061,7 +17061,7 @@ Footnotes to Micah 1 (Claude's rendering, not Darwin Fish's):
 [13] (Micah 1:12) “Bitterness” (KJV “Maroth”) is מָרוֹת (mârôth), Maroth; she looks for good, and receives bitterness. Amos 3:6 (this series), “If there is bad in a city, has not Yehvah done it?”
 [14] (Micah 1:13) “Swift steed” (KJV “the swift beast”; NAS “the team of horses”) is רֶכֶשׁ (rekhesh), which sounds like Lachish, לָכִישׁ (lâkhîysh). Lachish was among the chariot cities (1 Kings 10:26) and trusted in horses, Deuteronomy 17:16 (Darwin), “Only, he shall not multiply for himself horses.” Sennacherib besieged it, 2 Kings 18:14, 17.
 [15] (Micah 1:14) “Parting gifts” (KJV “presents”), as a dowry when a daughter is given away, 1 Kings 9:16 (Darwin), “and gave her, a parting gift, to his daughter.” “Possession of Winepress” is מוֹרֶשֶׁת גַּת (moreshet gat), Moresheth Gath, Micah's own town, which sounds like מְאֹרָשָׂה (me'ôrâsâh), “betrothed.” “A deceitful brook” is אַכְזָב ('akhzâv), a stream that dries up, a play on Achzib, אַכְזִיב ('akhzîyv), Joshua 15:44 (Darwin), “and Keilah, and Achzib, and Mareshah.” Jeremiah 15:18 (this series).
-[16] (Micah 1:15) “The heir” is הַיֹּרֵשׁ (hayyôrêsh), the one who takes possession, a play on Mareshah, מָרֵשָׁה (mârêshâh). “The glory of Israel shall come to Adullam,” the nobles will hide in caves, as David did, 1 Samuel 22:1 (Darwin), “And David went and escaped to a cave of Adullam.”
+[16] (Micah 1:15) “The heir” is הַיֹּרֵשׁ (hayyôrêsh), the one who takes possession, a play on Mareshah, מָרֵשָׁה (mârêshâh). “The glory of Israel shall come to Adullam,” the nobles will hide in caves, as David did, 1 Samuel 22:1 (Darwin), “And David went from there and escaped to a cave of Adullam.”
 [17] (Micah 1:16) Deuteronomy 14:1 (Darwin), “and you shall not put baldness between your eyes for the dead”; here it is mourning for those carried away. “The eagle” may be the griffon vulture, whose head is bare.
 
 === Micah 2 (Claude's rendering, not Darwin Fish's) ===
@@ -19145,7 +19145,7 @@ Footnotes to Zechariah 13 (Claude's rendering, not Darwin Fish's):
 [1] (Zechariah 13:1) “Impurity” (so NAS; KJV “uncleanness”) is נִדָּה (niddâh), the word of “the waters of impurity,” Numbers 19:9 (Darwin), “to keep for the waters of impurity. It is a sin offering.” Darwin's footnote at Leviticus 12:2 gives the uses of this word. Ezekiel 36:25 (this series). 1 John 1:7 (this series).
 [2] (Zechariah 13:2) “Cut off the names,” as Hosea 2:17 (this series). “The spirit of uncleanness,” Mark 1:23 (Darwin) speaks of “a man with an unclean spirit.”
 [3] (Zechariah 13:3) Deuteronomy 18:20 (Darwin), “But, the prophet who presumes to speak a word in my name which I did not command him to speak… so that prophet shall die.” Deuteronomy 13:6, 9 (Darwin), “If your brother, son of your mother, or your son or your daughter… For killing you shall kill him.” “Pierce” is וּדְקָרֻהוּ (udqâruhû), the same verb as 12:10.
-[4] (Zechariah 13:4) “A hairy mantle” (KJV “a rough garment”), the dress of Elijah, 2 Kings 1:8 (Darwin), “An owner of hair and a leather belt girded on his loins.” Matthew 3:4 (Darwin), “Now John himself had his clothing from camel’s hair.”
+[4] (Zechariah 13:4) “A hairy mantle” (KJV “a rough garment”), the dress of Elijah, 2 Kings 1:8 (Darwin), “A man, an owner of hair and a leather belt girded on his loins.” Matthew 3:4 (Darwin), “Now John himself had his clothing from camel’s hair.”
 [5] (Zechariah 13:5) Amos 7:14 (this series), “I am not a prophet.” “A man acquired me” is אָדָם הִקְנַנִי ('âdâm hiqnanîy), sold as a bondservant; others read אֲדָמָה קִנְיָנִי ('adâmâh qinyânîy) “the ground has been my possession.” Genesis 4:12 (Darwin), “When you work the ground.”
 [6] (Zechariah 13:6) “Between your hands” (KJV “in thine hands”; NAS “between your arms”), on the chest or the arms. The cuttings of the prophets of Baal, 1 Kings 18:28 (Darwin), “and cut themselves (as was their judgment) with swords,” against Leviticus 19:28 (Darwin), “And a cut for the soul you shall not put in your flesh.” He claims they came from friends.
 [7] (Zechariah 13:7) Matthew 26:31 (Darwin), “for it has been written, 'I will strike the shepherd, and the sheep of the flock will be scattered.'” Mark 14:27 (Darwin), “'I will strike the shepherd, and the sheep will be scattered.'” “My associate” is עֲמִיתִי (`amîytîy), the word Darwin renders “associate” in Leviticus; his footnote at Leviticus 5:19 says it is found only in Leviticus “and Zechariah 13:7.” The shepherd is Yehvah's equal. Darwin's footnote on John 1:14 lists Zechariah 13:7. “The little ones” is הַצֹּעֲרִים (hatsto`arîym), the least of the flock. See The Lord Is A Man of War <https://holygods.org/atc/lordisaman/#ii-two-men>, section II.

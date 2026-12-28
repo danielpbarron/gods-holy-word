@@ -20,12 +20,13 @@ P('He says of himself, ' + inl('T9', 'I’m going to be very very thorough in ar
 
 H('II', 'What Solomon Wrote')
 P('The tract begins with Ecclesiastes. Malcolm Collins says,')
-Q(say('T9', 'The same thing happens to you that happens to animals. You have the same type of soul as animals. God specifically is testing to make sure you know this to deny this as a sin.',
+DENY = own('The show\'s transcript has "to make sure you know this to deny this as a sin." In the recording he says, "to make sure you know this. To deny this is a sin."')
+Q(say('T9', 'The same thing happens to you that happens to animals. You have the same type of soul as animals. God specifically is testing to make sure you know this. To deny this is a sin.' + DENY,
       words=('The same thing happens to you', 'know this to deny this as a sin')))
 P('He begins to read at Ecclesiastes 3:18. Here is the passage, with the verse that comes before it:')
 Q(S('Ecclesiastes 3:17-21', keep=['The Masoretic pointing reads']))
 P('Solomon says that a man dies as a beast dies, that both of them have breath, and that both go back to the dust. That is so. But right before he says it, he says that "the Gods will judge the righteous and the wicked." He does not say that the beasts will be. And he says that the spirit of man "goes upward." Malcolm Collins tells his listeners the opposite, and says that Solomon is the one who says it:')
-Q(say('T9', 'we’re told in Ecclesiastes very explicitly that any anyone tells you that an animal soul goes down and a human soul goes up, they are lying to you.',
+Q(say('T9', 'we’re told in Ecclesiastes very explicitly that if anyone tells you that an animal soul goes down and a human soul goes up, they are lying to you.',
       words=('told in Ecclesiastes very explicitly', 'they are lying to you')))
 P('Solomon ends the book this way:')
 Q(S('Ecclesiastes 12:7'))
@@ -70,7 +71,7 @@ P('So he would have the thief ask to be remembered, and Joshua answer him that t
 
 H('V', 'The Verse He Left Out')
 P('Malcolm Collins asks,')
-Q(say('T9', 'If people are going to heaven, then why did the Bible say that they’re asleep, which is the closest thing it could have had to saying that they were in an unconscious state',
+Q(say('T9', 'If people are going to heaven, then why does the Bible say that they’re asleep, which is the closest thing it could have had to saying that they were in an unconscious state',
       words=('If people are going to heaven', 'in an unconscious state')))
 P('The Scripture does call death sleep (John 11:11-14). It also says what it is that sleeps. When Joshua died, "many of the bodies of the saints who had fallen asleep were raised" (Matthew 27:52). In the grave a dead man\'s body looks like a sleeper, and like a sleeper it will be woken. But he reads the first letter to the Thessalonians to show that there is nobody awake in heaven:')
 Q(say('T9', 'So, he’s coming to the dead in Christ, not with the dead in Christ, and the dead in Christ are already asleep',
@@ -96,15 +97,15 @@ P('Malcolm Collins found that scholars agree with him, and then he noticed somet
 H('VII', 'The Rich Man And Lazarus')
 Q(S('Luke 16:22-24', keep=['Αιδη', 'This is the fate of all the wicked']))
 P('The rich man has died, and he has been buried. He sees, he speaks, he is thirsty, and he is in pain. It is not the last day yet, because he has five brothers who are still alive in his father\'s house, and he wants them to be warned (Luke 16:27-28). If this happened to one man, then all that Malcolm Collins teaches about death is false. He gives two reasons for saying that it did not:')
-Q(say('T9', 'The first being that it is after a list of parables. The second, and this is a big one, is that Hayes is not Christian.',
+Q(say('T9', 'The first being that it is after a list of parables. The second, and this is the big one, is that Hades is not Christian.',
       words=('The first being that it is after', 'a big one, is that')))
-P('("Hayes" is the transcript\'s spelling of "Hades.") As to the first, Joshua does not call it a parable. He says, "There was a certain rich man" (Luke 16:19), and He gives the poor man\'s name. Darwin Fish writes, "Luke 16:19-31 is no parable or make believe story. Christ spoke truth about two real men" (' + AS('hell', 'iv-objections-to-the-reality-of-hell', 'Hell, section IV') + ').')
+P('As to the first, Joshua does not call it a parable. He says, "There was a certain rich man" (Luke 16:19), and He gives the poor man\'s name. Darwin Fish writes, "Luke 16:19-31 is no parable or make believe story. Christ spoke truth about two real men" (' + AS('hell', 'iv-objections-to-the-reality-of-hell', 'Hell, section IV') + '). And if it were a parable, that would not help Malcolm Collins. What Joshua tells us in a parable is true also, for God is not a liar (Romans 3:4).')
 P('He explains the second in another episode: ' + inl('muslim', 'it would say Sheol if it meant like the real Jewish hell, right? But it didn’t. It said Hades.', words=('it would say Sheol if it meant', 'It said Hades')) + ' But Luke wrote in Greek, and Hades is the Greek word for Sheol. David wrote, "you will not leave my soul to sheol" (Psalm 16:10), and when Peter quotes him, Luke writes, "you will not forsake my soul into Hades" (Acts 2:27). If the word makes Luke 16 a story about Greek gods, then it does the same to the psalm. Joshua says it in other places where He is telling no story. Capernaum "will be brought down to Hades" (Matthew 11:23). The gates of Hades shall not prevail against His assembly (Matthew 16:18). And when He had risen from the dead, He said, "I have the keys of the death and of the Hades" (Revelation 1:18).') 
 P('Nor were the dead silent in the Sheol of the Jews. Isaiah tells the king of Babylon what will happen when he dies:')
 Q(S('Isaiah 14:9-10', keep=['רְפָאִים']))
 P('Ezekiel says the same of Pharaoh: "The strong among the mighty shall speak to him out of the midst of sheol" (Ezekiel 32:21). Neither of these men learned it from the Greeks.')
 P('What does he say, then, that Joshua was doing when He told this to the Pharisees?')
-Q(say('T9', 'So, he used an alternate afterlife. I think assuming that people would know that the afterlife wasn’t real',
+Q(say('T9', 'So, he used an alternate afterlife, I think, assuming that people would know that the afterlife wasn’t real',
       words=('So, he used an alternate afterlife', 'people would know that the afterlife')))
 P('By this account Christ warned men of a flame that He knew was not there. The Scripture says of Him, "nor was deceit found in his mouth" (1 Peter 2:22). And look at what the rich man asked for. He wanted someone to go and tell his brothers, "so that they don\'t also come into this place of torment" (Luke 16:28). He would say the same to Malcolm Collins. Abraham\'s answer was, "They have Moses and the prophets. Let them hear them" (Luke 16:29).')
 
@@ -162,7 +163,7 @@ P('And the same God says, "I have no pleasure in the death of the wicked, but th
 
 H('XI', 'A Great Chasm')
 P('He does not say that all sinners are erased. He finds three classes of people in the Bible:')
-Q(say('T9', 'The people who are blotted from the book of life. The people who are brought back and then given the chance to be, you know, educated by the righteous souls, right?',
+Q(say('T9', 'The people who are blotted from the book of life, the people who are brought back and then given the chance to be, you know, educated by the righteous souls, right?',
       words=('The people who are blotted from the', 'educated by the righteous souls')))
 P('The third class is the righteous, who will do the educating. As for the punishment of the second class, ' + inl('T9', 'you show up at a cocktail party in God’s metaverse and everyone pulls up your history', words=('show up at a cocktail party', 'everyone pulls up your history')) + '. He takes the three classes from Daniel:')
 Q(S('Daniel 12:2-3'))
@@ -174,7 +175,7 @@ P('The Scripture does tell of one generation to whom good news was announced aft
 
 H('XII', 'He Ate Before Them')
 P('Malcolm Collins does believe in a resurrection of some kind. He says that the men of the far future, whom he calls God (see <a href="../future-god/">Before Me No God Was Formed</a>), will be able')
-Q(say('T9', 'to grab the consciousnesses of those it favored when they died, given it can project itself at any point in time in history and place them within a virtual environment that represents the perfect reward for them.',
+Q(say('T9', 'to grab the consciousnesses of those it favored when they died, given it can project itself at any point in time and history and place them within a virtual environment that represents the perfect reward for them.',
       words=('to grab the consciousnesses of those', 'represents the perfect reward for them')))
 P('He finds this in Job, who says that he will see God from his flesh after his skin is gone. ' + inl('T9', 'They are in a virtual body', words='They are in a virtual body') + ', says Malcolm Collins. Job says,')
 Q(S('Job 19:25-27'))

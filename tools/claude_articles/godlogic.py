@@ -41,7 +41,7 @@ def S(book, ch, v1, v2=None):
 def own_note(html):
     """A footnote of the article's own (not on a quoted verse); it joins the list at the end."""
     common.NOTE_ID[0] += 1; nid = common.NOTE_ID[0]
-    common.ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(nid)}</a><div><p data-own="1">{html}</p></div></li>')
+    common.ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(nid)}</a><div><p data-own="1">{fslib.linkify(html)}</p></div></li>')
     return f'<sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(nid)}</a></sup>'
 
 YT = 'https://www.youtube.com/@GodLogicApologetics'

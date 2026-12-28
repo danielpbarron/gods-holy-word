@@ -13,7 +13,9 @@ P('Malcolm Collins says who each prophet was for:')
 Q(say('vetting', 'So, you know, Jesus was meant as a prophet for his people, Moses was meant as a prophet for his people, Joseph Smith was meant as a prophet for his people.'))
 P('He reads the Quran as teaching the same thing, and he agrees with it:')
 Q(say('hippy', 'this is saying that you get rewarded if you are a Christian for following the Christian scriptures, if you are a Jew for following the Jewish scriptures, and if you are a Muslim for following the Muslim scriptures'))
-P('So a man can join their religion and go on being what he was: ' + inl('sneako', 'within the techno tradition, you can still be a Muslim') + '. He would not want everyone to believe one thing. He says that ' + inl('T1', 'to have the whole world under one religion, is to silence the voice of God') + '.')
+# Daniel 2026-12-27: 'audio says “within the techno-puritan tradition”'
+TECHNO = own('The show\'s transcript has "the techno tradition." In the recording he says "techno-puritan."')
+P('So a man can join their religion and go on being what he was: ' + inl('sneako', 'within the techno-puritan tradition, you can still be a Muslim', words='within the techno tradition, you can still be a Muslim') + '.' + TECHNO + ' He would not want everyone to believe one thing. He says that ' + inl('T1', 'to have the whole world under one religion, is to silence the voice of God') + '.')
 P('Not every religion is on his list. The prophets on it are Moses, Christ, Muhammad, Joseph Smith, and Reade, and at times the reformers and others. Their cartoon for children puts their own religion at the end of the line:')
 Q(say('cartoon', 'Our understanding of God has grown as our ability to understand Him has grown: from Abraham, to Moses, to Jesus, to the Reformation, to Technopuritans like you.', who=''))
 P('What they say about the Lord Himself, that He was only a man and a prophet among others, is answered in <a href="../only-a-man/">The Son Of The Living God</a>. This article is about the other prophets and the other ways.')
@@ -21,7 +23,7 @@ P('What they say about the Lord Himself, that He was only a man and a prophet am
 H('II', '"The Him Here Could Be Any Believer"')
 P('Malcolm Collins knows the verse at the top of this page. In "Tract 10" he reads it out and says what he thinks it means:')
 Q(say('T10', 'he clearly means when read in context, that the only way to God is through true believers, not literally just him.'))
-Q(say('T10', 'What he’s saying here in context is that yes, the only pass to God is through him, which The him here could be any believer, because we all have God in us the same way Jesus did, in Jesus own words. Which means that Jesus literally, i. e. Christianity literally, is not the only path to God, so long as it is one of the other true religions.',
+Q(say('T10', 'What he’s saying here in context is that yes, the only path to God is through him, which the him here could be any believer, because we all have God in us the same way Jesus did, in Jesus’s own words, which means that Jesus literally, i.e. Christianity literally, is not the only path to God, so long as it is one of the other true religions.',
       words=('yes, the only pass to God is through him', 'so long as it is one of the other true religions')))
 P('He asks us to read it in context, so here is the context. It is the night before the cross. Joshua has told them that He is going to His Father, and that they know the way. Thomas says that they do not:')
 Q(S('John 14:5-9'))
@@ -46,7 +48,7 @@ Q(S('Zechariah 14:9'))
 
 H('IV', '"Tesseract God"')
 P('Islam says that Christ is not the Son of God, and the Bible says that He is. How can both be from God? Malcolm Collins answers with a picture. A tesseract is a cube with one more dimension than ours, and no one in our world could see more of it than its shadow. God, he says, is like that, and each religion is one of the shadows:')
-Q(say('T1', 'When people see contradictions between them, it is like pointing out that a cube leaves multiple irreconcilable two dimensional shadows. They are only irreconcilable because you assume the shape you are trying to create. out of them is two rather than three dimensions.',
+Q(say('T1', 'When people see contradictions between them, it is like pointing out that a cube leaves multiple irreconcilable two dimensional shadows. They are only irreconcilable because you assume the shape you are trying to create out of them is two rather than three dimensions.',
       words=('When people see contradictions between them', 'multiple irreconcilable two dimensional shadows')))
 P('A cube can have a square shadow and a six-sided one. But neither shadow says anything about the other. The Quran does. These lines are quoted in Darwin Fish\'s article ' + AS('quran', 'iii-the-false-god-of-the-quran', 'The Quran') + ':')
 Q('<blockquote class="tp"><p>Allah is One God: Glory be to Him: (Far Exalted is He) above having a son. (Quran 4:171)</p></blockquote>')
@@ -60,7 +62,7 @@ P('The Scripture does speak of shadows. The feasts and the new moons and the Sab
 
 H('V', '"Overly Capricious"')
 P('Why does he think that there must have been other prophets? He gives the reason in many episodes:')
-Q(say('hippy', 'It would seem very capricious for God to give a message that you needed to know to be saved to people in Ancient Israel and then not have that message spread to people in the Americas for, like, a thousand years. Or, you know, all of the people who would have lived and died before that message was released. That seems overly capricious to me.',
+Q(say('hippy', 'It would seem very capricious for God to give a message that you needed to know to be saved to people in ancient Israel and then not have that message spread to people in the Americas for, like, a thousand years. Or, you know, all of the people who would have lived and died before that message was released. That seems overly capricious to me.',
       words=('It would seem very capricious for God', 'That seems overly capricious to me')))
 Q(say('split', 'Couldn’t we at least have one Jesus per continent or have Jesus teleport between the various continents to give the revelation in multiple places?'))
 P('And this is how he settles it:')
@@ -94,7 +96,7 @@ Q(S('1 John 5:13'))
 
 H('VI', 'Test The Spirits')
 P('He says that Christ promised us more prophets:')
-Q(say('T1', 'Quote, Therefore I send you prophets and wise men and scribes, some of whom you will kill and crucify, some of whom you will flog in your synagogues and persecute from town to town, end quote. So take the prophets like Joseph Smith or Muhammad, who Many might say we should not include within the Abrahamic pantheon. Does this not seem like a prophetic description of them, both killed by other followers of the Abrahamic tradition?',
+Q(say('T1', 'Quote, Therefore I send you prophets and wise men and scribes, some of whom you will kill and crucify, some of whom you will flog in your synagogues and persecute from town to town, end quote. So take the prophets like Joseph Smith or Muhammad, who many might say we should not include within the Abrahamic pantheon. Does this not seem like a prophetic description of them, both killed by other followers of the Abrahamic tradition?',
       words=('So take the prophets like Joseph Smith or Muhammad', 'by other followers of the Abrahamic tradition')))
 P('He stops in the middle of the sentence. Joshua is speaking to the scribes and Pharisees in Jerusalem, and He goes on to say when it would happen, and to whom:')
 Q(S('Matthew 23:34-36', keep=['Acts 26:11']))
@@ -108,7 +110,7 @@ SUB('A', '"All prophets have to be dead"')
 P('The Collinses have made another test. They saw that anyone could stand up and say that he is a prophet, so they made a rule:')
 Q(say('leave', 'All prophets have to be dead. That’s just a rule. You cannot say that someone is a prophet, and you should not look for prophetic wisdom from an individual who’s not dead. That is just not the way God communicates. God will only communicate through dead prophets.',
       words=('All prophets have to be dead', 'God will only communicate through dead prophets')))
-P('By that rule no one could have listened to Moses, or to Jeremiah, or to Christ, until it was too late. And in the very chapter that he quotes from, a few verses before the ones he quotes, Joshua speaks of men who honored the prophets once they were dead:')
+P('By that rule, the people to whom God sent Moses, and Jeremiah, and Christ should not have listened to them while they were there speaking. We still listen to them now, but God commanded those people to listen then. And in the very chapter that he quotes from, a few verses before the ones he quotes, Joshua speaks of men who honored the prophets once they were dead:')
 Q(S('Matthew 23:29-31'))
 P('We do have a prophet who was dead. He is the one whom Moses promised, and God said of Him, "the man who does not listen to my word that he speaks in my name, I myself will seek it from him" (Deuteronomy 18:19). But He is not dead now:')
 Q(S('Revelation 1:17-18'))
@@ -119,9 +121,14 @@ SUB('A', 'Muhammad')
 P('We have read it above. He said that God has no Son, and that the Son did not die.')
 Q(S('1 John 2:22-23'))
 P('A Muslim does not know the Father by another way. He "does not have the father either."')
-P('The cartoon tells children that God made a covenant with Ishmael, and it shows them Genesis 17:20 on the screen, where God promises to make Ishmael a great nation. ' + inl('cartoon', 'To Ishmael’s descendants God sent a prophet, and the religion called Islam.') + ' This is the next verse:')
+P('The cartoon shows children the verse in which God promises His covenant to Isaac (Genesis 17:19). Then it says,')
+Q(say('cartoon', 'But the Jews were not the only people God made a covenant with.', who=''))
+P('The verse on the screen at that moment is Genesis 17:20, where God promises to make Ishmael a great nation. The cartoon goes on, ' + inl('cartoon', 'To Ishmael’s descendants God sent a prophet, and the religion called Islam.') + ' Here is the verse from their screen, with the one that comes after it:')
 Q(S('Genesis 17:20-21'))
-P('Abraham had asked for Ishmael, and God heard him and blessed the boy. But He gave the covenant to Isaac. The verse after the one on their screen denies what they are telling the children.')
+# Daniel 2026-12-27: they do not deny Isaac's covenant, they say that another was given to Ishmael's descendants; and the Scripture does not say that Islam came to them.
+P('The Collinses know that God gave a covenant to Isaac. They say that He gave another one to Ishmael\'s descendants. But the verse on their screen does not say so. God promised to bless Ishmael, to multiply him, and to make him a great nation. Then He says, "But my covenant I will establish with Isaac." No verse tells of another covenant made with Ishmael\'s descendants, or of a prophet sent to them with another religion.')
+P('Nor does Scripture say that Islam came to Ishmael\'s descendants. It names his 12 sons and says where they dwelt, "from Havilah as far as Shur" (Genesis 25:13-18). That Muhammad came from them is what Muslims say, and the cartoon tells it to children as if the Bible had said it.')
+P('And God does not have one way for one nation and another way for the next. "The God now commands all men everywhere to repent" (Acts 17:30), and that includes the sons of Ishmael.')
 SUB('B', 'Joseph Smith')
 Q(say('mormons', 'Joseph Smith was self evidently a divinely inspired individual.'))
 P('They like Joseph Smith because he ' + inl('T1', 'brought the first primitive understanding that it was man himself that eventually becomes God', words=('brought the first primitive understanding', 'that eventually becomes God')) + '. He did teach that. "God himself was once as we are now, and is an exalted man," he said, as Darwin Fish quotes him in ' + AS('mormonism', 'i-like-corruptible-man', 'Mormonism') + '. God says,')
@@ -137,7 +144,7 @@ H('VIII', '"It Adds One Book To The Bible"')
 P('That is how their website answers the question of what their Bible is:')
 Q(web('faq/', 'It adds one book to the Bible. William Winwood Reade’s The Martyrdom of Man (1872). Revelation is not accepted as scripture.', 'technopuritan.com', words='It adds one book to the Bible.'))
 P('Malcolm Collins says that they see Reade\'s book ' + inl('T8', 'as sort of canonical within our larger biblical canon') + '. How does he know that it is from God? He says that there was one way for God to show him:')
-Q(say('T6', 'the only way he could prove to me the text was actually directly inspired by him was to include something totally unfakeable. That anyone could independently verify, like a detailed prediction of future events in a widely printed yet somehow almost entirely forgotten Victorian work.',
+Q(say('T6', 'the only way he could prove to me the text was actually directly inspired by him was to include something totally unfakeable that anyone could independently verify, like a detailed prediction of future events in a widely printed yet somehow almost entirely forgotten Victorian work.',
       words=('the only way he could prove to me the text', 'almost entirely forgotten Victorian work')))
 P('Reade wrote in 1872 of three inventions to come: a new force in place of steam, machines that fly, and food made by chemistry. The cartoon says, ' + inl('cartoon', 'Every one of them came true.') + ' So let us give him the inventions, and read what God said to Israel about a prophet whose sign comes true:')
 Q(S('Deuteronomy 13:1-3'))

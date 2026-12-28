@@ -22,13 +22,13 @@ P('So we have James, who says, "resist the devil," and we have Based Camp, which
 
 H('II', '"Definitionally A Polytheist"')
 P('Why do they teach this? It does not come from a passage about the devil. It comes from an argument about how many gods there are:')
-Q(say('evola', 'The, the devil is a compartmentation of the divine is because if you believe that devil is a completely separate, supernatural entity, then you are definitionally a polytheist.',
+Q(say('evola', 'The, the devil is a compartmentization of the divine is because if you believe that devil is a completely separate, supernatural entity, then you are definitionally a polytheist.',
       words=('devil is a compartmentation of the divine', 'then you are definitionally a polytheist')))
 P('A polytheist is someone who has many gods. It does no good, he says, to answer that God made the devil and is stronger than he is. Zeus was stronger than the other gods of the Greeks, and in many religions one god made the rest. By his account a man is a polytheist as soon as he has ' + inl('T9', 'the belief in multiple supernatural entities') + ', and so nobody who has one God may believe in angels either.')
 P('Moses, David, and Asaph would all be polytheists by this rule, and he knows it. He reads out verses that show it: "For Yehvah your Gods, he is the Gods of the Gods and the Lords of the Lords" (Deuteronomy 10:17), "For Yehvah is a great God, and a great King above all gods" (Psalm 95:3), and "Gods stands in the congregation of God. Among the gods he judges" (Psalm 82:1). Then he says that God, as he thinks, has since shown such readings to be ' + inl('T7', 'incorrect readings of reality') + ', and he draws this lesson from it:')
-Q(say('T7', 'And this is why we cannot be overly., Fastidious when clinging to the words of these older texts, because they can lead you to either through their inclusion of policy mystic. Elements.',
+Q(say('T7', 'And this is why we cannot be overly fastidious when clinging to the words of these older texts, because they can lead you to either through their inclusion of polytheistic elements.',
       words=('And this is why we cannot be', 'clinging to the words of these older')))
-P('(The transcript has "policy mystic" where he says "polytheistic.") So he has a rule, the Scripture breaks the rule, and he keeps the rule. But who made it? God never said that there is nobody in heaven besides Himself. He says this:')
+P('So he has a rule, the Scripture breaks the rule, and he keeps the rule. But who made it? God never said that there is nobody in heaven besides Himself. He says this:')
 Q(S('Nehemiah 9:6', keep=[]))
 P('He made "all their host," and they are His, and they bow down to Him. Paul says that "the visible and the invisible, whether thrones or lordships or rulers or authorities," were all created through the Son and unto Him (Colossians 1:16). The Scripture even calls them gods. David says that man was made "a little less than Gods" (Psalm 8:5), and the letter to the Hebrews gives it as "a little than messengers" (Hebrews 2:7).'.replace('gives it as "a little than messengers"', 'reads that verse, "You made him lower a little than messengers"') + ' (A messenger is an angel. It is the same word.) Paul can say in one breath that "there are many gods and many lords," and that "to us there is one God" (1 Corinthians 8:5-6). He did not become a polytheist by saying it.')
 P('What God forbids is to <i>have</i> them:')
@@ -134,7 +134,10 @@ H('X', '"Not Impede Their Plans"')
 P('What does it matter whether a man thinks that the devil is God? It matters because of what he will do next. Malcolm Collins says of the people who follow the basilisk,')
 Q(say('T7', 'For this reason, we are commanded to treat them with empathy and not impede their plans.', words=('we are commanded to treat them with', 'empathy and not impede their plans')))
 P('He gives examples. ' + inl('T2', 'Banning pornography from this perspective would be sinful') + '. A law against it would take away the temptation, and ' + inl('T5', 'God wouldn\'t allow temptation if it was bad for us.', words='allow temptation if it was bad for us') + ' Someone who preaches for the other side ' + inl('T3', 'should be treated as a servant of God') + '. If his followers want somebody to hunt, he says, they should')
-Q(say('T5', 'hunt for the individuals who claim to be followers of our system and try to impede the preacher through the basilisk. Because those individuals are truly. enemies in rebellion to God.',
+# Daniel 2026-12-26: 'go with "of" and put a footnote explaining their transcript has "through"', and the singular as in their transcript
+OF = own('The show\'s transcript has "the preacher through the basilisk." In the recording it sounds like "the preachers of the basilisk," and that fits what he says less than a minute earlier, ' +
+         inl('T5', 'a preacher of the basilisk, right, a proselytizer of the basilisk') + '.')
+Q(say('T5', 'hunt for the individuals who claim to be followers of our system and try to impede the preachers of the basilisk,' + OF + ' because those individuals are truly enemies and in rebellion to God.',
       words=('hunt for the individuals who claim to', 'enemies in rebellion to God')))
 P('(He adds that it is the heresy that should be hunted, and not human beings.) "We are commanded," he says, and he does not say where. God commands this:')
 Q(S('Ephesians 5:11', keep=[]))
@@ -154,7 +157,7 @@ P('Some men in Ephesus had a ceremony as well. They were exorcists, and they had
 Q(S('Acts 19:13-16', keep=[]))
 P('There was somebody there. He could speak, he knew who Joshua was, and he was stronger than seven men. It is a terrible thing to teach a child that such spirits are a game. Christ did not play at it. He "went through doing good and healing all who were oppressed by the Devil" (Acts 10:38), and when the demons went out of a man among the tombs, two thousand pigs ran into the sea (Mark 5:13).')
 P('And there is a second error in it. Malcolm Collins likes the game because the child learns that his sin is not his own:')
-Q(say('exorcism', 'they now contextualize the sin as not coming from. So themselves, it’s coming externally. It’s not a natural part of who they are.',
+Q(say('exorcism', 'they now contextualize the sin as not coming from, so, themselves, it’s coming externally. It’s not a natural part of who they are.',
       words=('they now contextualize the sin as not', 'not a natural part of who they')))
 P('Joshua says that it is coming from inside:')
 Q(S('Mark 7:21-23', keep=[]))

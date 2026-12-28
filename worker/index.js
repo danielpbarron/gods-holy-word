@@ -14,8 +14,12 @@
 //   a:<path>    the approved pings of one article (JSON array, newest first)
 //   s:<hash>    source+article already handled ("pending" / "approved" / "rejected"), stops repeats
 //
+//   g:<id>      a group of notes that a reader shared by link (see groups() below)
+//
 // It also forwards the first addresses of the Spanish pages (see spanish() below).
 // Every other request is served from docs/ as before (wrangler.jsonc sends only these paths here).
+
+import { card } from './card.js';
 
 const SITE = 'https://holygods.org';
 const HOSTS = new Set(['holygods.org', 'www.holygods.org']);
@@ -23,7 +27,7 @@ const MAX_PENDING = 300;
 const MAX_FETCH = 1_500_000;
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const p = url.pathname;
     try {
@@ -34,6 +38,9 @@ export default {
       if (p.startsWith('/trackback/')) return await trackback(req, url, env);
       if (p === '/webmention') return await webmention(req, url, env);
       if (p === '/xmlrpc' || p === '/xmlrpc.php') return await pingback(req, env);
+      if (p === '/api/groups' || p.startsWith('/api/groups/')) return await groups(req, url, env);
+      if (p.startsWith('/notes/') || p.startsWith('/g/')) return await groupLink(req, url, env, ctx);
+      if (p === '/admin/groups' || p === '/admin/groups/') return await adminGroups(req, url, env);
       if (p === '/admin/trackbacks' || p === '/admin/trackbacks/') return await admin(req, url, env);
     } catch (e) {
       return new Response('Server error: ' + (e && e.message || e), { status: 500 });
@@ -41,6 +48,134 @@ export default {
     return env.ASSETS.fetch(req);
   },
 };
+
+// ---------- groups of notes shared by link ----------
+
+// A reader's named group of notes, highlights and bookmarks, put here when they tap "Make a link" in My Notes (docs/mine.js;
+// Daniel 2026-12-27: by link, no accounts). Whoever has the link can read it; the id is too long to guess. Changing or
+// removing it takes the key, which only the maker's browser has; we keep only the key's hash.
+//   POST   /api/groups        the group -> {id, key}
+//   GET    /api/groups/<id>   the group
+//   PUT    /api/groups/<id>   the group again, changed (header X-Group-Key)
+//   DELETE /api/groups/<id>   (header X-Group-Key)
+//   GET    /notes/<id>.png    its preview card for chat apps: a Bible with the group's name on a sticky note (card.js)
+//   GET    /notes/<id>        the link people share: the home page, which opens the group (/g/<id> for its first minutes)
+// The browser checks every part of what it gets, since anyone can put anything here.
+const GROUP_BYTES = 500_000;
+const GROUP_ID = /^[A-Za-z0-9]{12}$/;
+const say = (status, d) => new Response(JSON.stringify(d), {
+  status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex', 'X-Content-Type-Options': 'nosniff' },
+});
+
+function randomId(n) {
+  const abc = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789';      // without the look-alikes 0 O 1 I l
+  let out = '';
+  while (out.length < n) for (const b of crypto.getRandomValues(new Uint8Array(n))) if (b < abc.length * 4 && out.length < n) out += abc[b % abc.length];
+  return out;
+}
+
+// The home page itself, so the address stays; its links ("../style.css") work from /notes/<id> as they do from /home/.
+async function groupLink(req, url, env, ctx) {
+  const [, id, more] = url.pathname.match(/^\/(?:notes|g)\/([^/.]*)(.*)/);
+  if (!GROUP_ID.test(id) || !/^(\/|\.png)?$/.test(more)) return env.ASSETS.fetch(req);
+  if (more === '/' || url.pathname.startsWith('/g/')) return Response.redirect(`${url.origin}/notes/${id}`, 301);
+  const m = (await env.TB.getWithMetadata('g:' + id)).metadata;
+  if (more) return m ? await cardOf(m.name, url, env, ctx) : new Response('Not found', { status: 404 });
+  const page = await env.ASSETS.fetch(new Request(new URL('/home/', url)));
+  const headers = new Headers(page.headers);
+  headers.set('X-Robots-Tag', 'noindex'); headers.set('Cache-Control', 'no-cache'); headers.delete('ETag'); headers.delete('Content-Length');
+  const html = await page.text();
+  return new Response(m ? withCard(html, `${url.origin}/notes/${id}`, m, await hash(m.name)) : html, { status: page.status, headers });
+}
+
+// the home page's preview tags, changed to the group's
+function withCard(html, link, { name, count }, mark) {
+  const tags = [['og:title', name], ['og:description', `${count} saved ${count === 1 ? 'highlight, note or bookmark' : 'highlights, notes and bookmarks'} in God's Holy Word. Open the group to read it or add it to your own notes.`],
+    ['og:url', link], ['og:image', `${link}.png?v=${mark.slice(0, 10)}`], ['og:image:width', '1200'], ['og:image:height', '630'], ['og:image:alt', `A closed Bible with a sticky note on its cover: ${name}`]]
+    .map(([k, v]) => `<meta property="${k}" content="${esc(v)}">`).join('\n') + '\n<meta name="twitter:card" content="summary_large_image">';
+  return html.replace(/<!--lp-->[\s\S]*?<!--\/lp-->/, () => tags)
+    .replace(/<title>[^<]*<\/title>/, () => `<title>${esc(name)} · God's Holy Word</title>`)
+    .replace(/<link rel="canonical"[^>]*>/, () => `<link rel="canonical" href="${esc(link)}">`);
+}
+
+// The card is drawn once for a name and then kept for a while by Cloudflare; whether the group is still there is asked each time.
+async function cardOf(name, url, env, ctx) {
+  const store = globalThis.caches && caches.default, key = `${url.origin}/notes/card/2/${await hash(name)}.png`;      // (another number when the look changes)
+  const kept = store && await store.match(key);
+  const headers = { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=3600', 'X-Robots-Tag': 'noindex' };
+  if (kept) return new Response(kept.body, { headers });
+  const png = await card(name, env, url.origin);
+  if (store) ctx.waitUntil(store.put(key, new Response(png, { headers: { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=2592000' } })));
+  return new Response(png, { headers });
+}
+
+// the group in a request, as it is kept; or what is wrong with it
+async function groupIn(req) {
+  if (!/^application\/json\b/i.test(req.headers.get('Content-Type') || '')) return { status: 415, err: 'Not a group of notes.' };
+  const big = { status: 413, err: 'This group is too big for the website. Send it as a file, or make smaller groups.' };
+  if (Number(req.headers.get('Content-Length')) > GROUP_BYTES) return big;
+  const raw = await req.text();
+  if (new TextEncoder().encode(raw).length > GROUP_BYTES) return big;
+  let d; try { d = JSON.parse(raw); } catch { d = null; }
+  const g = d && Array.isArray(d.groups) && d.groups[0];
+  if (!g || !d.share || typeof g.id !== 'string' || typeof g.name !== 'string' || !g.name.trim() || !Array.isArray(d.items)) return { status: 400, err: 'Not a group of notes.' };
+  const name = g.name.slice(0, 80);
+  return { name, count: d.items.length, text: JSON.stringify({ site: 'holygods.org', share: 1, saved: new Date().toISOString(), groups: [{ id: g.id.slice(0, 60), name, t: Number(g.t) || 0 }], items: d.items }) };
+}
+
+async function groups(req, url, env) {
+  const id = url.pathname.slice('/api/groups/'.length);
+  if (id && !GROUP_ID.test(id)) return say(404, { error: 'There is no group at that link.' });
+  if (id && req.method === 'GET') {
+    const v = await env.TB.get('g:' + id);
+    return v ? say(200, JSON.parse(v)) : say(404, { error: 'There is no group at that link. It may have been removed.' });
+  }
+  if (!(id ? ['PUT', 'DELETE'] : ['POST']).includes(req.method)) return say(405, { error: 'Not allowed.' });
+  if (env.GROUP_LIMIT && !(await env.GROUP_LIMIT.limit({ key: req.headers.get('CF-Connecting-IP') || '' })).success) return say(429, { error: 'Too many at once. Try again in a minute.' });
+  let key = req.headers.get('X-Group-Key') || '', kept = null;
+  if (id) {
+    kept = (await env.TB.getWithMetadata('g:' + id)).metadata;
+    if (!kept) return say(404, { error: 'This group is no longer on the website.' });
+    if (await hash(key) !== kept.key) return say(403, { error: 'Only the browser that made this link can change it.' });
+    if (req.method === 'DELETE') { await env.TB.delete('g:' + id); return say(200, {}); }
+  }
+  const g = await groupIn(req);
+  if (g.err) return say(g.status, { error: g.err });
+  const now = new Date().toISOString(), to = id || randomId(12);
+  if (!id) key = randomId(24);
+  await env.TB.put('g:' + to, g.text, { metadata: { key: await hash(key), name: g.name, count: g.count, made: kept ? kept.made : now, at: now } });
+  return id ? say(200, {}) : say(201, { id: to, key });
+}
+
+// For Daniel: every shared group, to remove one that does not belong on the site. Same password as the trackbacks.
+async function adminGroups(req, url, env) {
+  const no = locked(req, env); if (no) return no;
+  if (req.method === 'POST') {
+    if (!fromHere(req, url)) return new Response('Bad origin', { status: 403 });
+    const id = (await req.formData()).get('id');
+    if (GROUP_ID.test(id || '')) await env.TB.delete('g:' + id);
+    return Response.redirect(url.origin + '/admin/groups', 303);
+  }
+  const all = [];
+  let cur;
+  do {
+    const l = await env.TB.list({ prefix: 'g:', cursor: cur });
+    all.push(...l.keys);
+    cur = l.list_complete ? null : l.cursor;
+  } while (cur);
+  all.sort((a, b) => a.metadata.at < b.metadata.at ? 1 : -1);
+  const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Shared groups · God's Holy Word</title>
+<style>:root{color-scheme:light dark}body{font:17px/1.5 system-ui,sans-serif;max-width:46em;margin:0 auto;padding:1em}
+li{margin:.8em 0}small{display:block;opacity:.75}button{font:inherit;padding:.3em 1em}</style></head><body>
+<h1>Shared groups of notes (${all.length})</h1>
+<p>Groups that readers put on the website. Removing one stops its link; whoever already added it keeps their copy. The list can be a minute behind.</p>
+<ul>${all.map(({ name, metadata: m }) => `<li><a href="/notes/${esc(name.slice(2))}">${esc(m.name)}</a>
+<small>${esc(m.count)} saved · made ${esc(m.made.slice(0, 10))} · changed ${esc(m.at.slice(0, 10))}</small>
+<form method="post"><input type="hidden" name="id" value="${esc(name.slice(2))}"><button>Remove</button></form></li>`).join('\n')}</ul>
+</body></html>`;
+  return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
+}
 
 // ---------- the Spanish pages' first addresses ----------
 
@@ -289,17 +424,27 @@ async function apiList(url, env) {
 
 // ---------- Daniel's approval page ----------
 
-async function admin(req, url, env) {
+// the answer to someone without the password, or null
+function locked(req, env) {
   if (!env.ADMIN_PASSWORD) {
     return new Response('The approval page is not set up yet: add a secret named ADMIN_PASSWORD to the Worker in Cloudflare.\n',
       { status: 503, headers: { 'Content-Type': 'text/plain' } });
   }
   if (!authorized(req, env)) {
-    return new Response('Password needed.\n', { status: 401, headers: { 'WWW-Authenticate': 'Basic realm="holygods.org trackbacks", charset="UTF-8"' } });
+    return new Response('Password needed.\n', { status: 401, headers: { 'WWW-Authenticate': 'Basic realm="holygods.org", charset="UTF-8"' } });
   }
+  return null;
+}
+
+function fromHere(req, url) {
+  const origin = req.headers.get('Origin');
+  return !origin || HOSTS.has(new URL(origin).hostname) || new URL(origin).host === url.host;
+}
+
+async function admin(req, url, env) {
+  const no = locked(req, env); if (no) return no;
   if (req.method === 'POST') {
-    const origin = req.headers.get('Origin');
-    if (origin && !HOSTS.has(new URL(origin).hostname) && new URL(origin).host !== url.host) return new Response('Bad origin', { status: 403 });
+    if (!fromHere(req, url)) return new Response('Bad origin', { status: 403 });
     const f = await req.formData();
     const act = f.get('do'), id = f.get('id'), path = f.get('path');
     if (act === 'approve' || act === 'reject') {

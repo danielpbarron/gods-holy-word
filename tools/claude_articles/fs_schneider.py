@@ -36,7 +36,7 @@ P('Peterson says that Jesus was against blood sacrifice and came for mercy inste
 Q(fs('The point is, the way that God is able to forgive a guilty sinner is when an innocent one dies in that guilty sinner\'s place.', 'Kirt Schneider'))
 P('But to the question he says, ' + fq('No and yes.') + ' and, ' + fq('No, he came to give his blood and yes, he came to release God\'s mercy.') + ' The question was whether Jesus rebuked the sacrifice of blood, and the answer to that is no. Jesus said of the cup,')
 Q(S('Matthew', 26, 28))
-P('and ' + sq('without shedding of blood there is no forgiveness', 'Hebrews', 9, 22) + '. Mercy does not stand against the blood. It comes by the blood. Christ said, ' + sq('let your word be, yes yes, no no', 'Matthew', 5, 37) + '. See ' + BC('sacrifice', 'The Lamb Of God') + '.')
+P('and ' + sq('without shedding of blood there is no forgiveness', 'Hebrews', 9, 22) + '. Mercy does not stand against the blood. It comes by the blood. Christ said, ' + sq('let your word be, yes yes, no no', 'Matthew', 5, 37) + '. See ' + BC('our-sins', 'Without Shedding Of Blood There Is No Forgiveness') + '.')
 
 H('V', 'Conclusion')
 P('Schneider knows that an innocent one died in the sinner\'s place. But he puts the new birth in the will of man, where John says it is not, he explains God with a word the Scripture never uses, and he wears a title Christ forbade.')

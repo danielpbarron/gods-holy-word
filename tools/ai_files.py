@@ -120,6 +120,13 @@ ABOUT = """<p>The translation with every footnote, and the articles, are offered
 <ul class="dl"><li>Darwin Fish's {his_articles} articles only: {articles_darwin_row}</li><li>All the articles, with Claude's: {articles_row}</li></ul>"""
 
 
+def without(text, *patterns):
+    for p in patterns:
+        text, n = re.subn(p, '', text, flags=re.S)
+        if n != 1: sys.exit(f'ai_files.py: not found once: {p}')
+    return text
+
+
 def zipped(files):
     """A zip of {name: text}. Each book, chapter and article is compressed as a piece of its own, so a correction changes only
     its piece, and git stores just that instead of megabytes with every rebuild."""
@@ -205,11 +212,15 @@ def build():
     facts |= {'his_parts': ' · '.join(rows[True]), 'claude_parts': ' · '.join(rows[False]), 'parts': '\n'.join(lines),
               'his': listed(files[True]), 'claudes': listed(files[False])}
     facts['llm'] = ai_text.LLM
-    save('start-here.txt', START_HERE.format(**facts))
+    start, about = START_HERE, ABOUT
+    if not facts['claude_articles']:   # none of Claude's articles is on the list (Daniel 2026-12-27): offer Darwin's only
+        start = without(start, r'\n   b\) All the articles:.*?\{articles_sections\}\)\n', r', and wrote the articles\n  marked "AUTHOR: Claude"')
+        about = without(about, r"<li>All the articles, with Claude's:.*?</li>")
+    save('start-here.txt', start.format(**facts))
 
     path = f'{pages.D}/about/index.html'
     page = open(path, encoding='utf-8').read()
-    new, n = re.subn(r'(<!--ai-files-->).*?(<!--/ai-files-->)', lambda m: m.group(1) + '\n' + ABOUT.format(**facts).replace(' MB)', '&nbsp;MB)') + '\n' + m.group(2), page, flags=re.S)
+    new, n = re.subn(r'(<!--ai-files-->).*?(<!--/ai-files-->)', lambda m: m.group(1) + '\n' + about.format(**facts).replace(' MB)', '&nbsp;MB)') + '\n' + m.group(2), page, flags=re.S)
     if n != 1: sys.exit('ai_files.py: the <!--ai-files--> marks are missing from docs/about/index.html')
     if new != page: open(path, 'w', encoding='utf-8').write(new)
     return len(written)

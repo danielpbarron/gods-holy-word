@@ -15,7 +15,7 @@ P('Adam, in this teaching, is not the beginning of mankind. He stands near the e
 Q(say('npc', 'the label of human, biblically speaking, does not apply to all Homo sapiens', words='does not apply to all Homo sapiens'))
 Q(say('npc', 'God is not a God of homo sapiens. God is a God of moral agents and innovation', words=('God is not a God of homo sapiens', 'moral agents and innovation')))
 P('And this is not only about people who lived long ago:')
-Q(say('npc', 'And that means that a human who is an NPC, who lives an unexamined life, who doesn’t think through their own moral framework, th- their life may have no more value than the life of an animal.',
+Q(say('npc', 'And that means that a human who is an NPC, who lives an unexamined life, who doesn’t think through their own moral framework, that their life may have no more value than the life of an animal.',
       words=('a human who is an NPC', 'value than the life of an animal')))
 P('He is not equally sure of all of it. That a man has to descend from Eve by blood before he can build a civilization is what he calls the strong form of the teaching, and he says that he does not like it. The other form he likes very much. It is that God ' + inl('npc', 'only sees people as man or living man if they have the capacity to exercise moral agency, and not all humans do', words=('only sees people as man or living', 'and not all humans do')) + '. Both of them stand on evolution, so this article begins there.')
 
@@ -43,7 +43,7 @@ P('And the sun, the moon, and the stars were made after them, on the fourth day:
 Q(S('Genesis 1:14-19', keep=['Even though light was created']))
 P('Then on the fifth day came the fish and the birds, both on one day, and on the sixth the beasts and the man. According to the scientists there were fish long before there was any fruit tree, and beasts on the land long before there was any bird, and the sun is older than the earth. The cartoon starts its list on the fifth day and says nothing about the third and the fourth. In another episode Malcolm Collins asks, ' + inl('conspiracy', 'why would God make the fish first?') + ' He did not. He made the grass and the trees first.')
 P('With grown people he is more open about it. He says of the third day,')
-Q(say('evolution', 'this is actually one of the worst parts- For this, which I think would surprise a lot of people, that this is one of the most out of line with our actual understanding of geological history',
+Q(say('evolution', 'this is actually one of the worst parts- for this, which I think would surprise a lot of people, that this is one of the most out of line with our actual understanding of geological history',
       words=('this is actually one of the', 'actual understanding of geological history')))
 P('So he makes it into something else. The "tree making fruit with its seed in it" becomes ' + inl('evolution', 'early microbial life', words='if we take plants to mean, like, early microbial life') + ', and the seed ' + inl('evolution', 'could be describing the evolution of sexuality') + '. The making of the sun becomes ' + inl('evolution', 'an unobscured sky', words='it must mean an unobscured sky') + ', as if the sun had been there all along and the clouds had parted. Where the Spirit of God was hovering over the waters, he says that ' + inl('evolution', 'he’s talking about not literal water, but the formlessness before time', words=('talking about not literal water', 'the formlessness before time')) + '. Any book can be made to agree with any other book by this method. If trees may be microbes, and "He made" may mean "He uncovered," and water may be no water, then what would Genesis have to say before he would admit that it does not agree?')
 P('Moses wrote, "And Gods, he made the two great lights," and, "He also made the stars." He did not write that they came into view.')
@@ -52,7 +52,7 @@ H('IV', '"A Plan For Adam To Come Out Of Dust"')
 P('Genesis tells how God made the first man:')
 Q(S('Genesis 2:7', keep=['“formed”', '“dust from the ground”']))
 P('Malcolm Collins says that the word for "formed" can also mean "planned," and that the verse could be read this way:')
-Q(say('npc', 'God create a plan for Adam to come out of dust.'))
+Q(say('npc', 'create a plan for Adam to come out of dust.', words='God create a plan for Adam to come out of dust.'))
 P('The word is used of a thing that God purposed long before He did it, as in Isaiah 37:26. But Moses did not stop at the word. He says what the man was formed of, which is dust, and he says what God did next. He "breathed in his nostrils the breath of life; and the man became a living soul." One does not breathe into the nostrils of a plan. And if the man had come from a long line of beasts, he would not have become a living soul at that moment. He would have been one already, and so would his mother.')
 P('Then God made the woman, and here no other reading of a word can help him:')
 Q(S('Genesis 2:21-23', keep=['Here is the first recorded']))
@@ -64,7 +64,7 @@ H('V', 'The Last Enemy')
 P('Evolution works by death. The weak die, the strong have children, and in this way one kind of creature is supposed to turn into another. Malcolm Collins says of the bloodshed in nature,')
 Q(say('backup', 'I look at this idea of red and tooth and claw, and I think that that is the, the, the gift that God has given us that allows us to improve which is the ability to suffer and die and improve intergenerationally.',
       words=('I look at this idea of', 'suffer and die and improve intergenerationally')))
-P('And in "Tract 2" he says that ' + inl('T2', 'It was through trials read in tooth and claw that God raised us to glory', words=('It was through trials read in', 'that God raised us to glory')) + '. The Scripture does not call death a gift. It calls death an enemy, and Christ came to destroy it:')
+P('And in "Tract 2" he says that ' + inl('T2', 'It was through trials red in tooth and claw that God raised us to glory', words=('It was through trials read in', 'that God raised us to glory')) + '. The Scripture does not call death a gift. It calls death an enemy, and Christ came to destroy it:')
 Q(S('1 Corinthians 15:21-26'))
 P('Death did not raise man to glory. Man was made in glory, "in image of Gods" (Genesis 1:27), and death is what brought him down. It has a day on which it began and a man through whom it came:')
 Q(S('Romans 5:12', keep=['The initial death']))
@@ -125,7 +125,7 @@ P('Somewhere on the way from Joshua to Adam the people would have to stop and th
 P('His other reason is that Tubal-Cain worked in bronze and iron (Genesis 4:22), long before the archaeologists think that anyone could. From this he concludes that ' + inl('numbers', 'we are not talking about a literal chain of descendants here', words='talking about a literal chain of descendants') + '. This is how he reads. When Moses says one thing and the archaeologists say another, it never comes into his mind that the archaeologists could be wrong.')
 
 H('X', 'All The High Mountains')
-P('If there had been any men who did not come from Adam, that would still not help him, because of the flood. After it there was nobody left in the world but the eight who had been in the ark. Moses says of the sons of Noah, "and from these the earth was dispersed" (Genesis 9:19). So he has to do away with the flood as well. He says that it was a way of marking a new chapter in a story:')
+P('If there had been any men who did not come from Adam, that would still not help him, because of the flood. After it there was nobody left in the world but the eight who had been in the ark. Moses says of the sons of Noah, "and from these all the earth was dispersed" (Genesis 9:19). So he has to do away with the flood as well. He says that it was a way of marking a new chapter in a story:')
 Q(say('numbers', 'It, it, it wasn’t meant to be read as a real thing.', words='meant to be read as a real thing'))
 Q(say('numbers', 'Now, note the story does say it wiped out all animals. There’s just no way that’s possible.', words=('note the story does say it', 'just no way')))
 P('This is what the story does say:')

@@ -15,7 +15,7 @@ Q(web('faq/', 'Mark and the Q sayings source are treated as the most reliable; L
 P('Malcolm Collins says that ' + inl('offices', 'we think Matthew is foolish') + '. He says that you may believe the Bible and still hold that things did not happen as it says:')
 Q(say('golden', 'Like, the historical reality being slightly different or having slight inconsistencies with what’s written doesn’t make the Bible spiritually untrue.'))
 P('Of the last book in the Bible he says, ' + inl('T6', 'I do not think the book of revelations is inspired by God') + '. And Simone Collins says of what the Bible teaches about right and wrong,')
-Q(say('gay', 'I think a lot of biblical norms, which have, are more like bits of dust that were picked up by the rolling meatball. That is the Bible.', who='Simone Collins',
+Q(say('gay', 'I think a lot of biblical norms, which have, are more like bits of dust that were picked up by the rolling meatball that is the Bible.', who='Simone Collins',
       words=('I think a lot of biblical norms', 'picked up by the rolling meatball')))
 P('He also says that their view of these books ' + webi(T26[0], 'isn’t like a test of faith') + '. Joshua says that it is:')
 Q(S('John 12:48'))
@@ -65,7 +65,9 @@ Q(S('Luke 17:26-27'))
 P('Matthew has the same saying (Matthew 24:37-39), so it is even in the Q that they say they trust. So are Jonah and the men of Nineveh, and the Queen of the south who came to hear Solomon (Luke 11:30-32; Matthew 12:40-42), and Abel (Luke 11:51; Matthew 23:35). Joshua says that the men of Nineveh "will stand up in the judgment with this generation and condemn it" (Luke 11:32). Men in a fairy tale will not stand up in the judgment.')
 SUB('B', 'Job')
 Q(web(T67[0], 'I don’t think God really did that to a guy just to make a point. No. Actually, I’m fairly certain that, like, if if god is a remotely decent god, he didn’t intentionally choose to have all those things happen to Job just to prove a point to Satan.', MC + T67[1]))
-P('He says that it is ' + webi(T67[0], 'clearly meant to be, like, a parable') + '. God names Job beside Noah and Daniel (Ezekiel 14:14), and James, whose letter they rank above Luke and John, tells us to look at Job and learn what God is like: "You heard of the endurance of Job, and saw the end of lord, that he is very compassionate and merciful" (James 5:11). '
+# Daniel 2026-12-27: 'even if it were a parable, that wouldn’t make it not true. God is not a liar. footnote?'
+PARABLE = own('Nothing in the book says that it is a parable, and it is for the Scripture to say so, not for us (see ' + AS('hermeneutics', 'iv-no-subtractions', 'Hermeneutics, section IV') + '). But even if it were a parable, that would not make it untrue. God is not a liar. "Let the God be true and every man a liar" (Romans 3:4). What He tells us in a parable is true. So Job would still be God telling us about Himself, that He gave a righteous man into the hand of Satan (Job 2:6), and that what came upon Job was "all the bad that Yehvah had brought upon him" (Job 42:11). That is what Malcolm Collins denies, and calling it a parable does not get rid of it.')
+P('He says that it is ' + webi(T67[0], 'clearly meant to be, like, a parable') + '.' + PARABLE + ' God names Job beside Noah and Daniel (Ezekiel 14:14), and James, whose letter they rank above Luke and John, tells us to look at Job and learn what God is like: "You heard of the endurance of Job, and saw the end of lord, that he is very compassionate and merciful" (James 5:11). '
   'God did do it. He says so Himself: "you incited me against him to swallow him up for nothing" (Job 2:3). Job knew who had done it, and said, "Yehvah gave, and Yehvah has taken. Blessed be the name of Yehvah" (Job 1:21). As for the man who will say what a decent God may do, God asks him,')
 Q(S('Job 40:8'))
 SUB('C', 'Jacob and Esau')
@@ -167,12 +169,14 @@ P('The rulers in Jerusalem said the same of the same man:')
 Q(S('Acts 4:13'))
 P('God chose him for it. "But the God chose the foolish things of the world so that he might put to shame the wise" (1 Corinthians 1:27). It opens with a blessing on him who reads it (Revelation 1:3), and it closes with this:')
 Q(S('Revelation 22:19'))
-P('He gives another reason: ' + inl('T6', 'just you read it and it doesn\'t feel true') + '. This is the real one. It stands behind the rest of what we have seen, for they keep what feels true to them, and they are sure of themselves. In "Tract 1" he says, ' + inl('T1', 'we\'re smarter than the early Christians') + '. Joshua thanked His Father "that you hid these things from wise and prudent, and revealed them to babes" (Luke 10:21).')
+# Daniel 2026-12-27: we do not endorse the "early church fathers"; the coordinator's draft, with his yes.
+FATHERS = own('He does not say which early Christians he means. We do not defend the men called the "early church fathers," for they taught the tradition of men (see ' + A('earlychurchfathers', '"Early Church Fathers" were Catholic') + '). What is wrong is his reason. He faults them for not being clever enough, and not for leaving the Scripture. And if he means to include the apostles, they did not see what they saw by being smart: "to us the God revealed them through his spirit" (1 Corinthians 2:10).')
+P('He gives another reason: ' + inl('T6', 'just you read it and it doesn\'t feel true') + '. This is the real one. It stands behind the rest of what we have seen, for they keep what feels true to them, and they are sure of themselves. In "Tract 1" he says, ' + inl('T1', 'we\'re smarter than the early Christians') + '.' + FATHERS + ' Joshua thanked His Father "that you hid these things from wise and prudent, and revealed them to babes" (Luke 10:21).')
 Q(S('Proverbs 3:5-7'))
 
 H('XI', '"The Bible Needs To Be Updated"')
 P('A man who may choose which words are from God will sooner or later meet one that he does not want to obey. In "Tract 12" Malcolm Collins comes to one:')
-Q(say('T12', 'We’re gonna be talking about the Bible in a place where I’m just gonna say the Bible needs to be updated on this point. There are many places in the Bible where it explicitly says “Give food to the poor. Yes, even foreigners. Yes, don’t let that trouble you.”'))
+Q(say('T12', 'We’re gonna be talking about the Bible and a place where I’m just gonna say the Bible needs to be updated on this point. There are many places in the Bible where it explicitly says “Give food to the poor. Yes, even foreigners. Yes, don’t let that trouble you.”'))
 P('He goes on, ' + inl('T12', 'There’s no linguistic way around this.') + ' His reason is that charity has now ' + inl('T12', 'reached such an extreme') + '. He knows what the Bible says, and so does everyone who reads it:')
 Q(S('Deuteronomy 15:11'))
 P('"He who shuts his ear to the cry of the poor, he also will call and not be answered" (Proverbs 21:13). God does not need to be told that times have changed. "The grass withers, the flower fades, but the word of our Gods will stand forever" (Isaiah 40:8). And He has already said what He thinks of an update:')

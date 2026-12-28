@@ -47,7 +47,10 @@ Until December 2026 every chapter was a `#` address on the home page (`https://h
 
 What the pages do in the browser: `app.js` runs a chapter (footnotes, marking the verse in the address, hiding numbers),
 `search.js` and `near.js` the search page (see "Search"), `refs.js` reads references and old addresses, `share.js` makes links
-to selected words, and `mine.js` is My Notes.
+to selected words, and `mine.js` is My Notes. A reader's notes, highlights and bookmarks can be kept in named groups (Daniel
+2026-12-27): while a group is chosen, everything saved goes into it. One group can be sent to someone as a file and added to their own notes, or put on
+the website and opened by a link (`holygods.org/notes/<id>`, kept by `worker/index.js`, which also
+draws the link's preview card, a Bible with the group's name on a sticky note: `worker/card.js`, `tools/note_card.py`; Daniel can remove any at `/admin/groups`). How they are stored is at the top of `mine.js`. Passages mentioned in a note are links (`mentions` in `refs.js`).
 
 The header is the same on every page: the site name, a search button and a menu button. `tools/searchbox.py` writes it
 into each page (change the markup or the menu's links there), `docs/header.js` opens the search box and the menu, and
@@ -86,13 +89,31 @@ puts every image out of date (a full redraw takes about five minutes).
 Public pages are the welcome page, the Articles list and everything on that list, and the pages in `EXTRA` in
 `tools/link_previews.py`: home, Books, About, and every book and chapter. The sitemap lists the same pages. Unlisted pages,
 redirects, the search page, the 404 page and the exact copies of Darwin's files (`tools/exact.py`) get no preview and are
-not in the sitemap. One exception: the Spanish pages (`UNLINKED` in `tools/link_previews.py`) get a preview, because Daniel
-shares their addresses by hand, and still are not in the sitemap.
+not in the sitemap. One exception: the Spanish pages and the tract designs (`UNLINKED` in `tools/link_previews.py`) get a preview, because Daniel
+shares their addresses by hand, and still are not in the sitemap. The same goes for Claude's articles that are off the list for now.
+
+**Claude's articles and the Articles list.** On December 27, 2026 Daniel took all of them off the list until he has checked every
+quote against its source. To put one back: add its address to `CHECKED` in `tools/articles_index.py`, run
+`python3 tools/articles_index.py refresh`, then the steps above. The home page, the search, the sitemap and the files for AI follow
+the list by themselves.
+
+## The tract designs (`tract/`)
+
+`docs/tract/<name>/` are the designs of the tract, written by `tools/tracts.py` (run by `cachebust.py`) from the words of
+`docs/atc/tract/index.html`; change the words there only. The table `TOPIC` says which article each statement leads to.
+`docs/tract/index.html` lists them by hand. `tools/tract_codes.py` draws the QR codes, each in its tract's style, and
+`tools/tract_pictures.py` the pictures (after a change of a design's look). People have the codes saved on their phones, so the
+addresses must never change. `tools/tract_previews.js` holds how each design is laid out in its link preview; a new design needs a line there. `tools/tract_blocks.py` draws the pixel pictures of the block world.
 
 ## Translations in progress (`translations/`)
 
 An unlisted page for Daniel with every translation into another language: what is done, links, and what is still to be decided.
 Edit `docs/translations/index.html` by hand when a translation is started, finished or changed. Nothing on the site links to it.
+
+## Thank you (`thanks/`)
+
+An unlisted page (Daniel 2026-12-27) with the site's features and who suggested each. Edit `docs/thanks/index.html` by hand:
+when a feature is added, add a line with the person who suggested it. Nothing on the site links to it.
 
 ## Spanish (`espanol/`)
 
@@ -173,7 +194,7 @@ view, and what is saved on them has `og: 1` and is seen only in this view.
 ## Clips of quotes in the articles
 
 Quotes from shows in Claude's articles have a play button (`docs/play.js`), so a reader hears the words without leaving the page.
-The page itself only has a plain link with `data-clip="audio/<name>.mp3"`; the script puts the button there when the browser says it
+The page itself only has a plain link with `data-clip="audio/<name>.mp3"`; the script puts the button before the words (at the start of a block quote) when the browser says it
 can play the clip, and follows the link when a clip doesn't start. So nobody sees a button that doesn't work.
 
 - `tools/play_clips.py` (run by `tools/cachebust.py`) marks the links. Links to a clip itself (`href="audio/..."`) are marked as they

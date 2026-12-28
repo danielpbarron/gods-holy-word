@@ -35,8 +35,14 @@ Q(S('Luke 22:70-71'))
 SUB('B', 'In the temple, when they took up stones')
 P('When Joshua said, "I and the father are one" (John 10:30), the Jews took up stones, "because you, being a man, make yourself God" (John 10:33). "Tract 10" says that He was ' +
   inl('T10', 'correcting them here, pointing out there is no blasphemy in what he is saying') + '. There was no blasphemy because it was true. Read what He answered:')
-Q(S('John 10:34-36'))
-P('He says there in so many words that He said it: "Son of God I am." His argument is from the less to the greater. If the Scripture can call men gods because the word of God came to them, how much more may He be called the Son of God, whom the Father sanctified and <i>sent into the world</i>? '
+Q(S('John 10:34-36', keep=['Psalm 82:6 (see also verses 1-7)']))
+# Daniel 2026-12-27: Scripture does not say that the word of God coming to them is why they are called gods. "man's creator is a god. man is made in the
+# image of a god. therefore, man is also a god." And: "just as the statue isn't the living thing it looks like, man is not immortal or from everlasting as his Creator is."
+GODS = own('Man\'s Creator is a God, and He made man in His own image (Genesis 1:26-27), and so man is a god. In the same way, Adam "begot in his own likeness, as his own image" (Genesis 5:3), and his son Seth was a man, as he was. '
+  '(The same reasoning shows that God is a Man; see ' + AS('lordisaman', 'ii-two-men', 'The Lord Is A Man, section II') + '.) But man is not God as his Creator is God. A statue looks like a man, but it is not alive as the man is. So too man is not immortal or from everlasting, as the One is who made him. '
+  'God says to those whom He calls gods, "Nevertheless you will die like man" (Psalm 82:7). But He is "the only one having immortality" (1 Timothy 6:16), and of Him it is said, "from everlasting to everlasting you are God" (Psalm 90:2). '
+  'There are "many gods and many lords, yet to us there is one God, the father, out of whom are all things" (1 Corinthians 8:5-6).')
+P('He says there in so many words that He said it: "Son of God I am." His argument is from the less to the greater. God called men gods, "and the writing is not able to be destroyed" (John 10:35), so it means what it says (see ' + AS('hermeneutics', 'i-literal', 'Our Hermeneutics, section I') + ').' + GODS + ' If it is no blasphemy for the Scripture to call men gods, how much less is it blasphemy when He whom the Father sanctified and <i>sent into the world</i> says that He is the Son of God? '
   'He did not tell them that they had misheard Him, and they did not take it so. "Therefore, they sought again to seize him" (John 10:39). And just before this He had said of His sheep, "I give them eternal life, and they shall by no means perish forever; and no one will snatch them out of my hand" (John 10:28). No mere man can say that.')
 SUB('C', 'With His disciples')
 P('The third is where He says, "I am in the father and the father is in me" (John 14:11). They answer that He is in believers too, and so,')
@@ -66,7 +72,7 @@ H('IV', 'The Virgin Will Conceive')
 P('Tract 31 says that this came from the pagans:')
 Q(web(T31[0], 'So where do you get gods literally impregnating women? Oh, that’s Greek pagan tradition.', T31[1]))
 P('Zeus lay with women. Mary said, "How shall this be, since I do not know a man?" and the angel did not tell her that God would lie with her. He told her that the power of the Highest would overshadow her, "Because with God nothing shall be impossible" (Luke 1:34-37). '
-  'Joseph "did not know her until she bore her firstborn son" (Matthew 1:25). It is as far from Zeus as the making of Adam is, who also had no man for a father.')
+  'Joseph "did not know her until she bore her firstborn son" (Matthew 1:25). It is as far from Zeus as the making of Adam is, who also had no mortal man for a father.')
 P('They also say that God helped Sarah, Rachel and Hannah to conceive, and no one calls their sons the Son of God. That is so, because those women had husbands who knew them: "And the man knew Eve" is how such births are told (Genesis 4:1), and so it is with Hannah (1 Samuel 1:19). Of Mary it is told that no man had.')
 P('Then they turn to Isaiah 7:14. Tract 31 says it is not about Jesus, since the sign was for king Ahaz, and that')
 Q(web(T31[0], 'the prophecy didn’t actually say virgin. It said young woman who you would have assumed was a virgin because it meant, like, an unmarried young woman, but it doesn’t actually claim that she’s a virgin.', MC + T31[1]))
@@ -100,7 +106,7 @@ P('They have some true things to say here. Joshua prayed to His Father. He said,
 P('But they go wrong in what they put in its place. From "greater than I" they conclude,')
 Q(web(T31[0], 'clearly, it says that Jesus is lesser than God in some way at least. And so he said, so that means he was a man.', MC + T31[1], words=('clearly, it says that Jesus is lesser than God', 'so that means he was a man')))
 P('A son is less than his father, and he is still what his father is. The Father Himself calls the Son God: "But to the son, \'Your throne, the God, is forever and ever\'" (Hebrews 1:8). He was "existing in God\'s form," and "considered it not a robbery to be equal to God" (Philippians 2:6).')
-P('They also say that if He is God there are many gods, which the Old Testament forbids. It forbids other gods. It never says that God is only one person. "He is holy Gods" (Joshua 24:19), and He said, "Let us make man in our image" (Genesis 1:26). See ' + A('heisholygods', 'He Is Holy Gods') + ' and ' + AS('lordisaman', 'iii-distinctions-between-the-father-and-the-son', 'The Lord Is A Man') + '.')
+P('They also say that if He is God there are many gods, which the Old Testament forbids. It forbids other gods. It never says that God is only one person. "He is holy Gods" (Joshua 24:19), and He said, "Let <b>us</b> make man in our image" (Genesis 1:26). See ' + A('heisholygods', 'He Is Holy Gods') + ' and ' + AS('lordisaman', 'iii-distinctions-between-the-father-and-the-son', 'The Lord Is A Man') + '.')
 
 H('VIII', '"At The Same Scale As Jesus"')
 P('Once He is only a man, He can be put on a list with other men. In "Tract 1" Malcolm Collins says of the Protestant reformers,')

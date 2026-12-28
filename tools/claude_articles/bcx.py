@@ -5,7 +5,8 @@
 #   web(page, words, who) a block quotation of technopuritan.com (their questions and answers, or an episode that has no free audio)
 #   S('Genesis 1:26-27', keep=[...]) a Scripture quote; only the footnotes whose opening words are in `keep` stay
 # A section heading has quotation marks only when it is something wrong that they say; a heading that is Scripture has none (Daniel 2026-12-25).
-# The words are copied from the transcripts as they stand. After building: clips.py (project files, basedcamp/articles/redo/) cuts the
+# The words are copied from the transcripts, except where the audio plainly has another word (Daniel 2026-12-26: the quote follows what is
+# said, and words= keeps the transcript's words for the link; the pairs are listed in HEARD in check.py). After building: clips.py (project files, basedcamp/articles/redo/) cuts the
 # audio and writes bc_times.json and play_clips.json, and check.py there checks every quote, reference and link.
 import os, re, sys, html as _h, json, unicodedata, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -27,7 +28,7 @@ EPS = {   # key: (transcript address, how the episode is named)
  'T12': ('we-need-more-sins-sins-rules-that', 'Tract 12'),
  'T13': ('sins-arent-equal-ranking-activities', 'Tract 13'),
  'T24': ('did-abraham-f-jews-through-child', 'Tract 24'),
- 'cartoon': ('ai-movie-to-brainwash-our-kids-about', 'the cartoon for their children'),
+ 'cartoon': ('ai-movie-to-brainwash-our-kids-about', 'the cartoon “AI Movie to Brainwash Our Kids About History &amp; Religion”'),   # Daniel 2026-12-27: its YouTube title
  'evolution': ('how-evolution-proves-the-bible', '“How Evolution Proves the Bible”'),
  'atheism': ('a-novel-argument-against-atheism', '“A Novel Argument Against Atheism”'),
  'evola': ('julius-evola-and-super-fascism-the', '“Julius Evola and Super-Fascism”'),
@@ -73,6 +74,27 @@ EPS = {   # key: (transcript address, how the episode is named)
  'obamacare': ('obamacare-is-subsidizing-orgies-yes', '“Obamacare is Subsidizing Orgies”'),
  'determinists': ('based-camp-19-can-determinists-believe', '“Can Determinists Believe in Free Will?”'),
  'midterms': ('midterms-became-a-referendum-on-the', '“Midterms Became a Referendum”'),
+ 'h3h3': ('h3h3s-biggest-mystery-who-was-watching', '“H3H3’s Biggest Mystery”'),
+ 'transhuman': ('the-mormon-transhumanist-movement', '“The Mormon Transhumanist Movement”'),
+ 'romance': ('romance-novels-wtf', '“Romance Novels WTF”'),
+ 'echo': ('how-online-echo-chambers-can-turn', '“How Online Echo Chambers Can Turn into Cults”'),
+ 'canada': ('should-canada-be-allowed-to-kill', '“Should Canada Be Allowed to Kill Homeless People?”'),
+ 'love': ('based-camp-the-evils-of-truth-and', '“The Evils of Truth and Love”'),
+ 'outbreed': ('is-the-right-wing-plan-to-outbreed', '“Is the Right Wing Plan to Outbreed the Left Realistic?”'),
+ 'peace': ('christianity-was-never-a-religion', '“Christianity Was Never a Religion of ‘Peace’”'),
+ 'lewis': ('cs-lewis-most-embarrassing-verse', '“C.S. Lewis’ ‘Most Embarrassing Verse’”'),
+ 'slavelaws': ('ancient-vs-biblical-slave-laws-which', '“Ancient vs. Biblical Slave Laws”'),
+ 'attracted': ('weird-data-same-sex-attracted-men', '“Weird Data: Same Sex Attracted Men Not Gay?”'),
+ 'reread': ('fapping-good-actually-read-the-bible', '“Read the Bible + Research”'),
+ 'aifaith': ('an-ai-started-a-religion-and-became', '“An AI Started a Religion”'),
+ 'godking': ('why-god-king-sam-altman-is-unlikely', '“Why God King Sam Altman is Unlikely”'),
+ 'tomboywife': ('the-bible-marry-a-tomboy-real-trad', '“The Bible: Marry A Tomboy”'),
+ 'gta': ('girls-gone-gta-what-women-do-when', '“Girls Gone GTA”'),
+ 'halloween': ('halloween-and-the-colonization-of', '“Halloween &amp; The Colonization of Christian Holidays”'),
+ 'fail': ('did-woke-20-already-fail-an-evolutionary', '“Did Woke 2.0 Already Fail?”'),
+ 'literature': ('the-girl-gooner-apocalypse-is-a-good', '“The Girl Gooner Apocalypse”'),
+ 'technology': ('the-technology-behind-the-soul-mysticism', '“The Technology Behind the Soul”'),
+ 'stark': ('early-christian-growth-was-it-actually', '“Early Christian Growth”'),
 }
 def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t)).strip()
 def _frag(words):
@@ -129,14 +151,15 @@ def S(ref, keep=(), label=None):
 def own(html):
     """A footnote of the article's own, not on a quoted verse. Its marker goes after punctuation."""
     common.NOTE_ID[0] += 1; n = common.NOTE_ID[0]; k = common.roman(n)
-    common.ALL_NOTES.append(f'<li id="n-{n}"><a class="n" href="#r-{n}">{k}</a><div><p data-own="1">{html}</p></div></li>')
+    common.ALL_NOTES.append(f'<li id="n-{n}"><a class="n" href="#r-{n}">{k}</a><div><p data-own="1">{linkify(html)}</p></div></li>')
     return f'<sup class="fn"><a href="#n-{n}" id="r-{n}">{k}</a></sup>'
 def llm_note():
     """Daniel 2026-12-25: our own words say "LLM", not "AI", with one footnote at the article's first use. Quotations keep "AI"."""
     return own('LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. This article says "LLM" where most would say "AI," '
                'because "AI" covers many other kinds of programs too, and it has negative connotations. The quotations keep the speakers\' own word.')
 
-HOW = 'Each quotation links to the place in the transcript where it is found, and the button beside it plays the words as they were spoken.'
+QUOTES = 'Each quotation links to the place in the transcript where it is found, and the button beside it plays the words as they were spoken.'
+HOW = 'The rest of what they teach is answered in <a href="../deus-ex-machina/">Deus Ex Machina</a>. ' + QUOTES
 def done(name, title, short, sub):
     common.write('basedcamp/' + name, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish", short,
                  'Written by Claude for God\'s Holy Word, December 2026. Scripture from Darwin Fish\'s translation where it exists, otherwise Claude\'s rendering; '

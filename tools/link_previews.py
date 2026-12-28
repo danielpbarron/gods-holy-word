@@ -7,7 +7,7 @@
 #                                                 (exit code 1 if there are any). Needs no browser.
 #
 # Run it after tools/cachebust.py whenever a page was added or changed, and commit docs/img/previews/ in the same push
-# (README, "Publishing"). Drawing is done by tools/link_previews_shoot.js (needs node, Playwright and the network, for the fonts).
+# (README, "Publishing"). Drawing is done by tools/link_previews_shoot.js, and tools/tract_previews.js for the tracts (needs node, Playwright and the network, for the fonts).
 #
 # Each image is docs/img/previews/<page>.jpg, and the page names it <page>.jpg?v=<hash>. The name stays the same, so that
 # a preview a chat app made or kept before a change still finds its picture (Daniel 2026-12-24: one posted just after a change
@@ -18,11 +18,13 @@
 import glob, hashlib, html, json, os, re, subprocess, sys, urllib.parse
 from bs4 import BeautifulSoup
 import addresses, exact
+from articles_index import CLAUDE_HELD
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = os.path.normpath(os.path.join(HERE, '..', 'docs'))
 OUT = os.path.join(D, 'img', 'previews')
 SHOOT = os.path.join(HERE, 'link_previews_shoot.js')
+SHOOT_TRACTS = os.path.join(HERE, 'tract_previews.js')
 SITE = 'https://holygods.org/'
 W, H = 1200, 630
 ARTICLES = 'atc/articles/index.html'
@@ -32,8 +34,9 @@ EXTRA = ['home/index.html', 'english/index.html', 'about/index.html'] + [
     f'{book}/{c}index.html' for book, n in addresses.CHAPTERS.items() for c in ['', *(f'{i}/' for i in range(1, n + 1))]]
 
 # Pages that are shared by hand but linked from nowhere yet: the Spanish pages (Daniel 2026-12-26: a link he pasted had no
-# preview). They get a picture and tags like any public page, and stay out of pages(), so out of the sitemap.
-UNLINKED = ['espanol']
+# preview) and the tract designs (tools/tracts.py; shared by QR code, their list linked from About). They get a picture and tags like any public page, and stay out of pages(), so out of the sitemap.
+UNLINKED = ['espanol', 'tract']
+# Claude's articles taken off the Articles list until Daniel has checked them (articles_index.py) keep their pictures too.
 
 BLOCK = re.compile(r'<!--lp-->.*?<!--/lp-->\n?', re.S)
 OLD_TAGS = re.compile(r'<meta (?:property="og:|name="twitter:)[^>]*>\n?')
@@ -74,7 +77,8 @@ def unlinked():
     for top in UNLINKED:
         found = [os.path.relpath(f, D) for f in glob.glob(f'{D}/{top}/**/index.html', recursive=True)]
         out += [p for p in sorted(found, key=num) if not REFRESH.search(read(p)[:3000])]
-    return out
+    held = [os.path.normpath(os.path.join('atc', u, 'index.html')) for arts in CLAUDE_HELD.values() for u, _ in arts]
+    return out + [p for p in held if p not in pages()]
 
 
 def previewed():
@@ -113,7 +117,7 @@ def file_hash(path):
 def page_hash(page):
     s = re.sub(r'\?v=[0-9a-f]+', '', strip(read(page)))
     h = hashlib.md5(s.encode())
-    h.update(file_hash(SHOOT).encode())   # the drawing's own style
+    h.update(file_hash(SHOOT_TRACTS if is_tract(page) else SHOOT).encode())   # the drawing's own style
     here = os.path.dirname(os.path.join(D, page))
     refs = re.findall(r'<link[^>]*href="([^"]+\.css)"', s) + re.findall(r'<img[^>]*src="([^"]+)"', s)
     deps = [os.path.normpath(os.path.join(here, urllib.parse.unquote(html.unescape(u)).split('?')[0])) for u in refs
@@ -216,6 +220,16 @@ def reminder():
     return f'{n} out of date: now run python3 tools/link_previews.py' if n else 'all up to date'
 
 
+def shoot(script, jobs):
+    if jobs: subprocess.run(['node', script, D], input=json.dumps(jobs), text=True, check=True)
+
+
+def is_tract(page):
+    """The tract designs have looks and fonts of their own: tract_previews.js draws them, filling the picture. It also draws
+    the card of their list page, which shows five of them."""
+    return bool(re.match(r'tract/(?:[^/]+/)?index\.html$', page))
+
+
 def build(redraw=False, only=None):
     public = previewed()
     slugs = [slug(p) for p in public]
@@ -232,7 +246,8 @@ def build(redraw=False, only=None):
             if redraw or not have(p) or read(p) != with_tags(p)]
     print(f'{len(public)} pages with a preview, {len(jobs)} images to draw')
     if jobs:
-        subprocess.run(['node', SHOOT, D], input=json.dumps(jobs), text=True, check=True)
+        shoot(SHOOT, [j for j in jobs if not is_tract(j['path'][1:])])
+        shoot(SHOOT_TRACTS, [j for j in jobs if is_tract(j['path'][1:])])
     for p in chosen:
         t = with_tags(p)
         if t != read(p): write(p, t)
