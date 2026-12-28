@@ -142,7 +142,7 @@
     let path = decodeURI(location.pathname);
     const bp = decodeURI(BASE.pathname);
     path = path.startsWith(bp) ? path.slice(bp.length) : path.replace(/^\//, '');
-    path = path.replace(/index\.html$/, '');
+    path = path.replace(/index\.html$/, '').replace(/^tracts\/$/, 'tract/');      // (kept under its address until December 28, 2026)
     return path === '404.html' || /^((home|english|search)\/|notes\/.*)?$/.test(path) ? null : path;
   }
   const root = () => document.querySelector('main .read');
