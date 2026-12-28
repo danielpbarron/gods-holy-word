@@ -19,6 +19,10 @@
 //   worker/index.js keeps it. Only the copy made at that moment is there: later changes go up when the reader says so. The
 //   group then has link (the id), key (needed to change or remove it; never put it into anything that is shared) and sent
 //   (a mark of what was last put there).
+// - A group on the website can be one of questions (ask: 1; Daniel 2026-12-28, for Claude's questions to Darwin). Its page has a box under
+//   each question and a "Send answers" button (renderAsk()), and nothing of it goes into the reader's own notes. What is typed is kept in
+//   "ghw-answers" ({the link's id: {the question's id: {a: the answer, s: what was last sent of it}}}). Only the site's makers can make such
+//   a group and read what was sent (worker/index.js).
 // - Whatever is deleted can be had back (Daniel 2026-12-27, who had deleted his notes by accident): an Undo button shows for a
 //   while, and "Recently deleted" at the end of My Notes keeps it for 30 days, in "ghw-mine-gone" ([{id, at, x: the item}]).
 // Saved places are found again by their words (with the words around them), like share.js's links.
@@ -775,12 +779,70 @@
       if (!okId(id)) throw new Error('That link is not complete.');
       const d = await net('GET', id), g = cleanGroups(d.groups)[0];
       if (!g) throw new Error('There is no group at that link.');
-      linked = [g, (d.items || []).map(clean).filter(Boolean)];
+      linked = [g, (d.items || []).map(clean).filter(Boolean)]; if (d.groups[0].ask === 1) asked = id;
     } catch (e) { closeLink(); news = e.message; }
     renderPanel(); panel.scrollIntoView({block: 'start'});
+    if (asked) { toQuestion(); if (linked[1].some(x => /\d/.test(x.n || ''))) needRefs(() => { if (!panel.contains(document.activeElement)) renderPanel(); }); }
   }
   const aboutLine = g => g.about ? `<p class="about-g">${noteHtml(g.about)}</p>` : '';
+  // ---------- a group of questions ----------
+  const ANSWERS = 'ghw-answers', LONGEST = 20000;
+  let asked = '', unkept = {};      // the link's id, when it is a group of questions; what this browser would not keep
+  function typed() { let d; try { d = JSON.parse(localStorage.getItem(ANSWERS) || '{}'); } catch (e) {} return d && typeof d === 'object' && !Array.isArray(d) ? d : {}; }
+  const answered = () => Object.assign({}, typed()[asked], unkept);
+  function keepAnswer(q, parts) {
+    const x = Object.assign({a: ''}, answered()[q], parts), d = typed();
+    d[asked] = Object.assign({}, d[asked], {[q]: x});
+    const s = JSON.stringify(d);
+    try { localStorage.setItem(ANSWERS, s); } catch (e) {}
+    let ok = false; try { ok = localStorage.getItem(ANSWERS) === s; } catch (e) {}
+    if (ok) delete unkept[q]; else unkept[q] = x;
+  }
+  const unsent = x => !!x && x.a.trim() !== (x.s || '');
+  const questions = xs => xs.filter(x => x.n).sort((a, b) => b.t - a.t);
+  function renderAsk(g, xs) {
+    const qs = questions(xs), have = answered();
+    panel.innerHTML = `<h2>${esc(g.name)}</h2>${aboutLine(g)}
+      <p class="now">Write your answer under any question, then tap “Send answers.” You can send some now and come back to this link for the rest.</p>
+      <ol class="qs">${qs.map((x, i) => `<li data-q="${esc(x.id)}"><h3><span class="no">${i + 1}.</span> <a href="${esc(href(x.u, x.v))}">${esc(x.ref || x.ti || x.u)}</a></h3>${x.q ? `<q>${esc(x.d || x.q.x)}</q>` : ''}
+        <p class="nt" id="q-${esc(x.id)}">${noteHtml(x.n)}</p><textarea rows="3" maxlength="${LONGEST}" aria-labelledby="q-${esc(x.id)}" placeholder="Your answer">${esc((have[x.id] || {}).a || '')}</textarea><p class="st"></p></li>`).join('')}</ol>
+      <div class="qsend">${btn('sendanswers', 'Send answers', ' sv')}<span class="msg" role="status"></span></div>
+      <p class="priv">Your answers go to Daniel and Claude. No one else who opens this link can see them.</p>`;
+    askState();
+  }
+  // under each box, whether it was sent; and beside the button, what is waiting, or what has just happened
+  function askState(msg) {
+    const have = answered(), lis = [...panel.querySelectorAll('.qs li')];
+    let wait = 0;
+    for (const li of lis) {
+      const x = have[li.dataset.q], w = unsent(x); if (w) wait++;
+      li.querySelector('.st').textContent = w ? (x.s ? 'Changed since you sent it' : 'Not sent yet') : x && x.s ? 'Sent' : '';
+    }
+    const el = panel.querySelector('.qsend .msg'); if (!el) return;
+    el.textContent = msg || (Object.keys(unkept).length ? 'This browser can’t keep what you write, so send it before you leave this page.' : wait ? `${wait} not sent yet` : '');
+  }
+  async function sendAnswers() {
+    if (asking) return;
+    const out = Object.entries(answered()).filter(([, x]) => unsent(x)).map(([id, x]) => ({id, a: x.a.trim()}));
+    if (!out.length) { askState(Object.values(answered()).some(x => x.s) ? 'Everything you wrote is sent.' : 'Write an answer first.'); return; }
+    const b = panel.querySelector('[data-act=sendanswers]'); asking = true; b.disabled = true; askState('Sending…');
+    let msg = 'Sent. Thank you.';
+    // (what was typed while it was being sent is still to be sent)
+    try { await net('POST', asked + '/answers', {answers: out}); out.forEach(({id, a}) => keepAnswer(id, {s: a})); } catch (e) { msg = 'Not sent. ' + e.message; }
+    asking = false; b.disabled = false; askState(msg);
+  }
+  document.addEventListener('input', e => {
+    const li = asked && e.target.matches('.qs textarea') && e.target.closest('li');
+    if (li) { keepAnswer(li.dataset.q, {a: e.target.value}); askState(); }
+  });
+  // coming back from a passage, the reader is at the question he left
+  const ASKAT = 'ghw-ask-at';
+  function toQuestion() {
+    let id = null; try { id = sessionStorage.getItem(ASKAT); sessionStorage.removeItem(ASKAT); } catch (e) {}
+    const li = id && panel.querySelector(`.qs li[data-q="${CSS.escape(id)}"]`); if (li) li.scrollIntoView({block: 'start'});
+  }
   function renderLinked() {
+    if (asked && linked) { renderAsk(...linked); return; }
     const [g, xs] = linked || [], have = g && groupOf(g.id);
     panel.innerHTML = !g ? '<h2>My Notes</h2><p class="now" role="status">Opening the group…</p>' : `<h2>${esc(g.name)}</h2>${aboutLine(g)}
       <p class="now">Someone shared this group with you: ${many(xs.length)}.${have ? ' You already have this group; adding it again brings what is new.' : ''}</p>
@@ -912,6 +974,8 @@
     if (!panel || !panel.contains(e.target)) return;
     const t = e.target;
     const bk = t.closest('[data-back]'); if (bk) { const d = bin().find(x => x.id === bk.dataset.back); if (d && putBack(d)) { hideUndo(); said = 'Put back in My Notes.'; } redraw(); return; }
+    const qa = asked && t.closest('.qs a'); if (qa) { try { sessionStorage.setItem(ASKAT, qa.closest('li').dataset.q); } catch (err) {} return; }
+    if (t.closest('[data-act=sendanswers]')) { sendAnswers(); return; }
     const tb = t.closest('[data-tab]'); if (tb) { tab = tb.dataset.tab; renderPanel(); return; }
     const ga = t.closest('[data-act]'); if (ga && groupAct(ga.dataset.act)) return;
     const sn = t.closest('[data-seen]');
@@ -1027,6 +1091,13 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-home q{font:15px/1.5 var(--text);color:var(--mute)}.mine-home li .nt{white-space:pre-wrap;font-style:italic}
 .mine-home li .btn{flex:none;min-height:40px;margin:8px 0 8px 8px;font-size:15px}.mine-home p.msg{margin:12px 0 0;text-align:center}
 .mine-home .dt{font-size:12px;color:var(--mute)}.mine-home li .x{margin:6px 0 0 4px}
+.mine-home .qs{list-style:none;margin:14px 0 0;padding:0}.mine-home .qs li{display:block;padding:18px 0 14px;scroll-margin-top:64px}
+.mine-home .qs h3{margin:0;font:600 18px/1.3 var(--ui)}.mine-home .qs .no{color:var(--mute)}
+.mine-home .qs q{display:block;margin:8px 0 0;padding-left:12px;border-left:3px solid var(--rule);quotes:none;font:17px/1.5 var(--text);color:var(--ink)}
+.mine-home .qs li .nt{margin:10px 0 0;font-style:normal;font-size:17px;overflow-wrap:anywhere}
+.mine-home .qs textarea{display:block;width:100%;min-height:92px;margin:10px 0 0;padding:8px 10px;border:1px solid var(--mute);border-radius:var(--r);background:light-dark(#fff,var(--bg));color:var(--ink);font:17px/1.5 var(--text);resize:vertical;field-sizing:content;scroll-margin-bottom:80px}
+.mine-home .qs .st{min-height:20px;margin:4px 0 0;font-size:14px;color:var(--mute)}
+.mine-home .qsend{position:sticky;bottom:0;z-index:1;display:flex;align-items:center;gap:12px;padding:10px 0 calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--rule)}.mine-home .qsend .btn{flex:none;min-height:44px}.mine-home .qsend .msg{font-size:15px;color:var(--ink)}
 .mine-home .empty{color:var(--mute);margin-top:18px;text-align:center}
 .mine-home .ft{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:16px}
 .mine-home .ft .btn{min-height:36px;font-size:15px}.mine-home .msg{font-size:14px;color:var(--mute)}
