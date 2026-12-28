@@ -2043,6 +2043,29 @@ footer{background:#14275e;color:#e9eefa;--b:#fff;border-top:7px solid #1fa3a8}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 58. Daniel 7 (Daniel 2026-12-28: "please make a Daniel 7 themed tract"): an old painted book of the visions, flat bands of strong color. The four winds, the
+# great sea and the four beasts (7:2-8), the river of fire and the opened books (7:10). No figure for the Ancient of Days or the one like a son of man, no throne,
+# and nothing about which kingdoms the beasts are. Drawings in tract_daniel7.py.
+import tract_daniel7 as d7
+LIB={}
+layers=bands([dstrip(d7.one(),340),dstrip(d7.two(),340),dstrip(d7.three(),340),dstrip(d7.four(),340)],{'christmas-is-a-lie':dstrip(d7.winds(),180),'he-is-holy-gods':dstrip(d7.court(),180)})
+front=f'<svg class="scene" viewBox="0 0 900 640" aria-hidden="true">{d7.cover()}</svg>'
+page('daniel7','family=Uncial+Antiqua&family=Alegreya:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#f8ead0;color:#1c1220;font:400 19px/1.42 "Alegreya",Georgia,serif}
+header{background:#4b2350;padding-top:3.200svh}
+h1{font:400 min(21vw,13svh)/1 "Uncial Antiqua",Georgia,serif;color:#f3b32b;-webkit-text-stroke:.06em #1c1220;paint-order:stroke fill}
+.say{background:#f8ead0;color:#1c1220;--b:#b02a12;border:4px solid #1c1220;outline:5px solid #cf3a1e;margin-top:2.200svh}
+.l0{background:#f8ead0;--h:#b02a12;--b:#1f3f86}.l1{background:#1f3f86;color:#f8ead0;--h:#f3b32b;--b:#fff}.l2{background:#f3b32b;--h:#8a1a0c;--b:#4b2350}.l3{background:#4b2350;color:#f8ead0;--h:#f3b32b;--b:#fff}
+h2{font:400 clamp(24px,6.600vw,32px)/1.15 "Uncial Antiqua",Georgia,serif}
+.plain{position:relative;background:#f8ead0;color:#1c1220;--b:#b02a12;border:5px solid #1c1220;outline:6px solid #cf3a1e}
+#beware{background:#b02a12;color:#fff;--b:#ffd467;border:5px solid #1c1220;outline:6px solid #f3b32b}#beware h2{font-size:clamp(52px,15.500vw,150px);color:#ffd467}
+footer{background:#1c1220;color:#f8ead0;--b:#f3b32b;border-top:7px solid #f3b32b}
+@media(min-width:860px){body{font-size:21px}h1{font-size:min(10vw,17svh)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
