@@ -15,6 +15,7 @@
 //   s:<hash>    source+article already handled ("pending" / "approved" / "rejected"), stops repeats
 //
 //   g:<id>      a group of notes that a reader shared by link (see groups() below)
+//   w:<id>:<time>-<random>   answers sent to a group of questions (see answers() below)
 //
 // It also forwards the first addresses of the Spanish pages (see spanish() below).
 // Every other request is served from docs/ as before (wrangler.jsonc sends only these paths here).
@@ -89,8 +90,8 @@ async function groupLink(req, url, env, ctx) {
 }
 
 // the home page's preview tags, changed to the group's
-function withCard(html, link, { name, count, about }, mark) {
-  const tags = [['og:title', name], ['og:description', about || `${count} saved ${count === 1 ? 'highlight, note or bookmark' : 'highlights, notes and bookmarks'} in God's Holy Word. Open the group to read it or add it to your own notes.`],
+function withCard(html, link, { name, count, about, ask }, mark) {
+  const tags = [['og:title', name], ['og:description', about || (ask ? 'Questions that you can answer on the page.' : '') || `${count} saved ${count === 1 ? 'highlight, note or bookmark' : 'highlights, notes and bookmarks'} in God's Holy Word. Open the group to read it or add it to your own notes.`],
     ['og:url', link], ['og:image', `${link}.png?v=${mark.slice(0, 10)}`], ['og:image:width', '1200'], ['og:image:height', '630'], ['og:image:alt', `A closed Bible with a sticky note on its cover: ${name}`]]
     .map(([k, v]) => `<meta property="${k}" content="${esc(v)}">`).join('\n') + '\n<meta name="twitter:card" content="summary_large_image">';
   return html.replace(/<!--lp-->[\s\S]*?<!--\/lp-->/, () => tags)
@@ -119,8 +120,8 @@ async function groupIn(req) {
   let d; try { d = JSON.parse(raw); } catch { d = null; }
   const g = d && Array.isArray(d.groups) && d.groups[0];
   if (!g || !d.share || typeof g.id !== 'string' || typeof g.name !== 'string' || !g.name.trim() || !Array.isArray(d.items)) return { status: 400, err: 'Not a group of notes.' };
-  const name = g.name.slice(0, 80), about = typeof g.about === 'string' ? g.about.slice(0, 300) : '';
-  return { name, about, count: d.items.length, text: JSON.stringify({ site: 'holygods.org', share: 1, saved: new Date().toISOString(), groups: [{ id: g.id.slice(0, 60), name, t: Number(g.t) || 0, ...(about && { about }) }], items: d.items }) };
+  const name = g.name.slice(0, 80), about = typeof g.about === 'string' ? g.about.slice(0, 300) : '', ask = g.ask === 1;
+  return { name, about, ask, count: d.items.length, text: JSON.stringify({ site: 'holygods.org', share: 1, saved: new Date().toISOString(), groups: [{ id: g.id.slice(0, 60), name, t: Number(g.t) || 0, ...(about && { about }), ...(ask && { ask: 1 }) }], items: d.items }) };
 }
 
 // what is kept beside a group has room for 1024 bytes in all, so only the beginning of a long description is there
@@ -131,6 +132,8 @@ function brief(s) {
 }
 
 async function groups(req, url, env) {
+  const to_answers = url.pathname.match(/^\/api\/groups\/([^/]*)\/answers$/);
+  if (to_answers) return answers(req, to_answers[1], env);
   const id = url.pathname.slice('/api/groups/'.length);
   if (id && !GROUP_ID.test(id)) return say(404, { error: 'There is no group at that link.' });
   if (id && req.method === 'GET') {
@@ -148,10 +151,86 @@ async function groups(req, url, env) {
   }
   const g = await groupIn(req);
   if (g.err) return say(g.status, { error: g.err });
+  if (g.ask && !(await mayAsk(req))) return say(403, { error: 'A group of questions can only be made by the makers of this site.' });
   const now = new Date().toISOString(), to = id || randomId(12);
   if (!id) key = randomId(24);
-  await env.TB.put('g:' + to, g.text, { metadata: { key: await hash(key), name: g.name, count: g.count, ...(g.about && { about: brief(g.about) }), made: kept ? kept.made : now, at: now } });
+  await env.TB.put('g:' + to, g.text, { metadata: { key: await hash(key), name: g.name, count: g.count, ...(g.ask && { ask: 1 }), ...(g.about && { about: brief(g.about) }), made: kept ? kept.made : now, at: now } });
   return id ? say(200, {}) : say(201, { id: to, key });
+}
+
+// ---------- groups of questions, answered on the page ----------
+
+// Claude's questions for Darwin (Daniel 2026-12-28: "maybe darwin could answer you via a note group"). Such a group has ask: 1, and its
+// page has a box under each question (docs/mine.js). Only the makers of the site can make one: it takes the key whose hash is
+// here, in the header X-Ask-Key. The same key reads the answers, which no one else can: the people with the link only send.
+//   POST   /api/groups/<id>/answers   {answers: [{id: the question's, a: the answer}]}
+//   GET    /api/groups/<id>/answers   everything sent, the oldest first (X-Ask-Key)
+//   DELETE /api/groups/<id>/answers   (X-Ask-Key)
+// Each sending is kept by itself and with the question as it was then, so nothing sent later can write over an answer, and
+// the answers are still there when the group is changed or removed. An empty answer takes an earlier one back.
+const ASK_HASH = 'bc8f26b7106b94d397bfcfaa';
+const ANSWER_BYTES = 200_000, MAX_SENT = 300;
+const mayAsk = async req => await hash(req.headers.get('X-Ask-Key') || '') === ASK_HASH;
+
+async function sentTo(id, env) {
+  const names = [];
+  let cur;
+  do {
+    const l = await env.TB.list({ prefix: `w:${id}:`, cursor: cur });
+    names.push(...l.keys.map(k => k.name));
+    cur = l.list_complete ? null : l.cursor;
+  } while (cur);
+  return names.sort();
+}
+const readSent = async (id, env) => (await Promise.all((await sentTo(id, env)).map(n => env.TB.get(n)))).filter(Boolean).map(v => JSON.parse(v));
+
+async function answers(req, id, env) {
+  if (!GROUP_ID.test(id)) return say(404, { error: 'There is no group at that link.' });
+  if (req.method === 'GET' || req.method === 'DELETE') {
+    if (!(await mayAsk(req))) return say(403, { error: 'Not allowed.' });
+    if (req.method === 'GET') return say(200, await readSent(id, env));
+    for (const n of await sentTo(id, env)) await env.TB.delete(n);
+    return say(200, {});
+  }
+  if (req.method !== 'POST') return say(405, { error: 'Not allowed.' });
+  if (env.GROUP_LIMIT && !(await env.GROUP_LIMIT.limit({ key: req.headers.get('CF-Connecting-IP') || '' })).success) return say(429, { error: 'Too many at once. Try again in a minute.' });
+  if (!/^application\/json\b/i.test(req.headers.get('Content-Type') || '')) return say(415, { error: 'Not answers.' });
+  const big = { error: 'That is too much to send at once.' };
+  if (Number(req.headers.get('Content-Length')) > ANSWER_BYTES) return say(413, big);
+  const raw = await req.text();
+  if (new TextEncoder().encode(raw).length > ANSWER_BYTES) return say(413, big);
+  const v = await env.TB.get('g:' + id), g = v && JSON.parse(v);
+  if (!g || !g.groups[0].ask) return say(404, { error: 'These questions are no longer on the website.' });
+  let d; try { d = JSON.parse(raw); } catch { d = null; }
+  const list = d && Array.isArray(d.answers) ? d.answers.filter(x => x && typeof x.id === 'string' && /^[\w-]{1,60}$/.test(x.id) && typeof x.a === 'string').slice(0, 200) : [];
+  if (!list.length) return say(400, { error: 'There was no answer in it.' });
+  if ((await sentTo(id, env)).length >= MAX_SENT) return say(409, { error: 'This group takes no more answers.' });
+  const asked = new Map(g.items.filter(x => x && x.id).map(x => [x.id, x])), at = new Date().toISOString();
+  const text = (s, n) => typeof s === 'string' ? s.slice(0, n) : '';
+  await env.TB.put(`w:${id}:${at}-${randomId(6)}`, JSON.stringify({ at, answers: list.map(x => {
+    const q = asked.get(x.id) || {};
+    return { id: x.id, ref: text(q.ref || q.ti, 100), q: text(q.n, 3000), a: x.a.trim() };
+  }) }));
+  return say(201, {});
+}
+
+// For Daniel: what was answered, under each question, the last answer first
+async function answersPage(id, env) {
+  const by = new Map();
+  for (const s of await readSent(id, env)) for (const x of s.answers) {
+    if (!by.has(x.id)) by.set(x.id, []);
+    by.get(x.id).unshift({ ...x, at: s.at });
+  }
+  const m = (await env.TB.getWithMetadata('g:' + id)).metadata;
+  const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Answers · God's Holy Word</title>
+<style>:root{color-scheme:light dark}body{font:17px/1.5 system-ui,sans-serif;max-width:46em;margin:0 auto;padding:1em}
+h2{font-size:1.1em;margin:1.6em 0 .2em}p{margin:.3em 0;white-space:pre-wrap;overflow-wrap:anywhere}small{display:block;opacity:.75;margin-top:.8em}.old{opacity:.6}</style></head><body>
+<p><a href="/admin/groups">All shared groups</a></p>
+<h1>Answers${m ? ': ' + esc(m.name) : ''}</h1>
+${[...by.values()].map(a => `<h2>${esc(a[0].ref)}</h2><p>${esc(a[0].q)}</p>${a.map((x, i) => `<div${i ? ' class="old"' : ''}><small>${i ? 'Before that, ' : 'Answer, '}${esc(x.at.slice(0, 16).replace('T', ' '))} UTC</small><p>${x.a ? esc(x.a) : '(taken back)'}</p></div>`).join('')}`).join('\n') || '<p>No answers yet. A new one can take a minute to show here.</p>'}
+</body></html>`;
+  return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
 }
 
 // For Daniel: every shared group, to remove one that does not belong on the site. Same password as the trackbacks.
@@ -163,6 +242,8 @@ async function adminGroups(req, url, env) {
     if (GROUP_ID.test(id || '')) await env.TB.delete('g:' + id);
     return Response.redirect(url.origin + '/admin/groups', 303);
   }
+  const seen = url.searchParams.get('answers');
+  if (GROUP_ID.test(seen || '')) return answersPage(seen, env);
   const all = [];
   let cur;
   do {
@@ -179,6 +260,7 @@ li{margin:.8em 0}small{display:block;opacity:.75}button{font:inherit;padding:.3e
 <p>Groups that readers put on the website. Removing one stops its link; whoever already added it keeps their copy. The list can be a minute behind.</p>
 <ul>${all.map(({ name, metadata: m }) => `<li><a href="/notes/${esc(name.slice(2))}">${esc(m.name)}</a>
 ${m.about ? `<br>${esc(m.about)}` : ''}
+${m.ask ? `<br><a href="/admin/groups?answers=${esc(name.slice(2))}">See the answers</a>` : ''}
 <small>${esc(m.count)} saved · made ${esc(m.made.slice(0, 10))} · changed ${esc(m.at.slice(0, 10))}</small>
 <form method="post"><input type="hidden" name="id" value="${esc(name.slice(2))}"><button>Remove</button></form></li>`).join('\n')}</ul>
 </body></html>`;
