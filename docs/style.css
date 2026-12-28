@@ -49,8 +49,16 @@ main .read .correction .nw,.about .nw{white-space:nowrap}
 main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 .read{max-width:760px;margin:0 auto}
 /* Welcome page (index.html) and home page (Daniel 2026-12-22) */
-/* the photo runs across the whole window; the lampstand stays in view at any width (in the middle on phones) */
-.welcome .photo{display:block;width:100vw;max-width:none;height:min(66.7vw,max(260px,37.5vw),max(420px,22vw),55vh);margin:0 0 38px calc(50% - 50vw);object-fit:cover;object-position:13% 12%}
+/* a pencil sketch of the Arch of Titus photo lies behind the title, across the whole window (Daniel 2026-12-28; tools/welcome_sketch.py).
+   The picture is only the strokes: dark on the page by day, dark on a lighter patch at night. It fades out at the bottom, and
+   the lampstand stays in view at any width */
+.front{position:relative;width:100vw;margin:0 0 30px calc(50% - 50vw);padding:0 16px;height:clamp(300px,36vw,560px);display:flex;flex-direction:column;justify-content:center;text-align:center}
+.front .sketch{position:absolute;inset:0;background:light-dark(transparent,#3d2e5c);-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent)}
+.front .sketch::before{content:"";position:absolute;inset:0;background:light-dark(#22304a57,#08030f8c);-webkit-mask:url(img/titus-sketch.webp) 13% 12%/cover;mask:url(img/titus-sketch.webp) 13% 12%/cover}
+.front .sketch::after{content:"";position:absolute;inset:0;background:radial-gradient(closest-side,light-dark(#e7eef7,#3d2e5c),transparent) center/min(100%,680px) 260px no-repeat;opacity:.6}
+.front>:not(.sketch){position:relative}
+.welcome .front p.sub{color:var(--ink)}
+@media(max-width:600px){.front{height:350px;padding-top:56px}.front .sketch::after{background-position:center 68%}}
 .welcome p{margin:0 0 14px}
 .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .welcome .btns{margin:28px 0 0}
