@@ -17,7 +17,7 @@
 # that look the same come out as the same bytes, which git stores once.
 import glob, hashlib, html, json, os, re, subprocess, sys, urllib.parse
 from bs4 import BeautifulSoup
-import addresses, exact
+import addresses, exact, home_icon
 from articles_index import CLAUDE_HELD
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -115,7 +115,7 @@ def file_hash(path):
 
 
 def page_hash(page):
-    s = re.sub(r'\?v=[0-9a-f]+', '', strip(read(page)))
+    s = re.sub(r'\?v=[0-9a-f]+', '', home_icon.without(strip(read(page))))
     h = hashlib.md5(s.encode())
     h.update(file_hash(SHOOT_TRACTS if is_tract(page) else SHOOT).encode())   # the drawing's own style
     here = os.path.dirname(os.path.join(D, page))
