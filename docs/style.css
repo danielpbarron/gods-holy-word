@@ -43,7 +43,7 @@ header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1p
 .claude-label,.correction{text-align:center;text-wrap:balance}
 main .read .correction{margin:26px 0 8px}
 main .read .correction p{margin:0}
-main .read .correction .nw{white-space:nowrap}
+main .read .correction .nw,.about .nw{white-space:nowrap}
 @media(max-width:600px){main .read .correction{padding:12px 10px;margin-left:18px;margin-right:18px}main .read .correction p{text-wrap:pretty}}
 :focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
 main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
@@ -88,6 +88,8 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 .chapter,.hits .vt{font-family:var(--verse)}
 .chapter p{margin:0 0 14px;text-indent:1.4em}
 .chapter p.h{text-indent:0;text-align:center;font-style:italic;color:var(--mute);margin:18px 0 8px}
+/* the verses have straight edges with hyphens, like the articles (Daniel 2026-12-28); not headings, poetry, footnotes or the Hebrew and Greek */
+.chapter>p:not(.h),.pr .en p:not(.line,.h){text-align:justify;-webkit-hyphens:auto;hyphens:auto;-webkit-hyphenate-limit-before:3;-webkit-hyphenate-limit-after:3;-webkit-hyphenate-limit-lines:2;hyphenate-limit-chars:6 3 3}
 .chapter .poem{margin:6px 0 16px 1.4em}.chapter .poem div{padding-left:1.6em;text-indent:-1.6em}
 /* chapter number beside an opening poem: 12px gap plus the poem's 1.4em left margin */
 .chapter .chnum.pc{margin-right:37px}
@@ -99,7 +101,8 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 .chapter span.v{scroll-margin-block:40vh}
 span.v{font-size:13px;font-weight:600;color:var(--acc);vertical-align:super;line-height:0;margin:0 2px 0 3px;font-family:var(--ui)}
 span.v.on{background:var(--hi);border-radius:3px;padding:0 2px}
-sup.fn{line-height:0;font-size:12px;font-family:var(--ui)}
+/* isolate: the browser takes the marker's letters for part of the word before it, and would split nostril-s or hel-l */
+sup.fn{unicode-bidi:isolate;line-height:0;font-size:12px;font-family:var(--ui)}
 sup.fn a{color:var(--acc2);cursor:pointer;padding:0 1px}
 .notes{border-top:1px solid var(--rule);margin-top:28px;padding-top:12px;font-size:16px;line-height:1.5}
 .notes h3{font-size:14px;color:var(--mute);font-weight:600;margin:0 0 8px;font-family:var(--ui);text-transform:none}
