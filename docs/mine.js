@@ -671,7 +671,11 @@
   const panel = document.querySelector('.mine-home');   // null on every other page
   // it opens on the bookmarks (Daniel 2026-12-28), or on everything where there is no bookmark yet
   const first = v => all().some(x => (x.k === 'p' || x.k === 'b') && (!v || inGroup(x, v))) ? 'bm' : 'all';
-  let view = cur() ? cur().id : '', tab = first(view), form = '', said = '', news = '';      // the kind and the group shown ('' is everything); form: new, rename, delete, send, pick or seen (which groups are on); news is said at the top, said at the bottom; gone (what was deleted) or empty (asking whether to delete it for good)
+  // the group last picked in its menu is still picked on coming back (Daniel 2026-12-28; "ghw-mine-view", '' is everything);
+  // until one has been picked it is the group that new things go into
+  const VIEW = 'ghw-mine-view';
+  let view = cur() ? cur().id : ''; try { const v = localStorage.getItem(VIEW); if (v === '' || v && groupOf(v)) view = v; } catch (e) {}
+  let kept = view, tab = first(view), form = '', said = '', news = '';      // the kind and the group shown ('' is everything); form: new, rename, delete, send, pick or seen (which groups are on); news is said at the top, said at the bottom; gone (what was deleted) or empty (asking whether to delete it for good)
   function snippet(s, n) { s = s.replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n).replace(/\s\S*$/, '') + '…' : s; }
   // A file may come from another person, so only what a saved thing is made of is taken from it, each part of the right kind
   const str = (v, n = 20000) => typeof v === 'string' ? v.slice(0, n) : '';
@@ -828,6 +832,7 @@
     if (form === 'link') { renderLinked(); return; }
     const gs = groups(), g = gs.find(x => x.id === view) || null, now = cur(), every = all();
     if (!g) { view = ''; if (form !== 'new' && (form !== 'seen' || !gs.length)) form = ''; }
+    if (view !== kept) { kept = view; try { localStorage.setItem(VIEW, view); } catch (e) {} }
     const pick = form === 'pick', items = g && !pick ? every.filter(x => inGroup(x, g.id)) : every;
     const kinds = {all: () => true, bm: x => x.k === 'p' || x.k === 'b', hl: x => x.k === 'h' && x.c !== 'n', nt: x => !!x.n};
     const shown = items.filter(kinds[tab]);
