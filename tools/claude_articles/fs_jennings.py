@@ -18,7 +18,7 @@ P('In February 2021 Jesse Lee Peterson had Pastor Gino Jennings, founder of the 
 
 H('I', '"The Flesh Was Not God"')
 P('Asked who Jesus is, Jennings says,')
-Q(fs('Jesus was the manifestation of God in flesh. He was the Son of God, meaning the servant of God or the sacrifice that was offered for the sins of humanity. Is he God? The flesh was not God, but the spirit that was in him, that was God.', 'Gino Jennings'))
+Q(fs('Jesus was the manifestation of God in flesh. He was the Son of God, meaning the servant of God or the sacrifice that was offered for the sins of humanity. The flesh was not God, but the spirit that was in him, that was God.', 'Gino Jennings', words='Jesus was the manifestation of God in flesh. He was the Son of God, meaning the servant of God or the sacrifice that was offered for the sins of humanity. Is he God? The flesh was not God, but the spirit that was in him, that was God.'))
 P('and later,')
 Q(fs('Like I said, the flesh and blood that was the Jew, that was not God. What was in Jesus, that was God.', 'Gino Jennings'))
 P('But Scripture never says the flesh was one thing and God another. Paul told the elders of Ephesus to shepherd')
