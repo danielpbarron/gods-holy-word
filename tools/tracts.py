@@ -2066,6 +2066,33 @@ footer{background:#1c1220;color:#f8ead0;--b:#f3b32b;border-top:7px solid #f3b32b
 
 
 
+# ---- 59. Daniel 2 (Daniel 2026-12-28: "please make a Daniel 2 themed tract"): shining metal. The page goes down the great image from its head of gold to its feet of
+# iron and clay (2:31-33); the stone cut out without hands strikes it (2:34), the wind carries it off like chaff, and the stone becomes the mountain that fills the
+# whole earth (2:35). Nothing about which kingdoms they are. Drawings in tract_daniel2.py.
+import tract_daniel2 as d2
+LIB={}
+layers=bands([dstrip(d2.gold(),340),dstrip(d2.silver(),340),dstrip(d2.bronze(),340),dstrip(d2.iron(),340)],{'christmas-is-a-lie':dstrip(d2.cut(),180),'he-is-holy-gods':dstrip(d2.chaff(),180)})
+front=f'<svg class="scene" viewBox="0 0 900 640" aria-hidden="true">{d2.cover()}</svg>'
+page('daniel2','family=Cinzel:wght@700;900&family=Spectral:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#0b141b;color:#1d1405;font:400 18px/1.45 "Spectral",Georgia,serif}
+header{background:#12202b;padding-top:3.200svh}
+h1{font:900 min(19.500vw,12.500svh)/1.04 "Cinzel",Georgia,serif}
+h1 span{color:#e0a526;background:linear-gradient(#fff7cf 12%,#f0be3c 42%,#a8700f 56%,#f9d868 78%,#c98a1a);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 3px 0 #3c2503)}
+.say{background:linear-gradient(100deg,#c3ccd4,#f7f9fa 32%,#d3dae0 62%,#f0f3f5);color:#151b20;--b:#7a1c12;border:3px solid #55626d;box-shadow:0 0 0 3px #e0a526;margin-top:2svh}
+.l0{background:linear-gradient(100deg,#e3b84a,#fae9ae 30%,#ecc868 62%,#f8e3a0);--h:#6b2208;--b:#6b2208}
+.l1{background:linear-gradient(100deg,#c3ccd4,#f3f6f8 30%,#d2d9df 62%,#eef1f4);color:#151b20;--h:#22323f;--b:#7a1c12}
+.l2{background:linear-gradient(100deg,#5c2f12,#8a4c20 30%,#6d3916 62%,#824619);color:#fff1df;--h:#ffd39a;--b:#ffe2b4}
+.l3{background:linear-gradient(100deg,#232a30,#434d56 30%,#2d353c 62%,#3c464e);color:#eef2f5;--h:#d5dee6;--b:#fff}
+h2{font:900 clamp(21px,5.900vw,30px)/1.2 "Cinzel",Georgia,serif}
+.plain{position:relative;background:linear-gradient(100deg,#e2a37f,#f3c9ac 32%,#e6ae8c);color:#2b1006;--b:#7a1c12;border:4px solid #5a2612}
+#beware{background:linear-gradient(100deg,#8a4226,#a5573a 32%,#8f472b);color:#fff6ee;--b:#ffe08a;border:4px solid #e8b18f}#beware h2{font-size:clamp(46px,14vw,140px);color:#ffe9d6}
+footer{background:#0b141b;color:#dfe7ed;--b:#f9d868}
+@media(min-width:860px){body{font-size:20px}h1{font-size:min(9.500vw,16svh)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}<div style="overflow-x:clip">{dstrip(d2.earth(),340)}</div></main>{foot}')
+
+
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)

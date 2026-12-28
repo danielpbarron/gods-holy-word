@@ -114,7 +114,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'midnight': 'Antonio:wght@700&family=Barlow+Semi+Condensed:wght@700',
         'toon': 'Chango&family=Comic+Neue:wght@700',
         'jerusalem': 'Suez+One&family=David+Libre:wght@700',
-        'daniel7': 'Uncial+Antiqua&family=Alegreya:wght@700'}
+        'daniel7': 'Uncial+Antiqua&family=Alegreya:wght@700',
+        'daniel2': 'Cinzel:wght@900&family=Spectral:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1143,10 +1144,26 @@ def daniel7():
     b += d.night(1512, (d.VER, d.SAF, d.ROSE), 150, -60, 1320, 9) + d.L('M-60 1512H1260', d.INK, 10)
     return b + put(d.leopard(), 300, 1960, 1.12) + put(d.fourth(), 906, 1960, 1.06, -1) + ''.join(d.waves(y, 320, c, k, -60 - q, 1260) for y, c, k, q in ((1900, d.BLUE, d.SKY, 0), (1950, '#2f63a8', d.PARCH, 30), (2000, '#17306a', d.SKY, 0), (2050, d.BLUE, d.PARCH, 30), (2100, '#2f63a8', d.SKY, 0), (2150, '#17306a', d.PARCH, 30), (2200, d.BLUE, d.SKY, 0)))
 
+def daniel2():
+    import tract_daniel2 as d
+    b = d.DEFS + f'<rect x="-60" y="-760" width="1320" height="3000" fill="{d.NIGHT}"/>' + d.rays(600, -330, '#e0a526', .4, 40) + d.glow('qg', 600, -330, 620, '#f9d868', .8)
+    b += f'<svg x="-60" y="-760" width="1320" height="742" viewBox="-60 -760 1320 742"><g transform="translate(600 -620) scale(1.34)">{d.image()}</g></svg>'
+    b += f'<rect x="-60" y="-24" width="1320" height="1560" fill="{d.DEEP}"/><rect x="-60" y="-30" width="1320" height="10" fill="#f9d868"/>'
+    b += '<linearGradient id="qt" x1="0" y1="0" x2="0" y2="1"><stop offset=".1" stop-color="#fff7cf"/><stop offset=".45" stop-color="#f0be3c"/><stop offset=".6" stop-color="#c98a1a"/><stop offset=".85" stop-color="#f9d868"/></linearGradient><linearGradient id="qs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c8894"/><stop offset=".3" stop-color="#fff"/><stop offset=".6" stop-color="#8b97a3"/><stop offset="1" stop-color="#e2e8ed"/></linearGradient>'
+    b += text(600, 146, 142, 'Cinzel', 900, 'url(#qt)', 'JESUS KILLS!', 'text-anchor="middle" textLength="1070" lengthAdjust="spacingAndGlyphs"')
+    b += f'<rect x="152" y="196" width="896" height="896" fill="url(#qs)"/><rect x="170" y="214" width="860" height="860" fill="#fdfaf0" stroke="{d.INK}" stroke-width="5"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="#14181c">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#6b2208" d="{cores()}"/>')
+    b += text(600, 1166, 54, 'Spectral', 700, '#e2e8ed', addr('daniel2'), 'text-anchor="middle"') + ''.join(text(600, y, 108, 'Cinzel', 900, 'url(#qt)', w, 'text-anchor="middle" textLength="1010" lengthAdjust="spacingAndGlyphs"') for y, w in ((1310, 'REPENT BEFORE'), (1450, "IT'S TOO LATE!")))
+    b += f'<rect x="-60" y="1510" width="1320" height="760" fill="#12171b"/><svg x="-60" y="1510" width="1320" height="760" viewBox="-60 1510 1320 760">' + d.rays(600, 1900, '#66727d', .45) + d.glow('qi', 600, 1880, 560, '#a3afb9', .7) + '</svg>'
+    b += f'<svg x="-60" y="1516" width="1320" height="760" viewBox="-60 1516 1320 760"><g transform="translate(540 470) scale(1.3)">{d.image(True)}</g></svg><rect x="-60" y="2026" width="1320" height="260" fill="#2a1c14"/><rect x="-60" y="1506" width="1320" height="10" fill="#a3afb9"/>'
+    b += ''.join(d.L(f'M{x} {y}L{x+q} {y-q*.5:.0f}', '#ffe9b0', 8) for x, y, q in ((960, 1830, 200), (990, 1890, 250), (1000, 1950, 200))) + d.bits(40, (640, 1700, 960, 1990), 9, (12, 30), ('clay', 'iron')) + d.bits(60, (-40, 2030, 1240, 2220), 4, (14, 30), ('clay', 'iron', 'bronze', 'silver', 'gold'))
+    return b + f'<g transform="translate(880 1950)">{d.stone(1.75)}</g>'
+
 
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
