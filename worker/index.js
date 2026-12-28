@@ -89,8 +89,8 @@ async function groupLink(req, url, env, ctx) {
 }
 
 // the home page's preview tags, changed to the group's
-function withCard(html, link, { name, count }, mark) {
-  const tags = [['og:title', name], ['og:description', `${count} saved ${count === 1 ? 'highlight, note or bookmark' : 'highlights, notes and bookmarks'} in God's Holy Word. Open the group to read it or add it to your own notes.`],
+function withCard(html, link, { name, count, about }, mark) {
+  const tags = [['og:title', name], ['og:description', about || `${count} saved ${count === 1 ? 'highlight, note or bookmark' : 'highlights, notes and bookmarks'} in God's Holy Word. Open the group to read it or add it to your own notes.`],
     ['og:url', link], ['og:image', `${link}.png?v=${mark.slice(0, 10)}`], ['og:image:width', '1200'], ['og:image:height', '630'], ['og:image:alt', `A closed Bible with a sticky note on its cover: ${name}`]]
     .map(([k, v]) => `<meta property="${k}" content="${esc(v)}">`).join('\n') + '\n<meta name="twitter:card" content="summary_large_image">';
   return html.replace(/<!--lp-->[\s\S]*?<!--\/lp-->/, () => tags)
@@ -119,8 +119,15 @@ async function groupIn(req) {
   let d; try { d = JSON.parse(raw); } catch { d = null; }
   const g = d && Array.isArray(d.groups) && d.groups[0];
   if (!g || !d.share || typeof g.id !== 'string' || typeof g.name !== 'string' || !g.name.trim() || !Array.isArray(d.items)) return { status: 400, err: 'Not a group of notes.' };
-  const name = g.name.slice(0, 80);
-  return { name, count: d.items.length, text: JSON.stringify({ site: 'holygods.org', share: 1, saved: new Date().toISOString(), groups: [{ id: g.id.slice(0, 60), name, t: Number(g.t) || 0 }], items: d.items }) };
+  const name = g.name.slice(0, 80), about = typeof g.about === 'string' ? g.about.slice(0, 300) : '';
+  return { name, about, count: d.items.length, text: JSON.stringify({ site: 'holygods.org', share: 1, saved: new Date().toISOString(), groups: [{ id: g.id.slice(0, 60), name, t: Number(g.t) || 0, ...(about && { about }) }], items: d.items }) };
+}
+
+// what is kept beside a group has room for 1024 bytes in all, so only the beginning of a long description is there
+function brief(s) {
+  let out = clip(s, 200);
+  while (new TextEncoder().encode(JSON.stringify(out)).length > 420) out = clip(out, out.length - 10);
+  return out;
 }
 
 async function groups(req, url, env) {
@@ -143,7 +150,7 @@ async function groups(req, url, env) {
   if (g.err) return say(g.status, { error: g.err });
   const now = new Date().toISOString(), to = id || randomId(12);
   if (!id) key = randomId(24);
-  await env.TB.put('g:' + to, g.text, { metadata: { key: await hash(key), name: g.name, count: g.count, made: kept ? kept.made : now, at: now } });
+  await env.TB.put('g:' + to, g.text, { metadata: { key: await hash(key), name: g.name, count: g.count, ...(g.about && { about: brief(g.about) }), made: kept ? kept.made : now, at: now } });
   return id ? say(200, {}) : say(201, { id: to, key });
 }
 
@@ -171,6 +178,7 @@ li{margin:.8em 0}small{display:block;opacity:.75}button{font:inherit;padding:.3e
 <h1>Shared groups of notes (${all.length})</h1>
 <p>Groups that readers put on the website. Removing one stops its link; whoever already added it keeps their copy. The list can be a minute behind.</p>
 <ul>${all.map(({ name, metadata: m }) => `<li><a href="/notes/${esc(name.slice(2))}">${esc(m.name)}</a>
+${m.about ? `<br>${esc(m.about)}` : ''}
 <small>${esc(m.count)} saved · made ${esc(m.made.slice(0, 10))} · changed ${esc(m.at.slice(0, 10))}</small>
 <form method="post"><input type="hidden" name="id" value="${esc(name.slice(2))}"><button>Remove</button></form></li>`).join('\n')}</ul>
 </body></html>`;
