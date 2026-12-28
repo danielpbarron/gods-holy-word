@@ -102,7 +102,9 @@ const GHW = (() => {
       let c = +m[3], v = +m[4] || 0, end = re.lastIndex;
       const apart = m[4] && !/[:.v]/i.test(m[0].slice(m[0].lastIndexOf(m[3], m[0].length - m[4].length - 1) + m[3].length));      // "john 3 16"
       const next = i => /^\s+\p{L}/u.test(text.slice(i));
-      if (apart && next(end)) { v = 0; end = from + m[0].length - m[4].length; while (/\s/.test(text[end - 1])) end--; }      // "John 3 1 Peter 2", "John 3 12 men"
+      const big = i => /^,\d{3}(?!\d)/.test(text.slice(i));      // the 1 of "1,335" is no chapter or verse (Daniel 2026-12-28)
+      if (!m[4] && big(end)) { again(end); continue; }
+      if (apart && (next(end) || big(end))) { v = 0; end = from + m[0].length - m[4].length; while (/\s/.test(text[end - 1])) end--; }      // "John 3 1 Peter 2", "John 3 12 men"
       const small = m[2][0] === m[2][0].toLowerCase();
       if (small && !n && (WORDS.test(name) || (ALSO.test(name) && !v && next(end)))) { again(from + m[2].length); continue; }
       if (BOOKS[b][1] === 1 && !v) { v = c; c = 1; }
@@ -114,7 +116,7 @@ const GHW = (() => {
       // what follows in the same book: ", 18" and "; 4:2"
       for (let k; (k = /^(\s*(?:[,;&]|,?\s+and\s)\s*)(\d{1,3})(?::(\d{1,3}))?(?![\d:])/.exec(text.slice(end)));) {
         const at = end + k[1].length, stop = end + k[0].length;
-        if (k[3] ? +k[2] > BOOKS[b][1] || !+k[2] : k[1].includes(';') || (next(stop) && !/^\s+(?:and|or|says?)\b/i.test(text.slice(stop)))) break;
+        if (k[3] ? +k[2] > BOOKS[b][1] || !+k[2] : k[1].includes(';') || big(stop) || (next(stop) && !/^\s+(?:and|or|says?)\b/i.test(text.slice(stop)))) break;
         if (!k[3] && !v && +k[2] > BOOKS[b][1]) break;
         if (k[3]) { c = +k[2]; v = +k[3]; } else if (v) v = +k[2]; else c = +k[2];      // "Psalm 23, 24" are two chapters
         end = stop + tail.exec(text.slice(stop))[0].length;
