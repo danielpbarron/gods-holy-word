@@ -74,12 +74,12 @@ function run(from, to, word, typed) {
 }
 // The closest verses, best first: [{i: which verse, p: points, at: places of our words that matched}, ...]
 //   verses: every verse's text as search.js folds it, a space at both ends; kjv(i): the KJV's words for a verse, the same way
-//   typed: the folded words typed, in order
+//   typed: the folded words typed, in order; only(i), if given: whether a verse is in the book or chapter searched
 // Every typed word gives points for the closest word of the verse, up to 1 for the word itself (squared, so that one good
 // match counts for more than two poor ones). One place in the verse can stand for one typed word only: the "bad" of "the day
 // of bad" isn't both "wicked" and "doom". Then a little more for typed words that stand together in the verse, or in the same
 // order as typed, and a little less for long verses.
-async function find(verses, kjv, typed) {
+async function find(verses, kjv, typed, only) {
   const uniq = [...new Set(typed)], n = uniq.length;
   const [ix, ...lists] = await Promise.all([index('', verses), ...uniq.map(words)]);
   const {ids, word, place, sure, start, length, N} = ix;
@@ -91,6 +91,7 @@ async function find(verses, kjv, typed) {
   // first quickly, the most points each verse can get
   const most = new Float32Array(N), top = new Float32Array(n);
   for (let i = 0; i < N; i++) {
+    if (only && !only(i)) { most[i] = -9; continue; }
     top.fill(0); let any = false;
     for (let j = start[i]; j < start[i + 1]; j++) {
       const a = near[word[j]]; if (!a) continue;

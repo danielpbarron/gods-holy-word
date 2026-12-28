@@ -1,6 +1,6 @@
 // Plays the clip of a quote on the page itself (Daniel 2026-12-24). In the page's own HTML each quote only has a plain
 // link: <a href="where it was said" data-clip="audio/its-words.mp3">, written by tools/play_clips.py. This script puts a
-// play button before the link, and only when the browser says that it can play the clips. So with scripts off, or in a
+// play button before the quoted words, and only when the browser says that it can play the clips. So with scripts off, or in a
 // browser that can't, a reader sees just the link. If a clip doesn't start after all, the buttons go away and the link is
 // followed, as if there had been no button. Written in old-style JavaScript, so that old browsers get as far as asking.
 (function () {
@@ -14,6 +14,7 @@
   var css = document.createElement('style');
   css.textContent = '.clip{white-space:nowrap}' +
     '.clip button{position:relative;display:inline-block;width:1.35em;height:1.35em;margin:0 .22em 0 0;padding:0;border:0;border-radius:50%;background:none;color:var(--acc);vertical-align:-.3em;cursor:pointer;-webkit-tap-highlight-color:transparent}' +
+    '.clip.first button{margin-right:.4em}' +
     '.clip button::after{content:"";position:absolute;top:-9px;right:-7px;bottom:-9px;left:-7px}' +
     '.clip button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}' +
     '.clip svg{display:block;width:100%;height:100%;overflow:visible}' +
@@ -75,10 +76,15 @@
     face(b, ''); ring(b, 0);
     b.addEventListener('click', function () { press(b); });
     box.appendChild(b);
-    // before the quotation mark, and never parted from it at the end of a line
-    if (before && before.nodeType === 3 && /["\u201c]$/.test(before.data)) box.appendChild(before.splitText(before.data.length - 1));
-    a.parentNode.insertBefore(box, a);
-    if (!/\s/.test(a.textContent)) box.appendChild(a);   // a one-word link ("listen") stays on the button's line
+    // a block quote's link is its source, at the end: the button goes to the start, before the words (Daniel 2026-12-27)
+    var para = a.closest('blockquote') && a.closest('p,blockquote');
+    if (para && para.querySelectorAll('a[data-clip]').length === 1) { box.className = 'clip first'; para.insertBefore(box, para.firstChild); }
+    else {
+      // before the quotation mark, and never parted from it at the end of a line
+      if (before && before.nodeType === 3 && /["\u201c]$/.test(before.data)) box.appendChild(before.splitText(before.data.length - 1));
+      a.parentNode.insertBefore(box, a);
+      if (!/\s/.test(a.textContent)) box.appendChild(a);   // a one-word link ("listen") stays on the button's line
+    }
     // a link that is only the clip itself plays it here too; a link to the source still goes there
     if (a.getAttribute('href') === a.getAttribute('data-clip')) a.addEventListener('click', function (e) {
       if (off || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;

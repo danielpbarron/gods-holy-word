@@ -18,6 +18,13 @@ window.GHW_T = {
   'Your note (only you can see it)': 'Tu nota (solo tú puedes verla)',
   'Save note': 'Guardar la nota', 'Cancel': 'Cancelar', 'Edit note': 'Editar la nota', 'Add note': 'Añadir nota', 'Remove': 'Quitar',
   'Saved only in this browser. No one else can see it.': 'Guardado solo en este navegador. Nadie más puede verlo.',
+  'Groups': 'Grupos', 'Done': 'Listo', 'New group': 'Grupo nuevo', 'No group': 'Ningún grupo', 'Name of the group': 'Nombre del grupo',
+  'Name, such as {0} Bible study': 'Nombre, como Estudio del {0}', 'Save in which group?': '¿En qué grupo guardar?',
+  'Saving in: {0}': 'Se guarda en: {0}', 'Not saving in a group': 'No se guarda en ningún grupo',
+  'In the group: {0}': 'En el grupo: {0}', 'In the groups: {0}': 'En los grupos: {0}',
+  'Note deleted': 'Nota borrada', 'Highlight deleted': 'Resaltado borrado', 'Bookmark deleted': 'Marcador borrado', 'Undo': 'Deshacer',
+  'In a group you put on the website: whoever has its link may see it.': 'En un grupo que pusiste en el sitio: quien tenga el enlace puede verlo.',
+  'Added to the group': 'Añadida al grupo', 'Taken out of the group': 'Quitada del grupo',
   'This browser did not let the site save it. Private browsing or a storage setting may be blocking it.':
     'Este navegador no dejó que el sitio lo guardara. Puede impedirlo la navegación privada o un ajuste de almacenamiento.',
   ', footnotes': ', notas',

@@ -188,32 +188,25 @@ footer{background:#000;color:#fff;padding:32px 16px 48px;font-size:16px;display:
 header{display:grid;grid-template-columns:1fr;}h1 span{font-size:min(40cqw,39svh)}}
 ''',f'<header>{H1}<div>{"".join(cover)}</div></header><main>{"".join(h)}</main>{foot}')
 
-# ---------- 2 scroll, read sideways
+# ---------- 2 scroll, unrolled downward (it read sideways until 2026-12-27; Daniel: "have it scroll up and down instead of left and right")
 NAME='<div class="name" lang="he" dir="rtl" aria-hidden="true" data-extra>יְהוֹשֻׁעַ</div>'
 page('scroll','family=Frank+Ruhl+Libre:wght@400;500;700;900','''
-html,body{height:100%}body{background:#1d120b;color:#21140b;font:400 19px/1.42 "Frank Ruhl Libre",Georgia,serif;overflow:hidden}
-.sheet{height:100svh;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
-.roll{display:flex;width:max-content;height:100%;padding:20px 0}
-.rod{flex:none;width:44px;position:relative;margin:-8px 0;border-radius:9px;background:linear-gradient(90deg,#3a1d0c,#a4683a 32%,#d19a62 44%,#7c4722 72%,#2d1508);box-shadow:0 0 22px #000a}
-.rod:before,.rod:after{content:"";position:absolute;left:-7px;right:-7px;height:26px;border-radius:7px;background:linear-gradient(90deg,#2d1508,#8d5529 32%,#c48b53 44%,#66381a 72%,#241006)}.rod:before{top:14px}.rod:after{bottom:14px}
-.skin{height:100%;background-color:#e9d3a4;background-image:linear-gradient(#7a4a1a59,#0000 7%,#0000 93%,#7a4a1a59),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .03' numOctaves='5' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .26 0 0 0 0 .08 0 0 0 .9 -.28'/%3E%3C/filter%3E%3Crect width='420' height='420' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");padding:34px 0}
-.text{height:100%;column-width:calc(100vw - 64px);column-gap:36px;column-fill:auto;margin:0 32px;width:calc(100vw - 64px);column-rule:1px solid #8a5a2a40}
-.start{height:calc(100svh - 110px);display:flex;flex-direction:column;justify-content:center;text-align:center;break-after:column;gap:16px;padding-right:36px}
+body{background:#1d120b;color:#21140b;font:400 19px/1.42 "Frank Ruhl Libre",Georgia,serif;overflow-x:hidden}
+.roll{max-width:860px;margin:0 auto;padding:14px 10px 24px}
+.rod{height:44px;position:relative;z-index:1;border-radius:9px;background:linear-gradient(#3a1d0c,#a4683a 32%,#d19a62 44%,#7c4722 72%,#2d1508);box-shadow:0 0 22px #000a}
+.rod:before,.rod:after{content:"";position:absolute;top:-7px;bottom:-7px;width:26px;border-radius:7px;background:linear-gradient(#2d1508,#8d5529 32%,#c48b53 44%,#66381a 72%,#241006)}.rod:before{left:12px}.rod:after{right:12px}
+.skin{margin:0 12px;background-color:#e9d3a4;background-image:linear-gradient(90deg,#7a4a1a59,#0000 7%,#0000 93%,#7a4a1a59),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='n' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .03' numOctaves='5' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .26 0 0 0 0 .08 0 0 0 .9 -.28'/%3E%3C/filter%3E%3Crect width='420' height='420' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+.text{max-width:640px;margin:0 auto;padding:0 24px 40px}
+.start{min-height:calc(100svh - 58px);display:flex;flex-direction:column;justify-content:center;text-align:center;gap:16px;padding:24px 0}
 .name{font-size:clamp(92px,27vw,190px);line-height:1.2;font-weight:700;color:#160b05}
 h1{font-size:clamp(50px,15vw,92px);line-height:.98;font-weight:900;color:#8f1d0f}
 .start p{font-size:clamp(16px,4.4vw,20px)}.start b{font-weight:700}
-section{margin-bottom:26px}h2{font-size:23px;line-height:1.15;font-weight:900;color:#8f1d0f;break-after:avoid;margin-bottom:8px}
-.b>*{margin-bottom:10px;orphans:3;widows:3}.cite{font-size:16px;color:#4f3018;margin-top:3px}b{font-weight:700}ul{padding-left:20px}
+section{margin-bottom:34px}h2{font-size:25px;line-height:1.15;font-weight:900;color:#8f1d0f;margin-bottom:8px}
+.b>*{margin-bottom:10px}.cite{font-size:16px;color:#4f3018;margin-top:3px}b{font-weight:700}ul{padding-left:20px}
 p.c [lang=he]{display:inline-block;font-size:1.7em;line-height:1.5;font-weight:500}.big{font-size:21px}
 footer p{margin-bottom:12px;font-size:17px}
-@media(min-width:700px){.text{column-width:360px;column-gap:64px;margin:0 60px;width:360px}.rod{width:64px}.name{font-size:min(22svh,150px)}h1{font-size:min(11svh,84px)}.roll{padding:34px 0}.start{height:calc(100svh - 138px);padding-right:0}}
-''',f'<div class="sheet" tabindex="0"><div class="roll"><div class="rod"></div><div class="skin"><div class="text" id="tx"><div class="start">{NAME}{H1}<div>{"".join(cover)}</div></div>'+''.join(sec(s) for p in panels for s in p)+foot+'</div></div><div class="rod"></div></div></div>',js='''<script>{
-const s=document.querySelector('.sheet'),t=document.getElementById('tx'),k=t.parentElement;
-// the columns run on past the text box, so the parchment is made as wide as they reach
-const size=()=>{const r=[...t.lastElementChild.getClientRects()].pop(),m=parseFloat(getComputedStyle(t).marginRight);k.style.width=Math.ceil(r.right-k.getBoundingClientRect().left+m)+'px'};
-size();addEventListener('resize',size);document.fonts&&document.fonts.ready.then(size);
-s.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){s.scrollLeft+=e.deltaY;e.preventDefault()}},{passive:false});
-}</script>''')
+@media(min-width:700px){body{font-size:21px}.roll{padding:24px 24px 40px}.rod{height:60px}.rod:before{left:18px}.rod:after{right:18px}.skin{margin:0 26px}.text{padding-bottom:64px}.name{font-size:min(24svh,190px)}h1{font-size:min(13svh,100px)}h2{font-size:29px}.cite{font-size:17px}.big{font-size:23px}section{margin-bottom:44px}.start{min-height:calc(100svh - 84px)}}
+''',f'<div class="roll"><div class="rod"></div><div class="skin"><div class="text"><div class="start">{NAME}{H1}<div>{"".join(cover)}</div></div>'+''.join(sec(s) for p in panels for s in p)+foot+'</div></div><div class="rod"></div></div>')
 
 # ---------- 3 one statement a screen
 pal=[('#5b0f1a','#ffd9cf'),('#f2b705','#1a1200'),('#0d3b66','#e8f4ff'),('#f4ebe1','#5b0f1a'),('#1f1147','#f3c6ff'),('#ff5a36','#1c0500'),('#06302b','#c9ffe9'),('#c9b6ff','#1f1147'),('#101010','#ff7a59'),('#9fe0d0','#06302b')]
@@ -941,6 +934,1091 @@ h2{font:400 clamp(27px,7.400vw,34px)/1.06 "Germania One",serif;color:var(--r);ma
 footer{background:#17120e;color:#f6efdf;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:18px}
 @media(min-width:860px){.cols{columns:2;column-gap:64px;column-rule:1.500px solid var(--r);margin-top:20px}.v:first-child{padding-top:4px}.cols .v{padding-top:20px}body{font-size:21.500px}.cite{font-size:19px}h1{font-size:min(16vw,24svh);line-height:.95}h1 span{display:inline-block;padding:0 .08em}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:30px 60px 40px}#beware .b{max-width:44em;margin:auto}.scene{--k:min(70svh,760px)}}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+# ---------- 20 Noah's ark and the flood (Daniel 2026-12-27: "a flood/noah's ark themed tract"): a judgment, not a nursery picture. The reader starts on
+# the face of the waters, sinks past the covered mountains and the drowned cities to the springs of the deep, comes up to the mountains of Ararat, and
+# ends at the altar and the bow, with fire at the foot of the page (2 Peter 3:7). In the manner of an old wood-block print; drawings in tract_ark.py.
+import tract_ark as ta
+LIB={}
+def bands(strips,cuts):
+    """The four panels, each led by its strip; statements in columns; cuts: a strip before the statement named."""
+    o=''; wrap=lambda r:f'<div class="cols">{r}</div>' if r else ''
+    for i,p in enumerate(panels):
+        x=run=''
+        for s in p:
+            if s['id'] in cuts: x+=wrap(run)+cuts[s['id']]; run=''
+            h=sec(s,'v',head=f'<h2>{topic(s["id"],s["t"])}</h2>' if s['t'] else '')
+            if s['t'] and s['id']!='beware': run+=h
+            else: x+=wrap(run)+h; run=''
+        o+=f'<div class="lay l{i}">{strips[i]}<div class="in">{x+wrap(run)}</div></div>'
+    return o
+onlib=lambda:'<defs>'+''.join(f'<g id="{i}">{a}</g>' for i,a in LIB.values())+'</defs>'
+first=dstrip(tc.P('#ffffff','M120 0L-60 340H60L190 0ZM420 0L330 340H470L500 0ZM700 0L760 340H900L790 0ZM-300 0L-420 340H-330L-230 0ZM1100 0L1200 340H1300L1170 0Z').replace('<path','<path opacity=".09"')+ta.peaks(300,11,'#2f6695','#12305a',210,342,step=230)+ta.peaks(330,4,'#1c4a7d','#0b1c36',130,342,step=170)+ta.bubbles(3,60,20,300),340)
+second=dstrip(ta.city(21,330,'#1c4270','#0a1a33',342)+ta.city(8,352,'#133054','#0a1a33',342,-860)+ta.bubbles(5,50,10,300,'#4c86ae'),340)
+deep=dstrip(ta.bubbles(6,40,10,220,'#4c86ae')+ta.peaks(330,31,'#0f2747','#4c86ae',60,344,step=150)+''.join(hp(once(ta.spring,230,k),x,310,z) for x,k,z in ((-560,1,.8),(-330,2,1),(-90,3,.75),(130,1,.9),(330,2,1),(560,3,1.05),(790,1,.8),(1010,2,1),(1260,3,.9),(1480,1,1)))+ta.swell(330,8,3,'#0a1a33',344,foam=False,lines=0),340)
+third=dstrip('<circle cx="350" cy="120" r="62" fill="#b5301f"/>'+ta.peaks(300,12,'#8fa9b3',ta.INK,120,342,step=190,snow=ta.FOAM)+f'<path fill="#6f8793" stroke="{ta.INK}" stroke-width="4" stroke-linejoin="round" d="M60 342L200 268L290 232L330 236L560 232L610 236L700 276L840 342Z"/>'+ta.L('M250 262q-10 30 -40 50M330 250q6 30 -10 60M450 250q10 30 0 60M560 250q10 34 40 60M640 262q20 24 50 40',ta.INK,3,'opacity=".6"')+f'<g transform="translate(456 236) scale(.86)">{once(ta.ark)}</g>'+ta.swell(312,11,8,ta.MID,344)+hp(ta.bird('#17171f',ta.INK),585,74,.62,-1)+hp(ta.bird('#ffffff',ta.INK,True),455,70,.62),340)
+be=lambda k,x,y,s,c='#2b1a10',fl=1:hp(once(lambda k,c:ta.beasts(c)[k],k,c),x,y,s,fl)
+outs=''
+for k,x,z in (('sheep',262,.62),('lion',400,.66),('elephant',560,.74),('camel',760,.7),('giraffe',900,.74),('ox',1060,.7),('sheep',1200,.62),('elephant',1400,.74),('camel',90,.7),('ox',-90,.7),('giraffe',-250,.72),('lion',-420,.66),('elephant',-610,.74)): outs+=be(k,x+62*z,264,z*.94,'#57361f',-1)+be(k,x,272,z,fl=-1)
+going=dstrip('<circle cx="450" cy="190" r="120" fill="#f0c56a"/>'+tc.hills('#a9a55c',240,4,low=304)+outs+tc.hills('#7d8440',274,9,low=304,up=10),302)
+fourth=dstrip('<g opacity=".92">'+ta.bow(450,330,300,14)+'</g>'+''.join(ta.cloud(x,y,s,k,'#dfe9ea',ta.INK,'#8fb0bd') for x,y,s,k in ((-560,90,1,4),(-120,70,.9,5),(1010,80,.95,6),(1450,90,1,7)))+tc.hills('#8ea357',286,4,low=344)+hp(ta.altar(),450,312,.6)+tc.hills('#6d8640',314,7,low=344,up=12),340)
+fire=dstrip(tg.flames(3,152,150,'#7c1c10',-900,1800,60)+tg.flames(5,152,104,'#cf4a1c',-900,1800,50)+tg.flames(8,152,58,'#f2b33d',-900,1800,40),150)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':deep,'he-is-holy-gods':going})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true">@@'+''.join(ta.pour(x,-800,100,1310) for x in (60,330,620,850,-240,-520,1130,1400))+ta.swell(470,30,3,ta.MID,660)+hp(once(ta.great),300,560,1.02)+hp(once(ta.great),-560,580,1.02)+hp(once(ta.great),1190,600,.9)
+  +ta.rain(1,330,60,560)+f'<g transform="translate(470 498) rotate(-7) scale(.86)">{once(ta.ark)}</g>'+ta.swell(520,24,5,ta.BLUE,660)+ta.swell(588,20,9,ta.DEEP,660,wave=250)+'</svg>').replace('@@',onlib())
+sky='<svg class="sky" viewBox="0 -34 900 130" aria-hidden="true">'+''.join(ta.cloud(x,y,s,k) for x,y,s,k in ((-620,20,1,1),(-300,0,1.1,2),(40,14,1,3),(360,0,1.1,4),(690,12,1,5),(1000,0,1.1,6),(1330,16,1,7)))+'</svg>'
+page('ark','family=Alfa+Slab+One&family=Vollkorn:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#0b1c36;color:#f5ecd6;font:500 19px/1.42 Vollkorn,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#0f2040,#1c3358 40%,#33557f 75%);text-align:center;padding:9svh 10px 0}
+.scene{--k:min(62svh,620px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}.sky{position:absolute;left:50%;top:0;width:900px;margin-left:-450px;overflow:visible}
+h1{position:relative;z-index:1;font:400 min(22.500vw,13.500svh)/.96 "Alfa Slab One",Rockwell,serif;color:#f5ecd6;filter:drop-shadow(3px 0 0 #0b1c36) drop-shadow(-3px 0 0 #0b1c36) drop-shadow(0 4px 0 #0b1c36) drop-shadow(0 -2px 0 #0b1c36)}h1 span{display:block}h1 span+span{color:#e2b45f}
+.say{position:relative;z-index:1;display:inline-block;background:#f5ecd6;color:#0b1c36;border:3px solid #0b1c36;padding:5px 9px 6px;margin:1.500svh -6px 0;font-size:clamp(14px,4.150vw,28px);line-height:1.22}.say p+p{font-size:16.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--r:#e2b45f;--w:#9cc0cd}.l0{background:linear-gradient(#12305a,#2b5f92 60px,#24568a 340px,#1a4373)}.l1{background:linear-gradient(#1a4373,#143660 340px,#0c2244 60%,#0a1a33)}.l2{background:linear-gradient(#0a1a33,#33557f 60px,#c9a56a 150px,#efd9a4 340px,#f3e6c8 700px,#ecd6a2);color:#16233a;--r:#8f2417;--w:#1f4f86}.l3{background:linear-gradient(#ecd6a2,#bcd3d6 90px,#dbe5da 340px,#d5dfb9);color:#16233a;--r:#8f2417;--w:#1f4f86;padding-bottom:0}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:36px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:8px}
+.v{padding:24px 0 0;break-inside:avoid}.v:not(.plain)+.v:not(.plain):before{content:"";display:block;height:12px;margin:2px 0 22px;background:var(--w);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='12'%3E%3Cpath d='M0 7q12-9 24 0t24 0' fill='none' stroke='%23000' stroke-width='3'/%3E%3C/svg%3E") 0 0/48px 12px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='12'%3E%3Cpath d='M0 7q12-9 24 0t24 0' fill='none' stroke='%23000' stroke-width='3'/%3E%3C/svg%3E") 0 0/48px 12px repeat-x}
+h2{font:400 clamp(21px,5.900vw,26px)/1.16 "Alfa Slab One",Rockwell,serif;color:var(--r);margin-bottom:11px;letter-spacing:.01em}
+.b>*+*{margin-top:12px}.cite{font-size:17px;margin-top:3px}ul{padding-left:20px}.big{font-size:22px;line-height:1.28}.plain{text-align:center;font-size:20px;background:#f5ecd6;color:#16233a;border:3px solid #0b1c36;box-shadow:inset 0 0 0 4px #f5ecd6,inset 0 0 0 6px #1f4f86;padding:20px 18px;margin:30px auto 8px;max-width:820px}.plain ul{text-align:left}
+#beware{background:#0b1c36;color:#f5ecd6;border:0;padding:22px 20px 28px;margin-top:40px;box-shadow:inset 0 0 0 4px #0b1c36,inset 0 0 0 7px #e2b45f}#beware:before{display:none!important}#beware h2{font-size:clamp(48px,14.800vw,150px);line-height:1;text-align:center;color:#e0452b}#beware .c{text-align:center}
+.fire{overflow-x:clip;padding-top:30px}footer{background:#0b1c36;color:#f5ecd6;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px;position:relative}
+@media(min-width:860px){.cols{columns:2;column-gap:64px;margin-top:16px}.cols .v{padding-top:18px}body{font-size:20.500px}.cite{font-size:18px}h1{font-size:min(9.500vw,20svh);line-height:1.1}h1 span{display:inline-block;padding:0 .1em}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:30px 60px 40px}#beware .b{max-width:44em;margin:auto}header{padding-top:7svh}.scene{--k:min(66svh,760px)}}
+''',f'<header>{sky}{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}<div class="fire" style="background:#d5dfb9">{fire}</div></main>{foot}')
+
+
+# ---------- 21 Solomon's temple (Daniel 2026-12-27: "a solomon's temple themed tract"), from 1 Kings 6-8 and 2 Chronicles 3-7: the reader comes to the
+# front of the house, through the court (altar, sea, basins), the temple with its lampstands and cedar walls, the curtain, and the inner sanctuary with
+# the cherubs and the ark in the thick darkness; it ends with the house burned, as Yehvah warned (1 Kings 9:6-8). Drawings in tract_temple.py.
+import tract_temple as tt
+LIB={}
+first=dstrip(tt.stones(-900,214,2700,60,3,'#d9c8a2')+tt.R(-900,206,2700,10,tt.GOLD)+tt.R(-900,274,2700,70,'#c9b68c')+tt.L(''.join(f'M{x} 274L{450+(x-450)*1.5:.0f} 344' for x in range(-560,1500,70))+'M-900 300H1800','#a08a5c',1.6)+hp(tt.altar(),344,318,.78)+hp(once(tt.sea),564,316,.8)+''.join(hp(once(tt.basin),x,312,.9) for x in (735,850,965,1080,1195,170,60,-50,-160,-270)),340)
+second=dstrip(once(tt.wall,-900,0,2700,300)+tt.R(-900,300,2700,44,'#b98a2c')+tt.L(''.join(f'M{x} 300L{450+(x-450)*1.5:.0f} 344' for x in range(-560,1500,70)),'#7a5514',1.6)+''.join(hp(once(tt.lampstand),x,322,1.12) for x in (330,-120,-345,-570,780,1005,1230,1455,-795,105))+hp(once(tt.incense),450,326,1.05)+hp(once(tt.table),572,324,.95),340)
+veil=dstrip(once(tt.curtain,-912,1848,300),300)
+third=dstrip('<circle cx="450" cy="180" r="230" fill="url(#glo)" opacity=".28"/>'+hp(once(tt.cherubs),450,262,.61)+hp(tt.covenant(),450,262,.61)+once(tt.wall,-900,0,1155,270,'#1c0f08')+once(tt.wall,645,0,1155,270,'#1c0f08')+tt.R(-900,262,2700,10,'url(#gd)'),272)
+glory=dstrip('<circle cx="450" cy="130" r="240" fill="url(#glo)" opacity=".8"/>'+''.join(tt.cloud(x,y,s,k,'#1f1512',tt.GOLD) for x,y,s,k in ((-560,70,1.2,1),(-250,60,1.3,2),(60,70,1.2,3),(850,66,1.2,4),(1160,60,1.3,5),(1480,70,1.2,6),(210,120,1.1,7),(690,124,1.1,8),(-420,170,1.4,1),(-60,180,1.4,2),(290,206,1.2,3),(610,206,1.2,5),(960,180,1.4,4),(1320,176,1.4,6))),262)
+fourth=dstrip(''.join(tt.smoke(x,y,s,k) for x,y,s,k in ((-500,80,1.2,1),(-180,50,1.3,2),(160,70,1.2,3),(440,30,1.3,4),(760,66,1.2,5),(1080,50,1.3,6),(1420,80,1.2,7)))+hp(tt.ruin(),462,316,.86)+tt.P('#1b0f0a','M-900 344V310'+'q40 -14 80 -4t60 2t90 -6t70 8'*9+'V344Z')+''.join(tt.R(x,y,26,14,'#57483c',f'stroke="{tt.INK}" stroke-width="2" transform="rotate({a} {x} {y})"') for x,y,a in ((120,312,-12),(60,318,20),(-80,314,8),(-240,318,-20),(700,314,14),(790,318,-9),(930,312,22),(1100,318,-14))),340)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':veil,'he-is-holy-gods':glory})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs>'+tt.rays(450,250,60,1500,tt.GOLD,84,.42)+'<circle cx="450" cy="280" r="330" fill="url(#glo)"/>'+tt.cloud(360,214,1.05,1)+tt.cloud(540,222,1.05,2)
+  +tt.stones(-900,440,2700,118,3,'#d9c8a2')+tt.R(-900,430,2700,12,'url(#gd)')+tt.R(-900,556,2700,100,'#c9b68c')+tt.L(''.join(f'M{x} 556L{450+(x-450)*1.6:.0f} 650' for x in range(-900,1810,75))+'M-900 584H1800M-900 618H1800','#a08a5c',1.8)
+  +hp(tt.house(),450,556,1.16)+hp(once(tt.pillar),358,566,1.16)+hp(once(tt.pillar),542,566,1.16)+tt.cloud(450,540,.5,3)+''.join(hp(once(tt.bowed,c),450+k*x,y,z,k*-1) for k in (-1,1) for x,y,z,c in ((170,606,.78,'#3a1f52'),(250,604,.78,'#7a1f3a'),(330,606,.78,'#2a1658'),(410,604,.78,'#5a2a14'),(490,606,.78,'#3a1f52'),(570,604,.78,'#7a1f3a'),(650,606,.78,'#2a1658'),(120,636,1,'#5a2a14'),(215,638,1,'#1f1136'),(315,636,1,'#7a1f3a'),(415,638,1,'#3a1f52'),(515,636,1,'#5a2a14'),(615,638,1,'#1f1136')))+'</svg>').replace('@@',tt.DEFS+onlib()[6:-7])
+page('temple','family=Gloock&family=Crimson+Pro:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#1b0f0a;color:#f9ecd0;font:500 20px/1.4 "Crimson Pro",Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#1f1136,#43235f 45%,#8a4a5a 75%,#d9a05a);text-align:center;padding:4.500svh 10px 0}
+.scene{--k:min(66svh,650px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(24vw,14.500svh)/.92 Gloock,Didot,serif;letter-spacing:.01em}h1 span{display:block;background:linear-gradient(#fff6cf 18%,#f0c964 48%,#b67d1c 62%,#f7dc8a 84%);-webkit-background-clip:text;background-clip:text;color:transparent}h1{filter:drop-shadow(0 3px 0 #1f1136) drop-shadow(0 0 10px #1f1136)}
+.say{position:relative;z-index:1;display:inline-block;background:#1f1136;color:#fbeec6;border:2px solid #d9a531;box-shadow:inset 0 0 0 3px #1f1136,inset 0 0 0 4px #d9a531;padding:8px 12px 9px;margin:1.800svh -6px 0;font-size:clamp(15px,4.600vw,29px);line-height:1.2}.say p+p{font-size:17px}
+.lay{position:relative;padding:0 14px 60px;overflow-x:clip;--r:#f3cf6a;--g:#d9a531;--c:#3f1c0d}.l0{background:linear-gradient(#e9dcbb,#f3ead5 340px,#eadfc3);color:#24140c;--r:#7a1f2c;--g:#a8741b;--c:#fbf5e6}.l1{background:linear-gradient(#5a2a14,#4a200e 340px,#35160a)}.l2{background:linear-gradient(#0d0805,#140c08 60%,#0d0805);--c:#0d0805}.l3{background:linear-gradient(#5e1f10,#8a2f14 200px,#3a120b 420px,#1b0f0a);--c:#2a0f09;--g:#c9562a;--r:#ffb25a}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:40px}
+.in{max-width:1100px;margin:0 auto}.cols{padding-top:6px}
+.v{position:relative;margin-top:22px;break-inside:avoid;background:var(--c);border:2px solid var(--g);box-shadow:inset 0 0 0 4px var(--c),inset 0 0 0 5px var(--g);padding:24px 20px 22px}
+h2{font:400 clamp(24px,6.600vw,30px)/1.1 Gloock,Didot,serif;color:var(--r);margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid var(--g);text-align:center;text-wrap:balance;-webkit-text-stroke:.5px currentColor}
+.b>*+*{margin-top:12px}.cite{font-size:18px;margin-top:3px}ul{padding-left:20px}.big{font-size:23px;line-height:1.28}.plain{text-align:center;font-size:21px;background:linear-gradient(120deg,#c08a26,#f7dc8a 40%,#e0b044 65%,#b67d1c);color:#24140c;border-color:#24140c;box-shadow:inset 0 0 0 3px #d9a531,inset 0 0 0 4px #24140c;max-width:820px;margin:26px auto 4px}.plain ul{text-align:left}
+#beware{background:#0d0805;border:3px solid #d9441c;box-shadow:inset 0 0 0 5px #0d0805,inset 0 0 0 6px #d9441c;padding:26px 22px 30px;margin-top:36px}#beware h2{font-size:clamp(56px,17vw,160px);line-height:1;color:#f0522a;border:0;padding:0}#beware .c{text-align:center}
+footer{background:#0d0805;color:#f9ecd0;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:18px}
+@media(min-width:860px){.cols{columns:2;column-gap:28px;margin-top:22px;padding:0}.cols .v{margin:0 0 26px;padding:28px 28px 26px}body{font-size:21.500px}.cite{font-size:19px}h1{font-size:min(11.500vw,21svh);line-height:1}h1 span{display:inline-block;padding:0 .12em}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 44px}#beware .b{max-width:44em;margin:auto}header{padding-top:3svh}.scene{--k:min(68svh,760px)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---------- 22 forty years in the wilderness (Daniel 2026-12-27: "a 40 years in the wilderness themed tract"): the pillar of fire over the dwelling and the
+# tents, the pillar of cloud leading the people, Sinai, the calf, the fiery snakes and the serpent of bronze, the rock and the water, and the corpses that
+# fell. Flat colors like an old travel poster; every statement is a tent. Drawings in tract_wilderness.py.
+import tract_wilderness as tw
+LIB={}
+tents=lambda x,y,s,k:hp(once(tw.tent,*tw.TENTS[k%4]),x,y,s)
+ab=lambda k,x,y,s,c:hp(once(lambda k,c:ta.beasts(c)[k],k,c),x,y,s,-1)
+first=dstrip(tw.C(690,80,46,'#fff3d0')+tw.mesas(250,'#e2a063','#c47a45',5,low=344)+hp(tw.pillar_cloud(300,52),312,300)+tw.dunes(282,'#d98a45','#b0602c',5,low=344)+tw.folk(3,372,1000,316)+''.join(ab(k,x,322,s,c) for k,x,s,c in (('sheep',700,.7,'#fff3d0'),('sheep',760,.7,'#f1dcb0'),('camel',1080,.86,'#7a3b2a'),('sheep',1010,.7,'#fff3d0'),('ox',1230,.8,'#5a3520'),('camel',1370,.86,'#8f5230')))+tw.folk(8,1450,1790,318)+tw.manna(4,322,90,h=16),340)
+second=dstrip(tw.stars(3,90,6,170)+''.join(tw.smoke(x,y,s,k,'#2a1a2c','#54343c') for x,y,s,k in ((180,60,1,1),(720,56,1.05,2),(320,30,.8,3),(590,28,.8,4)))+tw.mesas(296,'#1b2436','#121a29',7,low=344,up=70)+hp(tw.sinai(),450,322,.86)+tw.dunes(322,'#43222b','#2a141f',4,low=344,up=16)+''.join(tents(x,340,.42,k) for k,x in enumerate((270,330,392,452,515,580,640,150,210,700,760,90,20,820,880,-60,-130,960,1030,1110,-220,1190))),344)
+calf=dstrip(tw.C(450,130,150,'#f3a43c')+tw.dunes(250,'#8f3f26','#6b2a1f',12,low=304,up=26)+hp(tw.calf(),412,272,1.16)+hp(tw.tablets(),580,284,1.05)+''.join(hp(once(tt.bowed,c),x,284,1,k) for x,c,k in ((250,'#e8c48a',1),(170,'#2f6d72',1),(90,'#d98a3a',1),(10,'#b5432a',1),(-70,'#f1dcb0',1),(-150,'#2f6d72',1),(740,'#2f6d72',-1),(820,'#e8c48a',-1),(900,'#b5432a',-1),(980,'#d98a3a',-1),(1060,'#f1dcb0',-1),(1140,'#2f6d72',-1))),302)
+third=dstrip(tw.mesas(230,'#a83a22','#842818',9,low=344,up=120)+tw.dunes(270,'#d9662f','#b0461f',6,low=344)+''.join(tents(x,286,.8,k) for x,k in ((40,0),(150,1),(-90,2),(-210,3),(780,3),(900,1),(1030,0),(1160,2)))+hp(tw.bronze(),450,322,.96)+''.join(tw.snake([(x+a*k,y+b) for a,b in ((0,0),(26,-16),(52,0),(78,12),(104,-3),(130,-12),(152,-26))],'#5e0f12','#ff9b3a',8) for x,y,k in ((268,324,1),(640,316,-1),(700,330,1),(90,326,1),(-120,322,1),(980,322,-1),(1210,326,-1),(-330,320,1))),340)
+water=dstrip(tw.C(300,84,44,'#fff3d0')+tw.mesas(240,'#e08a4c','#c26a34',11,low=344,up=80)+tw.dunes(276,'#d9763a','#b5552a',8,low=344,up=20)+hp(tw.rock(),440,300,1)+tw.P('#4fa3a8','M-900 312Q-200 300 300 306L700 306Q1200 300 1800 312V344H-900Z')+tw.L('M-300 326h160M20 330h120M560 328h140M860 326h180M1200 330h140','#c9ece4',4)+''.join(hp(once(tw.quail),x,y,s,-1) for x,y,s in ((590,70,.9),(650,110,.8),(540,40,.7),(760,60,.9),(860,100,.8),(130,60,.8),(30,90,.9),(-90,60,.8),(980,60,.8)))+tw.folk(12,660,1050,318)+tw.folk(15,-140,180,318),340)
+fourth=dstrip(tw.C(450,150,104,'#e8552b')+''.join(hp(once(tw.vulture),x,y,s) for x,y,s in ((360,60,.9),(560,84,.7),(470,34,.5),(120,70,.8),(780,60,.8)))+tw.mesas(256,'#7a2a24','#571b1c',13,low=344,up=90)+tw.dunes(286,'#a4502c','#7a3520',10,low=344,up=24)+hp(once(tw.bones),372,312,1.05)+''.join(hp(once(tw.bones),x,y,s,k) for x,y,s,k in ((566,328,.86,-1),(160,326,.9,1),(-40,314,.8,-1),(-260,328,.9,1),(780,316,.8,1),(980,328,.95,-1),(1200,316,.8,1))),340)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':calf,'he-is-holy-gods':water})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs>'+tw.stars(1,150,-420,330)+tw.mesas(420,'#4a2a3a','#33192c',3,low=660,up=130)+tw.dunes(452,'#7a3a30','#542428',2,low=660)
+  +''.join(tents(x,y,.46,i) for i,(x,y) in enumerate([(x,462+(x//58)%2*9) for x in range(-880,1790,58) if not 330<x<570]))+''.join(tents(x,y,.64,i) for i,(x,y) in enumerate([(x,500+(x//80)%2*8) for x in range(-860,1790,80) if not 280<x<620]))
+  +hp(tw.pillar_fire(430,40),450,470)+hp(tw.dwelling(),450,574,1.2)+tw.dunes(588,'#8f4a30','#6b3026',9,low=660,up=8)+''.join(tents(x,y,.92,i+1) for i,(x,y) in enumerate([(x,622+(x//112)%2*8) for x in range(-840,1790,112)]))+'</svg>').replace('@@',tw.DEFS+onlib()[6:-7])
+page('wilderness','family=Rakkas&family=Cabin:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#2a141f;color:#2e1712;font:400 18px/1.45 Cabin,system-ui,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#0e2734,#14323f 35%,#3d3a48 62%,#b5533a 84%);text-align:center;padding:3.500svh 10px 0}
+.scene{--k:min(66svh,650px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(30vw,18svh)/.82 Rakkas,Impact,serif;color:#ffd98a;filter:drop-shadow(0 4px 0 #0e2734) drop-shadow(0 0 1px #0e2734)}h1 span{display:block}h1 span+span{color:#ff8a35}
+.say{position:relative;z-index:1;display:inline-block;background:#f6e6c4;color:#2e1712;padding:7px 14px 8px;margin:1.600svh -6px 0;font-size:clamp(15px,4.300vw,27px);line-height:1.24;border-radius:3px}.say p+p{font-size:16px}
+.lay{position:relative;padding:0 14px 60px;overflow-x:clip;--r:#a8301c;--c:#fff3d8;--d:#c4602f}.l0{background:linear-gradient(#f7d08a,#fbe0a8 250px,#d98a45 338px,#e2a05a 520px,#eab678)}.l1{background:linear-gradient(#0e2030,#14283a 200px,#43222b 338px,#3a1f2c 700px,#1c2c3d 60%,#142a3a);--c:#23394a;--r:#ffc46a;--d:#ff8a35;color:#fbeed2}.l2{background:linear-gradient(#f0a052,#e87a3a 260px,#d9662f 338px,#c9572a 700px,#b5472a)}.l3{background:linear-gradient(#f3b25a,#ee8a42 250px,#a4502c 338px,#8a3a24 700px,#5e2420);--c:#f6e6c4}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:4px}
+.v{position:relative;margin-top:20px;break-inside:avoid;background:var(--c);padding:62px 20px 22px;clip-path:polygon(0 36px,50% 0,100% 36px,100% 100%,0 100%)}.v:before{content:"";position:absolute;inset:0 0 auto;height:46px;background:var(--d);clip-path:polygon(0 36px,50% 0,100% 36px,100% 46px,50% 10px,0 46px)}
+h2{font:400 clamp(27px,7.500vw,34px)/1 Rakkas,Impact,serif;color:var(--r);margin-bottom:12px;text-align:center;text-wrap:balance}
+.b>*+*{margin-top:12px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.3}.plain{text-align:center;font-size:19px;background:#ff9b45;--d:#2e1712;color:#2e1712;max-width:820px;margin:26px auto 4px}.plain ul{text-align:left}
+#beware{background:#2a141f;--d:#e8552b;color:#fbeed2;padding:74px 20px 30px;margin-top:34px;clip-path:polygon(0 50px,50% 0,100% 50px,100% 100%,0 100%)}#beware:before{height:64px;clip-path:polygon(0 50px,50% 0,100% 50px,100% 64px,50% 14px,0 64px)}#beware h2{font-size:clamp(58px,18.500vw,190px);line-height:.85;color:#ff6a35}#beware .c{text-align:center}
+footer{background:#2a141f;color:#fbeed2;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:30px;margin-top:22px;padding:0}.cols .v{margin:0 0 26px;padding:66px 28px 26px}body{font-size:19.500px}.cite{font-size:17.500px}h1{font-size:min(15vw,25svh);line-height:.9}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:0}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:80px 60px 44px}#beware .b{max-width:44em;margin:auto}header{padding-top:2svh}.scene{--k:min(70svh,780px)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---------- 23 Sodom and Gomorrah (Daniel 2026-12-27: "a sodom and gomorrah themed tract"), Genesis 19 in order: the evening at the gate, the blind men at
+# the door, the messengers leading Lot out at dawn, the fire, the pillar of salt, and the smoke Abraham saw. A few hard colors and slanted lettering,
+# like an old disaster film poster; that the look is a film's is not to make a story of it: it happened. Drawings in tract_sodom.py.
+import tract_sodom as so
+LIB={}
+fires=lambda y,h,k=0:so.flames(2+k,y,h,so.RED)+so.flames(5+k,y+8,h*.66,so.ORANGE)+so.flames(6+k,y+18,h*.38,so.SULFUR)
+first=dstrip(so.C(560,190,86,'#fff0a8')+so.town(8,300,'#b5501f','#7a2a12','#ffe98a',low=344,k=1.05)+so.P('#7a2a12','M-900 322H1800V344H-900Z')+hp(so.gate('#c9622a','#7a2a12','#3a140c'),392,328,1.02)+''.join(hp(so.man(so.INK,1,(18,-44),(-14,-40)),x,334,1.02,-1) for x in (560,622)),340)
+second=dstrip(so.town(21,250,'#231a2a','#120a0a','#ffb52e',low=344,k=1.1)+so.P('#120a0a','M-900 318H1800V344H-900Z')+hp(so.door('#5a3a3a','#2a1616','#ffd21f'),450,324,1.12)+''.join(hp(so.man('#000',1,(a,b),(a-10,b+16)),x,334+i%3*3,1.02+i%2*.08,k) for i,(x,k,a,b) in enumerate(((372,1,30,-76),(326,1,34,-60),(282,1,26,-84),(236,-1,32,-66),(528,-1,30,-70),(574,-1,34,-56),(622,-1,26,-82),(668,1,32,-62),(180,1,34,-74),(130,-1,30,-58),(724,-1,32,-72),(780,1,28,-80),(840,-1,34,-60),(70,1,30,-70)))),340)
+dawn=dstrip('<rect x="-900" width="2700" height="304" fill="url(#dn)"/>'+so.C(716,236,100,'#ffd21f')+so.C(716,236,78,'#fff0a8')+so.town(31,250,'#4a1510','#2a0b09','#ff7a12',-900,250,low=304)+so.P('#6b1c12','M-900 304V272H200Q420 262 640 274T1300 210L1500 150L1650 180L1800 120V304Z')+so.P('#2a0b09','M-900 304V288Q100 278 460 288T1800 280V304Z')+hp(so.led_out(so.SALT,so.INK),432,290,.94),302)
+third=dstrip(so.hail(9,40,20,250)+so.town(14,308,'#1d0b0a','#000000','#ffd21f',low=360,broken=True)+fires(330,150),340)
+pillar=dstrip(''.join(hp(so.billow(230,40,k,'#8a1a10','#4a0d0a','#d3200f'),x,250,1) for k,x in enumerate((-640,-380,-120,120,720,960,1230,1500)))+so.town(17,240,'#2a0b09','#120a0a','#ff7a12',low=304,k=.62,broken=True)+so.flames(3,250,54,so.ORANGE,step=34)+so.flames(8,254,30,so.SULFUR,step=26)+so.P('#120a0a','M-900 304V268Q-200 246 450 270T1800 262V304Z')+hp(so.salt(),430,282,1.32),302)
+fourth=dstrip(''.join(hp(once(so.billow,280,56,k%3+1,'#5d5551','#37302e','#8d827c'),x,286,s) for k,(x,s) in enumerate(((-760,1),(-540,.8),(-300,1.05),(-60,.85),(120,.95),(330,1.05),(560,.8),(760,1),(1000,.9),(1240,1.05),(1500,.85),(1700,1))))+so.town(23,290,'#37302e','#231d1c','#ff7a12',low=344,k=.5,broken=True)+so.P('#231d1c','M-900 344V318Q100 300 420 316L520 300L640 262L760 250L860 262Q1100 312 1800 304V344Z'.replace('L640 262L760 250L860 262','L600 268L700 262L800 270'))+hp(so.man('#0d0807',1,(26,-52),(-12,-34))+so.L('M27 -62L25 -1','#0d0807',4),604,270,1.02,-1),340)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':dawn,'he-is-holy-gods':pillar})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs><circle cx="450" cy="470" r="460" fill="url(#hot)"/>'+so.hail(4,44,-330,330)+''.join(so.comet(*q) for q in ((372,196,300,30),(560,120,230,20),(640,300,260,24)))
+  +''.join(hp(so.billow(330,44,k,'#5a1410','#35090a','#8f2416'),x,400,1) for k,x in enumerate((-560,-240,40,700,1010,1340)))+so.town(4,430,'#260c0b','#120506','#ffd21f',low=660,k=1.05,broken=True)+fires(500,190)
+  +so.P('#0d0606','M-900 660V600Q100 540 450 572T1800 540V660Z')+hp(so.salt(),296,596,.72)+hp(so.man('#0d0606',1,(30,-52),(-24,-44)),640,570,1.06)+hp(so.man('#0d0606',1,(30,-50),(-20,-40),woman=True,skirt=2),574,574,.92)+hp(so.man('#0d0606',1,(30,-50),(-20,-40),woman=True,skirt=2),516,576,.9)+'</svg>').replace('@@',so.DEFS+onlib()[6:-7])
+page('sodom','family=Rubik+Dirt&family=Barlow+Condensed:wght@800&family=Barlow:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#120a0a;color:#120a0a;font:500 18.500px/1.42 Barlow,system-ui,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#210606,#4a0d0a 40%,#8f1c0e 75%);text-align:center;padding:6svh 10px 0}
+.scene{--k:min(72svh,700px);position:absolute;left:50%;bottom:-2px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(25vw,15svh)/.92 "Rubik Dirt",Impact,sans-serif;color:#ffd21f;transform:rotate(-6deg) skewX(-7deg);text-shadow:1px 1px 0 #d3200f,2px 2px 0 #d3200f,3px 3px 0 #d3200f,4px 4px 0 #b3180b,5px 5px 0 #b3180b,6px 6px 0 #8f1308,7px 7px 0 #8f1308,9px 10px 0 #210606}h1 span{display:block}
+.say{position:relative;z-index:1;display:inline-block;background:#d3200f;color:#fff;padding:7px 14px 8px;margin:3.600svh -6px 0;font-size:clamp(15px,4.400vw,28px);line-height:1.2;transform:skewX(-7deg);box-shadow:5px 5px 0 #210606}.say>*{transform:skewX(7deg)}.say p+p{font-size:16.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--b:#120a0a;--t:#ffd21f}.l0{background:linear-gradient(#ff8f2a,#ffb52e 200px,#ffd21f 340px)}.l1{background:#120a0a;color:#f7f3ea;--b:#ffd21f;--t:#120a0a}.l2{background:linear-gradient(#3a0a08,#8f1c0e 240px,#ffd21f 341px,#ffd21f 342px,#d3200f 343px);color:#fff;--b:#120a0a;--t:#ffd21f}.l3{background:linear-gradient(#b8aea6,#d5cdc4 338px,#e9e3da);--b:#120a0a;--t:#f7f3ea}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:800 clamp(27px,7.600vw,34px)/1.02 "Barlow Condensed",Impact,sans-serif;letter-spacing:.01em;color:var(--t);background:var(--b);display:table;padding:7px 18px 9px 40px;margin:0 0 14px -22px;transform:skewX(-9deg);transform-origin:0 100%;text-wrap:balance}h2 a{display:block;transform:skewX(9deg)}
+.b>*+*{margin-top:12px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:22px;line-height:1.28}.plain{text-align:center;font-size:20px;background:#d3200f;color:#fff;padding:20px 20px 22px;margin:34px auto 6px;max-width:820px;transform:rotate(-1.200deg);box-shadow:7px 7px 0 #ffd21f}.plain ul{text-align:left}
+#beware{background:#120a0a;color:#f7f3ea;padding:26px 20px 30px;margin-top:44px;border:solid #d3200f;border-width:10px 0}#beware h2{display:block;font:400 clamp(56px,17.500vw,170px)/1 "Rubik Dirt",Impact,sans-serif;text-align:center;color:#ffd21f;background:none;margin:0 0 14px;padding:0;text-shadow:2px 2px 0 #d3200f,4px 4px 0 #d3200f,6px 6px 0 #8f1308}#beware .c{text-align:center}
+footer{background:#120a0a;color:#f7f3ea;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}h2{margin-left:-14px;padding-left:28px}body{font-size:20px}.cite{font-size:18px}h1{font-size:min(12.500vw,21svh);line-height:1;transform:rotate(-3deg) skewX(-7deg)}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:1svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 44px}#beware .b{max-width:44em;margin:auto}header{padding-top:4svh}.scene{--k:min(76svh,820px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 25. Garden of Eden (Daniel 2026-12-27: "please make a garden of eden themed tract"): Genesis 2-3 as an old printed wallpaper of leaves and fruit.
+# Drawings in tract_eden.py.
+import tract_eden as te, tract_ezekiel as ez  # the cherubs, with four faces and four wings (Ezekiel 1 and 10)
+LIB={}
+gt=lambda s,x,y,k=1.: hp(once(te.tree,s),x,y,k)
+ol=lambda s,x,y,k: hp(once(te.tree,s,'#0a211e','#0a211e',('#0f3029','#143f35','#0c2a26'),None,9,420,250,'#0a211e'),x,y,k)
+first=dstrip(ta.P('#2f6b45','M-900 340V132Q-300 96 200 112T900 108T1800 130V340Z')+''.join(hp(once(te.tree,s,'#5a3a22','#8a5f38',(te.LEAF,'#3f7d4b',te.FRESH,te.PALE),f_,7,300,180,'#1c5243'),x,y,k) for s,x,y,k,f_ in ((2,-640,150,.62,None),(5,-380,146,.7,(te.GOLD,'#fff0b0',te.FRUIT)),(2,-120,142,.66,None),(5,120,140,.7,(te.GOLD,'#fff0b0',te.FRUIT)),(2,300,138,.62,None),(5,610,138,.64,(te.GOLD,'#fff0b0',te.FRUIT)),(2,800,140,.7,None),(5,1050,142,.66,(te.GOLD,'#fff0b0',te.FRUIT)),(2,1300,146,.7,None),(5,1560,146,.66,(te.GOLD,'#fff0b0',te.FRUIT))))+hp(te.river(),0,126,1)+te.undergrowth(3,336,s=.6),340)
+second=dstrip(te.C(450,190,330,'url(#lt)')+te.C(450,190,190,'url(#lt)')+''.join(ol(3,x,330,k) for x,k in ((-760,.8),(-420,.9),(-90,.78),(190,.86),(712,.86),(990,.8),(1320,.9),(1660,.8)))+te.undergrowth(8,344,cs=('#0f3029','#143f35','#1c5243'),flowers=False),340)
+belly=dstrip(te.P('#a8763a','M-900 180V120Q-300 96 250 112T1000 108T1800 118V180Z')+tw.snake([(700,120),(640,96),(575,128),(510,92),(445,126),(385,94),(330,112),(290,100)],'#d9c23a','#1d3b2a',12,te.FRUIT)+te.L('M720 132H760M205 118H240M180 128H196M236 132H262M770 122H784','#e8c78c',4),180)
+third=dstrip(te.P('#8f6030','M-900 340V290Q-300 262 250 280T1000 272T1800 288V340Z')+te.bramble(5,-960,1800,300,'#6b4526','#8a6238',190,8)+te.bramble(3,-900,1800,326,'#3a2414','#8a6238',110,9)+''.join(hp(te.thistle(h),x,330,1.1,m) for x,h,m in ((-700,120,1),(-520,90,-1),(-240,130,1),(-60,96,-1),(120,120,1),(292,128,1),(362,92,-1),(560,134,1),(632,96,-1),(800,120,1),(960,90,-1),(1180,130,1),(1400,100,-1),(1600,124,1))),340)
+life=dstrip(te.C(450,200,310,'url(#lt)')+hp(te.tree(9,'#a8741b','#f3cf6a',('#d9a531','#f3d57a','#a9c27a','#e8c050'),(te.FRUIT,),9,370,250,'#8a5c12'),450,420)+te.undergrowth(12,424,s=.8),420)
+sent=lambda c,d: hp(so.man(c,1,(26,-50),(-22,-42),skirt=2),0,0,1)+hp(so.man(d,1,(24,-46),(-26,-48),woman=True,skirt=3),-62,0,.93)
+fourth=dstrip(te.C(298,150,260,'url(#lt)')+''.join(ol(3,x,322,k) for x,k in ((-760,.9),(-470,.8),(-190,.86)))+'<defs>'+ez.DEFS+'</defs>'+hp(once(ez.cherub),152,322,.52)+hp(once(ez.cherub),446,322,.52)+hp(once(ez.wheel),372,292,.31)+hp(once(ez.wheel),226,292,.31)+hp(te.flaming_sword(),298,150,.72)+te.P('#5a3a22','M-900 340V318Q-200 300 500 316T1800 312V340Z')+te.bramble(6,760,1800,330,'#3a2414','#8a6238',70,6)+hp(sent('#2a1a10','#2a1a10'),617,326,.98),340)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':belly,'he-is-holy-gods':life})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs>'+te.C(450,330,430,'url(#lt)').replace('/>','opacity=".5"/>')+''.join(gt(s,x,620,k) for s,x,k in ((4,-560,1.2),(4,-60,1.1),(4,960,1.1),(4,1460,1.2)))
+  +hp(te.tree(3,fr=(te.FRUIT,),n=11,H=450,W=265),450,622,1.18)+hp(te.serpent(1.05),450,622,1.18)+te.undergrowth(4,636,s=1.05)+'</svg>').replace('@@',te.DEFS+onlib()[6:-7])
+page('eden','family=Elsie+Swash+Caps:wght@900&family=Elsie:wght@900&family=Alegreya:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+:root{--p:PAPA}body{background:#0c2a26;color:#1d2a1c;font:500 19.500px/1.42 Alegreya,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#0c2a26 var(--p) 50% 0;text-align:center;padding:5svh 10px 0}
+.scene{--k:min(66svh,660px);position:absolute;left:50%;bottom:-6px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:900 min(23vw,13.500svh)/.92 "Elsie Swash Caps",Georgia,serif;color:#f3cf6a;text-shadow:0 3px 0 #7a4a1c,0 5px 14px #06201c}h1 span{display:block}
+.say{position:relative;z-index:1;display:inline-block;background:#f6ecd2;color:#1d2a1c;padding:7px 16px 9px;margin-top:2svh;font-size:clamp(15.500px,4.400vw,27px);line-height:1.2;border-radius:3px;box-shadow:0 0 0 4px #0c2a26,0 0 0 6px #e3ab3f}.say p+p{font-size:16.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#a8281e}.l0{background:#f6ecd2 PAPB 50% 0}.l1{background:#143f35 PAPC 50% 0;color:#f6ecd2;--h:#f3cf6a}.l2{background:#e2bf84 PAPD 50% 0;--h:#7a1f16}.l3{background:#f3e3b4 PAPE 50% 0;--h:#7a1f16}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.l0>.st{background:#f0cf83;box-shadow:0 0 0 100vw #f0cf83}.l1>.st{background:#0a211e;box-shadow:0 0 0 100vw #0a211e}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:900 clamp(26px,7.200vw,33px)/1.08 Elsie,Georgia,serif;color:var(--h);-webkit-text-stroke:.5px;margin:0 0 12px;padding-bottom:9px;text-wrap:balance;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='12'%3E%3Cpath d='M1 6H60' stroke='%236f9a4a' stroke-width='2.5'/%3E%3Cpath d='M58 6Q70 -3 84 3Q74 8 58 6ZM58 6Q68 14 80 10Q72 5 58 6Z' fill='%236f9a4a'/%3E%3Ccircle cx='89' cy='6' r='4.500' fill='%23c8352a'/%3E%3C/svg%3E") 0 100% no-repeat}
+.b>*+*{margin-top:12px}.cite{font-size:17px;margin-top:3px}ul{padding-left:20px}.big{font-size:23px;line-height:1.28}.plain{text-align:center;font-size:20.500px;background:#0c2a26;color:#f6ecd2;padding:22px 20px 24px;margin:36px auto 8px;max-width:820px;border-radius:3px;box-shadow:0 0 0 4px #0c2a26,0 0 0 6px #e3ab3f}.plain ul{text-align:left}
+#beware{background:#0c2a26 var(--p) 50% 0;color:#f6ecd2;padding:28px 20px 34px;margin-top:46px;border:solid #e3ab3f;border-width:3px 0}#beware h2{font-size:clamp(52px,16vw,150px);line-height:1;text-align:center;color:#f3cf6a;background:none;margin:0 0 12px;padding:0;text-shadow:0 4px 0 #7a4a1c}#beware .c{text-align:center}
+footer{background:#0c2a26;color:#f6ecd2;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:18px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:21px}.cite{font-size:18.500px}h1{font-size:min(12vw,18svh);line-height:1}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:1.500svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:36px 60px 46px}#beware .b{max-width:44em;margin:auto}header{padding-top:4svh}.scene{--k:min(70svh,760px)}}
+'''.replace('PAPA',te.paper('#164a3f','#123d34','#1b5548',('#2a6654','#1a5043','#3a7a62'))).replace('PAPB',te.paper('#e9ddb6','#ece2c0','#e2d5aa',('#f0dcbc','#ecd3b2','#e6c98a'),vein='#d9cb9c')).replace('PAPC',te.paper('#1a4d41','#18473c','#1f5649',('#245f50','#1c5144','#2d6b59'))).replace('PAPD',te.paper('#d6b174','#d9b479','#d2aa6b',thorns=True,vein='#cda25f')).replace('PAPE',te.paper('#ebd798','#eddaa0','#e4cd88',('#efd08a','#e8c67a','#e3ab3f'),vein='#dcc07a')),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 26. Tower of Babel (Daniel 2026-12-27: "please make a tower of babel themed tract"): Genesis 11:1-9 as a builder's drawing, then brick, tar and
+# dust. Drawings in tract_babel.py.
+import tract_babel as bb
+LIB={}
+rose=lambda **k: once(lambda n:bb.tower(**k)[0],repr(sorted(k.items())))
+top_=lambda e,b,lv=5,W=300,H=96: (lambda y,a: hp(bb.poles(-30,0,-104,56,e),-a*.45,y+H*.72+a*.2)+hp(bb.hoist(e,b),a*.52,y+H*.72+a*.19))(*bb.tower(levels=lv,W=W,H=H)[1:])
+W_=bb.LINE
+first=dstrip(bb.L('M-900 296H1800',W_,3)+bb.L(''.join(f'M{x} 296l-14 16' for x in range(-890,1800,22)),W_,1.6,'opacity=".6"')+''.join(hp(once(bb.kiln,bb.DEEP,W_,bb.FLAME),x,296,1.15) for x in (-620,-60,362,900,1420))+''.join(hp(once(bb.pile,bb.BLUE,W_,r_,n_),x,296) for x,r_,n_ in ((-820,5,6),(-420,6,5),(-250,4,6),(150,6,6),(790,7,6),(1130,5,6),(1650,6,5)))+''.join(hp(once(bb.carrier,'#eaf3ff',bb.BLUE,W_),x,296,1.12,k) for x,k in ((-520,1),(-160,1),(40,1),(506,1),(568,1),(630,1),(1040,-1),(1250,1),(1540,1)))+bb.dimension(266,458,326)+bb.upright(296,136,236),340)
+second=dstrip(bb.wall(344,6,3)+''.join(hp(bb.wall(0,n,s,x0=0,x1=w),x,226) for x,w,n,s in ((-700,232,3,1),(-240,174,2,2),(60,116,2,4),(560,232,4,5),(1000,290,3,6),(1450,174,4,7)))+hp(once(bb.tar),500,222,.9)+hp(once(bb.pile,bb.BRICK,bb.TAR,3,4),270,222)+''.join(hp(so.man(bb.TAR,1,(a,b)),x,222,1.1,k) for x,k,a,b in ((390,-1,36,-40),(342,1,34,-46),(548,1,34,-84),(-440,1,36,-60),(-30,1,40,-50),(240,-1,32,-64),(900,1,40,-70),(1350,1,40,-80)))+''.join(hp(once(bb.carrier,bb.TAR,bb.BRICK),x,222,1.1,k) for x,k in ((-820,1),(450,-1),(180,-1),(840,-1),(1330,-1),(1700,-1))),340)
+talk=dstrip(bb.P('#7d3120','M-900 300V270H1800V300Z')+''.join(hp(so.man(bb.TAR,1,(34,-66),(-20,-46)),x,274,1.25,k) for x,k in ((330,1),(560,-1),(60,1),(790,-1),(-300,1),(1130,-1)))+''.join(hp(bb.said(i,58,'#f7ecd2',bb.TAR,bb.TAR,k),x,116,1.05) for i,x,k in ((3,318,1),(9,572,-1),(26,48,1),(12,802,-1),(6,-312,1),(29,1142,-1)))+hp(once(bb.pile,bb.BRICK,bb.TAR,2,4),446,274),300)
+third=dstrip('<path fill="url(#ry)" d="M330 0H570L980 340H-80Z"/>'+hp(rose(c='#5a2417',top='#6d3a26',e='#0a0706',dark='#1d0b07',levels=5,W=280,H=62),450,318)+bb.P('#0a0706','M-900 340V312Q-200 300 450 312T1800 308V340Z')+bb.scatter(2,26,-860,150,30,280,'#e9cf9f',(.2,.5),.9,90)+bb.scatter(5,26,750,1760,30,280,'#e9cf9f',(.2,.5),.9,90)+bb.scatter(9,7,250,320,20,190,'#ff9a2e',(.2,.4),1,70)+bb.scatter(11,7,590,650,20,190,'#ff9a2e',(.2,.4),1,70),340)
+left_=dstrip(bb.P('#7d3120','M-900 180V150Q200 138 700 150T1800 146V180Z')+hp(once(bb.pile,bb.BRICK,bb.TAR,3,3),600,152)+hp(bb.trowel(),330,146,1)+hp('<g transform="rotate(100)">'+bb.tar()+'</g>',440,134,.9)+hp(bb.basket(),528,152)+hp('<g transform="rotate(74)">'+bb.ladder(260,bb.TAR)+'</g>',90,148)+hp(once(bb.pile,bb.BRICK,bb.TAR,5,6),-240,152)+hp(once(bb.pile,bb.BRICK,bb.TAR,4,5),920,152)+hp(bb.trowel(),1130,146,1,-1)+''.join(bb.B(bb.BRICK,bb.TAR,f'M{x} {y}l22 {k}l4 -11l-22 {-k}Z',1.6) for x,y,k in ((278,150,4),(486,156,-5),(566,160,3),(660,156,6),(20,156,5),(780,158,-4))),180)
+far=lambda x,y,s,k: hp(so.man('#4a2418',1,(26,-52),(-18,-40)),x,y,s,k)
+fourth=dstrip(hp(rose(c='#a8552f',top='#c98a5a',e='#5a2417',dark='#4a1d12',levels=4,W=170,H=46),450,200)+bb.P('#d2a766','M-900 340V214Q-200 176 450 192T1800 206V340Z')+''.join(far(*q) for q in ((270,206,.42,-1),(300,204,.4,-1),(600,204,.42,1),(632,206,.42,1),(240,232,.6,-1),(660,232,.6,1),(120,236,.62,-1),(780,236,.62,1)))+bb.P('#bb8a4a','M-900 340V270Q-100 236 450 250T1800 262V340Z')+''.join(far(*q) for q in ((384,276,.9,-1),(338,280,.84,-1),(530,276,.9,1),(578,280,.84,1),(20,286,.9,-1),(-60,290,.9,-1),(900,288,.9,1),(980,290,.9,1),(-420,300,1,-1),(1300,300,1,1)))+hp(once(bb.donkey,'#2e1510'),290,324,.86,-1)+hp(once(bb.donkey,'#2e1510'),650,326,.86,1)+hp(once(bb.donkey,'#2e1510'),-200,322,.9,-1)+hp(once(bb.donkey,'#2e1510'),1150,322,.9,1)+hp(so.man('#2e1510',1,(26,-52)),402,332,1.05,-1)+hp(so.man('#2e1510',1,(26,-52)),520,332,1.05,1),340)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':talk,'he-is-holy-gods':left_})
+gy,ga=bb.tower()[1:]
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@<linearGradient id="ry" x2="0" y2="1"><stop stop-color="#fff0b8" stop-opacity=".85"/><stop offset="1" stop-color="#ffb52e" stop-opacity="0"/></linearGradient></defs>'
+  +bb.L('M-900 560H1800M450 610V60',W_,1.4,'opacity=".5" stroke-dasharray="26 8 5 8"')+hp(bb.tower()[0]+top_(W_,bb.BLUE),450,548,1.04)+bb.dimension(138,762,614)+bb.upright(548,548+gy*1.04,800)+bb.upright(548,450,96)
+  +''.join(hp(so.man('#eaf3ff',1,(26,-52)),x,584,.42,k) for x,k in ((250,1),(300,1),(640,-1),(590,-1),(30,1),(-60,1),(850,-1),(960,-1)))+''.join(hp(bb.kiln(bb.DEEP,W_,bb.FLAME),x,560,1) for x in (-240,1130))+''.join(hp(bb.pile(bb.BLUE,W_,5,6),x,560) for x in (-440,-90,1000,1330))+'</svg>').replace('@@',onlib()[6:-7])
+grid=lambda a,b_:f'linear-gradient({b_} 1px,transparent 1px) 0 0/100px 100px,linear-gradient(90deg,{b_} 1px,transparent 1px) 50% 0/100px 100px,linear-gradient({a} 1px,transparent 1px) 0 0/20px 20px,linear-gradient(90deg,{a} 1px,transparent 1px) 50% 0/20px 20px'
+page('babel','family=Saira+Stencil+One&family=IBM+Plex+Sans:ital,wght@0,500;0,700;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#17120f;color:#17120f;font:500 17.500px/1.45 "IBM Plex Sans",system-ui,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif;font-size:1.1em}em,i{font-style:italic}b{font-weight:700}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:GRID,#17457d;text-align:center;padding:5svh 10px 0}
+.scene{--k:min(64svh,640px);position:absolute;left:50%;bottom:0;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(24vw,14.500svh)/.9 "Saira Stencil One",Impact,sans-serif;color:#fff;letter-spacing:-.01em}h1 span{display:block}
+.say{position:relative;z-index:1;display:inline-block;background:#17457d;border:2px solid #eaf3ff;outline:1px solid #eaf3ff;outline-offset:3px;color:#fff;padding:7px 14px 8px;margin-top:2.400svh;font-size:clamp(14.500px,4.100vw,25px);line-height:1.25}.say p+p{font-size:15px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#17120f;--r:#b5512f}.l0{background:GRID,#17457d;color:#fff;--h:#fff;--r:#8fc0f0}.l1{background:#e9cf9f;--h:#8f341b}.l2{background:#17120f;color:#f7ecd2;--h:#ff9a2e;--r:#b5512f}.l3{background:linear-gradient(#f6e3b8,#ecd09a);--h:#8f341b}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.l0>.st{padding-top:22px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(24px,6.800vw,30px)/1.06 "Saira Stencil One",Impact,sans-serif;color:var(--h);margin:0 0 13px;padding-bottom:10px;text-wrap:balance;background:linear-gradient(90deg,var(--r) 34px,transparent 34px 38px,var(--r) 38px 72px,transparent 72px 76px,var(--r) 76px 110px,transparent 110px) 0 100%/100% 7px no-repeat}
+.b>*+*{margin-top:12px}.cite{font-size:15.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.28}.plain{text-align:center;font-size:18.500px;background:#f7ecd2;color:#17120f;border:solid #b5512f;border-width:12px 0;padding:18px 20px 20px;margin:36px auto 8px;max-width:820px;box-shadow:0 0 0 4px #17120f}.plain ul{text-align:left}
+#beware{background:#a8482a;background-image:linear-gradient(335deg,#17120f 0,transparent 0),WALL;color:#17120f;padding:26px 14px 30px;margin-top:46px;border:4px solid #17120f}#beware h2{font-size:clamp(46px,14.500vw,130px);line-height:1;text-align:center;color:#ff9a2e;background:#17120f;margin:0 0 14px;padding:12px 0 14px}#beware .b{background:#f7ecd2;border:4px solid #17120f;padding:18px 16px 20px}#beware .c{text-align:center}
+footer{background:#17120f;color:#f7ecd2;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19px}.cite{font-size:16.500px}h1{font-size:min(12.500vw,19svh);line-height:1}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:1svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 46px}#beware .b,#beware h2{max-width:7.350em;margin-left:auto;margin-right:auto}#beware .b{max-width:50em;padding:24px 32px 28px}header{padding-top:4svh}.scene{--k:min(70svh,760px)}}
+'''.replace('GRID',grid('#ffffff12','#ffffff2b')).replace('linear-gradient(335deg,#17120f 0,transparent 0),WALL','''url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='116' height='48'%3E%3Crect width='116' height='48' fill='%2317120f'/%3E%3Cpath fill='%23b5512f' d='M2 2h54v20h-54zM31 26h54v20h-54z'/%3E%3Cpath fill='%23a34627' d='M60 2h54v20h-54zM89 26h27v20h-27zM0 26h27v20h-27z'/%3E%3C/svg%3E")'''),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 27. David and Goliath (Daniel 2026-12-27: "please make a david vs goliath themed tract"): 1 Samuel 17 cut from colored paper. Drawings in
+# tract_goliath.py.
+import tract_goliath as gl
+LIB={}
+def host(s,x0,x1,y,c,step=30,flip=1):
+    g=''; r=__import__('random').Random(s)
+    for x in range(x0,x1,step): g+=hp(once(gl.soldier,c),x+r.randrange(-6,7),y+r.randrange(-5,6),.62,flip)
+    return g
+first=dstrip(gl.P(gl.HILL,'M-900 340V96L-640 70L-420 104L-180 62L60 92L220 84L330 150L400 236L470 262L540 232L610 150L700 78L900 96L1120 58L1360 100L1560 70L1800 92V340Z')+host(3,-880,-190,88,gl.INK)+host(4,-160,226,86,gl.INK)+''.join(hp(once(gl.tent,gl.CREAM,gl.INK),x,y,k) for x,y,k in ((-760,150,1),(-520,160,1.1),(-260,148,1),(-20,156,1.1),(130,150,1),(262,158,.9)))+host(5,690,1790,84,gl.INK,30,-1)+''.join(hp(once(gl.tent,gl.RED,gl.INK),x,y,k) for x,y,k in ((640,158,.9),(770,146,1),(900,158,1.1),(1120,142,1),(1340,160,1.1),(1600,146,1)))
+  +gl.G('#1d3c45',[(-900,340),(-900,236),(-300,216),(120,230),(330,262),(470,290),(600,262),(820,226),(1300,218),(1800,236),(1800,340)])+gl.P('#4d93a0','M420 262L486 268L452 288L540 306L470 340H330L440 308L400 290Z')+''.join(hp(once(gl.stone,14,s_),x,y) for x,y,s_ in ((396,330,'#a69f90'),(566,322,'#a69f90'),(356,318,'#a69f90'),(520,288,'#a69f90')))+hp(once(gl.soldier,gl.CREAM),344,262,.7)+hp(once(gl.goliath),592,268,.36,-1),340)
+second=dstrip(gl.P('#8a2a18','M-900 460V404L-500 388L-60 402L420 390L900 404L1400 388L1800 402V460Z')+hp(once(gl.goliath),326,410,1.06)+hp(once(gl.shieldman),470,416,1)+''.join(hp(once(gl.fleeing,gl.INK),x,y,k) for x,y,k in ((572,416,.86),(634,408,.8),(700,418,.9),(770,406,.8),(846,418,.88),(930,410,.8),(1020,418,.9),(1130,408,.8),(1240,418,.88),(1380,410,.84),(1520,418,.9),(1680,410,.84)))+host(8,-880,150,400,gl.INK,36),460)
+kit=dstrip(gl.brook(112,70)+gl.P('#c8923e','M-900 180V150L-300 158L200 146L500 160L1000 148L1800 158V180Z')+hp(gl.sling_kit(),450,104,.98)+''.join(hp(once(gl.stone,k,'#a69f90','#7d766a'),x,y) for x,y,k in ((60,134,22),(120,146,15),(780,138,24),(850,150,16),(-200,140,20),(1080,142,22),(-500,146,18),(1400,146,20))),180)
+third=dstrip(gl.P('#1d3c45','M-900 400V330L-300 318L300 336L800 322L1800 334V400Z')+gl.L('M300 134L588 64',gl.LIT,3,'stroke-dasharray="22 14"')+hp(once(gl.david),310,350,1.22)+hp(once(gl.goliath),606,356,.94,-1)+gl.G(gl.LIT,[(578,66),(566,40),(556,62),(530,54),(546,74),(522,88),(550,88),(552,112),(566,92)])+hp(once(gl.stone,9),556,74)+host(6,-880,130,330,gl.INK,34)+host(7,800,1790,328,gl.INK,34,-1),400)
+beasts_=dstrip(gl.P('#c8923e','M-900 300V262L-400 250L200 266L700 252L1800 264V300Z')+hp(gl.lion(),344,268,.92)+hp(gl.bear(),585,270,1.02)+''.join(hp(once(gl.sheep),x,y,k,m) for x,y,k,m in ((130,276,1,-1),(60,282,1,-1),(-40,274,1,1),(-200,280,1,-1),(-330,276,1,1),(740,276,1,1),(810,284,1,1),(920,276,1,-1),(1080,282,1,1),(1260,278,1,1),(1500,282,1,-1))),300)
+fourth=dstrip(gl.P('#c8923e','M-900 400V300L-300 288L300 304L900 290L1800 302V400Z')+''.join(hp(once(gl.fleeing,gl.INK),x,y,k) for x,y,k in ((726,296,.7),(800,300,.76),(870,294,.7),(960,300,.76),(1060,296,.7),(1180,300,.76),(1300,296,.7),(1450,300,.76),(1620,298,.7)))+host(9,-880,120,300,gl.INK,36)+hp(gl.david(False,False),398,322,1.5)+hp(gl.sword(),470,170,1.22)+hp(gl.fallen(),452,374,1.02)+''.join(hp(tw.vulture(gl.INK),x,y,k) for x,y,k in ((300,60,.6),(612,50,.7),(700,110,.5),(180,120,.5),(-100,70,.7),(1000,70,.6),(1300,110,.5),(-500,100,.6))),400)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':kit,'he-is-holy-gods':beasts_})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs>'+gl.P(gl.HILL,'M-900 660V420L-600 372L-300 410L-60 366L260 400L380 470L520 470L660 402L940 366L1200 414L1500 370L1800 410V660Z')+host(3,-880,1790,392,gl.INK)
+  +gl.P('#1d3c45','M-900 660V560L-200 540L450 556L1100 540L1800 562V660Z')+hp(gl.david(),462,606,1.62)+gl.between()+'</svg>').replace('@@',gl.DEFS+onlib()[6:-7])
+page('goliath','family=Londrina+Solid:wght@900&family=Karla:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#191416;color:#191416;font:500 17.500px/1.45 Karla,system-ui,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif;font-size:1.1em}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#dd4622;text-align:center;padding:4svh 10px 0}
+.scene{--k:min(58svh,600px);position:absolute;left:50%;bottom:0;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:900 min(31vw,18svh)/.82 "Londrina Solid",Impact,sans-serif;color:#191416}h1 span{display:block}h1 span:first-child{color:#f5e9d0;transform:rotate(-2deg)}h1 span:last-child{transform:rotate(1.500deg)}
+.say{position:relative;z-index:1;display:inline-block;background:#191416;color:#f5e9d0;padding:11px 18px 13px;margin:2svh -8px 0;font-size:clamp(14.500px,4.050vw,26px);line-height:1.22;clip-path:polygon(1% 8%,98% 0,100% 90%,3% 100%)}.say p+p{font-size:15.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#191416;--b:#f0c05a}.l0{background:#f5e9d0;--h:#f5e9d0;--b:#dd4622}.l1{background:#eab05a;--h:#f5e9d0;--b:#191416}.l2{background:#28505a;color:#f5e9d0}.l3{background:#f5e9d0;--h:#f5e9d0;--b:#28505a}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.l0>.st{background:#eab05a;box-shadow:0 0 0 100vw #eab05a}.l1>.st{background:#dd4622;box-shadow:0 0 0 100vw #dd4622}.l2>.st{background:#dd4622;box-shadow:0 0 0 100vw #dd4622}.l3>.st{background:#dd4622;box-shadow:0 0 0 100vw #dd4622}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:8px}
+.v{padding:28px 0 0;break-inside:avoid}
+h2{font:900 clamp(29px,8.200vw,36px)/.98 "Londrina Solid",Impact,sans-serif;letter-spacing:.01em;color:var(--h);background:var(--b);display:table;padding:10px 20px 11px 22px;margin:0 0 13px -18px;text-wrap:balance;clip-path:polygon(0 6%,97% 0,100% 88%,2% 100%)}.v:nth-child(even) h2{clip-path:polygon(0 0,100% 9%,97% 100%,1% 92%)}h2 a{display:block}
+.b>*+*{margin-top:12px}.cite{font-size:15.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.28}.plain{text-align:center;font-size:19px;background:#dd4622;color:#fff;padding:30px 24px 32px;margin:34px auto 6px;max-width:820px;clip-path:polygon(1% 5%,99% 0,100% 95%,0 100%)}.plain ul{text-align:left}
+#beware{background:#191416;color:#f5e9d0;padding:40px 24px 44px;margin-top:44px;clip-path:polygon(0 1.500%,99% 0,100% 99%,1% 100%)}#beware h2{display:block;font-size:clamp(66px,20vw,180px);line-height:.9;text-align:center;color:#dd4622;background:none;margin:0 0 14px;padding:0;clip-path:none}#beware .c{text-align:center}
+footer{background:#191416;color:#f5e9d0;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}h2{margin-left:0}body{font-size:19.500px}.cite{font-size:17px}h1{font-size:min(17vw,25svh);line-height:.95}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:0}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:44px 60px 54px}#beware .b{max-width:44em;margin:auto}header{padding-top:2svh}.scene{--k:min(66svh,720px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 28. Seven Spirits of God (Daniel 2026-12-27: "please make a seven spirits of God themed tract"): a mosaic of small stones, after Revelation 4:5,
+# Exodus 25:31-37, Zechariah 3:9 and 4:2-10, and docs/atc/sevenspirits/. Drawings in tract_spirits.py.
+import tract_spirits as sv
+layers=bands([dstrip(sv.one_lampstand(),350),dstrip(sv.seven_eyes(),330),dstrip(sv.all_the_earth(),360),dstrip(sv.before_the_throne(h=420,cy=-120,y=392,tall=120,fire=128),420)],{'christmas-is-a-lie':dstrip(sv.two_olives(),320),'he-is-holy-gods':dstrip(sv.seven_flames(),190)})
+front='<svg class="scene" viewBox="0 0 900 1100" preserveAspectRatio="xMidYMax meet" aria-hidden="true">'+sv.before_the_throne(-560,1460,1100,cy=548,y=1062,gap=62,tall=126,fire=122,size=10)+'</svg>'
+page('spirits','family=Cinzel:wght@800;900&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#0a1630;color:#14264a;font:400 19px/1.45 "Gentium Book Plus",Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#0a1630 PLAIN;text-align:center;padding:4svh 10px 0}
+.scene{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ins{position:relative;z-index:1;display:inline-block;background:#0a1630;padding:14px 18px 14px;border:3px solid #e6b035;box-shadow:0 0 0 9px #0a1630,0 0 0 11px #a8741c}
+h1{font:900 min(20vw,12svh)/1 Cinzel,Georgia,serif;letter-spacing:-.02em;color:#e6b035}h1 span{display:block}
+@supports(-webkit-background-clip:text) or (background-clip:text){h1,#beware h2{background:#6b4410 STONES;-webkit-background-clip:text;background-clip:text;color:transparent}}
+.say{color:#fff8e0;margin-top:1.200svh;font-size:clamp(14.500px,4vw,24px);line-height:1.25}.say p+p{font-size:15.500px}
+.lay{position:relative;padding:0 18px 66px;overflow-x:clip;--h:#17376f}.lay::before,.lay::after{content:"";display:block;height:36px;margin:0 -18px;background:BAND 50% 0}.lay::after{position:absolute;left:0;right:0;bottom:0;margin:0;height:0}.l0{background:#f7f0dc}.l1{background:#10254d;color:#fbf4e2;--h:#f8d977}.l2{background:#ecd9a6}.l3{background:#0e463c;color:#fbf4e2;--h:#f8d977}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw);background:#0a1630;box-shadow:0 0 0 100vw #0a1630}.in .st{margin-top:44px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:900 clamp(22px,6.200vw,28px)/1.12 Cinzel,Georgia,serif;color:var(--h);margin:0 0 12px;padding-bottom:16px;text-wrap:balance;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='9'%3E%3Cpath fill='%23cf3518' d='M0 0h9v9H0zM13 0h9v9h-9zM26 0h9v9h-9zM39 0h9v9h-9zM52 0h9v9h-9zM65 0h9v9h-9zM78 0h9v9h-9z'/%3E%3Cpath fill='%23ffb93d' d='M2.500 2.500h4v4h-4zM15.500 2.500h4v4h-4zM28.500 2.500h4v4h-4zM41.500 2.500h4v4h-4zM54.500 2.500h4v4h-4zM67.500 2.500h4v4h-4zM80.500 2.500h4v4h-4z'/%3E%3C/svg%3E") 0 100% no-repeat}
+.b>*+*{margin-top:12px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:22px;line-height:1.28}.plain{text-align:center;font-size:20px;background:#0a1630;color:#fbf4e2;border:3px solid #e6b035;box-shadow:0 0 0 7px #0a1630,0 0 0 9px #a8741c;padding:20px 18px 22px;margin:44px auto 14px;max-width:820px}.plain ul{text-align:left}
+#beware{background:#0a1630;color:#fbf4e2;border:3px solid #e6b035;box-shadow:0 0 0 7px #0a1630,0 0 0 9px #a8741c;padding:26px 18px 30px;margin-top:52px}#beware h2{font-size:clamp(46px,14vw,130px);line-height:1;text-align:center;color:#e6b035;margin:0 0 14px;padding:0}#beware .c{text-align:center}
+footer{background:#0a1630;color:#fbf4e2;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@supports(-webkit-background-clip:text) or (background-clip:text){#beware h2{background:#6b4410 STONES;-webkit-background-clip:text;background-clip:text;color:transparent}}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:20.500px}.cite{font-size:18px}h1{font-size:min(9vw,14svh)}h1 span{display:inline-block;padding:0 .12em}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:36px 60px 46px}#beware .b{max-width:44em;margin:auto}}
+'''.replace('PLAIN',sv.css(sv.plain(),180,180,sv.GROUT)).replace('BAND',sv.band()).replace('h1,#beware h2{background:#6b4410 STONES','h1{background:#6b4410 STONES',1).replace('STONES',sv.css(sv.gold(),90,90,'#6b4410'))
+ .replace('.lay::before,.lay::after{','.lay::before{').replace('.lay::after{position:absolute;left:0;right:0;bottom:0;margin:0;height:0}',''),f'<header>{front}<div class="ins">{H1}<div class="say">{"".join(cover)}</div></div></header><main>{layers}</main>{foot}')
+
+
+# ---- 29. Ezekiel 10 (Daniel 2026-12-27: "please make an ezekiel 10 themed tract"): 1930s metalwork in black, gold and beryl. The cherubs are as
+# Ezekiel tells of them, with four faces and four wings. Drawings in tract_ezekiel.py.
+import tract_ezekiel as ez
+LIB={}
+ch=lambda x,y,k: hp(once(ez.cherub),x,y,k)
+wh=lambda x,y,k: hp(once(ez.wheel),x,y,k)
+first=dstrip(ez.fan(450,-40,0,1500,'#2a1410',61,180,360,.5)+ez.city(3,322,'#241a16',ez.GOLD,340,k=1.05,lit=ez.LIT)+ez.falling(1,26,-880,1780,96,250)+ez.falling(6,5,250,650,60,170,(12,18))+''.join(hp(once(ez.fire,60,90,s_),x,340) for s_,x in ((1,-700),(2,-330),(3,60),(4,330),(2,560),(1,860),(3,1200),(4,1580))),340)
+second=dstrip(ez.L(''.join(f'M{x} {y}l46 34l-26 10l52 40l-28 8l40 44' for x,y in ((-640,40),(-320,30),(170,-30),(610,-30),(1010,40),(1420,30))),ez.LIT,5)+''.join(wh(x,168,1.02) for x in (108,336,564,792))+ez.P(ez.GOLD,'M-900 312H1800V318H-900ZM-900 324H1800V327H-900Z'),330)
+hand_=dstrip(''.join(hp(once(ez.fire,170,260,s_),x,300) for s_,x in ((7,560),))+''.join(hp(once(ez.fire,96,150,s_),x,300) for s_,x in ((2,-700),(3,-420),(1,-120),(4,120),(3,880),(2,1140),(1,1420)))+hp(ez.reaching(),470,166,1.02)+ez.P(ez.OLD,'M-900 300V294H1800V300Z'),300)
+third=dstrip(ez.C(450,190,360,'url(#gl)')+ez.fan(450,250,60,1400,ez.LIT,47,0,180,.4).replace('/>',' opacity=".28"/>')+hp(ez.house(),450,322,1.02)+ez.clouds(3,318)+ez.clouds(5,344,r=50)+''.join(ez.cloud(x,y,r,ez.IVORY,'#d9bf86',4) for x,y,r in ((250,250,40),(214,196,34),(650,250,40),(690,196,34),(280,290,36),(620,290,36))),350)
+eyes=dstrip(''.join(ez.feather(x,196,90,184,40,('url(#em)',ez.EMBER)[i%2],ez.INK,(.84,.6,.36)) for i,x in enumerate(range(-890,1800,40))),170)
+fourth=dstrip(ez.C(450,96,300,'url(#gl)')+ez.fan(450,110,40,1400,ez.LIT,47,0,180,.4).replace('/>',' opacity=".3"/>')+ez.city(9,396,'#241a16',ez.OLD,430,k=.7)+hp(ez.gate(),450,424,1)+''.join(ch(x,y,k) for x,y,k in ((330,262,.42),(570,262,.42)))+''.join(wh(x,y,k) for x,y,k in ((238,236,.3),(662,236,.3)))+''.join(ch(x,y,k) for x,y,k in ((410,300,.46),(496,300,.46)))+wh(330,292,.32)+wh(576,292,.32)+ez.P(ez.GOLD,'M-900 424H1800V430H-900Z'),430)
+layers=bands([first,second,third,fourth],{'christmas-is-a-lie':hand_,'he-is-holy-gods':eyes})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>@@</defs>'+hp(ez.throne(),450,186,.86)+hp(once(ez.fire,150,240,5),450,636)+''.join(hp(once(ez.fire,100,170,s_),x,636) for s_,x in ((1,-420),(2,-90),(3,240),(4,660),(2,990),(1,1320)))
+  +'<g class="one">'+''.join(ch(x,612,.86) for x in (0,900,1350))+ch(450,616,.9)+''.join(wh(x,572,.68) for x in (262,638,1125,1560))+'</g><g class="four">'+''.join(ch(x,616,.84) for x in (-153,249,651,1053))+''.join(wh(x,580,.56) for x in (-26,376,524,926))+'</g></svg>').replace('@@',ez.DEFS+onlib()[6:-7])
+page('ezekiel10','family=Limelight&family=Spectral:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#100e13;color:#1c1714;font:500 18px/1.47 Spectral,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif;font-size:1.08em}em,i{font-style:italic}b{font-weight:800}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#100e13;text-align:center;padding:4.500svh 10px 0}
+.scene{--k:min(62svh,640px);position:absolute;left:50%;bottom:0;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(22.500vw,13.500svh)/1 Limelight,Georgia,serif;color:#d9a63c}h1 span{display:block}
+@supports(-webkit-background-clip:text) or (background-clip:text){h1 span{background:linear-gradient(#fbe3a0,#d9a63c 45%,#94651d 52%,#fbe3a0 88%);-webkit-background-clip:text;background-clip:text;color:transparent}}
+.four{display:none}
+.say{position:relative;z-index:1;display:inline-block;background:#100e13;color:#fbe3a0;padding:7px 16px 8px;margin-top:1.200svh;font-size:clamp(14.500px,4.100vw,25px);line-height:1.25;border:solid #d9a63c;border-width:2px 0;box-shadow:0 5px 0 #100e13,0 7px 0 #d9a63c,0 -5px 0 #100e13,0 -7px 0 #d9a63c}.say p+p{font-size:15.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#d9a63c;--b:#100e13;--e:#d9a63c}.l0{background:#17141b;color:#f4ead4;--h:#fbe3a0;--b:#5e1a10}.l1{background:#f4ead4;--h:#fbe3a0;--e:#0f4d4a;--b:#0f4d4a}.l2{background:#0f4d4a;color:#f4ead4;--h:#fbe3a0;--b:#100e13}.l3{background:#f4ead4;--h:#fbe3a0;--e:#a3240f;--b:#a3240f}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.lay>.st,.in .st{background:#100e13;box-shadow:0 0 0 100vw #100e13}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(21px,6vw,27px)/1.16 Limelight,Georgia,serif;color:var(--h);background:linear-gradient(90deg,var(--b) 0 calc(100% - 22px),transparent 0 calc(100% - 18px),var(--b) 0 calc(100% - 12px),transparent 0 calc(100% - 8px),var(--b) 0 calc(100% - 5px),transparent 0);display:table;padding:8px 38px 9px 18px;margin:0 0 13px -18px;text-wrap:balance}h2 a{display:block}
+.b>*+*{margin-top:12px}.cite{font-size:15.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21.500px;line-height:1.28}.plain{text-align:center;font-size:19px;background:#100e13;color:#fbe3a0;border:2px solid #d9a63c;box-shadow:0 0 0 5px #100e13,0 0 0 7px #d9a63c;padding:20px 18px 22px;margin:42px auto 14px;max-width:820px}.plain ul{text-align:left}
+#beware{background:#100e13;color:#f4ead4;border:2px solid #d9a63c;box-shadow:0 0 0 5px #100e13,0 0 0 7px #d9a63c;padding:26px 18px 30px;margin-top:52px}#beware h2{display:block;font-size:clamp(44px,14vw,130px);line-height:1;text-align:center;color:#ff9a2e;background:none;margin:0 0 14px;padding:0}#beware .c{text-align:center}
+footer{background:#100e13;color:#f4ead4;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}h2{margin-left:0}body{font-size:19.500px}.cite{font-size:17px}h1{font-size:min(11vw,17svh)}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:.6svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:36px 60px 46px}#beware .b{max-width:44em;margin:auto}header{padding-top:2.500svh}.scene{--k:min(68svh,740px)}.one{display:none}.four{display:inline}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 30. Falling code (Daniel 2026-12-27: "please make a “the matrix” themed tract"): green Hebrew and Greek letters coming down a dark screen, a red
+# pill and a blue one. Our own art, nothing from the film. Drawings in tract_falling.py.
+import tract_falling as fc
+LIB={}
+hall=dstrip('<g>'+fc.hallway()+'</g>',340)
+skyline=dstrip(fc.rain(4,-890,1790,-10,230,20,1.25,3,.75)+fc.city(3,342),340)
+ring=dstrip('<g opacity=".9">'+fc.telephone().join(('<g transform="translate(552 176)">','</g>'))+'</g>'+fc.L('M-900 178H1800',fc.MID,2),190)
+halt=dstrip(fc.ripples(((300,70,1.1),(500,150,1.35),(330,236,.9),(40,190,1.2),(-240,90,1.1),(-520,210,1.3),(780,80,1.1),(1010,200,1.3),(1290,110,1.1),(1560,210,1.2)),300),300)
+both=dstrip(fc.rain(9,-890,1790,-10,240,20,1.2,2,.8)+hp(fc.pill('pr',-14),354,120,.95)+hp(fc.pill('pb',12),546,124,.95),240)
+opened=dstrip(fc.doorway(),360)
+layers=bands([hall,skyline,ring,opened],{'christmas-is-a-lie':halt,'he-is-holy-gods':both})
+front=f'<div class="rain far"></div><div class="rain"></div><svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>{fc.defs()}{fc.PILLS}{fc.LIGHT}</defs>'+fc.C(450,400,330,'url(#lo)').replace('/>','opacity=".55"/>')+fc.floor(470,180,n=30)+hp(fc.table(),450,430)+hp(fc.pill('pr',-10),345,408,.92)+hp(fc.pill('pb',10),555,408,.92)+'</svg>'
+page('code','family=Share+Tech+Mono&family=JetBrains+Mono:ital,wght@0,500;0,800;1,500&family=Noto+Sans+Hebrew:wght@600','''
+body{background:#010603;color:#c9f7d6;font:500 16px/1.5 "JetBrains Mono",ui-monospace,monospace}[lang=he]{font-family:"Noto Sans Hebrew",sans-serif}em,i{font-style:italic}b{font-weight:800;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#010603;text-align:center;padding:5svh 10px 0}
+.rain{position:absolute;left:0;right:0;top:-900px;bottom:0;background:RAIN 50% 0;animation:fall 34s linear infinite}.rain.far{background-image:FARR;animation-duration:70s}@keyframes fall{to{transform:translateY(900px)}}@media(prefers-reduced-motion:reduce){.rain{animation:none}}
+.scene{--k:min(62svh,640px);position:absolute;left:50%;bottom:-8px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(31vw,17svh)/.86 "Share Tech Mono",ui-monospace,monospace;letter-spacing:-.045em;color:#f2fff6;-webkit-text-stroke:.022em #f2fff6;text-shadow:0 0 .04em #35f07c,0 0 .14em #35f07c,0 0 .4em #17a24d,0 0 .1em #010603}h1 span{display:block}
+.say{position:relative;z-index:1;display:inline-block;background:#010603e8;border:1.500px solid #35f07c;color:#c9f7d6;padding:8px 13px 9px;margin-top:2.400svh;font:clamp(12.500px,3.480vw,24px)/1.3 "Share Tech Mono",ui-monospace,monospace;letter-spacing:-.025em;box-shadow:0 0 18px #17a24d88}.say p+p{font-size:14px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#35f07c;--b:#f2fff6;--r:#17a24d}.l0{background:#010603}.l1{background:#04150b}.l2{background:#c4f2d0;color:#03180b;--h:#03180b;--b:#03180b;--r:#118041}.l3{background:#010603}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.l2 .st{background:#010603;box-shadow:0 0 0 100vw #010603}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(25px,7.200vw,32px)/1.06 "Share Tech Mono",ui-monospace,monospace;letter-spacing:-.02em;color:var(--h);-webkit-text-stroke:.6px;margin:0 0 13px;padding:0 0 9px;text-wrap:balance;border-bottom:2px solid var(--r)}h2::after{content:"";display:inline-block;width:.48em;height:.78em;margin-left:.16em;background:var(--h);vertical-align:-.06em}
+.b>*+*{margin-top:12px}.cite{font-size:14.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:19px;line-height:1.3}.plain{text-align:center;font-size:16.500px;background:#010603;color:#c9f7d6;--b:#f2fff6;border:1.500px solid #35f07c;box-shadow:0 0 22px #17a24d66;padding:20px 18px 22px;margin:36px auto 8px;max-width:820px}.plain ul{text-align:left}
+#beware{background:#010603;color:#c9f7d6;--b:#f2fff6;border:3px solid #ff3b2a;box-shadow:0 0 26px #ff3b2a77;padding:22px 16px 26px;margin-top:46px}#beware h2{font-size:clamp(58px,19vw,170px);line-height:1;text-align:center;color:#ff4a38;-webkit-text-stroke:.02em;border:0;margin:0 0 12px;padding:0;text-shadow:0 0 .2em #ff3b2a99}#beware h2::after{display:none}#beware .c{text-align:center}
+footer{background:#010603;border-top:2px solid #17a24d;color:#c9f7d6;--b:#f2fff6;padding:28px 18px 46px;display:grid;gap:10px;text-align:center;font-size:15.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:17px}.cite{font-size:15px}h1{font-size:min(14vw,22svh);line-height:.95}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:.600svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 46px}#beware .b{max-width:46em;margin:auto}header{padding-top:4svh}.scene{--k:min(66svh,720px)}}
+'''.replace('RAIN',fc.sheet(3,420,900,20,14,0,.8)).replace('FARR',fc.sheet(8,300,900,14,14,3,.9)),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 31. Soap (Daniel 2026-12-27: "please make a “fight club” themed tract"): the title pressed into a bar of pink soap, in a concrete basement under one
+# bare bulb. Our own art, nothing from the film. Drawings in tract_soap.py.
+import tract_soap as sp_
+LIB={}
+under=dstrip(sp_.basement(),340)
+blow=dstrip(hp(sp_.burst(),450,160)+hp(sp_.fist(),440,166,.95)+hp(sp_.fist('#a8744f','#6a432c'),460,166,.95,-1)+f'<path fill="#d8a27c" stroke="{sp_.INK}" stroke-width="4" d="M44 137H-930V204H44"/><path fill="#a8744f" stroke="{sp_.INK}" stroke-width="4" d="M856 137H1830V204H856"/>',320)
+sheets=dstrip(''.join(f'<g transform="translate({x} {24+(i*37)%22}) rotate({(-3,2,-1.5,3,-2)[i%5]})">{once(sp_.sheet,i%4+1)}</g>' for i,x in enumerate(range(-860,1800,186))),290)
+wash=dstrip(sp_.pipe(150,w=14)+''.join(hp(once(lambda s:sp_.bar()+hp(sp_.suds(s,250,64),0,78),i%3+2),x,82,.86) for i,x in enumerate(range(-790,1800,248)))+sp_.bubbles(6,60,-900,1800,6,60,12),180)
+goods=dstrip(hp(sp_.catalog(),0,246),256)
+hill=lambda c,y,a: f'<path fill="{c}" d="M-900 342V{y}Q-300 {y-a} 450 {y}T1800 {y-a/2:.0f}V342Z"/>'
+wires=''.join(sp_.L(f'M{x} 340V96M{x-34} 112H{x+34}M{x-28} 130H{x+28}','#23221b',7)+sp_.L(f'M{x-30} 108Q{x+160} 150 {x+320} 108M{x+30} 108Q{x+190} 160 {x+380} 108','#23221b',2) for x in (-840,-490,-140,210,690,1040,1390,1740))
+lone=dstrip(sp_.C(700,70,26,'#d8d2a8')+hill('#33312a',250,30)+wires+hp(once(sp_.house),462,304,.86)+hill('#1c1b15',314,8)+sp_.L(''.join(f'M{x} 318l{d} -{h}' for x,d,h in ((x,(x*7)%9-4,10+(x*13)%14) for x in range(-890,1800,17))),'#1c1b15',3),340)
+layers=bands([under,blow,sheets,lone],{'christmas-is-a-lie':goods,'he-is-holy-gods':wash})
+front=(f'<svg class="hang" viewBox="0 0 900 200" aria-hidden="true"><defs>{sp_.DEFS}{onlib()[6:-7]}</defs>'+sp_.pipe(6,joints=(-300,120,300,640,900,1300),drips=(350,))+hp(sp_.bulb(66,420),450,12)+'</svg>')
+low=(f'<svg class="scene" viewBox="0 0 900 260" aria-hidden="true"><path fill="{sp_.FLOOR}" d="M-1500 96H2400V262H-1500Z"/>'+sp_.L('M-1500 97H2400',sp_.INK,6)+'<ellipse cx="450" cy="180" rx="330" ry="58" fill="#d9cf6a" opacity=".3"/>'
+  +hp(sp_.bar(),350,120,.72)+hp(sp_.bar(),560,124,.72)+hp(sp_.bar(),455,66,.72)+hp(sp_.suds(5,420,90,60,8,28),455,196)+''.join(hp(sp_.shoes(),x,112,1.3,k) for x,k in ((150,1),(60,-1),(780,1),(880,-1),(-160,1),(1080,-1)))+sp_.bubbles(3,16,240,680,0,120,16)+'</svg>')
+grit='''url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='n' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='FREQ' numOctaves='4' seed='SEED' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 TINT 0 0 0 0 TINT 0 0 0 0 TINT KEYS'/%3E%3C/filter%3E%3Crect width='420' height='420' filter='url(%23n)'/%3E%3C/svg%3E")'''
+def gritty(freq,seed,tint,keys):
+    return grit.replace('FREQ',str(freq)).replace('SEED',str(seed)).replace('TINT',str(tint)).replace('KEYS',keys)
+page('soap','family=Bowlby+One&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#12110d;color:#12110d;font:400 18px/1.42 "Courier Prime",Courier,monospace}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(90vmax 70vmax at 50% 14%,#0000 0,#12110d99 100%),STAIN,GRIT,#7a7769;text-align:center;padding:23svh 12px 0}
+.hang{--k:min(24svh,230px);position:absolute;left:50%;top:0;height:var(--k);width:calc(var(--k)*4.500);margin-left:calc(var(--k)*-2.250);overflow:visible}
+.scene{--k:min(27svh,270px);position:absolute;left:50%;bottom:-4px;height:var(--k);width:calc(var(--k)*3.460);margin-left:calc(var(--k)*-1.730);overflow:visible}
+h1{position:relative;z-index:1;display:inline-block;font:400 min(20.500vw,11.400svh)/.98 "Bowlby One",Impact,sans-serif;letter-spacing:-.02em;color:#b84a6b;padding:.24em .4em .3em;border-radius:.62em;background:linear-gradient(#ffd3df,#f19ab4 22%,#d9708f);box-shadow:inset 0 0 0 .05em #ffd3dfaa,inset 0 0 0 .13em #f19ab4,inset 0 .03em 0 .17em #a8405f88,0 .24em 0 #a8405f,0 .42em .4em #12110dbb;text-shadow:0 -.02em .01em #6d1f38,0 .032em .01em #ffdbe5}h1 span{display:block}
+.say{position:relative;z-index:1;display:inline-block;background:#e9e6da;color:#12110d;padding:9px 14px 8px;margin-top:5.500svh;font-size:clamp(11.600px,3.180vw,24px);letter-spacing:-.025em;line-height:1.25;transform:rotate(-1.200deg);box-shadow:3px 5px 0 #12110d88}.say::before,.say::after{content:"";position:absolute;top:-9px;width:46px;height:17px;background:#d8cf9add}.say::before{left:-16px;transform:rotate(-34deg)}.say::after{right:-16px;transform:rotate(34deg)}.say p+p{font-size:14px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#12110d;--k:#f19ab4;--t:#12110d}.l0{background:GRIT,#b3af9f}.l1{background:TONER,#e9e6da}.l2{background:GRIT,#f0b3c4}.l3{background:GRIL,#1c1b15;color:#e9e6da;--h:#f19ab4;--k:#f19ab4}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.l1>.st{background:#4a4840;box-shadow:0 0 0 100vw #4a4840}.l2>.st{background:#6f6c60;box-shadow:0 0 0 100vw #6f6c60}.l2 .in .st{background:#3d3b32;box-shadow:0 0 0 100vw #3d3b32}.l3>.st{background:#5a574c;box-shadow:0 0 0 100vw #5a574c}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(21px,5.900vw,27px)/1.12 "Bowlby One",Impact,sans-serif;color:var(--h);margin:0 0 12px;text-wrap:balance}h2::after{content:"";display:block;width:64px;height:12px;border-radius:6px;margin-top:9px;background:linear-gradient(#ffd3df,#f19ab4 40%,#d9708f);box-shadow:0 3px 0 #a8405f}
+.b>*+*{margin-top:12px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.28}.plain{position:relative;text-align:center;font-size:18.500px;background:TONER,#e9e6da;color:#12110d;padding:26px 18px 22px;margin:40px auto 8px;max-width:820px;transform:rotate(-.700deg);box-shadow:5px 7px 0 #12110d66;border:1px solid #a8a493}.plain::before{content:"";position:absolute;top:-10px;left:50%;width:84px;height:20px;margin-left:-42px;background:#d8cf9add;transform:rotate(2deg)}.plain ul{text-align:left}
+#beware{position:relative;background:linear-gradient(#ffd3df,#f19ab4 60px,#f19ab4 70%,#e08aa5);color:#12110d;border-radius:44px;box-shadow:inset 0 0 0 5px #ffd3dfaa,0 18px 0 #a8405f,0 30px 34px #000;padding:30px 24px 38px;margin-top:48px}#beware h2{font-size:clamp(46px,14.500vw,140px);line-height:1;text-align:center;color:#b84a6b;margin:0 0 14px;text-shadow:0 -.02em .01em #6d1f38,0 .032em .01em #ffdbe5}#beware h2::after{display:none}#beware .c{text-align:center}
+footer{background:#12110d;color:#e9e6da;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19.500px}.cite{font-size:17.500px}h1{font-size:min(9.800vw,17svh);line-height:1}h1 span{display:inline-block;padding:0 .12em}#beware{padding:36px 60px 50px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(28svh,300px)}}
+'''.replace('STAIN',gritty('.006 .0025',4,.05,'2.6 0 0 0 -1.25')).replace('GRIT',gritty('.7',2,.07,'0 1.5 0 0 -.68')).replace('GRIL',gritty('.7',2,.6,'0 1 0 0 -.5')).replace('TONER',gritty('.35',7,.05,'0 7 0 0 -5.05')),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div>{low}</header><main>{layers}</main>{foot}')
+
+
+# ---- 32. Masks (Daniel 2026-12-27: "please make an “eyes wide shut” themed tract"): empty masks of gold and white, red velvet, candles and a dark great
+# hall. Our own art, nothing from the film. Drawings in tract_masks.py.
+import tract_masks as mk
+LIB={}
+hall=dstrip(mk.hall(),340)
+FANS=((mk.RED,mk.WINE),('#1c1416','#6a585a'),('#1f4a3a','#0d2a20'),('#e9dcc4','#a88a5a'))
+hung=lambda i,x,k=1.: mk.L(f'M{x-128*k:.0f} 172Q{x-150*k:.0f} 90 {x-126*k:.0f} -4M{x+128*k:.0f} 172Q{x+150*k:.0f} 90 {x+126*k:.0f} -4',mk.RED,5)+hp(once(lambda i:mk.half(('go','bk','go','iv')[i],('#8e1020','#1f6a4a','#1f4a7a','#8e1020')[i],FANS[i]),i%4),x,232,k)
+walls=dstrip(f'<path fill="{mk.NIGHT}" d="M-900 0H1800V340H-900Z"/>'+''.join(f'<path fill="#1d0c10" d="M{x} 0h44v340h-44Z"/>' for x in range(-900,1800,88))+''.join(mk.C(x,190,260,'url(#cg)','opacity=".55"') for x in (-400,450,1300))+''.join(hung(i,x,.98) for i,x in enumerate((-882,-549,-216,117,450,783,1116,1449,1782))),340)
+row_=dstrip(''.join(hp(once(mk.candle,h,w),x,212) for x,h,w in ((x,random.Random(x).randrange(44,132),random.Random(x+1).choice((16,20,24,28))) for x in range(-880,1800,46)))+f'<path fill="url(#go)" d="M-900 210H1800V220H-900Z"/>',222)
+parted=dstrip(f'<path fill="{mk.BLACK}" d="M-900 0H1800V340H-900Z"/>'+mk.C(450,200,330,'url(#cg)')+hp(once(mk.fullface),450,184,.84)+hp(once(mk.fullface,'bk'),-240,190,.8)+hp(once(mk.fullface,'go',mk.GOLD,'#1f4a3a',False),1140,190,.8)+''.join(hp(once(mk.curtain,0,250,326,9,.5),x,0,1,k) for x,k in ((-600,1),(100,-1),(796,1),(1490,-1),(-610,-1),(1500,1)))+hp(once(mk.curtain,0,250,326,9,.72),110,0)+hp(once(mk.curtain,0,250,326,9,.72),790,0,1,-1)+hp(once(mk.valance,-900,1800,0,18,42),0,8),346)
+post=dstrip(''.join(hp(once((mk.letter,mk.key,mk.beak)[i%3]),x+(26 if i%3==2 else 0),100-(8 if i%3==2 else 0),(1,.9,.66)[i%3]) for i,x in enumerate(range(-855,1800,217))),200)
+shut=dstrip(f'<path fill="#0b0a14" d="M-900 0H1800V340H-900Z"/>'+night(6,110,h=200)+mk.C(640,60,30,mk.LIT)+mk.C(628,54,26,'#0b0a14')+f'<path fill="#15101a" d="M-900 340V210Q-700 120 -560 200T-200 180T60 170Q200 90 330 180T640 170Q800 90 960 180T1300 170T1800 160V340Z"/>'+f'<path fill="#2e2422" d="M-900 200H242V326H-900ZM658 200H1800V326H658Z"/><path fill="#5a4a46" d="M-900 190H242V206H-900ZM658 190H1800V206H658Z"/>'+''.join(mk.L(f'M{x} 188v-34m-6 10l6 -14l6 14','#b98a3a',4) for x in [*range(-880,230,30),*range(676,1800,30)])+hp(mk.gate(),450,326,.98)+f'<path fill="{mk.BLACK}" d="M-900 324H1800V342H-900Z"/>',340)
+layers=bands([hall,walls,parted,shut],{'christmas-is-a-lie':row_,'he-is-holy-gods':post})
+front=(f'<svg class="side" viewBox="0 0 250 640" preserveAspectRatio="none" aria-hidden="true">{mk.curtain(0,250,622,8,.42,3)}</svg><svg class="side r" viewBox="0 0 250 640" preserveAspectRatio="none" aria-hidden="true">{mk.curtain(0,250,622,8,.42,3)}</svg>'
+  f'<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>{mk.DEFS}{onlib()[6:-7]}</defs>'+mk.checks(520,122)+mk.C(450,350,400,'url(#cg)').replace('/>','opacity=".8"/>')+hp(mk.candelabra(),30,600,1.05)+hp(mk.candelabra(),870,600,1.05)+''.join(hp(mk.candle(h,w),x,600) for x,h,w in ((256,120,24),(292,76,28),(644,84,28),(608,58,22),(326,46,22),(680,130,24)))+hp(mk.fullface(),450,430,1.12)+'</svg>'
+  f'<svg class="top" viewBox="0 0 900 100" aria-hidden="true">{hp("<use href=chr34#vachr34/>".replace("chr34",chr(34)),0,0)}<defs><g id="va">{mk.valance(-1800,2700,8,18,36)}</g></defs></svg>')
+dam=lambda c,o: f'''url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='132'%3E%3Cg fill='none' stroke='%23{c}' stroke-opacity='{o}' stroke-width='2' stroke-linecap='round'%3E%3Cg id='a'%3E%3Cpath d='M48 14C60 26 60 40 48 54C36 40 36 26 48 14ZM48 54C48 66 30 70 26 58C24 50 34 46 36 53M48 54C48 66 66 70 70 58C72 50 62 46 60 53M48 24V44'/%3E%3C/g%3E%3Cuse href='%23a' x='48' y='66'/%3E%3Cuse href='%23a' x='-48' y='66'/%3E%3C/g%3E%3C/svg%3E")'''
+page('masks','family=Abril+Fatface&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#0a0506;color:#f6ead0;font:500 20.500px/1.36 "Cormorant Garamond",Garamond,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif;font-size:1.15em}em,i{font-style:italic}b{font-weight:700;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(70vmax 60vmax at 50% 60%,#3d0710,#160a0d 60%,#0a0506);text-align:center;padding:13svh 10px 0}
+.side{position:absolute;left:-2vw;top:0;height:100%;width:clamp(80px,26vw,420px)}.side.r{left:auto;right:-2vw;transform:scaleX(-1)}.top{--k:min(12svh,110px);position:absolute;left:50%;top:0;height:var(--k);width:calc(var(--k)*9);margin-left:calc(var(--k)*-4.500);overflow:visible}
+.scene{--k:min(62svh,620px);position:absolute;left:50%;bottom:-4px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(24vw,13svh)/.9 "Abril Fatface",Didot,"Bodoni MT",serif;color:#f0c765;text-shadow:0 1px 0 #fff0bd,0 3px 0 #7d5419,0 0 26px #0a0506,0 0 14px #0a0506,0 6px 12px #000}h1 span{display:block}
+.say{position:relative;z-index:1;display:inline-block;background:#f6ead0;color:#1d0c10;--b:#1d0c10;padding:6px 16px 8px;margin-top:2.200svh;font-size:clamp(16px,4.550vw,28px);line-height:1.18;box-shadow:inset 0 0 0 3px #f6ead0,inset 0 0 0 4.500px #a8752a,0 6px 18px #000}.say p+p{font-size:16.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#f0c765;--b:#fff6e0;--r:#d3a045}.l0{background:DAMA,#1c0b0f}.l1{background:DAMB,#f4e8cd;color:#1d0c10;--h:#8e1020;--b:#1d0c10;--r:#a8752a}.l2{background:DAMC,#5e0b18;--r:#f0c765}.l3{background:DAMA,#0d0709}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.l1 .in .st{background:#160a0d;box-shadow:0 0 0 100vw #160a0d}.l2 .in .st{background:#2c060c;box-shadow:0 0 0 100vw #2c060c}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(26px,7.200vw,33px)/1.08 "Abril Fatface",Didot,"Bodoni MT",serif;color:var(--h);margin:0 0 11px;padding-bottom:14px;text-wrap:balance;background:radial-gradient(5px 5px at 50px 50%,var(--r) 98%,#0000),linear-gradient(90deg,var(--r) 38px,#0000 38px 62px,var(--r) 62px 100px,#0000 100px) 0 50%/100% 2px no-repeat;background-size:100% 10px,100% 2px;background-position:0 100%,0 calc(100% - 4px);background-repeat:no-repeat}
+.b>*+*{margin-top:11px}.cite{font-size:18.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:24px;line-height:1.25}.plain{text-align:center;font-size:21.500px;background:#f6ead0;color:#1d0c10;--b:#1d0c10;padding:24px 22px 26px;margin:36px auto 8px;max-width:820px;box-shadow:inset 0 0 0 5px #f6ead0,inset 0 0 0 7px #a8752a,0 8px 20px #0a050699}.plain ul{text-align:left}
+#beware{background:DAMB,#f4e8cd;color:#1d0c10;--b:#8e1020;padding:30px 22px 32px;margin-top:46px;box-shadow:inset 0 0 0 7px #f4e8cd,inset 0 0 0 10px #a8752a,0 0 0 4px #d3a045}#beware h2{font-size:clamp(54px,17vw,160px);line-height:1;text-align:center;color:#8e1020;background:none;margin:0 0 10px;padding:0}#beware .c{text-align:center}
+footer{background:#0a0506;border-top:3px solid #d3a045;color:#f6ead0;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:19px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:22px}.cite{font-size:19.500px}header{padding-top:12svh}h1{font-size:min(11vw,18svh);line-height:1}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:1svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:36px 60px 46px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(62svh,680px)}}
+'''.replace('DAMA',dam('d3a045','.1')).replace('DAMB',dam('a8752a','.13')).replace('DAMC',dam('f0c765','.1')),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 33. Old Los Angeles (Daniel 2026-12-27: "please make a “chinatown (film)” themed tract"): a detective's window in 1937, in sepia and amber. Our own
+# art, nothing from the film. Drawings in tract_noir.py.
+import tract_noir as no
+LIB={}
+d_hat,d_phone,d_cam,d_lamp,d_photo=no.shelf()
+thing=lambda k: once(lambda k:{'hat':d_hat,'phone':d_phone,'camera':d_cam,'lamp':d_lamp}[k](),k)
+snap=lambda a,k: once(d_photo,a,k)
+groves=dstrip(no.grove(),340)
+works=dstrip(no.dam(),340)
+desk=dstrip(f'<path fill="{no.SEPIA}" d="M-900 186H1800V212H-900Z"/><path fill="{no.TAN}" d="M-900 186H1800v5H-900Z"/>'+''.join(hp(thing(k),x,188-(10 if k=='hat' else 0),s) for x,k,s in ((330,'phone',.95),(462,'hat',.86),(-10,'lamp',1),(140,'camera',1),(-250,'hat',.86),(-440,'phone',.95),(-640,'camera',1),(880,'camera',1),(1060,'hat',.86),(1240,'phone',.95),(1420,'lamp',1),(1620,'hat',.86)))+''.join(hp(snap(a,k),x,188) for x,a,k in ((604,-5,1),(690,4,0),(770,-3,1),(1530,4,0),(-820,-4,1),(-780,5,0))),212)
+bed=dstrip(no.river(),340)
+fruit=dstrip(''.join(no.P(no.LEAF if i%2 else '#7d8a3a',f'M{x} 60q{30*k} -44 64 {-20*k}q-20 34 -64 {20*k}Z') for i,(x,k) in enumerate((x,(-1)**i) for i,x in enumerate(range(-880,1800,54))))+no.L('M-900 64Q-450 40 0 64T900 64T1800 64',no.BROWN,8)+''.join(no.L(f'M{x} 58v26',no.BROWN,4)+no.C(x,112,34,no.ORANGE,f'stroke="{no.RUST}" stroke-width="3"')+no.L(f'M{x-20} 102q6 -14 18 -16','#ffd08a',5)+no.P(no.LEAF,f'M{x} 80q14 -16 32 -10q-12 14 -32 10Z') for x in range(-870,1800,88)),160)
+lights=dstrip(no.street()+hp(no.car(),440,326,.92),340)
+layers=bands([groves,works,bed,lights],{'christmas-is-a-lie':desk,'he-is-holy-gods':fruit})
+front=(f'<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>{no.DEFS}{no.orange_defs()}{onlib()[6:-7]}</defs>'+no.C(450,330,300,'url(#lm)')+no.C(560,300,46,'#fff3cc')+no.hills('#b5682a',400,5,54,640)+no.city(12,540,'#8a4a20',None,lo=60,hi=150)+hp(no.tower(0,'#6a3517',no.GLOW),450,540,.98)+no.city(3,540,'#4a2413',no.AMBER,lo=30,hi=92)
+  +''.join(hp(no.palm(h,s),x,560,k) for x,h,s,k in ((262,230,1,1.1),(318,170,4,1),(640,250,2,1.1),(-60,240,3,1.2),(60,180,5,1.1),(860,230,6,1.2),(990,190,7,1.1),(1180,240,8,1.2),(-300,230,9,1.2),(-460,180,2,1.1),(1360,190,3,1.1)))
+  +'<g class="sl">'+no.L(''.join(f'M-1200 {y}H2100' for y in range(-560,520,34)),no.INK,11,'opacity=".2"')+'</g>'
+  +f'<path fill="{no.BROWN}" d="M-1200 530H2100V642H-1200Z"/><path fill="{no.SEPIA}" d="M-1200 530H2100v16H-1200Z"/><path fill="{no.TAN}" d="M-1200 530H2100v5H-1200Z"/>'+hp(thing('hat'),328,578,1)+hp(thing('phone'),484,590,1.02)+hp(thing('lamp'),640,592,.98)+hp(thing('camera'),130,590,1.1)+hp(snap(-5,1),770,592,1.16)+hp(snap(4,0),862,594,1.16)+'</svg>')
+page('noir','family=Righteous&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#170d08;color:#24140b;font:400 17.500px/1.5 "Libre Caslon Text",Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:repeating-linear-gradient(#170d0833 0 11px,#0000 11px 34px),linear-gradient(#5e2c13,#c4742a 42%,#f4c06c 78%);text-align:center;padding:10.500svh 10px 0}
+.blind{position:absolute;inset:0 0 auto;height:8.500svh;background:repeating-linear-gradient(#e6c78f 0 7px,#b98a52 7px 9px,#3a2314 9px 11px);box-shadow:0 6px 0 #6d4626,0 8px 0 #f5e3bd,0 14px 20px #170d08aa}
+.scene{--k:min(66svh,660px);position:absolute;left:50%;bottom:-6px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(26.500vw,14.500svh)/.88 Righteous,"Broadway",sans-serif;letter-spacing:-.015em;color:#fbe9c4;text-shadow:.012em .012em 0 #8f3a18,.024em .024em 0 #8f3a18,.036em .036em 0 #8f3a18,.05em .05em 0 #170d08,.066em .066em 0 #170d08,.08em .08em .02em #170d08}h1 span{display:block}
+.say{position:relative;z-index:1;display:inline-block;background:#170d08;color:#f5e3bd;padding:7px 15px 8px;margin-top:2.400svh;font-size:clamp(13px,3.500vw,24px);line-height:1.3;border:1.500px solid #dd932c;outline:3px solid #170d08}.say p+p{font-size:14px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#8f3a18;--r:#dd932c}.l0{background:BLND,#f5e3bd}.l1{background:BLNL,#24140c;color:#f5e3bd;--h:#f8cd78}.l2{background:BLND,#dcb67a;--h:#6e2a10;--r:#8f3a18}.l3{background:BLNL,#170d08;color:#f5e3bd;--h:#f8cd78}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.l1 .in .st{background:#b5733a;box-shadow:0 0 0 100vw #b5733a}.l2 .in .st{background:#f5e3bd;box-shadow:0 0 0 100vw #f5e3bd}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(25px,7vw,32px)/1.06 Righteous,"Broadway",sans-serif;color:var(--h);margin:0 0 12px;padding-bottom:14px;text-wrap:balance;background:linear-gradient(var(--r) 0 0) 0 100%/110px 2px,linear-gradient(var(--r) 0 0) 0 calc(100% - 4px)/76px 2px,linear-gradient(var(--r) 0 0) 0 calc(100% - 8px)/42px 2px;background-repeat:no-repeat}
+.b>*+*{margin-top:12px}.cite{font-size:15.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:20.500px;line-height:1.32}.plain{text-align:center;font-size:18px;background:#f5e3bd;color:#24140b;padding:20px 18px 22px;margin:36px auto 8px;max-width:820px;border:7px solid #fff6df;box-shadow:0 7px 16px #00000088}.plain ul{text-align:left}
+#beware{background:#0f0805;color:#f5e3bd;border:3px solid #ff9a2e;border-radius:16px;box-shadow:0 0 22px #ff7a1e88,inset 0 0 22px #ff7a1e44;padding:24px 18px 28px;margin-top:46px}#beware h2{font-size:clamp(52px,17vw,160px);line-height:1;text-align:center;color:#fff0dc;background:none;margin:0 0 14px;padding:0;text-shadow:0 0 .05em #ff5a3a,0 0 .14em #ff5a3a,0 0 .34em #ff3a1e}#beware .c{text-align:center}
+footer{background:#170d08;border-top:3px solid #6d4626;color:#f5e3bd;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:18.500px}.cite{font-size:16.500px}h1{font-size:min(13vw,19svh);line-height:.98}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:.800svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 46px}#beware .b{max-width:46em;margin:auto}header{padding-top:9.500svh}.scene{--k:min(66svh,740px)}}
+'''.replace('BLND','repeating-linear-gradient(172deg,#6d46260f 0 26px,#0000 26px 60px)').replace('BLNL','repeating-linear-gradient(172deg,#f8cd7809 0 26px,#0000 26px 60px)'),f'<header>{front}<div class="blind"></div>{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 34. Clock tower (Daniel 2026-12-27: "please make a “back to the future” themed tract"): chrome lettering, lightning on a clock tower, two tracks of
+# fire. Our own art, nothing from the film; the time displays are blank, since no one knows the day (Mark 13:32). Drawings in tract_clock.py.
+import tract_clock as ck
+LIB={}
+CLOCKS,EIGHTIES=ck.clocks(),ck.eighties()
+tick=lambda i: once(lambda i,_:CLOCKS[i],i,'clock'); toy=lambda i: once(lambda i,_:EIGHTIES[i],i,'toy')
+dashes=dstrip(ck.panel(),340)
+ticks=dstrip(f'<path fill="#2f4590" d="M-900 0H1800V262H-900Z"/>'+''.join(f'<path fill="#3a529f" d="M{x} 0h26v262h-26Z"/>' for x in range(-900,1800,52))+ck.C(450,140,300,'url(#fl)','opacity=".5"')+f'<path fill="#6d3a1c" stroke="{ck.INK}" stroke-width="4" d="M-910 234H1810V258H-910Z"/>'+''.join(hp(tick(i%6),x,234,.96) for i,x in zip([3,4,5,0,1,2,3,4,5,0,2,1,4,3,5,0,1,2],range(-840,1800,152))),264)
+toys=dstrip(ck.L(''.join(f'M-900 {y}H1800' for y in (170,182,198,220)),'#e23d6b',3,'opacity=".7"')+ck.L(''.join(f'M{450+i*60} 160L{450+i*150} 240' for i in range(-24,25)),'#e23d6b',2,'opacity=".6"')+''.join(hp(toy(i),x,206,.92) for i,x in zip([1,2,4,0,1,5,3,2,0,1,4,5,3,1,2],range(-800,1800,176))),240)
+main_st=dstrip(ck.town(),340)
+trail=dstrip('<path fill="#0b0e1c" d="M-900 70H1800V182H-900Z"/>'+ck.L('M-900 72H1800',ck.STEEL,3)+ck.tongues(5,-900,104,1800,104,26,26,150)+ck.tongues(8,-900,168,1800,168,34,34,130),182)
+gone=dstrip(ck.road(),340)
+layers=bands([dashes,ticks,main_st,gone],{'christmas-is-a-lie':toys,'he-is-holy-gods':trail})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+ck.DEFS+onlib()[6:-7]+'</defs>'+ck.C(450,190,420,'url(#fl)','opacity=".8"')+ck.P('#1a2350',''.join(f'M{x} 566V{566-h}h{w}V566Z' for x,h,w in ((x,30+(x*13)%70,50+(x*7)%40) for x in range(-1200,2100,62))))
+  +ck.bolt(9,700,-520,450,142,8,6)+f'<path fill="#0d1022" d="M-1200 560H2100V642H-1200Z"/><path fill="{ck.STEEL}" d="M-1200 560H2100v3H-1200Z"/>'+''.join(ck.C(x,520,20,'#16264a')+ck.C(x-16,536,20,'#16264a')+ck.C(x+16,536,20,'#16264a')+ck.L(f'M{x} 560V540','#0d1022',6) for x in (214,686,140,760,60,850,-60,980,-240,1160))
+  +hp(ck.tower(),450,562,.79)+ck.C(450,142,46,'url(#fl)')+ck.tongues(2,268,640,405,572,26,7,20)+ck.tongues(3,632,640,495,572,26,7,20)+'</svg>')
+page('clock','family=Russo+One&family=Chakra+Petch:ital,wght@0,500;0,700;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#070a18;color:#dfe6f2;font:500 18px/1.42 "Chakra Petch",system-ui,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(60vmax 22vmax at 20% 0,#3d4f93,#0000),radial-gradient(70vmax 26vmax at 85% 8%,#4a5a9f,#0000),linear-gradient(#0c1230,#26357a 60%,#5a5aa8 90%);text-align:center;padding:5svh 10px 0}
+.scene{--k:min(66svh,660px);position:absolute;left:50%;bottom:-6px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(25vw,14svh)/.94 "Russo One",Impact,sans-serif;letter-spacing:-.01em;filter:drop-shadow(0 .025em 0 #070a18) drop-shadow(0 .03em .05em #070a18)}h1 span{display:block;color:#dfe6f2;background:linear-gradient(#fff 14%,#8fb0e8 34%,#eaf2ff 49%,#1c2a63 51%,#7a3f7e 62%,#ff8a3e 76%,#ffe08a 88%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;-webkit-text-stroke:.018em #fff}
+.say{position:relative;z-index:1;display:inline-block;background:#05070f;color:#ffb52e;--b:#ffcf6a;padding:8px 14px 9px;margin-top:2.200svh;font-size:clamp(14px,3.950vw,25px);line-height:1.25;border:3px solid #a9b8dc;border-radius:8px;box-shadow:0 0 0 2px #070a18,0 0 20px #ffb52e55}.say p+p{font-size:14.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#ffb52e;--b:#fff}.l0{background:#141a30}.l1{background:linear-gradient(90deg,#fff3,#fff0 20%,#fff4 45%,#fff0 70%,#fff3),#d3dbea;color:#0d1230;--h:#1f3a94;--b:#070a18}.l2{background:linear-gradient(#ffd992,#ffc37a);color:#1d1230;--h:#8a1f4a;--b:#1d1230}.l3{background:#070a18}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.l1 .in .st{background:#1a1440;box-shadow:0 0 0 100vw #1a1440}.l2 .in .st,.l3>.st{background:#141a40;box-shadow:0 0 0 100vw #141a40}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(23px,6.400vw,29px)/1.1 "Russo One",Impact,sans-serif;color:var(--h);margin:0 0 12px;padding-bottom:13px;text-wrap:balance;background:linear-gradient(90deg,#ff3b30 28px,#0000 28px 36px,#12b84a 36px 64px,#0000 64px 72px,#ff9f12 72px 100px,#0000 100px) 0 100%/100% 5px no-repeat}
+.b>*+*{margin-top:12px}.cite{font-size:16px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.28}.plain{text-align:center;font-size:18.500px;background:#05070f;color:#6dffa0;--b:#b6ffcf;padding:20px 18px 22px;margin:36px auto 8px;max-width:820px;border:5px solid #8e9ab4;border-radius:12px;box-shadow:0 0 0 2px #070a18,inset 0 0 26px #3dff7a22}.plain ul{text-align:left}
+#beware{background:#0a0508;color:#f6dfe0;border:5px solid #8e9ab4;border-radius:14px;box-shadow:0 0 0 2px #000,inset 0 0 40px #ff3b3033;padding:22px 16px 28px;margin-top:46px}#beware h2{font-size:clamp(50px,15.500vw,150px);line-height:1;text-align:center;color:#ff4a3e;background:none;margin:0 0 14px;padding:0;text-shadow:0 0 .18em #ff3b30aa}#beware .c{text-align:center}
+footer{background:#070a18;border-top:3px solid #5b6fae;color:#dfe6f2;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19px}.cite{font-size:17px}h1{font-size:min(12vw,19svh);line-height:1}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:.600svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 46px}#beware .b{max-width:48em;margin:auto}header{padding-top:3svh}.scene{--k:min(70svh,760px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 35. City of bats (Daniel 2026-12-27: "please make a “batman” themed tract"): a dark city of pointed towers in the rain, the title in a searchlight's
+# beam on the clouds, and real bats. Our own art, no emblem. Drawings in tract_bats.py.
+import tract_bats as bt
+LIB={}
+perch=dstrip(bt.heights(),340)
+lane=dstrip(bt.alley(),340)
+asleep=dstrip(f'<path fill="{bt.NIGHT}" d="M-900 0H1800V180H-900Z"/>'+bt.L(''.join(f'M{x} {y}h40' for y in range(30,180,26) for x in range(-890+(y*3)%60,1800,120)),'#17222e',4)+f'<path fill="#33434f" stroke="{bt.INK}" stroke-width="3" d="M-910 -6H1810V22H-910Z"/>'+''.join(hp(once(bt.hung),x,22,1+(i*7%5)*.05) for i,x in enumerate(range(-880,1800,67)) if i%7!=3)+hp(once(bt.bat,.5),1080,110,.8)+hp(once(bt.bat,.5),-300,112,.8),180)
+span_=dstrip(bt.bridge(),340)
+moon=dstrip('<path fill="url(#ni)" d="M-900 -140H1800V200H-900Z"/>'+bt.C(560,86,62,'url(#mo)')+hp(once(bt.bat,-.4),392,128,.84)+hp(once(bt.bat,.7),292,64,.56)+hp(once(bt.bat,.1),606,140,.5)+hp(once(bt.bat,.7),492,50,.4)+''.join(hp(once(bt.bat,k),x,y,s) for x,y,s,k in ((90,130,.7,.4),(810,80,.6,-.6),(980,140,.8,.7),(-140,70,.7,-.4),(-400,130,.8,.1),(-690,80,.6,.7),(1240,70,.6,.1),(1520,130,.75,-.6)))+bt.flock(3,40,-880,1780,14,180,.3,.7),200)
+out=dstrip(bt.cave(),340)
+layers=bands([perch,lane,span_,out],{'christmas-is-a-lie':asleep,'he-is-holy-gods':moon})
+front=('<div class="beam"></div><svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+bt.DEFS+onlib()[6:-7]+'</defs>'+'<path fill="url(#bm)" d="M414 470L-240 -740H1140L486 470Z" opacity=".34"/>'+bt.skyline(3,600,'#2c4152',150,330,-1200,2100,0,'#1f2e3a')+'<path fill="url(#mi)" d="M-1200 330H2100V642H-1200Z"/>'+bt.skyline(17,642,'#17242f',110,240,-1200,2100)
+  +f'<path fill="url(#st)" stroke="{bt.INK}" stroke-width="4" d="M330 642V566H570V642Z"/><path fill="#33434f" stroke="{bt.INK}" stroke-width="4" d="M314 566V550H586V566Z"/>'+hp(bt.searchlight(),450,550,1)+''.join(hp(once(bt.bat,k),x,y,s) for x,y,s,k in ((300,300,.86,.6),(602,352,.7,-.4),(566,214,.52,.2),(330,420,.42,-.7),(130,330,.8,.1),(790,280,.9,.7),(980,400,.7,-.4),(-40,260,.7,-.7)))+bt.flock(9,30,-700,1600,170,440,.3,.7)
+  +hp(bt.gargoyle(),40,644,1.2)+hp(bt.gargoyle(),860,644,1.2,-1)+bt.rain(8,420,-1100,2000,-330,630)+'</svg>')
+clouds='''url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='500'%3E%3Cfilter id='n' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006 .014' numOctaves='5' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .53 0 0 0 0 .58 2.6 0 0 0 -1.05'/%3E%3C/filter%3E%3Crect width='900' height='500' filter='url(%23n)'/%3E%3C/svg%3E")'''
+page('bats','family=Germania+One&family=Grenze:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#05070b;color:#dfe6dc;font:500 20.500px/1.36 Grenze,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#0a0f1600 40%,#1b2a37 80%),CLOUDS 50% 0,#0e151d;text-align:center;padding:6.500svh 8px 0}
+.beam{position:absolute;left:50%;top:1.500svh;width:min(104vw,86svh);height:45svh;margin-left:calc(min(104vw,86svh)*-.5);border-radius:50%;background:CLOUDS 50% 0/700px,radial-gradient(closest-side,#fdfdf0,#f3f4dc 72%,#dfe3c6 90%,#dfe3c600);background-blend-mode:soft-light;box-shadow:0 0 90px #f3efc966}
+.scene{--k:min(66svh,660px);position:absolute;left:50%;bottom:-6px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(29vw,15.500svh)/.84 "Germania One",Impact,sans-serif;letter-spacing:-.01em;color:#0b1016}h1 span{display:block}
+.say{position:relative;z-index:1;color:#0b1016;--b:#0b1016;margin:1.600svh auto 0;font-size:clamp(15px,4.200vw,27px);line-height:1.12}.say p+p{font-size:16px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#f3efc9;--b:#fff;--r:#8a3324}.l0{background:#17222e}.l1{background:#d5ddd6;color:#0e151d;--h:#16242f;--b:#05070b}.l2{background:#2a3a49}.l3{background:#0a0e13}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:6px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(28px,7.800vw,35px)/1.02 "Germania One",Impact,sans-serif;color:var(--h);margin:0 0 12px;padding-bottom:16px;text-wrap:balance;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='11'%3E%3Cpath fill='%23GG' d='M0 0H22V2C16 2 11 5 11 11C11 5 6 2 0 2Z'/%3E%3C/svg%3E") 0 100%/22px 11px repeat-x}
+.b>*+*{margin-top:11px}.cite{font-size:18.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:24px;line-height:1.24}.plain{text-align:center;font-size:21.500px;background:#f0f2de;color:#0b1016;--b:#0b1016;padding:24px 22px 26px;margin:36px auto 8px;max-width:820px;border-radius:50px/28px;box-shadow:0 0 34px #f3efc966}.plain ul{text-align:left}
+#beware{background:#05070b;color:#dfe6dc;border:3px solid #51626f;outline:1px solid #51626f;outline-offset:5px;padding:24px 18px 28px;margin-top:50px}#beware h2{font-size:clamp(64px,21vw,190px);line-height:.95;text-align:center;color:#f3efc9;background:none;margin:0 0 12px;padding:0;text-shadow:0 0 .3em #f3efc955}#beware .c{text-align:center}
+footer{background:#05070b;border-top:3px solid #33434f;color:#dfe6dc;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:19px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:22px}.cite{font-size:19.500px}header{padding-top:5svh}.beam{width:min(96vw,150svh);height:42svh;margin-left:calc(min(96vw,150svh)*-.5)}h1{font-size:min(14vw,23svh);line-height:.95}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:0}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 46px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(66svh,740px)}}
+'''.replace('CLOUDS',clouds).replace('GG','6d7f8a'),f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 36. Stripes (Daniel 2026-12-27: "please make a “beetlejuice (film)” themed tract"): crooked stripes, a leaning house, sickly green and purple.
+# Our own art, nothing from the film, and no ghosts (Hebrews 9:27). Drawings in tract_stripes.py.
+import tract_stripes as ss
+LIB={}
+worms=dstrip(ss.desert(),340)
+queue=dstrip(ss.waiting(),340)
+stubs=dstrip(hp(ss.warp(6,2700,190,54,ss.PLUM,'#3a1a5a',14),-900,0)+ss.tickets(),190)
+knoll=dstrip(ss.hill(),340)
+curls=dstrip(hp(ss.warp(8,2700,160,60,sway=14),-900,0)+''.join(ss.C(x,80,60,(ss.SLIME,ss.VIOLET)[i%2],f'stroke="{ss.INK}" stroke-width="5"')+hp(once(ss.swirl,50,3,ss.PAPER,8,(-1)**i),x,80) for i,x in enumerate(range(-810,1800,180))),160)
+yard=dstrip(ss.graves(),340)
+layers=bands([worms,queue,knoll,yard],{'christmas-is-a-lie':stubs,'he-is-holy-gods':curls})
+front=('<svg class="wall" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+ss.warp(5,1600,900,25,sway=17)+'</svg><svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+ss.DEFS+onlib()[6:-7]+'</defs>'
+  +ss.C(450,380,350,'url(#gg)')+ss.C(450,400,262,ss.PLUM,f'stroke="{ss.INK}" stroke-width="9"')+ss.C(450,400,232,ss.VIOLET)+ss.C(560,300,62,'#e9f7b0')+hp(ss.tree(300,4),286,612,1)+hp(ss.tree(280,7),636,612,1,-1)
+  +f'<path fill="{ss.MOSS}" stroke="{ss.INK}" stroke-width="7" d="M-1200 660V610Q-300 572 160 590C300 590 340 552 440 552S610 590 740 592Q1300 572 2100 610V660Z"/>'+hp(ss.house(),446,556,.88)+ss.L('M446 572C470 590 420 604 446 646',ss.BONE,22)+''.join(hp(ss.tree(h,s),x,606,1.2,k) for x,h,s,k in ((-20,230,2,1),(900,240,5,-1),(-330,250,6,-1),(1230,230,3,1)))+'</svg>')
+page('stripes','family=Londrina+Solid:wght@900&family=Bitter:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#0b080f;color:#0b080f;font:500 17.500px/1.48 Bitter,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#f3f0e2;text-align:center;padding:4svh 10px 0}
+.wall{position:absolute;inset:0;width:100%;height:100%}.scene{--k:min(60svh,600px);position:absolute;left:50%;bottom:-6px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;display:inline-block;font:900 min(31vw,16.500svh)/.84 "Londrina Solid",Impact,sans-serif;color:#9be22d;-webkit-text-stroke:.09em #0b080f;paint-order:stroke fill;padding:.1em .22em .12em;text-shadow:.03em .045em 0 #0b080f}h1::before{content:"";position:absolute;inset:0;z-index:-1;background:#5b2a86;border:7px solid #0b080f;border-radius:6px;clip-path:none;transform:rotate(-2deg) skewX(-5deg)}h1 span{display:block}h1 span:first-child{transform:rotate(-3deg)}h1 span:last-child{transform:rotate(2deg)}
+.say{position:relative;z-index:1;display:table;margin:2.600svh auto 0;background:#f3f0e2;color:#0b080f;--b:#0b080f;border:5px solid #0b080f;padding:6px 13px 8px;font-size:clamp(13.500px,3.720vw,24px);line-height:1.25;transform:rotate(1.500deg)}.say p+p{font-size:14px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#0b080f;--b:#0b080f}.l0{background:#2a1240;color:#f3f0e2;--h:#9be22d;--b:#fff}.l1{background:#f3f0e2;--h:#5b2a86}.l2{background:#bfe06a}.l3{background:#0b080f;color:#f3f0e2;--h:#9be22d;--b:#fff}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}.st+.in,.lay>.st{border-bottom:0}
+.lay>.st{box-shadow:0 6px 0 #0b080f}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:10px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:900 clamp(29px,8.200vw,38px)/.98 "Londrina Solid",Impact,sans-serif;letter-spacing:.01em;color:var(--h);margin:0 0 12px;padding-bottom:17px;text-wrap:balance;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='11'%3E%3Cpath fill='%23f3f0e2' stroke='%230b080f' stroke-width='2' d='M1 2H71V9H1Z'/%3E%3Cpath fill='%230b080f' d='M8 1L16 1L12 10H5ZM24 1H33L28 10H20ZM42 1H49L46 10H37ZM58 1H66L61 10H53Z'/%3E%3C/svg%3E") 0 100%/144px 11px no-repeat;background-size:72px 11px;background-repeat:repeat-x}
+.b>*+*{margin-top:12px}.cite{font-size:15.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:20.500px;line-height:1.3}.plain{text-align:center;font-size:18px;background:#9be22d;color:#0b080f;--b:#0b080f;border:6px solid #0b080f;padding:18px 18px 20px;margin:38px auto 10px;max-width:820px;transform:rotate(-1deg)}.plain ul{text-align:left}
+#beware{background:#5b2a86;color:#fff;--b:#d6ff7a;border:14px solid #0b080f;border-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Crect width='90' height='90' fill='%23f3f0e2'/%3E%3Cpath fill='%230b080f' d='M0 0H15V15H0ZM30 0H45V90H30ZM60 0H75V90H60ZM0 30H90V45H0ZM0 60H90V75H0Z'/%3E%3Cpath fill='%235b2a86' d='M15 15H75V75H15Z'/%3E%3C/svg%3E") 15 round;padding:18px 12px 24px;margin-top:46px}#beware h2{font-size:clamp(66px,22vw,190px);line-height:.9;text-align:center;color:#9be22d;-webkit-text-stroke:.09em #0b080f;paint-order:stroke fill;background:none;margin:0 0 12px;padding:0}#beware .c{text-align:center}
+footer{background:#0b080f;color:#f3f0e2;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:18.500px}.cite{font-size:16.500px}header{padding-top:3svh}h1{font-size:min(15vw,24svh);line-height:.9}h1 span{display:inline-block;padding:0 .1em}.say{margin-top:1.600svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:28px 50px 40px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(60svh,680px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 37. Bowling alley (Daniel 2026-12-27: "please make a “the big lebowski” themed tract"): starbursts, polished lanes, pins going down, a patterned rug.
+# Our own art, nothing from the film; no drink and no drugs. Drawings in tract_lanes.py.
+import tract_lanes as ln
+LIB={}
+strike=dstrip(ln.strike(),340)
+balls=dstrip(ln.ret(),340)
+sheets=dstrip(ln.score(),190)
+carpet=dstrip(ln.rug(),340)
+hired=dstrip(ln.shoes(),190)
+lanes=dstrip(ln.alley(),340)
+layers=bands([strike,balls,carpet,lanes],{'christmas-is-a-lie':sheets,'he-is-holy-gods':hired})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+ln.DEFS+onlib()[6:-7]+'</defs>'
+  +''.join(hp(ln.star(r,16,c,h),x,y) for x,y,r,c,h in ((300,-420,74,ln.GOLD,ln.ORANGE),(640,-330,60,ln.SEA,ln.CREAM),(270,-60,54,ln.ORANGE,ln.GOLD),(610,40,70,ln.GOLD,ln.RED),(420,-250,40,ln.ORANGE,ln.CREAM),(330,120,42,ln.SEA,ln.GOLD),(60,20,84,ln.GOLD,ln.ORANGE),(900,-20,90,ln.ORANGE,ln.GOLD),(-170,-150,70,ln.SEA,ln.CREAM),(-330,60,86,ln.GOLD,ln.RED),(1130,90,64,ln.SEA,ln.CREAM),(1300,-80,92,ln.GOLD,ln.ORANGE),(-600,-40,80,ln.ORANGE,ln.GOLD),(1560,50,80,ln.GOLD,ln.RED),(1010,-300,60,ln.GOLD,ln.ORANGE),(-60,-330,66,ln.ORANGE,ln.CREAM)))
+  +ln.R(-1200,196,3300,16,ln.GOLD)+ln.R(-1200,212,3300,110,'#120c0a')+ln.floor(318,650,250,620,6)+''.join(ln.rack10(1.12,450+k*250,346) for k in range(-6,7))+''.join(ln.R(450+(k-.5)*250-13,212,26,112,ln.TEAL) for k in range(-6,8))
+  +'<ellipse cx="520" cy="596" rx="86" ry="14" opacity=".4"/>'+hp(ln.ball(84,ln.TEAL,3),508,520)+'</svg>')
+page('lanes','family=Shrikhand&family=Jost:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#14535a;color:#1d1512;font:400 18px/1.48 Jost,Arial,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#0d3a40,#1f6e70 70%);text-align:center;padding:4svh 8px 0}
+.scene{--k:min(56svh,580px);position:absolute;left:50%;bottom:-4px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;display:inline-block;font:400 min(19.800vw,13.500svh)/.92 Shrikhand,Georgia,serif;color:#fbeccb;background:#d5342a;border:6px solid #1d1512;box-shadow:0 0 0 6px #f4b63c,0 0 0 11px #1d1512,8px 18px 0 6px rgba(0,0,0,.35);border-radius:46% 46% 46% 46%/34%;padding:.24em .42em .3em;transform:rotate(-4deg);text-shadow:.045em .055em 0 #1d1512}h1 span{display:block}
+.say{position:relative;z-index:1;display:table;margin:4.600svh auto 0;background:#fbeccb;--b:#6e1f24;border:4px solid #1d1512;border-radius:12px;padding:7px 14px 8px;font-size:clamp(14px,4vw,25px);line-height:1.25}.say p+p{font-size:15px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#b5421f;--b:#1d1512}.l0{background:#fbeccb}.l1{background:#14535a;color:#fbeccb;--h:#f4b63c;--b:#fff}.l2{background:#f7d9a0;--h:#6e1f24}.l3{background:#6e1f24;color:#fbeccb;--h:#f4b63c;--b:#fff}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.lay>.st{box-shadow:0 7px 0 #f4b63c}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:10px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(23px,6.400vw,30px)/1.12 Shrikhand,Georgia,serif;color:var(--h);margin:0 0 12px;text-wrap:balance}h2::after{content:"";display:block;height:12px;margin-top:9px;background:radial-gradient(circle at 7px 6px,#d5342a 5px,transparent 5.500px),linear-gradient(currentColor,currentColor) 20px 5px/86px 3px no-repeat;background-repeat:no-repeat}
+.b>*+*{margin-top:12px}.cite{font-size:16px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.3}.plain{text-align:center;font-size:18.500px;background:#fffaea;color:#1d1512;--b:#1d1512;border:4px solid #1d1512;outline:5px solid #ee7d2b;border-radius:14px;padding:20px 18px;margin:42px auto 12px;max-width:820px}.plain ul{text-align:left}
+#beware{background:#1d1512;color:#fbeccb;--b:#f4b63c;border:7px dotted #f4b63c;border-radius:26px;outline:9px solid #d5342a;padding:20px 16px 26px;margin:56px 6px 10px}#beware h2{font-size:clamp(48px,15.600vw,140px);line-height:1;text-align:center;color:#ee7d2b;text-shadow:.04em .05em 0 #6e1f24;margin:0 0 14px}#beware h2::after{content:none}#beware .c{text-align:center}
+footer{background:#1d1512;color:#fbeccb;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19px}.cite{font-size:17px}h1{font-size:min(9.400vw,18svh);padding:.2em .6em .26em}h1 span{display:inline-block;padding:0 .12em}.say{margin-top:3.400svh}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:28px 50px 40px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(58svh,660px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 38. Ducts (Daniel 2026-12-27: "please make a “brazil (film)” themed tract"): a gray office state of ducts, tubes and stamped forms, one patch of sky.
+# Our own art, nothing from the film. Drawings in tract_ducts.py.
+import tract_ducts as du
+LIB={}
+rows=dstrip(du.office(),340)
+pipes=dstrip(du.ducts(),340)
+triplicate=dstrip(du.forms(),190)
+papers=dstrip(du.files(),340)
+post=dstrip(du.tubes(),190)
+open_sky=dstrip(du.sky(),340)
+layers=bands([rows,pipes,papers,open_sky],{'christmas-is-a-lie':triplicate,'he-is-holy-gods':post})
+front=('<svg class="wall" viewBox="-350 0 1600 900" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><defs>'+du.DEFS+onlib()[6:-7]+'</defs>'+du.well(900)+'</svg><svg class="scene" viewBox="0 0 900 440" aria-hidden="true">'
+  +''.join(du.duct(d,w,c) for d,w,c in (('M-1300 60H120C230 60 250 160 250 240V460',78,du.STONE),('M2200 90H790C690 90 660 180 660 260V460',78,du.PALE),('M-1300 210H40C110 210 120 300 120 460',60,du.MOSS),('M2200 240H880C800 240 790 320 790 460',60,du.STONE)))
+  +''.join(du.collar(*q) for q in ((60,60,90,86),(250,270,0,86),(860,90,90,86),(660,290,0,86),(-300,60,90,86),(1240,90,90,86)))+hp(du.gauge(40,40),668,196)+hp(du.gauge(32,-60),236,190)
+  +du.R(-1300,372,3500,80,'#6e7a74')+du.L('M-1300 372H2200',du.INK,6)+du.R(-1300,362,3500,18,du.PALE)+du.L('M-1300 360H2200M-1300 381H2200',du.INK,5)+''.join(hp(du.form(du.PAPER,k,i),x,250+i*3%7,.68) for i,(x,k) in enumerate(((-60,1),(-230,0),(960,1),(1150,0),(-520,1),(1420,1))))+hp(du.machine(1),450,362,2.05)+'</svg>')
+page('ducts','family=Saira+Stencil+One&family=Zilla+Slab:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#2c3538;color:#14181a;font:400 18.500px/1.47 "Zilla Slab",Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:700;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#39464a;text-align:center;padding:4svh 8px 0}
+.wall{position:absolute;inset:0;width:100%;height:100%}.scene{--k:min(40svh,400px);position:absolute;left:50%;bottom:-3px;height:var(--k);width:calc(var(--k)*2.0455);margin-left:calc(var(--k)*-1.0227);overflow:visible}
+h1{position:relative;z-index:1;display:inline-block;font:400 min(25.500vw,14.500svh)/.96 "Saira Stencil One",Impact,sans-serif;color:#a8322a;background:radial-gradient(circle at 14px 14px,#14181a 5px,transparent 6px),radial-gradient(circle at calc(100% - 14px) 14px,#14181a 5px,transparent 6px),radial-gradient(circle at 14px calc(100% - 14px),#14181a 5px,transparent 6px),radial-gradient(circle at calc(100% - 14px) calc(100% - 14px),#14181a 5px,transparent 6px),#ece6d2;border:5px solid #14181a;outline:7px solid #7d8b89;padding:.12em .2em .14em}h1 span{display:block}
+.say{position:relative;z-index:1;display:table;margin:3.400svh auto 0;background:#ece6d2;--b:#14181a;border:3px solid #14181a;padding:7px 13px 8px;font-size:clamp(14px,4.100vw,25px);line-height:1.25}.say p+p{font-size:15.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#a8322a;--b:#14181a}.l0{background:#ece6d2}.l1{background:#2c3538;color:#e2e6dc;--h:#e2c27c;--b:#fff}.l2{background:#c9d2c4;--h:#8c261f}.l3{background:#d8f0fa;--h:#1d5f92}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.lay>.st{box-shadow:0 5px 0 #14181a}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:12px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(24px,6.600vw,31px)/1.06 "Saira Stencil One",Impact,sans-serif;color:var(--h);margin:0 0 12px;padding:9px 0 8px;border-top:3px solid currentColor;border-bottom:1.500px solid currentColor;text-wrap:balance}
+.b>*+*{margin-top:12px}.cite{font-size:16.500px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.3}.plain{text-align:center;font-size:19px;background:#ece6d2;color:#14181a;--b:#a8322a;border:3px solid #14181a;box-shadow:7px 7px 0 -1px #c3d6de,7px 7px 0 2px #14181a,14px 14px 0 -1px #e4b9b4,14px 14px 0 2px #14181a;padding:20px 18px;margin:40px 14px 26px 0;max-width:820px}.plain ul{text-align:left}
+#beware{background:#ece6d2;color:#14181a;--b:#a8322a;border:4px solid #14181a;outline:9px solid #b08a45;padding:14px 16px 26px;margin:60px 9px 14px;box-shadow:0 0 0 12px #14181a}#beware h2{font-size:clamp(46px,14.800vw,150px);line-height:1;text-align:center;border:8px double #a8322a;color:#a8322a;margin:8px 0 18px;padding:6px 0;transform:rotate(-2deg)}#beware .c{text-align:center}
+footer{background:#14181a;color:#e2e6dc;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17.500px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19.500px}.cite{font-size:17.500px}h1{font-size:min(12vw,21svh)}h1 span{display:inline-block;padding:0 .12em}.say{margin-top:3svh}.plain{margin:44px auto 34px}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:28px 50px 40px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(48svh,520px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 39. Desert road (Daniel 2026-12-27: "please make a “fear and loathing in las vegas” themed tract"): a red convertible, bats in a blazing sky, melting neon,
+# a casino carpet, thrown ink. Our own art, nothing from the film, book or its drawings; no drink and no drugs. Drawings in tract_desert.py.
+import tract_desert as ds
+LIB={}
+hiway=dstrip(ds.road(),340)
+melt=dstrip(ds.neon(),340)
+table=dstrip(ds.dice(),190)
+whirl=dstrip(ds.carpet(),340)
+crawl=dstrip(ds.lizards(),190)
+sundown=dstrip(ds.end(),340)
+layers=bands([melt,whirl,hiway,sundown],{'christmas-is-a-lie':table,'he-is-holy-gods':crawl})
+bats_=''.join(hp(ds.bat(s),x,y) for x,y,s in ((300,96,.62),(620,60,.74),(560,150,.5),(286,210,.46),(640,232,.56),(80,60,.9),(860,120,.8),(-160,140,1),(1080,60,1),(-420,60,.8),(1330,150,.8),(1560,70,1),(-680,150,1)))
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+ds.DEFS+onlib()[6:-7]+'</defs>'+''.join(ds.P(ds.SUN,f'M450 300L{ds.f(450+2600*math.cos(a))} {ds.f(300+2600*math.sin(a))}L{ds.f(450+2600*math.cos(a+.11))} {ds.f(300+2600*math.sin(a+.11))}Z').replace('/>',' opacity=".5"/>') for a in [-math.pi+i*.224 for i in range(15)])
+  +ds.C(450,300,150,ds.WHITE)+ds.P(ds.PLUM,'M-1200 316L-900 250L-700 312L-380 262L-60 316H190L250 268L340 274L380 316H560L640 256L720 262L790 316L1100 250L1400 316L1700 256L2100 316V350H-1200Z')+ds.R(-1200,312,3300,340,ds.SAND)+bats_
+  +''.join(hp(ds.cactus(h),x,y) for x,y,h in ((262,392,130),(668,372,110),(20,440,190),(930,430,180),(-300,390,150),(-560,440,190),(1230,390,150),(1500,440,200)))
+  +ds.P(ds.INK,'M-1200 440Q-800 380 -400 436T300 428T900 424T1500 440T2100 420V652H-1200Z')+ds.P(ds.SUN,''.join(f'M{x} {588+(12 if i%2 else -6)}l84 {-10 if i%2 else 10}v15l-84 {10 if i%2 else -10}Z' for i,x in enumerate(range(-1200,2100,168))))
+  +hp(ds.L('M190 -20h90M186 -44h150M194 -66h80',ds.WHITE,6),452,560)+hp(ds.car(),446,556,1.2)+hp(ds.splat(18,3),256,300)+hp(ds.splat(26,8),640,300)+'</svg>')
+page('desert','family=Knewave&family=Sansita:ital,wght@0,400;0,800;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#ff7a1a;color:#120d14;font:400 18px/1.46 Sansita,Georgia,serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#e8281e,#ff7a1a 40%,#ffd84a 72%);text-align:center;padding:3.500svh 6px 0}
+.scene{--k:min(66svh,640px);position:absolute;left:50%;bottom:-4px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;display:inline-block;font:400 min(27vw,16svh)/.92 Knewave,Impact,sans-serif;color:#fff8e4;-webkit-text-stroke:.13em #120d14;paint-order:stroke fill;transform:rotate(-5deg);padding:.05em .1em}h1 span{display:block}h1 span:last-child{transform:translateX(.08em) rotate(2deg)}
+.say{position:relative;z-index:1;display:table;margin:2svh auto 0;background:#120d14;color:#fff8e4;--b:#ffc928;padding:8px 16px 9px;font-size:clamp(14px,4.100vw,26px);line-height:1.25;clip-path:polygon(0 8%,4% 0,30% 5%,61% 0,97% 4%,100% 12%,98.500% 55%,100% 94%,70% 97%,38% 100%,3% 96%,1.500% 52%)}.say p+p{font-size:15px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#e8281e;--b:#120d14}.l0{background:#1c0a2a;color:#fff8e4;--h:#ff6aa6;--b:#ffc928}.l1{background:#ffc928;--h:#b3150d}.l2{background:#fff8e4;--h:#0b7f7b}.l3{background:#120d14;color:#fff8e4;--h:#ffc928;--b:#ff9a4a}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.lay>.st{box-shadow:0 7px 0 #120d14}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:12px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(27px,7.600vw,36px)/1.02 Knewave,Impact,sans-serif;color:var(--h);margin:0 0 12px;text-wrap:balance;transform:rotate(-1.500deg);transform-origin:0 100%}h2::after{content:"";display:block;width:150px;height:9px;margin-top:8px;background:currentColor;clip-path:polygon(0 60%,14% 10%,46% 34%,72% 0,100% 40%,78% 62%,52% 52%,30% 100%,8% 72%)}
+.b>*+*{margin-top:12px}.cite{font-size:16px;margin-top:3px}ul{padding-left:20px}.big{font-size:21px;line-height:1.3}.plain{text-align:center;font-size:19px;background:#fff8e4;color:#120d14;--b:#b3150d;padding:28px 24px;margin:36px auto 10px;max-width:820px;clip-path:polygon(0 3%,9% 0,27% 3%,50% 0,78% 4%,100% 0,98% 30%,100% 62%,97.500% 100%,70% 97%,44% 100%,18% 97%,1% 100%,2.500% 60%)}.plain ul{text-align:left}
+#beware{background:#e8281e;color:#fff;--b:#ffe07a;padding:32px 24px 38px;margin:48px -4px 6px;clip-path:polygon(0 2%,8% 0,22% 2%,43% 0,66% 2.500%,84% 0,100% 2%,98% 22%,100% 47%,97.500% 71%,100% 98%,81% 100%,60% 97.500%,37% 100%,14% 98%,0 100%,2.500% 66%,0 38%)}#beware h2{font-size:clamp(64px,21vw,190px);line-height:.95;text-align:center;color:#ffc928;-webkit-text-stroke:.12em #120d14;paint-order:stroke fill;transform:rotate(-4deg);transform-origin:50% 50%;margin:0 0 16px}#beware h2::after{content:none}#beware .c{text-align:center}
+footer{background:#120d14;color:#fff8e4;--b:#ffc928;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:17px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:19px}.cite{font-size:17px}h1{font-size:min(15vw,25svh)}h1 span{display:inline-block!important;padding:0 .1em}.say{margin-top:1svh}.st{width:1100px;margin-left:calc(50% - 550px)}h1{transform:rotate(-3deg)}#beware{padding:44px 70px 54px}#beware h2{font-size:150px;margin-bottom:34px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(66svh,700px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# ---- 40. Slime (Daniel 2026-12-27: "please make a “ghostbusters” themed tract"): an old fire station at night, green slime, two beams, a storm over a tower.
+# Our own art, nothing from the film, no ghosts and no men with gadgets: it is Christ who casts out demons. Drawings in tract_slime.py.
+import tract_slime as sm
+LIB={}
+row=dstrip(sm.street(),340)
+river=dstrip(sm.under(),340)
+rays=dstrip(sm.beams(),190)
+cards_=dstrip(sm.drawers(),340)
+taxis=dstrip(sm.cabs(),190)
+squall=dstrip(sm.storm(),340)
+layers=bands([river,cards_,row,squall],{'christmas-is-a-lie':rays,'he-is-holy-gods':taxis})
+front=('<svg class="drip" viewBox="0 0 900 200" aria-hidden="true">'+sm.slime(-1300,2200,30,17,14,86,40,-300)+'</svg><svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+sm.DEFS+onlib()[6:-7]+'</defs>'+sm.C(640,70,58,sm.PAPER)+sm.city(560,x0=-1300,x1=2200,lo=180,hi=380,seed=5)
+  +''.join(hp(sm.house(w,h,c,i),x,600,1.3) for i,(x,w,h,c) in enumerate(((96,134,262,'#6a4436'),(630,128,282,'#7a4a3a'),(800,130,240,'#5a3a40'),(974,130,290,'#6a4436'),(1148,140,250,'#7a4a3a'),(1334,130,280,'#5a3a40'),(1508,150,250,'#6a4436'),(1708,140,290,'#7a4a3a'),(-82,132,290,'#7a4a3a'),(-262,134,246,'#5a3a40'),(-444,136,286,'#6a4436'),(-628,136,250,'#7a4a3a'),(-812,136,288,'#5a3a40'),(-1000,140,250,'#6a4436'))))
+  +hp(sm.station(),450,600,1.3)+sm.R(-1300,598,3500,50,'#23253a')+sm.L('M-1300 598H2200',sm.INK,5)+''.join(hp(sm.lamp(170),x,622,1.35) for x in (-40,-420,-800,930,1310,1690))+f'<g transform="translate(450 {600-1.3*334:.0f}) scale(1.3)">{sm.slime(-150,150,4,8,18,92,25,-8)}</g></svg>')
+page('slime','family=Bungee&family=Titan+One&family=Chivo:ital,wght@0,400;0,800;1,400&family=Frank+Ruhl+Libre:wght@700','''
+body{background:#0c0d16;color:#0c0d16;font:400 17px/1.5 Chivo,Arial,sans-serif}[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:800;color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;background:linear-gradient(#0c0d16,#3a3f86 80%);text-align:center;padding:15svh 6px 0}
+.drip{--k:min(16svh,150px);position:absolute;left:50%;top:0;height:var(--k);width:calc(var(--k)*4.5);margin-left:calc(var(--k)*-2.25);overflow:visible}
+.scene{--k:min(54svh,540px);position:absolute;left:50%;bottom:-4px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1;font:400 min(25.500vw,13.500svh)/.9 Bungee,Impact,sans-serif;letter-spacing:-.02em;color:#fff;-webkit-text-stroke:.12em #0c0d16;paint-order:stroke fill;text-shadow:.05em .075em 0 #c8281e}h1 span{display:block}
+.say{position:relative;z-index:1;display:table;margin:2svh auto 0;background:#ffdf7a;--b:#0c0d16;border:4px solid #0c0d16;padding:6px 12px 7px;font-size:clamp(13.500px,3.850vw,24px);line-height:1.28}.say p+p{font-size:14.500px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip;--h:#8c1a12;--b:#0c0d16}.l0{background:#0c0d16;color:#e9ecf4;--h:#6fe02a;--b:#fff}.l1{background:#f3ead2}.l2{background:#a8ef6e;--h:#0c0d16}.l3{background:#241038;color:#f4e6f4;--h:#ff9ad4;--b:#fff}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.lay>.st{box-shadow:0 6px 0 #0c0d16}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:12px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{font:400 clamp(23px,6.300vw,30px)/1.1 "Titan One",Impact,sans-serif;color:var(--h);margin:0 0 12px;text-wrap:balance}h2::after{content:"";display:block;width:112px;height:15px;margin-top:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='112' height='15'%3E%3Cpath fill='%2350c414' d='M0 0H112V4A5 5 0 0 1 102 4A5 5 0 0 0 92 4V9A5 5 0 0 1 82 9V5A5 5 0 0 0 72 5A5 5 0 0 1 62 5A5 5 0 0 0 52 5V10A5 5 0 0 1 42 10V4A5 5 0 0 0 32 4V7A5 5 0 0 1 22 7V4A5 5 0 0 0 12 4A6 6 0 0 1 0 4Z'/%3E%3C/svg%3E") no-repeat}
+.b>*+*{margin-top:12px}.cite{font-size:15px;margin-top:3px}ul{padding-left:20px}.big{font-size:20px;line-height:1.32}.plain{text-align:center;font-size:17.500px;background:#fff;color:#0c0d16;--b:#8c1a12;border:4px solid #0c0d16;border-top:22px solid #c8281e;box-shadow:0 0 0 4px #0c0d16;padding:18px 18px 20px;margin:42px 4px 12px;max-width:820px}.plain ul{text-align:left}
+#beware{background:linear-gradient(#6fe02a,#3fa516);color:#0c0d16;--b:#0c0d16;border:6px solid #0c0d16;border-radius:30px 34px 60px 48px/34px 30px 46px 62px;box-shadow:inset 10px 12px 0 -4px #c8ff6a;padding:24px 20px 30px;margin:46px 0 10px}#beware h2{font-family:Bungee,Impact,sans-serif;font-size:clamp(46px,14.200vw,150px);line-height:1;text-align:center;color:#fff;-webkit-text-stroke:.12em #0c0d16;paint-order:stroke fill;margin:0 0 14px}#beware h2::after{content:none}#beware .c{text-align:center}
+footer{background:#0c0d16;color:#e9ecf4;--b:#fff;padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}body{font-size:18px}.cite{font-size:16px}header{padding-top:12svh}h1{font-size:min(11.500vw,20svh)}h1 span{display:inline-block;padding:0 .12em}.say{margin-top:1.400svh}.plain{margin:44px auto 16px}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:32px 60px 44px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(56svh,620px)}}
+''',f'<header>{front}{H1}<div class="say">{"".join(cover)}</div></header><main>{layers}</main>{foot}')
+
+
+# The page layout the film designs from no. 41 on share; each design's own rules come after it and win.
+FILM='''[lang=he]{font-family:"Frank Ruhl Libre",serif}em,i{font-style:italic}b{font-weight:var(--bw,700);color:var(--b)}
+header{position:relative;height:100svh;min-height:640px;overflow:hidden;text-align:center;padding:4svh 8px 0}
+.scene{--k:min(56svh,560px);position:absolute;left:50%;bottom:-4px;height:var(--k);width:calc(var(--k)*1.406);margin-left:calc(var(--k)*-.703);overflow:visible}
+h1{position:relative;z-index:1}h1 span{display:block}
+.say{position:relative;z-index:1;display:table;margin:1.800svh auto 0;padding:6px 12px 7px;font-size:clamp(14px,3.950vw,25px);line-height:1.28}.say p+p{font-size:15px}
+.lay{position:relative;padding:0 18px 60px;overflow-x:clip}
+.st{display:block;width:900px;height:auto;margin:0 0 0 calc(50% - 450px);overflow:visible;clip-path:inset(0 -200vw)}.in .st{margin-top:44px}
+.in{max-width:1080px;margin:0 auto}.cols{padding-top:12px}
+.v{padding:30px 0 0;break-inside:avoid}
+h2{color:var(--h);margin:0 0 12px;text-wrap:balance}
+.b>*+*{margin-top:12px}.cite{font-size:.9em;margin-top:3px}ul{padding-left:20px}.big{font-size:1.16em;line-height:1.3}.plain{text-align:center;padding:20px 18px 22px;margin:42px 4px 12px;max-width:820px}.plain ul{text-align:left}
+#beware{padding:24px 20px 30px;margin:46px 0 10px}#beware h2{line-height:1;text-align:center;margin:0 0 14px}#beware .c{text-align:center}
+footer{padding:28px 20px 46px;display:grid;gap:10px;text-align:center;font-size:16px}
+@media(min-width:860px){.cols{columns:2;column-gap:70px;margin-top:20px}.cols .v{padding:14px 0 18px}h1 span{display:inline-block;padding:0 .12em}.plain{margin:44px auto 16px}.st{width:1100px;margin-left:calc(50% - 550px)}#beware{padding:34px 60px 46px}#beware .b{max-width:46em;margin:auto}.scene{--k:min(60svh,640px)}}
+'''
+
+
+# ---- 41. Circus bill (Daniel 2026-12-27: "please make a “the greatest showman” themed tract"): an old printed bill in red, cream and gold, a big top,
+# rings of fire, elephants, wagons, one light on an empty ring. Our own art, nothing from the film. Drawings in tract_circus.py.
+import tract_circus as cu
+LIB={}
+layers=bands([dstrip(cu.fire(),340),dstrip(cu.bigtop(),340),dstrip(cu.seats(),340),dstrip(cu.ring(),340)],{'christmas-is-a-lie':dstrip(cu.parade(),190),'he-is-holy-gods':dstrip(cu.wagons(),190)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+cu.DEFS+'</defs>'+''.join(cu.P('#f3d48a',f'M450 330L{cu.f(450+2600*math.cos(a))} {cu.f(330+2600*math.sin(a))}L{cu.f(450+2600*math.cos(a+.13))} {cu.f(330+2600*math.sin(a+.13))}Z') for a in [-math.pi+i*.2618 for i in range(13)])
+  +cu.P(cu.OCHRE,'M-1300 640V560Q450 520 2200 560V640Z')+''.join(hp(cu.tent(5,240,h),x,574) for x,h in ((60,220),(840,220),(1150,240),(-250,240),(-560,220),(1460,220)))+hp(cu.tent(11,620,500),450,600)
+  +hp(cu.hoop(96,26,3),450,492)+''.join(hp(cu.wagon(c,k),x,628,.95) for x,c,k in ((150,cu.BLUE,1),(752,cu.RED,0),(1010,cu.OCHRE,1),(-110,cu.OCHRE,0),(1270,cu.BLUE,1),(-370,cu.RED,1),(1530,cu.RED,0),(-630,cu.BLUE,0)))+'</svg>')
+page('circus','family=Rye&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#741410;color:#2a120c;font:400 18.500px/1.42 "Old Standard TT",Georgia,serif}
+header{background:#f6e6c0;padding-top:3.200svh}header::after{content:"";position:absolute;inset:8px;border:5px double #b8241c;pointer-events:none;z-index:2}
+h1{font:400 min(22.500vw,13.500svh)/.92 Rye,Georgia,serif;color:#b8241c;text-shadow:.028em .028em 0 #f6e6c0,.055em .055em 0 #2a120c}
+.say{background:#2a120c;color:#f6e6c0;--b:#ffcf5a;border:3px solid #e2a72e;outline:3px solid #2a120c}
+.lay{--h:#b8241c;--b:#2a120c}.l0{background:#2a120c;color:#f6e6c0;--h:#f2bd4a;--b:#fff}.l1{background:#f6e6c0}.l2{background:#e9bd58;--h:#741410}.l3{background:#741410;color:#f9ecd0;--h:#ffcf5a;--b:#fff}
+.lay>.st{box-shadow:0 7px 0 #e2a72e}
+h2{font:400 clamp(24px,6.500vw,31px)/1.12 Rye,Georgia,serif}h2::before{content:"";display:block;width:132px;height:14px;margin-bottom:9px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='14'%3E%3Cpath fill='%23e2a72e' stroke='%232a120c' d='M0 5H50L58 1L66 7L74 1L82 5H132V9H82L74 13L66 7L58 13L50 9H0Z'/%3E%3C/svg%3E") no-repeat}
+.plain{background:#fff6dc;color:#2a120c;--b:#b8241c;border:4px solid #b8241c;outline:2px solid #b8241c;outline-offset:4px}
+#beware{background:#b8241c;color:#fff3d6;--b:#ffd76a;border:5px solid #e2a72e;outline:4px solid #2a120c}#beware h2{font-size:clamp(50px,15.500vw,160px);color:#ffcf5a;text-shadow:.03em .03em 0 #2a120c}#beware h2::before{content:none}
+footer{background:#2a120c;color:#f6e6c0;--b:#fff}
+@media(min-width:860px){body{font-size:20px}h1{font-size:min(10.600vw,19svh)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 42. Under the water, at /tract/shark/ (Daniel 2026-12-27: "please make a “jaws (film)” themed tract"): a sunny beach with a fin off it; then the page
+# sinks through the water to the dark. Our own art, nothing from the film; no swimmer, no blood. Drawings in tract_shark.py.
+import tract_shark as sk
+LIB={}
+layers=bands([dstrip(sk.below(),340),dstrip(sk.chase(),340),dstrip(sk.wreck(),340),dstrip(sk.deep(),340)],{'christmas-is-a-lie':dstrip(sk.minnows(),180),'he-is-holy-gods':dstrip(sk.gloom(),180)})
+umb=lambda x,y,s,a,b,t:hp(sk.brolly(a,b,t),x,y,s)
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+sk.DEFS+'</defs>'+sk.sun(640,196,58)+sk.wave(300,sk.NAVY,3,660,x0=-1300,x1=2200)+hp(sk.boat(),610,322,.62)+hp(sk.boat(),-420,322,.6)+hp(sk.boat(),1500,322,.6,-1)+sk.wave(320,sk.SEA,1,660,x0=-1300,x1=2200)+hp(sk.fin(),330,392,1.0)+hp(sk.fin(),1130,386,.7)+sk.wave(372,'#2f97a3',2,660,e=sk.AQUA,x0=-1300,x1=2200)+sk.wave(410,sk.AQUA,5,660,e=sk.FOAM,x0=-1300,x1=2200)
+  +sk.P(sk.SAND,'M-1300 470Q-300 430 450 462T2200 450V660H-1300Z')+sk.L('M-1300 470Q-300 430 450 462T2200 450',sk.FOAM,11)+umb(270,630,1.25,sk.RED,sk.FOAM,-9)+hp(sk.chair(),386,634,1.1)+hp(sk.tower(),620,612,1.0)+umb(820,630,1.2,sk.NAVY,sk.YELLOW,8)+umb(40,624,1.2,sk.ORANGE,sk.FOAM,-6)+umb(1080,628,1.2,sk.YELLOW,sk.RED,-7)+hp(sk.chair(sk.NAVY),1200,634,1.1)+umb(-220,628,1.2,sk.NAVY,sk.FOAM,7)+hp(sk.chair(sk.RED),-100,634,1.1)+umb(1360,628,1.2,sk.RED,sk.FOAM,9)+umb(-520,628,1.2,sk.RED,sk.YELLOW,-7)+umb(1640,628,1.2,sk.ORANGE,sk.FOAM,-7)+umb(-820,628,1.2,sk.ORANGE,sk.FOAM,7)
+  +''.join(hp(sk.gull(),x,y,s) for x,y,s in ((310,190,.9),(390,232,.7),(90,210,.8),(1010,190,.9),(-240,200,.9),(1320,230,.8)))+'</svg>')
+page('shark','family=Bowlby+One&family=Karla:ital,wght@0,400;0,800;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{--bw:800;background:#06121d;color:#0b1c2c;font:400 17.500px/1.48 Karla,Arial,sans-serif}
+header{background:linear-gradient(#e8742f,#f08a3c 25%,#f7c15e 62%);padding-top:4svh}
+h1{font:400 min(23.500vw,13.500svh)/.92 "Bowlby One",Impact,sans-serif;letter-spacing:-.02em;color:#fbf5de;-webkit-text-stroke:.1em #0b1c2c;paint-order:stroke fill;text-shadow:.045em .06em 0 #0b1c2c}
+.say{background:#0b1c2c;color:#fbf5de;--b:#ffd766;border-radius:8px}
+.lay{--b:#0b1c2c}.l0{background:#c9ebe4;--h:#b3261a}.l1{background:#7fc8c5;--h:#0b1c2c}.l2{background:#134a63;color:#e8f6f2;--h:#ffd766;--b:#fff}.l3{background:#06121d;color:#dcebec;--h:#ff7a5c;--b:#fff}
+h2{font:400 clamp(22px,6.100vw,29px)/1.12 "Bowlby One",Impact,sans-serif}h2::after{content:"";display:block;width:120px;height:12px;margin-top:9px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12'%3E%3Cpath fill='none' stroke='%23000' stroke-width='4' d='M-2 2Q6 14 12 4Q18 14 26 2'/%3E%3C/svg%3E") repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12'%3E%3Cpath fill='none' stroke='%23000' stroke-width='4' d='M-2 2Q6 14 12 4Q18 14 26 2'/%3E%3C/svg%3E") repeat-x}
+.plain{background:#fbf5de;color:#0b1c2c;--b:#b3261a;border:4px solid #0b1c2c;border-radius:10px;box-shadow:0 8px 0 #0b1c2c}
+#beware{background:#f4c13d;color:#0b1c2c;--b:#0b1c2c;border:6px solid #0b1c2c;border-radius:12px;box-shadow:0 0 0 4px #f4c13d}#beware h2{font-size:clamp(46px,14.500vw,150px);color:#d8392b;-webkit-text-stroke:.09em #0b1c2c;paint-order:stroke fill}#beware h2::after{content:none}
+footer{background:#030a12;color:#dcebec;--b:#fff}
+@media(min-width:860px){body{font-size:18.500px}h1{font-size:min(10.600vw,19svh);line-height:1}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 43. The sword (Daniel 2026-12-27: "please make a “kill bill” themed tract"): yellow with black stripes, a drawn sword, screens lit blue, a garden in the
+# snow. Our own art, nothing from the film; nobody in it and no blood: the sword is the Lord's (Revelation 19:15). Drawings in tract_sword.py.
+import tract_sword as sw
+LIB={}
+layers=bands([dstrip(sw.screens(),340),dstrip(sw.grove(),340),dstrip(sw.garden(),340),dstrip(sw.rack(),340)],{'christmas-is-a-lie':dstrip(sw.stripes(),180),'he-is-holy-gods':dstrip(sw.tiles(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+sw.DEFS+'</defs>'+sw.C(450,330,212,sw.RED)+''.join(hp(sw.bamboo(760,'#d9a400',k=i),x,650,1.15) for i,x in enumerate((-60,-250,-330,-560,-760,960,1040,1240,1420,1700)))
+  +f'<g transform="translate(318 470) rotate(-40) scale(1.02)">{sw.sword(sw.INK,6)}</g></svg>')
+page('sword','family=Big+Shoulders+Display:wght@800;900&family=Barlow:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#0b0b0d;color:#0b0b0d;font:400 17.500px/1.48 Barlow,Arial,sans-serif}
+header{background:linear-gradient(90deg,#0b0b0d 26px,#ffd400 26px 36px,#0b0b0d 36px 44px,#ffd400 44px calc(100% - 44px),#0b0b0d calc(100% - 44px) calc(100% - 36px),#ffd400 calc(100% - 36px) calc(100% - 26px),#0b0b0d calc(100% - 26px));padding-top:2.500svh}
+h1{font:900 min(34vw,18.500svh)/.8 "Big Shoulders Display",Impact,sans-serif;letter-spacing:-.005em;color:#0b0b0d}
+.say{background:#0b0b0d;color:#fff;--b:#ffd400;margin-top:2.400svh}
+.lay{--b:#0b0b0d}.l0{background:#0c1738;color:#e8effc;--h:#ffd400;--b:#fff}.l1{background:#ffd400;--h:#0b0b0d}.l2{background:#f4f8ff;--h:#d0161c}.l3{background:#0b0b0d;color:#f2f2ee;--h:#ffd400;--b:#fff}
+h2{font:900 clamp(33px,9.200vw,43px)/.96 "Big Shoulders Display",Impact,sans-serif;padding-left:20px;border-left:7px solid var(--h);position:relative}h2::before{content:"";position:absolute;left:4px;top:0;bottom:0;width:4px;background:var(--h)}
+.plain{background:#0b0b0d;color:#fff;--b:#ffd400;border-top:9px solid #d0161c;border-bottom:9px solid #d0161c}
+#beware{background:linear-gradient(#0b0b0d 14px,#ffd400 14px 22px,#0b0b0d 22px 28px,#ffd400 28px calc(100% - 28px),#0b0b0d calc(100% - 28px) calc(100% - 22px),#ffd400 calc(100% - 22px) calc(100% - 14px),#0b0b0d calc(100% - 14px));color:#0b0b0d;--b:#0b0b0d;padding:44px 20px 50px}#beware h2{font-size:clamp(70px,25.5vw,240px);line-height:.86;color:#d0161c;border:0;padding:0}#beware h2::before{content:none}
+footer{background:#0b0b0d;color:#f2f2ee;--b:#fff;border-top:6px solid #ffd400}
+@media(min-width:860px){body{font-size:18.500px}h1{font-size:min(15vw,25svh)}.say{margin-top:1.600svh}#beware{padding:52px 60px 60px}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 44. Little submarine (Daniel 2026-12-27: "please make a “the life aquatic” themed tract"): a yellow submarine, a ship cut open, red caps, striped creatures
+# of the sea, and the great fish of Jonah 1:17. Our own art, nothing from the film. Drawings in tract_diver.py.
+import tract_diver as dv
+LIB={}
+layers=bands([dstrip(dv.cutaway(),340),dstrip(dv.reef(),340),dstrip(dv.jonah(),340),dstrip(dv.lights(),340)],{'christmas-is-a-lie':dstrip(dv.caps(),180),'he-is-holy-gods':dstrip(dv.ports(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+dv.DEFS+'</defs><path fill="#5fb3c8" d="M-1400 60'+'q25 -20 50 0t50 0'*38+'V640H-1400Z"/><rect x="-1400" y="84" width="3800" height="560" fill="url(#dg)"/>'
+  +''.join(f'<path fill="#fff" opacity=".1" d="M{x} 84H{x+90}L{x-20} 640H{x-200}Z"/>' for x in range(-1200,2300,300))+dv.bubbles(3,60,-1300,2200,120,560)+dv.floor(588)
+  +''.join(hp(o,450+d*x,y,s,d) for d in (1,-1) for o,x,y,s in ((dv.coral(dv.PINK,170),150,600,1),(dv.coral(dv.ORG,250),330,602,1),(dv.weed('#2f9b7e',300),480,604,1),(dv.tube(),620,606,1.5),(dv.coral(dv.PINK,300),800,606,1),(dv.weed('#2f9b7e',380),980,606,1),(dv.coral(dv.ORG,240),1180,606,1),(dv.tube(),1360,606,1.7)))
+  +''.join(hp(o,450+d*x,y,s,-d) for d in (1,-1) for o,x,y,s in ((dv.horse(),150,446,1),(dv.little(),180,180,1),(dv.little(dv.MINT,dv.RED),320,250,1.2),(dv.jelly('#f7b9d2',dv.RED),470,230,1.2),(dv.horse(dv.YEL),660,380,1.4),(dv.little(),820,220,1.5),(dv.jelly(dv.YEL,dv.RED),1020,240,1.4)))
+  +hp(dv.crab(),450,580,1.1)+hp(dv.sub(),440,322,.9)+'</svg>')
+page('submarine','family=Jost:ital,wght@0,400;0,600;0,800;0,900;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#123f5c;color:#17313f;font:400 17.500px/1.48 Jost,Arial,sans-serif;--bw:600}
+header{background:#bfe3ea;padding-top:4svh}
+h1{font:900 min(25vw,15svh)/.9 Jost,Arial,sans-serif;letter-spacing:-.02em;color:#ffd21f;-webkit-text-stroke:.09em #17313f;paint-order:stroke fill;text-shadow:0 .05em 0 #17313f}
+.say{background:#d8342b;color:#fff;--b:#ffd21f;border:4px solid #17313f;border-radius:14px;margin-top:2svh}
+.lay{--b:#17313f}.l0{background:#f7f0dc;--h:#c62a22}.l1{background:#f2dfae;--h:#14607a}.l2{background:#123f5c;color:#e4f3f6;--h:#ffd21f;--b:#fff}.l3{background:#0d2f47;color:#e4f3f6;--h:#ff9db6;--b:#fff}
+h2{font:900 clamp(26px,7.200vw,34px)/1.03 Jost,Arial,sans-serif;letter-spacing:-.01em}
+.plain{background:#ffd21f;color:#17313f;--b:#17313f;border:5px solid #17313f;border-radius:22px;box-shadow:inset 0 0 0 5px #fdf3d9}
+#beware{background:#d8342b;color:#fff;--b:#ffe98a;border-top:12px solid #fdf3d9;border-bottom:12px solid #fdf3d9}#beware h2{font-size:clamp(50px,17vw,170px);line-height:.95;color:#ffd21f;-webkit-text-stroke:.09em #17313f;paint-order:stroke fill}
+footer{background:#ffd21f;color:#17313f;--b:#17313f}
+@media(min-width:860px){body{font-size:18.500px}h1{font-size:min(11.500vw,20svh)}.say{margin-top:1.400svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 45. Swing club (Daniel 2026-12-27: "please make a “the mask (film)” themed tract"): a loud cartoon of a jazz club: a green whirlwind, a yellow suit, a hat
+# with a feather, and our own carved mask of wood, the hypocrite's (Matthew 23:27-28). No green face, nothing from the film. Drawings in tract_swing.py.
+import tract_swing as sg
+LIB={}
+layers=bands([dstrip(sg.band(),340),dstrip(sg.masks(),340),dstrip(sg.street(),340),dstrip(sg.hats(),340)],{'christmas-is-a-lie':dstrip(sg.ties(),180),'he-is-holy-gods':dstrip(sg.notes(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+sg.DEFS+'</defs>'+sg.skyline(560,-1300,2200,1.25)+'<rect x="-1300" y="556" width="3600" height="90" fill="#2a1550"/><path stroke="#140c26" stroke-width="6" d="M-1300 556H2300"/>'+''.join(f'<rect x="{x}" y="596" width="90" height="10" fill="#ffe01b"/>' for x in range(-1290,2300,170))
+  +hp(sg.whirl(470),450,618,1)+f'<g transform="translate(452 128) rotate(-9) scale(1.12)">{sg.hat()}</g>'+hp(sg.note(),292,330,1.4)+hp(sg.note(sg.RED,1),616,360,1.5)+f'<g transform="translate(300 470) rotate(-24)">{sg.bin_()}</g><g transform="translate(596 500) rotate(34)">{sg.bin_()}</g>'
+  +''.join(hp(o,x,y,s) for o,x,y,s in ((sg.note(sg.CREAM),90,330,1.7),(sg.note(sg.LIME,1),850,290,1.7),(sg.bass(),-120,606,1.15),(sg.drum(),1040,604,1.2),(sg.bass(),1290,606,1.15),(sg.drum(),-400,604,1.2),(sg.note(),-300,330,1.8),(sg.note(sg.RED,1),1180,240,1.8)))+'</svg>')
+page('swing','family=Bangers&family=Nunito:ital,wght@0,500;0,800;1,500&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#5a1e8c;color:#140c26;font:500 17.500px/1.48 Nunito,Arial,sans-serif;--bw:800}
+header{background:repeating-conic-gradient(from 0deg at 50% 62%,#5a1e8c 0 9deg,#7a2aa8 9deg 18deg);padding-top:3.500svh}
+h1{font:400 min(31vw,17.500svh)/.9 Bangers,Impact,sans-serif;letter-spacing:.02em;color:#ffe01b;-webkit-text-stroke:.09em #140c26;paint-order:stroke fill;text-shadow:.03em .07em 0 #ee2737;transform:rotate(-4deg)}
+.say{background:#ee2737;color:#fff;--b:#ffe01b;border:4px solid #140c26;transform:rotate(1.500deg);margin-top:3.500svh}
+.lay{--b:#140c26}.l0{background:#fff6d6;--h:#c8102e}.l1{background:#ffe01b;--h:#5a1e8c}.l2{background:#5a1e8c;color:#f7ecff;--h:#a6f03c;--b:#fff}.l3{background:#c4f27a;--h:#8c1226}
+h2{font:400 clamp(34px,9.400vw,44px)/1 Bangers,Impact,sans-serif;letter-spacing:.03em}
+.plain{background:#140c26;color:#fff;--b:#ffe01b;border:5px solid #a6f03c;border-radius:26px 6px}
+#beware{background:repeating-linear-gradient(90deg,#ffe01b 0 28px,#e2b600 28px 32px);color:#140c26;--b:#8c1226;border:7px solid #140c26}#beware h2{font-size:clamp(84px,27vw,230px);line-height:.95;color:#ee2737;-webkit-text-stroke:.07em #140c26;paint-order:stroke fill}
+footer{background:#140c26;color:#f7ecff;--b:#fff}
+@media(min-width:860px){body{font-size:18.500px}h1{font-size:min(14vw,24svh);transform:rotate(-2deg)}.say{margin-top:2.400svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 46. Flower garlands (Daniel 2026-12-27: "please make a “midsommar (film)” themed tract"): a meadow at noon, wreaths, painted boards, and the yellow wooden
+# house that burns at the end: worship that looks lovely and is not God's (Deuteronomy 12:31). Our own art and patterns, no real runes, nothing from the film.
+# Drawings in tract_garland.py.
+import tract_garland as gl
+LIB={}
+layers=bands([dstrip(gl.table(),340),dstrip(gl.painted(),340),dstrip(gl.fieldhouse(),340),dstrip(gl.burning(),340)],{'christmas-is-a-lie':dstrip(gl.rope(),180),'he-is-holy-gods':dstrip(gl.border(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+gl.DEFS+'</defs><path fill="#b5dc92" d="M-1300 470Q-700 380 -100 460T900 440T2300 460V640H-1300Z"/>'+''.join(hp(gl.house(),x,560,.8) for x in (-420,1300))
+  +'<circle cx="450" cy="296" r="188" fill="#d8f0fa"/><path fill="#b5dc92" d="M268 344Q450 290 632 344A188 188 0 0 1 268 344Z"/>'+hp(gl.house(),450,436,1)+hp(gl.wreath(196,2,1.45),450,296)+gl.meadow(-1300,2200,590,8,96,40,150)+'</svg>')
+page('garland','family=Grenze+Gotisch:wght@700;900&family=Alegreya+Sans:ital,wght@0,400;0,800;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#f3efe2;color:#24384f;font:400 18.500px/1.46 "Alegreya Sans",Arial,sans-serif;--bw:800}
+header{background:linear-gradient(#7cc6ee,#e6f6fb 80%);padding-top:2.500svh}
+h1{font:900 min(33vw,18svh)/.82 "Grenze Gotisch",Georgia,serif;color:#d63a34;-webkit-text-stroke:.07em #fffdf5;paint-order:stroke fill}
+.say{background:#fffdf5;color:#24384f;--b:#d63a34;border:3px solid #3f6fd0;outline:3px solid #ffcf2e;margin-top:2.200svh}
+.lay{--b:#142436}.l0{background:#fffdf5;--h:#c22c27}.l1{background:repeating-linear-gradient(#f3efe2 0 32px,#e6e0cd 32px 34px);--h:#2c55ad}.l2{background:#dcefc4;--h:#c22c27}.l3{background:#4a1f12;color:#ffeedd;--h:#ffcf2e;--b:#fff}
+h2{font:900 clamp(35px,9.800vw,46px)/.92 "Grenze Gotisch",Georgia,serif}
+.plain{background:#fffdf5;color:#24384f;--b:#c22c27;border:9px solid #3f6fd0;outline:3px solid #ffcf2e;outline-offset:-15px;padding:26px 24px}
+#beware{background:linear-gradient(#e23a1c,#a81f12);color:#fff;--b:#ffe14a;border:9px solid #ffcf2e}#beware h2{font-size:clamp(58px,18.5vw,230px);line-height:.85;color:#ffe14a}
+footer{background:#24384f;color:#fffdf5;--b:#fff}
+@media(min-width:860px){body{font-size:19.500px}h1{font-size:min(14.500vw,24svh)}.say{margin-top:1.600svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 47. Scout camp (Daniel 2026-12-27: "please make a “moonrise kingdom (film)” themed tract"): an island in 1965 as a picture book would have it, with tents, a
+# lighthouse, a drawn map and sewn badges, then the storm and the flood (Matthew 7:24-27). Our own art, nobody in it, nothing from the film. Drawings: tract_camp.py.
+import tract_camp as cp
+LIB={}
+layers=bands([dstrip(cp.isle(),340),dstrip(cp.camp(),340),dstrip(cp.storm(),340),dstrip(cp.flood(),340)],{'christmas-is-a-lie':dstrip(cp.badges(),180),'he-is-holy-gods':dstrip(cp.kit(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+cp.DEFS+'</defs>'
+  +''.join(f'<path fill="#fbf1d3" stroke="#3a2a1a" stroke-width="4" d="M{x} {y}h{150}c26 -4 24 -38 -4 -38c0 -32 -46 -38 -56 -12c-18 -18 -52 -4 -46 20c-34 -8 -62 18 -44 30Z"/>' for x,y in ((230,250),(560,190),(-160,180),(-520,260),(980,240),(1340,170),(1760,250),(-1000,190)))
+  +'<path fill="#b9b56a" stroke="#3a2a1a" stroke-width="4" d="M-1400 470Q-700 380 -100 440T860 420T2300 450V660H-1400Z"/>'+''.join(hp(cp.pine('#7f8c45',170),x,480-(i%3)*8,.9+(i%2)*.3) for i,x in enumerate(range(-1290,2250,86)) if not 330<x<570)
+  +'<path fill="#7d8f3e" stroke="#3a2a1a" stroke-width="5" d="M-1400 530Q-500 470 450 500T2300 520V660H-1400Z"/>'+hp(cp.light(330),450,520,1.12)
+  +''.join(hp(cp.tent(),x,600,s) for x,s in ((300,.95),(604,.95),(20,1.15),(900,1.15),(-320,1.2),(1230,1.2),(-680,1.2),(1580,1.2)))+'</svg>')
+page('camp','family=Caprasimo&family=Alegreya:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#f0dca8;color:#3a2a1a;font:400 18px/1.46 Alegreya,Georgia,serif;--bw:700}
+header{background:linear-gradient(#f3c65a,#fbe9b8);padding-top:3.500svh}
+h1{font:400 min(25vw,14.500svh)/.92 Caprasimo,Georgia,serif;color:#c8432c;-webkit-text-stroke:.09em #fbf1d3;paint-order:stroke fill;filter:drop-shadow(0 .035em 0 #3a2a1a)}
+.say{background:#7d8f3e;color:#fff;--b:#fff;border:3px solid #3a2a1a;outline:3px dashed #fbf1d3;outline-offset:-9px;padding:11px 22px 12px;border-radius:12px;margin-top:2svh;background:#4a5f34}
+.lay{--b:#24180c}.l0{background:#f0dca8;--h:#b5371f}.l1{background:#dcd7a2;--h:#3f5228}.l2{background:#2c3a40;color:#eae4cc;--h:#f3c65a;--b:#fff}.l3{background:#33605f;color:#f0eedc;--h:#ffdf86;--b:#fff}
+h2{font:400 clamp(25px,6.900vw,33px)/1.05 Caprasimo,Georgia,serif}
+.plain{background:#fbf1d3;color:#3a2a1a;--b:#b5371f;border:4px solid #3a2a1a;outline:3px dashed #c2a25a;outline-offset:-13px;border-radius:14px;padding:26px 24px}
+#beware{background:#c8432c;color:#fff8e4;--b:#ffe98a;border:5px solid #3a2a1a;outline:3px dashed #fbf1d3;outline-offset:-16px;border-radius:18px}#beware h2{font-size:clamp(52px,16.500vw,170px);line-height:1;color:#ffe08a}
+footer{background:#3a2a1a;color:#f0dca8;--b:#fff}
+@media(min-width:860px){body{font-size:19px}h1{font-size:min(11.500vw,20svh)}.say{margin-top:1.400svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 48. The coin (Daniel 2026-12-27: "please make a “no country for old men” themed tract"): west Texas in 1980: a plain, a windmill, a far storm, a motel's sign,
+# and a coin that falls as Yehvah decides (Proverbs 16:33). Our own art, nobody in it, nothing bloody, nothing from the film. Drawings in tract_coin.py.
+import tract_coin as cn
+LIB={}
+layers=bands([dstrip(cn.counter(),340),dstrip(cn.plain(),340),dstrip(cn.storm(),340),dstrip(cn.motel(),340)],{'christmas-is-a-lie':dstrip(cn.tosses(),180),'he-is-holy-gods':dstrip(cn.wire(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+cn.DEFS+'</defs>'+hp(cn.coin(196),450,330)+'<g transform="translate(0 266) scale(1.2)">'+cn.mesa()+'</g><g transform="translate(1100 290) scale(1.1)">'+cn.mesa()+'</g><path fill="#c98f52" d="M-1300 540Q0 518 900 536T2300 530V660H-1300Z"/>'
+  +cn.brush(3,190,548,80,-1300,2200)+hp(cn.mill(),250,590,1.05)+''.join(hp(cn.mill(),x,590,1.1) for x in (1240,-560))+cn.fence(628,64,-1300,2300)+''.join(hp(cn.yucca(),x,634,s) for x,s in ((640,1.1),(960,1.3),(40,1.2),(-260,1.2),(1500,1.3)))+'</svg>')
+page('coin','family=Rokkitt:wght@900&family=Libre+Franklin:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#e3bd84;color:#1d1512;font:400 16.500px/1.5 "Libre Franklin",Arial,sans-serif}
+header{background:linear-gradient(#d9642a,#f0a24e 55%,#fbdc9c);padding-top:3svh}
+h1{font:900 min(29vw,17svh)/.8 Rokkitt,Georgia,serif;letter-spacing:-.02em;color:#1d1512}
+.say{background:#1d1512;color:#f6e2bd;--b:#ffc65c;margin-top:3svh}
+.lay{--b:#1d1512}.l0{background:#e3bd84;--h:#8c2f0e}.l1{background:#f6e2bd;--h:#8c2f0e}.l2{background:#3c3a44;color:#efe4d0;--h:#ffc65c;--b:#fff}.l3{background:#241a22;color:#efe0cc;--h:#f58a4a;--b:#fff}
+h2{font:900 clamp(33px,9vw,43px)/.9 Rokkitt,Georgia,serif;letter-spacing:-.01em}
+.plain{background:#a8431c;color:#fff4e2;--b:#ffdc94;border-top:6px solid #1d1512;border-bottom:6px solid #1d1512}
+#beware{background:#ffc65c;color:#1d1512;--b:#8c2f0e;border:7px solid #1d1512;outline:7px solid #a8431c}#beware h2{font-size:clamp(54px,17.200vw,220px);line-height:.82;color:#8c2f0e}
+footer{background:#1d1512;color:#e3bd84;--b:#fff;margin-top:0}
+@media(min-width:860px){body{font-size:17.500px}h1{font-size:min(12.800vw,25svh)}.say{margin-top:2svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 49. Old radio (Daniel 2026-12-27: "please make a “o brother, where art thou” themed tract"): Mississippi in the 1930s in sepia and gold: a microphone, a radio
+# tower, records, a handcar, cotton, and at the end the valley under water (Luke 17:26-27). Our own art, nobody in it, nothing from the film. Drawings: tract_radio.py.
+import math as mt, tract_radio as rd
+LIB={}
+layers=bands([dstrip(rd.parlor(),340),dstrip(rd.field(),340),dstrip(rd.station(),340),dstrip(rd.flood(),340)],{'christmas-is-a-lie':dstrip(rd.records(),180),'he-is-holy-gods':dstrip(rd.rows(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+rd.DEFS+'</defs>'+''.join(f'<path fill="#d99a24" opacity=".28" d="M450 300L{450+1900*mt.cos(a):.0f} {300+1900*mt.sin(a):.0f}L{450+1900*mt.cos(a+.13):.0f} {300+1900*mt.sin(a+.13):.0f}Z"/>' for a in (i*mt.tau/24 for i in range(24)))
+  +'<path fill="#b99a4a" d="M-1300 500Q-500 440 100 490T1100 480T2300 490V660H-1300Z"/>'+''.join(hp(rd.tower(300),x,530,1) for x in (-60,960,-620,1540))+''.join(hp(rd.cotton(),x+(r%2)*st/2,y,s) for r,(y,s,st) in enumerate(((530,.6,40),(580,1,68))) for x in range(-1290,2300,st))
+  +hp(rd.mike(),450,300,1.42)+''.join(hp(rd.cotton(),x,662,1.5) for x in range(-1280,2300,104))+'</svg>')
+page('radio','family=Rye&family=Vollkorn:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#f3d08a;color:#2a1a0c;font:400 17.500px/1.48 Vollkorn,Georgia,serif}
+header{background:linear-gradient(#e2a640,#f3d08a 60%,#fbeccb);padding-top:3.500svh}
+h1{font:400 min(24.500vw,14.500svh)/.96 Rye,Georgia,serif;color:#2a1a0c;text-shadow:.03em .035em 0 #f8ebc8,.05em .06em 0 #a23c1c}
+.say{background:#a23c1c;color:#fff6e0;--b:#ffdf90;border:3px solid #2a1a0c;margin-top:2.400svh}
+.lay{--b:#1c1006}.l0{background:#f8ebc8;--h:#962f12}.l1{background:#efd296;--h:#5b3a10}.l2{background:#4a2f16;color:#f6e6c4;--h:#f0b83c;--b:#fff}.l3{background:#5c5a38;color:#fbf3d8;--h:#ffe08a;--b:#fff}
+h2{font:400 clamp(24px,6.700vw,32px)/1.08 Rye,Georgia,serif}
+.plain{background:#f8ebc8;color:#2a1a0c;--b:#962f12;border:4px solid #2a1a0c;outline:2px solid #2a1a0c;outline-offset:-11px;padding:26px 24px}
+#beware{background:#a23c1c;color:#fff6e0;--b:#ffdf90;border:5px solid #2a1a0c;outline:2px solid #e9c166;outline-offset:-15px}#beware h2{font-size:clamp(48px,15.200vw,170px);line-height:1;color:#ffd87a}
+footer{background:#2a1a0c;color:#efd296;--b:#fff}
+@media(min-width:860px){body{font-size:18.500px}h1{font-size:min(11vw,20svh)}.say{margin-top:1.600svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 50. The open window (Daniel 2026-12-27: "please make a “one flew over the cuckoo's nest” themed tract"): a locked ward in the 1960s, wired glass, a clock,
+# cards, keys, and a window broken open on the morning with wild geese over the hills (John 8:36). Our own art; no patients drawn, none mocked, nothing from the
+# film. Drawings in tract_ward.py.
+import tract_ward as wd
+LIB={}
+layers=bands([dstrip(wd.ward(),340),dstrip(wd.office(),340),dstrip(wd.table(),340),dstrip(wd.morning(),340)],{'christmas-is-a-lie':dstrip(wd.cards(),180),'he-is-holy-gods':dstrip(wd.flight(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+wd.DEFS+'</defs><rect x="-1300" y="470" width="3600" height="180" fill="#a9d0bd"/><path stroke="#22373a" stroke-width="5" d="M-1300 470H2300"/><rect x="-1300" y="478" width="3600" height="6" fill="#fafcf8"/><g transform="translate(-400 594)"><rect x="-900" width="3600" height="60" fill="#c9d8d0"/>'
+  +''.join(f'<rect x="{x+(j%2)*46}" y="{j*23}" width="46" height="23" fill="#b3c7bd"/>' for j in range(2) for x in range(-900,2700,92))+'<path stroke="#22373a" stroke-width="5" d="M-900 0H2700"/></g>'
+  +hp(wd.window(340,400,1),280,120)+''.join(hp(wd.window(230,300,0),x,150) for x in (-250,920,-880,1560))+''.join(hp(wd.clock(62),x,240) for x in (80,820,-460,1380))+''.join(hp(wd.bed(),x,606,1.25) for x in (0,900,-560,1480))
+  +''.join(f'<path fill="#eaf5f1" stroke="#22373a" stroke-width="3" d="M{x} {y}l{a} -26l18 32Z"/>' for x,y,a in ((330,606,12),(390,622,-8),(452,608,16),(520,624,4),(570,610,12)))+'</svg>')
+page('ward','family=Archivo+Black&family=Archivo:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#dcece2;color:#22373a;font:400 16.500px/1.5 Archivo,Arial,sans-serif}
+header{background:#dcece2;padding-top:3.500svh}
+h1{font:400 min(24.500vw,14.500svh)/.9 "Archivo Black",Arial,sans-serif;letter-spacing:-.04em;color:#22373a}
+.say{background:#d8432f;color:#fff;--b:#fff;margin-top:2.200svh}
+.lay{--b:#14272a}.l0{background:#fafcf8;--h:#b8301e}.l1{background:#c6e0d2;--h:#1f5b49}.l2{background:#2f5f50;color:#e9f5ee;--h:#ffd98a;--b:#fff}.l3{background:#ffe3b6;--h:#b8301e}
+h2{font:400 clamp(24px,6.600vw,31px)/1.02 "Archivo Black",Arial,sans-serif;letter-spacing:-.025em}
+.plain{background:#fafcf8;color:#22373a;--b:#b8301e;border:5px solid #22373a;border-top-width:16px;border-radius:8px}
+#beware{background:#22373a;color:#eaf5f1;--b:#ffd98a;border:5px solid #fafcf8;outline:4px solid #22373a}#beware h2{font-size:clamp(50px,15.600vw,170px);line-height:1;color:#ff8a70}
+footer{background:#22373a;color:#dcece2;--b:#fff}
+@media(min-width:860px){body{font-size:17.500px}h1{font-size:min(11vw,20svh)}.say{margin-top:1.400svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 51. Arcade (Daniel 2026-12-27: "please make a “scott pilgrim vs. the world” themed tract"): an old fighting game in a city under snow, in square dots, with
+# strength bars, hearts, coins and an hourglass: a man dies once, and then the judgment (Hebrews 9:27). Our own dots, no fighters, no added words, nothing from
+# the film. Drawings in tract_arcade.py.
+import tract_arcade as ac
+LIB={}
+layers=bands([dstrip(ac.lives(),340),dstrip(ac.round1(),340),dstrip(ac.coins(),340),dstrip(ac.over(),340)],{'christmas-is-a-lie':dstrip(ac.hearts(),180),'he-is-holy-gods':dstrip(ac.snow(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" shape-rendering="crispEdges" aria-hidden="true">'+ac.city(-1300,2300,560,11,14,20,8)+ac.ground(550,100,-1300,2300,14)
+  +ac.bar(226,92,26,.9)+ac.bar(466,92,26,0,1)+ac.dots(ac.GLASS,9,450,300)+ac.dots(ac.SWORD,14,330,574)+ac.dots(ac.GUITAR,12,570,578)+''.join(ac.dots(ac.LAMP,15,x,592) for x in (110,790,-420,1330))
+  +''.join(ac.dots(o,u,x,y) for o,u,x,y in ((ac.HEART,12,330,232),(ac.HEART,12,-60,300),(ac.EMPTY,12,570,232),(ac.EMPTY,12,960,300),(ac.COIN,12,-660,340),(ac.COIN,12,1580,340)))+ac.flakes(3,330,-1300,2300,0,560,8)+'</svg>')
+page('arcade','family=Press+Start+2P&family=Chakra+Petch:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#120b2e;color:#fff;font:400 17px/1.5 "Chakra Petch",Arial,sans-serif}
+header{background:linear-gradient(#22124f 0 12.500%,#2f1759 0 25%,#3a1c64 0 37.500%,#48216e 0 50%,#552679 0 62.500%,#622b84 0 75%,#6f308f 0);padding-top:5svh}
+h1{font:400 min(15.200vw,10.500svh)/1.2 "Press Start 2P",monospace;letter-spacing:-.03em;color:#ffe03a;text-shadow:.06em .06em 0 #ff5fa8,.12em .12em 0 #e8197d,.18em .18em 0 #120b2e}
+.say{background:#120b2e;color:#fff;--b:#5fd4f4;border:4px solid #fff;box-shadow:0 0 0 4px #120b2e;margin-top:2.600svh}
+.lay{--b:#fff}.l0{background:#120b2e;color:#f0eaff;--h:#ff7fb8}.l1{background:#cfeaff;color:#120b2e;--h:#b3105c;--b:#120b2e}.l2{background:#22124f;color:#f0eaff;--h:#ffe03a}.l3{background:#4a0d24;color:#ffeaf0;--h:#ffb84a}
+h2{font:400 clamp(16px,4.500vw,21px)/1.45 "Press Start 2P",monospace;letter-spacing:-.04em}
+.plain{background:#120b2e;color:#fff;--b:#ffe03a;border:4px solid #fff;box-shadow:0 0 0 4px #120b2e,inset 0 0 0 4px #ff5fa8}
+#beware{background:#e8203a;color:#fff;--b:#ffe03a;border:6px solid #fff;box-shadow:0 0 0 6px #120b2e}#beware h2{font-size:clamp(30px,11vw,110px);line-height:1.3;color:#ffe03a;text-shadow:.08em .08em 0 #120b2e}
+footer{background:#120b2e;color:#cfeaff;--b:#fff}
+@media(min-width:860px){body{font-size:18px}h1{font-size:min(7.600vw,14svh)}.say{margin-top:2.400svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 52. The diner (Daniel 2026-12-27: "please make a “seinfeld (show)” themed tract"): New York in the 1990s: a corner diner, a red booth, a brick wall with a
+# microphone, a door and its buzzer, and the loud shapes of those years; all of it vanity (Ecclesiastes 1:2). Our own art, nothing from the show. Drawings in
+# tract_diner.py.
+import tract_diner as di
+LIB={}
+layers=bands([dstrip(di.booth(),340),dstrip(di.stage(),340),dstrip(di.door(),340),dstrip(di.corner(),340)],{'christmas-is-a-lie':dstrip(di.shapes(),180),'he-is-holy-gods':dstrip(di.cups(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+di.DEFS+'</defs>'+di.skyline(560,-1300,2300,1.5)+'<rect x="-1300" y="552" width="3600" height="100" fill="#3a3658"/><path stroke="#1c1a2e" stroke-width="6" d="M-1300 552H2300"/>'+''.join(f'<rect x="{x}" y="596" width="80" height="9" fill="#fff4dc"/>' for x in range(-1290,2300,160))
+  +hp(di.diner(),450,552,.8)+di.L('M392 340V300M508 340V300',di.INK,9)+'<rect x="352" y="172" width="196" height="138" rx="16" fill="#1c1a2e" stroke="#d9252a" stroke-width="8"/>'+hp(di.cup(di.PINK),446,248,1.08)+hp(di.cab(),300,612,.95)+''.join(hp(di.cab(),x,612,1.1) for x in (-120,980,1560,-820))+'</svg>')
+page('diner','family=Bowlby+One&family=Figtree:ital,wght@0,400;0,800;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#fff4dc;color:#1c1a2e;font:400 17px/1.5 Figtree,Arial,sans-serif;--bw:800}
+header{background:linear-gradient(#1a1f5c,#5a3a9c 65%,#e06a8c);padding-top:3.500svh}
+h1{font:400 min(22vw,13.500svh)/.98 "Bowlby One",Impact,sans-serif;letter-spacing:-.02em;color:#ffc928;-webkit-text-stroke:.08em #1c1a2e;paint-order:stroke fill;text-shadow:.05em .07em 0 #d9252a;transform:rotate(-3deg)}
+.say{background:#fff4dc;color:#1c1a2e;--b:#c4161c;border:4px solid #1c1a2e;box-shadow:6px 6px 0 #1fa39a;margin-top:2.600svh}
+.lay{--b:#1c1a2e}.l0{background:#fff4dc;--h:#c4161c}.l1{background:#ffd9c2;--h:#8a2a16}.l2{background:#2447a8;color:#eef3ff;--h:#ffc928;--b:#fff}.l3{background:#ffc928;--h:#b01219}
+h2{font:400 clamp(23px,6.300vw,30px)/1.1 "Bowlby One",Impact,sans-serif;letter-spacing:-.02em}
+.plain{background:#fffaf0;color:#1c1a2e;--b:#c4161c;border:4px solid #1c1a2e;box-shadow:9px 9px 0 #ff6fa3}
+#beware{background:#d9252a;color:#fff;--b:#ffe27a;border:5px solid #1c1a2e;box-shadow:10px 10px 0 #1fa39a}#beware h2{font-size:clamp(46px,14.200vw,160px);line-height:1.05;color:#ffc928}
+footer{background:#1c1a2e;color:#fff4dc;--b:#fff}
+@media(min-width:860px){body{font-size:18px}h1{font-size:min(10vw,18svh);transform:rotate(-1.500deg)}.say{margin-top:1.800svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 53. Under the ground (Daniel 2026-12-27: "please make a “silo (show)” themed tract"): a vast round shaft of concrete with one winding stair, level under
+# level to the machine at the bottom, and at the top a smeared window on a dead hill (2 Corinthians 4:4). Our own art, nothing from the show. Drawings in
+# tract_levels.py.
+import tract_levels as lv
+LIB={}
+layers=bands([dstrip(lv.window(),340),dstrip(lv.homes(),340),dstrip(lv.farm(),340),dstrip(lv.machine(),340)],{'christmas-is-a-lie':dstrip(lv.lamps(),180),'he-is-holy-gods':dstrip(lv.pipes(),180)})
+front='<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+lv.DEFS+'</defs>'+lv.shaft(-1300,2300,60,660,150,230)+'</svg>'
+page('levels','family=Saira+Stencil+One&family=Saira:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#2a2720;color:#ece4cf;font:400 16.500px/1.52 Saira,Arial,sans-serif}
+header{background:linear-gradient(#5d584a,#4a463a);padding-top:3.500svh}
+h1{font:400 min(27vw,16svh)/.92 "Saira Stencil One",Impact,sans-serif;color:#ffcf5c;text-shadow:0 0 .22em rgba(255,207,92,.45),.03em .04em 0 #15130f}
+.say{background:#15130f;color:#ffe9a6;--b:#ffcf5c;border:3px solid #9c4a22;margin-top:1.800svh}
+.lay{--b:#fff}.l0{background:#c9bd9c;color:#1c1912;--h:#7e3410;--b:#1c1912}.l1{background:#5d584a;color:#f6efdc;--h:#ffcf5c}.l2{background:#2f3b20;color:#eef0d8;--h:#c8e07a}.l3{background:#1c130c;color:#efdfc8;--h:#f0884a}
+h2{font:400 clamp(27px,7.600vw,36px)/1 "Saira Stencil One",Impact,sans-serif}
+.plain{background:#15130f;color:#ffe9a6;--b:#ffcf5c;border:4px solid #8a8370;border-radius:18px}
+#beware{background:#ffcf5c;color:#15130f;--b:#7e2c08;border:16px solid;border-image:repeating-linear-gradient(-45deg,#15130f 0 14px,#ffcf5c 14px 28px) 16}#beware h2{font-size:clamp(54px,17vw,180px);line-height:.95;color:#15130f}
+footer{background:#15130f;color:#c9bd9c;--b:#fff}
+@media(min-width:860px){body{font-size:17.500px}h1{font-size:min(12vw,21svh)}.say{margin-top:1.200svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 54. Space camper (Daniel 2026-12-27: "please make a “spaceballs (film)” themed tract"): a camper van with wings among the stars, a spaceship so long that it
+# goes on down the whole page, plaid streaks, switches much too large. The pictures are funny; the tract's words are untouched. Our own art, nothing from the
+# film. Drawings in tract_camper.py.
+import tract_camper as cr
+LIB={}
+layers=bands([dstrip(cr.nose(),340),dstrip(cr.mid(),340),dstrip(cr.mid2(),340),dstrip(cr.tail(),340)],{'christmas-is-a-lie':dstrip(cr.fly(),180),'he-is-holy-gods':dstrip(cr.switches(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+cr.DEFS+'</defs>'+cr.stars(7,330,-1300,2300,-60,640)
+  +''.join(f'<g transform="translate({x} {y})">{cr.planet(r,c,k,g)}</g>' for x,y,r,c,k,g in ((632,120,62,cr.TEAL,'#1d7f78',0),(250,520,74,cr.ORG,'#c65f10',0),(-160,220,96,cr.RED,'#ffcb2d',1),(1120,480,104,cr.BLUE,'#8ff0ff',1),(-620,470,80,cr.YEL,'#d99a10',0),(1640,210,90,cr.TEAL,'#ffcb2d',1),(930,90,34,cr.CREAM,'#d8bf90',0),(-900,170,70,cr.BLUE,'#1f4fa8',0)))
+  +'<g transform="translate(462 322) rotate(-13) scale(1.02)">'+cr.camper()+'</g></svg>')
+page('camper','family=Bungee&family=Rubik:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#181a45;color:#f1f3ff;font:400 16.500px/1.52 Rubik,Arial,sans-serif}
+header{background:linear-gradient(#0d0e28,#2b2a72);padding-top:4svh}
+h1{font:400 min(24.500vw,14.500svh)/.94 Bungee,Impact,sans-serif;letter-spacing:-.03em;color:#ffcb2d;-webkit-text-stroke:.07em #10112b;paint-order:stroke fill;text-shadow:.03em .06em 0 #f58a1f,.05em .11em 0 #e2362f}
+.say{background:#e2362f;color:#fff;--b:#ffe58a;border:4px solid #10112b;border-radius:16px;margin-top:3.200svh}
+.lay{--b:#fff}.l0{background:#fff2d6;color:#10112b;--h:#c4231c;--b:#10112b}.l1{background:#d5dbe8;color:#10112b;--h:#1f4fb0;--b:#10112b}.l2{background:#2b2a72;color:#eef0ff;--h:#ffcb2d}.l3{background:#0d0e28;color:#e8ecff;--h:#8ff0ff}
+h2{font:400 clamp(22px,6.200vw,29px)/1.1 Bungee,Impact,sans-serif;letter-spacing:-.02em}
+.plain{background:#10112b;color:#fff;--b:#ffcb2d;border:5px solid #f58a1f;border-radius:22px}
+#beware{background:#ffcb2d;color:#10112b;--b:#a81812;border:6px solid #10112b;border-radius:24px;box-shadow:0 0 0 6px #e2362f}#beware h2{font-size:clamp(48px,15vw,165px);line-height:1;color:#c4231c}
+footer{background:#10112b;color:#d5dbe8;--b:#fff}
+@media(min-width:860px){body{font-size:17.500px}h1{font-size:min(11vw,20svh)}.say{margin-top:2.400svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 55. The watchman (Daniel 2026-12-27: "please make a “watchmen (film)” themed tract"): a city in the rain in 1985 in rows of even panels, ink blots, a clock
+# with no hands (Mark 13:32: no one knows the day or the hour), and the watchman's tower and trumpet of Ezekiel 33:1-9. Our own art, no badge, no blood, nobody in
+# it, nothing from the comic or film. Drawings in tract_midnight.py.
+import tract_midnight as md
+LIB={}
+layers=bands([dstrip(md.wet(),340),dstrip(md.blots(),340),dstrip(md.clocks(),340),dstrip(md.watch(),340)],{'christmas-is-a-lie':dstrip(md.small(),180),'he-is-holy-gods':dstrip(md.drops(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true">'+md.grid([['b4','street','sword','umb','window','b3','lamp','tower','b2','puddle','lamp','fire','umb','c2','b5','street','trump','b1','window','sword','puddle','b4','lamp'],
+  ['lamp','fire','c2','b5','puddle','trump','b1','umb','sword','window','clock','street','b3','trump','b4','lamp','fire','umb','c2','tower','b2','street','window'],
+  ['puddle','b2','window','lamp','trump','street','fire','sword','b5','umb','trump','b1','tower','street','window','b3','puddle','c2','lamp','b4','sword','fire','umb']],-1229,146)+'</svg>')
+page('midnight','family=Antonio:wght@700&family=Barlow+Semi+Condensed:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#f5f0dc;color:#15101f;font:400 18px/1.45 "Barlow Semi Condensed",Arial,sans-serif}
+header{background:#f2d72e;padding-top:2.500svh}
+h1{font:700 min(35vw,18.500svh)/1.02 Antonio,Impact,sans-serif;letter-spacing:-.03em;color:#15101f}
+.say{background:#15101f;color:#f5f0dc;--b:#f2d72e;margin-top:1.600svh}
+.lay{--b:#15101f}.l0{background:#33215a;color:#efe8ff;--h:#f2d72e;--b:#fff}.l1{background:#f5f0dc;--h:#a81f26}.l2{background:#f2d72e;--h:#4a2c78}.l3{background:#15101f;color:#f0ead8;--h:#f08a44;--b:#fff}
+h2{font:700 clamp(31px,8.600vw,41px)/1.08 Antonio,Impact,sans-serif;letter-spacing:-.015em}
+.plain{background:#f2d72e;color:#15101f;--b:#8f141b;border:5px solid #15101f}.l2 .plain{background:#f5f0dc}
+#beware{background:#b8252c;color:#fff;--b:#f2d72e;border:6px solid #f5f0dc;outline:5px solid #15101f}#beware h2{font-size:clamp(84px,27vw,230px);line-height:1.02;color:#f2d72e}
+footer{background:#15101f;color:#f0ead8;--b:#fff;border-top:5px solid #f2d72e}
+@media(min-width:860px){body{font-size:19px}h1{font-size:min(15vw,23svh)}.say{margin-top:.8svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
+# ---- 56. Cartoon town (Daniel 2026-12-27: "please make a “who framed roger rabbit (film)” themed tract"): Hollywood in 1947, a tunnel of grey brick that opens on
+# a loud cartoon town, falling pianos and safes, ink and paint, and a barrel of green stuff that dissolves what goes in, for the lake of fire (Revelation 20:15).
+# Our own art, no cartoon characters, nothing from the film. Drawings in tract_toon.py.
+import tract_toon as tn
+LIB={}
+layers=bands([dstrip(tn.lot(),340),dstrip(tn.tunnel(),340),dstrip(tn.falling(),340),dstrip(tn.dip(),340)],{'christmas-is-a-lie':dstrip(tn.paints(),180),'he-is-holy-gods':dstrip(tn.street(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true"><defs>'+tn.DEFS+'</defs>'+''.join(hp(tn.cloud(),x,y,1.3) for x,y in ((210,190),(700,150),(-200,140),(1120,170),(-700,190),(1620,150)))+hp(tn.sun(48),622,250)+tn.town(-1300,2300,580,1,1.05)
+  +''.join(f'<g transform="translate({x} {y}) rotate({a}) scale({s})">{g()}</g>' for x,y,a,s,g in ((430,216,-13,1.05,tn.piano),(-40,280,14,1.1,tn.safe),(950,270,-14,1.1,tn.safe),(-470,240,-12,1.1,tn.piano),(1390,240,12,1.1,tn.piano),(150,330,16,.9,tn.anvil),(800,350,-16,.9,tn.anvil)))
+  +tn.L('M370 96v-50M430 84v-60M490 96v-50',tn.CREAM,8)+'</svg>')
+page('toon','family=Chango&family=Comic+Neue:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#fff6dc;color:#1a1426;font:400 18px/1.45 "Comic Neue",Arial,sans-serif}
+header{background:linear-gradient(#38b8f8,#c4f0ff);padding-top:3.500svh}
+h1{font:400 min(20.500vw,13svh)/.98 Chango,Impact,sans-serif;letter-spacing:-.03em;color:#ee3338;-webkit-text-stroke:.1em #1a1426;paint-order:stroke fill;text-shadow:.03em .08em 0 #1a1426;transform:rotate(-3deg)}
+.say{background:#ffd52e;color:#1a1426;--b:#b8141c;border:4px solid #1a1426;border-radius:18px 24px 16px 26px;margin-top:2.600svh}
+.lay{--b:#1a1426}.l0{background:#ded6c6;--h:#3d3a44}.l1{background:#fff6dc;--h:#c81a22}.l2{background:#ffd52e;--h:#1f47b8}.l3{background:#25222f;color:#efeaf6;--h:#b4f53c;--b:#fff}
+h2{font:400 clamp(23px,6.400vw,31px)/1.08 Chango,Impact,sans-serif;letter-spacing:-.025em}
+.plain{background:#fff;color:#1a1426;--b:#c81a22;border:5px solid #1a1426;border-radius:26px 18px 30px 16px;box-shadow:6px 7px 0 #1a1426}
+#beware{background:#b4f53c;color:#1a1426;--b:#9c1018;border:6px solid #1a1426;border-radius:30px 20px 34px 22px;box-shadow:0 0 0 7px #35b83a}#beware h2{font-size:clamp(42px,12.500vw,138px);line-height:1;color:#ee3338;-webkit-text-stroke:.09em #1a1426;paint-order:stroke fill}
+footer{background:#1a1426;color:#fff6dc;--b:#fff}
+@media(min-width:860px){body{font-size:19px}h1{font-size:min(10.500vw,19svh);transform:rotate(-1.500deg)}.say{margin-top:2svh}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
 
 def apply_all():
     b=problems()

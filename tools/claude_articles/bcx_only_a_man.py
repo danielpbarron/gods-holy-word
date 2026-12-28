@@ -72,7 +72,7 @@ H('IV', 'The Virgin Will Conceive')
 P('Tract 31 says that this came from the pagans:')
 Q(web(T31[0], 'So where do you get gods literally impregnating women? Oh, that’s Greek pagan tradition.', T31[1]))
 P('Zeus lay with women. Mary said, "How shall this be, since I do not know a man?" and the angel did not tell her that God would lie with her. He told her that the power of the Highest would overshadow her, "Because with God nothing shall be impossible" (Luke 1:34-37). '
-  'Joseph "did not know her until she bore her firstborn son" (Matthew 1:25). It is as far from Zeus as the making of Adam is, who also had no man for a father.')
+  'Joseph "did not know her until she bore her firstborn son" (Matthew 1:25). It is as far from Zeus as the making of Adam is, who also had no mortal man for a father.')
 P('They also say that God helped Sarah, Rachel and Hannah to conceive, and no one calls their sons the Son of God. That is so, because those women had husbands who knew them: "And the man knew Eve" is how such births are told (Genesis 4:1), and so it is with Hannah (1 Samuel 1:19). Of Mary it is told that no man had.')
 P('Then they turn to Isaiah 7:14. Tract 31 says it is not about Jesus, since the sign was for king Ahaz, and that')
 Q(web(T31[0], 'the prophecy didn’t actually say virgin. It said young woman who you would have assumed was a virgin because it meant, like, an unmarried young woman, but it doesn’t actually claim that she’s a virgin.', MC + T31[1]))
@@ -106,7 +106,7 @@ P('They have some true things to say here. Joshua prayed to His Father. He said,
 P('But they go wrong in what they put in its place. From "greater than I" they conclude,')
 Q(web(T31[0], 'clearly, it says that Jesus is lesser than God in some way at least. And so he said, so that means he was a man.', MC + T31[1], words=('clearly, it says that Jesus is lesser than God', 'so that means he was a man')))
 P('A son is less than his father, and he is still what his father is. The Father Himself calls the Son God: "But to the son, \'Your throne, the God, is forever and ever\'" (Hebrews 1:8). He was "existing in God\'s form," and "considered it not a robbery to be equal to God" (Philippians 2:6).')
-P('They also say that if He is God there are many gods, which the Old Testament forbids. It forbids other gods. It never says that God is only one person. "He is holy Gods" (Joshua 24:19), and He said, "Let us make man in our image" (Genesis 1:26). See ' + A('heisholygods', 'He Is Holy Gods') + ' and ' + AS('lordisaman', 'iii-distinctions-between-the-father-and-the-son', 'The Lord Is A Man') + '.')
+P('They also say that if He is God there are many gods, which the Old Testament forbids. It forbids other gods. It never says that God is only one person. "He is holy Gods" (Joshua 24:19), and He said, "Let <b>us</b> make man in our image" (Genesis 1:26). See ' + A('heisholygods', 'He Is Holy Gods') + ' and ' + AS('lordisaman', 'iii-distinctions-between-the-father-and-the-son', 'The Lord Is A Man') + '.')
 
 H('VIII', '"At The Same Scale As Jesus"')
 P('Once He is only a man, He can be put on a list with other men. In "Tract 1" Malcolm Collins says of the Protestant reformers,')

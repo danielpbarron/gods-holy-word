@@ -10,7 +10,7 @@ P('Peter was a Jew, and he said this to Jews. He was speaking to the "rulers of 
 
 H('I', 'What They Teach')
 P('In "Tract 10" Malcolm Collins says of the Jews of today,')
-Q(say('T10', 'I say all this believing still that Jews have a divine mandate that they are still following the covenant that God gave them. But there has been a, another covenant since then. And so they’re not like in active rebellion to God.',
+Q(say('T10', 'I say all this believing still that Jews have a divine mandate that they are still following the covenant that God gave them, but there has been a, another covenant since then. And so they’re not like in active rebellion to God.',
       words=('I say all this believing still that Jews', 'inactive rebellion to God')))
 P('Did they do wrong, then, to refuse the Messiah whom God sent to them? He says that they did not:')
 Q(say('T10', 'And here I will note that the majority of Jewish people not accepting the Messiah, I do not think was a mistake that God made or something I actually think they are not supposed to.',
@@ -30,7 +30,7 @@ P('After He rose, He told His disciples to preach "unto all the nations, beginni
 
 H('III', 'A New Covenant With The House Of Israel')
 P('Malcolm Collins says that Christ made His new covenant for someone else:')
-Q(say('T10', 'So for me what that means is the old covenant must still be in operation. And what Jesus truly allowed was for a new past to God, for a new covenant, for people not born into that community.',
+Q(say('T10', 'So for me what that means is the old covenant must still be in operation. And what Jesus truly allowed was for a new path to God, for a new covenant, for people not born into that community.',
       words=('the old covenant must still be in operation', 'for people not born into that community')))
 P('He reads the promise of the new covenant aloud in the same tract. It names the people whom God would make it with:')
 Q(S('Jeremiah 31:31-34', keep=['Verses 31-34 are quoted in Hebrews 8:8-12']))
@@ -92,7 +92,7 @@ P('"Enemies," as to the gospel. "Beloved because of the fathers," as to God\'s c
 
 H('VIII', 'Why Did God Choose Them?')
 P('"Tract 10" asks why God chose the Jews out of all the nations. In "Tract 3" Malcolm Collins says that it cannot have been without a reason, and that he has found the reason:')
-Q(say('T3', 'To think God randomly chose one people to favor and share revelations through for a good chunk of human history is absurd to the extreme.', words='history is absurd to the extreme'))
+Q(say('T3', 'To think God randomly chose one people to favor and share revelation through for a good chunk of human history is absurd to the extreme.', words='history is absurd to the extreme'))
 Q(say('T3', 'What made the Jews unique was their religion and cosmology. It was the closest to accurate.'))
 P('He thinks that they had worked out more about God than anyone else had, and that God rewarded them for it. The Scripture tells us what their fathers believed when God called them:')
 Q(S('Joshua 24:2', keep=["Terah's grandson, Laban"]))

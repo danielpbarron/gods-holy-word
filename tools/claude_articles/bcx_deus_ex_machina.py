@@ -38,7 +38,7 @@ LOOP = own('So in a convoluted way they believe in a sort of uncreated, eternal 
            'if she were a far future human with control over time, she would be interested in ' +
            inl('gta', 'creating a fork in time that was an even more optimal, even more perfect world', words='creating a fork in time that was an even more') +
            '. Malcolm Collins says that everything such beings influence in the past ' + inl('gta', 'essentially either erases a version of them', words='essentially either erases a version of them') +
-           ' or shifts the odds, and he calls this ' + inl('gta', 'my bet at how it works', words='my bet at how it works') +
+           ' or shifts the odds, and he calls this ' + inl('gta', 'my bet of how it works', words='my bet at how it works') +
            '. So maybe their god is still completely created, and then changes himself in the past of new timelines.')
 P('Paul describes the men who "exchanged the truth of the God into the lie, and worshiped and served the creature rather than the creator" (Romans 1:25). Our descendants are creatures. To worship them is this very sin, and it is as old as the garden, where the snake said to the woman, "you will be like Gods" (Genesis 3:5). They say that they do not worship machines. But the god whom they do worship is one that men will have made, with their own minds and hands. They say also that he reaches back through time to bring himself about. Then he must exist already in order to come to exist, and that is not a thing that anyone needs to believe.' + LOOP + ' "In the beginning Gods, he created the heavens and the earth" (Genesis 1:1).')
 see('future-god', 'Before Me No God Was Formed')
@@ -133,7 +133,7 @@ P('"He arose!" Three verses later "he appeared first to Mary the Magdalene" (Mar
 
 H('XIV', '"Those Were Training Wheels"')
 P('What happened in the garden, then? Adam and Eve ate, and their eyes were opened, and they saw that they were naked. Malcolm Collins says that this was a mistake of theirs:')
-Q(say('T2', 'In the story of Adam and Eve, it is made pretty clear to me that nudity is a rule and an evil that man just made up. God. Does not care.', words=('it has made it pretty clear to', 'God. Does not care')))
+Q(say('T2', 'In the story of Adam and Eve, it is made pretty clear to me that nudity is a rule and an evil that man just made up. God does not care.', words=('it has made it pretty clear to', 'God. Does not care')))
 P('If God does not care, then why did He clothe them? "And Yehvah Gods made for Adam and his woman tunics of skin and clothed them" (Genesis 3:21). He made the clothes Himself, and He made better ones than they had. All through the Scripture nakedness is a shame to be covered. Shem and Japheth walked in backward so that they would not see their father\'s (Genesis 9:23), and Christ counsels a lukewarm assembly to buy white garments from Him, "so that you may be clothed, and the shame of your nakedness may not be manifested" (Revelation 3:18).')
 P('And the punishments that God spoke in the garden are over, he says. We have machines to do our farming, and medicine for women in labor.')
 Q(say('npc', 'those weren’t truly curses. Those were training wheels, and now humanity is living without training wheels', words=('those weren’t truly', 'living without training wheels')))
@@ -149,7 +149,7 @@ see('do-not-add', 'Do Not Add Upon The Word')
 
 H('XVI', '"Not A Good System"')
 P('Nor do they think very well of the law as God gave it. In an episode on slavery Malcolm Collins compares the law of Moses with the laws of the nations around, and gives marks to each. He comes to a law in Leviticus about a man who has lain with a slave woman who was promised to somebody else. The man must bring a ram to Yehvah for a guilt offering. He asks why the ram should go to a priest, and not to the man whom she was promised to:')
-Q(say('slavelaws', 'But to God. To the priest. The Levite system was not a good system. I am not a massive fan of pre Second Temple Destruction Judaism.', words=('To the priest. The Levite system was', 'Second Temple Destruction Judaism')))
+Q(say('slavelaws', 'But to God, to the priests, the Levite system was not a good system. I am not a massive fan of pre Second Temple destruction Judaism.', words=('To the priest. The Levite system was', 'Second Temple Destruction Judaism')))
 P('But it was not the Levites\' system. The chapter begins, "And Yehvah spoke to Moses" (Leviticus 19:1). The ram went to God because it was God who had been sinned against, as David knew when he said, "Against you, you only, I have sinned" (Psalm 51:4). And the man who brought it received something that no fine can buy: "it will be forgiven him from his sin which he sinned" (Leviticus 19:22). Moses asked,')
 Q(S('Deuteronomy 4:8', keep=[]))
 P('"The law of Yehvah is perfect, restoring the soul" (Psalm 19:7). It is true that the old covenant has grown old, and that we are under a new one (Hebrews 8:13). It did not pass away because it was a bad one. "So then, the law is holy, and the commandment holy and righteous and good" (Romans 7:12). On slavery itself see ' + A('slavery', 'Slavery') + '.')
@@ -177,7 +177,7 @@ P('When we read in the news of a father who has killed his child, we are filled 
 Q(say('T24', 'I\'m gonna argue that you should feel this for Abraham.', words='gonna argue that you should feel this for Abraham'))
 P('He says that Abraham should have refused God, and that God was hoping that he would. God said something else to him when it was over:')
 Q(S('Genesis 22:16-18', keep=[]))
-P('"Because you did this thing." "Because you took heed to my voice." It is not hard to find out what God thought of it. Abraham did not think that God was a monster. He was "reckoning that the God is able to raise even from the dead" (Hebrews 11:19). The Collinses would have us teach our children to obey God only when He agrees with us, and that is not obedience to anyone but ourselves.')
+P('"Because you did this thing." "Because you took heed to my voice." It is not hard to find out what God thought of it. Abraham did not think that God was a monster. He was "considering that the God is able to raise even from the dead" (Hebrews 11:19). The Collinses would have us teach our children to obey God only when He agrees with us, and that is not obedience to anyone but ourselves.')
 see('being-tested', 'By Faith Abraham, Being Tested')
 
 H('XX', '"Culling The Weak"')
@@ -188,7 +188,7 @@ see('the-weak', 'God Chose The Weak Things Of The World')
 
 H('XXI', '"Cannot Have A Relationship With God"')
 P('What is this God like, and may we know Him? No, says Malcolm Collins:')
-Q(say('T4', 'man as he exists Now cannot have a relationship with God.'))
+Q(say('T4', 'man as he exists now cannot have a relationship with God.', words='man as he exists Now cannot have a relationship with God.'))
 P('He says that God is not compassionate, that He is never offended, and that anybody who thinks that he has spoken with God is very likely mistaken. The only way to Him is by logic. "And this is eternal life, that they might know you, the only true God, and whom you sent, Joshua Christ" (John 17:3). If nobody can know Him, then nobody has eternal life. But He is not hiding:')
 Q(S('Jeremiah 9:23-24', keep=[]))
 see('know-you', 'That They Might Know You')
@@ -196,7 +196,7 @@ see('know-you', 'That They Might Know You')
 H('XXII', '"That’s Not A Very Moral Answer"')
 P('There are places in the Old Testament where God commanded Israel to kill everyone in a city, and the infants with them. Christians often explain that those nations were burning their own children to idols. Malcolm Collins says of this, ' + inl('T12', 'That’s not a very moral answer.', words='not a very moral answer') + ' In another episode he says that infants cannot deserve it:')
 Q(say('peace', 'Like, if you’re a suckling baby, you have clearly not sinned.', words='a suckling baby, you have clearly not sinned'))
-P('He does not hide from these verses, and he is right not to. Many teachers are embarrassed by them, and pretend that they are not there. But look at what he does next. He takes for granted that his own sense of right and wrong is the measure, and he holds God up against it, and God comes out short. In one episode he says that the God of the Old Testament is ' + inl('backup', 'very clearly not a good. entity from the perspective of people living today', words=('very clearly not a good', 'entity from the perspective of people living today')) + ', and that He is only good if you call everything good that He does.')
+P('He does not hide from these verses, and he is right not to. Many teachers are embarrassed by them, and pretend that they are not there. But look at what he does next. He takes for granted that his own sense of right and wrong is the measure, and he holds God up against it, and God comes out short. In one episode he says that the God of the Old Testament is ' + inl('backup', 'very clearly not a good entity from the perspective of people living today', words=('very clearly not a good', 'entity from the perspective of people living today')) + ', and that He is only good if you call everything good that He does.')
 P('That last part is nearer to the truth than he knows. There is nobody above God who gives Him marks. "Yehvah is righteous in all his ways, and kind in all his works" (Psalm 145:17). And He does not leave the killing to others and look away:')
 Q(S('Deuteronomy 32:39', keep=[]))
 P('Every person who has ever died was killed by Him, the old and the young, and He has not wronged any of them. We came into the world as sinners. David says, "Behold, I was brought forth in iniquity, and in sin my mother conceived me" (Psalm 51:5). "The death came through to all men, upon which all sinned" (Romans 5:12), and infants die too. He gave every one of them the breath that He took back. When God sent Israel against those nations, He had waited four hundred years, until their iniquity was complete (Genesis 15:16), and when He sent Saul against Amalek He called them "the sinners" (1 Samuel 15:18). Paul had heard the objection that God is unjust. This is what he says to it:')
@@ -206,7 +206,8 @@ P('See ' + A('lordkills', 'The Lord Kills') + '.')
 
 H('XXIII', '"Only Porn That Is Drawn"')
 P('Malcolm Collins knows what Joshua said about a man who looks at a woman to desire her. He has two ways around it. The first is to make it small. In the same chapter of Matthew, Joshua forbids oaths. So lust, he says, ' + inl('reread', 'is in the same category of sin as signing a apple user agreement', words='in the same category of sin as signing a apple user agreement') + ', and nobody can live without sinning anyway. The second way is to look at a picture that somebody drew, or that a computer made:')
-Q(say('attracted', 'you can just say, Okay, well then, only porn that is drawn, like hentai or something like that, or AI generated. Because then you\'re not looking at a woman other than your wifeless lust.', words=('only porn that is drawn, like hentai', 'or AI generated')))
+WIFE = own('The show\'s transcript has "your wifeless lust." In the recording it sounds like "your wife with lust."')
+Q(say('attracted', 'you can just say, Okay, well then, only porn that is drawn, like hentai or something like that, or AI generated. Because then you\'re not looking at a woman other than your wife with lust.' + WIFE, words=('only porn that is drawn, like hentai', 'or AI generated')))
 P('And in "Tract 8" he says that ' + inl('T8', 'There is no more sin in something like hentai than there is in video games, music, or sports.') + ' Now read what Joshua said:')
 Q(S('Matthew 5:27-29', keep=[]))
 P('He says where the adultery takes place. It is "in his heart." The woman does not have to know about it, and she does not have to be there, and it does not matter who held the pencil. The commandment is, "You shall not desire" (Exodus 20:17; Romans 7:7), and a man who sits down with a drawing in order to desire has broken it before he begins. Is it a small matter? The one who said it spoke in the next breath about tearing out an eye, and about the whole body being thrown into hell. He did not say that about video games.')
@@ -234,7 +235,7 @@ P('He who kills a man must die, "because in the image of Gods he made the Adam" 
 
 H('XXVI', '"Not Against Suicide"')
 P('In an episode about the killing of the sick in Canada, Malcolm Collins says,')
-Q(say('canada', 'The Bible, Is, is it seems very clearly not against suicide, to be honest.', words='very clearly not against suicide, to be honest'))
+Q(say('canada', 'The Bible, is, is it seems very clearly not against suicide, to be honest.', words='very clearly not against suicide, to be honest'))
 P('He says that several people in the Bible killed themselves, and that not one of them is condemned for it. Some of them he thinks did well, because ' + inl('canada', 'ending your own life can be a penance to God in some instances') + '. Let us look at them, then.')
 P('Saul fell on his own sword, and it is written that he "died in his unfaithfulness," and that Yehvah "killed him" (1 Chronicles 10:13-14). Zimri burned the palace down over his own head "and died for the sin which he sinned to do the bad in Yehvah\'s eyes" (1 Kings 16:18-19). Ahithophel hanged himself when he saw that his counsel against David was not taken (2 Samuel 17:23). Judas hanged himself (Matthew 27:5), and he had confessed his sin and brought the money back, so if a man could ever pay for his sin by killing himself, it would have been Judas. Joshua calls him "the son of the destruction" (John 17:12). There was no penance in it. No one can pay for his own sins by killing himself. There was One who was dying for sins that same day, and Judas did not go to Him.')
 P('That leaves Samson, and they are fond of him. But Samson did not kill himself because he was tired of living. He was a judge of Israel at war with the Philistines, and he prayed to God for strength to bring the house down on their lords. God gave it to him, and he died in the battle (Judges 16:28-30). A soldier who does that is not a suicide.')

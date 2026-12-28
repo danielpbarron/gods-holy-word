@@ -79,7 +79,40 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'stone': 'Cinzel:wght@700;900', 'road': 'Overpass:wght@700;900', 'neon': 'Tilt+Neon', 'letter': 'Permanent+Marker&family=Kalam:wght@700',
         'chat': 'Inter:wght@500;600;800', 'comic': 'Bangers', 'blocks': 'Jersey+15', 'portal': 'Rubik+Wet+Paint&family=Slackey',
         'dinosaurs': 'Rammetto+One&family=Bree+Serif', 'horses': 'Bellefair', 'spy': 'Saira+Stencil+One&family=Special+Elite', 'stage': 'Black+Han+Sans&family=Do+Hyeon',
-        'revelation': 'Germania+One&family=EB+Garamond:wght@800'}
+        'revelation': 'Germania+One&family=EB+Garamond:wght@800',
+        'ark': 'Alfa+Slab+One&family=Vollkorn:wght@800', 'temple': 'Gloock&family=Crimson+Pro:wght@800', 'wilderness': 'Rakkas&family=Cabin:wght@700', 'sodom': 'Rubik+Dirt&family=Barlow+Condensed:wght@800',
+        'eden': 'Elsie+Swash+Caps:wght@900&family=Alegreya:wght@800',
+        'babel': 'Saira+Stencil+One&family=IBM+Plex+Sans:wght@700',
+        'goliath': 'Londrina+Solid:wght@900&family=Karla:wght@800',
+        'spirits': 'Cinzel:wght@900&family=Gentium+Book+Plus:wght@700',
+        'ezekiel10': 'Limelight&family=Spectral:wght@800',
+        'code': 'Share+Tech+Mono&family=JetBrains+Mono:wght@800',
+        'soap': 'Bowlby+One&family=Courier+Prime:wght@700',
+        'masks': 'Abril+Fatface&family=Cormorant+Garamond:wght@700',
+        'noir': 'Righteous&family=Libre+Caslon+Text:wght@700',
+        'clock': 'Russo+One&family=Chakra+Petch:wght@700',
+        'bats': 'Germania+One&family=Grenze:wght@800',
+        'stripes': 'Londrina+Solid:wght@900&family=Bitter:wght@800',
+        'lanes': 'Shrikhand&family=Jost:wght@700',
+        'ducts': 'Saira+Stencil+One&family=Zilla+Slab:wght@700',
+        'desert': 'Knewave&family=Sansita:wght@800',
+        'slime': 'Bungee&family=Chivo:wght@800',
+        'circus': 'Rye&family=Old+Standard+TT:wght@700',
+        'shark': 'Bowlby+One&family=Karla:wght@800',
+        'sword': 'Big+Shoulders+Display:wght@900&family=Barlow:wght@700',
+        'submarine': 'Jost:wght@600;900',
+        'swing': 'Bangers&family=Nunito:wght@800',
+        'garland': 'Grenze+Gotisch:wght@900&family=Alegreya+Sans:wght@800',
+        'camp': 'Caprasimo&family=Alegreya:wght@700',
+        'coin': 'Rokkitt:wght@900&family=Libre+Franklin:wght@700',
+        'radio': 'Rye&family=Vollkorn:wght@700',
+        'ward': 'Archivo+Black&family=Archivo:wght@700',
+        'arcade': 'Press+Start+2P&family=Chakra+Petch:wght@700',
+        'diner': 'Bowlby+One&family=Figtree:wght@800',
+        'levels': 'Saira+Stencil+One&family=Saira:wght@700',
+        'camper': 'Bungee&family=Rubik:wght@700',
+        'midnight': 'Antonio:wght@700&family=Barlow+Semi+Condensed:wght@700',
+        'toon': 'Chango&family=Comic+Neue:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -498,9 +531,590 @@ def revelation():
     return b
 
 
+def ark():
+    import tract_ark as ta
+    b = f'''<defs><linearGradient id="sk" x2="0" y2="1"><stop stop-color="#0d1c39"/><stop offset=".55" stop-color="#24446f"/><stop offset="1" stop-color="#4c86ae"/></linearGradient></defs><rect {ALL} fill="url(#sk)"/>'''
+    b += ''.join(ta.pour(x, -560, 150, 2400) for x in (60, 420, 800, 1180)) + ta.rain(1, 420, -640, 1700, x0=-60, x1=1300, w=3)
+    b += ''.join(ta.cloud(x, y, k, i) for i, (x, y, k) in enumerate(((330, -610, 1.6), (960, -620, 1.6), (60, -480, 1.5), (620, -450, 1.7), (1190, -470, 1.5), (300, -300, 1.4), (900, -290, 1.5)), 1))
+    for c, e in ((ta.INK, f'stroke="{ta.INK}" stroke-width="26" stroke-linejoin="round"'), (0, '')):
+        fit = lambda x, y, z, fill, w, wide: text(x, y, z, 'Alfa Slab One', 400, c or fill, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs" {e}')
+        b += fit(48, 164, 182, ta.FOAM, 'JESUS', 536) + fit(628, 164, 182, ta.OCHRE, 'KILLS!', 524)
+    b += f'<rect x="150" y="206" width="900" height="866" fill="{ta.INK}"/><rect x="160" y="216" width="880" height="846" fill="{ta.FOAM}"/><rect x="169" y="225" width="862" height="828" fill="none" stroke="{ta.BLUE}" stroke-width="4"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{ta.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{ta.BLUE}" d="{cores()}"/>')
+    b += f'<rect x="190" y="1096" width="820" height="92" fill="{ta.INK}" stroke="{ta.OCHRE}" stroke-width="5"/>' + text(600, 1161, 58, 'Vollkorn', 800, ta.FOAM, addr('ark'), 'text-anchor="middle"')
+    b += ta.swell(1700, 40, 3, ta.MID, 2200, -100, 1300) + f'<g transform="translate(330 1980) scale(1.22)">{ta.great()}</g>' + f'<g transform="translate(720 1840) rotate(-7) scale(1.5)">{ta.ark()}</g>'
+    b += ta.swell(1880, 40, 5, ta.BLUE, 2200, -100, 1300, wave=420) + ta.swell(2010, 32, 9, ta.DEEP, 2200, -100, 1300, wave=360)
+    for c, e in ((ta.INK, f'stroke="{ta.INK}" stroke-width="26" stroke-linejoin="round"'), (ta.FOAM, '')): b += ''.join(text(90, y, 124, 'Alfa Slab One', 400, c, w, f'textLength="1020" lengthAdjust="spacingAndGlyphs" {e}') for y, w in ((1318, 'REPENT BEFORE'), (1444, "IT'S TOO LATE!")))
+    return b
+
+
+def temple():
+    import tract_temple as tt
+    b = f'''<defs>{tt.DEFS}<linearGradient id="sk" x2="0" y2="1"><stop stop-color="#1f1136"/><stop offset=".45" stop-color="#43235f"/><stop offset=".75" stop-color="#8a4a5a"/><stop offset="1" stop-color="#d9a05a"/></linearGradient>
+<linearGradient id="tg" x2="0" y2="1"><stop offset=".12" stop-color="#fff6cf"/><stop offset=".45" stop-color="#f0c964"/><stop offset=".62" stop-color="#c08a26"/><stop offset=".85" stop-color="#f7dc8a"/></linearGradient></defs><rect {ALL} fill="url(#sk)"/>''' + tt.rays(600, 1640, 200, 2700, tt.GOLD, 84, .36)
+    b += tt.put(tt.cherubs(), 600, -190, 1.36) + tt.put(tt.covenant(), 600, -190, 1.36) + f'<rect x="-20" y="-190" width="1240" height="16" fill="url(#gd)"/>'
+    fit = lambda x, y, z, w, wide: ''.join(text(x, y, z, 'Gloock', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs" {e}') for c, e in (('#1f1136', 'stroke="#1f1136" stroke-width="20" stroke-linejoin="round"'), ('url(#tg)', 'stroke="url(#tg)" stroke-width="3"')))
+    b += fit(60, 164, 214, 'JESUS', 500) + fit(626, 164, 214, 'KILLS!', 514)
+    b += '<rect x="150" y="206" width="900" height="866" fill="#1f1136"/><rect x="156" y="212" width="888" height="854" fill="url(#gd)"/><rect x="172" y="228" width="856" height="822" fill="#fbf5e6"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="#2a1658">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#8a1a2c" d="{cores()}"/>')
+    b += '<rect x="190" y="1096" width="820" height="92" fill="#1f1136" stroke="#d9a531" stroke-width="5"/>' + text(600, 1160, 60, 'Crimson Pro', 800, '#fbeec6', addr('temple'), 'text-anchor="middle"')
+    b += fit(110, 1322, 138, 'REPENT BEFORE', 980) + fit(110, 1456, 138, "IT'S TOO LATE!", 980)
+    b += '<circle cx="600" cy="1700" r="420" fill="url(#glo)"/>' + tt.cloud(440, 1600, 1.3, 1) + tt.cloud(760, 1610, 1.3, 2) + tt.stones(-20, 1850, 1240, 120, 3, '#d9c8a2') + tt.R(-20, 1838, 1240, 14, 'url(#gd)') + tt.R(-20, 1962, 1240, 240, '#c9b68c')
+    b += tt.put(tt.house(), 600, 1960, 1.36) + ''.join(tt.put(tt.pillar(), 600 + k * 108, 1974, 1.36) for k in (-1, 1)) + tt.cloud(600, 1940, .6, 3)
+    return b + ''.join(tt.put(tt.bowed(c), 600 + k * x, y, z, -k) for k in (-1, 1) for x, y, z, c in ((60, 2030, 1.1, '#7a1f3a'), (180, 2034, 1.1, '#3a1f52'), (300, 2030, 1.1, '#5a2a14'), (420, 2034, 1.1, '#2a1658'), (540, 2030, 1.1, '#7a1f3a'), (110, 2088, 1.4, '#2a1658'), (260, 2092, 1.4, '#5a2a14'), (410, 2088, 1.4, '#7a1f3a'), (560, 2092, 1.4, '#3a1f52')))
+
+
+def wilderness():
+    import tract_wilderness as tw
+    rows = lambda y, k, step, skip=(0, 0): ''.join(tw.put(tw.tent(*tw.TENTS[i % 4]), x, y + (i % 2) * 14 * k, k) for i, x in enumerate(range(-30, 1290, step)) if not skip[0] < x < skip[1])
+    b = f'''<defs>{tw.DEFS}<linearGradient id="sk" x2="0" y2="1"><stop stop-color="#0b2029"/><stop offset=".55" stop-color="#14323f"/><stop offset=".72" stop-color="#4a3a48"/><stop offset=".84" stop-color="#c65c38"/></linearGradient></defs><rect {ALL} fill="url(#sk)"/>''' + tw.stars(1, 190, -690, 1500, 0, 1200)
+    b += ''.join(tw.smoke(x, y, k, i, '#2a1a2c', '#54343c') for i, (x, y, k) in enumerate(((250, -560, 1.2), (950, -570, 1.2), (90, -450, 1), (1120, -450, 1), (420, -640, 1.1), (800, -640, 1.1)), 1)) + tw.put(tw.sinai(), 600, -120, 1.12) + tw.dunes(-150, '#3a2230', '#28161f', 5, -50, 1300, -60, 20) + ''.join(tw.put(tw.tent(*tw.TENTS[i % 4]), x, -66, .7) for i, x in enumerate(range(10, 1250, 98)))
+    b += '<rect x="-20" y="-64" width="1240" height="34" fill="#28161f"/>'
+    for c, e in (('#0b2029', 'stroke="#0b2029" stroke-width="22" stroke-linejoin="round"'), (0, '')):
+        fit = lambda x, y, z, fill, w, wide: text(x, y, z, 'Rakkas', 400, c or fill, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs" {e}')
+        b += fit(56, 158, 226, '#ffd98a', 'JESUS', 520) + fit(628, 158, 226, '#ff8a35', 'KILLS!', 520)
+    b += '<path d="M150 206H1050V1072H150Z" fill="#c4602f"/><path d="M164 220H1036V1058H164Z" fill="#fff3d8"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="#14283a">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#a8301c" d="{cores()}"/>')
+    b += '<rect x="190" y="1096" width="820" height="92" rx="6" fill="#f6e6c4"/>' + text(600, 1161, 56, 'Cabin', 700, '#2e1712', addr('wilderness'), 'text-anchor="middle"')
+    b += tw.mesas(1760, '#4a2a3a', '#33192c', 3, -100, 1300, 2300, 170) + tw.dunes(1790, '#7a3a30', '#542428', 2, -100, 1300, 2300) + rows(1810, .8, 104, (420, 780)) + rows(1880, 1.05, 134, (300, 900)) + tw.put(tw.pillar_fire(560, 56), 600, 1800) + tw.put(tw.dwelling(), 600, 1985, 1.8) + tw.dunes(2010, '#8f4a30', '#6b3026', 9, -100, 1300, 2300, 10) + rows(2070, 1.5, 180)
+    for c, e in (('#0b2029', 'stroke="#0b2029" stroke-width="22" stroke-linejoin="round"'), ('#ffd98a', '')): b += ''.join(text(90, y, 156, 'Rakkas', 400, c, w, f'textLength="1020" lengthAdjust="spacingAndGlyphs" {e}') for y, w in ((1316, 'REPENT BEFORE'), (1444, "IT'S TOO LATE!")))
+    return b
+
+
+def sodom():
+    import tract_sodom as so
+    b = f'''<defs>{so.DEFS}<linearGradient id="sk" x2="0" y2="1"><stop stop-color="#210606"/><stop offset=".5" stop-color="#5a100a"/><stop offset=".85" stop-color="#b52a10"/></linearGradient></defs><rect {ALL} fill="url(#sk)"/><circle cx="600" cy="1750" r="900" fill="url(#hot)"/>'''
+    b += so.hail(7, 34, -620, 1500, 0, 1250, s0=16, s1=32) + so.town(12, -130, '#260c0b', '#120506', so.SULFUR, -60, 1260, 1.5, 0, True) + so.flames(2, -110, 170, so.RED, -60, 1260, 80) + so.flames(5, -90, 110, so.ORANGE, -60, 1260, 70) + so.flames(6, -70, 60, so.SULFUR, -60, 1260, 56)
+    b += '<path d="M-20 -62L1220 -92V214L-20 204Z" fill="#120a0a"/>'
+    fit = lambda x, y, z, fill, w, wide, e='': f'<g transform="rotate(-1.2 600 {y}) skewX(-5)">' + ''.join(text(x + y * .087 + d, y + d, z, 'Rubik Dirt', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"') for d, c in ((12, '#210606'), (8, '#8f1308'), (6, '#8f1308'), (4, '#d3200f'), (2, '#d3200f'), (0, fill))) + '</g>'
+    b += fit(44, 152, 196, so.SULFUR, 'JESUS', 530) + fit(620, 152, 196, so.SULFUR, 'KILLS!', 530)
+    b += f'<path d="M140 200L1056 200V1078H140Z" fill="{so.RED}"/><rect x="156" y="216" width="884" height="846" fill="#fff6d8"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{so.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#b8180a" d="{cores()}"/>')
+    b += f'<path d="M206 1096H1024L994 1188H176Z" fill="{so.INK}"/>' + text(600, 1163, 68, 'Barlow Condensed', 800, so.SULFUR, addr('sodom'), 'text-anchor="middle"')
+    b += so.town(4, 1800, '#260c0b', '#120506', so.SULFUR, -60, 1260, 1.7, 2200, True) + so.flames(2, 1880, 300, so.RED, -60, 1260, 90) + so.flames(5, 1900, 200, so.ORANGE, -60, 1260, 80) + so.flames(6, 1930, 120, so.SULFUR, -60, 1260, 66)
+    b += '<path d="M-20 2200V2010Q300 1950 640 1990T1220 1940V2200Z" fill="#0d0606"/>' + so.put(so.salt(), 300, 2010, 1.35) + ''.join(so.put(so.man('#0d0606', 1, (30, -50), (-22, -42), woman=w, skirt=2 * w), x, y, k) for x, y, k, w in ((920, 1974, 2, 0), (790, 1984, 1.7, 1), (670, 1992, 1.65, 1)))
+    return b + fit(96, 1330, 142, '#fff6d8', 'REPENT BEFORE', 1000) + fit(96, 1468, 142, '#fff6d8', "IT'S TOO LATE!", 1000)
+
+def eden():
+    import tract_eden as te, tract_ark as ta
+    b = f'''<defs>{te.DEFS}<pattern id="wp" width="340" height="340" patternUnits="userSpaceOnUse"><g transform="scale(1.3077)">{te.tile('#164a3f', '#123d34', '#1b5548', ('#2a6654', '#1a5043', '#3a7a62'))}</g></pattern></defs><rect {ALL} fill="{te.NIGHT}"/><rect {ALL} fill="url(#wp)"/>'''
+    b += te.C(600, -330, 560, 'url(#lt)', 'opacity=".55"') + ''.join(te.put(te.tree(4), x, -30, 1.05) for x in (150, 1050)) + te.put(te.tree(3, fr=(te.FRUIT,), n=11, H=450, W=265), 600, -34, 1.42) + te.put(te.serpent(1.05), 600, -34, 1.42) + te.undergrowth(4, -30, -40, 1240, 1.2)
+    b += '<path d="M-20 -30H1220V206H-20Z" fill="#0c2a26"/><path d="M-20 -30H1220" stroke="#e3ab3f" stroke-width="5"/>'
+    fit = lambda x, y, z, fill, w, wide: text(x, y + 6, z, 'Elsie Swash Caps', 900, '#7a4a1c', w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"') + text(x, y, z, 'Elsie Swash Caps', 900, fill, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += fit(70, 156, 196, '#f3cf6a', 'JESUS', 510) + fit(636, 156, 196, '#f3cf6a', 'KILLS!', 494)
+    b += '<rect x="142" y="206" width="916" height="866" rx="8" fill="#e3ab3f"/><rect x="150" y="214" width="900" height="850" rx="4" fill="#0c2a26"/><rect x="160" y="224" width="880" height="830" fill="#f6ecd2"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="#143f35">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#c8352a" d="{cores()}"/>')
+    b += '<rect x="190" y="1096" width="820" height="92" rx="6" fill="#f6ecd2"/>' + text(600, 1160, 56, 'Alegreya', 800, '#1d2a1c', addr('eden'), 'text-anchor="middle"')
+    b += fit(90, 1330, 136, '#f3cf6a', 'REPENT BEFORE', 1020) + fit(90, 1468, 136, '#f3cf6a', "IT<tspan dx='-8'>'</tspan><tspan dx='-26'>S</tspan> TOO LATE!", 1020)
+    b += te.P('#2f6b45', 'M-20 2200V1770Q300 1700 600 1716T1220 1760V2200Z') + ''.join(te.put(te.tree(s, fr=(te.GOLD, '#fff0b0', te.FRUIT), n=7, H=300, W=180), x, y, .86) for s, x, y in ((5, 130, 1780), (8, 1070, 1776))) + f'<g transform="translate(600 1730) scale(1.5 1.9) translate(-450 0)">{te.river()}</g>'
+    return b + te.undergrowth(3, 2110, -40, 1240, 1.3)
+
+def babel():
+    import tract_babel as bb
+    g, gy, ga = bb.tower(); W = bb.LINE
+    b = f'<defs><pattern id="gr" width="100" height="100" patternUnits="userSpaceOnUse"><path fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="1.5" d="M20 0V100M40 0V100M60 0V100M80 0V100M0 20H100M0 40H100M0 60H100M0 80H100"/><path fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="2" d="M0 0V100M0 0H100"/></pattern></defs><rect {ALL} fill="{bb.BLUE}"/><rect {ALL} fill="url(#gr)"/>'
+    b += bb.L('M-20 -74H1220M600 0V-690', W, 2, 'opacity=".5" stroke-dasharray="34 10 6 10"') + bb.put(g, 600, -92, 1.36) + bb.put(bb.poles(-30, 0, -104, 56, W), 600 - ga * .62, -92 + (gy + 70 + ga * .2) * 1.36, 1.36) + bb.put(bb.hoist(W, bb.BLUE), 600 + ga * .7, -92 + (gy + 70 + ga * .19) * 1.36, 1.36) + bb.dimension(192, 1008, -8) + bb.upright(-92, -92 + gy * 1.36, 1090)
+    b += ''.join(bb.put(bb.man(W, 1, (26, -52)), x, -46, .6, k) for x, k in ((300, 1), (370, 1), (820, -1), (900, -1), (60, 1), (1150, -1)))
+    fit = lambda x, y, z, fill, w, wide: text(x, y, z, 'Saira Stencil One', 400, fill, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += fit(56, 172, 206, '#fff', 'JESUS', 520) + fit(628, 172, 206, '#fff', 'KILLS!', 520)
+    b += f'<rect x="136" y="202" width="928" height="870" fill="{bb.TAR}"/><clipPath id="cw"><rect x="142" y="208" width="916" height="858"/></clipPath><g clip-path="url(#cw)">{bb.wall(1070, 37, 5, x0=140, x1=1070, bw=66, bh=20, cut=False)}</g><rect x="168" y="230" width="864" height="816" fill="#f7ecd2" stroke="{bb.TAR}" stroke-width="5"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{bb.TAR}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#a8401f" d="{cores()}"/>')
+    b += f'<rect x="190" y="1096" width="820" height="92" fill="{bb.BLUE}" stroke="{W}" stroke-width="4"/>' + text(600, 1160, 52, 'IBM Plex Sans', 700, '#fff', addr('babel'), 'text-anchor="middle"')
+    b += fit(96, 1330, 140, '#fff', 'REPENT BEFORE', 1008) + fit(96, 1466, 140, '#fff', "IT'S TOO LATE!", 1008)
+    b += bb.scatter(4, 34, 40, 1160, 1540, 1760, '#fff', (.4, .95), .9, 120) + bb.wall(2220, 10, 3, x0=-20, x1=1230, bw=92, bh=32)
+    return b + ''.join(bb.put(bb.man(bb.TAR, 1, (34, -66), (-20, -46)), x, 1902, 1.9, k) for x, k in ((130, -1), (480, 1), (760, -1), (1080, 1))) + bb.put(bb.pile(bb.BRICK, bb.TAR, 3, 4), 622, 1902, 1.5)
+
+def goliath():
+    import tract_goliath as gl
+    b = f'<defs>{gl.DEFS}</defs><rect {ALL} fill="{gl.RED}"/>' + gl.P(gl.HILL, 'M-20 210V-260L160 -300L340 -262L520 -190L680 -190L860 -262L1040 -300L1220 -262V210Z') + gl.army(4, -10, 1220, -262, gl.INK, 1.1)
+    b += gl.P('#1d3c45', 'M-20 210V-74L400 -92L800 -78L1220 -92V210Z') + gl.put(gl.david(), 616, -36, 1.9) + f'<g transform="translate(600 -20) scale(1.12) translate(-450 -634)">{gl.between()}</g>'
+    b += gl.G(gl.INK, [(-20, -20), (1220, -34), (1220, 206), (-20, 206)])
+    fit = lambda x, y, z, fill, w, wide, a=0: f'<g transform="rotate({a} {x} {y})">' + text(x, y, z, 'Londrina Solid', 900, fill, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"') + '</g>'
+    b += fit(58, 168, 232, gl.CREAM, 'JESUS', 510, -1) + fit(630, 160, 232, gl.RED, 'KILLS!', 512, 1)
+    b += gl.G(gl.INK, [(134, 214), (1060, 200), (1070, 1068), (142, 1078)]) + gl.G(gl.CREAM, [(162, 236), (1036, 226), (1044, 1046), (168, 1052)])
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{gl.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{gl.RED}" d="{cores()}"/>')
+    b += gl.G(gl.LIT, [(186, 1100), (1010, 1092), (1018, 1186), (194, 1192)]) + text(600, 1163, 58, 'Karla', 800, gl.INK, addr('goliath'), 'text-anchor="middle"')
+    b += fit(90, 1336, 176, gl.CREAM, 'REPENT BEFORE', 1020, -.8) + fit(90, 1486, 176, gl.INK, "IT'S TOO LATE!", 1020, .6)
+    b += gl.P('#c8923e', 'M-20 2220V1880L300 1850L700 1884L1220 1856V2220Z') + ''.join(gl.put(gl.fleeing(gl.INK), x, y, 1) for x, y in ((880, 1874), (980, 1880), (1080, 1872), (1170, 1876))) + gl.put(gl.david(False, False), 470, 1950, 2.3) + gl.put(gl.sword(), 580, 1718, 1.75)
+    return b + gl.put(gl.fallen(), 600, 2046, 1.9)
+
+def spirits():
+    import tract_spirits as sv
+    b = f'<defs><pattern id="ni" width="180" height="180" patternUnits="userSpaceOnUse">{sv.plain()}</pattern><pattern id="go" width="90" height="90" patternUnits="userSpaceOnUse" patternTransform="scale(1.15)">{sv.gold()}</pattern></defs><rect {ALL} fill="{sv.GROUT}"/><rect {ALL} fill="url(#ni)"/>'
+    b += f'<g transform="translate(0 -700)">{sv.before_the_throne(-10, 1210, 690, 600, 190, 652, 84, 92, 104, 1, 10)}</g>'
+    b += f'<rect x="-20" y="-10" width="1240" height="214" fill="{sv.GROUT}"/><path d="M-20 -8H1220M-20 202H1220" stroke="{sv.GOLD}" stroke-width="6"/>'
+    fit = lambda x, y, z, w, wide: text(x, y, z, 'Cinzel', 900, 'url(#go)', w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += fit(50, 170, 198, 'JESUS', 530) + fit(634, 170, 198, 'KILLS!', 516)
+    b += f'<rect x="132" y="204" width="936" height="870" fill="{sv.GROUT}"/><g transform="translate(132 204)">' + ''.join(f'<rect x="{x}" y="{y}" width="21" height="21" fill="{(sv.GOLD, sv.RED, sv.LIT, sv.BLUE)[(x + y) // 24 % 4]}"/>' for x in range(1, 930, 24) for y in range(1, 860, 24) if x < 20 or x > 905 or y < 20 or y > 838) + '</g><rect x="162" y="232" width="876" height="814" fill="#fff8e0"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{sv.NIGHT}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#b8301a" d="{cores()}"/>')
+    b += f'<rect x="190" y="1096" width="820" height="92" fill="{sv.GROUT}" stroke="{sv.GOLD}" stroke-width="5"/>' + text(600, 1160, 54, 'Gentium Book Plus', 700, '#fff8e0', addr('spirits'), 'text-anchor="middle"')
+    b += f'<rect x="-20" y="1206" width="1240" height="284" fill="{sv.GROUT}"/><path d="M-20 1208H1220M-20 1488H1220" stroke="{sv.GOLD}" stroke-width="6"/>' + fit(80, 1332, 132, 'REPENT BEFORE', 1040) + fit(80, 1456, 132, "IT'S TOO LATE!", 1040)
+    return b + f'<g transform="translate(0 1492)">{sv.one_lampstand(620, -10, 1210, 600, 170, 380, 130, 24)}</g>'
+
+def ezekiel10():
+    import tract_ezekiel as ez
+    b = f'<defs>{ez.DEFS}<linearGradient id="tt" x2="0" y2="1"><stop stop-color="#fbe3a0"/><stop offset=".5" stop-color="#d9a63c"/><stop offset=".56" stop-color="#94651d"/><stop offset="1" stop-color="#fbe3a0"/></linearGradient></defs><rect {ALL} fill="{ez.INK}"/>'
+    b += ez.put(ez.throne(), 600, -330, 1.12) + ''.join(ez.put(ez.fire(130, 260, s), x, 0) for s, x in ((1, 90), (5, 600), (2, 1110))) + ''.join(ez.put(ez.cherub(), x, -28, .64) for x in (147, 449, 751, 1053)) + ''.join(ez.put(ez.wheel(), x, -62, .46) for x in (244, 546, 654, 956))
+    b += f'<rect x="-20" y="-14" width="1240" height="222" fill="{ez.INK}"/><path stroke="{ez.GOLD}" stroke-width="5" d="M-20 -12H1220"/><path stroke="{ez.GOLD}" stroke-width="2.5" d="M-20 -2H1220"/>'
+    fit = lambda x, y, z, w, wide: text(x, y, z, 'Limelight', 400, 'url(#tt)', w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += fit(50, 172, 212, 'JESUS', 530) + fit(634, 172, 212, 'KILLS!', 520)
+    b += ''.join(f'<rect x="{600-w}" y="{y}" width="{2*w}" height="{h}" fill="{c}"/>' for w, y, h, c in ((470, 204, 870, ez.GOLD), (464, 210, 858, ez.INK), (456, 218, 842, ez.GOLD), (452, 222, 834, ez.INK), (440, 232, 814, '#fff8e8')))
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{ez.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{ez.EMBER}" d="{cores()}"/>')
+    b += f'<rect x="190" y="1096" width="820" height="92" fill="{ez.DEEP}" stroke="{ez.GOLD}" stroke-width="4"/>' + text(600, 1160, 52, 'Spectral', 800, ez.LIT, addr('ezekiel10'), 'text-anchor="middle"')
+    b += fit(80, 1326, 132, 'REPENT BEFORE', 1040) + fit(80, 1466, 132, "IT'S TOO LATE!", 1040)
+    b += ez.fan(600, 1500, 0, 1100, '#2a1410', 41, 180, 360, .5) + ez.falling(1, 11, 20, 1180, 1690, 1810, (13, 20)) + ez.city(5, 1960, '#241a16', ez.GOLD, 2200, -40, 1240, 1.5, ez.LIT)
+    return b + ''.join(ez.put(ez.fire(150, 190, s), x, 2110) for s, x in ((1, 80), (2, 330), (3, 600), (4, 860), (5, 1120)))
+
+
+
+def code():
+    import tract_falling as fc
+    b = f'<defs>{fc.defs()}{fc.PILLS}{fc.LIGHT}</defs><rect {ALL} fill="{fc.BLACK}"/>' + fc.rain(12, 14, 1200, -700, 2110, 40, 1.12, 1, .85)
+    b += '<circle cx="600" cy="80" r="620" fill="url(#lo)" opacity=".3"/>' + f'<rect x="30" y="-26" width="1140" height="238" fill="{fc.BLACK}" stroke="{fc.GREEN}" stroke-width="4"/>'
+    fit = lambda x, y, z, w, wide, c=fc.WHITE: text(x, y, z, 'Share Tech Mono', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs" stroke="{c}" stroke-width="5"')
+    b += f'<g style="filter:drop-shadow(0 0 12px {fc.GREEN})">' + fit(56, 176, 236, 'JESUS', 510) + fit(616, 176, 236, 'KILLS!', 530) + '</g>'
+    b += f'<rect x="138" y="206" width="924" height="866" fill="{fc.BLACK}" stroke="{fc.GREEN}" stroke-width="5"/><rect x="156" y="222" width="888" height="834" fill="#dcffe7"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="#02210d">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#063d1a" d="{cores()}"/>')
+    b += f'<rect x="150" y="1096" width="900" height="92" fill="{fc.BLACK}" stroke="{fc.GREEN}" stroke-width="4"/>' + text(600, 1160, 50, 'JetBrains Mono', 800, fc.PALE, addr('code'), 'text-anchor="middle"')
+    b += f'<rect x="60" y="1214" width="1080" height="290" fill="{fc.BLACK}" stroke="{fc.GREEN}" stroke-width="4"/>' + fit(90, 1336, 130, 'REPENT BEFORE', 1020, fc.GREEN) + fit(90, 1470, 130, "IT'S TOO LATE!", 1020, fc.GREEN)
+    return b + '<circle cx="600" cy="1800" r="420" fill="url(#lo)" opacity=".5"/>' + fc.put(fc.table(), 600, 1830, 1.9) + fc.put(fc.pill('pr', -10), 390, 1790, 1.75) + fc.put(fc.pill('pb', 10), 810, 1790, 1.75) + fc.put(fc.pill('pr', -24), 330, -440, 2.1) + fc.put(fc.pill('pb', 20), 860, -400, 2.1)
+
+
+
+def soap():
+    import tract_soap as so
+    b = f'<defs>{so.DEFS}{noise("gr", ".5", 3, "0 0 0 0 .07 0 0 0 0 .07 0 0 0 0 .06 0 1 0 0 -.45")}{noise("st", ".004 .0015", 5, "0 0 0 0 .07 0 0 0 0 .07 0 0 0 0 .05 2.4 0 0 0 -1.1")}</defs><rect {ALL} fill="#7a7769"/><rect {ALL} filter="url(#st)"/><rect {ALL} filter="url(#gr)"/>'
+    b += so.L(''.join(f'M0 {y}H1200' for y in range(-560, 1500, 180)), '#4f4c42', 5, 'opacity=".6"') + so.put(so.pipe(0, x0=-20, x1=700, joints=(90, 330, 620)), 0, -640, 1.8) + so.put(so.bulb(190, 560), 600, -640, 1.25)
+    b += so.bubbles(8, 18, 60, 1140, -380, -110, 34)
+    b += f'<rect x="28" y="4" width="1144" height="222" rx="62" fill="{so.DEEP}"/><rect x="28" y="-24" width="1144" height="222" rx="62" fill="url(#so)"/><rect x="38" y="-14" width="1124" height="202" rx="54" fill="none" stroke="{so.SHINE}" stroke-width="5" opacity=".8"/>'
+    fit = lambda x, y, z, w, wide, c, k='': text(x, y, z, 'Bowlby One', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"{k}')
+    b += ''.join(fit(82, 154 + d, 176, 'JESUS', 500, c) + fit(622, 154 + d, 176, 'KILLS!', 496, c) for d, c in ((5, so.SHINE), (-4, '#6d1f38'), (0, '#a83a5b')))
+    b += f'<g transform="rotate(-.4 600 640)"><rect x="160" y="246" width="894" height="828" fill="{so.INK}" opacity=".5"/><rect x="150" y="234" width="900" height="828" fill="#fffdf6"/></g>' + ''.join(f'<rect x="-70" y="-20" width="140" height="40" fill="#d8cf9a" fill-opacity=".9" transform="translate({x} {y}) rotate({a})"/>' for x, y, a in ((160, 1056, 40), (1040, 1050, -42)))
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{so.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#6d1f38" d="{cores()}"/>')
+    b += f'<rect x="150" y="1100" width="900" height="88" fill="{so.PAPER}"/>' + text(600, 1160, 50, 'Courier Prime', 700, so.INK, addr('soap'), 'text-anchor="middle"')
+    b += f'<rect x="60" y="1226" width="1080" height="300" rx="70" fill="{so.DEEP}"/><rect x="60" y="1204" width="1080" height="300" rx="70" fill="url(#so)"/><rect x="70" y="1214" width="1060" height="280" rx="62" fill="none" stroke="{so.SHINE}" stroke-width="5" opacity=".8"/>'
+    b += ''.join(fit(110, 1334 + d, 104, 'REPENT BEFORE', 980, c) + fit(110, 1460 + d, 104, "IT'S TOO LATE!", 980, c) for d, c in ((4, so.SHINE), (-3, '#6d1f38'), (0, '#a83a5b')))
+    b += f'<rect x="-20" y="1720" width="1240" height="420" fill="{so.FLOOR}"/><rect x="-20" y="1716" width="1240" height="8" fill="{so.INK}"/><ellipse cx="600" cy="1890" rx="560" ry="100" fill="#d9cf6a" opacity=".3"/>'
+    return b + ''.join(so.put(so.bar(), x, y, 1.9) for x, y in ((385, 1800), (815, 1808), (600, 1650))) + so.put(so.suds(5, 480, 90, 60, 8, 28), 600, 1960, 2) + so.bubbles(4, 12, 80, 1120, 1540, 1680, 28)
+
+
+
+def masks():
+    import tract_masks as mk
+    b = f'<defs>{mk.DEFS}<linearGradient id="tt" x2="0" y2="1"><stop stop-color="#fff0bd"/><stop offset=".55" stop-color="#e2b257"/><stop offset="1" stop-color="#a8752a"/></linearGradient></defs><rect {ALL} fill="{mk.NIGHT}"/>' + mk.checks(1760, 360, 600, -20, 1220, step=260, rows=7)
+    b += mk.C(600, -300, 640, 'url(#cg)') + mk.C(600, 1700, 700, 'url(#cg)') + ''.join(mk.put(mk.curtain(0, 330, 2500, 8, .4, 3), x, -640, 1, k) for x, k in ((-10, 1), (1210, -1)))
+    b += ''.join(mk.put(mk.candle(h, w), x, -40, 1.5) for x, h, w in ((330, 90, 24), (392, 50, 26), (808, 56, 26), (872, 96, 24))) + mk.put(mk.fullface(), 600, -262, 1.32) + mk.valance(-20, 1220, -560, 5, 76)
+    fit = lambda x, y, z, w, wide: text(x, y, z, 'Abril Fatface', 400, 'url(#tt)', w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    panel = lambda y, h: f'<rect x="36" y="{y}" width="1128" height="{h}" fill="{mk.BLACK}" stroke="{mk.GOLD}" stroke-width="6"/><rect x="48" y="{y+12}" width="1104" height="{h-24}" fill="none" stroke="{mk.GOLD}" stroke-width="2"/>'
+    b += panel(-36, 244) + fit(74, 164, 198, 'JESUS', 520) + fit(640, 164, 198, 'KILLS!', 486)
+    b += f'<rect x="138" y="204" width="924" height="872" fill="{mk.GOLD}"/><rect x="146" y="212" width="908" height="856" fill="{mk.BLACK}"/><rect x="154" y="220" width="892" height="840" fill="#fffaf0"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="#1a0509">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{mk.RED}" d="{cores()}"/>')
+    b += f'<rect x="150" y="1096" width="900" height="92" fill="{mk.CREAM}" stroke="{mk.GOLD}" stroke-width="5"/>' + text(600, 1160, 58, 'Cormorant Garamond', 700, mk.BLACK, addr('masks'), 'text-anchor="middle"')
+    b += panel(1216, 304) + fit(84, 1350, 122, 'REPENT BEFORE', 1032) + fit(84, 1480, 122, "IT'S TOO LATE!", 1032)
+    return b + ''.join(mk.put(mk.candelabra(), x, 2010, 1.25) for x in (235, 965)) + mk.put(mk.half('go', mk.RED, (mk.RED, mk.WINE)), 600, 1850, 1.5)
+
+
+
+def noir():
+    import tract_noir as no
+    hat, phone, camera, lamp, photo = no.shelf()
+    b = f'<defs>{no.DEFS}<linearGradient id="ev" x2="0" y2="1"><stop stop-color="#5e2c13"/><stop offset=".22" stop-color="#d98a32"/><stop offset=".3" stop-color="#f6c672"/><stop offset=".5" stop-color="#8a4a20"/><stop offset="1" stop-color="#24140c"/></linearGradient></defs><rect {ALL} fill="url(#ev)"/>'
+    b += no.C(330, -330, 74, '#fff3cc') + no.put(no.city(12, 0, '#8a4a20', None, 0, 1200, 60, 150), 0, 20, 1.6) + no.put(no.tower(0, '#6a3517', no.GLOW), 600, 0, 1.42) + no.put(no.city(3, 0, '#4a2413', no.AMBER, 0, 1200, 30, 92), 0, 20, 1.5) + ''.join(no.put(no.palm(h, s), x, 20, k) for x, h, s, k in ((110, 250, 1, 1.5), (215, 180, 4, 1.4), (1010, 260, 2, 1.5), (1120, 190, 6, 1.4)))
+    b += no.L(''.join(f'M0 {y}H1200' for y in range(-560, -30, 50)), no.INK, 16, 'opacity=".2"') + no.slats(6, 1240, 26, -712, '#e6c78f', '#6d4626', -20)
+    b += f'<rect x="-20" y="-40" width="1240" height="256" fill="{no.INK}"/><path stroke="{no.AMBER}" stroke-width="5" d="M-20 -38H1220M-20 214H1220"/>'
+    fit = lambda x, y, z, w, wide, c: text(x, y, z, 'Righteous', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += ''.join(fit(48 + d, 170 + d, 226, 'JESUS', 540, c) + fit(632 + d, 170 + d, 226, 'KILLS!', 516, c) for d, c in ((8, no.RUST), (4, no.RUST), (0, no.CREAM)))
+    b += f'<rect x="138" y="216" width="924" height="856" fill="{no.TAN}"/><rect x="150" y="228" width="900" height="832" fill="#fff6df"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{no.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{no.RUST}" d="{cores()}"/>')
+    b += f'<rect x="150" y="1096" width="900" height="92" fill="{no.INK}" stroke="{no.AMBER}" stroke-width="4"/>' + text(600, 1158, 46, 'Libre Caslon Text', 700, no.CREAM, addr('noir'), 'text-anchor="middle"')
+    b += fit(80, 1332, 138, 'REPENT BEFORE', 1040, no.GLOW) + fit(80, 1476, 138, "IT'S TOO LATE!", 1040, no.GLOW)
+    b += f'<rect x="-20" y="1880" width="1240" height="240" fill="{no.BROWN}"/><rect x="-20" y="1880" width="1240" height="26" fill="{no.SEPIA}"/><rect x="-20" y="1880" width="1240" height="8" fill="{no.TAN}"/>'
+    return b + no.put(lamp(), 960, 1950, 2.1) + no.put(phone(), 640, 1946, 2) + no.put(hat(), 320, 1920, 2) + no.put(photo(-6, 1), 470, 2060, 1.5) + no.put(photo(5, 0), 640, 2064, 1.5)
+
+
+
+def clock():
+    import tract_clock as ck
+    b = f'<defs>{ck.DEFS}<linearGradient id="ev" x2="0" y2="1"><stop stop-color="#0c1230"/><stop offset=".24" stop-color="#3a4a9a"/><stop offset=".5" stop-color="#1a2350"/><stop offset="1" stop-color="#070a18"/></linearGradient><linearGradient id="tt" x2="0" y2="1"><stop offset=".08" stop-color="#fff"/><stop offset=".3" stop-color="#8fb0e8"/><stop offset=".49" stop-color="#eaf2ff"/><stop offset=".51" stop-color="#26357a"/><stop offset=".64" stop-color="#8a4584"/><stop offset=".8" stop-color="#ff8a3e"/><stop offset="1" stop-color="#ffe08a"/></linearGradient></defs><rect {ALL} fill="url(#ev)"/>'
+    b += ck.C(600, -420, 620, 'url(#fl)', 'opacity=".8"') + ck.bolt(9, 1010, -720, 600, -510, 13, 5) + ck.put(ck.tower(), 600, 20, 1.01) + ck.C(600, -512, 70, 'url(#fl)')
+    b += f'<rect x="-20" y="-34" width="1240" height="250" fill="{ck.INK}"/><path stroke="{ck.MIST}" stroke-width="5" d="M-20 -32H1220M-20 214H1220"/>'
+    fit = lambda x, y, z, w, wide, c, k='': text(x, y, z, 'Russo One', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"{k}')
+    b += fit(46, 170, 218, 'JESUS', 546, 'url(#tt)', ' stroke="#fff" stroke-width="4"') + fit(640, 170, 218, 'KILLS!', 514, 'url(#tt)', ' stroke="#fff" stroke-width="4"')
+    b += f'<rect x="136" y="218" width="928" height="854" rx="22" fill="url(#dm)" stroke="{ck.INK}" stroke-width="4"/><rect x="152" y="230" width="896" height="830" rx="12" fill="#f8fbff" stroke="{ck.INK}" stroke-width="4"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{ck.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#1f3a94" d="{cores()}"/>')
+    b += f'<rect x="150" y="1096" width="900" height="92" rx="12" fill="#05070f" stroke="{ck.MIST}" stroke-width="5"/>' + text(600, 1159, 50, 'Chakra Petch', 700, ck.AMBER, addr('clock'), 'text-anchor="middle"')
+    b += ck.put(ck.road(400, 40, 3), 600 - 450 * 1.42, 1545, 1.42)
+    return b + ''.join(fit(80, y, 130, t, 1040, c, k) for c, k in ((ck.INK, f' stroke="{ck.INK}" stroke-width="22" stroke-linejoin="round"'), (ck.AMBER, '')) for y, t in ((1326, 'REPENT BEFORE'), (1460, "IT'S TOO LATE!")))
+
+
+
+def bats():
+    import tract_bats as bt
+    b = f'<defs>{bt.DEFS}{noise("cl", ".003 .007", 11, "0 0 0 0 .42 0 0 0 0 .53 0 0 0 0 .58 2.6 0 0 0 -1.05", 5)}</defs><rect {ALL} fill="#0e151d"/><rect {ALL} filter="url(#cl)"/>'
+    b += '<path fill="url(#bm)" opacity=".3" d="M540 1720L-60 -60H1260L660 1720Z"/>' + ''.join(bt.put(bt.bat(k), x, y, s) for x, y, s, k in ((600, -330, 2.4, .5), (240, -470, 1.2, -.6), (960, -480, 1.3, .1), (180, -190, 1.1, .8), (1010, -180, 1.2, -.3))) + bt.flock(5, 26, 20, 1180, -680, -120, .8, 1.6)
+    b += bt.rain(8, 300, 0, 1260, -720, 2100, l=90) + f'<rect x="20" y="-46" width="1160" height="262" rx="120" fill="#f3f4dc" opacity=".35"/><rect x="34" y="-34" width="1132" height="240" rx="110" fill="#f8f9e6"/>'
+    fit = lambda x, y, z, w, wide, c: text(x, y, z, 'Germania One', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += fit(92, 172, 236, 'JESUS', 490, bt.INK) + fit(626, 172, 236, 'KILLS!', 482, bt.INK)
+    b += f'<rect x="138" y="216" width="924" height="856" fill="url(#st)" stroke="{bt.INK}" stroke-width="6"/><rect x="152" y="230" width="896" height="830" fill="#f4f6e6" stroke="{bt.INK}" stroke-width="4"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{bt.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#24384a" d="{cores()}"/>')
+    b += f'<rect x="150" y="1096" width="900" height="92" fill="{bt.INK}" stroke="{bt.STONE}" stroke-width="5"/>' + text(600, 1160, 60, 'Grenze', 800, bt.LAMP, addr('bats'), 'text-anchor="middle"')
+    b += bt.put(bt.skyline(3, 0, '#2c4152', 260, 460, -20, 640, 0, '#1f2e3a'), 0, 2060, 1.95) + bt.put(bt.skyline(17, 0, '#17242f', 60, 150, -20, 640), 0, 2110, 1.95)
+    b += ''.join(fit(80, y, 144, t, 1040, c).replace('<text', f'<text{k}') for c, k in ((bt.INK, f' stroke="{bt.INK}" stroke-width="26" stroke-linejoin="round"'), (bt.LAMP, '')) for y, t in ((1332, 'REPENT BEFORE'), (1472, "IT'S TOO LATE!")))
+    return b + bt.put(bt.gargoyle(), 880, 2000, 2.3) + f'<rect x="-20" y="2000" width="1240" height="130" fill="#33434f" stroke="{bt.INK}" stroke-width="6"/>' + bt.put(bt.searchlight(), 260, 2000, 1.9)
+
+
+
+def stripes():
+    import tract_stripes as ss
+    b = f'<defs>{ss.DEFS}</defs><g transform="translate(-40 -720)">{ss.warp(5, 1290, 2880, 16, sway=26)}</g>'
+    b += ss.C(600, -330, 360, ss.INK) + ss.C(600, -330, 336, ss.VIOLET) + ss.C(790, -480, 84, '#e9f7b0') + ss.put(ss.tree(330, 4), 330, -50, 1.1) + ss.put(ss.tree(330, 7), 870, -50, 1.1, -1) + ss.put(ss.house(), 594, -56, 1.12)
+    b += f'<g transform="rotate(-1.2 600 90)"><path fill="{ss.INK}" d="M10 -52L1190 -40L1180 222L22 214Z"/><path fill="{ss.VIOLET}" d="M24 -38L1174 -26L1166 208L36 200Z"/>'
+    fit = lambda x, y, z, w, wide, c, k='': text(x, y, z, 'Londrina Solid', 900, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"{k}')
+    two = lambda x, y, z, w, wide: fit(x, y, z, w, wide, ss.INK, f' stroke="{ss.INK}" stroke-width="24" stroke-linejoin="round"') + fit(x, y, z, w, wide, ss.GREEN)
+    b += two(66, 176, 248, 'JESUS', 520) + two(638, 176, 248, 'KILLS!', 494) + '</g>'
+    b += f'<rect x="136" y="214" width="928" height="858" fill="{ss.INK}"/><rect x="150" y="228" width="900" height="832" fill="#fbf9ee"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 259, 760, f'<g fill="{ss.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{ss.VIOLET}" d="{cores()}"/>')
+    b += f'<rect x="140" y="1092" width="920" height="98" fill="{ss.INK}"/>' + text(600, 1158, 46, 'Bitter', 800, ss.GREEN, addr('stripes'), 'text-anchor="middle"')
+    b += f'<path fill="{ss.INK}" d="M40 1216L1160 1206L1150 1510L54 1500Z"/><path fill="{ss.PLUM}" d="M54 1230L1146 1220L1137 1496L67 1487Z"/>' + fit(96, 1346, 144, 'REPENT BEFORE', 1006, ss.GREEN) + fit(96, 1474, 144, "IT'S TOO LATE!", 1006, ss.GREEN)
+    b += f'<path fill="{ss.SAND}" stroke="{ss.INK}" stroke-width="12" d="M-30 2130V1960Q160 1880 420 1940T900 1930T1240 1950V2130Z"/>'
+    w = ss.tube([(150, 270), (150, 130), (110, 30), (30, -10), (-50, 20)], 34, 34, ss.INK, ss.PAPER, 25, '#5b2a86') + ss.put(ss.maw(1), -96, 34)
+    return b + ss.C(520, 1730, 200, ss.VIOLET, f'stroke="{ss.INK}" stroke-width="12"') + ss.put(w, 620, 1660, 1.55) + f'<path fill="{ss.SAND}" d="M-30 2130V2030Q300 1980 700 1990T1240 1970V2130Z"/>'
+
+
+
+def lanes():
+    import tract_lanes as ln
+    b = f'<defs>{ln.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="url(#wa)"/>'
+    b += ''.join(ln.put(ln.star(r, 16, c, h), x, y) for x, y, r, c, h in ((600, -400, 250, ln.GOLD, ln.ORANGE), (180, -520, 120, ln.SEA, ln.CREAM), (1030, -560, 130, ln.ORANGE, ln.GOLD), (190, -180, 100, ln.ORANGE, ln.GOLD), (1010, -190, 104, ln.SEA, ln.CREAM), (90, 560, 78, ln.GOLD, ln.RED), (1110, 700, 78, ln.ORANGE, ln.GOLD)))
+    fit = lambda x, y, z, wide, c, k='': text(x, y, z, 'Shrikhand', 400, c, 'JESUS KILLS!', f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"{k}')
+    b += f'<g transform="rotate(-2 600 90)"><rect x="14" y="-44" width="1172" height="244" rx="110" fill="{ln.INK}"/><rect x="24" y="-34" width="1152" height="224" rx="100" fill="{ln.GOLD}"/><rect x="38" y="-20" width="1124" height="196" rx="88" fill="{ln.RED}" stroke="{ln.INK}" stroke-width="8"/>' + fit(104, 142, 178, 1004, ln.INK) + fit(96, 133, 178, 1004, ln.CREAM) + '</g>'
+    b += f'<rect x="154" y="222" width="892" height="846" rx="44" fill="{ln.INK}"/><rect x="164" y="232" width="872" height="826" rx="36" fill="{ln.ORANGE}"/><rect x="180" y="246" width="840" height="798" rx="24" fill="#fffaf0"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{ln.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{ln.WINE}" d="{cores()}"/>')
+    b += f'<rect x="150" y="1090" width="900" height="98" rx="49" fill="{ln.CREAM}" stroke="{ln.INK}" stroke-width="8"/>' + text(600, 1156, 46, 'Jost', 700, ln.WINE, addr('lanes'), 'text-anchor="middle"')
+    t = lambda y, w, wide: ''.join(text(600 + d, y + d, 128, 'Shrikhand', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"') for d, c in ((7, ln.INK), (0, ln.GOLD)))
+    b += t(1330, 'REPENT BEFORE', 1080) + t(1466, "IT'S TOO LATE!", 1040)
+    b += ln.R(-60, 1530, 1320, 26, ln.GOLD) + ln.R(-60, 1556, 1320, 160, '#120c0a') + ln.floor(1712, 2130, 420, 1050, 3, 600) + ''.join(ln.rack10(1.75, 600 + k * 420, 1760) for k in (-1, 0, 1)) + ''.join(ln.R(600 + (k - .5) * 420 - 20, 1556, 40, 170, ln.TEAL) for k in (0, 1))
+    return b + '<ellipse cx="700" cy="2046" rx="120" ry="18" opacity=".4"/>' + ln.put(ln.ball(118, ln.TEAL, 3), 690, 1934)
+
+
+
+def ducts():
+    import tract_ducts as du
+    b = f'<defs>{du.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="#39464a"/>' + du.put(du.well(620), -200, -760, 1.78)
+    b += ''.join(du.duct(d, w, c) for d, w, c in (('M-80 -330H60C190 -330 170 -120 170 0V300C170 420 62 380 62 520V1300C62 1500 200 1480 200 1640V2140', 104, du.STONE), ('M1280 -420H1170C1030 -420 1060 -200 1060 -60V300C1060 420 1140 420 1140 560V1330C1140 1500 1010 1500 1010 1660V2140', 104, du.PALE)))
+    b += du.collar(170, -160, 0, 114) + du.collar(1060, -180, 0, 114) + du.collar(62, 1240, 0, 114) + du.collar(1140, 1240, 0, 114) + du.put(du.gauge(56, 40), 62, 640) + du.put(du.gauge(56, -50), 1140, 780)
+    bolt = lambda x, y: du.C(x, y, 9, du.INK)
+    b += f'<rect x="8" y="-54" width="1184" height="258" fill="{du.INK}"/><rect x="16" y="-46" width="1168" height="242" fill="{du.STONE}"/><rect x="28" y="-34" width="1144" height="218" fill="{du.PAPER}" stroke="{du.INK}" stroke-width="6"/>' + ''.join(bolt(x, y) for x in (52, 1148) for y in (-12, 162))
+    b += text(76, 154, 214, 'Saira Stencil One', 400, du.RED, 'JESUS', 'textLength="500" lengthAdjust="spacingAndGlyphs"') + text(632, 154, 214, 'Saira Stencil One', 400, du.RED, 'KILLS!', 'textLength="492" lengthAdjust="spacingAndGlyphs"')
+    b += ''.join(f'<rect x="{170+k*16}" y="{226+k*12}" width="860" height="836" fill="{c}" stroke="{du.INK}" stroke-width="5"/>' for k, c in ((2, '#e4b9b4'), (1, '#c3d6de'))) + f'<rect x="164" y="220" width="864" height="840" fill="#fbf8ec" stroke="{du.INK}" stroke-width="6"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(216, 260, 760, f'<g fill="{du.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#7c231d" d="{cores()}"/>')
+    b += f'<rect x="150" y="1100" width="900" height="92" fill="{du.PAPER}" stroke="{du.INK}" stroke-width="7"/>' + text(600, 1163, 48, 'Zilla Slab', 700, du.INK, addr('ducts'), 'text-anchor="middle"')
+    b += f'<rect x="20" y="1220" width="1160" height="288" fill="{du.PAPER}" stroke="{du.INK}" stroke-width="7"/>' + ''.join(bolt(x, y) for x in (46, 1154) for y in (1246, 1482))
+    t = lambda y, w, wide: text(600, y, 132, 'Saira Stencil One', 400, du.RED, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += t(1352, 'REPENT BEFORE', 1040) + t(1480, "IT'S TOO LATE!", 1000)
+    return b + du.R(-60, 1960, 1320, 200, '#6e7a74') + du.R(-60, 1944, 1320, 30, du.PALE, f'stroke="{du.INK}" stroke-width="7"') + du.put(du.machine(1), 600, 1944, 2.9)
+
+
+
+def desert():
+    import tract_desert as ds, math
+    b = f'<defs>{ds.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{ds.HOT}"/>'
+    b += ''.join(ds.P(ds.SUN, f'M600 640L{ds.f(600+2400*math.cos(a))} {ds.f(640+2400*math.sin(a))}L{ds.f(600+2400*math.cos(a+.13))} {ds.f(640+2400*math.sin(a+.13))}Z') for a in [i * math.pi / 12 for i in range(24)])
+    b += ''.join(ds.put(ds.bat(s), x, y) for x, y, s in ((560, -430, 3.1), (230, -200, 1.5), (960, -210, 1.8), (170, -590, 1.4), (1010, -600, 1.3), (610, -130, 1.1)))
+    t = lambda x, y, z, w, wide, c: text(x, y, z, 'Knewave', 400, c, w, f'textLength="{wide}" lengthAdjust="spacingAndGlyphs"' + (f' stroke="{ds.INK}" stroke-width="42" stroke-linejoin="round"' if c == ds.INK else ''))
+    b += '<g transform="rotate(-3 600 90)">' + t(50, 170, 238, 'JESUS KILLS!', 1100, ds.INK) + t(50, 170, 238, 'JESUS KILLS!', 1100, ds.WHITE) + '</g>'
+    b += f'<path fill="{ds.INK}" d="M136 236L300 222L560 232L820 220L1062 234L1054 480L1068 760L1056 1074L800 1084L520 1074L260 1086L138 1072L148 760L134 500Z"/>' + ds.put(ds.splat(34, 4), 1100, 300) + ds.put(ds.splat(30, 9), 96, 980) + '<rect x="162" y="244" width="876" height="816" fill="#fffaec"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 270, 760, f'<g fill="{ds.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#b3150d" d="{cores()}"/>')
+    b += f'<path fill="{ds.INK}" d="M150 1104L1052 1096L1046 1190L156 1196Z"/>' + text(600, 1164, 50, 'Sansita', 800, ds.SUN, addr('desert'), 'text-anchor="middle"')
+    b += ds.P(ds.PLUM, 'M-60 1620L160 1500L330 1512L420 1610L760 1600L900 1480L1060 1490L1260 1600V1700H-60Z') + ds.R(-60, 1600, 1320, 560, ds.SAND) + ''.join(ds.put(ds.cactus(h), x, y) for x, y, h in ((130, 1800, 260), (1080, 1780, 240)))
+    b += ''.join(t(x, y, 156, w, wide, c) for x, y, w, wide in ((70, 1352, 'REPENT BEFORE', 1060), (100, 1506, "IT'S TOO LATE!", 1000)) for c in (ds.INK, ds.SUN))
+    b += ds.P(ds.INK, 'M-60 1790Q200 1720 480 1786T1260 1770V2160H-60Z') + ds.P(ds.SUN, ''.join(f'M{x} {2040+(16 if i%2 else -8)}l130 {-14 if i%2 else 14}v22l-130 {14 if i%2 else -14}Z' for i, x in enumerate(range(-60, 1260, 250))))
+    return b + ds.put(ds.car(), 600, 1960, 2.6)
+
+
+
+def slime():
+    import tract_slime as sm
+    b = f'<defs>{sm.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="url(#ng)"/>' + sm.slime(-80, 1290, -640, 23, 20, 110, 92, -780)
+    b += sm.C(1010, -300, 70, sm.PAPER) + f'<g transform="translate(600 -60)">{"".join(sm.put(g, x, 0, 1.14) for g, x in ((sm.house(190, 290, "#6a4436", 1), -400), (sm.house(190, 270, "#7a4a3a", 2), 186), (sm.house(190, 250, "#5a3a40", 3), -616), (sm.house(190, 300, "#5a3a40", 4), 402)))}{sm.put(sm.station(), 0, 0, 1.2)}</g><g transform="translate(600 -461) scale(1.2)">{sm.slime(-150, 150, 4, 8, 14, 60, 25, -8)}</g>'
+    b += f'<rect x="-60" y="-66" width="1320" height="2300" fill="{sm.INK}"/>' + sm.slime(-80, 1290, 1560, 31, 30, 230, 92, 1500)
+    t = lambda y, z, w, wide, c, k=600: ''.join(text(k + d, y + d * 1.3, z, 'Bungee', 400, e, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"') for d, e in ((8, sm.RED), (0, c)))
+    b += t(164, 214, 'JESUS KILLS!', 1100, '#ffffff')
+    b += f'<rect x="146" y="214" width="908" height="864" rx="26" fill="{sm.GREEN}"/><rect x="164" y="232" width="872" height="828" rx="14" fill="#fbfff2"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{sm.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#8c1a12" d="{cores()}"/>')
+    b += f'<rect x="146" y="1100" width="908" height="88" fill="{sm.GLOW}"/>' + text(600, 1160, 45, 'Chivo', 800, sm.INK, addr('slime'), 'text-anchor="middle"')
+    b += t(1322, 126, 'REPENT BEFORE', 1100, sm.GREEN) + t(1456, 126, "IT'S TOO LATE!", 1060, sm.GREEN)
+    q = 'M-60 2160V1900' + ''.join(f'q55 {-34 if i%2 else -26} 110 0t110 0' for i in range(6)) + 'V2160Z'
+    return b + sm.pool(q, 9) + ''.join(sm.C(x, y, r, sm.LIME, f'stroke="{sm.DEEP}" stroke-width="6"') for x, y, r in ((160, 1990, 26), (420, 2050, 18), (700, 1970, 30), (930, 2040, 20), (1090, 1960, 16)))
+
+
+
+def circus():
+    import tract_circus as cu, math
+    b = f'<defs>{cu.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{cu.CREAM}"/>' + ''.join(cu.P('#f3d48a', f'M600 -240L{cu.f(600+2600*math.cos(a))} {cu.f(-240+2600*math.sin(a))}L{cu.f(600+2600*math.cos(a+.13))} {cu.f(-240+2600*math.sin(a+.13))}Z') for a in [i * .2618 for i in range(24)])
+    b += cu.put(cu.tent(7, 520, 330), 150, -50) + cu.put(cu.tent(7, 520, 330), 1050, -50) + cu.put(cu.tent(11, 860, 560), 600, -44) + cu.put(cu.hoop(112, 26, 3), 600, -200)
+    b += f'<rect x="-60" y="-62" width="1320" height="2300" fill="{cu.INK}"/><path stroke="{cu.GOLD}" stroke-width="7" d="M-60 -56H1260"/>'
+    t = lambda y, z, w, wide, c: ''.join(text(600 + d, y + d, z, 'Rye', 400, e, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"') for d, e in ((8, cu.RED), (0, c)))
+    b += t(156, 190, 'JESUS KILLS!', 1090, cu.CREAM)
+    b += f'<rect x="146" y="212" width="908" height="868" fill="{cu.GOLD}"/><rect x="156" y="222" width="888" height="848" fill="{cu.RED}"/><rect x="170" y="236" width="860" height="820" fill="#fffaea"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{cu.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{cu.RED}" d="{cores()}"/>')
+    b += f'<rect x="146" y="1102" width="908" height="86" fill="{cu.GOLD}"/>' + text(600, 1163, 54, 'Old Standard TT', 700, cu.INK, addr('circus'), 'text-anchor="middle"')
+    b += t(1318, 118, 'REPENT BEFORE', 1080, cu.GOLD) + t(1452, 118, "IT'S TOO LATE!", 1040, cu.GOLD)
+    return b + f'<g transform="translate(-6 1560) scale(1.35)">{cu.put(cu.elephant(), 110, 330, 1.25)}{cu.put(cu.elephant(), 440, 330, 1.25)}{cu.put(cu.elephant(), 770, 330, 1.25)}</g><path fill="{cu.OCHRE}" d="M-60 2005H1260V2200H-60Z"/>'
+
+
+
+def shark():
+    import tract_shark as sk
+    w = lambda *a, **k: sk.wave(*a, x0=-120, x1=1320, **k)
+    b = f'<defs>{sk.DEFS}<linearGradient id="wt" x2="0" y2="1"><stop stop-color="#2f97a3"/><stop offset=".34" stop-color="#15536e"/><stop offset=".72" stop-color="#0b2a40"/><stop offset="1" stop-color="#030a12"/></linearGradient></defs><rect x="-60" y="-760" width="1320" height="820" fill="url(#sk)"/>' + sk.sun(880, -330, 92)
+    b += w(-250, sk.NAVY, 3, 60) + sk.put(sk.boat(), 330, -214, 1.05) + w(-216, '#1a5a73', 1, 60) + sk.put(sk.fin(), 880, -96, 1.5) + w(-118, '#2f97a3', 2, 60, e=sk.AQUA) + '<rect x="-60" y="-62" width="1320" height="2300" fill="url(#wt)"/>' + w(-66, '#2f97a3', 5, -20, e=sk.FOAM)
+    b += ''.join(sk.P('url(#lr)', f'M{x} -50H{x+90}L{x-30} 1500H{x-330}Z') for x in (180, 470, 800, 1180))
+    t = lambda y, z, wd, wide, c: ''.join(text(600 + d, y + d, z, 'Bowlby One', 400, e, wd, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"' + k) for d, e, k in ((5, sk.INK, f' stroke="{sk.INK}" stroke-width="22" stroke-linejoin="round"'), (0, c, '')))
+    b += t(164, 178, 'JESUS KILLS!', 1090, '#fbf5de')
+    b += f'<rect x="150" y="216" width="900" height="862" rx="26" fill="{sk.INK}"/><rect x="162" y="228" width="876" height="838" rx="16" fill="#fbf9ea"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{sk.NAVY}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{sk.RED}" d="{cores()}"/>')
+    b += text(600, 1160, 54, 'Karla', 800, sk.YELLOW, addr('shark'), 'text-anchor="middle"')
+    b += t(1312, 116, 'REPENT BEFORE', 1060, sk.YELLOW) + t(1446, 116, "IT'S TOO LATE!", 1060, sk.YELLOW)
+    return b + sk.put(sk.shark('#2c5568', '#5d8593', '#04101a', 5), 600, 1780, 2.15) + ''.join(sk.C(x, y, r, 'none', 'stroke="#bfe9e4" stroke-width="4" opacity=".7"') for x, y, r in ((90, 1620, 14), (120, 1570, 9), (60, 1540, 6), (1120, 2010, 12), (1090, 1960, 8)))
+
+
+
+def sword():
+    import tract_sword as sw
+    b = f'<defs>{sw.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{sw.YELLOW}"/><path fill="{sw.INK}" d="M-60 -760H34V2240H-60ZM50 -760H64V2240H50ZM1166 -760H1260V2240H1166ZM1136 -760H1150V2240H1136Z"/>'
+    b += sw.C(600, -390, 258, sw.RED) + f'<g transform="translate(362 -262) rotate(-28) scale(1.22)">{sw.sword(sw.INK, 6)}</g>'
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Big Shoulders Display', 900, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += f'<rect x="-60" y="-34" width="1320" height="226" fill="{sw.INK}"/>' + big(168, 236, 'JESUS KILLS!', 1090, sw.YELLOW)
+    b += f'<rect x="166" y="212" width="868" height="866" fill="#fffbe6" stroke="{sw.INK}" stroke-width="10"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{sw.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{sw.RED}" d="{cores()}"/>')
+    b += text(600, 1154, 54, 'Barlow', 700, sw.INK, addr('sword'), 'text-anchor="middle"')
+    b += f'<rect x="-60" y="1186" width="1320" height="300" fill="{sw.INK}"/>' + big(1322, 152, 'REPENT BEFORE', 1040, '#ffffff') + big(1462, 152, "IT'S TOO LATE!", 1040, '#ffffff')
+    return b + f'<g transform="translate(0 1500)"><rect x="-60" y="-14" width="1320" height="800" fill="url(#nt)"/>{sw.C(930, 130, 62, "#fff6d0")}{sw.put(sw.tree(), 280, 420, 1.5)}{sw.P(sw.SNOW, "M-60 410Q300 340 700 400T1260 380V800H-60Z")}{"".join(sw.C((i*197)%1200, 20+(i*83)%360, 4+i%3, sw.SNOW) for i in range(46))}</g>'
+
+
+
+def submarine():
+    import tract_diver as dv
+    from tract_creatures import put
+    b = f'<defs>{dv.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{dv.SKY}"/><rect x="-60" y="-560" width="1320" height="2800" fill="url(#dg)"/>' + dv.B('#8fd0dc', 'M-60 -560' + 'q30 -26 60 0t60 0' * 11 + 'V-520H-60Z', 6)
+    b += dv.bubbles(4, 34, 20, 1180, -480, 1200) + put(dv.little(), 150, -440, 1.5) + put(dv.little(dv.MINT, dv.RED), 1050, -440, 1.5, -1) + put(dv.horse(), 130, -210, 1.35) + put(dv.horse(), 1070, -210, 1.35, -1) + put(dv.sub(), 590, -240, 1.75)
+    big = lambda y, z, w, wide, c, k: text(600, y, z, 'Jost', 900, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs" stroke="{dv.INK}" stroke-width="{k}" stroke-linejoin="round" paint-order="stroke"')
+    b += big(160, 186, 'JESUS KILLS!', 1090, dv.YEL, 24)
+    b += f'<rect x="156" y="206" width="888" height="876" rx="60" fill="{dv.CREAM}" stroke="{dv.INK}" stroke-width="8"/><rect x="170" y="220" width="860" height="848" rx="48" fill="none" stroke="{dv.RED}" stroke-width="10"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{dv.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{dv.RED}" d="{cores()}"/>')
+    b += f'<rect x="196" y="1100" width="808" height="80" rx="40" fill="{dv.YEL}" stroke="{dv.INK}" stroke-width="7"/>' + text(600, 1156, 50, 'Jost', 800, dv.INK, addr('submarine'), 'text-anchor="middle"')
+    b += big(1306, 122, 'REPENT BEFORE', 1020, '#ffffff', 18) + big(1436, 122, "IT'S TOO LATE!", 1020, '#ffffff', 18)
+    return b + f'<g transform="translate(0 1340)">{dv.floor(420)}<rect x="-60" y="600" width="1320" height="300" fill="#f2dfae"/></g>' + ''.join(put(o, 600 + d * x, y, s, d) for d in (1, -1) for o, x, y, s in ((dv.coral(dv.PINK, 210), 230, 1780, 1), (dv.weed('#2f9b7e', 260), 370, 1784, 1), (dv.coral(dv.ORG, 260), 510, 1790, 1))) + put(dv.crab(), 600, 1740, 1.7)
+
+
+
+def swing():
+    import math, tract_swing as sg
+    from tract_creatures import put
+    b = f'<defs>{sg.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{sg.PUR}"/>' + ''.join(sg.P('#7a2aa8', f'M600 640L{600+2400*math.cos(a):.0f} {640+2400*math.sin(a):.0f}L{600+2400*math.cos(a+.13):.0f} {640+2400*math.sin(a+.13):.0f}Z') for a in (i * math.tau / 24 for i in range(24)))
+    b += f'<g transform="translate(590 -270) rotate(-7) scale(2.7)">{sg.hat()}</g>' + put(sg.note(sg.LIME), 130, -480, 1.7) + put(sg.note(sg.CREAM, 1), 1030, -520, 1.8) + put(sg.note(sg.RED, 1), 120, -170, 1.4)
+    big = lambda y, z, w, wide, c, k: text(600, y, z, 'Bangers', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs" stroke="{sg.INK}" stroke-width="{k}" stroke-linejoin="round" paint-order="stroke"')
+    b += f'<g transform="rotate(-2 600 90)">{big(178, 238, "JESUS KILLS!", 1090, sg.RED, 26)}{big(166, 238, "JESUS KILLS!", 1090, sg.YEL, 24)}</g>'
+    b += f'<rect x="158" y="210" width="884" height="872" rx="26" fill="{sg.CREAM}" stroke="{sg.INK}" stroke-width="10"/><rect x="172" y="224" width="856" height="844" rx="16" fill="none" stroke="{sg.GRN}" stroke-width="9"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{sg.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#a81226" d="{cores()}"/>')
+    b += f'<rect x="196" y="1102" width="808" height="80" fill="{sg.YEL}" stroke="{sg.INK}" stroke-width="7"/>' + text(600, 1158, 52, 'Nunito', 800, sg.INK, addr('swing'), 'text-anchor="middle"')
+    b += big(1322, 146, 'REPENT BEFORE', 960, sg.LIME, 20) + big(1466, 146, "IT'S TOO LATE!", 960, sg.LIME, 20)
+    return b + f'<g transform="translate(0 1560)"><rect x="-60" y="60" width="1320" height="700" fill="url(#st)"/><path fill="{sg.GOLD}" stroke="{sg.INK}" stroke-width="6" d="M-60 -10H1260V40{"q-37.5 46 -75 0"*18}Z"/><rect x="-80" y="380" width="1360" height="400" fill="#5b2c12" stroke="{sg.INK}" stroke-width="7"/>{put(sg.bass(), 210, 410, 1.12)}{put(sg.drum(), 520, 404, 1.45)}<g transform="translate(910 250) rotate(-20) scale(1.5)">{sg.trumpet()}</g></g>'
+
+
+
+def garland():
+    import tract_garland as gl
+    from tract_creatures import put
+    b = f'<defs>{gl.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{gl.BOARD}"/>' + ''.join(f'<rect x="-60" y="{y}" width="1320" height="4" fill="#d9d3c0"/>' for y in range(-740, 2200, 64)) + '<rect x="-60" y="-760" width="1320" height="760" fill="url(#gs)"/>' + gl.P('#b5dc92', 'M-60 -170Q300 -240 700 -180T1260 -200V10H-60Z')
+    b += '<circle cx="600" cy="-340" r="226" fill="#d8f0fa"/>' + gl.P('#b5dc92', 'M380 -290Q600 -350 820 -290A226 226 0 0 1 380 -290Z') + put(gl.house(), 600, -178, 1.15) + put(gl.wreath(232, 2, 1.7), 600, -340)
+    b += gl.meadow(-60, 370, -40, 3, 11, 50, 170) + gl.meadow(840, 1260, -40, 4, 11, 50, 170) + f'<rect x="-60" y="-30" width="1320" height="240" fill="{gl.BOARD}"/><rect x="-60" y="-34" width="1320" height="9" fill="{gl.BLUE}"/>'
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Grenze Gotisch', 900, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(150, 236, 'JESUS KILLS!', 1100, gl.RED)
+    b += f'<rect x="162" y="208" width="876" height="874" fill="{gl.WHITE}" stroke="{gl.BLUE}" stroke-width="13"/><rect x="178" y="224" width="844" height="842" fill="none" stroke="{gl.YEL}" stroke-width="6"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{gl.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#c22c27" d="{cores()}"/>')
+    b += text(600, 1160, 54, 'Alegreya Sans', 800, gl.INK, addr('garland'), 'text-anchor="middle"') + big(1310, 166, 'REPENT BEFORE', 1020, gl.BLUE) + big(1450, 166, "IT'S TOO LATE!", 1020, gl.BLUE)
+    b += ''.join(gl.swag(x, x + 440, 1530, 90, x + 700, 1.7) for x in (-60, 380, 820)) + f'<g transform="translate(0 1560)"><rect x="-60" y="150" width="1320" height="600" fill="#ff9d4a"/><rect x="-60" y="150" width="1320" height="13" fill="{gl.BLUE}"/>{gl.P("#9a4a1c", "M-60 400Q500 360 1260 410V760H-60Z")}{put(gl.house(1), 600, 520, 1.25)}{"".join(put(gl.fire(170, 80+(i*37)%60, i), x, 540) for i, x in enumerate(range(-40, 1260, 130)))}<rect x="-60" y="530" width="1320" height="300" fill="#5a2a12"/></g>'
+    return b
+
+
+
+def camp():
+    import tract_camp as cp
+    from tract_creatures import put
+    b = f'<defs>{cp.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{cp.SAND}"/><rect x="-60" y="-760" width="1320" height="760" fill="url(#ms)"/>'
+    b += ''.join(cp.B(cp.CREAM, f'M{x} {y}h150c26 -4 24 -38 -4 -38c0 -32 -46 -38 -56 -12c-18 -18 -52 -4 -46 20c-34 -8 -62 18 -44 30Z') for x, y in ((120, -470), (900, -520), (820, -330), (230, -330)))
+    b += cp.B('#b9b56a', 'M-70 -160Q500 -260 1270 -180V200H-70Z') + ''.join(put(cp.pine('#7f8c45', 170), x, -110 - (i % 3) * 8, 1 + (i % 2) * .3) for i, x in enumerate(range(-20, 1230, 92)) if not 480 < x < 720) + cp.B(cp.GREEN, 'M-70 -90Q500 -150 1270 -100V200H-70Z')
+    b += put(cp.light(330), 600, -90, 1.18) + ''.join(put(cp.tent(), x, -34, 1.25) for x in (190, 420, 1000, 780) if x not in (420, 780)) + f'<rect x="-60" y="-36" width="1320" height="2300" fill="{cp.SAND}"/><rect x="-60" y="-40" width="1320" height="8" fill="{cp.INK}"/>'
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Caprasimo', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(150, 182, 'JESUS KILLS!', 1090, cp.INK) + big(142, 182, 'JESUS KILLS!', 1090, cp.RED)
+    b += f'<rect x="156" y="204" width="888" height="880" rx="30" fill="{cp.CREAM}" stroke="{cp.INK}" stroke-width="8"/><rect x="174" y="222" width="852" height="844" rx="18" fill="none" stroke="{cp.KHAKI}" stroke-width="6" stroke-dasharray="18 12"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{cp.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#a8321c" d="{cores()}"/>')
+    b += text(600, 1160, 56, 'Alegreya', 700, cp.INK, addr('camp'), 'text-anchor="middle"') + big(1300, 126, 'REPENT BEFORE', 1040, '#3f5228') + big(1440, 126, "IT'S TOO LATE!", 1040, '#3f5228')
+    b += f'<g transform="translate(0 1500)"><rect x="-60" y="0" width="1320" height="800" fill="#a89555"/><path fill="none" stroke="{cp.CREAM}" stroke-width="6" stroke-dasharray="24 16" d="M-60 22H1260M-60 578H1260"/>'
+    return b + ''.join(put(cp.badge(k, c, r), 150 + (i % 4) * 300, 160 + (i // 4) * 280, 2.4) for i, (k, c, r) in enumerate(((0, cp.GREEN, cp.MUST), (3, '#3d4f66', cp.MUST), (1, cp.TEAL, cp.CREAM), (5, cp.BROWN, cp.MUST), (4, cp.MUST, cp.RED), (7, cp.TEAL, cp.MUST), (2, cp.RED, cp.MUST), (6, cp.RED, cp.CREAM)))) + '</g>'
+
+
+
+def coin():
+    import tract_coin as cn
+    from tract_creatures import put
+    b = f'<defs>{cn.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{cn.SKY}"/><rect x="-60" y="-760" width="1320" height="2900" fill="url(#cs)"/>' + put(cn.coin(236), 600, -372) + ''.join(f'<path fill="none" stroke="{cn.INK}" stroke-width="7" stroke-linecap="round" d="{d}"/>' for d in ('M300 -500Q276 -376 306 -250M250 -470Q230 -376 254 -290M900 -500Q924 -376 894 -250M950 -470Q970 -376 946 -290',))
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Rokkitt', 900, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(150, 252, 'JESUS KILLS!', 1090, cn.INK)
+    b += f'<rect x="162" y="208" width="876" height="872" fill="#fff6e4" stroke="{cn.INK}" stroke-width="10"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{cn.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#7e2c14" d="{cores()}"/>')
+    b += f'<rect x="162" y="1098" width="876" height="82" fill="{cn.INK}"/>' + text(600, 1156, 50, 'Libre Franklin', 700, cn.GLOW, addr('coin'), 'text-anchor="middle"') + big(1316, 172, 'REPENT BEFORE', 1010, '#8c2f0e') + big(1452, 172, "IT'S TOO LATE!", 1010, '#8c2f0e')
+    return b + f'<g transform="translate(0 1480) scale(1.3)"><g transform="translate(-120 0)">{cn.mesa()}</g><rect x="-60" y="222" width="1100" height="500" fill="{cn.DUST}"/>{cn.brush(3, 60, 240, 90, 0, 940)}{put(cn.mill(), 480, 270, .95)}{cn.fence(332, 66, -60, 1000)}{put(cn.yucca(), 150, 340, .95)}{put(cn.yucca(), 790, 340, 1)}<rect x="-60" y="336" width="1100" height="300" fill="{cn.SHAD}"/></g>'
+
+
+
+def radio():
+    import math, tract_radio as rd
+    from tract_creatures import put
+    b = f'<defs>{rd.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="#f3d08a"/>' + ''.join(f'<path fill="{rd.GOLD}" opacity=".34" d="M600 -380L{600+3000*math.cos(a):.0f} {-380+3000*math.sin(a):.0f}L{600+3000*math.cos(a+.13):.0f} {-380+3000*math.sin(a+.13):.0f}Z"/>' for a in (i * math.tau / 24 for i in range(24)))
+    b += ''.join(put(rd.tower(330), x, -26, 1.05) for x in (140, 1060)) + put(rd.mike(), 600, -390, 1.55) + ''.join(put(rd.cotton(), x, -14, 1.1) for x in range(-40, 1260, 78)) + f'<rect x="-60" y="-22" width="1320" height="222" fill="{rd.CREAM}"/><path stroke="{rd.INK}" stroke-width="7" d="M-60 -22H1260M-60 200H1260"/>'
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Rye', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(148, 176, 'JESUS KILLS!', 1100, rd.RUST) + big(142, 176, 'JESUS KILLS!', 1100, rd.INK)
+    b += f'<rect x="160" y="218" width="880" height="868" fill="#fff8e6" stroke="{rd.INK}" stroke-width="10"/><rect x="176" y="234" width="848" height="836" fill="none" stroke="{rd.RUST}" stroke-width="4"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 268, 760, f'<g fill="{rd.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#8a2c10" d="{cores()}"/>')
+    b += text(600, 1160, 56, 'Vollkorn', 700, rd.INK, addr('radio'), 'text-anchor="middle"') + big(1302, 120, 'REPENT BEFORE', 1040, rd.RUST) + big(1440, 120, "IT'S TOO LATE!", 1040, rd.RUST)
+    return b + f'<g transform="translate(0 1500)"><rect x="-60" y="0" width="1320" height="760" fill="#b9803a"/><path stroke="{rd.INK}" stroke-width="8" d="M-60 0H1260"/><rect x="-80" y="440" width="1360" height="400" fill="{rd.DARK}" stroke="{rd.INK}" stroke-width="8"/><rect x="-80" y="416" width="1360" height="34" fill="{rd.BROWN}" stroke="{rd.INK}" stroke-width="8"/>{put(rd.radioset(), 600, 246, 1.6)}{put(rd.record(130), 190, 286)}{put(rd.record(130, rd.OLIVE), 1010, 286)}</g>'
+
+
+
+def ward():
+    import tract_ward as wd
+    from tract_creatures import put
+    b = f'<defs>{wd.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{wd.PALE}"/>' + put(wd.window(620, 560, 1), 290, -650) + put(wd.clock(92), 118, -420) + put(wd.keys(), 1066, -470, 1.22)
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Archivo Black', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(140, 186, 'JESUS KILLS!', 1100, wd.INK)
+    b += f'<rect x="160" y="206" width="880" height="876" rx="16" fill="{wd.WHITE}" stroke="{wd.INK}" stroke-width="10"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{wd.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#b8301e" d="{cores()}"/>')
+    b += text(600, 1158, 54, 'Archivo', 700, wd.INK, addr('ward'), 'text-anchor="middle"') + big(1296, 118, 'REPENT BEFORE', 1030, '#b8301e') + big(1432, 118, "IT'S TOO LATE!", 1030, '#b8301e')
+    b += f'<g transform="translate(0 1490)"><rect x="-60" y="0" width="1320" height="800" fill="{wd.GREEN}"/><path stroke="{wd.INK}" stroke-width="9" d="M-60 0H1260"/>'
+    return b + ''.join(f'<g transform="translate({x} {y}) rotate({a}) scale(2.3)">{wd.card(s, n, k)}</g>' for x, y, a, s, n, k in ((150, 230, -14, 'h', 5, 0), (420, 270, 9, 's', 4, 0), (690, 220, -6, 'd', 1, 0), (980, 270, 16, 'c', 7, 0), (270, 560, 12, 's', 1, 1), (820, 570, -10, 'h', 3, 1))) + '</g>'
+
+
+
+def arcade():
+    import tract_arcade as ac
+    b = '<g shape-rendering="crispEdges">' + ac.sky(820, y0=-760, x0=-60, x1=1260) + ac.city(-60, 1260, -30, 11, 17, 26, 10) + ac.ground(-60, 60, -60, 1260, 14) + ac.bar(70, -600, 41, .9, 0, 12) + ac.bar(638, -600, 41, 0, 1, 12) + ac.dots(ac.GLASS, 13, 600, -460) + ac.dots(ac.SWORD, 21, 330, -50) + ac.dots(ac.GUITAR, 19, 850, -48) + ac.flakes(3, 150, -60, 1260, -720, -60, 10) + f'<rect x="-60" y="-24" width="1320" height="2300" fill="{ac.INK}"/></g>'
+    big = lambda y, z, w, wide, c, s: ''.join(text(600 + d, y + d, z, "'Press Start 2P'", 400, k, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"') for d, k in ((s, ac.HOT), (0, c)))
+    b += big(150, 128, 'JESUS KILLS!', 1090, ac.YEL, 11)
+    b += f'<rect x="150" y="196" width="900" height="892" fill="{ac.PINK}"/><rect x="162" y="208" width="876" height="868" fill="#fff"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{ac.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#b3105c" d="{cores()}"/>')
+    b += text(600, 1160, 56, 'Chakra Petch', 700, ac.SKY, addr('arcade'), 'text-anchor="middle"') + big(1296, 78, 'REPENT BEFORE', 1010, ac.PINK, 0) + big(1426, 78, "IT'S TOO LATE!", 1010, ac.PINK, 0)
+    return b + '<g transform="translate(0 1490)" shape-rendering="crispEdges">' + ac.rects([(-60, 0, 1320, 800, ac.HOT)] + [(x + (j % 2) * 60, j * 60, 60, 60, ac.PINK) for j in range(14) for x in range(-60, 1260, 120)]) + ''.join(ac.dots(ac.HEART if i == 0 else ac.EMPTY, 24, 170 + i * 286, 300) for i in range(4)) + ''.join(ac.dots(ac.EMPTY, 24, 170 + i * 286, 590) for i in range(4)) + '</g>'
+
+
+
+def diner():
+    import tract_diner as di
+    from tract_creatures import put
+    b = f'<defs>{di.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{di.CREAM}"/><rect x="-60" y="-760" width="1320" height="760" fill="url(#dn)"/>' + di.skyline(-60, -60, 1260, 1.7) + f'<rect x="-60" y="-90" width="1320" height="90" fill="#3a3658" stroke="{di.INK}" stroke-width="7"/>'
+    b += '<g transform="translate(600 -86) scale(.92)translate(-600 86)">' + put(di.diner(), 600, -86, 1.5) + di.L('M508 -478V-520M692 -478V-520', di.INK, 15) + f'<rect x="430" y="-706" width="340" height="196" rx="24" fill="{di.INK}" stroke="{di.RED}" stroke-width="12"/>' + put(di.cup(di.PINK), 590, -600, 1.6) + '</g>' + put(di.cab(), 1050, -16, 1.35) + put(di.cab(), 130, -16, 1.35)
+    b += f'<rect x="-60" y="0" width="1320" height="2300" fill="{di.CREAM}"/><rect x="-60" y="-5" width="1320" height="10" fill="{di.INK}"/>'
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Bowlby One', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(164, 158, 'JESUS KILLS!', 1080, di.INK) + big(154, 158, 'JESUS KILLS!', 1080, di.RED)
+    b += f'<rect x="184" y="226" width="880" height="876" fill="{di.TEAL}"/><rect x="164" y="208" width="872" height="872" fill="#ffffff" stroke="{di.INK}" stroke-width="9"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{di.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#b01219" d="{cores()}"/>')
+    b += text(600, 1164, 54, 'Figtree', 800, di.INK, addr('diner'), 'text-anchor="middle"') + big(1296, 106, 'REPENT BEFORE', 1020, di.BLUE) + big(1428, 106, "IT'S TOO LATE!", 1020, di.BLUE)
+    return b + f'<g transform="translate(0 1480)"><g transform="scale(1.55)">{di.shapes(480, -40, 820, 3, di.YEL, 112)}</g><rect x="-60" y="-5" width="1320" height="10" fill="{di.INK}"/></g>'
+
+
+
+def levels():
+    import tract_levels as lv
+    b = f'<defs>{lv.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{lv.CON}"/><g transform="translate(-60 -720) scale(1.4667)">{lv.wall(2000, 0, 900)}</g><g transform="translate(-126 -640) scale(1.6)"><svg width="1000" height="300" viewBox="0 20 1000 300" y="-20">{lv.window()}</svg></g>' + f'<rect x="-60" y="-160" width="1320" height="2400" fill="{lv.DARK}"/>' + ''.join(lv.P(lv.LAMP if i % 2 else lv.INK, f'M{x} -172h40l-18 30h-40Z') for i, x in enumerate(range(-60, 1280, 40)))
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Saira Stencil One', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(140, 212, 'JESUS KILLS!', 1090, lv.LAMP)
+    b += f'<rect x="160" y="204" width="880" height="880" rx="30" fill="#fbf3dc" stroke="{lv.RUST}" stroke-width="14"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{lv.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#7e3410" d="{cores()}"/>')
+    b += text(600, 1160, 54, 'Saira', 700, lv.GLOW, addr('levels'), 'text-anchor="middle"') + big(1304, 138, 'REPENT BEFORE', 1000, '#f0884a') + big(1440, 138, "IT'S TOO LATE!", 1000, '#f0884a')
+    return b + f'<g transform="translate(0 1490) scale(1.34)">{lv.shaft(-50, 950, 0, 620, 150, 230, 448)}</g><rect x="-60" y="1482" width="1320" height="14" fill="{lv.INK}"/>'
+
+
+
+def camper():
+    import tract_camper as cr
+    b = f'<defs>{cr.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="{cr.SPACE}"/>' + cr.stars(5, 190, -50, 1250, -740, 1480) + ''.join(f'<g transform="translate({x} {y})">{cr.planet(r, c, k, g)}</g>' for x, y, r, c, k, g in ((170, -540, 84, cr.TEAL, '#ffcb2d', 1), (1050, -150, 80, cr.RED, '#a81812', 0), (1080, -600, 50, cr.CREAM, '#d8bf90', 0)))
+    b += f'<g transform="translate(640 -330) rotate(-13) scale(1.95)">{cr.camper()}</g>'
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Bungee', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(166, 176, 'JESUS KILLS!', 1090, cr.RED) + big(155, 176, 'JESUS KILLS!', 1090, cr.YEL)
+    b += f'<rect x="158" y="206" width="884" height="876" rx="44" fill="{cr.CREAM}" stroke="{cr.ORG}" stroke-width="14"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{cr.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#a81812" d="{cores()}"/>')
+    b += text(600, 1158, 54, 'Rubik', 700, cr.WHITE, addr('camper'), 'text-anchor="middle"') + big(1298, 116, 'REPENT BEFORE', 1020, cr.YEL) + big(1430, 116, "IT'S TOO LATE!", 1020, cr.YEL)
+    return b + f'<g transform="translate(0 1510) scale(1.35)"><svg x="-45" y="0" width="980" height="342" viewBox="-45 0 980 342">{cr.mid()}</svg></g><g transform="translate(0 1970) scale(1.35)"><svg x="-45" y="0" width="980" height="342" viewBox="-45 0 980 342">{cr.mid2()}</svg></g>'
+
+
+
+def midnight():
+    import tract_midnight as md
+    b = f'<rect x="-60" y="-760" width="1320" height="3000" fill="{md.YEL}"/>' + f'<rect x="-60" y="-760" width="1320" height="718" fill="{md.PALE}"/>' + md.grid([['street', 'b2', 'umb', 'lamp', 'window'], ['trump', 'puddle', 'clock', 'b5', 'tower']], -52, -640, 250, 284, 14) + md.grid([['b4', 'sword', 'b3', 'fire', 'b1']], -52, -938, 250, 284, 14) + f'<rect x="-60" y="-52" width="1320" height="10" fill="{md.INK}"/>'
+    big = lambda y, z, w, wide, c: text(600, y, z, 'Antonio', 700, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs"')
+    b += big(168, 214, 'JESUS KILLS!', 1090, md.INK)
+    b += f'<rect x="162" y="206" width="876" height="876" fill="#fffcee" stroke="{md.INK}" stroke-width="12"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{md.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#8f141b" d="{cores()}"/>')
+    b += f'<rect x="156" y="1098" width="888" height="82" fill="{md.INK}"/>' + text(600, 1158, 56, 'Barlow Semi Condensed', 700, md.YEL, addr('midnight'), 'text-anchor="middle"') + big(1328, 142, 'REPENT BEFORE', 980, '#8f141b') + big(1474, 142, "IT'S TOO LATE!", 980, '#8f141b')
+    return b + f'<rect x="-60" y="1512" width="1320" height="760" fill="{md.PALE}"/><rect x="-60" y="1504" width="1320" height="10" fill="{md.INK}"/>' + md.grid([['window', 'fire', 'tower', 'trump', 'lamp'], ['b1', 'umb', 'sword', 'b3', 'street'], ['puddle', 'b4', 'clock', 'b2', 'umb']], -52, 1530, 250, 284, 14)
+
+
+
+def toon():
+    import tract_toon as tn
+    from tract_creatures import put
+    b = f'<defs>{tn.DEFS}</defs><rect x="-60" y="-760" width="1320" height="3000" fill="url(#ts)"/>' + ''.join(put(tn.cloud(), x, y, 1.6) for x, y in ((140, -560), (1040, -580))) + put(tn.sun(60), 1020, -390) + tn.town(-60, 1260, -40, 2, 1.25)
+    b += tn.L('M520 -640v-90M600 -660v-90M680 -640v-90', tn.CREAM, 12) + f'<g transform="translate(600 -430) rotate(-12) scale(1.75)">{tn.piano()}</g><g transform="translate(180 -350) rotate(14) scale(1.3)">{tn.safe()}</g>'
+    b += f'<rect x="-60" y="-34" width="1320" height="2300" fill="{tn.SUN}"/><rect x="-60" y="-38" width="1320" height="10" fill="{tn.INK}"/>'
+    big = lambda y, z, w, wide, c, k: text(600, y, z, 'Chango', 400, c, w, f'text-anchor="middle" textLength="{wide}" lengthAdjust="spacingAndGlyphs" stroke="{tn.INK}" stroke-width="{k}" stroke-linejoin="round" paint-order="stroke"')
+    b += big(152, 164, 'JESUS KILLS!', 1070, tn.RED, 24)
+    b += f'<rect x="174" y="220" width="880" height="872" rx="34" fill="{tn.INK}"/><rect x="160" y="206" width="880" height="872" rx="34" fill="#ffffff" stroke="{tn.INK}" stroke-width="10"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{tn.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#c81a22" d="{cores()}"/>')
+    b += text(600, 1162, 58, 'Comic Neue', 700, tn.INK, addr('toon'), 'text-anchor="middle"') + big(1300, 112, 'REPENT BEFORE', 1010, '#ffffff', 18) + big(1436, 112, "IT'S TOO LATE!", 1010, '#ffffff', 18)
+    return b + f'<g transform="translate(0 1490)"><g transform="translate(-75 0) scale(1.5)">{tn.brick(0, 0, 900, 540, "#3a3745", "#25222f")}</g><rect x="-60" y="-5" width="1320" height="10" fill="{tn.INK}"/><ellipse cx="600" cy="470" rx="600" ry="62" fill="{tn.GREEN}" stroke="{tn.INK}" stroke-width="9"/><ellipse cx="600" cy="462" rx="530" ry="42" fill="{tn.LIME}"/>{put(tn.barrel(), 600, 466, 1.62)}</g>'
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

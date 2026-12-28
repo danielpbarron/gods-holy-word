@@ -36,7 +36,7 @@ P('But Moses himself tells us which God he knew. The psalm quoted at the top is 
 H('III', 'In The Beginning')
 P('If God comes at the end, He is not the one who made the world. They see this, and they accept it. In "Tract 2" Malcolm Collins asks, ' +
   inl('T2', 'if God is the inevitable creation of a reality like ours, doesn\'t that preclude him from being its cause?') + ' He answers,')
-Q(say('T2', 'We hardly think God is a good answer to this. question. The position that something of infinite and ordered complexity with a degree of cognition existed before all things seems the most unlikely of all possibilities.'))
+Q(say('T2', 'We hardly think God is a good answer to this question. The position that something of infinite and ordered complexity with a degree of cognition existed before all things seems the most unlikely of all possibilities.', words='We hardly think God is a good answer to this. question. The position that something of infinite and ordered complexity with a degree of cognition existed before all things seems the most unlikely of all possibilities.'))
 P('That is the first verse of the Bible denied: "In the beginning Gods, he created the heavens and the earth" (Genesis 1:1). And John writes,')
 Q(S('John 1:1-3', keep=['Is there anything that was not made?']))
 P('"All things were made through him" leaves nothing out. Mankind was made through Him, so He did not come from mankind. "And he is before all things, and the all holds together in him" (Colossians 1:17).')
@@ -83,7 +83,7 @@ P('<b>2.</b> ' + inl('T9', 'They could have used the perfect tense with a specif
 Q(S('Genesis 5:1-2'))
 P('<b>3.</b> ' + inl('T9', 'Or they could have used adverbs or phrases that specifically indicate completion like finished or completed.') +
   ' They did. The sixth day closes with, "And Gods, he saw all that he had made and behold, it was very good" (Genesis 1:31), and the next words are, "So the heavens and the earth and all their host were finished" (Genesis 2:1). He points to the verse after that one himself, as an example of ' +
-  inl('T9', 'definitive Past tense construction') + '. But the work it says God finished is the work of the six days, and the making of man is part of it.')
+  inl('T9', 'definitive past tense construction', words='definitive Past tense construction') + '. But the work it says God finished is the work of the six days, and the making of man is part of it.')
 P('Yet he concludes,')
 Q(say('T9', 'In other words, this line literally reads, "We are in the process of being crafted into God\'s image.'))
 P('It does not. After the flood God gave the reason why a murderer must die: "because in the image of Gods he made the Adam" (Genesis 9:6). He made him so. '
@@ -94,7 +94,7 @@ P('He also asks who the "us" and "our" are, and he is right that this should not
 
 H('VII', '"God\'s Current State Of Development"')
 P('This teaching is their answer to why there is suffering. "Tract 9" says,')
-Q(say('T9', 'God\'s current state of Development is bound by causality. If future humanity becomes God or forms part of what we call God, then obviously God cannot prevent all past suffering without negating its own existence.'))
+Q(say('T9', 'God\'s current state of development is bound by causality. If future humanity becomes God or forms part of what we call God, then obviously God cannot prevent all past suffering without negating its own existence.', words='God\'s current state of Development is bound by causality. If future humanity becomes God or forms part of what we call God, then obviously God cannot prevent all past suffering without negating its own existence.'))
 P('He said in 2026 that ' + inl('split', 'He cannot just erase evil') + ' because it would make a paradox in time, and that this ' + inl('split', 'solves it for me') + '.')
 P('That is a God who would stop it if he could. The God of the Bible is not tied. "He has done whatever he pleased" (Psalm 115:3). And He does not say that evil came because He could not help it. He says that He does it:')
 Q(S('Isaiah 45:7', keep=['רָע (râ`) “bad”']))
@@ -122,7 +122,7 @@ Q(say('haider', 'We the very gist of our attempt at this is we practice descenda
 P('In "Tract 4," the one against idolatry, Malcolm Collins says,')
 Q(say('T4', 'This is why, when we tell our children to pray to supernatural agents, we tell them to pray to their distant descendants.'))
 P('He says this is ' + inl('T4', 'a real being that will one day exist, and therefore not a form of idolatry') + '. But Scripture does not say that an idol is a god who is not real yet. It says that idolaters "worshiped and served the creature rather than the creator" (Romans 1:25). Descendants are creatures. And he goes on to say that these prayers do not reach them:')
-Q(say('T4', 'Do we really think? Children are able to communicate with distant descendants. No.'))
+Q(say('T4', 'Do we really think children are able to communicate with distant descendants? No.', words='Do we really think? Children are able to communicate with distant descendants. No.'))
 P('Of idols it is written, "They have ears, but they do not hear" (Psalm 115:6). He teaches his children to pray to those who he says cannot hear them. See <a href="../know-you/">That They Might Know You</a>.')
 P('The idols of the nations were made by men. So is this one, and he says so:')
 Q(say('evola', 'we also believe that God is something that is built but we believe he’s built through a materialistic process'))

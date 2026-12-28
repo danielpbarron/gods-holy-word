@@ -10,6 +10,7 @@ STATE = os.path.join(HERE, 'listed.json')
 LINK = re.compile(r'<li><a href="([^"]+)">(.*?)</a>( <span class="by">\(by Claude\)</span>)?</li>', re.S)
 PART = re.compile(r'<!--newest-->.*?<!--/newest-->', re.S)
 COUNT = 5
+MIRRORED = '2026-12-17'   # the articles listed before this day came with the mirror, all together: none of them is "newest"
 
 
 def listed(page):
@@ -21,6 +22,8 @@ def listed(page):
 
 
 def block(arts, when):
+    arts = [a for a in arts if when[a[0]] >= MIRRORED]
+    if not arts: return '<!--newest--><!--/newest-->'
     top = sorted(arts, key=lambda a: a[1].lower())
     top.sort(key=lambda a: when[a[0]], reverse=True)
     rows = ''.join(f'<li><a href="../{path}/">{html.escape(name, quote=False)}</a>'
@@ -31,9 +34,11 @@ def block(arts, when):
 def apply():
     arts = listed(open(f'{D}/atc/articles/index.html', encoding='utf-8').read())
     when = json.load(open(STATE, encoding='utf-8')) if os.path.exists(STATE) else {}
+    before = len(when)
+    when = {p: t for p, t in when.items() if p in {a[0] for a in arts}}   # one taken off the list counts as new when it is put back
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     new = [a[0] for a in arts if a[0] not in when]
-    if new:
+    if new or len(when) != before:
         when.update(dict.fromkeys(new, f'{now} {now}'))
         json.dump(when, open(STATE, 'w', encoding='utf-8'), indent=0, sort_keys=True)
     f = f'{D}/home/index.html'
