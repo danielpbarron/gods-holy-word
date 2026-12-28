@@ -290,6 +290,7 @@ function spanish(url) {
 async function preview(req, url, env) {
   const es = url.pathname.match(/^\/img\/previews\/spanish(?:-(john|genesis)(-\d+)?)?\.jpg$/);
   if (es) return env.ASSETS.fetch(new Request(new URL(`/img/previews/espanol${es[1] ? '-' + (SPANISH_BOOKS[es[1]] || es[1]) + (es[2] || '') : ''}.jpg`, url), req));
+  if (url.pathname === '/img/previews/tract.jpg') return env.ASSETS.fetch(new Request(new URL('/img/previews/tracts.jpg', url), req));      // the list of tracts was at /tract/
   const res = await env.ASSETS.fetch(req);
   const old = url.pathname.match(/^(.+)-[0-9a-f]{10}\.jpg$/);
   if (res.status !== 404 || !old) return res;

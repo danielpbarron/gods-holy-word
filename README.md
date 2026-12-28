@@ -101,7 +101,7 @@ the list by themselves.
 
 `docs/tract/<name>/` are the designs of the tract, written by `tools/tracts.py` (run by `cachebust.py`) from the words of
 `docs/atc/tract/index.html`; change the words there only. The table `TOPIC` says which article each statement leads to.
-`docs/tract/index.html` lists them by hand. `tools/tract_codes.py` draws the QR codes, each in its tract's style, and
+`docs/tracts/index.html` lists them by hand (it was at `tract/` until 2026-12-28, which forwards to it). `tools/tract_codes.py` draws the QR codes, each in its tract's style, and
 `tools/tract_pictures.py` the pictures (after a change of a design's look). People have the codes saved on their phones, so the
 addresses must never change. `tools/tract_previews.js` holds how each design is laid out in its link preview; a new design needs a line there. `tools/tract_blocks.py` draws the pixel pictures of the block world.
 

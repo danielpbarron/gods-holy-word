@@ -1,4 +1,4 @@
-"""The QR codes on docs/tract/ (qr.png in each design's folder): a 1428x3360 picture in the style of its own tract, for people to
+"""The QR codes on docs/tracts/ (qr.png in each design's folder, docs/tract/<name>/): a 1428x3360 picture in the style of its own tract, for people to
 keep on their phones (Daniel 2026-12-26). Beside it goes a small copy for the list page, qr-small.jpg. It fills a phone's screen: whatever the screen's shape, only background is cut off. Run by hand, not by cachebust.py:
     python3 tools/tract_codes.py            draws all of them
     python3 tools/tract_codes.py poster     draws the ones named

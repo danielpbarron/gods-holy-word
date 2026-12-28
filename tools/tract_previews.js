@@ -63,7 +63,7 @@ const SHAPE = {
   toon: 'header{height:420px;min-height:0;padding:14px 0 0}h1{font-size:84px;line-height:1.05;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:10px;padding:3px 12px 4px}.say p+p{font-size:12px}.scene{--k:290px;bottom:-14px}',
   ezekiel10: 'header{height:420px;min-height:0;padding:10px 0 0}h1{font-size:92px;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:4px;padding:2px 14px 3px}.say p+p{font-size:13px}.scene{--k:270px}.one{display:none}.four{display:inline}',
 };
-// The card of the list page, /tract/: five of the designs as phone screens (Daniel 2026-12-26; he keeps adding designs, so it
+// The card of the list page, /tracts/: five of the designs as phone screens (Daniel 2026-12-26; he keeps adding designs, so it
 // doesn't try to show them all). They were chosen by hand to look as different from one another as possible side by side.
 const FIVE = ['poster', 'mountain', 'road', 'neon', 'comic'];
 const five = `<!DOCTYPE html><style>body{margin:0;background:#dfe8f4;overflow:hidden}div{display:flex;gap:14.67px;padding:0 20px}
@@ -85,7 +85,7 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
   await Promise.all(jobs.map(async job => {
     const name = job.path.split('/')[2], page = await context.newPage();
     try {
-      if (job.path === '/tract/index.html') {
+      if (job.path === '/tracts/index.html') {
         await page.goto(`http://127.0.0.1:${server.address().port}/five`, { waitUntil: 'load' });
         if (await page.evaluate(() => [...document.images].some(i => !i.naturalWidth))) throw new Error('a look.jpg is missing');
         await page.screenshot({ path: job.out, type: 'jpeg', quality: 86 });

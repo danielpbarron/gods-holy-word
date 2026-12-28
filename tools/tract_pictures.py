@@ -1,4 +1,4 @@
-"""The pictures on docs/tract/: look.jpg in each design's folder, the top of the page on a phone. Run by hand (not by cachebust.py)
+"""The pictures on docs/tracts/: look.jpg in each design's folder, the top of the page on a phone. Run by hand (not by cachebust.py)
 when a design's look changes, with the names of the designs, or none for all. The QR codes are drawn by tools/tract_codes.py. Needs the node Playwright."""
 import json, os, subprocess, sys
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs', 'tract'))
