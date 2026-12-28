@@ -7,13 +7,17 @@
 #                                                 (exit code 1 if there are any). Needs no browser.
 #
 # Run it after tools/cachebust.py whenever a page was added or changed, and commit docs/img/previews/ in the same push
-# (README, "Publishing"). Drawing is done by tools/link_previews_shoot.js, and tools/tract_previews.js for the tracts (needs node, Playwright and the network, for the fonts).
+# (README, "Publishing"). Drawing needs node, Playwright and the network (for the fonts). What each kind of page looks like:
+#   chapters    an open Bible turned to the chapter (Daniel 2026-12-28)               tools/chapter_previews.js
+#   articles    the front page of a newspaper, the title its headline (the same day)  tools/article_previews.js
+#   tracts      the design itself                                                     tools/tract_previews.js
+#   the rest    a printed sheet on a desk                                             tools/link_previews_shoot.js
 #
 # Each image is docs/img/previews/<page>.jpg, and the page names it <page>.jpg?v=<hash>. The name stays the same, so that
 # a preview a chat app made or kept before a change still finds its picture (Daniel 2026-12-24: one posted just after a change
 # had none). Until then the hash was part of the name; worker/index.js answers those addresses with today's picture.
 # The hash covers the page's HTML (without these tags), its stylesheets
-# and the pictures they use, and its own pictures. So a change to style.css redraws every image. Most pictures
+# and the pictures they use, its own pictures, and the script that draws it. So a change to style.css redraws every image. Most pictures
 # that look the same come out as the same bytes, which git stores once.
 import glob, hashlib, html, json, os, re, subprocess, sys, urllib.parse
 from bs4 import BeautifulSoup
@@ -25,6 +29,9 @@ D = os.path.normpath(os.path.join(HERE, '..', 'docs'))
 OUT = os.path.join(D, 'img', 'previews')
 SHOOT = os.path.join(HERE, 'link_previews_shoot.js')
 SHOOT_TRACTS = os.path.join(HERE, 'tract_previews.js')
+SHOOT_CHAPTERS = os.path.join(HERE, 'chapter_previews.js')
+SHOOT_ARTICLES = os.path.join(HERE, 'article_previews.js')
+SHARED = os.path.join(HERE, 'preview_run.js')   # used by the last two
 SITE = 'https://holygods.org/'
 W, H = 1200, 630
 ARTICLES = 'atc/articles/index.html'
@@ -117,7 +124,11 @@ def file_hash(path):
 def page_hash(page):
     s = re.sub(r'\?v=[0-9a-f]+', '', home_icon.without(strip(read(page))))
     h = hashlib.md5(s.encode())
-    h.update(file_hash(SHOOT_TRACTS if is_tract(page) else SHOOT).encode())   # the drawing's own style
+    script = script_for(page)
+    h.update(file_hash(script).encode())   # the drawing's own style
+    if script in (SHOOT_CHAPTERS, SHOOT_ARTICLES): h.update(file_hash(SHARED).encode())
+    if script == SHOOT_CHAPTERS:
+        for p in then(page): h.update(verses(p).encode())
     here = os.path.dirname(os.path.join(D, page))
     refs = re.findall(r'<link[^>]*href="([^"]+\.css)"', s) + re.findall(r'<img[^>]*src="([^"]+)"', s)
     deps = [os.path.normpath(os.path.join(here, urllib.parse.unquote(html.unescape(u)).split('?')[0])) for u in refs
@@ -230,6 +241,48 @@ def is_tract(page):
     return bool(re.match(r'(?:tract/[^/]+|tracts)/index\.html$', page))
 
 
+CHAPTER = re.compile(r'(espanol/)?([^/]+)/(\d+)/index\.html$')
+ORDER = [(b, n) for b, last in addresses.CHAPTERS.items() for n in range(1, last + 1)]   # every chapter, Genesis 1 to Revelation 22
+
+
+def script_for(page):
+    """The script that draws this page's picture."""
+    if is_tract(page): return SHOOT_TRACTS
+    if CHAPTER.match(page): return SHOOT_CHAPTERS
+    if page.startswith(('atc/', 'claude/')): return SHOOT_ARTICLES
+    return SHOOT
+
+
+def how_far(page):
+    """How far into the Bible a chapter is, 0 to 1: the preview's Bible is open there."""
+    es, book, n = CHAPTER.match(page).groups()
+    if es: book = re.search(r'data-page="spanish/([a-z0-9-]+)-\d+"', read(page)).group(1)
+    return round(ORDER.index((book, int(n))) / (len(ORDER) - 1), 4)
+
+
+_verses = {}
+def verses(page):
+    if page not in _verses: _verses[page] = re.search(r'<article class="chapter".*?</article>', read(page), re.S).group(0)
+    return _verses[page]
+
+
+def then(page):
+    """The chapters after a short one that show beside it on the open pages (which hold about 1,150 letters)."""
+    room = lambda p: len(re.sub(r'<sup.*?</sup>|<[^>]+>', '', verses(p))) + 15 * verses(p).count('<div>')   # poems have short lines
+    es, book, n = CHAPTER.match(page).groups(); out = []; full = room(page)
+    after = [f'{es}{book}/{i}/index.html' for i in range(int(n) + 1, int(n) + 9)] if es else [f'{b}/{i}/index.html' for b, i in ORDER[ORDER.index((book, int(n))) + 1:][:8]]
+    for p in after:
+        if full >= 1500 or not os.path.isfile(os.path.join(D, p)): break
+        out.append(p); full += room(p)
+    return out
+
+
+def job(page, was):
+    j = {'path': '/' + urllib.parse.quote(page), 'out': os.path.join(OUT, image(page)), 'was': was}
+    if script_for(page) == SHOOT_CHAPTERS: j |= {'at': how_far(page), 'then': ['/' + p for p in then(page)]}
+    return j
+
+
 def build(redraw=False, only=None):
     public = previewed()
     slugs = [slug(p) for p in public]
@@ -242,12 +295,10 @@ def build(redraw=False, only=None):
     for p in chosen: drop_old_tags(p)
     have = lambda p: os.path.join(OUT, image(p)) if os.path.isfile(os.path.join(OUT, image(p))) else None
     # a page whose tags don't name today's hash gets its picture drawn again
-    jobs = [{'path': '/' + urllib.parse.quote(p), 'out': os.path.join(OUT, image(p)), 'was': have(p)} for p in chosen
-            if redraw or not have(p) or read(p) != with_tags(p)]
-    print(f'{len(public)} pages with a preview, {len(jobs)} images to draw')
-    if jobs:
-        shoot(SHOOT, [j for j in jobs if not is_tract(j['path'][1:])])
-        shoot(SHOOT_TRACTS, [j for j in jobs if is_tract(j['path'][1:])])
+    draw = [p for p in chosen if redraw or not have(p) or read(p) != with_tags(p)]
+    print(f'{len(public)} pages with a preview, {len(draw)} images to draw')
+    for script in (SHOOT, SHOOT_TRACTS, SHOOT_ARTICLES, SHOOT_CHAPTERS):
+        shoot(script, [job(p, have(p)) for p in draw if script_for(p) == script])
     for p in chosen:
         t = with_tags(p)
         if t != read(p): write(p, t)
