@@ -63,7 +63,6 @@
 .art .body ol.qnotes{list-style:none;margin:8px 0 0;padding:8px 0 0;border-top:1px solid var(--rule);font-size:14px;font-weight:400;text-align:left}
 .art .body ol.qnotes li{display:flex;gap:8px;margin:0 0 6px}.art .body ol.qnotes li>a.n{text-decoration:none;min-width:1.6em}
 .art .body ol.qnotes p{margin:0}
-.art .body blockquote.tp p{font-style:italic}
 .art .byline{font-size:14px;color:var(--mute);margin:-4px 0 16px}
 /* long section names in a footnote's back link wrap instead of pushing the page wider than a phone */
 .art .fnback{white-space:normal}
