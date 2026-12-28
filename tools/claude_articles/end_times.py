@@ -501,10 +501,11 @@ for key, heading, rows in LISTS:
 # ---------------------------------------------------------------------------------------------------------------- the page
 STYLE = '''<style>
 .art h1.book,.art p.sub,.art .body .sec,.how{text-wrap:balance}.how a:last-child{white-space:nowrap}
+.how,.sevens,.places,.places+p{-webkit-hyphens:manual;hyphens:manual}.places+p{text-align:left}
 .how{font-family:var(--ui);color:var(--mute);text-align:center;margin-top:-6px}
 .sw{display:inline-block;width:12px;height:12px;margin-right:8px;background:var(--c)}.sw.ln{width:2px;height:16px;background:var(--ink);vertical-align:-3px}
 .open{border:2px dashed var(--mute);border-radius:var(--r);padding:12px 16px;margin:18px 0}.art .body .open p{margin:0}
-.sevens{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.sevens{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0;text-align:left}
 .sevens>div{background:var(--paper);border-radius:var(--r);padding:12px 14px;font-size:16px;line-height:1.4}
 .sevens .t{font:600 16px var(--ui);margin:0 0 6px;text-align:center}.sevens ol{margin:0;padding-left:20px}.sevens li{margin:0 0 6px}.sevens a,.places a{white-space:nowrap}
 @media(max-width:699px){.sevens{grid-template-columns:1fr}}

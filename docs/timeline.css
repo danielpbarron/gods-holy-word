@@ -1,7 +1,8 @@
 /* The block timeline (tools/claude_articles/timeline.py), after the look of a picture Daniel sent (2026-12-26): small colored
    squares on a thin line, one color for each period, names under it, upright lines for single events.
    The hues were tested in the order they stand in, by day and by night, for readers who don't see all colors. */
-.tl{--t:17px;margin:26px 0 30px;overflow-wrap:normal}
+/* its words are short names, so they never take the straight edges and hyphens of the text around them */
+.tl{--t:17px;margin:26px 0 30px;overflow-wrap:normal;text-align:left;-webkit-hyphens:manual;hyphens:manual}
 .tl-box{container-type:inline-size;padding:16px 18px;border-radius:var(--r);background:var(--ground);overflow:hidden;color:var(--ink);font:600 13px/var(--t) var(--ui);
 --ground:var(--paper);--line:light-dark(#9db2cc,#5a4a78)}
 .tl.dark .tl-box{color-scheme:dark;--ink:#eef3fb;--mute:#aab8cf;--ground:#0f1a2b;--line:#3a5078}
@@ -71,7 +72,7 @@
 .one .tl-m.left{border:0;padding:0 7px 5px 0;margin-left:calc(var(--at) - var(--room) + 4px)}
 .one .tl-m::before{content:"";position:absolute;left:-1px;top:0;bottom:calc((var(--rows) + .18)*var(--b)*-1);border-left:2px solid var(--ink)}
 .one .tl-m.left::before{left:auto;right:-1px}
-.one .tl-b{width:var(--room);white-space:nowrap;padding-bottom:9px}.one .tl-b span{padding-left:7px}
+.one .tl-b{width:var(--room);white-space:nowrap;padding-bottom:9px}.one .tl-b span{padding-left:clamp(0px,100% - 11em,7px)}   /* no room is lost where the bracket is hardly wider than its words */
 @media(min-width:700px) and (max-width:789px){.one .tl-y{display:none}}
 /* on a phone it goes on in rows, each from left to right */
 @media(max-width:699px){
