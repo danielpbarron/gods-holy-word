@@ -112,7 +112,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'levels': 'Saira+Stencil+One&family=Saira:wght@700',
         'camper': 'Bungee&family=Rubik:wght@700',
         'midnight': 'Antonio:wght@700&family=Barlow+Semi+Condensed:wght@700',
-        'toon': 'Chango&family=Comic+Neue:wght@700'}
+        'toon': 'Chango&family=Comic+Neue:wght@700',
+        'jerusalem': 'Suez+One&family=David+Libre:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1112,9 +1113,25 @@ def toon():
     return b + f'<g transform="translate(0 1490)"><g transform="translate(-75 0) scale(1.5)">{tn.brick(0, 0, 900, 540, "#3a3745", "#25222f")}</g><rect x="-60" y="-5" width="1320" height="10" fill="{tn.INK}"/><ellipse cx="600" cy="470" rx="600" ry="62" fill="{tn.GREEN}" stroke="{tn.INK}" stroke-width="9"/><ellipse cx="600" cy="462" rx="530" ry="42" fill="{tn.LIME}"/>{put(tn.barrel(), 600, 466, 1.62)}</g>'
 
 
+
+def jerusalem():
+    import tract_jerusalem as jm
+    from tract_creatures import put
+    b = f'<rect x="-60" y="-760" width="1320" height="3000" fill="{jm.WHITE}"/>' + jm.rays(600, -300, 1500, 48, jm.GOLD, .5) + f'<g transform="translate(0 -560)">{jm.far(400, 3, x0=-60, x1=1300)}{jm.hill("#8fc08a", 500, 130, -60, 1300, 600, 700)}</g><g transform="translate(600 -72) scale(1.34)">{jm.zion(0, 0, wide=400)}{jm.wall(0, 0, 420, 66, th=112)}</g>'
+    b += f'<rect x="-60" y="-72" width="1320" height="60" fill="#5aa66a"/>' + jm.joints(-60, -760, 1260, -60, 110) + f'<rect x="-60" y="-52" width="1320" height="1580" fill="{jm.COB}"/>' + jm.R(-60, -52, 1320, 12, jm.GOLD)
+    b += text(600, 148, 172, 'Suez One', 400, jm.WHITE, 'JESUS KILLS!', 'text-anchor="middle" textLength="1070" lengthAdjust="spacingAndGlyphs"')
+    b += f'<rect x="160" y="204" width="880" height="880" fill="{jm.GOLD}"/><rect x="170" y="214" width="860" height="860" fill="#fffdf4" stroke="{jm.NAVY}" stroke-width="5"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{jm.NAVY}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#7a1c12" d="{cores()}"/>')
+    b += text(600, 1160, 56, 'David Libre', 700, jm.GOLD, addr('jerusalem'), 'text-anchor="middle"') + ''.join(text(600, y, 124, 'Suez One', 400, jm.WHITE, w, 'text-anchor="middle" textLength="1010" lengthAdjust="spacingAndGlyphs"') for y, w in ((1310, 'REPENT BEFORE'), (1450, "IT'S TOO LATE!")))
+    b += f'<rect x="-60" y="1510" width="1320" height="760" fill="{jm.PALE}"/>' + f'<g clip-path="url(#jc)">{jm.rays(600, 1800, 1500, 72, jm.GOLD, .55, 0, 6.2832)}</g><clipPath id="jc"><rect x="-60" y="1510" width="1320" height="760"/></clipPath><rect x="-60" y="1504" width="1320" height="12" fill="{jm.GOLD}"/>'
+    b += f'<g transform="translate(600 1940) scale(1.2)">{jm.holy()}</g>' + ''.join(put(jm.cloud(), x, y, 1.6) for x, y in ((60, 1960), (270, 2000), (480, 1985), (720, 1995), (930, 1985), (1150, 1960), (160, 2070), (400, 2080), (640, 2080), (880, 2080), (1100, 2070)))
+    return b + jm.joints(-60, 1516, 1260, 2240, 110)
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
