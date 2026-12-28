@@ -2020,6 +2020,29 @@ footer{background:#1a1426;color:#fff6dc;--b:#fff}
 ''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
 
 
+# ---- 57. Jerusalem (Daniel 2026-12-28: "please make a jerusalem themed tract"): glazed tiles painted in blue, turquoise and gold. Zion with her towers (Psalm
+# 48:12-14; see atc/jerusalemisgod/), the city burned (2 Kings 25:9-10), New Jerusalem, her gates of pearl and twelve foundations (Revelation 21), the river and the
+# tree of life (Revelation 22:1-2). Nobody is in it; the glory is only light. Drawings in tract_jerusalem.py.
+import tract_jerusalem as jm
+LIB={}
+layers=bands([dstrip(jm.towers(),340),dstrip(jm.burned(),340),dstrip(jm.bride(),340),dstrip(jm.river(),340)],{'christmas-is-a-lie':dstrip(jm.vines(),180),'he-is-holy-gods':dstrip(jm.twelve(),180)})
+front=('<svg class="scene" viewBox="0 0 900 640" aria-hidden="true">'+jm.rays(450,330,2400,64,jm.GOLD,.5)+jm.far(470,3,x0=-1300,x1=2300)+jm.hill('#8fc08a',560,150,-1300,2300,w=760)
+  +f'<g transform="translate(450 556) scale(1.12)">{jm.zion(0,0,wide=400)}{jm.wall(0,0,420,66,th=112)}</g>'+jm.B('#5aa66a','M-1300 700V566Q-300 530 60 572T900 566T1800 560T2300 566V700Z')+jm.B(jm.WHITE,'M414 557H486L560 660H340Z',4)
+  +jm.grove([x for x in range(-1260,2300,104) if not 300<x<600],620)+jm.joints(-1350,-1000,2300,640,90)+'</svg>')
+page('jerusalem','family=Suez+One&family=David+Libre:wght@400;700&family=Frank+Ruhl+Libre:wght@700',FILM+'''
+body{background:#f8f5ea;color:#14275e;font:400 19px/1.42 "David Libre",Georgia,serif}
+header{background:#f8f5ea;padding-top:3.200svh}
+h1{font:400 min(25vw,14.500svh)/.98 "Suez One",Georgia,serif;letter-spacing:-.02em;color:#2350b0;-webkit-text-stroke:.07em #f8f5ea;paint-order:stroke fill}
+.say{background:#2350b0;color:#fff;--b:#f4c945;border:3px solid #f4c945;outline:4px solid #2350b0;margin-top:2.200svh}
+.lay{--b:#14275e}.l0{background:#f8f5ea;--h:#2350b0}.l1{background:#14275e;color:#e9eefa;--h:#f4c945;--b:#fff}.l2{background:#d3e5ee;--h:#1c479f;--b:#0c1d4c}.l3{background:#f7e3ae;--h:#a33420;--b:#14275e}
+h2{font:400 clamp(26px,7.200vw,34px)/1.1 "Suez One",Georgia,serif}
+.plain{position:relative;background:#f8f5ea;color:#14275e;--b:#a33420;border:7px solid #1fa3a8;outline:4px solid #14275e}
+#beware{background:#2350b0;color:#fff;--b:#f4c945;border:7px solid #f4c945;outline:5px solid #14275e}#beware h2{font-size:clamp(60px,18vw,170px);color:#f4c945}
+footer{background:#14275e;color:#e9eefa;--b:#fff;border-top:7px solid #1fa3a8}
+@media(min-width:860px){body{font-size:21px}h1{font-size:min(11.500vw,19svh)}}
+''',f'<header>{H1}<div class="say">{"".join(cover)}</div>{front}</header><main>{layers}</main>{foot}')
+
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
