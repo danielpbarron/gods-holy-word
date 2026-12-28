@@ -130,7 +130,7 @@ FS = '../claude/fallenstate/'
 # `python3 tools/articles_index.py refresh`, tools/cachebust.py and tools/link_previews.py. The articles themselves stay
 # at their addresses; while held they are out of the site search, the home page, the sitemap and the files for AI.
 CHECKED = ['../claude/api-bible/',   # 2026-12-27
-           '../claude/orthodoxy/', '../claude/greek-orthodoxy/', '../claude/piper/', '../claude/rob-mccoy/', '../claude/swindoll/', '../claude/tbn/', '../claude/cbn/']   # 2026-12-28
+           '../claude/orthodoxy/', '../claude/greek-orthodoxy/', '../claude/piper/', '../claude/rob-mccoy/', '../claude/swindoll/', '../claude/tbn/', '../claude/cbn/', '../claude/godlogic/']   # 2026-12-28
 # Daniel 2026-12-22: people who lead an assembly, or identify as a minister, go under False Teachers; everyone else
 # under False Christians.
 # Not Christians by their own account, so under False Teachers though no assembly is known: the Gersons (she is a rabbi).
