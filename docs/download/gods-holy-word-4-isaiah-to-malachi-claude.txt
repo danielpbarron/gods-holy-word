@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-27 from https://holygods.org
+Generated 2026-12-28 from https://holygods.org
 File 4 of 6: Isaiah to Malachi, Claude's renderings
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -10800,12 +10800,12 @@ Ezekiel 1:3 Yehvah's word came, it surely came, to Ezekiel son of Buzi the pries
 
 Ezekiel 1:4 And I looked, and behold, a stormy wind came from the north, a great cloud with fire flashing, and brightness around it, and from its midst like the gleam of amber, from the midst of the fire.[5]
 Ezekiel 1:5 And from its midst was the likeness of four living creatures. And this was their appearance: they had the likeness of a man.[6]
-Ezekiel 1:6 And each one had four faces, and each one had four wings.
+Ezekiel 1:6 And each one had four faces, and each one of them had four wings.
 Ezekiel 1:7 And their feet were a straight foot, and the sole of their feet was like the sole of a calf's foot, and they sparkled like the gleam of burnished bronze.
 Ezekiel 1:8 And the hands of a man were under their wings on their four sides; and the four of them had their faces and their wings.[7]
 Ezekiel 1:9 Their wings were joined, each to its companion. They did not turn when they went; each went straight forward.[8]
 Ezekiel 1:10 And the likeness of their faces: the face of a man, and the face of a lion on the right to the four of them, and the face of an ox on the left to the four of them, and the face of an eagle to the four of them.[9]
-Ezekiel 1:11 Thus were their faces. And their wings were spread out above. Each had two joined, each to another, and two covering their bodies.
+Ezekiel 1:11 And their faces and their wings were spread out above. Each had two joined, each to another, and two covering their bodies.
 Ezekiel 1:12 And each went straight forward. Wherever the spirit was to go, they went; they did not turn when they went.
 Ezekiel 1:13 And as for the likeness of the living creatures, their appearance was like burning coals of fire, like the appearance of torches. It went back and forth among the living creatures; and the fire was bright, and out of the fire went lightning.
 Ezekiel 1:14 And the living creatures ran and returned like the appearance of a flash of lightning.
@@ -10870,7 +10870,7 @@ Footnotes to Ezekiel 2 (Claude's rendering, not Darwin Fish's):
 Web page: https://holygods.org/ezekiel/3/
 
 Ezekiel 3:1 And he said to me, “Son of man, what you find, eat. Eat this scroll, and go speak to the house of Israel.”
-Ezekiel 3:2 So I opened my mouth, and he caused me to eat that scroll.
+Ezekiel 3:2 So I opened my mouth, and he caused me to eat this scroll.
 Ezekiel 3:3 And he said to me, “Son of man, feed your belly and fill your inward parts with this scroll that I give you.” Then I ate it, and it was in my mouth like honey for sweetness.[1]
 Ezekiel 3:4 And he said to me, “Son of man, go, come to the house of Israel and speak with my words to them.
 Ezekiel 3:5 For you are not sent to a people deep of lip and heavy of tongue, but to the house of Israel,[2]
@@ -11182,7 +11182,7 @@ Ezekiel 8:13 And he said to me, “You will again see great abominations that th
 Ezekiel 8:14 Then he brought me to the door of the gate of Yehvah's house which was toward the north, and behold, there sat women weeping for the Tammuz.[9]
 Ezekiel 8:15 And he said to me, “Have you seen, son of man? You will again see greater abominations than these.”
 Ezekiel 8:16 Then he brought me into the inner court of Yehvah's house, and behold, at the door of the temple of Yehvah, between the porch and the altar, were about twenty five men with their backs toward the temple of Yehvah and their faces toward the east, and they were bowing down eastward to the sun.[10]
-Ezekiel 8:17 And he said to me, “Have you seen, son of man? Is it a light thing to the house of Judah to do the abominations which they do here? For they have filled the land with violence, and they have again provoked me to anger. And behold, they put the branch to their nose.[11]
+Ezekiel 8:17 And he said to me, “Have you seen, son of man? Is it a light thing to the house of Judah to do the abominations which they have done here? For they have filled the land with violence, and they have again provoked me to anger. And behold, they put the branch to their nose.[11]
 Ezekiel 8:18 And I also will deal in fury. My eye will not spare, nor will I pity. And they will cry in my ears with a loud voice, but I will not hear them.”
 
 Footnotes to Ezekiel 8 (Claude's rendering, not Darwin Fish's):
@@ -11211,7 +11211,7 @@ Ezekiel 9:7 And he said to them, “Defile the house, and fill the courts with t
 Ezekiel 9:8 And it came to pass, while they were striking, and I was left, that I fell upon my face and cried out and said, “Ahah, Lords Yehvih! Will you destroy all the remnant of Israel in pouring out your fury on Jerusalem?”[7]
 Ezekiel 9:9 And he said to me, “The iniquity of the house of Israel and Judah is exceedingly, exceedingly great, and the land is full of bloods, and the city is full of perversion. For they say, ‘Yehvah has forsaken the land, and Yehvah does not see.’
 Ezekiel 9:10 And I also, my eye will not spare, nor will I pity; I will bring their way upon their head.”
-Ezekiel 9:11 And behold, the man clothed in linen, who had the inkhorn at his loins, brought back word, saying, “I have done as you commanded me.”[8]
+Ezekiel 9:11 And behold, the man clothed in linen, who had the inkhorn at his loins, brought back word, saying, “I have done according to all that you commanded me.”[8]
 
 Footnotes to Ezekiel 9 (Claude's rendering, not Darwin Fish's):
 [1] (Ezekiel 9:1) פְּקֻדּוֹת (pequddôt) “punishments” (KJV “them that have charge over the city”; NAS “executioners of the city”; YLT “inspectors”), or “overseers,” those charged with the visitation of the city.
@@ -11272,39 +11272,40 @@ Ezekiel 11:4 Therefore prophesy against them. Prophesy, son of man!”
 
 Ezekiel 11:5 And the spirit of Yehvah fell upon me, and he said to me, “Say, ‘Thus says Yehvah: “Thus you have said, house of Israel; and the things that come up in your spirit, I know them.
 Ezekiel 11:6 You have multiplied your slain in this city, and have filled its streets with the slain.”
-Ezekiel 11:7 Therefore thus says Lords Yehvih: “Your slain, whom you have laid in its midst, they are the flesh, and this city is the pot; but you, I will bring you out of its midst.
+Ezekiel 11:7 Therefore thus says Lords Yehvih: “Your slain, whom you have laid in its midst, they are the flesh, and this city is the pot; but you, I will bring you out of its midst.[3]
 Ezekiel 11:8 You have feared the sword, and the sword I will bring upon you,” says Lords Yehvih.
 Ezekiel 11:9 “And I will bring you out of its midst, and give you into the hand of strangers, and execute judgments on you.
-Ezekiel 11:10 By the sword you shall fall. At the border of Israel I will judge you, and you shall know that I am Yehvah.[3]
+Ezekiel 11:10 By the sword you shall fall. At the border of Israel I will judge you, and you shall know that I am Yehvah.[4]
 Ezekiel 11:11 This city shall not be your pot, nor shall you be the flesh in its midst. At the border of Israel I will judge you.
 Ezekiel 11:12 And you shall know that I am Yehvah; for you have not walked in my statutes, nor done my judgments, but have done according to the judgments of the nations that are around you.”’”
 
-Ezekiel 11:13 And it came to pass, while I was prophesying, that Pelatiahu son of Benaiah died. Then I fell upon my face and cried with a loud voice and said, “Ahah, Lords Yehvih! Will you make a full end of the remnant of Israel?”[4]
+Ezekiel 11:13 And it came to pass, while I was prophesying, that Pelatiahu son of Benaiah died. Then I fell upon my face and cried with a loud voice and said, “Ahah, Lords Yehvih! Will you make a full end of the remnant of Israel?”[5]
 
 Ezekiel 11:14 And Yehvah's word came to me, saying,
-Ezekiel 11:15 “Son of man, your brothers, your brothers, the men of your redemption, and all the house of Israel, all of it, are those to whom the inhabitants of Jerusalem have said, ‘Go far away from Yehvah; to us this land has been given for a possession.’[5]
-Ezekiel 11:16 Therefore say, ‘Thus says Lords Yehvih: “Although I have removed them far off among the nations, and although I have scattered them among the countries, yet I have been to them a little sanctuary in the countries where they have gone.”’[6]
+Ezekiel 11:15 “Son of man, your brothers, your brothers, the men of your redemption, and all the house of Israel, all of it, are those to whom the inhabitants of Jerusalem have said, ‘Go far away from Yehvah; to us this land has been given for a possession.’[6]
+Ezekiel 11:16 Therefore say, ‘Thus says Lords Yehvih: “Although I have removed them far off among the nations, and although I have scattered them among the countries, yet I have been to them a little sanctuary in the countries where they have gone.”’[7]
 Ezekiel 11:17 Therefore say, ‘Thus says Lords Yehvih: “I will gather you from the peoples, and assemble you from the countries where you have been scattered, and I will give you the ground of Israel.”’
 Ezekiel 11:18 And they will come there, and they will remove all its detestable things and all its abominations from it.
-Ezekiel 11:19 And I will give them one heart, and I will put a new spirit within you. And I will take the heart of stone out of their flesh, and give them a heart of flesh,[7]
-Ezekiel 11:20 that they may walk in my statutes and keep my judgments and do them. And they shall be my people, and I will be their Gods.[8]
+Ezekiel 11:19 And I will give them one heart, and I will put a new spirit within you. And I will take the heart of stone out of their flesh, and give them a heart of flesh,[8]
+Ezekiel 11:20 that they may walk in my statutes and keep my judgments and do them. And they shall be my people, and I will be their Gods.[9]
 Ezekiel 11:21 But as for those whose heart walks after the heart of their detestable things and their abominations, I will bring their way upon their head,” says Lords Yehvih.
 
 Ezekiel 11:22 Then the cherubs lifted up their wings, with the wheels alongside them, and the glory of the Gods of Israel was over them above.
-Ezekiel 11:23 And Yehvah's glory went up from the midst of the city and stood upon the mountain which is east of the city.[9]
+Ezekiel 11:23 And Yehvah's glory went up from the midst of the city and stood upon the mountain which is east of the city.[10]
 Ezekiel 11:24 And spirit lifted me up and brought me in a vision by the spirit of Gods into Chaldea, to the exiles. And the vision that I had seen went up from me.
 Ezekiel 11:25 Then I spoke to the exiles all the words of Yehvah which he had shown me.
 
 Footnotes to Ezekiel 11 (Claude's rendering, not Darwin Fish's):
 [1] (Ezekiel 11:1) פְּלַטְיָהוּ (pelatyâhû) “Pelatiahu,” “Yah delivers,” a name also found in 1 Chronicles 3:21; 4:42 and Nehemiah 10:22. Azzur (“helped”) is also the name of the father of Hananiah in Jeremiah 28:1.
 [2] (Ezekiel 11:3) לֹא בְקָרוֹב בְּנוֹת בָּתִּים (lo' veqârov benot bâttiym), word for word, “Not near, building houses,” perhaps a mocking of Jeremiah 29:5, “Build houses and dwell in them.” Those left in the city thought themselves the choice meat, safe in the pot. Compare 24:3-6.
-[3] (Ezekiel 11:10) Fulfilled at Riblah, Jeremiah 52:9-10, 24-27.
-[4] (Ezekiel 11:13) The name Pelatiahu means “Yah delivers.” His death seemed to Ezekiel the end of all deliverance.
-[5] (Ezekiel 11:15) אַנְשֵׁי גְאֻלָּתֶךָ ('anshêy ge'ullâtekhâ) “the men of your redemption” (KJV, YLT “thy kindred”; NAS “your fellow exiles”), the kinsmen who have the right to redeem, as Leviticus 25:25 (Darwin), “and his redeemer, the one near, comes to him.” The LXX reads “the men of your captivity.” Those left in Jerusalem claimed the land of the exiles. Compare 33:24.
-[6] (Ezekiel 11:16) מִקְדָּשׁ מְעַט (miqdâsh me`at) “a little sanctuary,” or “a sanctuary for a little while.” Compare Isaiah 8:14 and John 4:21-24.
-[7] (Ezekiel 11:19) Repeated in 36:26. Compare Jeremiah 32:39; Deuteronomy 30:6 (Darwin), “And Yehvah your Gods will circumcise your heart,” and 2 Corinthians 3:3, “not on tablets of stone but on fleshly tablets of heart.” Many Hebrew manuscripts, the Syriac and the Targum read “within them,” and the LXX reads “another heart” (אַחֵר for אֶחָד).
-[8] (Ezekiel 11:20) Leviticus 26:12 (Darwin), “And I will walk in your midst and be your Gods, and you will be my people.” Also 14:11; 36:28; 37:23, 27.
-[9] (Ezekiel 11:23) The Mount of Olives, Acts 1:12 (Darwin), “from the mountain called Olive Grove, which is near Jerusalem.” Compare Zechariah 14:4 and 43:2.
+[3] (Ezekiel 11:7) “I will bring out” is הוֹצִיא (hotsiy') “he has brought out” (YLT “he hath brought out”; KJV “I will bring you forth”), read here as “I will bring out,” as in verse 9.
+[4] (Ezekiel 11:10) Fulfilled at Riblah, Jeremiah 52:9-10, 24-27.
+[5] (Ezekiel 11:13) The name Pelatiahu means “Yah delivers.” His death seemed to Ezekiel the end of all deliverance.
+[6] (Ezekiel 11:15) אַנְשֵׁי גְאֻלָּתֶךָ ('anshêy ge'ullâtekhâ) “the men of your redemption” (KJV, YLT “thy kindred”; NAS “your fellow exiles”), the kinsmen who have the right to redeem, as Leviticus 25:25 (Darwin), “and his redeemer, the one near, comes to him.” The LXX reads “the men of your captivity.” Those left in Jerusalem claimed the land of the exiles. Compare 33:24.
+[7] (Ezekiel 11:16) מִקְדָּשׁ מְעַט (miqdâsh me`at) “a little sanctuary,” or “a sanctuary for a little while.” Compare Isaiah 8:14 and John 4:21-24.
+[8] (Ezekiel 11:19) Repeated in 36:26. Compare Jeremiah 32:39; Deuteronomy 30:6 (Darwin), “And Yehvah your Gods will circumcise your heart,” and 2 Corinthians 3:3, “not on tablets of stone but on fleshly tablets of heart.” Many Hebrew manuscripts, the Syriac and the Targum read “within them,” and the LXX reads “another heart” (אַחֵר for אֶחָד).
+[9] (Ezekiel 11:20) Leviticus 26:12 (Darwin), “And I will walk in your midst and be your Gods, and you will be my people.” Also 14:11; 36:28; 37:23, 27.
+[10] (Ezekiel 11:23) The Mount of Olives, Acts 1:12 (Darwin), “from the mountain called Olive Grove, which is near Jerusalem.” Compare Zechariah 14:4 and 43:2.
 
 === Ezekiel 12 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ezekiel/12/
@@ -11315,7 +11316,7 @@ Ezekiel 12:3 And you, son of man, make for yourself baggage for exile, and go in
 Ezekiel 12:4 And you shall bring out your baggage like baggage for exile by day before their eyes. And you shall go out at evening before their eyes, like those who go out into exile.
 Ezekiel 12:5 Before their eyes dig for yourself through the wall, and bring it out through it.
 Ezekiel 12:6 Before their eyes you shall carry it upon your shoulder; you shall bring it out in the dark. You shall cover your face, so that you cannot see the land; for I have made you a sign to the house of Israel.”[2]
-Ezekiel 12:7 And I did so, as I was commanded. I brought out my baggage like baggage for exile by day, and at evening I dug through the wall with my hand. I brought it out in the dark; I carried it upon my shoulder before their eyes.
+Ezekiel 12:7 And I did so, as I was commanded. I brought out my baggage like baggage for exile by day, and at evening I dug for myself through the wall with my hand. I brought it out in the dark; I carried it upon my shoulder before their eyes.
 
 Ezekiel 12:8 And Yehvah's word came to me in the morning, saying,
 Ezekiel 12:9 “Son of man, has not the house of Israel, the rebellious house, said to you, ‘What are you doing?’
@@ -11369,7 +11370,7 @@ Ezekiel 13:9 ‘And my hand shall be against the prophets who see vanity and who
 Ezekiel 13:10 Because, even because they have led my people astray, saying, “Peace!” and there is no peace; and one builds a wall, and behold, they plaster it with whitewash.[7]
 Ezekiel 13:11 Say to those who plaster it with whitewash, that it shall fall. There shall be a flooding rain, and you, hailstones, shall fall, and a stormy wind shall break out.[8]
 Ezekiel 13:12 And behold, when the wall has fallen, will it not be said to you, “Where is the plaster with which you plastered it?”’
-Ezekiel 13:13 Therefore thus says Lords Yehvih: ‘I will even break it out with a stormy wind in my fury, and there shall be a flooding rain in my anger, and hailstones in fury to make an end.
+Ezekiel 13:13 Therefore thus says Lords Yehvih: ‘And I will make a stormy wind break out in my fury, and there shall be a flooding rain in my anger, and hailstones in fury to make an end.
 Ezekiel 13:14 And I will tear down the wall that you have plastered with whitewash, and bring it down to the ground, and its foundation shall be uncovered. And it shall fall, and you shall be consumed in its midst. And you shall know that I am Yehvah.
 Ezekiel 13:15 Thus will I finish my fury on the wall and on those who plastered it with whitewash. And I will say to you, “The wall is no more, nor those who plastered it,
 Ezekiel 13:16 the prophets of Israel who prophesy concerning Jerusalem, and who see visions of peace for her when there is no peace,” says Lords Yehvih.’
@@ -11401,24 +11402,24 @@ Web page: https://holygods.org/ezekiel/14/
 Ezekiel 14:1 Then some men of the elders of Israel came to me and sat before me.
 Ezekiel 14:2 And Yehvah's word came to me, saying,
 Ezekiel 14:3 “Son of man, these men have set up their idols in their heart, and have put the stumbling block of their iniquity before their face. Should I let myself be inquired of at all by them?[1]
-Ezekiel 14:4 Therefore speak to them and say to them, ‘Thus says Lords Yehvih: “Any man of the house of Israel who sets up his idols in his heart, and puts the stumbling block of his iniquity before his face, and comes to the prophet, I Yehvah will answer him in it, according to the multitude of his idols,[2]
+Ezekiel 14:4 Therefore speak to them and say to them, ‘Thus says Lords Yehvih: “Any man of the house of Israel who sets up his idols in his heart, and puts the stumbling block of his iniquity before his face, and comes to the prophet, I Yehvah will answer him when he comes with the multitude of his idols,[2]
 Ezekiel 14:5 that I may seize the house of Israel in their heart, because they are all estranged from me by their idols.”’
 Ezekiel 14:6 Therefore say to the house of Israel, ‘Thus says Lords Yehvih: “Repent, and turn away from your idols, and turn your faces away from all your abominations.
 Ezekiel 14:7 For any man of the house of Israel, or of the stranger who sojourns in Israel, who separates himself from me, and sets up his idols in his heart, and puts the stumbling block of his iniquity before his face, and comes to the prophet to inquire of me for himself, I Yehvah will answer him by myself.
-Ezekiel 14:8 And I will set my face against that man and make him a sign and a proverb, and I will cut him off from the midst of my people. And you shall know that I am Yehvah.[3]
+Ezekiel 14:8 And I will set my face against that man and make him a sign and proverbs, and I will cut him off from the midst of my people. And you shall know that I am Yehvah.[3]
 Ezekiel 14:9 And the prophet, if he is deceived and speaks a word, I Yehvah have deceived that prophet. And I will stretch out my hand against him and destroy him from the midst of my people Israel.[4]
 Ezekiel 14:10 And they shall bear their iniquity. As the iniquity of the one who inquires, so shall the iniquity of the prophet be,
 Ezekiel 14:11 that the house of Israel may no longer go astray from me, nor be defiled any more with all their transgressions; but that they may be my people, and I may be their Gods,” says Lords Yehvih.’”
 
 Ezekiel 14:12 And Yehvah's word came to me, saying,
 Ezekiel 14:13 “Son of man, when a land sins against me by committing a trespass, and I stretch out my hand against it, and break its staff of bread, and send famine upon it, and cut off man and beast from it,[5]
-Ezekiel 14:14 though these three men, Noach, Daniel, and Job, were in its midst, they would deliver only their own souls by their righteousness,” says Lords Yehvih.[6]
+Ezekiel 14:14 though these three men, Noach, Daniel, and Job, were in its midst, they, by their righteousness, would deliver their own souls,” says Lords Yehvih.[6]
 Ezekiel 14:15 “If I cause bad beasts to pass through the land, and they bereave it, and it becomes desolate, so that no one passes through because of the beasts,
 Ezekiel 14:16 though these three men were in its midst, as I live,” says Lords Yehvih, “they would deliver neither sons nor daughters; they alone would be delivered, and the land would be desolate.
-Ezekiel 14:17 Or if I bring a sword upon that land, and say, ‘Sword, pass through the land,’ and I cut off man and beast from it,
+Ezekiel 14:17 Or if I bring a sword upon that land, and say, ‘Let a sword pass through the land,’ and I cut off man and beast from it,
 Ezekiel 14:18 though these three men were in its midst, as I live,” says Lords Yehvih, “they would deliver neither sons nor daughters, but they alone would be delivered.
 Ezekiel 14:19 Or if I send pestilence into that land and pour out my fury upon it in blood, to cut off man and beast from it,
-Ezekiel 14:20 though Noach, Daniel, and Job were in its midst, as I live,” says Lords Yehvih, “they would deliver neither son nor daughter; they would deliver only their own souls by their righteousness.”
+Ezekiel 14:20 though Noach, Daniel, and Job were in its midst, as I live,” says Lords Yehvih, “they would deliver neither son nor daughter; they, by their righteousness, would deliver their own souls.”
 
 Ezekiel 14:21 For thus says Lords Yehvih: “How much more when I send my four bad judgments upon Jerusalem, sword and famine and bad beasts and pestilence, to cut off man and beast from it![7]
 Ezekiel 14:22 Yet behold, there shall be left in it a remnant who escape, who will be brought out, sons and daughters. Behold, they are coming out to you, and you shall see their way and their deeds. And you shall be comforted concerning the bad that I have brought upon Jerusalem, concerning all that I have brought upon it.
@@ -11426,7 +11427,7 @@ Ezekiel 14:23 And they shall comfort you, when you see their way and their deeds
 
 Footnotes to Ezekiel 14 (Claude's rendering, not Darwin Fish's):
 [1] (Ezekiel 14:3) “Should I let myself be inquired of at all” keeps the doubled Hebrew verb, הַאִדָּרֹשׁ אִדָּרֵשׁ (ha'iddârôsh 'iddârêsh). Compare 20:3, 31.
-[2] (Ezekiel 14:4) Written בה (bâh) “in it”; read בָא (vâ') “he comes” (KJV “him that cometh”): “I Yehvah will answer him when he comes with the multitude of his idols.”
+[2] (Ezekiel 14:4) Written בה (bâh) “in it”; read בָא (vâ') “he comes” (KJV “him that cometh”).
 [3] (Ezekiel 14:8) Leviticus 20:6 (Darwin), “so I will set my face against that soul and cut him off from the midst of his people.”
 [4] (Ezekiel 14:9) פִּתֵּיתִי (pittêytî) “I have deceived,” or “I have enticed” (YLT “have enticed”). 1 Kings 22:22 (Darwin), “‘You shall entice and also be able to go out and do so.’” Compare Deuteronomy 13:3 (Darwin), “for Yehvah your Gods is testing you,” and 2 Thessalonians 2:11. See Yehvah Is The Cause of Deception <https://holygods.org/atc/deception/#i-via-satan>, section I.
 [5] (Ezekiel 14:13) לִמְעָל מַעַל (lim`âl ma`al) “by committing a trespass” (KJV “by trespassing grievously”), the word for unfaithfulness in holy things, Leviticus 5:15; 26:40.
@@ -11475,8 +11476,8 @@ Ezekiel 16:17 And you took your beautiful vessels of my gold and of my silver wh
 Ezekiel 16:18 And you took your embroidered garments and covered them, and you set my oil and my incense before them.[13]
 Ezekiel 16:19 And my bread which I gave you, fine flour and oil and honey with which I fed you, you set it before them for a soothing aroma; and so it was,” says Lords Yehvih.[14]
 Ezekiel 16:20 “‘“And you took your sons and your daughters whom you had borne to me, and sacrificed them to them to be devoured. Were your harlotries a small matter,[15]
-Ezekiel 16:21 that you slaughtered my sons and gave them up, causing them to pass through the fire to them?[16]
-Ezekiel 16:22 And in all your abominations and your harlotries you did not remember the days of your youth, when you were naked and bare, wallowing in your blood.[17]
+Ezekiel 16:21 that you slaughtered my sons and gave them up, causing them to pass through to them?[16]
+Ezekiel 16:22 And in all your abominations and your harlotries you did not remember the days of your youth, when you were naked and bare; you were wallowing in your blood.[17]
 
 Ezekiel 16:23 “‘“And it came to pass after all your wickedness (woe, woe to you!” says Lords Yehvih)
 Ezekiel 16:24 “that you built for yourself a mound, and made for yourself a lofty place in every square.[18]
@@ -11497,7 +11498,7 @@ Ezekiel 16:37 therefore, behold, I will gather all your lovers with whom you too
 Ezekiel 16:38 And I will judge you with the judgments of adulteresses and of women who shed blood, and I will give you the blood of fury and jealousy.[30]
 Ezekiel 16:39 And I will give you into their hand, and they shall throw down your mound and break down your lofty places. And they shall strip you of your clothes and take your beautiful vessels, and leave you naked and bare.
 Ezekiel 16:40 And they shall bring up an assembly against you, and they shall stone you with stones and cut you in pieces with their swords.[31]
-Ezekiel 16:41 And they shall burn your houses with fire and execute judgments on you in the sight of many women. And I will make you cease from playing the harlot, and you shall no longer give payment.[32]
+Ezekiel 16:41 And they shall burn your houses with fire and execute judgments on you in the sight of many women. And I will make you cease from playing the harlot, and also you shall no longer give payment.[32]
 Ezekiel 16:42 And I will cause my fury toward you to rest, and my jealousy shall turn away from you. And I will be quiet and will no longer be angry.
 Ezekiel 16:43 Because you did not remember the days of your youth, but have raged against me in all these things, therefore I also, behold, I will bring your way upon your head,” says Lords Yehvih, “and you shall not commit this lewdness above all your abominations.[33]
 
@@ -11711,7 +11712,7 @@ Ezekiel 18:23 Do I have any pleasure at all in the death of the wicked?” says 
 Ezekiel 18:24 But when the righteous turns from his righteousness and does injustice, according to all the abominations that the wicked does, shall he do and live? All his righteous deeds which he has done shall not be remembered. For his trespass which he has committed, and for his sin which he has sinned, in them he shall die.[14]
 
 Ezekiel 18:25 “Yet you say, ‘The way of my Lords is not right.’ Hear now, house of Israel: Is my way not right? Is it not your ways that are not right?[15]
-Ezekiel 18:26 When a righteous man turns from his righteousness, and does injustice, and dies in it, for his injustice which he has done he shall die.
+Ezekiel 18:26 When a righteous man turns from his righteousness, and does injustice, and dies because of them, for his injustice which he has done he shall die.
 Ezekiel 18:27 And when the wicked man turns from his wickedness which he has done, and does judgment and righteousness, he shall keep his soul alive.
 Ezekiel 18:28 Because he considers and turns from all his transgressions which he has done, living he shall live; he shall not die.[16]
 Ezekiel 18:29 Yet the house of Israel says, ‘The way of my Lords is not right.’ Are my ways not right, house of Israel? Is it not your ways that are not right?
@@ -11766,7 +11767,7 @@ Ezekiel 19:6 And he went about among the lions;
     he became a young lion,
     and he learned to tear prey;
     he devoured men.
-Ezekiel 19:7 And he knew their widows
+Ezekiel 19:7 And he knew his widows
     and laid waste their cities;
     and the land was desolate, and its fullness,
     at the sound of his roaring.[6]
@@ -11810,7 +11811,7 @@ Footnotes to Ezekiel 19 (Claude's rendering, not Darwin Fish's):
 [3] (Ezekiel 19:3) Jehoahaz, son of Josiahu, taken to Egypt by Pharaoh Necho, 2 Kings 23:31-34.
 [4] (Ezekiel 19:4) חַחִים (chachîym) “hooks” (KJV, YLT “chains”), such as were put through the noses of captives and of beasts, as 2 Kings 19:28.
 [5] (Ezekiel 19:5) Probably Jehoiachin, taken to Babel in 597 BC (2 Kings 24:8-15), or Zedekiahu.
-[6] (Ezekiel 19:7) וַיֵּדַע אַלְמְנוֹתָיו (vayyêda` 'almenotâyv) “and he knew their widows” (KJV “And he knew their desolate palaces”; NAS “he destroyed their fortified towers”; YLT “it knoweth his forsaken habitations”), perhaps for וַיָּרַע אַרְמְנוֹתָיו (vayyâra` 'armenôtâyv) “and he broke their palaces,” as the Targum understood it, a difference of one letter.
+[6] (Ezekiel 19:7) וַיֵּדַע אַלְמְנוֹתָיו (vayyêda` 'almenotâyv) “and he knew his widows” (KJV “And he knew their desolate palaces”; NAS “he destroyed their fortified towers”; YLT “it knoweth his forsaken habitations”), perhaps for וַיָּרַע אַרְמְנוֹתָיו (vayyâra` 'armenôtâyv) “and he broke his palaces,” as the Targum understood it, a difference of one letter.
 [7] (Ezekiel 19:10) בְּדָמְךָ (bedâmkhâ) “in your blood,” of uncertain meaning. Two Hebrew manuscripts read כְּרִמּוֹן (kerimmôn) “like a pomegranate”; others take it as “in your likeness.”
 [8] (Ezekiel 19:12) Compare 17:10.
 [9] (Ezekiel 19:14) The scepter has departed from Judah until he comes whose right it is, 21:27; Genesis 49:10.
@@ -11845,7 +11846,7 @@ Ezekiel 20:22 But I withdrew my hand and acted for my name's sake, that it shoul
 Ezekiel 20:23 Also I lifted my hand to them in the wilderness, that I would scatter them among the nations and disperse them in the countries,[12]
 Ezekiel 20:24 because they had not done my judgments, but had rejected my statutes and profaned my Sabbaths, and their eyes were after their fathers' idols.
 Ezekiel 20:25 And also I gave them statutes that were not good, and judgments by which they could not live.[13]
-Ezekiel 20:26 And I defiled them by their gifts, in their causing all that opens the womb to pass through the fire, that I might make them desolate, that they might know that I am Yehvah.”’[14]
+Ezekiel 20:26 And I defiled them by their gifts, in their causing all that opens the womb to pass through, that I might make them desolate, that they might know that I am Yehvah.”’[14]
 
 Ezekiel 20:27 “Therefore, son of man, speak to the house of Israel and say to them, ‘Thus says Lords Yehvih: “In this also your fathers blasphemed me, by committing a trespass against me.
 Ezekiel 20:28 When I brought them into the land which I lifted my hand to give to them, then they saw every high hill and every thick tree, and they offered there their sacrifices, and there they gave the provocation of their offering, and there they set their soothing aroma, and there they poured out their drink offerings.[15]
@@ -11938,7 +11939,7 @@ Ezekiel 21:12 [1] “‘Cry out and wail, son of man,
     are with my people;
     therefore strike your thigh.[8]
 Ezekiel 21:13 [1] For it is a testing.
-    And what if the scepter that despises
+    And what if even the scepter that despises
     shall be no more?’ says Lords Yehvih.[9]
 
 Ezekiel 21:14 [1] “And you, son of man, prophesy,
@@ -12087,7 +12088,7 @@ Ezekiel 23:4 And their names were Aholah the elder and Aholibah her sister. And 
 
 Ezekiel 23:5 “And Aholah played the harlot while she was mine, and she lusted after her lovers, after the Assyrians, who were near,[3]
 Ezekiel 23:6 clothed in blue, governors and officers, all of them desirable young men, horsemen riding on horses.[4]
-Ezekiel 23:7 And she gave her harlotries to them, all of them the choice men of Assyria. And with all after whom she lusted, with all their idols, she defiled herself.
+Ezekiel 23:7 And she gave her harlotries to them, all of them the choice of the sons of Assyria. And with all after whom she lusted, with all their idols, she defiled herself.
 Ezekiel 23:8 And she did not leave her harlotries brought from Egypt; for in her youth they lay with her, and they handled her virgin nipples, and poured out their harlotry upon her.[5]
 Ezekiel 23:9 Therefore I gave her into the hand of her lovers, into the hand of the sons of Assyria, after whom she lusted.
 Ezekiel 23:10 They uncovered her nakedness; they took her sons and her daughters, and they killed her with the sword. And she became a byword among women, for they executed judgments on her.[6]
@@ -12134,18 +12135,18 @@ Ezekiel 23:34 And you shall drink it and drain it,
 Ezekiel 23:35 “Therefore thus says Lords Yehvih: ‘Because you have forgotten me and cast me behind your back, therefore bear also your lewdness and your harlotries.’”[19]
 
 Ezekiel 23:36 And Yehvah said to me, “Son of man, will you judge Aholah and Aholibah? Then declare to them their abominations.
-Ezekiel 23:37 For they have committed adultery, and blood is on their hands. With their idols they have committed adultery, and they have even caused their sons, whom they bore to me, to pass through the fire to them, to be devoured.[20]
+Ezekiel 23:37 For they have committed adultery, and blood is on their hands. With their idols they have committed adultery, and they have even caused their sons, whom they bore to me, to pass through to them, to be devoured.[20]
 Ezekiel 23:38 Moreover this they have done to me: they have defiled my sanctuary on the same day and profaned my Sabbaths.
 Ezekiel 23:39 For when they had slaughtered their sons to their idols, they came into my sanctuary on the same day to profane it. And behold, thus they have done in the midst of my house.[21]
 Ezekiel 23:40 And moreover, they sent for men to come from far away, to whom a messenger was sent; and behold, they came, for whom you washed yourself, painted your eyes, and adorned yourself with ornaments.[22]
 Ezekiel 23:41 And you sat on a stately couch, with a table prepared before it, on which you set my incense and my oil.[23]
 Ezekiel 23:42 And the sound of a carefree multitude was with her, and with men of the common sort were brought drunkards from the wilderness. And they put bracelets on their hands and beautiful crowns upon their heads.[24]
 Ezekiel 23:43 Then I said of her who was worn out in adulteries, ‘Now they will commit harlotry with her, and she with them!’[25]
-Ezekiel 23:44 And they went in to her as one goes in to a harlot woman. Thus they went in to Aholah and to Aholibah, the lewd women.
-Ezekiel 23:45 But righteous men shall judge them with the judgment of adulteresses and with the judgment of women who shed blood; for they are adulteresses, and blood is on their hands.[26]
+Ezekiel 23:44 And he went in to her as one goes in to a harlot woman.[26] Thus they went in to Aholah and to Aholibah, the lewd women.
+Ezekiel 23:45 But righteous men shall judge them with the judgment of adulteresses and with the judgment of women who shed blood; for they are adulteresses, and blood is on their hands.[27]
 
 Ezekiel 23:46 “For thus says Lords Yehvih: ‘Bring up an assembly against them, and give them up to terror and to plunder.
-Ezekiel 23:47 And the assembly shall stone them with stones and cut them down with their swords. They shall kill their sons and their daughters, and burn their houses with fire.[27]
+Ezekiel 23:47 And the assembly shall stone them with stones and cut them down with their swords. They shall kill their sons and their daughters, and burn their houses with fire.[28]
 Ezekiel 23:48 Thus I will make lewdness cease from the land, that all women may be disciplined and not commit lewdness like yours.
 Ezekiel 23:49 And they shall repay your lewdness upon you, and you shall bear the sins of your idols. And you shall know that I am Lords Yehvih.’”
 
@@ -12175,8 +12176,9 @@ Footnotes to Ezekiel 23 (Claude's rendering, not Darwin Fish's):
 [23] (Ezekiel 23:41) Compare Proverbs 7:16-17.
 [24] (Ezekiel 23:42) Written סובאים (sôv'îym); read סָבָאִים (sâvâ'îym). The word may be “drunkards” or “Sabeans” (so KJV, YLT), people of Sheba.
 [25] (Ezekiel 23:43) Written עת (`êt) “time”; read עַתָּה (`attâh) “now.” Written יזנה (yizneh) “he will commit harlotry”; read יִזְנוּ (yiznû) “they will commit harlotry.” The verse is obscure.
-[26] (Ezekiel 23:45) Leviticus 20:10 (Darwin), “he shall surely die, the adulterer and the adulterous.”
-[27] (Ezekiel 23:47) Compare 16:40-41.
+[26] (Ezekiel 23:44) “He went in” is singular in the Hebrew, וַיָּבוֹא (vayyâvo') (KJV “they went in”), each of the men. The next verb is plural.
+[27] (Ezekiel 23:45) Leviticus 20:10 (Darwin), “he shall surely die, the adulterer and the adulterous.”
+[28] (Ezekiel 23:47) Compare 16:40-41.
 
 === Ezekiel 24 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ezekiel/24/
@@ -12407,8 +12409,8 @@ Ezekiel 27:31 And they shall make themselves bald for you,
     with bitter mourning.
 Ezekiel 27:32 And in their wailing they shall take up a lament for you,
     and lament over you:
-    “Who is like Tyre,
-    like her who is silenced in the midst of the sea?[26]
+    ‘Who is like Tyre,
+    like her who is silenced in the midst of the sea?’[26]
 Ezekiel 27:33 When your wares went out from the seas,
     you satisfied many peoples;
     with the abundance of your wealth and your merchandise
@@ -12636,7 +12638,7 @@ Ezekiel 30:8 And they shall know that I am Yehvah,
 Ezekiel 30:9 In that day messengers shall go out from before me in ships
     to make careless Ethiopia tremble;
     and anguish shall be on them
-    as in the day of Egypt;
+    in the day of Egypt;
     for behold, it comes!”[4]
 
 Ezekiel 30:10 Thus says Lords Yehvih:
@@ -12745,15 +12747,15 @@ Ezekiel 31:9 I made it beautiful
     that were in the garden of the Gods envied it.’[6]
 
 Ezekiel 31:10 “Therefore thus says Lords Yehvih: ‘Because you were high in stature, and it set its top among the thick boughs, and its heart was lifted up in its height,
-Ezekiel 31:11 I have given it into the hand of the mighty one of the nations. He shall surely deal with it; for its wickedness I have driven it out.[7]
+Ezekiel 31:11 And I will give it into the hand of the mighty one of the nations. He shall surely deal with it; for its wickedness I have driven it out.[7]
 Ezekiel 31:12 And strangers, the most terrible of the nations, have cut it down and left it. On the mountains and in all the valleys its branches have fallen, and its boughs lie broken in all the ravines of the land. And all the peoples of the earth have gone down from its shadow and have left it.
 Ezekiel 31:13 On its fallen trunk all the birds of the heavens shall dwell, and all the beasts of the field shall be on its branches,
 Ezekiel 31:14 so that no trees by the waters may exalt themselves in their stature, nor set their tops among the thick boughs, nor their mighty ones stand up in their height, all who drink water. For they have all been given over to death, to the lowest parts of the earth, in the midst of the sons of man, with those who go down to the pit.’[8]
 
 Ezekiel 31:15 “Thus says Lords Yehvih: ‘In the day when it went down to sheol I caused mourning. I covered the deep over it, and held back its rivers, and the many waters were restrained. And I made Lebanon mourn for it, and all the trees of the field fainted because of it.[9]
 Ezekiel 31:16 I made the nations shake at the sound of its fall, when I brought it down to sheol with those who go down to the pit. And all the trees of Eden, the choice and best of Lebanon, all who drink water, were comforted in the lowest parts of the earth.[10]
-Ezekiel 31:17 They also went down to sheol with it, to those slain by the sword. And those who were its arm, who dwelt in its shadow in the midst of the nations, also went down.[11]
-Ezekiel 31:18 ‘To whom then are you like in glory and in greatness among the trees of Eden? Yet you shall be brought down with the trees of Eden to the lowest parts of the earth. In the midst of the uncircumcised you shall lie, with those slain by the sword. This is Pharaoh and all his multitude,’ says Lords Yehvih.”[12]
+Ezekiel 31:17 They also went down to sheol with it, to those slain by the sword. And its arm, they dwelt in its shadow in the midst of the nations.[11]
+Ezekiel 31:18 ‘To whom are you thus like in glory and in greatness among the trees of Eden? Yet you shall be brought down with the trees of Eden to the lowest parts of the earth. In the midst of the uncircumcised you shall lie, with those slain by the sword. This is Pharaoh and all his multitude,’ says Lords Yehvih.”[12]
 
 Footnotes to Ezekiel 31 (Claude's rendering, not Darwin Fish's):
 [1] (Ezekiel 31:1) June 587 BC.
@@ -12832,10 +12834,10 @@ Ezekiel 32:19 ‘Whom do you surpass in beauty? Go down, and be laid with the un
 Ezekiel 32:20 They shall fall in the midst of those slain by the sword. She is given to the sword; drag her away and all her multitude.
 Ezekiel 32:21 The strong among the mighty shall speak to him out of the midst of sheol, with those who helped him: ‘They have gone down; they lie still, the uncircumcised, slain by the sword.’[10]
 
-Ezekiel 32:22 “Assyria is there, and all her company; her graves are all around him, all of them slain, fallen by the sword,[11]
+Ezekiel 32:22 “Assyria is there, and all her company; his graves are all around him, all of them slain, fallen by the sword,[11]
 Ezekiel 32:23 whose graves are set in the farthest parts of the pit, and her company is all around her grave, all of them slain, fallen by the sword, who caused terror in the land of the living.[12]
 Ezekiel 32:24 “Elam is there, and all her multitude, all around her grave, all of them slain, fallen by the sword, who went down uncircumcised to the lowest parts of the earth, who caused their terror in the land of the living. And they have borne their disgrace with those who go down to the pit.[13]
-Ezekiel 32:25 They have set a bed for her in the midst of the slain, with all her multitude, her graves all around it, all of them uncircumcised, slain by the sword. For their terror was caused in the land of the living, and they have borne their disgrace with those who go down to the pit; she is put in the midst of the slain.
+Ezekiel 32:25 They have set a bed for her in the midst of the slain, with all her multitude, her graves all around it, all of them uncircumcised, slain by the sword. For their terror was caused in the land of the living, and they have borne their disgrace with those who go down to the pit; he is put in the midst of the slain.
 Ezekiel 32:26 “Meshech and Tubal are there, and all her multitude, her graves all around it, all of them uncircumcised, slain by the sword, because they caused their terror in the land of the living.[14]
 Ezekiel 32:27 And they do not lie with the mighty who are fallen of the uncircumcised, who went down to sheol with their weapons of war, and whose swords were laid under their heads, and whose iniquities are on their bones, because the terror of the mighty was in the land of the living.[15]
 Ezekiel 32:28 And you, in the midst of the uncircumcised you shall be broken, and you shall lie with those slain by the sword.
@@ -12904,7 +12906,7 @@ Ezekiel 33:28 And I will make the land a desolation and a waste, and the pride o
 Ezekiel 33:29 And they shall know that I am Yehvah, when I make the land a desolation and a waste because of all their abominations which they have done.”’
 
 Ezekiel 33:30 “And you, son of man, the sons of your people are talking about you beside the walls and in the doors of the houses. And they speak one to another, each to his brother, saying, ‘Come now and hear what the word is that comes from Yehvah.’[17]
-Ezekiel 33:31 And they come to you as people come, and they sit before you as my people, and they hear your words, but they do not do them. For with their mouth they show much love, but their heart goes after their dishonest gain.[18]
+Ezekiel 33:31 And they come to you as people come, and they sit before you as my people, and they hear your words, but they do not do them. For with their mouth they show love, but their heart goes after their dishonest gain.[18]
 Ezekiel 33:32 And behold, you are to them like a love song of one who has a beautiful voice and plays well on an instrument. For they hear your words, but they do not do them.
 Ezekiel 33:33 And when it comes, and behold, it is coming, then they shall know that a prophet has been among them.”[19]
 
@@ -12997,7 +12999,7 @@ Ezekiel 35:5 Because you have had a perpetual enmity, and have given over the so
 Ezekiel 35:6 therefore, as I live,” says Lords Yehvih, “I will prepare you for blood, and blood shall pursue you. Since you have not hated blood, therefore blood shall pursue you.[3]
 Ezekiel 35:7 And I will make Mount Seir a desolation and a waste, and cut off from it him who passes through and him who returns.
 Ezekiel 35:8 And I will fill its mountains with its slain. On your hills and in your valleys and in all your ravines those slain by the sword shall fall.
-Ezekiel 35:9 I will make you a perpetual desolation, and your cities shall not be inhabited. And you shall know that I am Yehvah.[4]
+Ezekiel 35:9 I will make you a perpetual desolation, and your cities shall not return. And you shall know that I am Yehvah.[4]
 
 Ezekiel 35:10 “‘“Because you have said, ‘These two nations and these two lands shall be mine, and we will possess it,’ although Yehvah was there,[5]
 Ezekiel 35:11 therefore, as I live,” says Lords Yehvih, “I will deal according to your anger and according to your jealousy which you showed out of your hatred against them. And I will make myself known among them when I judge you.[6]
@@ -13033,9 +13035,9 @@ Ezekiel 36:10 And I will multiply men upon you, all the house of Israel, all of 
 Ezekiel 36:11 And I will multiply upon you man and beast, and they shall multiply and be fruitful. And I will settle you as in your former times, and I will do better for you than at your beginnings. And you shall know that I am Yehvah.[6]
 Ezekiel 36:12 And I will cause men to walk upon you, my people Israel. And they shall possess you, and you shall be their inheritance, and you shall no longer bereave them of children.”
 
-Ezekiel 36:13 ‘Thus says Lords Yehvih: “Because they say to you, ‘You devour men, and you bereave your nation of children,’[7]
-Ezekiel 36:14 therefore you shall no longer devour men, nor bereave your nation of children any more,” says Lords Yehvih.[8]
-Ezekiel 36:15 “And I will no longer let you hear the shame of the nations, and you shall no longer bear the reproach of the peoples, nor cause your nation to stumble any more,” says Lords Yehvih.’”[9]
+Ezekiel 36:13 ‘Thus says Lords Yehvih: “Because they say to you, ‘You devour men, and you bereave your nations of children,’[7]
+Ezekiel 36:14 therefore you shall no longer devour men, nor bereave your nations of children any more,” says Lords Yehvih.[8]
+Ezekiel 36:15 “And I will no longer let you hear the shame of the nations, and you shall no longer bear the reproach of the peoples, nor cause your nations to stumble any more,” says Lords Yehvih.’”[9]
 
 Ezekiel 36:16 And Yehvah's word came to me, saying,
 Ezekiel 36:17 “Son of man, when the house of Israel dwelt on their own ground, they defiled it by their way and by their deeds. Their way before me was like the uncleanness of a woman in her impurity.[10]
@@ -13202,7 +13204,7 @@ Ezekiel 39:16 And also the name of the city shall be Multitude. So they shall cl
 Ezekiel 39:17 “And you, son of man, thus says Lords Yehvih: ‘Say to the birds of every wing and to every beast of the field, “Assemble and come; gather from all around to my sacrifice which I am sacrificing for you, a great sacrifice upon the mountains of Israel, that you may eat flesh and drink blood.[7]
 Ezekiel 39:18 You shall eat the flesh of the mighty, and drink the blood of the princes of the earth, of rams, of lambs, and of goats, of bulls, all of them fatlings of Bashan.[8]
 Ezekiel 39:19 And you shall eat fat till you are full, and drink blood till you are drunk, from my sacrifice which I have sacrificed for you.[9]
-Ezekiel 39:20 And you shall be filled at my table with horses and riders, with mighty men and with all the men of war,” says Lords Yehvih.’
+Ezekiel 39:20 And you shall be filled at my table with horses and chariots, with mighty men and with all the men of war,” says Lords Yehvih.’
 
 Ezekiel 39:21 “And I will set my glory among the nations, and all the nations shall see my judgment which I have executed, and my hand which I have laid on them.
 Ezekiel 39:22 And the house of Israel shall know that I am Yehvah their Gods from that day and onward.
@@ -13258,7 +13260,7 @@ Ezekiel 40:19 Then he measured the width from the front of the lower gate to the
 Ezekiel 40:20 And the gate of the outer court which faced toward the north, he measured its length and its width.
 Ezekiel 40:21 And its guard chambers, three on this side and three on that side, and its jambs and its porches, were according to the measure of the first gate: its length fifty cubits and its width twenty-five in the cubit.
 Ezekiel 40:22 And its windows and its porches and its palm trees were according to the measure of the gate which faced toward the east. And by seven steps they went up into it, and its porches were before them.
-Ezekiel 40:23 And there was a gate to the inner court opposite the gate on the north, as on the east. And he measured from gate to gate, a hundred cubits.
+Ezekiel 40:23 And there was a gate to the inner court opposite the gate on the north, and on the east. And he measured from gate to gate, a hundred cubits.
 
 Ezekiel 40:24 Then he led me toward the south, and behold, a gate toward the south. And he measured its jambs and its porches according to these measures.
 Ezekiel 40:25 And there were windows in it and in its porches roundabout, like those windows: the length fifty cubits and the width twenty-five cubits.
@@ -13285,7 +13287,7 @@ Ezekiel 40:41 Four tables were on this side and four tables on that side, by the
 Ezekiel 40:42 And there were four tables of hewn stone for the burnt offering, a cubit and a half long, and a cubit and a half wide, and one cubit high. On them they laid the instruments with which they slaughtered the burnt offering and the sacrifice.[19]
 Ezekiel 40:43 And the hooks, a handbreadth long, were fastened in the house roundabout; and on the tables was the flesh of the offering.[20]
 
-Ezekiel 40:44 And outside the inner gate were chambers for the singers in the inner court, one at the side of the north gate, facing toward the south, and one at the side of the east gate, facing toward the north.[21]
+Ezekiel 40:44 And outside the inner gate were chambers for the singers in the inner court, which were at the side of the north gate, and their faces were toward the south, one at the side of the east gate, facing toward the north.[21]
 Ezekiel 40:45 And he said to me, “This chamber which faces toward the south is for the priests who keep the charge of the house.
 Ezekiel 40:46 And the chamber which faces toward the north is for the priests who keep the charge of the altar. These are the sons of Zadok, who, from among the sons of Levi, come near to Yehvah to minister to him.”[22]
 Ezekiel 40:47 And he measured the court, a hundred cubits long and a hundred cubits wide, square. And the altar was before the house.
@@ -13400,7 +13402,7 @@ Footnotes to Ezekiel 42 (Claude's rendering, not Darwin Fish's):
 [1] (Ezekiel 42:2) The LXX reads “a hundred cubits long toward the north.”
 [2] (Ezekiel 42:3) See the note on 41:15.
 [3] (Ezekiel 42:4) The LXX has “a hundred cubits long” for “a way of one cubit.”
-[4] (Ezekiel 42:9) Written ומתחתה לשכות (ûmittachtâh leshâkhôth); read וּמִתַּחַת הַלְּשָׁכוֹת (ûmittachath halleshâkhôth), “and below the chambers.” Written המבוא (hammâvô') “the entrance”; read הַמֵּבִיא (hammêvîy') “one bringing in.”
+[4] (Ezekiel 42:9) Written ומתחתה לשכות (ûmittachtâh leshâkhôth); read וּמִתַּחַת הַלְּשָׁכוֹת (ûmittachath halleshâkhôth), “and below the chambers.” Written המבוא (hammâvô') “the entrance”; read הַמֵּבִיא (hammêvîy') “one bringing in.” The verse has the read form of the first and the written form of the second.
 [5] (Ezekiel 42:10) The LXX reads “toward the south,” matching verse 12.
 [6] (Ezekiel 42:12) “Directly” (הֲגִינָה (hagîynâh)) is found only here; the sense is uncertain.
 [7] (Ezekiel 42:13) “The most holy things” is קָדְשֵׁי הַקֳּדָשִׁים (qodshêy haqqodâshiym), “holies of the holies.” Leviticus 2:1 (Darwin), “a grain offering to Yehvah.” Leviticus 5:6 (Darwin), “And he shall bring his guilt offering before Yehvah.” Compare Leviticus 6:16, 26; 7:6.
@@ -13434,7 +13436,7 @@ Ezekiel 43:17 And the ledge was fourteen long and fourteen wide at its four side
 Ezekiel 43:18 And he said to me, “Son of man, thus says Lords Yehvih: ‘These are the statutes of the altar in the day when it is made, to offer burnt offerings upon it and to sprinkle blood upon it.[12]
 Ezekiel 43:19 And you shall give to the priests, the Levites, who are of the seed of Zadok, who come near to me to minister to me,’ says Lords Yehvih, ‘a bull, a son of the herd, for a sin offering.
 Ezekiel 43:20 And you shall take some of its blood and put it on its four horns, and on the four corners of the ledge, and on the border roundabout; and you shall cleanse it from sin and atone for it.[13]
-Ezekiel 43:21 And you shall take the bull of the sin offering, and burn it in the appointed place of the house, outside the sanctuary.[14]
+Ezekiel 43:21 And you shall take the bull of the sin offering, and one shall burn it in the appointed place of the house, outside the sanctuary.[14]
 Ezekiel 43:22 And on the second day you shall offer a buck of the goats, perfect, for a sin offering; and they shall cleanse the altar from sin, as they cleansed it with the bull.[15]
 Ezekiel 43:23 When you have finished cleansing it from sin, you shall offer a bull, a perfect son of the herd, and a ram from the flock, perfect.
 Ezekiel 43:24 And you shall offer them before Yehvah, and the priests shall throw salt upon them, and offer them up as a burnt offering to Yehvah.[16]
@@ -13490,8 +13492,8 @@ Ezekiel 44:20 And they shall not shave their heads, nor let their hair hang loos
 Ezekiel 44:21 And no priest shall drink wine when they enter the inner court.[13]
 Ezekiel 44:22 And they shall not take as wives a widow or a divorced woman, but virgins of the seed of the house of Israel, or a widow who is the widow of a priest they may take.[14]
 Ezekiel 44:23 And they shall teach my people the difference between the holy and the profane, and make them know the difference between the unclean and the clean.[15]
-Ezekiel 44:24 And in a dispute they shall stand to judge; they shall judge it according to my judgments. And they shall keep my laws and my statutes in all my appointed feasts, and they shall sanctify my sabbaths.[16]
-Ezekiel 44:25 And they shall not go near a dead man to become unclean; but for father, or for mother, or for son, or for daughter, for brother, or for sister who has had no husband, they may make themselves unclean.[17]
+Ezekiel 44:24 And in a dispute they shall stand for judgment; they shall judge it according to my judgments. And they shall keep my laws and my statutes in all my appointed feasts, and they shall sanctify my sabbaths.[16]
+Ezekiel 44:25 And he shall not go near a dead man to become unclean; but for father, or for mother, or for son, or for daughter, for brother, or for sister who has had no husband, they may make themselves unclean.[17]
 Ezekiel 44:26 And after he is cleansed, they shall count seven days for him.[18]
 Ezekiel 44:27 And on the day that he goes into the holy place, into the inner court, to minister in the holy place, he shall offer his sin offering,” says Lords Yehvih.
 
@@ -13636,7 +13638,7 @@ Ezekiel 47:10 And it shall be that fishermen shall stand upon it from Spring of 
 Ezekiel 47:11 But its swamps and its marshes shall not be healed; they shall be given over to salt.[7]
 Ezekiel 47:12 And by the river, upon its bank, on this side and on that side, shall grow every tree for food. Its leaf shall not wither, nor shall its fruit fail. Every month it shall bear new fruit, because its waters come out from the sanctuary. And its fruit shall be for food, and its leaf for healing.”[8]
 
-Ezekiel 47:13 Thus says Lords Yehvih: “This is the border by which you shall inherit the land among the twelve tribes of Israel. Joseph shall have two portions.[9]
+Ezekiel 47:13 Thus says Lords Yehvih: “This is the border by which you shall inherit the land among the twelve tribes of Israel. Joseph shall have portions.[9]
 Ezekiel 47:14 And you shall inherit it, each one like his brother. I lifted my hand to give it to your fathers, and this land shall fall to you as an inheritance.[10]
 
 Ezekiel 47:15 “And this is the border of the land on the north side: from the great sea, by the way of Hethlon, to the entrance of Zedad,[11]
@@ -13659,7 +13661,7 @@ Footnotes to Ezekiel 47 (Claude's rendering, not Darwin Fish's):
 [6] (Ezekiel 47:10) Written יעמדו; read עָמְדוּ (`âmdu). Darwin's 1 Samuel 24:1, “in Spring of Gedi's wilderness.” Eglaim (“two calves”) is unknown, perhaps near the north end of the sea. Matthew 4:19 (Darwin), “Come after me, and I will make you fishermen of men.”
 [7] (Ezekiel 47:11) Written בצאתו (betsê'thô) “in its going out”; read בִּצֹּאתָיו (bitsô'thâyv) “its swamps.”
 [8] (Ezekiel 47:12) Written והיו (vehâyû) “and they shall be”; read וְהָיָה (vehâyâh) “and it shall be.” Compare Psalm 1:3 and Revelation 22:2, “a tree of life, producing twelve fruits, giving its fruit each month. And the leaves of the tree were for healing of the nations.”
-[9] (Ezekiel 47:13) “This” follows the ancient versions; the Hebrew reads גֵּה (gêh), likely for זֶה (zeh). Genesis 48:22 (Darwin), “And I will give to you one portion above your brothers.”
+[9] (Ezekiel 47:13) “Portions” (so YLT; KJV “two portions”) is חֲבָלִים (chavâliym), for the two tribes of Joseph, Ephraim and Manasseh. “This” follows the ancient versions; the Hebrew reads גֵּה (gêh), likely for זֶה (zeh). Genesis 48:22 (Darwin), “And I will give to you one portion above your brothers.”
 [10] (Ezekiel 47:14) Genesis 15:18 (Darwin), “To your seed I give this land.” Compare 20:5-6, 28.
 [11] (Ezekiel 47:15) Numbers 34:7-8 (Darwin), “from the great sea you shall mark for yourselves Hor the mountain. From Hor the mountain you shall mark to the entrance of Hamath. And the outgoings of the border shall be to Zedad.” The LXX reads “the entrance of Hamath, Zedad.”
 [12] (Ezekiel 47:16) “The Middle Village” (KJV, YLT “Hazar-hatticon”) is חָצֵר הַתִּיכוֹן (châtsêr hattiykhon). Darwin renders חֲצַר (chatsar) in such names “village,” Numbers 34:4, “the village of Addar.”
@@ -13672,7 +13674,7 @@ Footnotes to Ezekiel 47 (Claude's rendering, not Darwin Fish's):
 === Ezekiel 48 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ezekiel/48/
 
-Ezekiel 48:1 “And these are the names of the tribes: from the northern end, beside the way of Hethlon to the entrance of Hamath, the Village of Enan, the border of Damascus northward, beside Hamath, and it shall be his from the east side to the west, Dan, one portion.[1]
+Ezekiel 48:1 “And these are the names of the tribes: from the northern end, beside the way of Hethlon to the entrance of Hamath, the Village of Enan, the border of Damascus northward, beside Hamath, and they shall be his from the east side to the west, Dan, one portion.[1]
 Ezekiel 48:2 And by the border of Dan, from the east side to the west side, Asher, one portion.
 Ezekiel 48:3 And by the border of Asher, from the east side to the west side, Naphtali, one portion.
 Ezekiel 48:4 And by the border of Naphtali, from the east side to the west side, Manasseh, one portion.
@@ -13787,9 +13789,9 @@ Footnotes to Daniel 1 (Claude's rendering, not Darwin Fish's):
 [6] (Daniel 1:4) Written מאום; read מוּם (mum). Leviticus 21:17 (Darwin), “who has in him a blemish shall not come near.” “Palace” is הֵיכָל (hêykhâl), the word for the temple.
 [7] (Daniel 1:5) “Delicacies” (KJV “meat”; NAS “the king's choice food”): פַּתְבַּג (pathbag), a Persian word, the king's portion of food.
 [8] (Daniel 1:6) Daniel (= God is my judge), Hananiah (= Yah has been gracious), Mishael (= who is what God is?), Azariah (= Yah has helped). Each name holds the name of the God of Israel.
-[9] (Daniel 1:7) בֵּלְטְשַׁאצַּר (bêletsha'tsar) “Belteshazzar” - found also in Daniel 10:1.
-[10] (Daniel 1:7) שַׁדְרַךְ (shadrakh) “Shadrach” - only here.
-[11] (Daniel 1:7) מֵישַׁךְ (mêshakh) “Meshach” - only here.
+[9] (Daniel 1:7) בֵּלְטְשַׁאצַּר (bêletsha'tsar) “Belteshazzar” - found also in Daniel 2:26; 4:8-9, 18-19; 5:12; 10:1.
+[10] (Daniel 1:7) שַׁדְרַךְ (shadrakh) “Shadrach” - found also in Daniel 2:49; 3:12-14, 16, 19-20, 22-23, 26, 28-30.
+[11] (Daniel 1:7) מֵישַׁךְ (mêshakh) “Meshach” - found also in Daniel 2:49; 3:12-14, 16, 19-20, 22-23, 26, 28-30.
 [12] (Daniel 1:7) The new names honor the gods of Babel. Belteshazzar is likely Babylonian “protect his life”; compare 4:8, “according to the name of my god.” Abed-nego is “servant of Nebo” (Nego).
 [13] (Daniel 1:8) Food offered to idols, and meat not clean by the law. Leviticus 11:47 (Darwin), “For dividing between the unclean and the clean and between the life which may be eaten and the life which shall not be eaten.” Deuteronomy 32:38 (Darwin), “Who ate fat of their sacrifices, drank wine of their drink offerings?”
 [14] (Daniel 1:9) Compare Genesis 39:21 and 1 Kings 8:50.
@@ -13811,11 +13813,11 @@ Daniel 2:6 But if you declare the dream and its interpretation, you shall receiv
 Daniel 2:7 They answered a second time and said, “Let the king tell his servants the dream, and we will declare its interpretation.”
 Daniel 2:8 The king answered and said, “I know for certain that you are buying time, because you see that the word from me is certain:
 Daniel 2:9 that if you do not make known to me the dream, there is one law for you. For you have agreed to speak a lying and corrupt word before me until the time is changed. Therefore tell me the dream, and I shall know that you can declare to me its interpretation.”[5]
-Daniel 2:10 The Chaldeans answered before the king and said, “There is not a man on the dry land who can declare the king's matter. Therefore no great and mighty king has asked such a thing of any magician, or conjurer, or Chaldean.[6]
+Daniel 2:10 The Chaldeans answered before the king and said, “There is not a man on the dry land who can declare the king's matter, inasmuch as no great and mighty king has asked such a thing of any magician, or conjurer, or Chaldean.[6]
 Daniel 2:11 And the thing that the king asks is hard, and there is no other who can declare it before the king except the gods, whose dwelling is not with flesh.”[7]
 
 Daniel 2:12 Because of this the king was angry and very furious, and commanded to destroy all the wise men of Babel.
-Daniel 2:13 So the law went out, and the wise men were to be killed; and they sought Daniel and his companions, to kill them.
+Daniel 2:13 So the law went out, and the wise men were to be killed; and they sought Daniel and his companions, to be killed.
 Daniel 2:14 Then Daniel answered with counsel and discretion to Arioch, the captain of the king's guard, who had gone out to kill the wise men of Babel.[8]
 Daniel 2:15 He answered and said to Arioch, the king's captain, “Why is the law so urgent from the king?” Then Arioch made the matter known to Daniel.
 Daniel 2:16 So Daniel went in and asked of the king that he would give him time, and that he would declare to the king the interpretation.
@@ -13854,7 +13856,7 @@ Daniel 2:34 You watched until a stone was cut out without hands, and it struck t
 Daniel 2:35 Then the iron, the clay, the bronze, the silver, and the gold were broken in pieces together, and became like chaff from the summer threshing floors; and the wind carried them away, so that no place was found for them. And the stone that struck the image became a great mountain and filled the whole earth.[19]
 
 Daniel 2:36 “This is the dream, and we will tell its interpretation before the king.
-Daniel 2:37 You, O king, are a king of kings, for the God of the heavens has given you a kingdom, power, and strength, and glory.[20]
+Daniel 2:37 You, O king, are king of kings, for the God of the heavens has given you the kingdom, the power, and the strength, and the glory.[20]
 Daniel 2:38 And wherever the sons of men dwell, the beasts of the field and the birds of the heavens he has given into your hand, and has made you ruler over them all. You are this head of gold.[21]
 Daniel 2:39 And after you shall arise another kingdom lower than you, and another, a third kingdom of bronze, which shall rule over all the earth.[22]
 Daniel 2:40 And a fourth kingdom shall be strong as iron, inasmuch as iron breaks in pieces and shatters all things; and as iron that crushes, it shall break in pieces and crush all these.[23]
@@ -14155,13 +14157,13 @@ Daniel 6:9 [1] Therefore King Darius signed the writing and the decree.
 
 Daniel 6:10 [1] Now when Daniel knew that the writing was signed, he went into his house. And in his upper room he had windows open toward Jerusalem, and three times a day he knelt upon his knees and prayed and gave thanks before his God, as he had done before.[6]
 Daniel 6:11 [1] Then these men thronged together and found Daniel asking and making supplication before his God.
-Daniel 6:12 [1] Then they came near and spoke before the king concerning the king's decree: “Have you not signed a decree that every man who asks a petition of any god or man within thirty days, except of you, O king, shall be cast into the den of lions?” The king answered and said, “The thing is certain, according to the law of the Medes and Persians, which does not pass away.”
+Daniel 6:12 [1] Then they came near and spoke before the king concerning the king's decree: “Have you not signed a decree that every man who asks of any god or man within thirty days, except of you, O king, shall be cast into the den of lions?” The king answered and said, “The thing is certain, according to the law of the Medes and Persians, which does not pass away.”
 Daniel 6:13 [1] Then they answered and said before the king, “Daniel, who is of the sons of the exile of Judah, does not pay heed to you, O king, nor to the decree that you have signed, but makes his petition three times a day.”[7]
-Daniel 6:14 [1] Then the king, when he heard these words, was greatly displeased with himself, and set his heart on Daniel to deliver him; and he labored till the going down of the sun to rescue him.
+Daniel 6:14 [1] Then the king, when he heard the word, was greatly displeased, and set his heart on Daniel to deliver him; and he labored till the going down of the sun to rescue him.
 Daniel 6:15 [1] Then these men thronged before the king and said to the king, “Know, O king, that it is the law of the Medes and Persians that no decree or statute which the king establishes may be changed.”
 
 Daniel 6:16 [1] Then the king commanded, and they brought Daniel and cast him into the den of lions. The king answered and said to Daniel, “Your God, whom you serve continually, he will deliver you.”[8]
-Daniel 6:17 [1] And a stone was brought and laid on the mouth of the den, and the king sealed it with his own signet and with the signet of his nobles, that the purpose concerning Daniel might not be changed.[9]
+Daniel 6:17 [1] And a stone was brought and laid on the mouth of the den, and the king sealed it with his own signet and with the signets of his nobles, that the purpose concerning Daniel might not be changed.[9]
 Daniel 6:18 [1] Then the king went to his palace and spent the night fasting; and no diversions were brought before him, and his sleep fled from him.[10]
 Daniel 6:19 [1] Then the king arose very early in the morning, at dawn, and went in haste to the den of lions.
 Daniel 6:20 [1] And when he came near to the den, he cried with a grieved voice to Daniel. The king answered and said to Daniel, “Daniel, servant of the living God, your God, whom you serve continually, has he been able to deliver you from the lions?”[11]
@@ -14325,7 +14327,7 @@ Daniel 8:13 Then I heard a holy one speaking; and a holy one said to that certai
 Daniel 8:14 And he said to me, “Until two thousand three hundred evenings and mornings; then the sanctuary shall be made right.”[10]
 
 Daniel 8:15 And it came to pass, when I, Daniel, had seen the vision, that I sought understanding; and behold, there stood before me one with the appearance of a man.[11]
-Daniel 8:16 And I heard a man's voice between the banks of the Ulai, and he called and said, “Gabriel[12],, make this man understand the vision.”[13]
+Daniel 8:16 And I heard a man's voice between the banks of the Ulai, and he called and said, “Gabriel,[12] make this man understand the vision.”[13]
 Daniel 8:17 So he came near where I stood; and when he came, I was afraid and fell upon my face. But he said to me, “Understand, son of man, that the vision is for the time of the end.”[14]
 Daniel 8:18 Now as he was speaking with me, I was in a deep sleep upon my face toward the ground; but he touched me and made me stand where I stood.
 Daniel 8:19 And he said, “Behold, I am making known to you what shall be in the latter time of the indignation; for it is for the appointed time of the end.
@@ -14349,7 +14351,7 @@ Daniel 8:25 And through his cunning
     He shall even stand up against the Prince of princes;
     but he shall be broken without hand.[19]
 
-Daniel 8:26 And the vision of the evenings and the mornings which was told is truth; but you, shut up the vision, for it is for many days.”[20]
+Daniel 8:26 And the vision of the evening and the morning which was told is truth; but you, shut up the vision, for it is for many days.”[20]
 Daniel 8:27 And I, Daniel, fainted and was sick for days. Afterward I arose and did the king's business. And I was astonished at the vision, but none understood it.[21]
 
 Footnotes to Daniel 8 (Claude's rendering, not Darwin Fish's):
@@ -14390,10 +14392,10 @@ Daniel 9:9 To my Lords our Gods belong compassion and forgiveness, though we hav
 Daniel 9:10 And we have not obeyed the voice of Yehvah our Gods, to walk in his laws, which he set before us by the hand of his servants the prophets.
 Daniel 9:11 And all Israel has transgressed your law, and turned aside, so as not to obey your voice. So the curse and the oath that is written in the law of Moses the servant of the Gods has been poured out upon us, because we have sinned against him.[7]
 Daniel 9:12 And he has confirmed his word, which he spoke against us and against our judges who judged us, by bringing upon us a great bad; for under the whole heavens it has not been done as it has been done to Jerusalem.[8]
-Daniel 9:13 As it is written in the law of Moses, all this bad has come upon us; yet we have not entreated the face of Yehvah our Gods, to turn from our iniquities and to understand your truth.[9]
+Daniel 9:13 As it is written in the law of Moses, all this bad has come upon us; yet we have not entreated the face of Yehvah our Gods, to turn from our iniquity and to understand your truth.[9]
 Daniel 9:14 Therefore Yehvah has watched over the bad and brought it upon us; for Yehvah our Gods is righteous in all his works which he has done, though we have not obeyed his voice.[10]
 Daniel 9:15 And now, my Lords our Gods, who brought your people out of the land of Egypt with a strong hand, and made yourself a name, as at this day, we have sinned, we have done wickedly.[11]
-Daniel 9:16 My Lords, according to all your righteousness, please let your anger and your fury be turned away from your city Jerusalem, your holy mountain; for because of our sins, and the iniquities of our fathers, Jerusalem and your people have become a reproach to all who are around us.
+Daniel 9:16 My Lords, according to all your righteousnesses, please let your anger and your fury be turned away from your city Jerusalem, your holy mountain; for because of our sins, and the iniquities of our fathers, Jerusalem and your people have become a reproach to all who are around us.
 Daniel 9:17 And now, our Gods, hear the prayer of your servant and his supplications, and cause your face to shine upon your sanctuary which is desolate, for the sake of my Lords.[12]
 Daniel 9:18 My Gods, incline your ear and hear; open your eyes and see our desolations, and the city which is called by your name; for we do not present our supplications before you because of our righteousnesses, but because of your great compassions.[13]
 Daniel 9:19 My Lords, hear! My Lords, forgive! My Lords, listen and act! Do not delay, for your own sake, my Gods, for your city and your people are called by your name.”[14]
@@ -14406,7 +14408,7 @@ Daniel 9:23 At the beginning of your supplications the word went out, and I have
 Daniel 9:24 Seventy sevens are determined
     upon your people and upon your holy city,
     to finish the transgression,
-    and to make an end of sins,
+    and to make an end of sin,
     and to make atonement for iniquity,
     and to bring in everlasting righteousness,
     and to seal up vision and prophet,
@@ -14514,12 +14516,12 @@ Daniel 11:8 And also their gods, with their molded images and with their preciou
 Daniel 11:9 Then he shall come into the kingdom of the king of the south, but shall return to his own ground.
 Daniel 11:10 But his sons shall stir themselves up, and assemble a multitude of great forces; and one shall certainly come and overflow and pass through; and he shall return and stir himself up even to his fortress.[9]
 Daniel 11:11 And the king of the south shall be enraged, and go out and fight with him, with the king of the north; and he shall muster a great multitude, but the multitude shall be given into his hand.[10]
-Daniel 11:12 When he has taken away the multitude, his heart shall be lifted up; and he shall cast down tens of thousands, but he shall not prevail.[11]
+Daniel 11:12 And the multitude shall be taken away, and his heart shall be lifted up; and he shall cast down tens of thousands, but he shall not prevail.[11]
 Daniel 11:13 For the king of the north shall return and muster a multitude greater than the former, and at the end of the times, some years, he shall certainly come with a great army and much substance.
 Daniel 11:14 And in those times many shall stand up against the king of the south. Also the violent sons of your people shall lift themselves up to establish the vision, but they shall stumble.
 Daniel 11:15 So the king of the north shall come and cast up a siege mound and take a fortified city; and the arms of the south shall not stand, nor his choice people, and there shall be no strength to stand.[12]
 Daniel 11:16 But he who comes against him shall do according to his own will, and none shall stand before him. And he shall stand in the land of the Glory, with destruction in his hand.[13]
-Daniel 11:17 He shall also set his face to come with the strength of his whole kingdom, and upright ones with him, and he shall do so. And he shall give him the daughter of women to destroy it; but she shall not stand with him, nor be for him.[14]
+Daniel 11:17 He shall also set his face to come with the strength of his whole kingdom, and upright ones with him, and he shall do so. And he shall give him the daughter of women to destroy it; but she shall not stand, nor be for him.[14]
 Daniel 11:18 After this he shall turn his face to the coastlands, and shall take many. But a commander shall bring the reproach against him to an end; besides, he shall turn his reproach back upon him.[15]
 Daniel 11:19 Then he shall turn his face toward the fortresses of his own land; but he shall stumble and fall, and not be found.[16]
 Daniel 11:20 And there shall stand up in his place one who sends an exactor of tribute through the glory of the kingdom; but within a few days he shall be broken, but not in anger nor in battle.[17]
@@ -14529,7 +14531,7 @@ Daniel 11:22 And the arms of the flood shall be flooded away from before him and
 Daniel 11:23 And after the league is made with him he shall work deceit, for he shall come up and become strong with a small nation.
 Daniel 11:24 He shall come in peaceably, even into the richest places of the province; and he shall do what his fathers have not done, nor his fathers' fathers: he shall scatter among them the plunder, the spoil, and the riches; and he shall devise his plans against the fortresses, but only for a time.
 Daniel 11:25 And he shall stir up his power and his heart against the king of the south with a great army. And the king of the south shall be stirred up to battle with a very great and mighty army; but he shall not stand, for they shall devise plans against him.[20]
-Daniel 11:26 Yes, those who eat of his delicacies shall break him; and his army shall be swept away, and many shall fall down slain.[21]
+Daniel 11:26 Yes, those who eat of his delicacies shall break him; and his army shall overflow, and many shall fall down slain.[21]
 Daniel 11:27 And both these kings, their hearts shall be bent on bad, and they shall speak lies at one table; but it shall not prosper, for the end shall still be at the appointed time.
 Daniel 11:28 And he shall return to his land with great riches, and his heart shall be against the holy covenant; and he shall do, and return to his own land.[22]
 
@@ -14537,7 +14539,7 @@ Daniel 11:29 “At the appointed time he shall return and come into the south; b
 Daniel 11:30 For ships of Kittim shall come against him; therefore he shall be grieved, and return in rage against the holy covenant, and do. And he shall return and show regard for those who forsake the holy covenant.[23]
 Daniel 11:31 And forces shall stand up from him, and they shall profane the sanctuary, the fortress; and they shall take away the continual, and set up the abomination that makes desolate.[24]
 Daniel 11:32 And those who do wickedly against the covenant he shall corrupt with flatteries; but the people who know their Gods shall be strong and do.[25]
-Daniel 11:33 And those of the people who understand shall instruct many; yet they shall stumble by the sword and by flame, by captivity and by plunder, many days.[26]
+Daniel 11:33 And those of the people who understand shall instruct many; yet they shall stumble by the sword and by flame, by captivity and by plunder, for days.[26]
 Daniel 11:34 And when they stumble, they shall be helped with a little help; but many shall join themselves to them with flatteries.
 Daniel 11:35 And some of those who understand shall stumble, to refine them, and to purify them, and to make them white, until the time of the end; for it is still for the appointed time.[27]
 
@@ -14574,7 +14576,7 @@ Footnotes to Daniel 11 (Claude's rendering, not Darwin Fish's):
 [18] (Daniel 11:21) Antiochus IV Epiphanes (175-164 B.C.), the little horn of 8:9-12, 23-25, who seized the throne from his brother's son.
 [19] (Daniel 11:22) Perhaps the high priest Onias III, murdered about 171 B.C. Compare 9:26.
 [20] (Daniel 11:25) His first campaign against Ptolemy VI, 170-169 B.C.
-[21] (Daniel 11:26) “Delicacies” (KJV “meat”), פַּת בָּגוֹ (pat bâgo), as 1:5.
+[21] (Daniel 11:26) “Delicacies” (KJV “meat”), פַּת בָּגוֹ (pat bâgo), as 1:5. “Shall overflow” (so KJV; YLT “overfloweth”) is יִשְׁטוֹף (yishtoph), active in form; some read it as “shall be swept away.”
 [22] (Daniel 11:28) In 169 B.C. Antiochus plundered the temple in Jerusalem (1 Maccabees 1:20-24).
 [23] (Daniel 11:30) Numbers 24:24 (Darwin), “And ships will be from the hand of Kittim.” Darwin's footnote on Genesis 10:4 notes that Kittim is Cyprus, listing Daniel 11:30. Here it stands for the Romans, whose envoy Popillius Laenas, sailing by way of Cyprus, turned Antiochus back from Egypt in 168 B.C. The LXX has “Romans.”
 [24] (Daniel 11:31) In December 167 B.C. an altar to Zeus was set on the altar of burnt offering (1 Maccabees 1:54). Compare 8:11-13 and 9:27. Matthew 24:15 (Darwin), “Therefore, when you see the abomination of the desolation spoken of through Daniel the prophet standing in the holy place (let the reader understand).” Joshua speaks of it as still to come.
@@ -14689,7 +14691,7 @@ Web page: https://holygods.org/hosea/2/
 Hosea 2:1 [1] Say to your brothers, “My People,”
     and to your sisters, “Shown Compassion.”[2]
 
-Hosea 2:2 [1] Contend with your mother, contend,
+Hosea 2:2 [1] “Contend with your mother, contend,
     for she is not my woman, and I am not her man.
     And let her put away her harlotries from her face,
     and her adulteries from between her breasts,[3]
@@ -14702,17 +14704,17 @@ Hosea 2:4 [1] And on her children I will not have compassion,
     for they are children of harlotries.
 Hosea 2:5 [1] For their mother has played the harlot;
     she who conceived them has done shamefully.
-    For she said, “I will go after my lovers,
+    For she said, ‘I will go after my lovers,
     who give me my bread and my water,
-    my wool and my linen, my oil and my drink.”[5]
+    my wool and my linen, my oil and my drink.’[5]
 
 Hosea 2:6 [1] Therefore, behold, I will hedge up your way with thorns,
     and wall up her wall,
     and she shall not find her paths.[6]
 Hosea 2:7 [1] And she shall pursue her lovers, but not overtake them;
     and she shall seek them, but not find them.
-    Then she shall say, “I will go and return to my first man,
-    for it was better for me then than now.”[7]
+    Then she shall say, ‘I will go and return to my first man,
+    for it was better for me then than now.’[7]
 Hosea 2:8 [1] But she did not know that I gave her
     the grain, and the new wine, and the fresh oil,
     and multiplied her silver and gold,
@@ -14727,8 +14729,8 @@ Hosea 2:11 [1] And I will cause all her mirth to cease,
     her feasts, her new moons, and her sabbaths,
     and all her appointed feasts.
 Hosea 2:12 [1] And I will lay waste her vine and her fig tree,
-    of which she has said, “These are my hire,
-    which my lovers have given me.”
+    of which she has said, ‘These are my hire,
+    which my lovers have given me.’
     And I will make them a forest,
     and the beast of the field shall eat them.[10]
 Hosea 2:13 [1] And I will visit upon her the days of the Baals,
@@ -14798,7 +14800,7 @@ Web page: https://holygods.org/hosea/3/
 Hosea 3:1 And Yehvah said to me, “Go again, love a woman who is loved by a companion and is an adulteress, according to the love of Yehvah for the sons of Israel, though they turn to other gods and love raisin cakes.”[1]
 Hosea 3:2 So I bought her for myself for fifteen pieces of silver, and a homer of barley and a lethech of barley.[2]
 Hosea 3:3 And I said to her, “You shall dwell for me many days. You shall not play the harlot, and you shall not be for a man; and I also will be so toward you.”
-Hosea 3:4 For the sons of Israel shall dwell many days without king and without prince, without sacrifice and without pillar, and without ephod and teraphim.[3]
+Hosea 3:4 For the sons of Israel shall dwell many days without king and without prince, and without sacrifice and without pillar, and without ephod and teraphim.[3]
 Hosea 3:5 Afterward the sons of Israel shall return and seek Yehvah their Gods and David their king; and they shall come in fear to Yehvah and to his goodness in the latter days.[4]
 
 Footnotes to Hosea 3 (Claude's rendering, not Darwin Fish's):
@@ -14897,7 +14899,7 @@ Footnotes to Hosea 4 (Claude's rendering, not Darwin Fish's):
 Web page: https://holygods.org/hosea/5/
 
 Hosea 5:1 Hear this, priests!
-    Give heed, house of Israel!
+    And give heed, house of Israel!
     And give ear, house of the king!
     For the judgment is for you,
     because you have been a snare at Lookout
@@ -14971,7 +14973,7 @@ Hosea 6:1 Come, and let us return to Yehvah;
 Hosea 6:2 After two days he will make us alive;
     on the third day he will raise us up,
     that we may live before him.[2]
-Hosea 6:3 Let us know, let us pursue to know Yehvah.
+Hosea 6:3 And let us know, let us pursue to know Yehvah.
     His going out is sure as the dawn;
     and he will come to us like the rain,
     like the latter rain that waters the earth.[3]
@@ -15099,7 +15101,7 @@ Hosea 8:4 They made kings, but not by me;
     they made princes, and I did not know it.
     With their silver and their gold
     they made idols for themselves,
-    that they may be cut off.
+    that it may be cut off.
 Hosea 8:5 Your calf has rejected you, Samaria![3]
     My anger is kindled against them.
     How long will they not be able to be innocent?
@@ -15284,7 +15286,7 @@ Hosea 10:9 From the days of Gibeah you have sinned, Israel;
     overtake them in Gibeah?[6]
 Hosea 10:10 When it is my desire, I will chastise them;
     and peoples shall be gathered against them
-    when I bind them for their two iniquities.[7]
+    when they are bound for their two iniquities.[7]
 Hosea 10:11 And Ephraim is a trained heifer
     that loves to thresh;
     and I passed over her fair neck;
@@ -15301,7 +15303,7 @@ Hosea 10:13 You have plowed wickedness;
     you have eaten the fruit of lies,
     because you trusted in your way,
     in the multitude of your mighty men.[10]
-Hosea 10:14 Therefore a tumult shall arise among your peoples,
+Hosea 10:14 Therefore a tumult shall arise among your people,
     and all your fortresses shall be plundered,
     as Shalman plundered Beth-arbel[11] in the day of battle;
     the mother was dashed in pieces upon her sons.[12]
@@ -15312,7 +15314,7 @@ Hosea 10:15 Thus House of God has done to you,
 Footnotes to Hosea 10 (Claude's rendering, not Darwin Fish's):
 [1] (Hosea 10:1) “Luxuriant” is בּוֹקֵק (bôqêq), which elsewhere means “emptying” (Nahum 2:2); so some render “an empty vine” (so KJV, YLT; NAS “a luxuriant vine”). Compare Psalm 80:8-9 and Isaiah 5:1-7.
 [2] (Hosea 10:4) “Poison weed” is רֹאשׁ (rô'sh), as Deuteronomy 29:18 (Darwin), “Lest there be in you a root bearing poison and wormwood.” Amos 6:12 (this series), “Yet you have turned judgment into poison” (NKJV “gall”).
-[3] (Hosea 10:5) House of Iniquity is Beth-aven, Bethel, as in 4:15; 5:8. “Calves” is the feminine plural עֶגְלוֹת (`eglôth), in scorn. “Idol priests” is כְּמָרִים (kemârîym), as in 2 Kings 23:5 and Zephaniah 1:4. “Its glory… has departed” is the cry of 1 Samuel 4:21-22.
+[3] (Hosea 10:5) House of Iniquity is Beth-aven, Bethel, as in 4:15; 5:8. “Calves” is the feminine plural עֶגְלוֹת (`eglôth), in scorn. “Idol priests” is כְּמָרִים (kemârîym), as in 2 Kings 23:5 and Zephaniah 1:4. “Shudder” is יָגִילוּ (yâgiylu), the word that is usually “rejoice” (KJV “that rejoiced on it”; YLT “leap about”). “Its glory… has departed” is the cry of 1 Samuel 4:21-22.
 [4] (Hosea 10:6) King Jareb, see 5:13.
 [5] (Hosea 10:8) “Iniquity” (KJV, YLT “Aven”) is אָוֶן ('âven), Beth-aven. Genesis 3:18 (Darwin), “And thorn and thistles it shall sprout forth for you.” Luke 23:30 (Darwin), “Then they will begin to say to the mountains, ‘Fall on us!’ And to the hills, ‘Cover us!’” Revelation 6:16 (this series), “and they say to the mountains and to the rocks, ‘Fall on us and hide us from the face of the one sitting upon the throne, and from the anger of the lamb!’”
 [6] (Hosea 10:9) Judges 20:48 (Darwin), “And men of Israel turned to sons of Benjamin and struck them by a sword's mouth from every city unto beast unto all who were found.” See 9:9. “Iniquity” here is עַלְוָה (`alvâh), a reversed form of עַוְלָה (`avlâh).
@@ -15432,8 +15434,8 @@ Hosea 12:11 [1] If Gilead is iniquity,
     on the furrows of the field.[12]
 
 Hosea 12:12 [1] And Jacob fled to the field of Aram,
-    and Israel served for a wife,
-    and for a wife he kept sheep.[13]
+    and Israel served for a woman,
+    and for a woman he kept sheep.[13]
 Hosea 12:13 [1] And by a prophet Yehvah brought Israel up from Egypt,
     and by a prophet he was kept.[14]
 Hosea 12:14 [1] Ephraim has provoked bitterly;
@@ -15565,7 +15567,7 @@ Hosea 14:6 [1] His branches shall spread,
     and his majesty shall be like the olive,
     and his fragrance like Lebanon.
 Hosea 14:7 [1] Those who dwell in his shade shall return;
-    they shall revive like grain,
+    they shall make grain live,
     and blossom like the vine;
     his memorial shall be like the wine of Lebanon.[7]
 Hosea 14:8 [1] Ephraim shall say, “What have I to do anymore with idols?”
@@ -15586,7 +15588,7 @@ Footnotes to Hosea 14 (Claude's rendering, not Darwin Fish's):
 [4] (Hosea 14:3) Deuteronomy 17:16 (Darwin), “Only, he shall not multiply for himself horses, and he shall not return the people to Egypt, in order to multiply horse.” “Finds compassion” is יְרֻחַם (yeruchâm), the verb of the name Not Shown Compassion (1:6; 2:23).
 [5] (Hosea 14:4) “Turning away” (KJV “backsliding”; NAS “apostasy”) is מְשׁוּבָתָם (meshûvâthâm), as in 11:7; Jeremiah 3:22 (this series), “I will heal your backslidings.” “Freely” is נְדָבָה (nedâvâh), as a freewill offering.
 [6] (Hosea 14:5) Deuteronomy 33:28 (Darwin), “his heavens also shall drop dew.” Deuteronomy 32:2 (Darwin), “my speech distill like the dew.” Their kindness was like the dew that goes away (6:4; 13:3); his is the dew that stays.
-[7] (Hosea 14:7) “His memorial” (KJV “the scent thereof”; NAS “His renown”) is זִכְרוֹ (zikhrô), “his remembrance,” his fame.
+[7] (Hosea 14:7) “They shall make grain live” (KJV “they shall revive as the corn”; YLT “They revive [as] corn”) is יְחַיּוּ דָגָן (yechayyu dâgân). The Hebrew has no word for “like” here. “His memorial” (KJV “the scent thereof”; NAS “His renown”) is זִכְרוֹ (zikhrô), “his remembrance,” his fame.
 [8] (Hosea 14:8) “Ephraim shall say” (so KJV; YLT “O Ephraim”) is supplied; the Hebrew reads only “Ephraim, what have I to do anymore with idols?” and may be the word of Yehvah. “Watch over” is אֲשׁוּרֶנּוּ ('ashûrennû), again sounding like Assyria (13:7). “Your fruit” is פֶּרְיְךָ (peryekhâ), the last play on Ephraim; John 15:5 (Darwin), “He who remains in me and I in him, this one bears much fruit, for apart from me, you are not able to do anything.” This is the only place where Yehvah likens himself to a tree.
 [9] (Hosea 14:9) Darwin's footnote on Genesis 5:22 names this verse: “walking in His statutes (Leviticus 26:3, 11-12; Isaiah 2:3; Hosea 14:9; Zechariah 3:7).” Deuteronomy 32:4 (Darwin), “For all his ways are justice.” Acts 13:10 (Darwin), “will you not cease perverting the straight ways of Lord?” Compare 1 Peter 2:7-8.
 
@@ -16092,7 +16094,7 @@ Amos 2:10 And it was I who brought you up from the land of Egypt,
     to possess the land of the Amorite.[9]
 Amos 2:11 And I raised up some of your sons for prophets,
     and some of your young men for Nazirites.
-    Is it not so, sons of Israel?
+    Is it not indeed so, sons of Israel?
     says Yehvah.
 Amos 2:12 But you gave the Nazirites wine to drink,
     and you commanded the prophets, saying,
@@ -16164,7 +16166,7 @@ Amos 3:10 And they do not know to do right,
     says Yehvah,
     who store up violence and robbery in their citadels.
 Amos 3:11 Therefore thus says Lords Yehvih:
-    An adversary, and he shall surround the land;
+    An adversary, even round about the land;
     and he shall bring down your strength from you,
     and your citadels shall be plundered.
 
@@ -16206,7 +16208,7 @@ Amos 4:2 Lords Yehvih has sworn by his holiness:
     and the last of you with fishhooks.
 Amos 4:3 And you shall go out through the breaches,
     each woman straight before her,
-    and you shall be cast out to Harmon,
+    and you shall cast out to Harmon,
     says Yehvah.[2]
 
 Amos 4:4 Come to House of God and transgress;
@@ -16262,7 +16264,7 @@ Amos 4:13 For behold, he who forms the mountains,
 
 Footnotes to Amos 4 (Claude's rendering, not Darwin Fish's):
 [1] (Amos 4:1) The rich women of Samaria, fat as the cattle of Bashan, Deuteronomy 32:14 (Darwin), “with fat of lambs and rams, sons of Bashan.” “Their lords” (KJV “their masters”; NAS “your husbands”) is לַאֲדֹנֵיהֶם (la'adônêyhem), their husbands, as Genesis 18:12 (Darwin), “my lord being old also?”
-[2] (Amos 4:3) “To Harmon” (so NAS; KJV “into the palace”; YLT “the high place”) is הַהַרְמוֹנָה (haharmônâh), a place not known; some read “to Hermon,” the mountain toward Assyria, or “to the dunghill.” Assyrian carvings show captives led by hooks in the lip; compare 2 Kings 19:28 (Darwin), “so I will put a hook in your nose and a bridle in your lips.”
+[2] (Amos 4:3) “To Harmon” (so NAS; KJV “into the palace”; YLT “the high place”) is הַהַרְמוֹנָה (haharmônâh), a place not known; some read “to Hermon,” the mountain toward Assyria, or “to the dunghill.” Assyrian carvings show captives led by hooks in the lip; compare 2 Kings 19:28 (Darwin), “so I will put a hook in your nose and a bridle in your lips.” “You shall cast out” is active (KJV “ye shall cast them”; YLT “ye have cast down”), and the Hebrew does not say what is cast.
 [3] (Amos 4:4) Deuteronomy 14:28 (Darwin), “At the end of three years you shall bring all the tithe of your product in that year.” In mockery they are told to bring their tithes every third day, and not every third year. Compare Hosea 4:15 (this series).
 [4] (Amos 4:5) Leviticus 7:13 (Darwin), “Besides the cakes, leavened bread he shall bring, his offering, for a sacrifice of thanks of his peace offerings.” Leavened bread was never to be burned on the altar, Leviticus 2:11. Matthew 6:2 (Darwin), “Therefore, when you do a charitable deed, do not sound a trumpet before you, as the hypocrites do.”
 [5] (Amos 4:6) “Cleanness of teeth,” nothing to eat. Leviticus 26:26 (Darwin), “In my breaking to you the staff of bread… and you shall eat and not be satisfied.” The refrain “yet you have not returned to me” is repeated five times (verses 6, 8, 9, 10, 11), as the curses of Leviticus 26:23-24 (Darwin), “And if in these you will not be disciplined by me and you walk with me contrarily, indeed I will also walk with you in contrariness.”
@@ -16511,7 +16513,7 @@ Amos 8:2 (continued) The end has come on my people Israel;
 Amos 8:3 And the songs of the temple shall be wailings in that day,
     says Lords Yehvih;
     many corpses in every place;
-    they shall be thrown out. Hush![2]
+    he has thrown them out. Hush![2]
 
 Amos 8:4 Hear this, you who pant after the needy,
     and to make the poor of the land cease,[3]
@@ -16562,7 +16564,7 @@ Amos 8:14 Those who swear by the guilt of Samaria,
 
 Footnotes to Amos 8 (Claude's rendering, not Darwin Fish's):
 [1] (Amos 8:2) “Summer fruit” is קָיִץ (qâyits), and “the end” is הַקֵּץ (haqqêts), a play on sound; the ripe fruit means the time is ripe. Ezekiel 7:2, 6 (this series), “An end! The end has come.”
-[2] (Amos 8:3) “The songs of the temple” may also be read “the singing women of the palace” (YLT “songstresses of a palace”), שִׁירוֹת הֵיכָל (shiyrot hêykhâl). “Hush!” as 6:10.
+[2] (Amos 8:3) “The songs of the temple” may also be read “the singing women of the palace” (YLT “songstresses of a palace”), שִׁירוֹת הֵיכָל (shiyrot hêykhâl). “He has thrown out” (KJV “they shall cast them forth”) is הִשְׁלִיךְ (hishliykh), active; “them” is supplied. “Hush!” as 6:10.
 [3] (Amos 8:4) Written ענוי; read עֲנִיֵּי (`aniyyêy).
 [4] (Amos 8:5) On the new moon and the sabbath no buying or selling was done, Nehemiah 10:31 and 13:15-16 (this series). Leviticus 19:36 (Darwin), “Righteous scales, righteous stones, a righteous ephah, and a righteous hin you shall have.” Deuteronomy 25:15 (Darwin), “a complete and righteous ephah you shall have.” The ephah to measure the grain was made small, and the shekel to weigh the silver was made heavy.
 [5] (Amos 8:6) As 2:6.
@@ -16594,7 +16596,7 @@ Amos 9:3 and though they hide themselves on the top of Carmel,
     from there I will command the serpent, and it shall bite them;
 Amos 9:4 and though they go into captivity before their enemies,
     from there I will command the sword, and it shall kill them;
-    and I will set my eyes upon them for bad,
+    and I will set my eye upon them for bad,
     and not for good.[2]
 Amos 9:5 And Lords Yehvih of the hosts,
     he who touches the earth, and it melts,
@@ -16625,7 +16627,7 @@ Amos 9:10 All the sinners of my people shall die by the sword,
     who say, “The bad shall not overtake or meet us.”
 
 Amos 9:11 In that day I will raise up the hut of David that is fallen,
-    and wall up its breaches,
+    and wall up their breaches,
     and raise up its ruins,
     and rebuild it as in the days of old;
 Amos 9:12 that they may possess the remnant of Edom,
@@ -16838,7 +16840,7 @@ Jonah 1:9 And he said to them, “I am a Hebrew; and I fear Yehvah, Gods of the 
 Jonah 1:10 And the men feared a great fear, and said to him, “What is this you have done?” For the men knew that he was fleeing from the face of Yehvah, because he had told them.[10]
 Jonah 1:11 And they said to him, “What shall we do to you, that the sea may be quiet for us?” For the sea grew more and more stormy.
 Jonah 1:12 And he said to them, “Take me up and hurl me into the sea; and the sea will be quiet for you. For I know that this great storm is upon you because of me.”[11]
-Jonah 1:13 But the men rowed hard to return to the dry land, and they were not able, for the sea grew more and more stormy against them.
+Jonah 1:13 But the men rowed hard to bring it back to the dry land, and they were not able, for the sea grew more and more stormy against them.
 Jonah 1:14 And they cried out to Yehvah and said, “Please, Yehvah, please let us not perish for this man's soul, and do not lay upon us innocent blood; for you, Yehvah, have done as you pleased.”[12]
 Jonah 1:15 And they took up Dove and hurled him into the sea, and the sea ceased from its raging.[13]
 Jonah 1:16 And the men feared Yehvah with a great fear, and offered a sacrifice to Yehvah, and vowed vows.[14]
@@ -17267,7 +17269,7 @@ Micah 4:10 Writhe and bring forth, daughter of Zion,
     from the hand of your enemies.[7]
 Micah 4:11 And now many nations are gathered against you,
     who say, “Let her be defiled,
-    and let our eye look on Zion.”
+    and let our eyes look on Zion.”
 Micah 4:12 But they do not know the thoughts of Yehvah,
     nor do they understand his counsel;
     for he has gathered them like sheaves to the threshing floor.[8]
@@ -17308,7 +17310,7 @@ Micah 5:3 [1] Therefore he will give them up,
     to the sons of Israel.[4]
 Micah 5:4 [1] And he shall stand and shepherd in the strength of Yehvah,
     in the majesty of the name of Yehvah his Gods;
-    and they shall dwell secure,
+    and they shall dwell,
     for now he shall be great to the ends of the earth.[5]
 Micah 5:5 [1] And this one shall be peace.
     When Assyria comes into our land,
@@ -17409,8 +17411,8 @@ Micah 6:9 The voice of Yehvah calls to the city,
 Micah 6:10 Are there yet the treasures of wickedness
     in the house of the wicked,
     and the short ephah that is accursed?
-Micah 6:11 Shall I count pure the wicked scales,
-    and the bag of deceitful stones?[7]
+Micah 6:11 Shall I be pure with wicked scales,
+    and with a bag of deceitful stones?[7]
 Micah 6:12 For her rich men are full of violence,
     and her inhabitants have spoken falsehood,
     and their tongue is deceit in their mouth.
@@ -17437,7 +17439,7 @@ Footnotes to Micah 6 (Claude's rendering, not Darwin Fish's):
 [4] (Micah 6:7) 2 Kings 16:3 (Darwin), “and also, he caused his son to pass through in the fire according to the abominations of the nations.” Leviticus 18:21.
 [5] (Micah 6:8) “Man” is אָדָם ('âdâm). Deuteronomy 10:12 (Darwin), “And now, Israel, what does Yehvah your Gods ask from you, but to fear Yehvah your Gods, to walk in all his ways, and to love him.” 1 Samuel 15:22 (Darwin), “Behold, listening is better than sacrifice.” Matthew 23:23 (Darwin), “and leave the weightier things of the law, the justice and the mercy and the faith.” “Walk humbly with your Gods,” Darwin's footnote on Genesis 5:22 (“walked with the Gods”) names Micah 6:8: “Israel is told this is what they have been instructed to do (Micah 6:8).”
 [6] (Micah 6:9) “Sees your name” (KJV “shall see thy name”; NAS “to fear Thy name”), or, with other vowels, “fears your name” (YLT “doth fear Thy name”); the LXX has “those who fear his name.” “The rod,” the rod of punishment, Isaiah 10:5 (this series).
-[7] (Micah 6:11) Leviticus 19:35-36 (Darwin), “And you shall not do injustice in the judgment, in the size and in the weight and in the volume. Righteous scales, righteous stones, a righteous ephah.” Deuteronomy 25:13 (Darwin), “You shall not have in your bag a stone and a great and small stone.” Amos 8:5 (this series).
+[7] (Micah 6:11) “Shall I be pure” (KJV “Shall I count them pure”) is הַאֶזְכֶּה (ha'ezkeh). Leviticus 19:35-36 (Darwin), “And you shall not do injustice in the judgment, in the size and in the weight and in the volume. Righteous scales, righteous stones, a righteous ephah.” Deuteronomy 25:13 (Darwin), “You shall not have in your bag a stone and a great and small stone.” Amos 8:5 (this series).
 [8] (Micah 6:14) Leviticus 26:26 (Darwin), “and you shall eat and not be satisfied.” “Your hunger” (KJV “thy casting down”; NAS “your vileness”; YLT “thy pit”) is וְיֶשְׁחֲךָ (veyeshchakhâ), a word found only here.
 [9] (Micah 6:15) Deuteronomy 28:38-40 (Darwin), “Much seed you will bring out to the field and little will you gather… You will have olive trees in all your border and not anoint with oil.” Amos 5:11 (this series).
 [10] (Micah 6:16) 1 Kings 16:25, 30 (Darwin), “And Omri did the evil in Yehvah's eyes, and did more evil than all who were before him… And Ahab, son of Omri, did the bad in Yehvah's eyes more than all who were before him.” 1 Kings 9:8 (Darwin), “Everyone who passes by shall be astonished and hiss.”
@@ -18291,7 +18293,7 @@ Zephaniah 2:6 And the seacoast shall be pastures,
     with dwellings for shepherds,
     and folds for flocks.[5]
 Zephaniah 2:7 And the coast shall be for the remnant of the house of Judah;
-    they shall feed their flocks on it;
+    they shall feed on them;
     in the houses of Ashkelon they shall lie down at evening;
     for Yehvah their Gods will visit them,
     and bring back their captivity.[6]
@@ -18317,7 +18319,7 @@ Zephaniah 2:11 Yehvah will be terrible to them,
     all the coastlands of the nations.[9]
 
 Zephaniah 2:12 You also, Cushites,
-    shall be slain by my sword.[10]
+    slain of my sword are they.[10]
 Zephaniah 2:13 And he will stretch out his hand against the north,
     and destroy Assyria,
     and make Nineveh a desolation,
@@ -18520,7 +18522,7 @@ Footnotes to Haggai 1 (Claude's rendering, not Darwin Fish's):
 [9] (Haggai 1:9) “You run” is רָצִים (râtsîym), running eagerly, while my house lies still.
 [10] (Haggai 1:10) The reverse of Isaac's blessing, Genesis 27:28 (Darwin), “And may he, the Gods, give to you from the dew of the heavens and from the fat of the earth, and an abundance of grain and new wine.” The threat of Deuteronomy 11:17 (Darwin), “And he restrain the heavens, and there be no rain; and the ground not give her produce.”
 [11] (Haggai 1:11) “Drought” is חֹרֶב (chôrev), a play on חָרֵב (chârêv) “waste,” said of the house in 1:4 and 9. The house lay waste, so the land lay dry.
-[12] (Haggai 1:12) שְׁאַלְתִּיאֵל (she'altiy'êl) “Shaltiel” (= I asked of God) - found also in Haggai 1:14; 2:2.
+[12] (Haggai 1:12) שַׁלְתִּיאֵל (shaltiy'êl) “Shaltiel” (= I asked of God) - found also in Haggai 1:14; 2:2.
 [13] (Haggai 1:12) “Shaltiel” is שַׁלְתִּיאֵל (shaltîy'êl), the shorter form of שְׁאַלְתִּיאֵל (she'altîy'êl) “Shealtiel” in 1:1; the book uses both. “Obeyed the voice” is literally “heard in the voice.” The LXX reads “the Lord their God had sent him to them.”
 [14] (Haggai 1:13) “Messenger” is מַלְאַךְ (mal'akh), the word Darwin renders “messenger” in Judges 2:1, “And messenger of Yehvah went up from the Gilgal.” Here a man, the prophet, is so called, as Malachi 3:1 (this series). “I am with you,” the promise to Isaac, Genesis 26:3 (Darwin), “and I will be with you, and I will bless you.”
 [15] (Haggai 1:14) So he had stirred the spirit of Cyrus and of the people, Ezra 1:1, 5 (this series).
@@ -18625,7 +18627,7 @@ Zechariah 1:21 [18] And I said, What are these coming to do? And he spoke, sayin
 
 Footnotes to Zechariah 1 (Claude's rendering, not Darwin Fish's):
 [2] (Zechariah 1:1) Between Haggai 2:1 and 2:10. Darwin's footnote on Iddo (1 Kings 4:14) lists this verse and 1:7. “Son” may mean grandson, as Ezra 5:1; 6:14 (this series) call Zechariah “son of Iddo.”
-[3] (Zechariah 1:2) “Very angry” (KJV “sore displeased”) is קָצַף (qâtsaph )…_קָצֶף (qâtsaf … qâtsef), “angry with anger.”
+[3] (Zechariah 1:2) “Very angry” (KJV “sore displeased”) is קָצַף … קָצֶף (qâtsaph … qâtseph), “angry with anger.”
 [4] (Zechariah 1:3) Deuteronomy 30:2-3 (Darwin), “and you return to Yehvah your Gods… so Yehvah your Gods will return your captives and have mercy on you.” Malachi 3:7 (this series).
 [5] (Zechariah 1:4) Written ומעליליכם; read וּמַעֲלְלֵיכֶם (uma`allêkhem). “The former prophets,” those before the captivity, as 2 Kings 17:13 (Darwin), “Turn from your ways that are bad and keep my commandments and my statutes.” Jeremiah 25:4-5 (this series).
 [6] (Zechariah 1:6) “Overtake” is הִשִּׂיגוּ (hissîygû), the word of the curses, Deuteronomy 28:15 (Darwin), “so all these curses shall come upon you and overtake you.” Lamentations 2:17 (this series).
@@ -18680,7 +18682,7 @@ Footnotes to Zechariah 2 (Claude's rendering, not Darwin Fish's):
 Web page: https://holygods.org/zechariah/3/
 
 Zechariah 3:1 Then he showed me Joshua the high priest standing before the messenger of Yehvah, and the Satan standing at his right hand to oppose him.[1]
-Zechariah 3:2 And Yehvah said to the Satan, Yehvah rebuke you, Satan! Yehvah who chooses Jerusalem rebuke you! Is this not a brand plucked from the fire?[2]
+Zechariah 3:2 And Yehvah said to the Satan, Yehvah rebuke you, Satan! And Yehvah who chooses Jerusalem rebuke you! Is this not a brand plucked from the fire?[2]
 Zechariah 3:3 And Joshua was clothed with filthy garments, and was standing before the messenger.[3]
 Zechariah 3:4 And he answered and spoke to those who stood before him, saying, Take away the filthy garments from him. And to him he said, See, I have caused your iniquity to pass from you, and I will clothe you with festal robes.[4]
 Zechariah 3:5 And I said, Let them set a clean turban upon his head. So they set the clean turban upon his head, and clothed him with garments; and the messenger of Yehvah was standing by.[5]
@@ -18688,7 +18690,7 @@ Zechariah 3:6 And the messenger of Yehvah testified to Joshua, saying,
 Zechariah 3:7 Thus says Yehvah of hosts: If you will walk in my ways, and if you will keep my charge, then you shall also judge my house, and shall also keep my courts, and I will give you places to walk among these who stand here.[6]
 Zechariah 3:8 Hear now, Joshua the high priest, you and your companions who sit before you, for they are men of wonder; for behold, I am bringing my servant the Branch.[7]
 Zechariah 3:9 For behold, the stone that I have set before Joshua: on one stone are seven eyes. Behold, I will engrave its engraving, says Yehvah of hosts, and I will remove the iniquity of that land in one day.[8]
-Zechariah 3:10 In that day, says Yehvah of hosts, each man will invite his companion under the vine and under the fig tree.[9]
+Zechariah 3:10 In that day, says Yehvah of hosts, you will invite each man his companion under the vine and under the fig tree.[9]
 
 Footnotes to Zechariah 3 (Claude's rendering, not Darwin Fish's):
 [1] (Zechariah 3:1) “The Satan” (so KJV; YLT “the Adversary”) is הַשָּׂטָן (hassâtân), “the adversary,” with the article, as in Job 1:6 (this series). “To oppose him” (KJV “to resist him”; NAS “to accuse him”; YLT “to be an adversary to him”) is לְשִׂטְנוֹ (lesitnô), the verb of the same root. Darwin's footnote at Numbers 22:22 says, “These references to ‘Satan’ in Job & Zechariah all have the definite article,” and that it is “more literally ‘the adversary’.” The right hand is the place of the accuser, Psalm 109:6 (this series). The messenger of Yehvah here is Yehvah, who speaks in verse 2. See The Three Men of Genesis 18 Are God <https://holygods.org/atc/gen18/>.
@@ -18756,12 +18758,12 @@ Footnotes to Zechariah 5 (Claude's rendering, not Darwin Fish's):
 === Zechariah 6 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/zechariah/6/
 
-Zechariah 6:1 And I turned again and lifted up my eyes and saw, and behold, four chariots coming out from between two mountains; and the mountains were mountains of bronze.
+Zechariah 6:1 And I turned again and lifted up my eyes and saw, and behold, four chariots coming out from between the two mountains; and the mountains were mountains of bronze.
 Zechariah 6:2 With the first chariot were red horses, and with the second chariot black horses,
 Zechariah 6:3 and with the third chariot white horses, and with the fourth chariot spotted, strong horses.[1]
 Zechariah 6:4 Then I answered and said to the messenger who talked with me, What are these, my Lord?
 Zechariah 6:5 And the messenger answered and said to me, These are the four spirits of the heavens, who go out from standing before the Lord of all the earth.[2]
-Zechariah 6:6 The one with the black horses goes out to the land of the north, and the white go out after them, and the spotted go out to the land of the south.[3]
+Zechariah 6:6 The one with the black horses goes out to the land of the north, and the white went out after them, and the spotted went out to the land of the south.[3]
 Zechariah 6:7 And the strong ones went out, and sought to go to walk to and fro in the earth. And he said, Go, walk to and fro in the earth. So they walked to and fro in the earth.[4]
 Zechariah 6:8 And he cried out to me, and spoke to me, saying, See, those who go out to the land of the north have given rest to my spirit in the land of the north.[5]
 Zechariah 6:9 And the word of Yehvah came to me, saying,
@@ -18791,7 +18793,7 @@ Footnotes to Zechariah 6 (Claude's rendering, not Darwin Fish's):
 Web page: https://holygods.org/zechariah/7/
 
 Zechariah 7:1 And it came to pass in the fourth year of King Darius, that the word of Yehvah came to Zechariah on the fourth day of the ninth month, in Kislev.[1]
-Zechariah 7:2 And House of God sent Sharezer and Regem-melech[2] and their men, to entreat the face of Yehvah,[3]
+Zechariah 7:2 And House of God sent Sharezer and Regem-melech[2] and his men, to entreat the face of Yehvah,[3]
 Zechariah 7:3 to speak to the priests who were of the house of Yehvah of hosts, and to the prophets, saying, Should I weep in the fifth month, separating myself, as I have done these so many years?[4]
 Zechariah 7:4 Then the word of Yehvah of hosts came to me, saying,
 Zechariah 7:5 Say to all the people of the land, and to the priests, saying, When you fasted and mourned in the fifth and in the seventh month, these seventy years, did you truly fast to me, to me?[5]
@@ -18985,7 +18987,7 @@ Zechariah 10:4 From him comes the cornerstone,
     from him the bow of war,
     from him every ruler together.[4]
 Zechariah 10:5 And they shall be like mighty men,
-    treading down their enemies in the mud of the streets in the battle;
+    treading down in the mud of the streets in the battle;
     and they shall fight, because Yehvah is with them,
     and the riders on horses shall be put to shame.[5]
 
@@ -19183,7 +19185,7 @@ Footnotes to Zechariah 14 (Claude's rendering, not Darwin Fish's):
 [3] (Zechariah 14:4) “His feet”: Yehvah stands on the mountain. Acts 1:11 (Darwin), “This Joshua who was taken up from you into the heaven, so shall he come in the manner in which you saw him go into the heaven.” Acts 1:12 (Darwin), “Then they returned unto Jerusalem from the mountain called Olive Grove.” Matthew 24:3 (Darwin), “And as he was sitting on the mountain of olives.” Ezekiel 11:23 (this series).
 [4] (Zechariah 14:5) אָצֵל ('âtsêl) “Azal” (= beside) - only here.
 [5] (Zechariah 14:5) Amos 1:1 (this series), “two years before the earthquake.” Darwin's footnote on Uzziah at 2 Kings 15:13 lists this verse. “With you,” that is, with you, Yehvah; the LXX and others read “with him” (so NAS). “All the holy ones” (so NAS; KJV “all the saints”) is כָּל קְדֹשִׁים (kâl qedoshiym). Deuteronomy 33:2 (Darwin), “and came from tens of thousands holy.” Matthew 25:31 (Darwin), “And when the son of the man comes in his glory and all the holy messengers with him.” Jude 14 (this series).
-[6] (Zechariah 14:6) Written יקפאון; read וְקִפָּאוֹן (veqippâ'on). “Congeal” is קִפָּאוֹן (qippâ'ôn), the word of Exodus 15:8 (Darwin), “The depths congealed in the heart of the sea,” where Darwin's footnote says the verb is “used also only in Job 10:10… Zephaniah 1:12… and Zechariah 14:6 (‘lights will diminish’ NKJV).” “The glorious ones” are the lights of the heavens.
+[6] (Zechariah 14:6) Written יקפאון; read וְקִפָּאוֹן (veqippâ'on). The verse has the written form, a verb. “Congeal” is קִפָּאוֹן (qippâ'ôn), the word of Exodus 15:8 (Darwin), “The depths congealed in the heart of the sea,” where Darwin's footnote says the verb is “used also only in Job 10:10… Zephaniah 1:12… and Zechariah 14:6 (‘lights will diminish’ NKJV).” “The glorious ones” are the lights of the heavens.
 [7] (Zechariah 14:7) “One day,” Genesis 1:5 (Darwin), “And it was evening and it was morning, one day.” Mark 13:32 (Darwin), “And concerning that day or hour, no one knows.” Darwin's footnote at Matthew 24:29 gives “Zechariah 14:6-7 (Jeremiah 31:35).” Revelation 22:5 (this series).
 [8] (Zechariah 14:8) “Living waters” is מַיִם חַיִּים (mayim chayyîym), which Darwin renders “running water” in Genesis 26:19, with his footnote, “more literally, ‘living water’… Zechariah 14:8.” John 7:38 (Darwin), “out of his belly shall flow rivers of living water.” Ezekiel 47:1-12 (this series). “The eastern sea” is the Dead Sea; “the western sea” is the Mediterranean.
 [9] (Zechariah 14:9) Deuteronomy 6:4 (Darwin), “Hear, Israel, Yehvah our Gods, Yehvah is one.” Exodus 15:18 (Darwin), “Yehvah shall reign forever and ever.”
@@ -19230,16 +19232,16 @@ Malachi 1:1 The burden of the word of Yehvah to Israel by the hand of Malachi.[2
 Malachi 1:2 I have loved you, says Yehvah. Yet you say, In what have you loved us? Was not Esau Jacob's brother? says Yehvah. Yet I loved Jacob;[3]
 Malachi 1:3 and Esau I hated, and laid waste his mountains, and gave his inheritance to the jackals of the wilderness.[4]
 Malachi 1:4 For Edom says, We are beaten down, but we will return and build the waste places. Thus says Yehvah of hosts: They shall build, but I will tear down; and they shall be called the Border of Wickedness, and the people against whom Yehvah is indignant forever.
-Malachi 1:5 And your eyes shall see, and you shall say, Yehvah is great beyond the border of Israel.[5]
+Malachi 1:5 And your eyes shall see, and you shall say, Yehvah will be great beyond the border of Israel.[5]
 
 Malachi 1:6 A son honors his father, and a servant his lords. If then I am a father, where is my honor? And if I am Lords, where is my fear? says Yehvah of hosts to you, priests who despise my name. Yet you say, In what have we despised your name?[6]
 Malachi 1:7 You bring near defiled bread upon my altar. Yet you say, In what have we defiled you? In that you say, The table of Yehvah is despised.[7]
 Malachi 1:8 And when you bring near the blind for sacrifice, is it not bad? And when you bring near the lame and sick, is it not bad? Bring it near, now, to your governor; will he be pleased with you, or lift up your face? says Yehvah of hosts.[8]
-Malachi 1:9 And now, entreat the face of God, that he may be gracious to us. This has come from your hand; will he lift up faces from you? says Yehvah of hosts.[9]
+Malachi 1:9 And now, please entreat the face of God, that he may be gracious to us. This has come from your hand; will he lift up faces from you? says Yehvah of hosts.[9]
 Malachi 1:10 Who is there even among you who would shut the doors, so that you would not light my altar for nothing? I have no pleasure in you, says Yehvah of hosts, nor will I accept an offering from your hand.[10]
 Malachi 1:11 For from the rising of the sun to its going in, my name shall be great among the nations; and in every place incense shall be offered to my name, and a pure offering; for my name shall be great among the nations, says Yehvah of hosts.[11]
 Malachi 1:12 But you profane it, in that you say, The table of my Lords is defiled, and its fruit, its food, is despised.[12]
-Malachi 1:13 You also say, Behold, what a weariness! and you sniff at it, says Yehvah of hosts. And you bring what was torn, and the lame and the sick; thus you bring the offering. Shall I accept it from your hand? says Yehvah.[13]
+Malachi 1:13 You also say, Behold, what a weariness! and you sniff at it, says Yehvah of hosts. And you bring what was robbed, and the lame and the sick; thus you bring the offering. Shall I accept it from your hand? says Yehvah.[13]
 Malachi 1:14 But cursed be the deceiver who has in his flock a male, and vows, and sacrifices to my Lords a blemished thing; for I am a great King, says Yehvah of hosts, and my name is to be feared among the nations.[14]
 
 Footnotes to Malachi 1 (Claude's rendering, not Darwin Fish's):
@@ -19254,7 +19256,7 @@ Footnotes to Malachi 1 (Claude's rendering, not Darwin Fish's):
 [10] (Malachi 1:10) Better the house be shut than such worship go on. “For nothing” (KJV “for nought”; NAS “uselessly”) is חִנָּם (chinnâm), “in vain,” or “without pay.” Leviticus 22:20 (Darwin), “all which in it is a defect you shall not bring, because it will not be for acceptance for you.”
 [11] (Malachi 1:11) John 4:23 (Darwin), “when the true worshippers will worship the father in spirit and truth.” Darwin's “the going of the sun,” Deuteronomy 11:30. Revelation 8:3-4 (this series). Psalm 113:3 (this series).
 [12] (Malachi 1:12) “My Lords” (KJV “the LORD”; NAS “the Lord”; YLT “Jehovah”) is אֲדֹנָי ('adônây), as Darwin renders it. “Its fruit” is נִיבוֹ (nîyvô), its produce, found only here and Isaiah 57:19.
-[13] (Malachi 1:13) “What was torn” (NAS “what was taken by robbery”) is גָּזוּל (gâzûl), “what was robbed,” stolen goods.
+[13] (Malachi 1:13) “What was robbed” (KJV “that which was torn”; NAS “what was taken by robbery”) is גָּזוּל (gâzûl), stolen goods.
 [14] (Malachi 1:14) Leviticus 22:21 (Darwin), “perfect it shall be for acceptance. Any blemish shall not be in it.” “A great King,” Psalm 47:2 (this series); Matthew 5:35 (Darwin), “for it is the city of the great king.” “To be feared” is נוֹרָא (nôrâ'), “awesome.” Darwin's footnote on Acts 2:20 notes that the LXX has the same word for “awesome” in “Malachi 1:14… (‘feared’).”
 
 === Malachi 2 (Claude's rendering, not Darwin Fish's) ===
@@ -19275,7 +19277,7 @@ Malachi 2:11 Judah has dealt treacherously, and an abomination has been done in 
 Malachi 2:12 May Yehvah cut off the man who does this, him who wakes and him who answers, from the tents of Jacob, even him who brings near an offering to Yehvah of hosts.[9]
 Malachi 2:13 And this second thing you do: you cover the altar of Yehvah with tears, with weeping and with sighing, because he no longer regards the offering, nor receives it with acceptance from your hand.
 Malachi 2:14 Yet you say, For what reason? Because Yehvah has been witness between you and the woman of your youth, with whom you have dealt treacherously; yet she is your companion, and the woman of your covenant.[10]
-Malachi 2:15 And did he not make one, and the rest of the spirit was his? And what was the one seeking? A seed of Gods. Therefore keep watch over your spirit, and let none deal treacherously with the woman of his youth.[11]
+Malachi 2:15 And did he not make one, and the rest of the spirit was his? And what was the one seeking? A seed of Gods. Therefore keep watch over your spirit, and let none deal treacherously with the woman of your youth.[11]
 Malachi 2:16 For he hates sending away, says Yehvah, the Gods of Israel, and him who covers his garment with violence, says Yehvah of hosts. Therefore keep watch over your spirit, and do not deal treacherously.[12]
 
 Malachi 2:17 You have wearied Yehvah with your words. Yet you say, In what have we wearied him? In that you say, Everyone who does bad is good in the eyes of Yehvah, and he delights in them; or, Where is the Gods of judgment?[13]

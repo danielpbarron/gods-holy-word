@@ -166,7 +166,7 @@ Q(oq('men who after baptism have been married twice or are married to a widow ar
 P('Scripture says death does end the bond. There is no marriage in the resurrection (' + r('Matthew', 22, 30) + '), and')
 Q(darwin('Romans', 7, 2, 3))
 P('Paul does not merely "tolerate" a widow\'s marriage. He commands it: "let them marry" (' + r('1 Corinthians', 7, 9) + '), "she is free to be married to whom she wants" (' + r('1 Corinthians', 7, 39) + '), '
-  'and "I want then the younger women to marry" (' + r('1 Timothy', 5, 14) + '). A fourth marriage after three deaths is as lawful as the first. '
+  'and "I want then younger women to marry" (' + r('1 Timothy', 5, 14) + '). A fourth marriage after three deaths is as lawful as the first. '
   'To forbid it, to punish a widow for remarrying, and to bar a man from service for marrying a widow is "forbidding to marry." '
   'See ' + A('letthemmarry', 'Let Them Marry') + '.')
 P('Their bishops also argue against more than one wife: "The prototype of marriage, the unity between Christ and His Church, excludes multiple marriages: Christ has only one Church" '

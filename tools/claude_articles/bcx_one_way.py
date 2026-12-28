@@ -187,7 +187,7 @@ Q(say('T2', 'And that in general, you know, as we say with conversions in our ot
       words=('if somebody was going to leave your community', 'they are following a true revelation of God')))
 P('He would send the man back to say that God has no Son. Joshua said to men who did this,')
 Q(S('Matthew 23:14', keep=['“those entering” - this is']))
-P('This is the opposite of what God tells those who know Him to do. "And on some have mercy, making a distinction," Jude writes, "but others save with fear, snatching them out of the fire" (Jude 22-23). James says that "the one who turned back a sinner out of the wandering of his way will save a soul from death" (James 5:20). It is not kindness to leave a man on the wrong road, and it is worse to turn him around when he had begun to leave it.')
+P('This is the opposite of what God tells those who know Him to do. "And on some have mercy, making a distinction," Jude writes, "but others save with fear, snatching them out of fire" (Jude 22-23). James says that "the one who turned back a sinner out of the wandering of his way will save a soul from death" (James 5:20). It is not kindness to leave a man on the wrong road, and it is worse to turn him around when he had begun to leave it.')
 
 H('XI', 'Conclusion')
 P('There are many religions and many prophets, and Malcolm Collins has made room for the ones that he admires. Elijah stood before people who wanted to have room for two, and said, "Until when will you falter over the two opinions? If Yehvah is the Gods, go after him. If the Baal, go after him" (1 Kings 18:21). God does not share: "my glory I will not give to another" (Isaiah 42:8).')

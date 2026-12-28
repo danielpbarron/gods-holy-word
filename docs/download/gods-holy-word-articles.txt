@@ -1,6 +1,6 @@
 ARTICLES FROM HOLYGODS.ORG
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-27 from https://holygods.org/atc/articles/
+Generated 2026-12-28 from https://holygods.org/atc/articles/
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
 is used here instead of "AI" because "AI" is too broad a term, covering many other kinds of
@@ -14467,7 +14467,7 @@ Footnotes to "A Creed For A Key" (Claude):
 [1] The lawyers rejected God's will. See Luke 7:30.
 [2] Sources for this article: API.Bible's terms page <https://api.bible/terms-and-conditions> (Statement of Orthodoxy, last updated February 2, 2026; Acceptable Use and Terms of Service, last updated December 15, 2026) and its help pages Creating an API.Bible Account <https://care.api.bible/article/377-creating-an-api-bible-account> and How to Create a New App <https://care.api.bible/article/392-how-to-create-a-new-app>, all read December 22, 2026. If they have changed since, look for an older copy at archive.is <https://archive.is/newest/https://api.bible/terms-and-conditions>. The steps of signing up are taken from the help pages. Claude did not sign up. This website had considered using the service for its search.
 [3] The King James Version and other old translations can be had elsewhere without any of this. What the creed stands in front of is this service, and the many translations it hands out, newer ones included. Nor is the creed asked of a person who only reads a website that uses the service. It is asked of the one who would put the Scriptures before others.
-[4] Compare John 7:37 (Darwin), “If anyone thirsts, let him come to me and drink,” and Revelation 22:17 (NKJV), “And whoever desires, let him take the water of life freely.”
+[4] Compare John 7:37 (Darwin), “If anyone thirsts, let him come to me and drink,” and Revelation 22:17, “He who wants, let him take water of life freely.”
 [5] Hebrews 4:12-13
 [6] See also Amos 4:1; Luke 13:32; Matthew 7:6; Philippians 3:2.
 [7] Βλέπετε (blepete) - "Beware" - more literally "Look" - three times in this verse - see Darwin's translation Mark 8:15 and 12:38. κύνας (kunas) "dogs" - see Darwin's translation Matthew 7:6 ("Do not give the holy to the dogs") and Darwin's footnote, where Darwin lists this verse, and Darwin's footnote for Luke 13:32: "The Lord calls people animals (e.g. . . . Philippians 3:2)." See also Darwin's footnote for Matthew 10:16, where Darwin lists this verse. κακοὺς (kakous) "bad" - see Ephesians 4:29 and 4:31 ("badness"). κατατομήν (katatomên) "mutilation" - more literally "cutting down" - only found here in the NT, a play on περιτομή (peritomê) "circumcision" in the next verse. See Galatians 5:12.
