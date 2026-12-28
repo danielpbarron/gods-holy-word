@@ -45,7 +45,7 @@ H('IV', '"A New Ark Of The Covenant"')
 P('Dyer says,')
 Q(fs('And we believe that when Jesus went down into becoming incarnate in the womb of Mary, he chose her as a new Ark of the Covenant fulfilling the Old Testament Ark of the Covenant.', 'Jay Dyer'))
 P('No Scripture says so. Dyer builds it from likenesses he finds himself, three months in the hill country and a cloud overshadowing. When John sees the ark in heaven, it is not a woman: ' + sq('the ark of the covenant of the Lord was seen in his temple', 'Revelation', 11, 19) + '. And he says,')
-Q(fs('Well, Mary is going on and she\'s deified.', 'Jay Dyer'))
+Q(fs('Well, Mary has gone on and she\'s deified.', 'Jay Dyer', words='Well, Mary is going on and she\'s deified.'))
 P('Scripture says nothing of the kind about Mary. She called God her Savior, as quoted above, and Yehvah says, ' + sq('my glory I will not give to another', 'Isaiah', 42, 8) + '.')
 
 H('V', 'Conclusion')

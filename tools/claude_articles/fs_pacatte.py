@@ -32,7 +32,7 @@ P('The assembly is built on the apostles and prophets, and Peter is one of them.
 
 H('II', '"Sacred Scripture And Sacred Tradition"')
 P('She says,')
-Q(fs('We believe that the sources of sacred scripture are the sources of our belief, our sacred scripture and sacred tradition, which is held by the teaching authority of the Pope given to the Pope through St. Peter by Jesus, and that has been carried through.', 'Rose Pacatte'))
+Q(fs('We believe that the sources of sacred scripture are.. the sources of our belief are sacred scripture and sacred tradition, which is held by the teaching authority of the Pope given to the Pope through St. Peter by Jesus, and that has been carried through.', 'Rose Pacatte', words='We believe that the sources of sacred scripture are the sources of our belief, our sacred scripture and sacred tradition, which is held by the teaching authority of the Pope given to the Pope through St. Peter by Jesus, and that has been carried through.'))
 P('and of the pope, ' + fq('when it comes to faith and morals, the pope cannot make a mistake') + '. But Jesus said to the men who held to their tradition, "nullifying the word of God with your tradition which you handed down" (' + r('Mark', 7, 13) + '). And Peter himself, the first "pope," made a mistake in the faith, and Paul said so: "Now when Peter came to Antioch, I opposed him to his face, because he was condemned" (' + r('Galatians', 2, 11) + '). See ' + A('catholicism', 'Roman Catholicism Leads to Hell') + '.')
 
 H('III', '"If I Say You Are Forgiven"')

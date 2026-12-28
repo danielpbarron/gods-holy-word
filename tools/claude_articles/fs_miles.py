@@ -21,9 +21,9 @@ Q(S('1 Corinthians', 14, 34, 35))
 P('Paul says the things he writes are ' + sq("the lord's commandments", '1 Corinthians', 14, 37) + '. An overseer is to be ' + sq('a man of one woman', '1 Timothy', 3, 2) + '. A woman who says God called her to pastor is saying that God called her to break His commandment. See <a href="../../atc/women/#ii-authority">Scriptural View Of Women, section II</a>, and ' + FS('garland-hunt', 'Let A Woman Teach') + '.')
 
 H('II', '"No Difference Between Male And Female"')
-P('Asked whether she obeys her husband, Miles says, ' + fq('We are mutually submitted to one another, as Scripture says') + ', and')
-Q(fs('So the Bible teaches that there is no difference between male and female.', 'Krissy Miles'))
-P('Paul did write, ' + sq('there is not male and female; for you are all one in Christ Joshua', 'Galatians', 3, 28) + '. That is about who is in Christ. It is not about who is head. The same apostle wrote,')
+P('Asked whether she obeys her husband, Miles says,')
+Q(fs('I do. We are mutually submitted to one another, as Scripture says, but no, we definitely fall underneath the headship and the authority that Scripture offers in a mutually submissive relationship, right? So the Bible teaches that there is no difference between male and female.', 'Krissy Miles'))
+P('She grants that there are physical and emotional differences, but says, ' + fq('spiritually speaking, we\'re obviously one in Christ Jesus.') + ' Paul did write, ' + sq('there is not male and female; for you are all one in Christ Joshua', 'Galatians', 3, 28) + '. That is about who is in Christ. It is not about who is head. The same apostle wrote,')
 Q(S('Ephesians', 5, 22, 24))
 P('Scripture never tells the husband to be subject to his wife. It says ' + sq('head of a woman is the man', '1 Corinthians', 11, 3) + '. The wife is subject "in everything," and that is not a "mutually submissive relationship." See <a href="../../atc/women/#iii-submission">Scriptural View Of Women, section III</a>.')
 

@@ -55,7 +55,7 @@ P('She says, ' + fq('Well, let me tell you who some of the strongest Christians 
 
 H('VII', '"What To Do With Their Bodies"')
 P('Micah says she is pro-life, and yet,')
-Q(fs('I believe very much and that the government should not tell women what to do with their bodies', 'Jory Micah'))
+Q(fs('I believe very much in that the government should not tell women what to do with their bodies', 'Jory Micah', words='I believe very much and that the government should not tell women what to do with their bodies'))
 P('But the child is not the woman\'s body. David says to God, ' + sq('You wove me together in my mother\'s belly', 'Psalms', 139, 13) + '. And the ruler is God\'s servant to punish the one who does evil (' + r('Romans', 13, 4) + '). God\'s own law set the penalty for harm to a child in the womb: "soul for soul" (' + r('Exodus', 21, 23) + '). She says she supports ' + fq('people having their free will to choose what they want to do with their life') + '. God does not: ' + sq('the God now commands all men everywhere to repent', 'Acts', 17, 30) + '. See ' + FS('michael-lee', 'Choice For Soul') + '.')
 
 H('VIII', 'Conclusion')

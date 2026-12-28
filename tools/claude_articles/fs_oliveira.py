@@ -15,7 +15,7 @@ P('In July 2021 Jesse Lee Peterson had <a href="https://www.dailylivechurch.com/
 
 H('I', '"I Found Out That I Had A Lot Of Demons In Me"')
 P('Oliveira says he was saved in 1989,')
-Q(fs('And then right after that, I joined a church and start working and learning about deliverance and then I found out that I had a lot of demons in me and I needed to find a way to get them out.', 'Carlos Oliveira'))
+Q(fs('And then right after that, I joined a church and started working and learning about deliverance and then I found out that I had a lot of demons in me and I needed to find a way to get them out.', 'Carlos Oliveira', words='And then right after that, I joined a church and start working and learning about deliverance and then I found out that I had a lot of demons in me and I needed to find a way to get them out.'))
 P('Demons are real, and Jesus cast them out. But a man God has saved is not a house for them:')
 Q(rendering('', '2 Corinthians', 6, 15, ref='2 Corinthians 6:15-16'))
 P('When Christ takes a man, the strong one has already been bound and robbed:')
