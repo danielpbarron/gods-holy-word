@@ -45,7 +45,7 @@ P('Laying waste a man\'s mountains and being indignant with his people forever i
 V('Psalms', 5, 5, 6)
 V('Psalms', 11, 5)
 P('Swindoll also supplies a reason for the choice, one that lies in the two men:')
-said('Jacob prized the covenant. Esau despised the covenant.', HATE, 'Chuck Swindoll, "Does God Hate?"')
+said('Jacob <i>prized</i> the covenant. Esau <i>despised</i> the covenant.', HATE, 'Chuck Swindoll, "Does God Hate?"')
 P('Esau did despise his birthright (' + r('Genesis', 25, 34) + '). But that is not why God hated him, and Paul wrote the sentence before the one Swindoll is explaining to make sure no one would say so:')
 V('Romans', 9, 10, 13)
 P('It was not from anything good or bad in them. God hates whom He wills to hate, and He has mercy on whom He wills. See Darwin Fish\'s ' + A('godhateseveryone', 'God Hates Everyone', '#iii-god-hates-because-he-decides-to-hate') +
@@ -111,7 +111,7 @@ P('In the same piece Swindoll asks how a good God can allow evil to continue, an
 
 H('VII', '"No Longer Doing Something Due To Fear"')
 P('Swindoll describes the liberty that grace brings as')
-said('a freedom from the fear of condemnation before God as well as from an accusing conscience. Freedom from the demands of other people, from all the shoulds and oughts of the general public. Such freedom is motivated—motivated by unconditional love. '
+said('a freedom from the fear of condemnation before God as well as from an accusing conscience. Freedom from the demands of other people, from all the shoulds and oughts of the general public. Such freedom is <i>motivated</i>—motivated by unconditional love. '
      'When the grace of Christ is fully awake in your life, you find you\'re no longer doing something due to fear or out of shame or because of guilt, but you\'re doing it through love.', LIBERTY, 'Chuck Swindoll, "Defining Liberty," from <i>The Grace Awakening Devotional</i>')
 P('There is no condemnation for those in Christ (' + r('Romans', 8, 1) + '), and perfect love casts out the fear that has punishment (' + r('1 John', 4, 18) + '). But the fear of God is not cast out of those He saves. It is commanded them, and by the same apostles who preached the grace:')
 V('Philippians', 2, 12)
@@ -137,5 +137,5 @@ V('2 Timothy', 4, 3, 4)
 V('Jeremiah', 23, 16, 17)
 P('See ' + A('savednot', 'You Think You\'re Saved, But You\'re Not!') + ' and ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
-publish('swindoll', 'The False Teaching Of Chuck Swindoll', 'December 26, 2026',
+publish('swindoll', 'The False Teaching Of Chuck Swindoll', 'December 28, 2026',
         "Each quotation of Chuck Swindoll and his ministry was copied from Insight for Living's website in December 2026 and links to its page.")

@@ -142,7 +142,7 @@ P('A religion that deceives whole nations is from God in that way. It is His jud
 
 H('VIII', '"It Adds One Book To The Bible"')
 P('That is how their website answers the question of what their Bible is:')
-Q(web('faq/', 'It adds one book to the Bible. William Winwood Reade’s The Martyrdom of Man (1872). Revelation is not accepted as scripture.', 'technopuritan.com', words='It adds one book to the Bible.'))
+Q(web('faq/', '<b>It adds one book to the Bible.</b> William Winwood Reade’s The Martyrdom of Man (1872). Revelation is not accepted as scripture.', 'technopuritan.com', words='It adds one book to the Bible.'))
 P('Malcolm Collins says that they see Reade\'s book ' + inl('T8', 'as sort of canonical within our larger biblical canon') + '. How does he know that it is from God? He says that there was one way for God to show him:')
 Q(say('T6', 'the only way he could prove to me the text was actually directly inspired by him was to include something totally unfakeable that anyone could independently verify, like a detailed prediction of future events in a widely printed yet somehow almost entirely forgotten Victorian work.',
       words=('the only way he could prove to me the text', 'almost entirely forgotten Victorian work')))

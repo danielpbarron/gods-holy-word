@@ -17,7 +17,7 @@ def own_note(html):
     ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(nid)}</a><div><p data-own="1">{html}</p></div></li>')
     return f'<sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(nid)}</a></sup>'
 # Byline date = the article's last update (Daniel 2026-12-20). Change it whenever the article's text changes.
-UPDATED = 'December 19, 2026'
+UPDATED = 'December 28, 2026'
 def A(page, name, anchor=''): return f'<a href="../../atc/{page}/{anchor}">{name}</a>'
 
 SUICIDE = 'https://en.gospeltranslations.org/wiki/Funeral_Meditation_for_a_Christian_Who_Committed_Suicide_(1981)'
@@ -61,7 +61,7 @@ P('If Christ bought those who end in destruction, then His death was for them, a
 
 H('III', 'Faith "Not Genuine"?')
 P('Piper writes of those who fall away,')
-Q(piper('There is a falling away of some believers, but if it persists, it shows that their faith was not genuine and they were not born of God.',
+Q(piper('<b>There is a falling away of some believers, but if it persists, it shows that their faith was not genuine and they were not born of God.</b>',
         frag(FIVE, 'There is a falling away of some believers'), 'What We Believe About the Five Points of Calvinism, 1985'))
 P('Piper is right that those who fall away were never born of God, for the one born of God does not sin (' + r('1 John', 3, 9) + '; ' + r('1 John', 5, 18) + '). '
   'But he is wrong to say their faith was not genuine. The Lord Himself says some believe for a time and then fall away:')

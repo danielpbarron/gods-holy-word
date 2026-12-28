@@ -10,8 +10,9 @@ WHO WROTE WHAT (read this first)
 - 227 articles are by DARWIN FISH of A True Church (www.atruechurch.info, www.800howtrue.com),
   mirrored on holygods.org. Each one says "AUTHOR: Darwin Fish" and gives the address of the
   original.
-- One article was written by CLAUDE (a LLM made by Anthropic) in the manner of Darwin Fish's
-  articles. It says "AUTHOR: Claude". It is NOT Darwin Fish's work and must not be quoted as his.
+- 7 articles were written by CLAUDE (a LLM made by Anthropic) in the manner of Darwin Fish's
+  articles. Each one says "AUTHOR: Claude". They are NOT Darwin Fish's work and must not be quoted
+  as his.
 
 Contact: Darwin Fish, P. O. Box 130, Moodys, OK 74444, USA. 1-800-HOW-TRUE.
 We love correction (Proverbs 12:1). If anything here is wrong, please tell us: feedback@atruechurch.info.
@@ -108,6 +109,8 @@ CONTENTS
 - False Churches: The Church Of God In Christ (Darwin Fish)
 - False Churches: Coptic Orthodox Church Of Egypt Leads To Hell (Darwin Fish)
 - False Churches: DARP (Darwin Fish)
+- False Churches: Eastern Orthodoxy Leads To Hell (Claude)
+- False Churches: Greek Orthodoxy: A False Fire And Made-Up Sins (Claude)
 - False Churches: "Jehovah's Witnesses" Are Not Jehovah's Witnesses (Darwin Fish)
 - False Churches: LBC Does Not Follow The Bible! (Darwin Fish)
 - False Churches: Let Us Reason Ministries Is Not Biblically Reasonable (Darwin Fish)
@@ -133,6 +136,7 @@ CONTENTS
 - False Teachers: Charles Spurgeon (Darwin Fish)
 - False Teachers: Charles Stanley's Lewdness (Darwin Fish)
 - False Teachers: Chuck Smith & Calvary Chapel (Darwin Fish)
+- False Teachers: The False Teaching Of Chuck Swindoll (Claude)
 - False Teachers: Dave Hunt (Darwin Fish)
 - False Teachers: The Marks of a Cult, by David Breese (Darwin Fish)
 - False Teachers: David W. Cloud is a Cloud Without Water (Jude 12) (Darwin Fish)
@@ -154,6 +158,7 @@ CONTENTS
 - False Teachers: Joel Osteen's Your Best Life Now Means Hell Hereafter (Darwin Fish)
 - False Teachers: John Hagee Is a False Teacher According To 2 John 9 (Darwin Fish)
 - False Teachers: John MacArthur's Damning Doctrine (Darwin Fish)
+- False Teachers: John Piper (Claude)
 - False Teachers: Joyce Meyer (Darwin Fish)
 - False Teachers: Keith Green (Darwin Fish)
 - False Teachers: Les Feldick (Darwin Fish)
@@ -169,10 +174,12 @@ CONTENTS
 - False Teachers: Raul Ries (Darwin Fish)
 - False Teachers: Ray Comfort (Darwin Fish)
 - False Teachers: Rick Warren (Darwin Fish)
+- False Teachers: The False Teaching Of Rob McCoy (Claude)
 - False Teachers: Robert Schuller Is Against Jesus Christ (Darwin Fish)
 - False Teachers: Steven Anderson (Darwin Fish)
 - False Teachers: Shoemaker Destroys Souls (John 10:10) (Darwin Fish)
 - False Teachers: T. D. Jakes Epitomizes, "Lovers Of Themselves" (Darwin Fish)
+- False Teachers: The False Teaching Of TBN (Claude)
 - False Teachers: Tony Campolo Turns God's Grace Into Lewdness (Darwin Fish)
 - False Teachers: Tony Evans Is A False Teacher (Darwin Fish)
 - False Teachers: macsonship.html (Darwin Fish)
@@ -14324,7 +14331,7 @@ Psychiatrists would be neither wanted nor needed if they knew and believed in th
 ARTICLE: A Creed For A Key
 SUBTITLE: What The American Bible Society Asks In Return For The Word Of God
 AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
-Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 22, 2026
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 28, 2026
 Section: False Churches
 Web page: https://holygods.org/claude/api-bible/
 ========================================================================
@@ -14337,11 +14344,11 @@ API.Bible is a service of the American Bible Society. It holds the text of many 
 
 API.Bible's help page lists what must be done before a key is given:
 
-> Review and accept the Statement of Orthodoxy (API.Bible, How to Create a New App, step 3 <https://care.api.bible/article/392-how-to-create-a-new-app>)
+> Review and accept the **Statement of Orthodoxy** (API.Bible, How to Create a New App, step 3 <https://care.api.bible/article/392-how-to-create-a-new-app>)
 
-> Check the box confirming "I verify that I, the undersigned individual, agree and accept" (API.Bible, How to Create a New App, step 3 <https://care.api.bible/article/392-how-to-create-a-new-app>)
+> Check the box confirming **"I verify that I, the undersigned individual, agree and accept"** (API.Bible, How to Create a New App, step 3 <https://care.api.bible/article/392-how-to-create-a-new-app>)
 
-> Click Accept the Terms to digitally sign ... You must accept all required documents before proceeding. (API.Bible, Creating an API.Bible Account, step 3 <https://care.api.bible/article/377-creating-an-api-bible-account>)
+> Click **Accept the Terms** to digitally sign ... You must accept all required documents before proceeding. (API.Bible, Creating an API.Bible Account, step 3 <https://care.api.bible/article/377-creating-an-api-bible-account>)
 
 The "Statement of Orthodoxy" is the Apostles' Creed. It is not in the Bible, and in spite of its name no one can show that an apostle wrote it. Yet it is asked of everyone who wants a key, and the help pages name no exception, not even for a site that wants only the King James Version.[3]
 
@@ -15376,6 +15383,405 @@ Footnotes to "DARP" (Darwin Fish):
     
     A body that is physically addicted to a substance is a consequence of a sinful lifestyle. Scripture does not promise to free, in this life, from the physical consequences of sin. God may choose to do so, but He does not promise He will (Psalm 115:3).
 [4] As Matthew 23:14 illustrates, religious hypocrisy receives greater condemnation. See also Mark 12:38-40 (Luke 20:45-47).
+
+
+========================================================================
+ARTICLE: Eastern Orthodoxy Leads To Hell
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
+Section: False Churches
+Web page: https://holygods.org/claude/orthodoxy/
+========================================================================
+
+> **"These people draw near to me with their mouth, and honor me with the lips, but their heart is far away from me. And in vain they worship me, teaching teachings, commandments of men."** (Matthew 15:8-9)
+
+The Eastern Orthodox churches (Greek, Russian, Serbian, Romanian, Antiochian, the Orthodox Church in America, and the rest) number in the hundreds of millions. They call themselves the one true Church, kept unchanged from the apostles. Much of what they teach they share with Rome: a special class of priests called "Father," the bread and wine said to be the very body and blood of Christ, baptism of infants for new birth, prayer to the saints and to Mary, and the commandments of men. Those are answered in Roman Catholicism Leads to Hell <https://holygods.org/atc/catholicism/> and in Coptic Orthodox Church Of Egypt Leads To Hell <https://holygods.org/atc/coptic/>. This article shows what the Orthodox teach in their own name, often more boldly than Rome, from their own confessions, councils, liturgy, and the teaching pages of the Orthodox Church in America (OCA).
+
+## I. Tradition Equal To Scripture
+
+In 1672 Orthodox bishops met in Jerusalem under Patriarch Dositheus and set down the Confession of Dositheus, one of the chief Orthodox confessions of faith. It says of Scripture and the Church,
+
+> We believe the Divine and Sacred Scriptures to be God-taught; and, therefore, we ought to believe the same without doubting; yet not otherwise than as the Catholic Church has interpreted and delivered the same. (Confession of Dositheus, Synod of Jerusalem, 1672, Decree 2 <https://www.crivoice.org/creeddositheus.html#:~:text=We%20believe%20the%20Divine%20and%20Sacred%20Scriptures>)
+
+> Wherefore, the witness also of the Catholic Church is, we believe, not of inferior authority to that of the Divine Scriptures. . . . it is impossible for her to in any wise err, or to at all deceive, or be deceived; but like the Divine Scriptures, is infallible, and has perpetual authority. (Confession of Dositheus, Synod of Jerusalem, 1672, Decree 2 <https://www.crivoice.org/creeddositheus.html#:~:text=Wherefore%2C%20the%20witness%20also%20of%20the%20Catholic%20Church>)
+
+(By "Catholic Church" Dositheus means the Orthodox church.) So the word of their church stands beside the Word of God, and no one may believe the Scripture "otherwise than" their church explains it. The same confession goes further. It asks whether the Scriptures should be read by all Christians in their own language, and answers,
+
+> No. . . . Nevertheless they should not be read by all, but only by those who with fitting research have inquired into the deep things of the Spirit . . . But to read some parts of the Scriptures, and especially of the Old [Testament], is forbidden for these and other similar reasons. (Confession of Dositheus, Synod of Jerusalem, 1672, Question 1 <https://www.crivoice.org/creeddositheus.html#:~:text=Should%20the%20Divine%20Scriptures%20be%20read>)
+
+God commanded every father in Israel to have His words on his heart and to teach them to his children at home and on the road:
+
+> **And these words that I command you today shall be upon your heart. And you shall sharpen them to your sons and speak in them in your sitting in your house, and in your walking in the way, and in your lying down, and in your rising up.** (Deuteronomy 6:6-7)
+
+Timothy knew "the holy writings" from a babe (2 Timothy 3:15). The Bereans did not take even Paul's word for it, but checked him against the Scriptures, and are called "more noble" for it:
+
+> **And these were more noble than those in Thessalonica. They received the word with all readiness, daily examining the writings, if they have these things so.** (Acts 17:11)
+
+The Orthodox church forbids what God commands, and makes its own word the judge of His. This is exactly what the Lord condemned in the Pharisees:
+
+> **nullifying the word of God with your tradition which you handed down. And many similar things you do."** (Mark 7:13)
+
+Every year, on the first Sunday of Lent, the Orthodox read aloud the Synodikon of Orthodoxy, a list of blessings and curses. One of the curses is this:
+
+> All that was innovated and enacted, or that after this shall be enacted, outside of Church tradition and the teaching and institution of the holy and ever-memorable fathers, Anathema (3) (Synodikon of Orthodoxy, as read on the Sunday of Orthodoxy <https://orthochristian.com/101610.html#:~:text=All%20that%20was%20innovated%20and%20enacted>)
+
+They curse whatever is outside their tradition, but God says, "Every saying of God is refined. . . . Do not add upon his words, lest he reprove you, and you be found a liar" (Proverbs 30:5-6). Darwin Fish answered an Orthodox scholar who pressed this "Apostolic Tradition" on him: "Any true apostolic tradition would be consistent with the written (Scripture) apostolic tradition, and I have found the Catholic (Orthodox and Roman) tradition to be just the opposite" (Blog14 <https://holygods.org/atc/blog14/>). See also False Teachers <https://holygods.org/atc/falseteachers/#ii-appeal-to-tradition> and "Early Church Fathers" were Catholic <https://holygods.org/atc/earlychurchfathers/>.
+
+## II. A Curse On All Who Will Not Worship Icons
+
+The feast of the Synodikon is called the "Triumph of Orthodoxy." It celebrates the return of the icons (painted images of Christ, Mary, angels, and saints), and it curses everyone who will not bow to them:
+
+> to those, therefore, who cannot endure to gaze upon these universal and saving deeds in icons, neither honor nor worship them, Anathema (3) (Synodikon of Orthodoxy, as read on the Sunday of Orthodoxy <https://orthochristian.com/101610.html#:~:text=who%20cannot%20endure%20to%20gaze%20upon%20these%20universal%20and%20saving%20deeds>)
+
+The Confession of Dositheus says plainly what they do with them:
+
+> And then we adore, and honor, and kiss the Icons of our Lord Jesus Christ, and of the most holy Theotokos, and of all the Saints, also of the holy Angels . . . We also represent the All-holy Spirit, as He appeared, in the form of a dove. (Confession of Dositheus, Synod of Jerusalem, 1672, Question 4 <https://www.crivoice.org/creeddositheus.html#:~:text=And%20then%20we%20adore%2C%20and%20honor%2C%20and%20kiss%20the%20Icons>)
+
+And it explains away the commandment of God:
+
+> we conclude that, “You shall not make for yourself any idol, or likeness,” is the same as saying, “You shall not adore strange Gods,” or rather, “You shall not commit idolatry.” (Confession of Dositheus, Synod of Jerusalem, 1672, Question 4 <https://www.crivoice.org/creeddositheus.html#:~:text=we%20conclude%20that>)
+
+But God did not say only, "You shall not adore strange Gods." He said,
+
+> **You shall not make for yourself a carved image, and any likeness which is in the heavens from above and that is in the earth from below and that is in the waters from under to the earth.**[1]** You shall not bow down to them nor serve them, because I am Yehvah your Gods, a jealous God, visiting iniquity of fathers upon sons upon third and upon fourth generations to those who hate me.** (Exodus 20:4-5)
+
+Not every image is forbidden. God Himself commanded the cherubim and the bronze serpent to be made (see Darwin's footnote on these verses). What He forbids is bowing to an image and serving it, which is exactly what the Orthodox do with theirs. He forbade it even as an image of Himself, the true God:
+
+> **And be very careful for your souls, for you did not see any likeness on the day Yehvah spoke to you in Horeb from the midst of the fire. Lest, you act corruptly and make for yourselves a carved image, a likeness of any image, pattern of a male or female,** (Deuteronomy 4:15-16)
+
+The golden calf was made as an image of the God who brought Israel out of Egypt, and Aaron called its feast "a feast to Yehvah" (Exodus 32:5). Its honor was supposed to pass to Him. God was so angry He would have destroyed them (Exodus 32:10). Even the bronze serpent, which God Himself commanded Moses to make, became an idol once Israel burned incense to it, and King Hezekiah, who "did the right in Yehvah's eyes" (2 Kings 18:3), crushed it:
+
+> **He removed the high places, and broke the pillars, and cut the Asherah, and crushed the bronze serpent that Moses made. For until those days, Israel's sons were making smoke as incense to it. And he called it Nehushtan.** (2 Kings 18:4)
+
+The Orthodox kiss and bow to their images and curse those who will not. Scripture curses them instead (Deuteronomy 27:15). See Roman Catholicism Leads to Hell <https://holygods.org/atc/catholicism/#viii-idolatry>, VIII. Idolatry.
+
+## III. "Most Holy Theotokos, Save Us"
+
+"Theotokos" (God-bearer) is the Orthodox title for Mary. Fr. John Breck, a former professor at St. Vladimir's Seminary, writes in the OCA's own series,
+
+> For this reason, we conclude most of our liturgical services with a word of supplication that to many people, including many other Christians, sounds scandalous or blasphemous: “Most holy Theotokos, save us!” (Fr. John Breck, "Most Holy Theotokos, Save Us!", Orthodox Church in America, 2003 <https://www.oca.org/reflections/fr.-john-breck/most-holy-theotokos-save-us#:~:text=we%20conclude%20most%20of%20our%20liturgical%20services>)
+
+He also says of Mary, "she is able to intercede for us before her Son and our God, and thereby to 'deliver our souls from death,'" and that "the liturgy at times attributes to her the title Mediatrix." It does sound blasphemous, because it is. Mary herself said she needed a Savior:
+
+> **And Mariam said, “My soul magnifies the Lord, and my spirit rejoices in God my Savior.** (Luke 1:46-47)
+
+There is one Savior and one name:
+
+> **And the salvation is not in any other, for neither is another name that has been given in men in which it is necessary to save us.”** (Acts 4:12)
+
+The Confession of Dositheus says the Orthodox give Mary "the adoration of *hyperdulia*," that she is "beyond compare, as well as above all Angels as Saints" (Question 4), and that "the Mother of God the Word, the ever-virgin Mary," never sinned (Decree 6). But "all sinned" (Romans 3:23), and the Lord Himself turned the praise of His mother to the praise of obedience:
+
+> **And it came to pass, when he said these things, a certain woman, lifting up a voice out of the crowd, said to him, "Blessed is the womb which bore you, and the breasts**[2]** which you nursed! But he said, "Yet indeed, blessed are those who hear the word of God and keep it!"** (Luke 11:27-28)
+
+Nor did she stay a virgin. Joseph "did not know her until she bore her firstborn son" (Matthew 1:25), and the Lord had brothers and sisters:
+
+> **Is this not the carpenter's son? Is not his mother called Mariam and his brothers, James and Joses and Simon and Judah? And his sisters are they not all with us? Where then does he get all these things?"** (Matthew 13:55-56)
+
+See Coptic Orthodox Church Of Egypt Leads To Hell <https://holygods.org/atc/coptic/#ii-a-demonic-virgin>, II. A Demonic Virgin.
+
+## IV. The Jesus Prayer
+
+The OCA calls the Jesus Prayer "the most normal form of unceasing prayer in the Orthodox tradition." The words are "Lord Jesus Christ, Son of God, have mercy on me a sinner," counted out on a prayer rope. In its monastic form,
+
+> He continually repeats the prayer with each aspiration and breath, placing his “mind in his heart” by concentrated attention. He empties his mind of all rational thoughts and discursive reasoning, and also voids his mind of every picture and image. (The Jesus Prayer, Orthodox Church in America <https://www.oca.org/orthodoxy/the-orthodox-faith/spirituality/prayer-fasting-and-almsgiving/the-jesus-prayer#:~:text=He%20continually%20repeats%20the%20prayer>)
+
+The Lord said,
+
+> **And when you pray, do not babble**[3]** as the nations, for they think that by their many words they will be heard.**[4] (Matthew 6:7)
+
+Paul prayed "with the mind" (1 Corinthians 14:15). We are to gird up the loins of our minds (1 Peter 1:13), not empty them. A mind emptied of thought by breathing and repeating words is the way of the heathen, and it is open to any spirit that comes. The same OCA page also says,
+
+> Thus, to pray “Lord Jesus Christ, Son of God” is already to be a child of God, and already to be certain that the Holy Spirit is in you. (The Jesus Prayer, Orthodox Church in America <https://www.oca.org/orthodoxy/the-orthodox-faith/spirituality/prayer-fasting-and-almsgiving/the-jesus-prayer#:~:text=Thus%2C%20to%20pray>)
+
+The Lord says otherwise:
+
+> **"Not everyone who says to me, 'Lord, Lord,' will enter the kingdom of the heavens, but the one who does the will of my father who is in heavens. Many will say to me in that day, 'Lord, Lord, did we not in your name prophesy, and in your name cast out demons, and in your name do many miracles?' And then I will declare to them, "I never knew you! Depart from me, ones who work lawlessness."** (Matthew 7:21-23)
+
+## V. Communion For Infants
+
+Unlike the Roman church in the West, which waits until a child is older, the Orthodox give their communion to babies. The OCA writes,
+
+> It is also the Orthodox tradition that the mysteries of baptism and chrismation, called officially “holy illumination,” are fulfilled in the immediate reception by the “newly-enlightened” of Holy Communion in the eucharistic liturgy of the Church. This is the case with infants as well as adults. (Chrismation, Orthodox Church in America <https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/chrismation#:~:text=It%20is%20also%20the%20Orthodox%20tradition>)
+
+And before communion each one prays, "*I believe also that this is truly Thine own most pure Body, and that this is truly Thine own most precious Blood,*" and asks to partake "*for the remission of sins and unto life everlasting*" (Communion, Orthodox Church in America <https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/communion#:~:text=I%20believe%20also%20that%20this%20is%20truly>). But the Lord said the bread and the cup are "in remembrance of Me," and the one who eats must first examine himself:
+
+> **and having given thanks, he broke it and said, "Take, eat. This is my body which is broken on behalf of you. Do this unto my remembrance."**[5]** Likewise also the cup after the eating of supper, saying, "This cup is the new covenant in my blood. Do this, as often as you drink it, unto my remembrance." For as often as you eat this bread and drink this cup, you proclaim the lord's death until he comes. So then, whoever eats this bread or drinks the cup of the lord unworthily will be guilty of the body and of the blood of the lord. But let a man prove**[6]** himself, and so let him eat of the bread and drink of the cup. For the one who eats and drinks unworthily eats and drinks judgment to himself, not discerning the body of the lord.** (1 Corinthians 11:24-29)
+
+A baby cannot remember the Lord's death, examine himself, or discern anything. The Orthodox put into infants' mouths what they say is the very body of God and teach them from birth that it takes away their sins. But "the flesh profits nothing" (John 6:63), and "where there is forgiveness of these, there is no longer an offering for sin" (Hebrews 10:18). See Roman Catholicism Leads to Hell <https://holygods.org/atc/catholicism/#vii-a-false-christ>, VII. A False Christ.
+
+## VI. Prayers To Help The Dead
+
+The Orthodox say they reject Rome's purgatory. But the Confession of Dositheus teaches the same thing under another name:
+
+> [their souls] depart into Hades, and there endure the punishment due to the sins they have committed. But they are aware of their future release from there, and are delivered by the Supreme Goodness, through the prayers of the Priests, and the good works which the relatives of each do for their Departed; especially the unbloody Sacrifice benefiting the most (Confession of Dositheus, Synod of Jerusalem, 1672, Decree 18 <https://www.crivoice.org/creeddositheus.html#:~:text=%5Btheir%20souls%5D%20depart%20into%20Hades>)
+
+So it is in their churches today. The OCA describes memorial services on the third, ninth, and fortieth days after death, at six months, every year, on five "Memorial Saturdays," and at every liturgy, where
+
+> the priest takes particles of bread, each commemorating one of the faithful departed, and places them on the diskos . . . As the priest removes each particle he mentions the name of a specific departed individual (Prayers for the Departed, Orthodox Church in America <https://www.oca.org/questions/deathfunerals/prayers-for-the-departed#:~:text=the%20priest%20takes%20particles%20of%20bread>)
+
+Scripture gives no release from Hades. Abraham told the rich man in torment,
+
+> **And Abraham said, 'Child, remember that you received your good things in your life, and Lazarus likewise bad things. But now here he is comforted, and you are tormented. And besides all this, between us and you a great chasm has been fixed, so that those wanting to cross from here to you are not able, nor those from there cross over to us.'** (Luke 16:25-26)
+
+> **And inasmuch as it is appointed to men once to die, and after this, judgment,** (Hebrews 9:27)
+
+When David's child died, David stopped fasting and praying for him:
+
+> **And he said, “While the child was alive I fasted and wept, for I said, 'Who knows, Yehvah may be gracious to me and the child will live.' And now, he died. Why should I fast this? Am I able to bring him back again? I will go to him, and he will not return to me.”** (2 Samuel 12:22-23)
+
+Each one is judged "according to what he practiced" through the body (2 Corinthians 5:10), not by what his relatives pay a priest to do after he is gone. See Once In Hell, Always In Hell? <https://holygods.org/atc/hell2/>.
+
+## VII. Forbidding To Marry
+
+> **But the spirit says expressly that in later times some will fall away from the faith, heeding deceiving spirits and teachings of demons, in hypocrisy of liars, having their own conscience seared, forbidding to marry, to abstain from foods which the God created for receiving with thanksgiving by those who believe and know the truth.**[7] (1 Timothy 4:1-3)
+
+The Orthodox let a married man become a priest, and they boast that they are not like Rome in this. But the OCA writes,
+
+> His marriage, however, must be the first for both him and his wife, and he may not remarry and continue in his ministry if his wife should die. If a single man is ordained, he may not marry and retain his service. (Holy Orders, Orthodox Church in America <https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-orders#:~:text=His%20marriage%2C%20however%2C%20must%20be%20the%20first>)
+
+> Since the sixth century it has been the rule in the Orthodox Church that the bishops be single men or widowers. (Holy Orders, Orthodox Church in America <https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-orders#:~:text=Since%20the%20sixth%20century>)
+
+Scripture describes the bishop as a man with a wife and children whom he rules well:
+
+> **The overseer then must be irreproachable, a man of one woman, sober, right-minded, orderly, hospitable, able to teach; not given to wine, not a striker, not greedy for shameful gain, but gentle, not quarrelsome, not a lover of money; leading his own house well, having children in submission with all dignity (but if anyone does not know how to lead his own house, how will he take care of God's assembly?);** (1 Timothy 3:2-5)
+
+Peter was married (he had a mother-in-law, Matthew 8:14), and the apostles took their wives with them (1 Corinthians 9:5). The Orthodox forbid their bishops to marry at all. Their bishops also discourage widows and widowers from marrying again, and punish them for it:
+
+> Even death cannot break the bond of perfect love. Therefore, the Church does not advocate second or third marriages, even for widows or widowers; rather, they are tolerated as condescension to human frailty and weakness, while fourth marriages are totally forbidden. (Holy Synod of the Orthodox Church in America, On Marriage <https://www.oca.org/holy-synod/encyclicals/on-marriage#:~:text=Even%20death%20cannot%20break%20the%20bond>)
+
+> men who after baptism have been married twice or are married to a widow are not accepted as candidates for the priesthood (Apostolic Canons 17 and 18). Marriage is a mystery, a permanent spiritual union which transcends the physical and which even death cannot destroy. Therefore the canons of the Church, e.g., canon 2 of St. Basil the Great, impose a penance on widows or widowers who remarry. (Holy Synod of the Orthodox Church in America, On Marriage <https://www.oca.org/holy-synod/encyclicals/on-marriage#:~:text=men%20who%20after%20baptism%20have%20been%20married%20twice>)
+
+Scripture says death does end the bond. There is no marriage in the resurrection (Matthew 22:30), and
+
+> **For the married woman to the living man is bound by law. But if the man dies, she is freed**[8]** from the law of the man. So then, while the man lives, she will be called an adulteress, if she becomes another man's. But if the man dies, she is free from the law, which she will not be an adulteress, being another man's.** (Romans 7:2-3)
+
+Paul does not merely "tolerate" a widow's marriage. He commands it: "let them marry" (1 Corinthians 7:9), "she is free to be married to whom she wants" (1 Corinthians 7:39), and "I want then younger women to marry" (1 Timothy 5:14). A fourth marriage after three deaths is as lawful as the first. To forbid it, to punish a widow for remarrying, and to bar a man from service for marrying a widow is "forbidding to marry." See Let Them Marry <https://holygods.org/atc/letthemmarry/>.
+
+Their bishops also argue against more than one wife: "The prototype of marriage, the unity between Christ and His Church, excludes multiple marriages: Christ has only one Church" (Holy Synod of the Orthodox Church in America, On Marriage <https://www.oca.org/holy-synod/encyclicals/on-marriage#:~:text=The%20prototype%20of%20marriage>). But Scripture shows the Lord with two brides, His assembly (Ephesians 5:25) and the New Jerusalem (Revelation 21:9-10), and David, a man with many wives, "did the right in Yehvah's eyes" (1 Kings 15:5). See Polygamy <https://holygods.org/atc/polygamy/#v-polygamy-today>, V. Polygamy Today.
+
+## VIII. Blessing Adultery
+
+While they punish a widow who marries again, the Orthodox bless the divorced who marry again:
+
+> While the Church stands opposed to divorce, the Church, in its concern for the salvation of its people, does permit divorced individuals to marry a second and even a third time. (Divorce and Remarriage, Orthodox Church in America <https://www.oca.org/questions/sacramentmarriage/divorce-and-remarriage#:~:text=While%20the%20Church%20stands%20opposed%20to%20divorce>)
+
+Their reason: "there are certain circumstances in which it becomes evident that there is no love or commitment in a relationship." They even have a church service for it, the "Order of Second Marriage." The Lord calls it adultery:
+
+> **And he says to them, "Whoever divorces his wife and marries another commits adultery against her,**[9]** and if a woman divorces her husband and marries another, she commits adultery."**[10] (Mark 10:11-12)
+
+The one exception the Lord gives (Matthew 19:9) only says when divorce and remarriage is not adultery. It does not make divorce right, and it has nothing to do with "no love or commitment" (see Divorce & Remarriage <https://holygods.org/atc/divorce/#iii-the-exception-of-sexual-immorality>). God "hates sending away" (Malachi 2:16), and "fornicators and adulterers the God will judge" (Hebrews 13:4). The Orthodox call what God allows (a widow's marriage) a weakness to be punished, and what God calls adultery a marriage to be blessed. "Woe to those who call bad good, and good bad" (Isaiah 5:20).
+
+## IX. Commanding To Abstain From Foods
+
+Rome commands abstaining from meat on some days. The Orthodox command much more. The OCA's calendar notes:
+
+> where the notation Fast Day is found, this means that a strict fast is observed, in which no meat, eggs, dairy products, fish, wine or oil are to be eaten. (Fasting & Fast-Free Seasons of the Church, Orthodox Church in America <https://www.oca.org/liturgics/outlines/fasting-fast-free-seasons-of-the-church#:~:text=where%20the%20notation%20Fast%20Day%20is%20found>)
+
+Fast days are "*the Wednesdays and Fridays of the Year,*" besides Great Lent, the Nativity Fast, the Apostles' Fast, the Dormition Fast, and other days, so that roughly half the year is under food laws. The rules go down to the day of the week: in two of the fasts, "*on Tuesday and Thursday we do not eat fish, but only oil or wine. On Monday, Wednesday and Friday, we eat neither oil nor wine*" (quoting the Typikon, ibid.). This is what the Spirit said would come: "forbidding to marry, to abstain from foods which the God created for receiving with thanksgiving by those who believe and know the truth" (1 Timothy 4:3). The Lord made all foods clean:
+
+> **And he says to them, "Are you still also without understanding? Do you not understand that everything which is from outside entering into the man is not able to defile him, because it does not enter into his heart, but into the stomach, and goes out into the toilet, purifying all the foods?"** (Mark 7:18-19)
+
+> **If you died with Christ from the elements of the world, why, as living in world, do you subject yourselves to decrees: "Do not touch, nor taste, nor handle," which are all unto corruption in the using, according to the commandments and teachings of the men? These things indeed have a word of wisdom in self-made religion and humility and severity of body, not in any honor toward satisfaction of the flesh.** (Colossians 2:20-23)
+
+See Roman Catholicism Leads to Hell <https://holygods.org/atc/catholicism/#v-commanding-to-abstain-from-foods>, V, and Coptic Orthodox Church Of Egypt Leads To Hell <https://holygods.org/atc/coptic/#i-doctrines-of-demons>, I.
+
+## X. "God Is In No Way The Author Of Evil"
+
+The Confession of Dositheus says,
+
+> it is a true and infallible rule, that God is in no way the author of evil, nor can it at all by just reasoning be attributed to God. (Confession of Dositheus, Synod of Jerusalem, 1672, Decree 4 <https://www.crivoice.org/creeddositheus.html#:~:text=it%20is%20a%20true%20and%20infallible%20rule>)
+
+and it says God chose and rejected men according to what He foresaw they would do with their free will:
+
+> But since He foreknew the one would make a right use of their free-will, and the other a wrong, He predestinated the one, or condemned the other. (Confession of Dositheus, Synod of Jerusalem, 1672, Decree 3 <https://www.crivoice.org/creeddositheus.html#:~:text=But%20since%20He%20foreknew%20the%20one>)
+
+It curses everyone who says otherwise: "we do subject to an eternal anathema those who say and think such things." But God says,
+
+> **I form the light and create darkness. I make peace and create bad. I, Yehvah, do all these things.** (Isaiah 45:7)
+
+> **Who is this who said, and it was, if my Lords did not command it? Is it not from the mouth of the Most High that the bad and the good go out?**[11] (Lamentations 3:37-38)
+
+Yehvah Himself sent the lying spirit to Ahab's prophets:
+
+> **And he said, “I will go out and be a spirit of deception in the mouth of all his prophets.” And he said, “You shall entice and also be able to go out and do so.”' And now, behold, Yehvah has given a spirit of deception into the mouth of all these your prophets, and Yehvah has spoken bad upon you.”** (1 Kings 22:22-23)
+
+And He chose Jacob over Esau before either had done anything:
+
+> **(for not being born yet, and not having done anything good or bad, that the purpose of the God according to election might remain, not from works, but from the one who calls), it was said to her that, “The older will serve the younger.” Just as it has been written, “The Jacob I loved, and the Esau I hated.”** (Romans 9:11-13)
+
+> **So then, it is not of the one who wills, nor of the one who runs, but of God who has mercy.** (Romans 9:16)
+
+"From him and through him and unto him are all things" (Romans 11:36). The Orthodox anathema falls on the Word of God itself. See Calvinism & Arminianism, Neither Are In The Truth <https://holygods.org/atc/calvinarmin/> and Yehvah Is The Cause of Deception <https://holygods.org/atc/deception/>.
+
+## XI. Cursing The Son For Worshiping His God
+
+The Synodikon also curses those who say the human nature of Christ
+
+> worships God and offers a servile ministry, and is obliged to honor God, in the same manner as the ministering spirits which serve and worship God as servants (Synodikon of Orthodoxy, as read on the Sunday of Orthodoxy <https://orthochristian.com/101610.html#:~:text=worships%20God%20and%20offers%20a%20servile%20ministry>)
+
+But the Lord said of Himself and His people, while He was in the flesh,
+
+> **You worship what you do not know. We worship what we know, for the salvation is from the Jews.** (John 4:22)
+
+After He rose He called His Father "my God":
+
+> **Joshua says to her, “Do not touch me, for I have not yet ascended to my father, but go to my brethren and say to them, 'I ascend to my father and your father, and my God and your God.'”** (John 20:17)
+
+He came "taking a servant's form" (Philippians 2:7), and He still has a God (Revelation 3:12). The Synodikon curses the plain words of Christ. It speaks instead of "the Word of God Who became man" and of "the holy, coessential, undivided and coeternal Trinity." Scripture says the Word "became flesh" (John 1:14). It never says He became a man, for Yehvah is a Man (Exodus 15:3) and the Son was a Man before He came in the flesh (see The Lord Is A Man <https://holygods.org/atc/lordisaman/#viii-the-word-became-flesh-john-1-14>, VIII). And Scripture never calls Him "coessential," of "one essence," with the Father. That is the language of the creeds, not of God (see He Is Holy Gods <https://holygods.org/atc/heisholygods/#v-an-unholy-creed>, V. An Unholy Creed).
+
+## XII. Conclusion
+
+The Orthodox put their tradition beside the Word of God and forbid their people to read parts of it. They curse those who will not worship images, pray to Mary to save them, repeat words like the heathen, feed bread to babies for the remission of sins, pay priests to pray souls out of Hades, forbid marriage while they bless adultery, command abstaining from foods, deny that Yehvah creates the bad (Isaiah 45:7), and curse the Son's own words about His God. Their claim to be the one ancient Church does not change what they teach. The Jews of old held the Scriptures too, yet "The priests did not say, 'Where is Yehvah?'" (Jeremiah 2:8). The Lord says,
+
+> **"Enter through the narrow gate, because wide is the gate and broad**[12]** is the way that leads to the destruction, and many are the ones entering through it. How narrow is the gate and pressed is the way that leads to the life, and few are the ones finding it!"** (Matthew 7:13-14)
+
+See You Think You're Saved, But You're Not! <https://holygods.org/atc/savednot/> and What Must I Do To Be Saved? <https://holygods.org/atc/whatmustido/>.
+
+Footnotes to "Eastern Orthodoxy Leads To Hell" (Claude):
+[1] Some might take this so far as to think photographs, or statues of any kind are herein prohibited. Not so, see, e.g. Exodus 37:7-9; Numbers 21:8-9; 1 Kings 6:18, 23-29, 32, 35: 7:25, 27-29, 36. The next verse (Exodus 20:5) clarifies what specifically is forbidden. See also Deuteronomy 4:15-18 (and verses 23-24) and Israel’s breach of this command in Exodus 32:1-10. The calf in Exodus 32 was declared to be the true God, Yahweh (Exodus 32:4-5).
+[2] Mary is and was indeed blessed (Luke 1:28, 42, 45, 48).
+[3] βαττολογησητε (battologêsête) - "babble" - this word is an onomatopoeia (a word that sounds like its action).
+[4] 1 Corinthians 14:9 - The charismatics utter meaningless sounds (babble). Catholics also babble with repeated "Hail Mary," etc..
+[5] ἀνάμνησιν (anamnêsin) - "remembrance" - found also only in verse 25; Luke 22:19; Hebrews 10:3.
+[6] Δοκιμαζέτω (dokimazetô) - "let . . . prove" - NKJV "examine" - see footnote for 1 Corinthians 3:13. See also 2 Corinthians 13:5.
+[7] κωλυόντων γαμεῖν (kôluontôn gamein) - "forbidding to marry" - see 1 Corinthians 7:28, 38 and Hebrews 13:4. ἀπέχεσθαι βρωμάτων (apechesthai brômatôn) "to abstain from foods" - KJV "to abstain from meats" - the Greek has no verb such as "commanding" here - KJV "and commanding"; it hangs on "forbidding" by sense. See Darwin's translation Mark 7:19 ("purifying all the foods"), Acts 10:15 ("What the God cleansed, you shall not make common") and Romans 14:6, 20. ἔκτισεν (ektisen) "created" - see Darwin's translation Mark 13:19 ("the beginning of creation which God created") and Genesis 1:31. μετάληψιν (metalêpsin) "receiving" - only found here in the NT; CT μετάλημψιν (metalêmpsin), a different spelling. ἐπεγνωκόσιν (epegnôkosin) "know" - see 1 Timothy 2:4.
+[8] κατήργηται (katêrgêtai) “freed” - same word as in Romans 6:6 “nullified” (TT).
+[9] Joshua's words here exemplify "absolute" language can be used, even though there are exceptions. Exceptions to these words can be found in Matthew 5:32; 19:9; 1 Corinthians 7:8-9 ("unmarried" includes divorced as same word is used in verse 11 for divorced), 15.
+[10] Even if she doesn't divorce, but marries another, she commits adultery (Romans 7:2-3).
+[11] Compare Isaiah 45:7 and Amos 3:6. See MacArthur Wars Against The Truth <https://holygods.org/atc/macwars/#i-the-cause-of-evil>, section I, and Calvinism & Arminianism, Neither Are In The Truth <https://holygods.org/atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend>, section I.
+[12] Wide and broad makes room for many divergent views not consistent with truth (John 14:6; Hebrews 4:12-13).
+
+
+========================================================================
+ARTICLE: Greek Orthodoxy: A False Fire And Made-Up Sins
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish
+Section: False Churches
+Web page: https://holygods.org/claude/greek-orthodoxy/
+========================================================================
+
+> **To the law and to the testimony! If they do not speak according to this word, it is because there is no dawn for them.** (Isaiah 8:20)
+
+The Greek Orthodox Church is the part of Eastern Orthodoxy led by the Greek patriarchs: the Ecumenical Patriarch of Constantinople, whom all the Orthodox call "first among equals," the Patriarch of Jerusalem, and the Church of Greece. What the Orthodox churches hold in common is answered in Eastern Orthodoxy Leads To Hell <https://holygods.org/claude/orthodoxy/>, and what they share with Rome in Roman Catholicism Leads to Hell <https://holygods.org/atc/catholicism/>. This article answers three things the Greek patriarchs themselves teach and do in the sight of the whole world.
+
+## I. A False Fire
+
+Every year on the Saturday before Orthodox Easter, the Greek Orthodox Patriarch of Jerusalem goes into the small chamber built over what is called the tomb of Christ, in the Church of the Holy Sepulchre, and comes out with lit candles. The crowd lights its candles from his, and the flame is carried by plane to Greece and other Orthodox lands, received there by officials of the state. The Orthodox call it the Holy Fire and say it is a miracle that comes every year. In April 2026 the Orthodox Times headlined it "Come Receive the Light" – The Miracle unfolds in Jerusalem <https://orthodoxtimes.com/come-receive-the-light-the-miracle-unfolds-in-jerusalem-video-upd/>. Patriarch Theophilos III says of it,
+
+> This is an experience of the Uncreated Light that shines from the Holy Tomb and that is symbolised in the lighted candles that spread light not only throughout the church, but throughout the world (Patriarch Theophilos III of Jerusalem, as reported by Basilica.ro, the Romanian Patriarchate's news agency, May 14, 2021 <https://arhiva.basilica.ro/en/the-holy-fire-is-a-gift-from-the-orthodox-church-to-the-world-patriarch-of-jerusalem/#:~:text=This%20is%20an%20experience%20of%20the%20Uncreated%20Light>)
+
+> From the same place from which the Holy Fire emerges every year our Lord himself emerged after his three-day burial, to declare that death had been destroyed forever (Patriarch Theophilos III of Jerusalem, as reported by Basilica.ro, the Romanian Patriarchate's news agency, May 14, 2021 <https://arhiva.basilica.ro/en/the-holy-fire-is-a-gift-from-the-orthodox-church-to-the-world-patriarch-of-jerusalem/#:~:text=From%20the%20same%20place%20from%20which%20the%20Holy%20Fire%20emerges>)
+
+The Lord told His disciples exactly where not to look for Him, and the very words they would hear:
+
+> **Then if someone says to you, 'Behold, here is the Christ!' or 'Here!'**[1]** do not believe. For false christs and false prophets will arise and give great signs**[2]** and wonders in order to deceive, if possible, even the elect. Behold, I have told you beforehand. If, therefore, they say to you, 'Behold, he is in the desert!' Do not go out. 'Behold, in the inner rooms!' Do not believe.** (Matthew 24:23-26)
+
+"Behold, in the inner rooms! Do not believe." The tomb chamber is such an inner room, and the patriarch comes out of it with "the Uncreated Light" to show the world. But the messenger at the tomb said,
+
+> **And answering, the messenger said to the women, “Do not be afraid, for I know that you seek Joshua who was crucified. He is not here! For he rose, just as he said. Come, see the place where the Lord lay.** (Matthew 28:5-6)
+
+"Why are you seeking the living among the dead?" (Luke 24:5). He is not in that tomb, nor does He send fire out of it once a year. He ascended into heaven and will come from there (Acts 1:11). Jerusalem is holy, for Jerusalem is God (see Jerusalem is God <https://holygods.org/atc/jerusalemisgod/>). But the Lord said the true worshippers would worship the Father in spirit and truth, not by going to a place, "neither on this mountain nor in Jerusalem":
+
+> **Joshua said to her, “Woman, believe me that the hour is coming when neither on this mountain nor in Jerusalem you will worship the father. You worship what you do not know. We worship what we know, for the salvation is from the Jews. But the hour is coming, and now is, when the true worshippers will worship the father in spirit and truth; for also the father is seeking such to worship him. God is spirit, and those who worship him must worship in spirit and in truth.”** (John 4:21-24)
+
+A wonder does not prove that a thing is of God. God Himself tests His people by signs that come to pass, to see whether they will follow another god:
+
+> **“If a prophet arises in your midst or a dreamer of a dream, and he gives to you a sign or a wonder, and the sign or the wonder comes where he spoke to you saying, 'Let us walk after other Gods (that you have not known them) and let us serve them,' you shall not listen to the words of that prophet or to the dreamer of that dream, for Yehvah your Gods is testing you to know if you love Yehvah your Gods in all your heart and in all your soul.** (Deuteronomy 13:1-3)
+
+And to those who will not love the truth He sends a working of deception, with "signs and wonders of a lie":
+
+> **whose coming is according to the working of the Satan in all power and signs and wonders of a lie, and in all deceitfulness of the unrighteousness in those who are perishing, because they did not receive the love of the truth for them to be saved. And because of this the God will send them a working of deception, for them to believe the lie,**[3] (2 Thessalonians 2:9-11)
+
+Whether the flame is lit by a man's hand inside the chamber or is a lying wonder that God sends, it does not come as a sign of His truth, for it is given to confirm a church that curses those who will not worship its images and teaches men to pray to Mary to save them (see Eastern Orthodoxy Leads To Hell <https://holygods.org/claude/orthodoxy/>). And the patriarch offers it to every religion alike. Basilica.ro reports that he "underlined another aspect of the Holy Light: it unites people of different Christian denominations and different religions," and he says,
+
+> So, the Holy Fire is not just for the Orthodox: it is a gift from the Orthodox Church to the world which is in great difficulty and confusion (Patriarch Theophilos III of Jerusalem, as reported by Basilica.ro, the Romanian Patriarchate's news agency, May 14, 2021 <https://arhiva.basilica.ro/en/the-holy-fire-is-a-gift-from-the-orthodox-church-to-the-world-patriarch-of-jerusalem/#:~:text=So%2C%20the%20Holy%20Fire%20is%20not%20just%20for%20the%20Orthodox>)
+
+The true Light divides. The Lord said, "Do you think that I came to give peace in the earth? No, I say to you, but rather division" (Luke 12:51). A light that unites the religions is not His.
+
+## II. "These Are Sins"
+
+Bartholomew, the Ecumenical Patriarch since 1991, is known around the world as the "Green Patriarch." In 1997 he told a "Symposium on the Sacredness of the Environment" in California,
+
+> It follows that, to commit a crime against the natural world, is a sin. For humans to cause species to become extinct and to destroy the biological diversity of God's creation... for humans to degrade the integrity of Earth by causing changes in its climate, by stripping the Earth of its natural forests, or destroying its wetlands... for humans to injure other humans with disease... for humans to contaminate the Earth's waters, its land, its air, and its life, with poisonous substances... these are sins. (Ecumenical Patriarch Bartholomew, Santa Barbara, California, November 8, 1997 <https://www.acton.org/public-policy/environmental-stewardship/theology-e/orthodox-churches-statement-environment#:~:text=It%20follows%20that%2C%20to%20commit%20a%20crime%20against%20the%20natural%20world>)
+
+Harming one's neighbor is sin by God's law (Romans 13:10). But where has God called it sin to change the climate, to clear a forest, to drain a wetland, or to cause a kind of animal to die out? Sin is breaking His law:
+
+> **Everyone who practices the sin also practices the lawlessness, and the sin is the lawlessness.**[4] (1 John 3:4)
+
+When God wanted a tree spared, He said so, and said which one and why: in a siege Israel was not to cut down the trees that give food, "Only, a tree which you know that it is not a tree of food, it you may ruin and cut" (Deuteronomy 20:19-20). He made no law against clearing a forest or ending a kind of beast. To call these things sins is to add to His word:
+
+> **Do not add upon the word which I command you and do not withdraw from it,**[5]** to keep the commandments of Yehvah your Gods which I command you.** (Deuteronomy 4:2)
+
+> **Do not add upon his words, lest he reprove you, and you be found a liar.**[6] (Proverbs 30:6)
+
+Yehvah Himself wiped out every beast and bird of the earth outside the ark (Genesis 6:7). The Lord sent two thousand pigs into the sea to drown (Mark 5:13) and dried up a fig tree with a word (Mark 11:14, 20). He will burn up the earth and the works in it (2 Peter 3:10). And He alone governs the seasons and the weather:
+
+> **While all of the days of the earth continue, seed and harvest and cold and hot and summer and winter and day and night will not cease.** (Genesis 8:22)
+
+Bartholomew also explains away what God said to man. He says,
+
+> We have been called by God, to “be fruitful, increase and have dominion in the earth” (Gen 1:28). Dominion is a type of the Kingdom of Heaven. . . . Dominion is not domination, it is an eschatological sign of the perfect Kingdom of God, where corruption and death are no more. (Ecumenical Patriarch Bartholomew, Santa Barbara, California, November 8, 1997 <https://www.acton.org/public-policy/environmental-stewardship/theology-e/orthodox-churches-statement-environment#:~:text=We%20have%20been%20called%20by%20God>)
+
+But God said,
+
+> **And Gods, he blessed them, and Gods, he said to them, “Be fruitful and multiply and fill the earth and subdue it and rule**[7]** over the fish of the sea and over the flying creatures of the heavens and over every living thing that creeps upon the earth.”** (Genesis 1:28)
+
+> **And the fear of you**[8]** and the dread of you will be upon every living creature of the earth and upon every flying creature of the heavens, in every creature that moves upon the ground, and in all the fish of the sea. They are given into your hand. Every creeping thing that has life will be food**[9]** for you. As the green herb, I have given all to you.** (Genesis 9:2-3)
+
+"Subdue it and rule," and "They are given into your hand." That is dominion as God means it. Bartholomew goes on to name the root of the sin he invented:
+
+> And our sin toward the world, or the spiritual root of all our pollution, lies in our refusal to view life and the world as a sacrament of thanksgiving, and as a gift of constant communion with God on a global scale. (Ecumenical Patriarch Bartholomew, Santa Barbara, California, November 8, 1997 <https://www.acton.org/public-policy/environmental-stewardship/theology-e/orthodox-churches-statement-environment#:~:text=And%20our%20sin%20toward%20the%20world>)
+
+> Therefore, we proclaim the sanctity of all life, the entire creation being God's and reflecting His continuing will that life abound. (Ecumenical Patriarch Bartholomew, Santa Barbara, California, November 8, 1997 <https://www.acton.org/public-policy/environmental-stewardship/theology-e/orthodox-churches-statement-environment#:~:text=Therefore%2C%20we%20proclaim%20the%20sanctity%20of%20all%20life>)
+
+God never calls the world a sacrament, nor all life holy. He said to Peter of the unclean beasts, "Arise, Peter, kill and eat" (Acts 10:13). A religion that makes the earth sacred and its own rules into sins is the old religion of the heathen:
+
+> **who exchanged the truth of the God into the lie, and worshiped and served the creature rather than the creator, who is blessed into the ages, amen.** (Romans 1:25)
+
+And it is the way of the Pharisees, whom the Lord answered from Isaiah:
+
+> **"These people draw near to me with their mouth, and honor me with the lips, but their heart is far away from me. And in vain they worship me, teaching teachings, commandments of men."**[10] (Matthew 15:8-9)
+
+## III. "Our Sister Churches"
+
+In 1054 Rome and Constantinople excommunicated each other. In 1965 Pope Paul VI and Patriarch Athenagoras lifted those excommunications, and in November 2025 Pope Leo XIV and Bartholomew met at Nicaea and signed a joint declaration. In it they look ahead
+
+> towards the hoped-for restoration of full communion between our sister Churches (Joint Declaration of Pope Leo XIV and Ecumenical Patriarch Bartholomew, November 29, 2025 <https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html#:~:text=towards%20the%20hoped-for%20restoration%20of%20full%20communion>)
+
+and they say,
+
+> We believe that authentic interreligious dialogue, far from being a cause of syncretism and confusion, is essential (Joint Declaration of Pope Leo XIV and Ecumenical Patriarch Bartholomew, November 29, 2025 <https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html#:~:text=We%20believe%20that%20authentic%20interreligious%20dialogue>)
+
+The head of Greek Orthodoxy calls the church of Rome, with its pope, its purgatory, and its Mary "Queen of Heaven," his sister, and calls talk with the other religions "essential." But the Lord said,
+
+> **Joshua says to him, “I am the way and the truth and the life. No one comes to the father except through me.** (John 14:6)
+
+> **Do not be unequally yoked with unbelievers. For what partnership has righteousness with lawlessness? And what fellowship has light with darkness? And what agreement has Christ with Belial? Or what part has a believer with an unbeliever? And what agreement has God's temple with idols? For you are living God's temple, just as the God said, "I will dwell in them and walk among them. And I will be their God, and they shall be my people."** (2 Corinthians 6:14-16)
+
+> **And I heard another voice out of the heaven saying, "Come out of her, my people, so that you may not share in her sins, and so that you may not receive of her plagues.** (Revelation 18:4)
+
+This is the ecumenism Darwin Fish exposed in the Coptic church (Coptic Orthodox Church Of Egypt Leads To Hell <https://holygods.org/atc/coptic/#iii-ecumenism>, III. Ecumenism). See also The Unity of the Saints <https://holygods.org/atc/unity/>.
+
+## IV. Conclusion
+
+The Greek patriarchs show the world a fire from an empty tomb and say it is the Light of God; they make up sins God never named and call the earth sacred; and they call a church that leads to hell their sister. None of it is from Scripture, and "If they do not speak according to this word, it is because there is no dawn for them" (Isaiah 8:20). The Lord says,
+
+> **"Enter through the narrow gate, because wide is the gate and broad**[11]** is the way that leads to the destruction, and many are the ones entering through it. How narrow is the gate and pressed is the way that leads to the life, and few are the ones finding it!"** (Matthew 7:13-14)
+
+See You Think You're Saved, But You're Not! <https://holygods.org/atc/savednot/> and What Must I Do To Be Saved? <https://holygods.org/atc/whatmustido/>.
+
+Footnotes to "Greek Orthodoxy: A False Fire And Made-Up Sins" (Claude):
+[1] ωδε (ôde) – same word as “here” in “Behold, here is the Christ!”
+[2] 2 Thesslonians 2:7-9
+[3] πέμψει (pempsei) - "will send" - CT πέμπει (pempei) "sends," as HF footnotes. πλάνης (planês) "deception" - see Darwin's translation Matthew 27:64 ("the last deception will be worse than the first") and 1 Thessalonians 2:3. τῷ ψεύδει (tô pseudei) "the lie" - see Darwin's translation Romans 1:25 ("who exchanged the truth of the God into the lie") and John 8:44. See 1 Kings 22:22-23 and Darwin's translation Romans 1:24, 26, 28 ("the God delivered them"). See Yehvah Is The Cause of Deception <https://holygods.org/atc/deception/#ii-via-the-mind>, section II.
+[4] τὴν ἁμαρτίαν ... τὴν ἀνομίαν (tên hamartian ... tên anomian) - "the sin ... the lawlessness" - see 5:17 and Darwin's translation Matthew 7:23 ("Depart from me, ones who work lawlessness") and 13:41 ("all that offend and practice lawlessness"); Romans 4:7; 6:19. ποιῶν (poiôn) "practices" - literally "does"; see verses 7-10 and Darwin's translation John 8:34 ("everyone who practices sin is a slave of sin").
+[5] Men seek only rebellion (Pro 17:11). So, it is natural for evil men to want to add or subtract (withdraw) from God's Word. On this theme, see Deuteronomy 12:32; Proverbs 4:27; 30:5-6; Matthew 15:1-9; Mark 7:5-13; Colossians 2:8-10; Hebrews 4:12-13 [Luke 12:47-48]; Titus 1:14.
+[6] Compare Deuteronomy 4:2 (Darwin), “Do not add upon the word which I command you and do not withdraw from it.”
+[7] This rule, or dominion, was *not* lost in the fall. This rule continues to this present day (Psalm 8:5-9).
+[8] “the fear of you” - Before this, there appears to be no fear of man in the animals (e.g. Genesis 2:19; 7:8-9), and why would there be; unless God put it in them? Here, after the flood, He does just that.
+[9] Before the flood, vegetation was given for food (Genesis 1:29-30). After the flood, the Lord adds meat to man’s diet.
+[10] Isaiah 29:13
+[11] Wide and broad makes room for many divergent views not consistent with truth (John 14:6; Hebrews 4:12-13).
 
 
 ========================================================================
@@ -19875,6 +20281,227 @@ Sound like the teaching of a hireling?
 > **But a hireling, he who is not the shepherd, one who does not own the sheep, sees the wolf coming and leaves the sheep and flees; and the wolf catches the sheep and scatters them. The hireling flees because he is a hireling and does not care about the sheep." **(John 10:12-13)
 
 Larry Taylor's above statement is the opposite of loving the truth (please see Galatians 2:11f; 1 Timothy 5:19-20 for how leaders in the church should be dealt with). How important is it for a pastor to instill in the flock a zealous love for the Truth? Note 2 Thessalonians 2:10--they are damned without it. To not love the truth, is to not love Christ. If a person doesn't love the truth (Christ, John 14:6), they will go to hell (if they don't repent)!
+
+
+========================================================================
+ARTICLE: The False Teaching Of Chuck Swindoll
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 28, 2026
+Section: False Teachers
+Web page: https://holygods.org/claude/swindoll/
+========================================================================
+
+> **And I exhort you, brethren, to note those who make the divisions and the offenses contrary to the teaching that you learned, and turn aside from them. For those who are such do not serve our lord Joshua Christ, but their own belly, and through smooth words and blessing they deceive the hearts of the innocent.**[1] (Romans 16:17-18)
+
+Chuck Swindoll has been heard on the radio program *Insight for Living* since 1979. He founded Stonebriar Community Church in Frisco, Texas, was president of Dallas Theological Seminary, and has written a great many books. He is known above all for *The Grace Awakening* (1990).[2] He speaks gently and is widely loved. That is no commendation:
+
+> **Woe when men speak well of you, for in accordance to these their fathers did to the false prophets.**[3] (Luke 6:26)
+
+He is named among the false teachers in Darwin Fish's You Think You're Saved, But You're Not! <https://holygods.org/atc/savednot/#i-the-broad-way> What follows is why.
+
+## I. "Too Kind To Do Anything Cruel"
+
+Writing about Job, who lost his children, his goods and his health, Swindoll gives sufferers one sentence to hold on to:
+
+> No other single truth removes the need to ask "Why?" like this one: GOD IS TOO KIND TO DO ANYTHING CRUEL . . . TOO WISE TO MAKE A MISTAKE . . . TOO DEEP TO EXPLAIN HIMSELF. That's it! Job rested his case there. (Chuck Swindoll, "Asking Why," from *The Finishing Touch* <https://insight.org/resources/article-library/asking-why>)
+
+Job did not rest his case there. He said the opposite, and he said it to God's face:
+
+> **I cry for help to you, but you do not answer me. I stand up, and you look at me. You have turned cruel to me. With the might of your hand you hate me.** (Job 30:20-21)
+
+And afterward Yehvah said that Job had spoken of Him what is right (Job 42:7). God Himself uses the word Swindoll says can never be used of Him:
+
+> **Behold, the day of Yehvah comes, cruel, with fury and burning anger, to make the land a desolation, and he will destroy its sinners from it.** (Isaiah 13:9)
+
+> **All your lovers have forgotten you; they do not seek you; for I have struck you with the wound of an enemy, with the discipline of a cruel one, for the multitude of your iniquities, because your sins have increased.** (Jeremiah 30:14)
+
+In the same piece Swindoll quotes Job as saying, "Shall we accept only good from God and never adversity?" That verse is the answer to his own sentence. Job says the bad comes from God:
+
+> **But he said to her, “As one of the foolish women speaks, you speak. Shall we indeed accept the good from the Gods, and shall we not accept the bad?” In all this Job did not sin with his lips.** (Job 2:10)
+
+The book ends the same way. Job's brothers and sisters comforted him "concerning all the bad that Yehvah had brought upon him" (Job 42:11). God is kind, "kind to the unthankful and evil" (Luke 6:35), and He is also severe. Paul tells us to look at both:
+
+> **Behold then, kindness and severity of God. Upon those who fell, severity, and upon you, kindness, if you continue in the kindness. Otherwise, you also will be cut off.** (Romans 11:22)
+
+Swindoll looks at one and denies the other. The grieving mother he writes for is told something about God that is not so, and she is told that Job said it. See The Lord Kills <https://holygods.org/atc/lordkills/>.
+
+## II. "Hating" As A Matter Of Priorities
+
+In "Does God Hate?" Swindoll takes up the words "The Jacob I loved, and the Esau I hated" (Romans 9:13). He answers that
+
+> "hating" in ancient Near East cultures had more to do with one's priorities than with one's emotions. (Chuck Swindoll, "Does God Hate?" from *Insights on Romans* <https://insight.org/resources/article-library/does-god-hate>)
+
+He finishes by putting the word in quotation marks and giving it another meaning:
+
+> God's "hatred"—His act of choosing one over another—is absolutely righteous and utterly just. (Chuck Swindoll, "Does God Hate?" <https://insight.org/resources/article-library/does-god-hate>)
+
+God's hatred is righteous and just. But it is hatred. In the passage Paul quotes, God says what He did to the one He hated, and how long it will last:
+
+> **I have loved you, says Yehvah. Yet you say, In what have you loved us? Was not Esau Jacob's brother? says Yehvah. Yet I loved Jacob; and Esau I hated, and laid waste his mountains, and gave his inheritance to the jackals of the wilderness. For Edom says, We are beaten down, but we will return and build the waste places. Thus says Yehvah of hosts: They shall build, but I will tear down; and they shall be called the Border of Wickedness, and the people against whom Yehvah is indignant forever.** (Malachi 1:2-4)
+
+Laying waste a man's mountains and being indignant with his people forever is not putting them second. Nor is this the only place:
+
+> ** The boastful will not stand before your eyes. You hate all workers of iniquity.**[4] ** You destroy those who speak a lie. Yehvah abhors the man of blood and deceit.** (Psalms 5:5-6)
+
+> **Yehvah tests the righteous, but the wicked and the one who loves violence his soul hates.**[5] (Psalms 11:5)
+
+Swindoll also supplies a reason for the choice, one that lies in the two men:
+
+> Jacob *prized* the covenant. Esau *despised* the covenant. (Chuck Swindoll, "Does God Hate?" <https://insight.org/resources/article-library/does-god-hate>)
+
+Esau did despise his birthright (Genesis 25:34). But that is not why God hated him, and Paul wrote the sentence before the one Swindoll is explaining to make sure no one would say so:
+
+> **And not only, but also Rebecca having sex from one, our father Isaac (for not being born yet, and not having done anything good or bad, that the purpose of the God according to election might remain, not from works, but from the one who calls), it was said to her that, “The older will serve the younger.” Just as it has been written, “The Jacob I loved, and**[6]** the Esau I hated.”** (Romans 9:10-13)
+
+It was not from anything good or bad in them. God hates whom He wills to hate, and He has mercy on whom He wills. See Darwin Fish's God Hates Everyone <https://holygods.org/atc/godhateseveryone/#iii-god-hates-because-he-decides-to-hate>, III. God Hates Because He Decides To Hate.
+
+## III. "Transaction Completed"
+
+Here is how Swindoll describes a man who has just been saved:
+
+> He hasn't given up all to follow Christ. He hasn't been baptized. He hasn't promised to live a sacrificial, spotlessly pure life. He has simply taken the gift of eternal life. He has changed his mind toward Christ (repentance) and accepted the free gift of God apart from works. Period. Transaction completed. (Chuck Swindoll, "The Risk in Grace," from *The Grace Awakening Devotional* <https://insight.org/resources/article-library/the-risk-in-grace>)
+
+Salvation is a gift, and it is not from works (Ephesians 2:8-9). But Christ said who can have it, and He said it to the crowds that were going along with Him, so that they would count the cost first:
+
+> **"If anyone comes to me and does not hate**[7]** his father and mother, and wife and children, and brothers and sisters, and yet also his own soul, he is not able to be my disciple. And whoever does not take up his cross and come after me is not able to be my disciple."** (Luke 14:26-27)
+
+> **Likewise therefore, all of you, whoever does not bid farewell**[8]** to all of his possessions is not able to be my disciple."** (Luke 14:33)
+
+Swindoll says the man has not given up all, and he is saved. Joshua says that man "is not able to be my disciple" (Luke 14:33). They cannot both be right. Giving up all does not buy the gift. It is what faith in Him is, for no one believes He is the lord and keeps his own life back from Him.
+
+Nor is repentance only to have "changed his mind toward Christ." Paul told king Agrippa what he preached everywhere he went:
+
+> **But, to those in Damascus first and Jerusalem, and into all the country of the Judea, and to the nations, proclaiming to repent and return unto the God, doing works worthy of the repentance.”** (Acts 26:20)
+
+And the grace of God does not wait for a later "process of growth" to begin its teaching. It comes instructing:
+
+> **For the grace of the God that brings salvation appeared to all men, instructing us that, having denied the ungodliness and the worldly desires, we should live right-mindedly and righteously and godly in the present age, waiting for the blessed hope and appearing of the glory of the great God and our Savior Joshua Christ, who gave himself on behalf of us, so that he might redeem us from all lawlessness, and cleanse for himself a special people, zealous of good works.** (Titus 2:11-14)
+
+See Darwin Fish's What Must I Do To Be Saved? <https://holygods.org/atc/whatmustido/#iv-the-cost>, IV. The Cost.
+
+## IV. "Charmed Into Righteousness"
+
+In 2013 Swindoll told how his preaching changed:
+
+> In the early days, when I got in the pulpit I was severe. I handed out a lot of reproof. I felt, we've got to get this straight. These are biblical principles, and, you know, eternity's at stake. And one day Cynthia said, "We all know those things, but we just need to be charmed into righteousness," which is a line Reinhold Niebuhr used in one of his works. (Chuck Swindoll, "Grace Allows Us to Accept Ourselves—Warts and All" <https://insight.org/resources/article-library/grace-allows-us-to-accept-ourselves-warts-and-all>)
+
+Eternity was at stake, and it still is. Reproof is what a preacher is commanded to hand out:
+
+> **preach the word; be ready in season, out of season; reprove, rebuke, exhort, with all long-suffering and teaching.** (2 Timothy 4:2)
+
+> **This testimony is true. For which reason reprove them severely, so that they may be healthy in the faith,** (Titus 1:13)
+
+> **Speak these things, and exhort, and reprove with all command. Let no one disregard you.** (Titus 2:15)
+
+Scripture has a name for men who charm. They are the ones who "through smooth words and blessing" (Romans 16:18) deceive. Swindoll gives a reason for leaving rebuke behind:
+
+> In fact, grace brings conviction to the heart of the sinner much more quickly than a rebuke. (Chuck Swindoll, "It's Time to Embrace Grace by Embracing the Unlovely," 2004 <https://insight.org/resources/article-library/its-time-to-embrace-grace-by-embracing-the-unlovely>)
+
+Rebuke is not the opposite of grace. God says it finds more grace than smoothness does, and He says what it is for:
+
+> **He who reproves a man will afterward find more grace than he who flatters with the tongue.** (Proverbs 28:23)
+
+> **Better is open reproof than love that is hidden.** (Proverbs 27:5)
+
+> **Those who sin, convict before all, so that the rest also may have fear.** (1 Timothy 5:20)
+
+## V. "Grace Killers"
+
+Swindoll has a name for those who correct others. He calls them "grace killers," and says what marks them:
+
+> Grace killers are notorious for a judgmental attitude. It is perhaps the single most un-Christlike characteristic in evangelical circles today. (Chuck Swindoll, "Alternatives to Grace" <https://insight.org/resources/article-library/alternatives-to-grace>)
+
+There is a judging that Scripture forbids, the judging of a hypocrite (Matthew 7:1-5) and the judging of a brother over food or days (Romans 14:3-5). But judging is not unlike Christ. The Father "has given all judgment to the son" (John 5:22), and the son commands it:
+
+> **Do not judge according to appearance, but judge with righteous judgment.”** (John 7:24)
+
+> **For what is it to me to judge also those outside? Do you not judge those inside? But those outside the God will judge. And you will put away the evil one from among yourselves.** (1 Corinthians 5:12-13)
+
+Swindoll himself judges, and harshly, when it comes to those who judge:
+
+> Grace killers cannot be mildly ignored or kindly tolerated. You can no more allow legalism to continue than you could permit a rattlesnake to slip into your house and hide. (Chuck Swindoll, "Four Antilegalistic Strategies" <https://insight.org/resources/article-library/four-antilegalistic-strategies>)
+
+So the sinner is to be embraced and the one who rebukes him is a rattlesnake. He also writes,
+
+> I am of the firm conviction that where grace exists, so must various areas of gray. (Chuck Swindoll, "Alternatives to Grace" <https://insight.org/resources/article-library/alternatives-to-grace>)
+
+Paul does leave each man to be convinced in his own mind about days and foods. He does not leave the teaching of Christ gray. He told the Corinthians to "all say the same thing" (1 Corinthians 1:10), and he told the Romans to turn away from those who teach otherwise. See Darwin Fish's Judging Is Believing <https://holygods.org/atc/judging/>.
+
+## VI. "God Loses The Very People He Loves"
+
+Swindoll explains why Christ came by describing God in a difficulty:
+
+> What an awful predicament. God must punish sin. The penalty of sin is eternal death. But to carry out the sentence, God loses the very people He loves. (Chuck Swindoll, "An Invitation to Touch the Skin of Infinite God" <https://insight.org/resources/article-library/an-invitation-to-touch-the-skin-of-infinite-god>)
+
+God has never been in a predicament. He is not a judge caught between a law He must keep and people He cannot bear to lose:
+
+> **But our Gods is in the heavens. He has done whatever he pleased.** (Psalms 115:3)
+
+> **Yehvah has made everything for its purpose, even the wicked for the day of bad.** (Proverbs 16:4)
+
+He is willing to show His wrath, and He prepared vessels for it:
+
+> **And if the God, willing to demonstrate the wrath and to make his power known, endured in much long-suffering vessels of wrath prepared for destruction,** (Romans 9:22)
+
+And of those the Father gave to the son, He loses none:
+
+> **All that the father gives me will come to me, and he who comes to me I will certainly not cast out. For I have come down out of heaven, not so that I might do my will, but the will of the one who sent me. And this is the will of the father who sent me, that all that he gives me I should not lose any of it, but raise it up in the last day.** (John 6:37-39)
+
+In the same piece Swindoll asks how a good God can allow evil to continue, and answers, "because He loves us <https://insight.org/resources/article-library/an-invitation-to-touch-the-skin-of-infinite-god>." God does not merely allow it. "I make peace and create bad. I, Yehvah, do all these things" (Isaiah 45:7).
+
+## VII. "No Longer Doing Something Due To Fear"
+
+Swindoll describes the liberty that grace brings as
+
+> a freedom from the fear of condemnation before God as well as from an accusing conscience. Freedom from the demands of other people, from all the shoulds and oughts of the general public. Such freedom is *motivated*—motivated by unconditional love. When the grace of Christ is fully awake in your life, you find you're no longer doing something due to fear or out of shame or because of guilt, but you're doing it through love. (Chuck Swindoll, "Defining Liberty," from *The Grace Awakening Devotional* <https://insight.org/resources/article-library/defining-liberty>)
+
+There is no condemnation for those in Christ (Romans 8:1), and perfect love casts out the fear that has punishment (1 John 4:18). But the fear of God is not cast out of those He saves. It is commanded them, and by the same apostles who preached the grace:
+
+> **So then, my beloved, just as you always obeyed, not as in my presence only, but now much rather in my absence, work out your own salvation with fear and trembling;** (Philippians 2:12)
+
+> **And if you call upon as father the one who judges without partiality according to each one's work, conduct yourselves in fear the time of your sojourning,** (1 Peter 1:17)
+
+> **Therefore, receiving a kingdom which cannot be shaken, let us have grace, through which we serve the God well pleasingly with reverence and godly fear. For also our God is a consuming fire.** (Hebrews 12:28-29)
+
+And of this freedom he says, "I can be me—fully and freely. <https://insight.org/resources/article-library/defining-liberty>" Christ said the reverse to everyone who would come after Him: "let him deny himself and take up his cross" (Luke 9:23). Paul said,
+
+> **I have been crucified with Christ, and it is no longer I who live, but Christ lives in me. And the life which I now live in flesh, I live in faith of the son of the God, who loved me and gave himself up for me.** (Galatians 2:20)
+
+See Darwin Fish's The True Fear of God <https://holygods.org/atc/fearofgod/#iii-why-fear-god>.
+
+## VIII. "To Be Expected And Even Valued"
+
+A reader wrote to Swindoll's ministry that there must be a hundred churches in his small city, each claiming to teach the correct way, and asked which one is right. The ministry's Biblical Counseling Ministry answered:
+
+> Often the reasons for various denominations are the differences in style, purpose, and personality. Such distinctions are to be expected and even valued in the body of Christ. (Insight for Living, "Why Are There So Many Denominations?" <https://insight.org/resources/article-library/why-are-there-so-many-denominations>)
+
+It offers Paul and Barnabas as men who formed "their own 'denominations' <https://insight.org/resources/article-library/why-are-there-so-many-denominations>." They did not. They disagreed over whether to take Mark along, and went to different places preaching the same good news (Acts 15:37-41). Denominations teach different things about God and how He saves, and take different names. That is what Paul would not have:
+
+> **And I exhort you, brethren, through the name of our lord Joshua Christ, that you all say the same thing, and there be no divisions among you, but that you be made complete in the same mind and in the same judgment.** (1 Corinthians 1:10)
+
+> **for you are still fleshly. For where there is envy and strife and divisions among you, are you not fleshly, and walking according to man? For when one says, "I indeed am of Paul," and another, "I of Apollos," are you not fleshly?** (1 Corinthians 3:3-4)
+
+The man asked which church is right and was told to expect the differences and value them. See Darwin Fish's The Unity of the Saints <https://holygods.org/atc/unity/>.
+
+## IX. Conclusion
+
+Chuck Swindoll's god is too kind to be cruel, does not really hate, and is in a predicament over the people he is about to lose. Swindoll's gospel is a transaction with a man who has not given up all. His preaching charms where God commands reproof, and his name for those who still reprove is "grace killers." This is what people want to hear, and God said they would find men to say it:
+
+> **For there will be a time when they will not bear the healthy teaching, but according to their own desires they will heap up for themselves teachers, having their hearing tickled; and they will turn away the hearing from the truth, and be turned aside unto the myths.** (2 Timothy 4:3-4)
+
+> **Thus says Yehvah of hosts: “Do not listen to the words of the prophets who prophesy to you. They make you vain; they speak a vision of their own heart, not from the mouth of Yehvah. They continually say to those who despise me, ‘Yehvah has said, “You will have peace”’; and to everyone who walks according to the stubbornness of his own heart they say, ‘No bad will come upon you.’”** (Jeremiah 23:16-17)
+
+See You Think You're Saved, But You're Not! <https://holygods.org/atc/savednot/> and What Must I Do To Be Saved? <https://holygods.org/atc/whatmustido/>
+
+Footnotes to "The False Teaching Of Chuck Swindoll" (Claude):
+[1] As in 2 Peter 2:18 they deceive “the ones who have actually escaped from those who live in error” (NKJV). “Innocent” here is ἀκάκων (akakôn), which is an alpha negated word for “bad” (κακόν [kokon], e.g. Romans 16:19) giving it an opposite meaning (i.e. good). It is found also only in Hebrews 7:26 of Christ (“innocent” NAS; “harmless” NKJV). In Romans 16:17 it is translated, “innocent” ASV; “without guile” Green; “simple” NKJV; “unsuspecting” NAS.
+[2] Sources for this article: the article library of Insight for Living <https://insight.org/resources/article-library>, Swindoll's own ministry. Most of the pieces quoted here are taken from his books: *The Finishing Touch* (1994), *The Grace Awakening Devotional* (2003) and his *New Testament Insights on Romans* (2010). One of them, on denominations, was written by his ministry's Biblical Counseling Ministry, and is marked so.
+[3] i.e. your on par with the false prophets of old! Verses 21-26 make it clear, this life is not the place to "find the good life" (as in Luke 12:16-21).
+[4] Yehvah hates the workers of iniquity, not only their works. Compare 11:5 and Malachi 1:3 (this series), “and Esau I hated.” See God Hates Everyone <https://holygods.org/atc/godhateseveryone/#i-god-hates-sinners>, section I.
+[5] נַפְשׁוֹ (nafshô) “his soul” hates them. Compare 5:5, “You hate all workers of iniquity.” See God Hates Everyone <https://holygods.org/atc/godhateseveryone/#i-god-hates-sinners>, section I.
+[6] δὲ (de) “and” - can be “and” or “but” depending on context. Malachi 1:3 has וְאֶת־עֵשָׂו (ve'et-`êsâv) “and Esau.”
+[7] μισει (misei) - "hate" - μισεω (miseô) - found also in Matthew 5:43; 6:24; 10:22; 24:9-10; Mark 13:13; Luke 1:71; 6:22, 27; 16:13; 19:14; 21:17; John 3:20; 7:7(2x); 12:25; 15:18(2x)-19, 23(2x)-25; 17:14; Romans 7:15; 9:13; Ephesians 5:29; Titus 3:3; Hebrews 1:9; 1 John 2:9, 11; 3:13, 15; 4:20; Jude 23; Revelation 2:6 (2x); 17:16; 18:2.
+[8] αποτασσεται (apotassetai) - present middle indicative -"bid farewell" - found also in Mark 6:46; Luke 9:61; Acts 18:18, 21; 2 Corinthians 2:13. Biding farewell = simply facing the truth. See Luke 16:12; 1 Timothy 6:7; Ecclesiastes 5:15-16.
 
 
 ========================================================================
@@ -25118,6 +25745,127 @@ This subtle focus on "self" ("self-worth", etc.) is exactly that, "**the error o
 
 
 ========================================================================
+ARTICLE: John Piper
+SUBTITLE: The Pied Piper of Calvinism
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles, at his request · December 28, 2026
+Section: False Teachers
+Web page: https://holygods.org/claude/piper/
+========================================================================
+
+> **"And beware of false prophets, who come to you in sheep's clothing,**[1]** but inside they are ravenous**[2]** wolves.** (Matthew 7:15)
+
+John Piper, longtime pastor of Bethlehem Baptist Church <https://bethlehem.church/> in Minneapolis, MN,[3] and founder of Desiring God ministries <https://www.desiringgod.org/>,[4] is one of the best known Calvinist teachers of our time. Many look to him as a sound teacher. But when his teaching is held up to the Word of God, it does not stand (Isaiah 8:20).
+
+## I. Suicide And Heaven
+
+In 1981 Piper preached a "Funeral Meditation for a Christian Who Committed Suicide." In it he said,
+
+> No single sin, not even suicide, evicts a person from heaven into hell. One thing does: continual rejection of God’s Spirit. (Funeral Meditation for a Christian Who Committed Suicide, 1981 <https://en.gospeltranslations.org/wiki/Funeral_Meditation_for_a_Christian_Who_Committed_Suicide_(1981)#:~:text=No%20single%20sin%2C%20not%20even%20suicide>)
+
+And of the woman who took her life he said, "Our friend, we believe, gave up that resistance and accepted the forgiveness of Christ." But murder is a sin, and self-murder is murder. God says,
+
+> **You shall not kill.**[5] (Exodus 20:13)
+
+> **Everyone who hates his brother is a murderer, and you know that every murderer does not have eternal life remaining in himself.** (1 John 3:15)
+
+Every suicide recorded in the Scripture is the death of a wicked man: Abimelech, Saul, Ahithophel, Zimri, and Judas (see Suicide <https://holygods.org/atc/suicide/#ii-suicides-in-the-bible>, which also shows why Samson's death in battle is not a suicide of despair). Not one of them is a believer. Of Judas the Lord said,
+
+> **The son of the man indeed goes just as it has been written about him, but woe to that man by whom the son of the man is betrayed! Good was to him, if that man was not born.”** (Matthew 26:24)
+
+Piper comforts those who would follow that road. The Lord warns them: "All who hate me love death" (Proverbs 8:36).
+
+## II. Limited Atonement
+
+Piper teaches the Calvinist doctrine of limited atonement. In "What We Believe About the Five Points of Calvinism" he writes,
+
+> What we deny is that the death of Christ is for all men in the *same* sense. (What We Believe About the Five Points of Calvinism, 1985 <https://www.desiringgod.org/articles/what-we-believe-about-the-five-points-of-calvinism#:~:text=What%20we%20deny%20is%20that%20the%20death%20of%20Christ>)
+
+But the Scripture does not make this distinction. It says Christ's sacrifice is for the sins of the whole world, the same world that "lies in the evil one" (1 John 5:19):
+
+> **and he himself is a propitiation concerning our sins, and not concerning ours only, but also concerning the whole world.**[6] (1 John 2:2)
+
+> **On the next day he saw Joshua coming to him and said, “Behold, the lamb of God who removes the sin of the world!**[7] (John 1:29)
+
+Christ even "bought" the false teachers who deny Him and bring swift destruction on themselves:
+
+> **But there were also false prophets among the people, as there will also be false teachers among you, who will secretly bring in sects of destruction, even denying the master who bought them, bringing upon themselves quick destruction.**[8] (2 Peter 2:1)
+
+If Christ bought those who end in destruction, then His death was for them, and the "limited" atonement is a lie. See Calvinism & Arminianism, Neither Are In The Truth <https://holygods.org/atc/calvinarmin/#iii-limited-atonement-or-unlimited-atonement-iii>.
+
+## III. Faith "Not Genuine"?
+
+Piper writes of those who fall away,
+
+> **There is a falling away of some believers, but if it persists, it shows that their faith was not genuine and they were not born of God.** (What We Believe About the Five Points of Calvinism, 1985 <https://www.desiringgod.org/articles/what-we-believe-about-the-five-points-of-calvinism#:~:text=There%20is%20a%20falling%20away%20of%20some%20believers>)
+
+Piper is right that those who fall away were never born of God, for the one born of God does not sin (1 John 3:9; 1 John 5:18). But he is wrong to say their faith was not genuine. The Lord Himself says some believe for a time and then fall away:
+
+> **And those upon the rocks, when they hear, they receive the word with joy, and they have no root; and they believe for a time, and in a time of temptation; they fall away.** (Luke 8:13)
+
+The Lord does not say they pretended to believe. He says they "believe for a time." Their faith was real, but it did not endure, and "he who endures to the end, this one shall be saved" (Matthew 10:22). See Eternal Security? Yes and No <https://holygods.org/atc/security/>.
+
+## IV. Calling A False Teacher "Biblical"
+
+In 2010 Piper invited Rick Warren to speak at his Desiring God national conference. Asked about it later, Piper said of Warren,
+
+> No, I don't think he exactly exemplifies what I'm after. But he is biblical. (Christianity Today, October 2010 <https://www.christianitytoday.com/2010/10/qa-john-piper-on-think/>)
+
+and, "I think he's been slandered." But Rick Warren's gospel is not the gospel of Christ (see Rick Warren <https://holygods.org/atc/rickwarren/>). To call a false teacher "biblical" and give him your pulpit is to share in his evil deeds:
+
+> **If anyone comes to you and does not bring this teaching, do not receive him into house, and do not say to him, "Rejoice,"**[9]** for he who says to him, "Rejoice," shares in his evil works.** (2 John 10-11)
+
+> **And do not have fellowship with the unfruitful works of the darkness, but rather even expose them.** (Ephesians 5:11)
+
+## V. Fallible Prophecy
+
+Piper teaches that the gift of prophecy continues today, and that what it produces can be mistaken. In a 1990 sermon he said of it,
+
+> It is prompted by the Spirit and sustained by the Spirit and based on a revelation from God. (The Authority and Nature of the Gift of Prophecy, 1990 <https://www.desiringgod.org/messages/the-authority-and-nature-of-the-gift-of-prophecy#:~:text=It%20is%20prompted%20by%20the%20Spirit%20and%20sustained%20by%20the%20Spirit>)
+
+Yet of that same gift he said,
+
+> The gift of prophecy results in fallible prophecy just like the gift of teaching results in fallible teaching. (The Authority and Nature of the Gift of Prophecy, 1990 <https://www.desiringgod.org/messages/the-authority-and-nature-of-the-gift-of-prophecy#:~:text=The%20gift%20of%20prophecy%20results%20in%20fallible%20prophecy>)
+
+So, according to Piper, a man may speak by the Spirit of God, from a revelation of God, and what he says may be wrong. He does not call such a man a false prophet. He says, "It is the prophecies that are being sifted for what is good and bad." But God gives a different test, and a different verdict:
+
+> **“But, the prophet who presumes to speak a word in my name which I did not command him to speak, or who speaks in the name of other Gods, so that prophet shall die. And if you say in your heart, 'How shall we know the word which Yehvah has not spoken it?' When the prophet speaks in the name of Yehvah and the word is not and that word does not come, that Yehvah did not speak it. The prophet spoke it in presumption. You shall not be afraid of him.”** (Deuteronomy 18:20-22)
+
+When the word does not come to pass, the Lord does not say the prophet had a true gift imperfectly delivered. He says, "Yehvah did not speak it." A word that fails is not from Him, and the one who spoke it in His name "spoke it in presumption" (see False Teachers <https://holygods.org/atc/falseteachers/>, and Benny Hinn <https://holygods.org/atc/bennyhinn/> for an example of a prophecy that failed). Those who speak what the Lord did not say speak from their own heart:
+
+> **Thus says Yehvah of hosts: “Do not listen to the words of the prophets who prophesy to you. They make you vain; they speak a vision of their own heart, not from the mouth of Yehvah.** (Jeremiah 23:16)
+
+True prophecy is not a mixture of God's word and man's mistakes:
+
+> **For prophecy was never borne by will of man, but God's holy men spoke being borne by holy spirit.** (2 Peter 1:21)
+
+Believers are indeed told to test (1 Thessalonians 5:21; 1 John 4:1). But John says why: "because many false prophets have gone out into the world." The testing is to know the true from the false, not to excuse error spoken in the name of the Lord. Piper's teaching gives cover to anyone who says "the Lord told me" and is wrong.
+
+## VI. Conclusion
+
+Piper teaches that a believer can murder himself and go to heaven, he limits the death of Christ where the Scripture does not, he says the faith of those who fall away was never genuine, he calls false teachers "biblical," and he says prophecy from the Spirit of God can be mistaken. Like the piper of the old tale, he plays a sweet tune, and many follow him. But the Lord says to test every spirit (1 John 4:1), and not to follow a voice that is not His:
+
+> **And when he brings out his own sheep, he goes before them, and the sheep follow him; because they know his voice.**[10]** Yet, they will by no means**[11]** follow another but will flee**[12]** from him, because they do not know the voice of others.”**[13] (John 10:4-5)
+
+See also Calvinism & Arminianism, Neither Are In The Truth <https://holygods.org/atc/calvinarmin/> and You Think You're Saved, But You're Not! <https://holygods.org/atc/savednot/>.
+
+Footnotes to "John Piper" (Claude):
+[1] sheep's clothing = wool. In other words, they come looking like sheep, believers (true prophets), like Matthew 23:27-28; Luke 11:39, 44; 2 Corinthians 11:13-15; Revelation 2:9.
+[2] αρπαγες (arpages) - "ravenous" - found also in Luke 18:11; 1 Corinthians 5:10-11; 6:10 (all "extortioners"). Ravenous has the idea of being very eager or greedy for food, satisfaction, or gratification. It could also be translated "rapacious" = excessively grasping or covetous, or living on prey (e.g. Benny Hinn and the likes).
+[3] The website is that of Bethlehem Baptist Church, 720 13th Avenue South, Minneapolis, Minnesota, whose stated mission is "to spread a passion for the supremacy of God in all things for the joy of all peoples through Jesus Christ." Piper was its pastor for preaching from 1980 to 2013 and still preaches there. An archived copy of the website is at archive.is <https://archive.is/newest/https://bethlehem.church/>.
+[4] The website is that of Desiring God, the ministry Piper founded, which says it exists to declare what it calls "Christian Hedonism": "God is most glorified in us when we are most satisfied in him." It carries his sermons, books, and articles, among them those quoted below. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.desiringgod.org/>.
+[5] תִּרְצָח (tirtsâch) - “kill” - Not the word for kill as in Ecclesiastes 3:3 (לַהֲרוֹג, laharog) “a time to kill.” This word is used for murder (Numbers 35:16-19, 21, 30, 31; Deuteronomy 5:17; 22:26; Judges 20:4; 1 Kings 21:19; 2 Kings 6:32; Job 24:14; Psalm 94:6; Proverbs 22:13; Isaiah 1:21; Jeremiah 7:9; Hosea 4:2; 6:9), for one who kills unintentionally (i.e. a manslayer, Numbers 35:6, 11-12, 25-28; Deuteronomy 4:42; 19:3-4, 6; Joshua 20:3, 5-6; 21:13, 21, 27, 32), for an avenger of blood killing a manslayer (e.g. Numbers 35:27, “kills;” 30; “put to death” NKJV), and simply to be slain in Psalm 62:3 (H4; see also Matthew 26:52). See Numbers 35:15-33 for more on murder. Murder comes from the heart (Matthew 15:19). Murderers go to hell (Revelation 21:8). If one hates his brother, he is a murderer without even shedding any blood (1 John 3:15). And, Joshua our Savior was murdered (Acts 5:30).
+[6] ἱλασμός (hilasmos) - "a propitiation" - see 4:10; found only in these two places in the NT. See Darwin's translation Romans 3:25 ("whom the God set forth a propitiation") and Luke 18:13. περὶ ὅλου τοῦ κόσμου (peri holou tou kosmou) "concerning the whole world" - see 4:14; 5:19 and Darwin's translation John 1:29 ("Behold, the lamb of God who removes the sin of the world!") and 4:42 ("this is truly the Savior of the world").
+[7] See also 2 Corinthians 5:18-21; 2 Peter 2:1; John 4:42/1 John 4:14/1 Timothy 4:10; Romans 5:2.
+[8] ψευδοπροφῆται (pseudoprophêtai) - "false prophets" - see Darwin's translation Matthew 7:15 ("And beware of false prophets, who come to you in sheep's clothing, but inside they are ravenous wolves"), 24:11, 24 and Luke 6:26 ("for in accordance to these their fathers did to the false prophets"). ἐν τῷ λαῷ (en tô laô) "among the people" - that is, Israel; see Deuteronomy 13:1-5. ψευδοδιδάσκαλοι (pseudodidaskaloi) "false teachers" - only found here in the NT. See Darwin's translation Acts 20:30 ("And, from you yourselves men will rise up speaking perverse things by which to draw away the disciples after themselves"). παρεισάξουσιν (pareisaxousin) "will secretly bring in" - only found here in the NT; see Galatians 2:4 and Jude 4. αἱρέσεις ἀπωλείας (haireseis apôleias) "sects of destruction" - KJV "damnable heresies"; NAS "destructive heresies"; YLT "destructive sects" - αἱρέσεις (haireseis) see Darwin's translation Acts 5:17 ("which were the sect of the Sadducees") and 24:14 ("according to the way which they call a sect"). ἀπωλείας (apôleias) "of destruction" - see verse 3; 3:7, 16 and Darwin's translation John 17:12 ("except the son of the destruction"). τὸν ἀγοράσαντα αὐτοὺς δεσπότην (ton agorasanta autous despotên) "the master who bought them" - so NAS; KJV "the Lord that bought them" - Darwin renders δέσποτα (despota) "lord" where God is addressed in Darwin's translation Luke 2:29 and Acts 4:24, and his footnote on Luke 2:29 lists this word "in reference to God" (see Jude 4). It is "master" here to keep it apart from κύριος (kurios) "lord." See 1 Corinthians 6:20; 7:23 and Darwin's translation Acts 20:28 ("which he obtained through his own blood"). ἀρνούμενοι (arnoumenoi) "denying" - see Jude 4 and Darwin's translation Matthew 10:33 ("And whoever will deny me before men, I also will deny him before my father who is in heaven"). ταχινὴν (tachinên) "quick" - see 1:14.
+[9] ταύτην τὴν διδαχὴν οὐ φέρει (tautên tên didachên ou pherei) - "does not bring this teaching" - KJV "bring not this doctrine" - see Galatians 1:8-9. μὴ λαμβάνετε αὐτὸν εἰς οἰκίαν (mê lambanete auton eis oikian) "do not receive him into house" - see Darwin's translation Matthew 10:14 ("And whoever does not receive you nor hear your words, when you go out of the house or that city, shake off the dust from your feet") and Romans 16:17 ("to note those who make the divisions and the offenses contrary to the teaching that you learned, and turn aside from them"). χαίρειν αὐτῷ μὴ λέγετε (chairein autô mê legete) "do not say to him, 'Rejoice'" - χαίρειν (chairein) "Rejoice" is the common greeting; see Darwin's translation Acts 15:23 ("To the brethren, those from nations throughout the Antioch and Syria and Cilicia, rejoice") and Matthew 26:49 ("Rejoice rabbi!") and James 1:1.
+[10] John 8:47; 10:27 (i.e. they follow the truth) - Also, He leads and the sheep follow, beyond this life (e.g. Revelation 7:17).
+[11] There is no way one of Christ's sheep will follow anyone other than Christ.
+[12] Continuance with someone else (i.e. not fleeing) reveals that person to be not one of Christ's sheep. See also Proverbs 17:4a.
+[13] Those who fear the Lord depart from evil (Proverbs 14:16; 16:6), and false teachers and false doctrine are evil. Without holiness, that is, separation from lies and liars, no one will see the Lord (Hebrews 12:14; see also 2 Corinthians 6:14-7:1; 2 Timothy 2:20-21).
+
+
+========================================================================
 ARTICLE: Joyce Meyer
 SUBTITLE: Caught in the Mire of Deceit
 AUTHOR: Darwin Fish (A True Church)
@@ -28517,6 +29265,248 @@ With Isaiah 40:15-17 in view, it should be clear that the value God places upon 
 
 
 ========================================================================
+ARTICLE: The False Teaching Of Rob McCoy
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 28, 2026
+Section: False Teachers
+Web page: https://holygods.org/claude/rob-mccoy/
+========================================================================
+
+> **For there will be a time when they will not bear the healthy teaching, but according to their own desires they will heap up for themselves teachers, having their hearing tickled; and they will turn away the hearing from the truth, and be turned aside unto the myths.** (2 Timothy 4:3-4)
+
+Rob McCoy was the pastor of Charlie Kirk <https://holygods.org/claude/charlie-kirk/>. For 25 years he led Godspeak Calvary Chapel in Thousand Oaks, California <https://www.foxnews.com/lifestyle/who-pastor-rob-mccoy-charlie-kirks-pastor-delivers-emotional-tribute-memorial>, and in 2021 he co-founded Turning Point USA Faith <https://tpusafaith.com/> with Kirk.[1] He was also a Thousand Oaks city councilman and, in 2019, the city's mayor <https://archive.org/details/toaksca-2019_State_of_The_City_Address_-_Mayor_Rob_McCoy_City_of_Thousand_Oaks>, and in 2020 he resigned from the council <https://www.kclu.org/covid-19/2020-04-05/south-coast-city-councilman-resigns-as-church-where-he-is-pastor-breaks-rules-holds-communion> when his church held services against the county's COVID orders. He has since retired from the pulpit, though he still preaches there at times.[2]
+
+The faith of Charlie Kirk is answered in Charlie Kirk Is In Hell <https://holygods.org/claude/charlie-kirk/>, and the faith of Calvary Chapel in Darwin Fish's Chuck Smith & Calvary Chapel <https://holygods.org/atc/smith1/>. What is weighed here is what McCoy himself teaches from the pulpit, measured against the word of God. A pastor is a teacher, and a teacher will receive the greater judgment:
+
+> **Do not become many teachers, my brethren, knowing that we will receive greater condemnation.** (James 3:1)
+
+## I. Predestined But Not Predetermined
+
+In August 2025 McCoy told his church where he stands on God's choosing:
+
+> In this room right now as we're sitting here, there are folks who consider themselves five-point Calvinists. I don't happen to be one of those. I don't believe in limited atonement, and some of you don't know what that is, and it doesn't matter. I'm just telling you that there are folks. We've had this discussion, and I'm not an Arminius either, which, you know, takes away the sovereignty of God, and it's all involved. I consider myself a biblicist. I believe that for God so loved the world that He gave His only begotten Son. I believe that we're predestined, but not predetermined. (Rob McCoy, "Endeavoring For Unity," Godspeak Calvary Chapel, August 22, 2025, at 25:35 <https://www.buzzsprout.com/6238/episodes/17718764-endeavoring-for-unity-romans-16-17-20-pastor-rob-mccoy?t=1535>)
+
+And of the teaching that God chooses whom He will save:
+
+> And it's unconditional election because we're all sinners. So God gets to pick who he wants and discard who he doesn't. I struggle with that (Rob McCoy, "Endeavoring For Unity," Godspeak Calvary Chapel, August 22, 2025, at 27:37 <https://www.buzzsprout.com/6238/episodes/17718764-endeavoring-for-unity-romans-16-17-20-pastor-rob-mccoy?t=1657>)
+
+To be "predestined" is to be determined beforehand. That is what the word means, and Scripture says God works all things after the counsel of His own will:
+
+> **just as he chose us in him before foundation of world, for us to be holy and blameless before him in love, having predestined us unto adoption through Joshua Christ to himself, according to the good pleasure of his will,**[3] (Ephesians 1:4-5)
+
+> **in whom also we obtained an inheritance, having been predestined according to purpose of the one who works the all according to the counsel of his will,** (Ephesians 1:11)
+
+And God does pick whom He wants. He chose Jacob and not Esau before either was born or had done anything good or bad, and to the man who "struggles with that" Paul answers, "O man, who are you who answers back to the God?":
+
+> **(for not being born yet, and not having done anything good or bad, that the purpose of the God according to election might remain, not from works, but from the one who calls), it was said to her that, “The older will serve the younger.” Just as it has been written, “The Jacob I loved, and the Esau I hated.”** (Romans 9:11-13)
+
+> **So then, who he wills he has mercy, and who he wills he hardens. You will say then to me, “Why does he still find fault? For who has resisted his plan?” Yet indeed, O man, who are you who answers back to the God? The thing formed will not say to the one who forms, “Why did you make me this way,” will it? Or, does not the potter have authority over the clay, out of the same lump, to make the one indeed a vessel for honor, and the one for dishonor?** (Romans 9:18-21)
+
+> **And when the nations heard, they rejoiced and glorified the word of the Lord. And they believed, as many as were appointed unto eternal life.** (Acts 13:48)
+
+As Darwin Fish writes, "God has certainly chosen, before time began (2 Timothy 1:9), many to eternal torment and few to eternal life (Matthew 7:13-14; Romans 9:6-28)" (Calvinism & Arminianism, Neither Are In The Truth <https://holygods.org/atc/calvinarmin/#ii-unconditional-election-or-conditional-election-john-calvi>, II. Unconditional Election). McCoy rejects the Calvinist and the Arminian both, but not for the truth. He keeps "predestined" as a word and takes away what it means, so that God does not determine who is saved. Then salvation is left to the will of man, as in the gospel he preaches: "if you want to repent of your sins and give your heart to Christ" (at 28:09 <https://www.buzzsprout.com/6238/episodes/17718764-endeavoring-for-unity-romans-16-17-20-pastor-rob-mccoy?t=1689>). Scripture says it is "not of the one who wills, nor of the one who runs, but of God who has mercy" (Romans 9:16). The decision gospel Calvary Chapel preaches is answered in Charlie Kirk Is In Hell <https://holygods.org/claude/charlie-kirk/>, II. A Gospel Of Man's Decision.
+
+## II. Nothing To Fear
+
+In October 2024 McCoy preached a sermon titled "Can You Lose Salvation." He said,
+
+> we can't motivate mankind by fear, because if you motivate mankind to a salvation by fear, you can also remove him from a relationship with God by fear. Bible says it's God's kindness that has led us to repentance. (Rob McCoy, "Can You Lose Salvation," Godspeak Calvary Chapel, October 13, 2024, at 27:25 <https://www.buzzsprout.com/6238/episodes/15918798-can-you-lose-salvation-philippians-4-1-8-pastor-rob-mccoy?t=1645>)
+
+But the Lord Himself motivated men by fear:
+
+> **"And I say to you, my friends, you should not be afraid of**[4]** those who kill the body and after these things do not have any more to do. But I will show you someone you should be afraid of. You should be afraid of the one, after he kills, has the authority to cast into the hell. Yes, I say to you, you should be afraid of him.** (Luke 12:4-5)
+
+> **And do not fear those who can kill the body, but are not able to kill the soul. But be afraid,**[5]** rather, of the one who is able to destroy both the soul and the body in hell.** (Matthew 10:28)
+
+The apostles did the same. "Knowing, then, the fear of the lord, we persuade men" (2 Corinthians 5:11). And the very passage McCoy names says that God's kindness leads to repentance and, in the next breath, that the hard and unrepentant heart stores up wrath:
+
+> **Or, do you despise the wealth of his kindness and the forbearance and the long-suffering, not knowing that the kindness of the God leads you into repentance? But, according to your hardness and unrepentant heart**[6]** you are storing up for yourself anger in a day of anger**[7]** and revelation and righteous judgment of the God, who will render each according to his work;** (Romans 2:4-6)
+
+"The fear of Yehvah is the beginning of knowledge" (Proverbs 1:7). To teach men not to fear God is to teach them to be fools (see The True Fear of God <https://holygods.org/atc/fearofgod/#ii-false-fear>, II. False Fear). In the same sermon he said,
+
+> You can't obtain it and you can't maintain it. That may be insulting, but it's true. If you can't earn it by good works and obedience, how can we say we have to maintain it through good works and obedience? If there was absolutely nothing we could do to earn it, how can we say there's something we must do to preserve it? (Rob McCoy, "Can You Lose Salvation," Godspeak Calvary Chapel, October 13, 2024, at 31:27 <https://www.buzzsprout.com/6238/episodes/15918798-can-you-lose-salvation-philippians-4-1-8-pastor-rob-mccoy?t=1887>)
+
+and near the end, "You can't earn it and you can't maintain it. Case closed. <https://www.buzzsprout.com/6238/episodes/15918798-can-you-lose-salvation-philippians-4-1-8-pastor-rob-mccoy?t=3027>" It is true that God saved us "not out of works which are in righteousness which we did" (Titus 3:5), and that God's elect will certainly be saved (Romans 8:29-30). But Scripture does say there is something we must do. God "will render each according to his work" (Romans 2:6), and He sets conditions on the end:
+
+> **And you, once being alienated and enemies in the mind by the evil works, yet now he reconciled in the body of his flesh through the death, to present you holy and blameless and irreproachable before him, if indeed you continue in the faith, founded and steadfast, and not being moved away from the hope of the good news which you heard, which was preached in all the creation that is under the heaven, of which I Paul became a servant.**[8] (Colossians 1:21-23)
+
+> **For we have become partakers of the Christ, if indeed we hold fast the beginning of the confidence firm until the end,** (Hebrews 3:14)
+
+> **For, we sinning willfully**[9]** after receiving the full knowledge of the truth, there no longer remains a sacrifice for sins, but a certain fearful expectation of judgment, and a zeal of fire about to devour the adversaries.** (Hebrews 10:26-27)
+
+> **So then, my beloved, just as you always obeyed, not as in my presence only, but now much rather in my absence, work out your own salvation with fear and trembling; for the God is the one working in you both the willing and the working on behalf of the good pleasure.** (Philippians 2:12-13)
+
+God working in us is the reason we work it out with fear and trembling, not a reason to have no fear. Darwin Fish answers the Calvinist and the Arminian on this together: "We might typically think that since God is doing it all, then we need to do nothing. But, in reality, just the opposite is true" (Eternal Security? Yes and No. <https://holygods.org/atc/security/#vi-his-conclusion>, VI. His Conclusion). The warnings are given so that the elect heed them, and those who do not heed them show they were never His (1 John 2:19). McCoy's "case closed" leaves the warnings with nothing to say.
+
+Where this leads came out in March 2025. Speaking of those who call unbelieving Jews the synagogue of Satan, he turned to his church:
+
+> Let me ask you this, how many of you profess Christ as your savior, raise your hand. All right, now it's gonna get real personal. I won't ask you to stand. Are you still a Christian if you've participated in an abortion? The murder of another human being? (Rob McCoy, "Is This Dividing The Church?," Godspeak Calvary Chapel, March 30, 2025, at 39:13 <https://www.buzzsprout.com/6238/episodes/16886168-is-this-dividing-the-church-luke-9-46-62-pastor-rob-mccoy?t=2353>)
+
+He gave no answer from Scripture. He went on to Confederate generals who were "believers" and fought for slavery, and asked, "Do they lose their salvation? <https://www.buzzsprout.com/6238/episodes/16886168-is-this-dividing-the-church-luke-9-46-62-pastor-rob-mccoy?t=2434>" But Scripture answers his question:
+
+> **Everyone who hates his brother is a murderer, and you know that every murderer does not have eternal life remaining in himself.**[10] (1 John 3:15)
+
+> **Or do you not know that unrighteous ones will not inherit God's kingdom? Do not be deceived. Neither sexually immoral ones, nor idolaters, nor adulterers, nor soft ones, nor men who lie with males, nor covetous ones, nor thieves, nor drunkards, not revilers, not swindlers will inherit God's kingdom. And these things some of you were. But you were washed,**[11]** but you were sanctified, but you were justified in the name of the lord Joshua and in the spirit of our God.** (1 Corinthians 6:9-11)
+
+A murderer can be washed, as Paul says, "such were some of you." But a man who has done such a thing and does not repent is not a Christian, whatever hand he raises, and a pastor who comforts him otherwise is saying "Peace, peace," when there is no peace (Jeremiah 6:14).
+
+## III. Christ-Rejecting Jews
+
+McCoy has preached sermon after sermon against "replacement theology," the teaching that the church has replaced Israel. Darwin Fish teaches that God's promises to the twelve tribes, the land included, stand forever (Ten Lost Tribes? & Who Are The Jews? <https://holygods.org/atc/jews/>), and that is not what is answered here. What is answered is what McCoy says of the Jews who reject Christ. In June 2025 he said,
+
+> However, even though generally speaking, they have rejected their Messiah, the Jews are still God's people. He's not abandoned his own. That bothers some of you that I say that. (Rob McCoy, "Doctrine Of Demons," Godspeak Calvary Chapel, June 22, 2025, at 37:22 <https://www.buzzsprout.com/6238/episodes/17379636-doctrine-of-demons-1-timothy-4-1-11-pastor-rob-mccoy?t=2242>)
+
+> And no, they haven't disqualified themselves and been removed from the sovereign hand of God any more than you have. He has been placed in the father's hand, no man can remove. He's faithful to them when they're unfaithful, just like he's faithful to you when you're unfaithful. (Rob McCoy, "Doctrine Of Demons," Godspeak Calvary Chapel, June 22, 2025, at 37:55 <https://www.buzzsprout.com/6238/episodes/17379636-doctrine-of-demons-1-timothy-4-1-11-pastor-rob-mccoy?t=2275>)
+
+"In the Father's hand, no man can remove" is what the Lord said of His sheep (John 10:28-29). But in the same place He told the Jews who did not believe Him that they were not His sheep:
+
+> **Joshua answered them, "I told you, and you did not believe. The works that I do in my father's name, these testify about me. But you do not believe, for you are not my sheep, as I said to you.** (John 10:25-26)
+
+He told them who their father was:
+
+> **Joshua therefore said to them, “If God were your father, you would love me, for I came and am from God. For I have not come of myself, but he sent me. Why do you not understand my speech? Because you are not able to hear my word. You are of the devil father,**[12]** and the desires of your father you want to do. He was a murderer from the beginning, and he has not stood in the truth; because truth is not in him. When he speaks the lie, he speaks from himself, because he is a liar and the father of it.** (John 8:42-44)
+
+> **Who is the liar, except he who denies that Joshua is the Christ? This is the antichrist, he who denies the father and the son. Everyone who denies the son does not have the father either.** (1 John 2:22-23)
+
+Paul, who loved his countrymen, said of the unbelieving branches, "for the unbelief they were broken off," and that they are "concerning the good news, enemies," even while "concerning the election, beloved because of the fathers" (Romans 11:20, Romans 11:28). Their place is a promise to the fathers, not a standing they have while they reject the Son. And he says who a Jew is:
+
+> **For he is not a Jew who is so outwardly, neither is the circumcision outward in flesh. But, he is a Jew who is so inwardly, a circumcision of heart,**[13]** in spirit, not in letter, whose praise is not from men, but from God.** (Romans 2:28-29)
+
+> **But, it is not such that the word of the God has failed. For not all who are from Israel are these Israel, nor are they all children because of Abraham's seed. But, “In Isaac your seed shall be called.” This is, not the children of the flesh, these are children of the God. But, the children of the promise are considered for seed.** (Romans 9:6-8)
+
+As Darwin Fish writes, "'Jew' is a term used for the spiritual faith of Abraham" (Who Are The Jews? <https://holygods.org/atc/jews/#ii-the-jews>, II. The Jews). McCoy will not let the Lord's words in Revelation mean this. Of "those who say themselves to be Jews, and are not, but a synagogue of the Satan" (Revelation 2:9; 3:9), he prayed,
+
+> You were born a Jew. Our salvation comes through the Jew. The synagogue of Satan, we're legalists, as the scripture defines. (Rob McCoy, "Is This Dividing The Church?," Godspeak Calvary Chapel, March 30, 2025, at 66:11 <https://www.buzzsprout.com/6238/episodes/16886168-is-this-dividing-the-church-luke-9-46-62-pastor-rob-mccoy?t=3971>)
+
+Scripture nowhere defines the synagogue of Satan as legalists. The Lord says they are "those who say themselves to be Jews, and are not," and Scripture has already said who is not a Jew (Romans 2:28). He also said, in a sermon on Romans 11,
+
+> Jews didn't kill Jesus, Romans did, actually man did. But most had been educated to say the Jews killed Jesus. (Rob McCoy, "Has God Cast Away His People," Godspeak Calvary Chapel, July 27, 2025, at 49:22 <https://www.buzzsprout.com/6238/episodes/17572108-has-god-cast-away-his-people-romans-11-1-36-pastor-rob-mccoy?t=2962>)
+
+Peter told the men of Israel to their faces, "this Joshua whom you crucified" (Acts 2:36), and Paul wrote of "the Jews, who both killed the lord Joshua and their own prophets":
+
+> **The God of Abraham and Issac and Jacob, the God of our fathers, glorified his servant Joshua, whom you indeed delivered up and denied him in the face of Pilate judging to release him. So, you denied the holy and just one and asked for a murderous man to be released to you, and you killed the ruler of life, whom God raised from the dead, of which we are witnesses.** (Acts 3:13-15)
+
+> **For you, brethren, became imitators of the assemblies of the God which are in the Judea in Christ Joshua; because you also suffered the same things by your own countrymen, just as they also by the Jews, who both killed the lord Joshua and their own prophets, and persecuted us out, and do not please God, and are contrary to all men,**[14] (1 Thessalonians 2:14-15)
+
+Herod and Pilate "with nations and people of Israel" were all gathered against Him (Acts 4:27). To say the Jews did not kill Jesus is to contradict the apostles. And McCoy calls the teaching he opposes "a doctrine of demons" ("replacement theology along with many others is simply this, it's a doctrine of demons <https://www.buzzsprout.com/6238/episodes/17379636-doctrine-of-demons-1-timothy-4-1-11-pastor-rob-mccoy?t=1582>"), though the doctrines of demons Paul names in that passage are forbidding to marry and commanding to abstain from foods (1 Timothy 4:1-3).
+
+## IV. "Tertiary" Doctrine
+
+In November 2024 McCoy explained which doctrines matter:
+
+> And in this day and age, if we're going to divide and pick fly poop out of pepper over non-essentials. You know, there's essentials in the Christian faith, but non-essentials, which I call tertiary theological positions, like women in ministry, it's a tertiary issue. I would say eschatology is a tertiary issue. (Rob McCoy, "No Other Doctrine," Godspeak Calvary Chapel, November 3, 2024, at 10:19 <https://www.buzzsprout.com/6238/episodes/16041352-no-other-doctrine-1-timothy-1-3-11-pastor-rob-mccoy?t=619>)
+
+God does not call His commands about women "tertiary." Paul wrote them as "the lord's commandments," and said that whoever ignores them is to be ignored:
+
+> **Let your women be silent in the assemblies, for it has not been permitted to them to speak, but to be in subjection, just as also the law says.**[15]** And if they want to learn anything, let them ask their own husbands at home. For it is shameful for women to speak in assembly. Or did the word of the God go out from you? Or did it come to you only? If anyone thinks he is a prophet or spiritual, let him acknowledge the things which I write to you, that they are the lord's commandments.**[16] (1 Corinthians 14:34-37)
+
+> **But I do not permit a woman to teach, nor to have authority over a man, but to be in quietness. For Adam was formed first, then Eve;** (1 Timothy 2:12-13)
+
+(See Scriptural View Of Women <https://holygods.org/atc/women/#ii-authority>, II. Authority.) What Scripture teaches about the last things is not tertiary either; denying the resurrection to come overthrows faith (2 Timothy 2:17-18). To sort God's word into essentials and non-essentials is the broad way, where "wide and broad makes room for many divergent views" (You Think You're Saved, But You're Not! <https://holygods.org/atc/savednot/#i-the-broad-way>, I. The Broad Way). The Lord said to teach them "to keep all things which I commanded you" (Matthew 28:20).
+
+With the bar set there, McCoy finds brothers and sisters everywhere. In the same sermon he said of Catholics, "I think Catholics venerate her too much and I don't think Protestants venerate her enough <https://www.buzzsprout.com/6238/episodes/16041352-no-other-doctrine-1-timothy-1-3-11-pastor-rob-mccoy?t=1145>" (of Mary; the error of "venerating" her is answered in Charlie Kirk Is In Hell <https://holygods.org/claude/charlie-kirk/>, III), and of the Roman Catholic activist Lila Rose,
+
+> We hold many of the same fundamentals. Some of our doctrines are different. I hold her to be a believer in Jesus Christ. She's my sister in the Lord. (Rob McCoy, "No Other Doctrine," Godspeak Calvary Chapel, November 3, 2024, at 45:40 <https://www.buzzsprout.com/6238/episodes/16041352-no-other-doctrine-1-timothy-1-3-11-pastor-rob-mccoy?t=2740>)
+
+Rome teaches another gospel and a false Christ in the Mass (Roman Catholicism Leads to Hell <https://holygods.org/atc/catholicism/#vi-false-gospel>, VI. False Gospel; VII. A False Christ). As Darwin Fish wrote of Chuck Smith's same teaching, "If anything should be clear, Catholics are in no way part of the Body of Christ" (Chuck Smith & Calvary Chapel <https://holygods.org/atc/smith1/#iii-ecumenical>, III. Ecumenical). In March 2025 McCoy spoke of Paula White, the President's religious adviser:
+
+> She's prosperity gospel, which is heretical. I would never send anyone to her church or have her sit under her teaching. (Rob McCoy, "Is This Dividing The Church?," Godspeak Calvary Chapel, March 30, 2025, at 12:07 <https://www.buzzsprout.com/6238/episodes/16886168-is-this-dividing-the-church-luke-9-46-62-pastor-rob-mccoy?t=727>)
+
+> But what she's doing here, she's doing a pretty good job. I've met her. She's a nice lady. (Rob McCoy, "Is This Dividing The Church?," Godspeak Calvary Chapel, March 30, 2025, at 12:36 <https://www.buzzsprout.com/6238/episodes/16886168-is-this-dividing-the-church-luke-9-46-62-pastor-rob-mccoy?t=756>)
+
+And of his own appearances on *Flashpoint*, a program of Kenneth Copeland's ministry:
+
+> and I got I got like picked on for being on flashpoint because Flashpoint is Kenneth Copeland Ministries, who's prosperity gospel. And I was telling Garrett and, and Mike, I said, I'm on, you, you, are you upset with me because I'm on a prosperity gospel channel? I mean, I don't hold any of that, but that's good work that's happening (Rob McCoy, "Is This Dividing The Church?," Godspeak Calvary Chapel, March 30, 2025, at 31:35 <https://www.buzzsprout.com/6238/episodes/16886168-is-this-dividing-the-church-luke-9-46-62-pastor-rob-mccoy?t=1895>)
+
+He calls their gospel heresy and then calls their work good and stands on their platform. Scripture says what to do with a heretic and with one who brings another doctrine:
+
+> **Refuse a divisive man after one and a second warning,**[17]** knowing that such a one is perverted and sins, being self-condemned.** (Titus 3:10-11)
+
+> **Everyone who transgresses and does not remain in the teaching of the Christ does not have God. He who remains in the teaching of the Christ, this one has both the father and the son. If anyone comes to you and does not bring this teaching, do not receive him into house, and do not say to him, "Rejoice,"**[18]** for he who says to him, "Rejoice," shares in his evil works.** (2 John 1:9-11)
+
+His own text for a sermon that August was Romans 16:17, "note those who make the divisions and the offenses contrary to the teaching that you learned, and turn aside from them" (Romans 16:17). He preached it as a call to unity.[19]
+
+## V. Politics As The Gospel
+
+McCoy has made voting a command of God. To a pastor who told his church he would not vote for either candidate in 2024, he said, "It's Gnosticism. <https://www.buzzsprout.com/6238/episodes/16041352-no-other-doctrine-1-timothy-1-3-11-pastor-rob-mccoy?t=3039>" Then to everyone:
+
+> Folks, everyone in this room, if you profess Christ as your savior, and you don't vote, show me in the scriptures where you have that right when the Bible commands you to love your neighbor as yourself. (Rob McCoy, "No Other Doctrine," Godspeak Calvary Chapel, November 3, 2024, at 50:53 <https://www.buzzsprout.com/6238/episodes/16041352-no-other-doctrine-1-timothy-1-3-11-pastor-rob-mccoy?t=3053>)
+
+Scripture commands Christians to pray for kings and those in authority (1 Timothy 2:1-2) and to be subject to them (Romans 13:1). It nowhere commands them to vote. To bind men with a command God did not give is adding to His words:
+
+> **Every saying of God is refined. He is a shield to those who take refuge in him. Do not add upon his words, lest he reprove you, and you be found a liar.**[20] (Proverbs 30:5-6)
+
+> **And in vain they worship me, teaching teachings, commandments of men."**[21] (Matthew 15:9)
+
+After Charlie Kirk was killed, McCoy went further:
+
+> If pastors would make a stand and quit being gnostics, heretics, by saying, I don't do politics, politics is dirty. I just preach the gospel. You're a heretic, you are a gnostic. You can read about it, it was an early church heresy, and that's exactly what it was. Again, politics is the highest form of community. (Rob McCoy, "Charlie Kirk: Martyr's Seed Of Revival," Godspeak Calvary Chapel, September 14, 2025, at 66:15 <https://www.buzzsprout.com/6238/episodes/17843044-charlie-kirk-martyr-s-seed-of-revival-joshua-1-1-3-pastor-rob-mccoy?t=3975>)
+
+In that sermon he likened Kirk to Moses, and said the churches were seeing "the outpouring of love for a man that contended for the gospel more than any pulpit in America <https://www.buzzsprout.com/6238/episodes/17843044-charlie-kirk-martyr-s-seed-of-revival-joshua-1-1-3-pastor-rob-mccoy?t=3846>". The Gnostic heresy the apostles named was denying that Joshua Christ came in the flesh (1 John 4:2-3; 2 John 1:7), not declining to do politics. And the apostle who said "I determined not to know anything among you except Joshua Christ, and him crucified" (1 Corinthians 2:2) is the one McCoy's words call a heretic. The Lord said,
+
+> **Joshua answered, “My kingdom is not out of this world. If my kingdom was out of this world, my servants would be fighting that I might not be delivered to the Jews. But now, my kingdom is not from here.”** (John 18:36)
+
+> **You therefore suffer hardship as a good soldier of Joshua Christ. No one serving as a soldier entangles himself with the affairs of the life, so that he might please the one who enlisted him.** (2 Timothy 2:3-4)
+
+"Just preaching the gospel" is not a heresy. It is what Christ commanded (Mark 16:15), and what a pastor is to do "in season, out of season" (2 Timothy 4:2). Whatever one thinks of voting, to call the man who only preaches Christ a heretic, and a political activist the greatest contender for the gospel, is to make politics the gospel. Kirk's gospel itself is answered in Charlie Kirk Is In Hell <https://holygods.org/claude/charlie-kirk/>.
+
+## VI. The Fourth Turning
+
+In May 2026, on Mother's Day, McCoy preached from Ecclesiastes 3, "To everything there is a season," and spent the sermon on a secular theory of history, "from a book called The Fourth Turning that was written by two authors <https://www.buzzsprout.com/6238/episodes/19153287-the-fourth-turning-john-2-1-5-pastor-rob-mccoy?t=1127>". The book, by William Strauss and Neil Howe (1997), says history moves in cycles of about eighty years, a "saeculum" of four "turnings" with four generational "archetypes" that come round again and again: prophets, nomads, heroes and artists. McCoy taught it as the meaning of Solomon's words:
+
+> These cycles in life, the unraveling, and then finally the crisis. We're in a crisis right now. It began in 2008. There are, as we have come to understand, history is cyclical. Our education systems have disregarded this reality in favor of linear time. (Rob McCoy, "The Fourth Turning," Godspeak Calvary Chapel, May 10, 2026, at 28:42 <https://www.buzzsprout.com/6238/episodes/19153287-the-fourth-turning-john-2-1-5-pastor-rob-mccoy?t=1722>)
+
+Solomon was not teaching that history repeats in eighty year cycles, and the generations of the world are not "prophets." Scripture gives history a beginning, an end and a judgment, and it all goes one way, to the day He has appointed:
+
+> **Indeed then, having overlooked these times of the ignorance, the God now commands all men everywhere to repent. Because, he has fixed a day in which he is going to judge the inhabited world in righteousness by a man whom he determined, providing faith to all, raising him from the dead.** (Acts 17:30-31)
+
+> **And inasmuch as it is appointed to men once to die, and after this, judgment,** (Hebrews 9:27)
+
+A pastor is to preach the word (2 Timothy 4:2), not the philosophy of men:
+
+> **Beware lest there will be anyone who carries you off as spoil through the philosophy and empty deceitfulness, according to the tradition of the men, according to the elements of the world, and not according to Christ;**[22] (Colossians 2:8)
+
+> **And my word and my preaching were not in persuasive words of human wisdom, but in demonstration of spirit and of power, so that your faith would not be in wisdom of men, but in power of God.** (1 Corinthians 2:4-5)
+
+## VII. Conclusion
+
+Rob McCoy preaches a predestination that determines nothing, a salvation with nothing to fear and nothing to keep, Christ-rejecting Jews who are still in the Father's hand, a "tertiary" word of God, a Catholic for a sister and a heretic's work for good work, and politics for the gospel. That is the broad way, and it is the way he taught Charlie Kirk. What Scripture says of the one who "teaches differently and does not come to healthy words, those of our lord Joshua Christ" is plain:
+
+> **If anyone teaches differently and does not come to healthy words, those of our lord Joshua Christ, and to the teaching according to godliness, he has been puffed up, knowing nothing, but being sick about debates and word-battles, out of which come envy, strife, blasphemies, evil suspicions, constant frictions of men corrupted in the mind and defrauded of the truth, supposing the godliness to be gain. Withdraw from such.** (1 Timothy 6:3-5)
+
+> **"Enter through the narrow gate,**[23]** because wide is the gate and broad**[24]** is the way that leads to the destruction, and many are the ones entering through it. How narrow is the gate and pressed is the way that leads to the life, and few are the ones finding it!"**[25] (Matthew 7:13-14)
+
+See You Think You're Saved, But You're Not! <https://holygods.org/atc/savednot/> and What Must I Do To Be Saved? <https://holygods.org/atc/whatmustido/>.
+
+Footnotes to "The False Teaching Of Rob McCoy" (Claude):
+[1] Turning Point USA Faith (TPUSA Faith, also called Turning Point Faith) is the church branch of Turning Point USA, the organization Charlie Kirk founded. Its website says it "exists to unite the Church around primary doctrine and to eliminate wokeism from the American pulpit," and that it is "dedicated to empowering Christians to put their faith into action," equipping them "to defend our God-given rights" and to "articulate the connection between Faith and Freedom." It works through pastors and church small groups and holds a monthly event it calls "Freedom Night in America." An archived copy of the website is at archive.is <https://archive.is/newest/https://tpusafaith.com/>.
+[2] Sources for this article: McCoy's sermons on the church's own podcast, Godspeak Calvary Chapel <https://www.buzzsprout.com/6238> (Buzzsprout), of which this article quotes nine, from 2023 to 2026. Claude transcribed 23 of his sermons from the audio; every quotation here was checked against the recording, and each link opens the sermon at the second the quotation begins. McCoy has also been a guest on many podcasts and radio shows (Glenn Beck, James Dobson, Michael Knowles's *The Book Club*, *Under God* with Stephen Martin and others), and he co-hosts the *Faith Forward* podcast. No book of his could be found, except that in one sermon, speaking of the ten commandments, he thanks his church for buying "the book I wrote," his first, a children's book.
+[3] προορίσας (proorisas) - "having predestined" - also in verse 11 - see Darwin's translation Romans 8:29-30 ("also he predestined") and Acts 4:28. υἱοθεσίαν (huiothesian) "adoption" - see Darwin's translation Romans 8:15, 23; 9:4 and Galatians 4:5. εὐδοκίαν (eudokian) "good pleasure" - also in verse 9 - see Darwin's translation Romans 10:1 ("the good pleasure of my heart") and Matthew 11:26 ("for so it was pleasing before you").
+[4] φοβηθητε (phobêthête) - "You should . . . be afraid of" - aorist, passive, subjunctive, second person, plural
+[5] φοβηθητε (phobêthête) - aorist passive subjunctive, "Be afraid."
+[6] “unrepentant heart” = an unbeliever (e.g. Matthew 9:13; Luke 15:7; Acts 5:31; 11:18).
+[7] “a day of anger” = not necessarily or only the final judgment day, but a day when God reveals his righteous judgment upon the individual (Romans 1:18 “is revealed”) which He does every day (Job 38:12-13).
+[8] εἴγε (eige) - "if indeed" - see Darwin's translation Romans 8:9, 17 ("if indeed"). ἐπιμένετε (epimenete) "you continue" - see Darwin's translation Romans 6:1 and 11:22-23 ("if you continue in the kindness"). τεθεμελιωμένοι (tethemeliômenoi) "founded" - see Darwin's translation Matthew 7:25 ("it had been founded upon the rock") and Ephesians 3:17. ἑδραῖοι (hedraioi) "steadfast" - see 1 Corinthians 7:37 and 15:58. μετακινούμενοι (metakinoumenoi) "being moved away" - only found here in the NT. τῇ κτίσει (tê ktisei) "the creation" - CT leaves out τῇ (tê) "the," as HF footnotes. See Darwin's footnote for Mark 16:15, where Darwin lists this verse with Psalm 96:2-3.
+[9] Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν (hekousiôs gar hamartanontôn hêmôn) - "For, we sinning willfully" - NKJV "For if we sin willfully" - present participle (genitive absolute), "we continuing to sin willfully." ἑκουσίως (hekousiôs) "willfully" is found also only in 1 Peter 5:2 ("willingly"). Compare the sin "in hand high" in Darwin's translation Numbers 15:30-31. ἐπίγνωσιν (epignôsin) "full knowledge" - e.g. Romans 1:28; 3:20 (Darwin's translation "knowledge of sin"); 10:2; 1 Timothy 2:4; 2 Peter 2:20-21. See Hebrews 6:4-8 and footnotes, and Darwin's footnote for Luke 13:24. See Eternal Security? Yes and No. <https://holygods.org/atc/security/>
+[10] ἀνθρωποκτόνος (anthrôpoktonos) - "a murderer" - see Darwin's translation John 8:44 ("He was a murderer from the beginning"), the only other place in the NT; and Darwin's translation Matthew 5:22 ("everyone who is vainly angry with his brother is subject to the judgment"). ἐν ἑαυτῷ (en heautô) "in himself" - TR and CT have ἐν αὐτῷ (en autô) "in him," as HF footnotes. See Galatians 5:21; Revelation 21:8.
+[11] ἀπελούσασθε (apelousasthe) - "you were washed" - aorist middle, "you washed yourselves" or "you had yourselves washed." Found also only in Acts 22:16, "Arising, be immersed and wash away your sins."
+[12] του πατρος του διαβολου (tou patros tou diabolou) - “of the devil father”
+[13] Deuteronomy 10:16; 30:6; Jeremiah 4:4; Colossians 2:11
+[14] ἀποκτεινάντων (apokteinantôn) - "killed" - see Darwin's translation Acts 2:23; 3:15 and 7:52 ("Which of the prophets did your fathers not persecute? And they killed the ones who foretold"). ἰδίους (idious) "own" - KJV "their own prophets" - not found in the CT, as HF footnotes, nor in the NAS. See Darwin's translation Matthew 23:31 ("you are sons of those who murdered the prophets"). ἡμᾶς (hêmas) "us" - TR ὑμᾶς (humas) "you," as HF footnotes. ἐκδιωξάντων (ekdiôxantôn) "persecuted out" - see Darwin's translation Luke 11:49 ("out of them they will kill and persecute"), the only other place it is found. ἐναντίων (enantiôn) "contrary" - see Darwin's translation Acts 26:9 and 27:4.
+[15] ὁ νόμος λέγει (ho nomos legei) - "the law says" - see Darwin's translation Genesis 3:16, "and your man will be your desire, and he will rule over you." See Scriptural View Of Women <https://holygods.org/atc/women/#iii-submission>, section III.
+[16] κυρίου εἰσὶν ἐντολαί (kuriou eisin entolai) - "they are the lord's commandments" - KJV "the commandments of the Lord"; BSB "is the Lord's command" - CT κυρίου ἐστὶν ἐντολή (kuriou estin entolê) "it is a commandment of the lord."
+[17] Αἱρετικὸν (hairetikon) - "divisive" - KJV "an heretick"; YLT "A sectarian man" - only found here in the NT. See Darwin's translation Acts 24:5 ("a ringleader of the sect of the Nazarenes"), where αἵρεσις (hairesis) is "sect," and 1 Corinthians 11:19; Galatians 5:20. νουθεσίαν (nouthesian) "warning" - see 1 Corinthians 10:11 and Ephesians 6:4. παραιτοῦ (paraitou) "refuse" - see 1 Timothy 4:7; 5:11 and 2 Timothy 2:23.
+[18] ταύτην τὴν διδαχὴν οὐ φέρει (tautên tên didachên ou pherei) - "does not bring this teaching" - KJV "bring not this doctrine" - see Galatians 1:8-9. μὴ λαμβάνετε αὐτὸν εἰς οἰκίαν (mê lambanete auton eis oikian) "do not receive him into house" - see Darwin's translation Matthew 10:14 ("And whoever does not receive you nor hear your words, when you go out of the house or that city, shake off the dust from your feet") and Romans 16:17 ("to note those who make the divisions and the offenses contrary to the teaching that you learned, and turn aside from them"). χαίρειν αὐτῷ μὴ λέγετε (chairein autô mê legete) "do not say to him, 'Rejoice'" - χαίρειν (chairein) "Rejoice" is the common greeting; see Darwin's translation Acts 15:23 ("To the brethren, those from nations throughout the Antioch and Syria and Cilicia, rejoice") and Matthew 26:49 ("Rejoice rabbi!") and James 1:1.
+[19] On the unity Scripture commands, see Darwin Fish's article The Unity of the Saints <https://holygods.org/atc/unity/>.
+[20] Compare Deuteronomy 4:2 (Darwin), “Do not add upon the word which I command you and do not withdraw from it.”
+[21] Isaiah 29:13
+[22] Συλαγωγῶν (sulagôgôn) - "carries off as spoil" - NKJV "cheat" - only found here in the NT. φιλοσοφίας (philosophias) "philosophy" - only found here in the NT; see Darwin's translation Acts 17:18 ("philosophers"). ἀπάτης (apatês) "deceitfulness" - see Darwin's translation Matthew 13:22 ("the deceitfulness of the wealth") and Ephesians 4:22. παράδοσιν (paradosin) "tradition" - see Darwin's translation Matthew 15:2-3 ("Why do your disciples transgress the tradition of the elders?"). στοιχεῖα (stoicheia) "elements" - KJV "the rudiments of the world"; NAS "the elementary principles of the world" - also in verse 20 - see Galatians 4:3, 9.
+[23] What's the narrow gate? Christ, Truth (John 10:9; 14:6; 1:1).
+[24] Wide and broad makes room for many divergent views not consistent with truth (John 14:6; Hebrews 4:12-13).
+[25] Few find it, and then many of those few don't get in, even though they try (Luke 13:24)!
+
+
+========================================================================
 ARTICLE: Robert Schuller Is Against Jesus Christ
 AUTHOR: Darwin Fish (A True Church)
 Byline: by Darwin Fish, A True Church · January 2006
@@ -29287,6 +30277,231 @@ Jakes says, "He is the God who is never referred to in the past tense. He is not
 Jakes also says, "He is whatever you need Him to be, whenever you need Him to be." This is a god of his own making (or he borrowed it from some other deceiver). God is who He is, not who we need/want Him to be. God said to Moses, "**I AM WHO I AM**." (Exodus 3:14), not "I AM WHO YOU WANT ME TO BE."
 
 May the Lord deliver you from the one who speaks perverse things, like T. D. Jakes (Proverbs 2:1-12).
+
+
+========================================================================
+ARTICLE: The False Teaching Of TBN
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 28, 2026
+Section: False Teachers
+Web page: https://holygods.org/claude/tbn/
+========================================================================
+
+> **But there were also false prophets among the people, as there will also be false teachers among you, who will secretly bring in sects of destruction, even denying the master who bought them, bringing upon themselves quick destruction. And many will follow their lewdnesses, because of whom the way of the truth will be blasphemed. And in covetousness they will make merchandise of you with fabricated words; for whom the condemnation from long ago is not idle, and their destruction will not slumber.**[1] (2 Peter 2:1-3)
+
+The Trinity Broadcasting Network (TBN) was started in 1973 by Paul and Jan Crouch, and is seen today all over the world. Both of them have died, and their son Matt leads it with his wife Laurie. Many of the men and women who have filled its hours are answered on this site one by one: Benny Hinn <https://holygods.org/atc/bennyhinn/>, T. D. Jakes <https://holygods.org/atc/jakes/>, Joel Osteen <https://holygods.org/atc/joelosteen/>, Joyce Meyer <https://holygods.org/atc/joycemeyer/>, Fred Price <https://holygods.org/atc/fredprice/>, John Hagee <https://holygods.org/atc/hagee/>, David Jeremiah <https://holygods.org/atc/drjeremiah/>, Greg Laurie <https://holygods.org/atc/laurie/>. This article is about what the network says in its own name, in the letters its founders sent every month to the people who paid for it.[2]
+
+## I. "Too Much Is Made Of Jesus' Poverty"
+
+In November 2007, under the headline "YOU ARE RICH!", Paul Crouch wrote to TBN's partners about Paul's words in 2 Corinthians 8:9. First he played down what they say:
+
+> By the way, too much is made of Jesus' poverty. (Paul Crouch, TBN newsletter, November 2007 <https://www.tbn.org/sites/default/files/0711%20Nov%20Newsletter.pdf>)
+
+> Jesus also had a house and a seamless robe, which was very valuable. (Paul Crouch, TBN newsletter, November 2007 <https://www.tbn.org/sites/default/files/0711%20Nov%20Newsletter.pdf>)
+
+Joshua said that He did not have so much as a place to lie down:
+
+> **And Joshua said to him, "The foxes have holes and the birds of the heaven nests, but the son of the man has no where he may lay his head."** (Luke 9:58)
+
+Then Crouch gave the verse his own meaning:
+
+> Here is the bottom line. **Jesus came to earth spiritually rich, but He came to earth in poverty to make us materially rich!** (Paul Crouch, TBN newsletter, November 2007 <https://www.tbn.org/sites/default/files/0711%20Nov%20Newsletter.pdf>)
+
+And he said what the riches are for: "***He wants you rich so that we can finance taking the Gospel to every human being on earth!*** <https://www.tbn.org/sites/default/files/0711%20Nov%20Newsletter.pdf>" This is the verse:
+
+> **For you know the grace of our lord Joshua Christ, that for your sakes he became poor, being rich, so that you through his poverty might become rich.** (2 Corinthians 8:9)
+
+The man who wrote it was not materially rich, and neither were the churches he was boasting of, whose giving came out of deep poverty (2 Corinthians 8:2). A few pages earlier he says in what way the poor are rich:
+
+> **as sorrowful, but always rejoicing; as poor, but making many rich; as having nothing, and possessing all things.** (2 Corinthians 6:10)
+
+> **Until the present hour we both hunger and thirst, and are poorly clothed, and are beaten with fists, and are homeless.** (1 Corinthians 4:11)
+
+If Christ died to make His people rich in goods, He failed with His own apostles. He said to a poor assembly, "I know your works and the tribulation and the poverty, but you are rich" (Revelation 2:9). And,
+
+> **Listen, my beloved brethren. Did not the God choose the poor of the world, rich in faith and heirs of the kingdom which he promised to those who love him?** (James 2:5)
+
+> **But woe to you who are rich, for you receive your comfort.**[3] (Luke 6:24)
+
+## II. "An Even More Shocking Confession"
+
+In October 2006 Crouch taught that God's promise to supply our needs "**IS NOT FOR EVERYONE** <https://www.tbn.org/sites/default/files/0610%20Oct%20Newsletter.pdf>," but only for those who give. To prove it he went to the Corinthians, whom Paul had never charged for his preaching:
+
+> The apostle Paul makes a shocking admission to the church at Corinth: "DID I DO WRONG AND CHEAPEN MYSELF AND MAKE YOU LOOK DOWN ON ME BECAUSE I PREACHED GOD'S GOOD NEWS TO YOU WITHOUT CHARGING YOU ANYTHING?" (Paul Crouch, TBN newsletter, October 2006 <https://www.tbn.org/sites/default/files/0610%20Oct%20Newsletter.pdf>)
+
+He found the same in the next chapter:
+
+> Paul later goes on to make an even more shocking confession to the Corinthian church who apparently still refused to give (Paul Crouch, TBN newsletter, October 2006 <https://www.tbn.org/sites/default/files/0610%20Oct%20Newsletter.pdf>)
+
+What he then quotes as the confession is, "**PLEASE FORGIVE ME FOR THIS WRONG.**" So, by TBN's reading, Paul did wrong by not asking the Corinthians for money, and was sorry. Read what Paul wrote:
+
+> **Or did I commit a sin in humbling myself so that you might be exalted, because I preached the good news of the God to you freely?**[4]** I robbed other assemblies, taking wages to serve you. And when I was present with you and in need, I was a burden**[5]** to no one. For what I lacked the brethren who came from Macedonia supplied. And in everything I kept myself from being burdensome to you, and I will keep myself.** (2 Corinthians 11:7-9)
+
+> **For what is it in which you were inferior to the rest of the assemblies, except that I myself was not a burden to you? Forgive me this wrong!** (2 Corinthians 12:13)
+
+He is mocking the charge. In the same breath he says that he will go on doing it, and he says why:
+
+> **But what I do, I will also do, so that I may cut off the occasion from those who want an occasion, so that in what they boast they may be found just as we also are. For such are false apostles,**[6]** deceitful workers, transforming themselves into apostles of Christ.** (2 Corinthians 11:12-13)
+
+He would not take their money so that no one could mistake him for the false apostles who did. Preaching without charge was not his sin. It was his boast and his wage:
+
+> **What then is my wage? That, preaching the good news, I may make the good news of the Christ without charge,**[7]** so as not to use to the full my authority in the good news.** (1 Corinthians 9:18)
+
+> **I desired no one's silver or gold or clothing. You yourselves know that these hands served my needs and those who are with me. I showed you all things, that thus laboring it is necessary to help the weak, and to remember the words of our Lord Joshua that he himself said, 'It is more blessed to give than to receive.'”** (Acts 20:33-35)
+
+An apostle's answer to men who preach for money has been turned into an apology for not having preached for money, and sent out before a "Praise-a-thon." Peter wrote of men who "will make merchandise of you with fabricated words" (2 Peter 2:3). These are fabricated words.
+
+## III. "Name Your Seed"
+
+TBN learned from Oral Roberts to call a gift to the network a "seed." In February 2011 Crouch held up Solomon as the pattern:
+
+> SOLOMON DID NOT GO INTO DEBT TO BUILD THE TEMPLE — HE GAVE GOD A SIGNIFICANT SEED FIRST! Here it is: God took that seed and multiplied it so that Solomon had everything he needed to build (Paul Crouch, TBN newsletter, February 2011 <https://www.tbn.org/sites/default/files/1102%20Feb%20Newsletter.pdf>)
+
+So the reader, when making a pledge, is told,
+
+> NAME YOUR SEED, i.e, "out of debt," "new job," "debt free home," "better car," and on and on — you name it. Then, wrap your seed with expectant faith. (Paul Crouch, TBN newsletter, February 2011 <https://www.tbn.org/sites/default/files/1102%20Feb%20Newsletter.pdf>)
+
+In October of that year the list included "'husband,' 'wife' — or whatever you desire from God! <https://www.tbn.org/sites/default/files/1110%20Oct%20Newsletter.pdf>" Solomon did offer a thousand burnt offerings at Gibeon. That night God told him to ask, and he named no car and no gold. It was because he did not ask for riches that God gave them to him:
+
+> **And Gods, he said to him, “Because you asked this thing, and did not ask for yourself many days, nor did you ask for yourself wealth, nor did you ask for your enemies soul. But, you asked for yourself for understanding to hear judgment. Behold, I have done according to your words. Behold, I have given to you a wise and discerning heart, which like you there was none before you, and after you shall none arise like you. And also, what you did not ask for, I have given to you, also wealth, also honor, which no man will be like you among the kings all your days.** (1 Kings 3:11-13)
+
+Nor did the gold for the temple come from his seed. His father David had it ready before he died (1 Chronicles 22:14). Crouch took a man who asked for a hearing heart and made him the teacher of those who ask for a better car. James says of such asking,
+
+> **You ask and do not receive, because you ask badly, so that you may spend it on your pleasures.**[8] (James 4:3)
+
+The next month Crouch said that even God must plant to get what He lacks:
+
+> Remember, when God had a need — He planted a seed! And you and I are a part of God's harvest! (Paul Crouch, TBN newsletter, March 2011 <https://www.tbn.org/sites/default/files/1103%20March%20Newsletter.pdf>)
+
+God gave His son because He loved, not because He had a need:
+
+> **The God who made the world and all the things in it, this one being Lord of heaven and earth, does not dwell in temples made by hands. Neither is he cared for by human hands, needing something, himself giving to all life and breath throughout all.** (Acts 17:24-25)
+
+> **If I were hungry, I would not tell you, for the world is mine, and its fullness.**[9] (Psalms 50:12)
+
+## IV. "Holes In The Pocket"
+
+In July 2011 the text was Haggai, where Yehvah struck the people's crops because they left His house in ruins and lived in paneled houses of their own. Crouch asked his readers whether they were out of debt and whether they had a job, and then,
+
+> **Okay, here it is: Are you helping to build the Temples God desires?** If not, could the problem be the same as in Haggai's day? Praise God, TBN is building human temples — *but are YOU helping?* (Paul Crouch, TBN newsletter, July 2011 <https://www.tbn.org/sites/default/files/1107%20July%20Newsletter.pdf>)
+
+> Yes, your blessing begins as you pick up your phone or write and tell Jan and me you are ready to build! (Paul Crouch, TBN newsletter, July 2011 <https://www.tbn.org/sites/default/files/1107%20July%20Newsletter.pdf>)
+
+A man out of work is told that he may be under Yehvah's curse, and that it may lift when he telephones TBN. The people of Haggai's day had been sent home to build His house (Ezra 1:2-3), and had left it and built their own (Haggai 1:9). God has given no command to support a television network. When He blesses and when He strikes is in His own hand, and we do not read it off a man's pay:
+
+> **Yehvah kills and makes alive, brings down to sheol, and he brings up. Yehvah dispossesses and makes rich, brings low, also exalts,** (1 Samuel 2:6-7)
+
+Micah describes the men who teach this way:
+
+> **Her heads judge for a bribe, and her priests teach for a price, and her prophets divine for silver; yet they lean on Yehvah and say, “Is not Yehvah in our midst? No bad shall come upon us.”** (Micah 3:11)
+
+## V. "Your Point Of Contact"
+
+In July 2004 the gift for a pledge was a vial of oil:
+
+> *this compact vial of pure olive oil mixed with spikenard can become your point of contact with faith so that the Lord may "raise you up" in Jesus' name!* (TBN, TBN newsletter, July 2004 <https://www.tbn.org/sites/default/files/0407%20July%20Newsletter.pdf>)
+
+> *Your love gift or Praise-a-Thon pledge will bring this oil and container to you as ever with our love and prayers for YOUR HEALING and divine health.* (TBN, TBN newsletter, July 2004 <https://www.tbn.org/sites/default/files/0407%20July%20Newsletter.pdf>)
+
+It cites James 5:14. There the sick man calls the elders, and they come and pray over him. He does not send money for oil in the mail. When Simon thought God's gift could be had for money, Peter said,
+
+> **And Peter said to him, “Your silver be with you unto destruction, because you thought the gift of God was to be obtained through money.** (Acts 8:20)
+
+The twelve were sent to heal with this instruction:
+
+> **Heal the sick, cleanse the lepers, cast out demons. Freely you received, freely give.** (Matthew 10:8)
+
+And when Naaman was healed and wanted to give, Elisha swore he would take nothing. His servant Gehazi ran after the man to get something out of it, and went away a leper (2 Kings 5:16, 20-27).
+
+## VI. "Jesus Never Rebuked The Sinners"
+
+In the same newsletter Crouch pleaded for the churches to be one, and said that it is the leaders who keep them apart:
+
+> Jesus never rebuked the sinners — but had much to say to the religious leaders (Paul Crouch, TBN newsletter, July 2004 <https://www.tbn.org/sites/default/files/0407%20July%20Newsletter.pdf>)
+
+He rebuked whole cities of them:
+
+> **Then he began to rebuke the cities in which many of his miracles were performed, because they did not repent. "Woe to you, Chorazin! Woe to you, Bethsaida! For if the miracles were performed in Tyre and Sidon which were performed in you, they would have repented long ago in sackcloth and ashes.** (Matthew 11:20-21)
+
+To crowds who asked about others He said, "unless you repent, you will all likewise perish" (Luke 13:3). To the woman at the well He named her five husbands and the man who was not her husband (John 4:18). To a man He had healed He said, "No longer sin, lest a worse thing happen to you" (John 5:14). It is a saying that suits a network that has something to lose by rebuking its viewers. A preacher who never rebukes sinners is not like Christ, and he is no friend to them:
+
+> **And he said to them that, “Thus it has been written, and thus it was necessary for the Christ to suffer and arise from the dead on the third day, and upon his name repentance and forgiveness of sins might be preached unto all the nations, beginning from Jerusalem.** (Luke 24:46-47)
+
+## VII. "Talking To The Devil"
+
+In July 2012 the lesson was spiritual warfare:
+
+> The trouble with most Christians' warfare is that they don't do enough talking to the devil! (Paul Crouch, TBN newsletter, July 2012 <https://www.tbn.org/sites/default/files/1207%20July%20Newsletter.pdf>)
+
+He asked whether his readers had ever been taught to "take authority over him, repossess what he had stolen from you, make him pay back double for all his thievery <https://www.tbn.org/sites/default/files/1207%20July%20Newsletter.pdf>," and he told them what to say: "***I bind you, satan, in the name of Jesus Christ, Son of the living God!*** <https://www.tbn.org/sites/default/files/1207%20July%20Newsletter.pdf>" The apostles did cast out demons in His name (Acts 16:18). But they did not take the devil to task, and Scripture says who does not dare to:
+
+> **But Michael the chief messenger, when he was disputing with the devil, arguing concerning the body of Moses, did not dare to bring a judgment of blasphemy, but said, "May the Lord rebuke you!"** (Jude 1:9)
+
+Even Yehvah, when He rebuked Satan, spoke this way (Zechariah 3:2). Peter says that those who are bolder than the messengers of God are false teachers:
+
+> **and especially those who go after flesh in lust of defilement and despise lordship. Daring, self-willed, they do not tremble when blaspheming glories, whereas messengers, being greater in strength and power, do not bring a blasphemous judgment against them before lord. But these, as unreasoning natural animals born for capture and corruption, blaspheming in things which they do not know, will utterly perish in their corruption,** (2 Peter 2:10-12)
+
+And if goods are lost, it is not a debt for the devil to pay back. Job lost all he had by Satan's hand, and he did not say a word to Satan. He said, "Yehvah gave, and Yehvah has taken. Blessed be the name of Yehvah" (Job 1:21).
+
+## VIII. "He Now Gives Those Keys To Me"
+
+Jan Crouch wrote in July 2004 of the keys that Christ took:
+
+> because He took the keys of Death, Hell and the Grave for *me*, and because He arose Triumphantly on the third day holding those keys high above His beautiful, victorious head, and because He now GIVES those keys to me and to you (Jan Crouch, TBN newsletter, July 2004 <https://www.tbn.org/sites/default/files/0407%20July%20Newsletter.pdf>)
+
+He had said to her, she wrote, "*I have given you*, Jan Crouch, My authority <https://www.tbn.org/sites/default/files/0407%20July%20Newsletter.pdf>." The keys of the kingdom He gave to Peter (Matthew 16:19). The keys of death and Hades He holds Himself, and years after He rose He still had them:
+
+> **And when I saw him, I fell at his feet as dead. And he laid his right hand upon me, saying, "Do not be afraid. I am the first and the last, and the living one, and I became dead, and behold, I am living unto the ages of the ages. Amen. And I have the keys of the death and of the Hades.** (Revelation 1:17-18)
+
+No one dies or lives because Jan Crouch says so. She has since died, on the day He chose. He says,
+
+> **See now, that I, I am he. And there are no Gods besides me. I kill and I make alive. I strike and I heal, and there is none who delivers from my hand.** (Deuteronomy 32:39)
+
+## IX. "His Holiness"
+
+TBN's newsletters for 2004 and 2005 tell of the Crouches' visits with the pope of the Coptic Orthodox Church. Paul Crouch "***had the high honor of meeting His Holiness Pope Shenouda III*** <https://www.tbn.org/sites/default/files/0408%20Aug%20Newsletter.pdf>," and then the pope came to California:
+
+> *We were highly honored by a visit to TBN's international headquarters in Costa Mesa, CA by **His Holiness Pope Shenouda III**, head of the 10 million member Coptic Orthodox Church in Egypt. Pope Shenouda has agreed to provide a program for the **Healing Channel*** (TBN, TBN newsletter, January 2005 <https://www.tbn.org/sites/default/files/0501%20Jan%20Newsletter.pdf>)
+
+Of a cardinal of Rome he wrote, "He, too, was warm and open to our efforts for this historic meeting of Christians of all denominations. <https://www.tbn.org/sites/default/files/0408%20Aug%20Newsletter.pdf>" "Pope" means father. Christ said,
+
+> **And do not call anyone upon the earth your father, for one is your father who is in the heavens.** (Matthew 23:9)
+
+Shenouda's church and Rome both teach another way of salvation, with other mediators. See Darwin Fish's Coptic Orthodox Church Of Egypt Leads To Hell <https://holygods.org/atc/coptic/> and Roman Catholicism Leads to Hell <https://holygods.org/atc/catholicism/#vi-false-gospel>. John does not tell us to give such men a program:
+
+> **Everyone who transgresses and does not remain in the teaching of the Christ does not have God. He who remains in the teaching of the Christ, this one has both the father and the son. If anyone comes to you and does not bring this teaching, do not receive him into house, and do not say to him, "Rejoice," for he who says to him, "Rejoice," shares in his evil works.**[10] (2 John 1:9-11)
+
+## X. "We Are Right Where Jesus Would Be"
+
+In 2007 TBN bought the Holy Land Experience, a theme park in Orlando, Florida. Crouch wrote that
+
+> God in His great mercy has entrusted a part of HIS HOLY LAND to us, here in Orlando, Florida USA! (Paul Crouch, TBN newsletter, August 2009 <https://www.tbn.org/sites/default/files/0908%20Aug%20Newsletter.pdf>)
+
+> The world simply cannot miss us — we are right where Jesus would be if He were here bodily and of course He is here spiritually! (Paul Crouch, TBN newsletter, August 2009 <https://www.tbn.org/sites/default/files/0908%20Aug%20Newsletter.pdf>)
+
+The place he means is, in his words, "right across from Universal Studios <https://www.tbn.org/sites/default/files/0908%20Aug%20Newsletter.pdf>." And his wife, by taking the park over, had "**caused it to be BORN AGAIN** <https://www.tbn.org/sites/default/files/0908%20Aug%20Newsletter.pdf>." God chose His own land and His own city, and they are not in Florida (Psalms 132:13-14; see Jerusalem is God <https://holygods.org/atc/jerusalemisgod/>). When He comes bodily, His feet will stand on the Mount of Olives (Zechariah 14:4). And to be born again is to be born of God, without which no one sees His kingdom. It is not a thing for a joke about a renovated theme park:
+
+> **But as many as received him, to them he gave the right to become children of God, to those who believe in his name. Who were born not of blood, nor of the will of the flesh, nor of the will of man, but of God.** (John 1:12-13)
+
+## XI. Conclusion
+
+TBN turned Christ's poverty into a promise of wealth, Paul's boast into an apology, Solomon's wisdom into a way to a better car, and Yehvah's curse on Judah into a reason to telephone in a pledge. In each case the Scripture says the reverse, and in each case the money goes to TBN. The founders are gone, and the network they built this way goes on. Paul told Timothy what to do about such men:
+
+> **If anyone teaches differently and does not come to healthy words, those of our lord Joshua Christ, and to the teaching according to godliness, he has been puffed up, knowing nothing, but being sick about debates and word-battles, out of which come envy, strife, blasphemies, evil suspicions, constant frictions of men corrupted in the mind and defrauded of the truth, supposing the godliness to be gain. Withdraw from such.** (1 Timothy 6:3-5)
+
+See You Think You're Saved, But You're Not! <https://holygods.org/atc/savednot/> and What Must I Do To Be Saved? <https://holygods.org/atc/whatmustido/>
+
+Footnotes to "The False Teaching Of TBN" (Claude):
+[1] ἐν πλεονεξίᾳ (en pleonexia) - "in covetousness" - see verse 14 and Darwin's translation Mark 7:22 ("thefts, covetousnesses") and Luke 12:15 ("Look out and guard against the covetousnesses"). πλαστοῖς λόγοις (plastois logois) "with fabricated words" - πλαστοῖς (plastois) is only found here in the NT. See Darwin's translation Romans 16:18 ("and through smooth words and blessing they deceive the hearts of the innocent"). ἐμπορεύσονται (emporeusontai) "they will make merchandise of" - see James 4:13. τὸ κρίμα (to krima) "the condemnation" - as Darwin renders it in Darwin's translation Luke 20:47 ("These shall receive greater condemnation"). ἔκπαλαι (ekpalai) "from long ago" - see 3:5; found only in these two places in the NT. οὐκ ἀργεῖ (ouk argei) "is not idle" - only found here in the NT; see 1:8 ("idle"). νυστάξει (nustaxei) "will slumber" - CT and TR νυστάζει (nustazei) "slumbers," as HF footnotes. See Darwin's translation Matthew 25:5 ("all became drowsy and were sleeping").
+[2] Sources for this article: the TBN newsletters, which TBN keeps on its own website, tbn.org <https://www.tbn.org/>. Claude searched 117 of them, from 2004 to 2026. The ones quoted are from 2004 to 2012, when Paul and Jan Crouch wrote them. Capital letters and exclamation points in the quotations are theirs. They quote Scripture from the King James Version and The Living Bible (TLB), a paraphrase.
+[3] Luke 16:25
+[4] δωρεὰν (dôrean) - "freely" - NAS "without charge" - see Darwin's translation Matthew 10:8 ("freely you received, freely give") and Romans 3:24. See also 1 Corinthians 9:12, 18; 2 Thessalonians 3:8.
+[5] κατενάρκησα (katenarkêsa) - "I was a burden" - KJV "I was chargeable" - more literally "I grew numb upon," like a torpid weight - found also only in 2 Corinthians 12:13-14. CT οὐθενός (outhenos) for οὐδενός (oudenos), both "no one," and has the order ἐμαυτὸν ὑμῖν (emauton humin).
+[6] ψευδαπόστολοι (pseudapostoloi) - "false apostles" - only found here in the NT. See Revelation 2:2. See also Matthew 7:15; 24:11, 24; 2 Peter 2:1.
+[7] ἀδάπανον (adapanon) - "without charge" - more literally "without expense" - only found here in the NT. See 2 Corinthians 11:7-9; 12:13; 1 Thessalonians 2:9; 2 Thessalonians 3:8.
+[8] κακῶς αἰτεῖσθε (kakôs aiteisthe) - "you ask badly" - KJV "ye ask amiss" - see 1 John 5:14. δαπανήσητε (dapanêsête) "you may spend" - see Darwin's translation Luke 15:14 ("And when he spent all") and Mark 5:26.
+[9] Compare Exodus 19:5 (Darwin), “for the whole earth is mine.”
+[10] ὁ γὰρ λέγων αὐτῷ χαίρειν (ho gar legôn autô chairein) - "for he who says to him, 'Rejoice'" - NKJV "greets him"; KJV "biddeth him God speed" - CT ὁ λέγων γὰρ (ho legôn gar), the same words in another order, as HF footnotes. κοινωνεῖ τοῖς ἔργοις αὐτοῦ τοῖς πονηροῖς (koinônei tois ergois autou tois ponêrois) "shares in his evil works" - see 1 Timothy 5:22; Ephesians 5:11 and Darwin's translation John 3:19 ("for their deeds were evil").
 
 
 ========================================================================
