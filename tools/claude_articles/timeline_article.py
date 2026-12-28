@@ -76,6 +76,7 @@ def lists(name, darwin):
 
 STYLE = '''<style>
 .art h1.book,.art p.sub,.art .body .sec,.how{text-wrap:balance}
+.how,.full,.places{-webkit-hyphens:manual;hyphens:manual}
 .how{font-family:var(--ui);color:var(--mute);text-align:center;margin-top:-6px}.how a:last-child{white-space:nowrap}
 .sw{display:inline-block;width:12px;height:12px;margin-right:8px;background:var(--c)}.sw:has(+.sw){margin-right:3px}.sw.ho{background:none;border:1.5px solid var(--c)}.sw.ln{width:2px;height:16px;background:var(--ink);vertical-align:-3px}
 .full{text-align:center;font-family:var(--ui)}.art .body p.full{margin:20px 0 0}.full .btn{color:var(--ink)}

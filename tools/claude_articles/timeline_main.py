@@ -163,7 +163,7 @@ P('The last of Daniel\'s seventy sevens, a time of seven years, has not been ful
   'tribulation for three and a half years (Matthew 24:21; Revelation 13:5). Then He comes with His armies, the beast is thrown into the lake of fire, and Satan is bound (Revelation 19:11-20:3).')
 P('By then the earth is broken so badly that men would not know it. Every island has fled, and the mountains are not found (Isaiah 24:19-20; Revelation 16:18-20). So God makes new heavens and a new earth, and on this earth men still build houses and plant '
   'vineyards, and one who dies at a hundred years old dies young (Isaiah 65:17-25). There Christ reigns a thousand years.')
-P('When they are over, Satan is let loose for a little time, and the nations he gathers are devoured by fire from heaven (Revelation 20:3-10). The dead are judged before the great white throne, and this time the heavens and the earth are burned up, down to the elements they are '
+P('When they are over, Satan is released for a little time, and the nations he gathers are devoured by fire from heaven (Revelation 20:3-10). The dead are judged before the great white throne, and this time the heavens and the earth are burned up, down to the elements they are '
   'made of (2 Peter 3:10; Revelation 20:11-15). Then there is a new heaven and a new earth again, and there the death is no more (Revelation 21:1-4). The seed of the woman, of Abraham and of David reigns unto the ages of the ages (Revelation 11:15).')
 table('when', ['How long', 'What happens', 'Where'], [
     ('Half of seven years', 'A covenant is confirmed with many. We may be in this time already.', 'Daniel 9:27'),
@@ -171,7 +171,7 @@ table('when', ['How long', 'What happens', 'Where'], [
     ('42 months', 'The great tribulation.', 'Matthew 24:21; Revelation 13:5'),
     ('Not given', 'The battle, and the cleanup after it.', 'Matthew 25:31-46; Revelation 19:11-20:3'),
     ('1000 years', 'Christ reigns on the earth, which God has made new.', 'Isaiah 65:17-25; Revelation 20:4-6'),
-    ('A little time', 'Satan is loose, and there is the final battle.', 'Revelation 20:3, 7-10'),
+    ('A little time', 'Satan is released, and there is the final battle.', 'Revelation 20:3, 7-10'),
     ('Not given', 'The burning, and the great white throne.', '2 Peter 3:10; Revelation 20:11-15'),
     ('No end', 'A new heaven and a new earth again, and the lake of fire.', 'Revelation 21:1-8; 22:5')])
 Q(D('believers', 'xiv-what-about-the-future', 'This number is so great the Lord calls it "a great multitude which no one could number" (Revelation 7:9-17). From what we have recorded in Scripture, this time is a time unlike any in the history of mankind in which untold '

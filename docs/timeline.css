@@ -1,7 +1,8 @@
 /* The block timeline (tools/claude_articles/timeline.py), after the look of a picture Daniel sent (2026-12-26): small colored
    squares on a thin line, one color for each period, names under it, upright lines for single events.
    The hues were tested in the order they stand in, by day and by night, for readers who don't see all colors. */
-.tl{--t:17px;margin:26px 0 30px;overflow-wrap:normal}
+/* its words are short names, so they never take the straight edges and hyphens of the text around them */
+.tl{--t:17px;margin:26px 0 30px;overflow-wrap:normal;text-align:left;-webkit-hyphens:manual;hyphens:manual}
 .tl-box{container-type:inline-size;padding:16px 18px;border-radius:var(--r);background:var(--ground);overflow:hidden;color:var(--ink);font:600 13px/var(--t) var(--ui);
 --ground:var(--paper);--line:light-dark(#9db2cc,#5a4a78)}
 .tl.dark .tl-box{color-scheme:dark;--ink:#eef3fb;--mute:#aab8cf;--ground:#0f1a2b;--line:#3a5078}
