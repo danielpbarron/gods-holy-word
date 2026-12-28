@@ -10,7 +10,7 @@ from common import *
 import common, fslib
 
 SLUG = 'api-bible'
-UPDATED = 'December 22, 2026'
+UPDATED = 'December 28, 2026'
 TERMS = 'https://api.bible/terms-and-conditions'
 NEWAPP = 'https://care.api.bible/article/392-how-to-create-a-new-app'
 ACCOUNT = 'https://care.api.bible/article/377-creating-an-api-bible-account'
@@ -41,9 +41,9 @@ P('API.Bible is a service of the American Bible Society. It holds the text of ma
 
 H('I', 'The Price')
 P('API.Bible\'s help page lists what must be done before a key is given:')
-Q(cq('Review and accept the Statement of Orthodoxy', NEWAPP, 'API.Bible, How to Create a New App, step 3'))
-Q(cq('Check the box confirming "I verify that I, the undersigned individual, agree and accept"', NEWAPP, 'API.Bible, How to Create a New App, step 3'))
-Q(cq('Click Accept the Terms to digitally sign ... You must accept all required documents before proceeding.', ACCOUNT, 'API.Bible, Creating an API.Bible Account, step 3'))
+Q(cq('Review and accept the <b>Statement of Orthodoxy</b>', NEWAPP, 'API.Bible, How to Create a New App, step 3'))
+Q(cq('Check the box confirming <b>"I verify that I, the undersigned individual, agree and accept"</b>', NEWAPP, 'API.Bible, How to Create a New App, step 3'))
+Q(cq('Click <b>Accept the Terms</b> to digitally sign ... You must accept all required documents before proceeding.', ACCOUNT, 'API.Bible, Creating an API.Bible Account, step 3'))
 P('The "Statement of Orthodoxy" is the Apostles\' Creed. It is not in the Bible, and in spite of its name no one can show that an apostle wrote it. '
   'Yet it is asked of everyone who wants a key, and the help pages name no exception, not even for a site that wants only the King James Version.' + own_note(
       'The King James Version and other old translations can be had elsewhere without any of this. What the creed stands in front of is this service, and the many translations it hands out, newer ones included. '
