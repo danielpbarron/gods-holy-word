@@ -59,13 +59,16 @@
     const prefix = tk[0].endsWith('-') ? dec(tk.shift().slice(0, -1)) : '';
     if (tk.length && tk[tk.length - 1].startsWith('-')) tk.pop();
     const start = dec(tk[0] || ''), end = tk[1] ? dec(tk[1]) : '';
-    const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s*');
-    function locate(prefix) {
+    const esc = (s, gap) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, gap);
+    // first with the spaces as written, so "A True Church" isn't found in www.atruechurch.info; then without them
+    // (there are none on the page between one paragraph and the next)
+    const locate = prefix => seek(prefix, '\\s+') || seek(prefix, '\\s*');
+    function seek(prefix, gap) {
       const root = document.querySelector('main') || document.body;
       const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentNode.closest(og ? '.mine-x' : 'script, style, .toggles, .pairs') || (og && !n.parentNode.closest('.sbs .og')) ? 2 : 1 });
       let full = '', map = [], n;
       while ((n = w.nextNode())) { for (let i = 0; i < n.data.length; i++) { full += n.data[i]; map.push([n, i]); } }
-      const re = new RegExp((prefix ? esc(prefix) + '\\s*' : '') + '(' + esc(start) + ')' + (end ? '[\\s\\S]*?(' + esc(end) + ')' : ''), 'i');
+      const re = new RegExp((prefix ? esc(prefix, gap) + '\\s*' : '') + '(' + esc(start, gap) + ')' + (end ? '[\\s\\S]*?(' + esc(end, gap) + ')' : ''), 'i');
       const m = re.exec(full);
       if (!m) return null;
       const s0 = m.index + m[0].indexOf(m[1], prefix ? prefix.length : 0);
