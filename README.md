@@ -99,6 +99,13 @@ quote against its source. To put one back: add its address to `CHECKED` in `tool
 `python3 tools/articles_index.py refresh`, then the steps above. The home page, the search, the sitemap and the files for AI follow
 the list by themselves.
 
+**Bold, italics and underlining in a quote.** Claude's articles keep what the source has, and say so in the parentheses after the
+quote, in Darwin's words: "bold in original", "italics in original" (Daniel, December 28, 2026). `tools/claude_articles/source_marks.py`
+adds it when an article is written. When the emphasis is ours, write it by hand: "(Luke 8:12, italics added)".
+
+**A quote's clip has only the words quoted.** Where one recording was used for several quotes, `cuts` in
+`tools/claude_articles/godlogic_clips.json` names the clip of each.
+
 ## The tract designs (`tract/`)
 
 `docs/tract/<name>/` are the designs of the tract, written by `tools/tracts.py` (run by `cachebust.py`) from the words of

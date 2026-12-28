@@ -52,7 +52,7 @@ P('Isaiah wrote it long before Christ was born. "Tract 9" reads the passage alou
 Q(say('T9', 'The only lane here that could credibly argue for sin transference is quote the punishment that brought us peace." End quote. Which seems like a remarkably indirect way to reference such a specific and well-known concept as sin transference.', who=''))
 P('He had just read the line. What would a direct way be, if "Yehvah has laid on him the iniquity of us all" is not one? And he stops reading at verse 6. This is how Isaiah goes on:')
 Q(S('Isaiah 53:10-12', keep=['אָשָׁם', 'Jesus applied this']))
-P('"He bore the sin of many." The Hebrew word for "bore" here is the same one as in Leviticus 16:22, "the buck shall <i>carry</i> upon it all their iniquities." Isaiah says of Christ exactly what Moses says of the goat. And if anyone asks whether Isaiah means Christ, a eunuch asked that question once, and Philip, "beginning from this writing, preached good news to him, the Joshua" (Acts 8:35).')
+P('"He bore the sin of many." The Hebrew word for "bore" here is the same one as in Leviticus 16:22, "the buck shall <i>carry</i> upon it all their iniquities" (italics added). Isaiah says of Christ exactly what Moses says of the goat. And if anyone asks whether Isaiah means Christ, a eunuch asked that question once, and Philip, "beginning from this writing, preached good news to him, the Joshua" (Acts 8:35).')
 P('The apostles say it again. Peter says that He "himself bore up our sins in his body upon the tree" (1 Peter 2:24). Hebrews says that He was "offered once to bear sins of many" (Hebrews 9:28). And Paul,')
 Q(S('2 Corinthians 5:21'))
 P('Of that verse "Tract 9" says that ' + inl('T9', 'This could simply mean that the message was needed so that we might become righteous before God') + '. There is no message in the verse. There is One who did not know sin, whom God made to be sin for us. Darwin writes about this in ' + AS('justification', 'i-false-justification', 'False Justification') + '.')
@@ -115,7 +115,7 @@ P('They say that God already told us, on the mountain with Abraham and Isaac, th
 Q(say('T0', 'But God told us that he was not the type of entity to demand a father sacrifice his son to appease him in the story of Abraham.'))
 P('Look at what is in that story. Isaac asks where the lamb is, and Abraham says,')
 Q(S('Genesis 22:8', keep=['יִרְאֶה (yir']))
-P('Then "Abraham went and took the ram and offered him up for a burnt offering <i>instead of his son</i>" (Genesis 22:13). One dies in the place of another, and it is God who provides him. That is the very thing they say the story denies. Abraham\'s son was spared, and God\'s was not: "Indeed, he who did not spare his own son, but for us all delivered him up, how will he not freely give us with him all things?" (Romans 8:32).')
+P('Then "Abraham went and took the ram and offered him up for a burnt offering <i>instead of his son</i>" (Genesis 22:13, italics added). One dies in the place of another, and it is God who provides him. That is the very thing they say the story denies. Abraham\'s son was spared, and God\'s was not: "Indeed, he who did not spare his own son, but for us all delivered him up, how will he not freely give us with him all things?" (Romans 8:32).')
 
 H('XI', '"The Type Of Entity That Needs To Forgive Humans"')
 P('Under all of this is something else. They do not think that God needs to forgive them. Malcolm Collins says in "Tract 5,"')

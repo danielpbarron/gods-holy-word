@@ -99,7 +99,7 @@ P('He also says of Mary, "she is able to intercede for us before her Son and our
 Q(darwin('Luke', 1, 46, 47))
 P('There is one Savior and one name:')
 Q(darwin('Acts', 4, 12))
-P('The Confession of Dositheus says the Orthodox give Mary "the adoration of <i>hyperdulia</i>," that she is "beyond compare, as well as above all Angels as Saints" (Question 4), '
+P('The Confession of Dositheus says the Orthodox give Mary "the adoration of <i>hyperdulia</i>" (italics in original), that she is "beyond compare, as well as above all Angels as Saints" (Question 4), '
   'and that "the Mother of God the Word, the ever-virgin Mary," never sinned (Decree 6). But "all sinned" (' + r('Romans', 3, 23) + '), and the Lord Himself turned the praise of His mother to the praise of obedience:')
 Q(darwin('Luke', 11, 27, 28))
 P('Nor did she stay a virgin. Joseph "did not know her until she bore her firstborn son" (' + r('Matthew', 1, 25) + '), and the Lord had brothers and sisters:')
@@ -124,8 +124,8 @@ H('V', 'Communion For Infants')
 P('Unlike the Roman church in the West, which waits until a child is older, the Orthodox give their communion to babies. The OCA writes,')
 Q(oq('It is also the Orthodox tradition that the mysteries of baptism and chrismation, called officially “holy illumination,” are fulfilled in the immediate reception by the “newly-enlightened” of Holy Communion in the eucharistic liturgy of the Church. This is the case with infants as well as adults.',
      CHRISM, 'Chrismation, ' + OCA, 'It is also the Orthodox tradition'))
-P('And before communion each one prays, "<i>I believe also that this is truly Thine own most pure Body, and that this is truly Thine own most precious Blood,</i>" and asks to partake "<i>for the remission of sins and unto life everlasting</i>" '
-  '(<a href="' + frag(COMM, 'I believe also that this is truly') + '">Communion, ' + OCA + '</a>). '
+P('And before communion each one prays, "<i>I believe also that this is truly Thine own most pure Body, and that this is truly Thine own most precious Blood</i>" (italics in original), and asks to partake "<i>for the remission of sins and unto life everlasting</i>" '
+  '(<a href="' + frag(COMM, 'I believe also that this is truly') + '">Communion, ' + OCA + '</a>, italics in original). '
   'But the Lord said the bread and the cup are "in remembrance of Me," and the one who eats must first examine himself:')
 Q(R('1 Corinthians', 11, 24, '1 Corinthians 11:24-29'))
 P('A baby cannot remember the Lord\'s death, examine himself, or discern anything. The Orthodox put into infants\' mouths what they say is the very body of God and teach them from birth that it takes away their sins. '
@@ -190,8 +190,8 @@ H('IX', 'Commanding To Abstain From Foods')
 P('Rome commands abstaining from meat on some days. The Orthodox command much more. The OCA\'s calendar notes:')
 Q(oq('where the notation Fast Day is found, this means that a strict fast is observed, in which no meat, eggs, dairy products, fish, wine or oil are to be eaten.',
      FAST, 'Fasting &amp; Fast-Free Seasons of the Church, ' + OCA, 'where the notation Fast Day is found'))
-P('Fast days are "<i>the Wednesdays and Fridays of the Year,</i>" besides Great Lent, the Nativity Fast, the Apostles\' Fast, the Dormition Fast, and other days, so that roughly half the year is under food laws. '
-  'The rules go down to the day of the week: in two of the fasts, "<i>on Tuesday and Thursday we do not eat fish, but only oil or wine. On Monday, Wednesday and Friday, we eat neither oil nor wine</i>" (quoting the Typikon, ibid.). '
+P('Fast days are "<i>the Wednesdays and Fridays of the Year</i>" (italics in original), besides Great Lent, the Nativity Fast, the Apostles\' Fast, the Dormition Fast, and other days, so that roughly half the year is under food laws. '
+  'The rules go down to the day of the week: in two of the fasts, "<i>on Tuesday and Thursday we do not eat fish, but only oil or wine. On Monday, Wednesday and Friday, we eat neither oil nor wine</i>" (quoting the Typikon, ibid., italics in original). '
   'This is what the Spirit said would come: "forbidding to marry, to abstain from foods which the God created for receiving with thanksgiving by those who believe and know the truth" (' + r('1 Timothy', 4, 3) + '). The Lord made all foods clean:')
 Q(darwin('Mark', 7, 18, 19))
 Q(R('Colossians', 2, 20, 'Colossians 2:20-23'))

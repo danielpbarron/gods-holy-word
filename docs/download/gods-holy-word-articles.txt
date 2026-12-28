@@ -14345,11 +14345,11 @@ API.Bible is a service of the American Bible Society. It holds the text of many 
 
 API.Bible's help page lists what must be done before a key is given:
 
-> Review and accept the **Statement of Orthodoxy** (API.Bible, How to Create a New App, step 3 <https://care.api.bible/article/392-how-to-create-a-new-app>)
+> Review and accept the **Statement of Orthodoxy** (API.Bible, How to Create a New App, step 3 <https://care.api.bible/article/392-how-to-create-a-new-app>, bold in original)
 
-> Check the box confirming **"I verify that I, the undersigned individual, agree and accept"** (API.Bible, How to Create a New App, step 3 <https://care.api.bible/article/392-how-to-create-a-new-app>)
+> Check the box confirming **"I verify that I, the undersigned individual, agree and accept"** (API.Bible, How to Create a New App, step 3 <https://care.api.bible/article/392-how-to-create-a-new-app>, bold in original)
 
-> Click **Accept the Terms** to digitally sign ... You must accept all required documents before proceeding. (API.Bible, Creating an API.Bible Account, step 3 <https://care.api.bible/article/377-creating-an-api-bible-account>)
+> Click **Accept the Terms** to digitally sign ... You must accept all required documents before proceeding. (API.Bible, Creating an API.Bible Account, step 3 <https://care.api.bible/article/377-creating-an-api-bible-account>, bold in original)
 
 The "Statement of Orthodoxy" is the Apostles' Creed. It is not in the Bible, and in spite of its name no one can show that an apostle wrote it. Yet it is asked of everyone who wants a key, and the help pages name no exception, not even for a site that wants only the King James Version.[3]
 
@@ -15470,7 +15470,7 @@ There is one Savior and one name:
 
 > **And the salvation is not in any other, for neither is another name that has been given in men in which it is necessary to save us.”** (Acts 4:12)
 
-The Confession of Dositheus says the Orthodox give Mary "the adoration of *hyperdulia*," that she is "beyond compare, as well as above all Angels as Saints" (Question 4), and that "the Mother of God the Word, the ever-virgin Mary," never sinned (Decree 6). But "all sinned" (Romans 3:23), and the Lord Himself turned the praise of His mother to the praise of obedience:
+The Confession of Dositheus says the Orthodox give Mary "the adoration of *hyperdulia*" (italics in original), that she is "beyond compare, as well as above all Angels as Saints" (Question 4), and that "the Mother of God the Word, the ever-virgin Mary," never sinned (Decree 6). But "all sinned" (Romans 3:23), and the Lord Himself turned the praise of His mother to the praise of obedience:
 
 > **And it came to pass, when he said these things, a certain woman, lifting up a voice out of the crowd, said to him, "Blessed is the womb which bore you, and the breasts**[2]** which you nursed! But he said, "Yet indeed, blessed are those who hear the word of God and keep it!"** (Luke 11:27-28)
 
@@ -15504,7 +15504,7 @@ Unlike the Roman church in the West, which waits until a child is older, the Ort
 
 > It is also the Orthodox tradition that the mysteries of baptism and chrismation, called officially “holy illumination,” are fulfilled in the immediate reception by the “newly-enlightened” of Holy Communion in the eucharistic liturgy of the Church. This is the case with infants as well as adults. (Chrismation, Orthodox Church in America <https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/chrismation#:~:text=It%20is%20also%20the%20Orthodox%20tradition>)
 
-And before communion each one prays, "*I believe also that this is truly Thine own most pure Body, and that this is truly Thine own most precious Blood,*" and asks to partake "*for the remission of sins and unto life everlasting*" (Communion, Orthodox Church in America <https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/communion#:~:text=I%20believe%20also%20that%20this%20is%20truly>). But the Lord said the bread and the cup are "in remembrance of Me," and the one who eats must first examine himself:
+And before communion each one prays, "*I believe also that this is truly Thine own most pure Body, and that this is truly Thine own most precious Blood*" (italics in original), and asks to partake "*for the remission of sins and unto life everlasting*" (Communion, Orthodox Church in America <https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/communion#:~:text=I%20believe%20also%20that%20this%20is%20truly>, italics in original). But the Lord said the bread and the cup are "in remembrance of Me," and the one who eats must first examine himself:
 
 > **and having given thanks, he broke it and said, "Take, eat. This is my body which is broken on behalf of you. Do this unto my remembrance."**[5]** Likewise also the cup after the eating of supper, saying, "This cup is the new covenant in my blood. Do this, as often as you drink it, unto my remembrance." For as often as you eat this bread and drink this cup, you proclaim the lord's death until he comes. So then, whoever eats this bread or drinks the cup of the lord unworthily will be guilty of the body and of the blood of the lord. But let a man prove**[6]** himself, and so let him eat of the bread and drink of the cup. For the one who eats and drinks unworthily eats and drinks judgment to himself, not discerning the body of the lord.** (1 Corinthians 11:24-29)
 
@@ -15578,7 +15578,7 @@ Rome commands abstaining from meat on some days. The Orthodox command much more.
 
 > where the notation Fast Day is found, this means that a strict fast is observed, in which no meat, eggs, dairy products, fish, wine or oil are to be eaten. (Fasting & Fast-Free Seasons of the Church, Orthodox Church in America <https://www.oca.org/liturgics/outlines/fasting-fast-free-seasons-of-the-church#:~:text=where%20the%20notation%20Fast%20Day%20is%20found>)
 
-Fast days are "*the Wednesdays and Fridays of the Year,*" besides Great Lent, the Nativity Fast, the Apostles' Fast, the Dormition Fast, and other days, so that roughly half the year is under food laws. The rules go down to the day of the week: in two of the fasts, "*on Tuesday and Thursday we do not eat fish, but only oil or wine. On Monday, Wednesday and Friday, we eat neither oil nor wine*" (quoting the Typikon, ibid.). This is what the Spirit said would come: "forbidding to marry, to abstain from foods which the God created for receiving with thanksgiving by those who believe and know the truth" (1 Timothy 4:3). The Lord made all foods clean:
+Fast days are "*the Wednesdays and Fridays of the Year*" (italics in original), besides Great Lent, the Nativity Fast, the Apostles' Fast, the Dormition Fast, and other days, so that roughly half the year is under food laws. The rules go down to the day of the week: in two of the fasts, "*on Tuesday and Thursday we do not eat fish, but only oil or wine. On Monday, Wednesday and Friday, we eat neither oil nor wine*" (quoting the Typikon, ibid., italics in original). This is what the Spirit said would come: "forbidding to marry, to abstain from foods which the God created for receiving with thanksgiving by those who believe and know the truth" (1 Timothy 4:3). The Lord made all foods clean:
 
 > **And he says to them, "Are you still also without understanding? Do you not understand that everything which is from outside entering into the man is not able to defile him, because it does not enter into his heart, but into the stomach, and goes out into the toilet, purifying all the foods?"** (Mark 7:18-19)
 
@@ -20610,7 +20610,7 @@ Laying waste a man's mountains and being indignant with his people forever is no
 
 Swindoll also supplies a reason for the choice, one that lies in the two men:
 
-> Jacob *prized* the covenant. Esau *despised* the covenant. (Chuck Swindoll, "Does God Hate?" <https://insight.org/resources/article-library/does-god-hate>)
+> Jacob *prized* the covenant. Esau *despised* the covenant. (Chuck Swindoll, "Does God Hate?" <https://insight.org/resources/article-library/does-god-hate>, italics in original)
 
 Esau did despise his birthright (Genesis 25:34). But that is not why God hated him, and Paul wrote the sentence before the one Swindoll is explaining to make sure no one would say so:
 
@@ -20716,7 +20716,7 @@ In the same piece Swindoll asks how a good God can allow evil to continue, and a
 
 Swindoll describes the liberty that grace brings as
 
-> a freedom from the fear of condemnation before God as well as from an accusing conscience. Freedom from the demands of other people, from all the shoulds and oughts of the general public. Such freedom is *motivated*—motivated by unconditional love. When the grace of Christ is fully awake in your life, you find you're no longer doing something due to fear or out of shame or because of guilt, but you're doing it through love. (Chuck Swindoll, "Defining Liberty," from *The Grace Awakening Devotional* <https://insight.org/resources/article-library/defining-liberty>)
+> a freedom from the fear of condemnation before God as well as from an accusing conscience. Freedom from the demands of other people, from all the shoulds and oughts of the general public. Such freedom is *motivated*—motivated by unconditional love. When the grace of Christ is fully awake in your life, you find you're no longer doing something due to fear or out of shame or because of guilt, but you're doing it through love. (Chuck Swindoll, "Defining Liberty," from *The Grace Awakening Devotional* <https://insight.org/resources/article-library/defining-liberty>, italics in original)
 
 There is no condemnation for those in Christ (Romans 8:1), and perfect love casts out the fear that has punishment (1 John 4:18). But the fear of God is not cast out of those He saves. It is commanded them, and by the same apostles who preached the grace:
 
@@ -26042,7 +26042,7 @@ Piper comforts those who would follow that road. The Lord warns them: "All who h
 
 Piper teaches the Calvinist doctrine of limited atonement. In "What We Believe About the Five Points of Calvinism" he writes,
 
-> What we deny is that the death of Christ is for all men in the *same* sense. (What We Believe About the Five Points of Calvinism, 1985 <https://www.desiringgod.org/articles/what-we-believe-about-the-five-points-of-calvinism#:~:text=What%20we%20deny%20is%20that%20the%20death%20of%20Christ>)
+> What we deny is that the death of Christ is for all men in the *same* sense. (What We Believe About the Five Points of Calvinism, 1985 <https://www.desiringgod.org/articles/what-we-believe-about-the-five-points-of-calvinism#:~:text=What%20we%20deny%20is%20that%20the%20death%20of%20Christ>, italics in original)
 
 But the Scripture does not make this distinction. It says Christ's sacrifice is for the sins of the whole world, the same world that "lies in the evil one" (1 John 5:19):
 
@@ -26060,7 +26060,7 @@ If Christ bought those who end in destruction, then His death was for them, and 
 
 Piper writes of those who fall away,
 
-> **There is a falling away of some believers, but if it persists, it shows that their faith was not genuine and they were not born of God.** (What We Believe About the Five Points of Calvinism, 1985 <https://www.desiringgod.org/articles/what-we-believe-about-the-five-points-of-calvinism#:~:text=There%20is%20a%20falling%20away%20of%20some%20believers>)
+> **There is a falling away of some believers, but if it persists, it shows that their faith was not genuine and they were not born of God.** (What We Believe About the Five Points of Calvinism, 1985 <https://www.desiringgod.org/articles/what-we-believe-about-the-five-points-of-calvinism#:~:text=There%20is%20a%20falling%20away%20of%20some%20believers>, bold in original)
 
 Piper is right that those who fall away were never born of God, for the one born of God does not sin (1 John 3:9; 1 John 5:18). But he is wrong to say their faith was not genuine. The Lord Himself says some believe for a time and then fall away:
 
@@ -30568,9 +30568,9 @@ Joshua said that He did not have so much as a place to lie down:
 
 Then Crouch gave the verse his own meaning:
 
-> Here is the bottom line. **Jesus came to earth spiritually rich, but He came to earth in poverty to make us materially rich!** (Paul Crouch, TBN newsletter, November 2007 <https://www.tbn.org/sites/default/files/0711%20Nov%20Newsletter.pdf>)
+> Here is the bottom line. **Jesus came to earth spiritually rich, but He came to earth in poverty to make us materially rich!** (Paul Crouch, TBN newsletter, November 2007 <https://www.tbn.org/sites/default/files/0711%20Nov%20Newsletter.pdf>, bold in original)
 
-And he said what the riches are for: "***He wants you rich so that we can finance taking the Gospel to every human being on earth!*** <https://www.tbn.org/sites/default/files/0711%20Nov%20Newsletter.pdf>" This is the verse:
+And he said what the riches are for: "***He wants you rich so that we can finance taking the Gospel to every human being on earth!*** <https://www.tbn.org/sites/default/files/0711%20Nov%20Newsletter.pdf>" (bold and italics in original). This is the verse:
 
 > **For you know the grace of our lord Joshua Christ, that for your sakes he became poor, being rich, so that you through his poverty might become rich.** (2 Corinthians 8:9)
 
@@ -30588,7 +30588,7 @@ If Christ died to make His people rich in goods, He failed with His own apostles
 
 ## II. "An Even More Shocking Confession"
 
-In October 2006 Crouch taught that God's promise to supply our needs "**IS NOT FOR EVERYONE** <https://www.tbn.org/sites/default/files/0610%20Oct%20Newsletter.pdf>," but only for those who give. To prove it he went to the Corinthians, whom Paul had never charged for his preaching:
+In October 2006 Crouch taught that God's promise to supply our needs "**IS NOT FOR EVERYONE** <https://www.tbn.org/sites/default/files/0610%20Oct%20Newsletter.pdf>" (bold in original), but only for those who give. To prove it he went to the Corinthians, whom Paul had never charged for his preaching:
 
 > The apostle Paul makes a shocking admission to the church at Corinth: "DID I DO WRONG AND CHEAPEN MYSELF AND MAKE YOU LOOK DOWN ON ME BECAUSE I PREACHED GOD'S GOOD NEWS TO YOU WITHOUT CHARGING YOU ANYTHING?" (Paul Crouch, TBN newsletter, October 2006 <https://www.tbn.org/sites/default/files/0610%20Oct%20Newsletter.pdf>)
 
@@ -30596,7 +30596,7 @@ He found the same in the next chapter:
 
 > Paul later goes on to make an even more shocking confession to the Corinthian church who apparently still refused to give (Paul Crouch, TBN newsletter, October 2006 <https://www.tbn.org/sites/default/files/0610%20Oct%20Newsletter.pdf>)
 
-What he then quotes as the confession is, "**PLEASE FORGIVE ME FOR THIS WRONG.**" So, by TBN's reading, Paul did wrong by not asking the Corinthians for money, and was sorry. Read what Paul wrote:
+What he then quotes as the confession is, "**PLEASE FORGIVE ME FOR THIS WRONG**" (bold in original). So, by TBN's reading, Paul did wrong by not asking the Corinthians for money, and was sorry. Read what Paul wrote:
 
 > **Or did I commit a sin in humbling myself so that you might be exalted, because I preached the good news of the God to you freely?**[4]** I robbed other assemblies, taking wages to serve you. And when I was present with you and in need, I was a burden**[5]** to no one. For what I lacked the brethren who came from Macedonia supplied. And in everything I kept myself from being burdensome to you, and I will keep myself.** (2 Corinthians 11:7-9)
 
@@ -30646,7 +30646,7 @@ God gave His son because He loved, not because He had a need:
 
 In July 2011 the text was Haggai, where Yehvah struck the people's crops because they left His house in ruins and lived in paneled houses of their own. Crouch asked his readers whether they were out of debt and whether they had a job, and then,
 
-> **Okay, here it is: Are you helping to build the Temples God desires?** If not, could the problem be the same as in Haggai's day? Praise God, TBN is building human temples — *but are YOU helping?* (Paul Crouch, TBN newsletter, July 2011 <https://www.tbn.org/sites/default/files/1107%20July%20Newsletter.pdf>)
+> **Okay, here it is: Are you helping to build the Temples God desires?** If not, could the problem be the same as in Haggai's day? Praise God, TBN is building human temples — *but are YOU helping?* (Paul Crouch, TBN newsletter, July 2011 <https://www.tbn.org/sites/default/files/1107%20July%20Newsletter.pdf>, bold and italics in original)
 
 > Yes, your blessing begins as you pick up your phone or write and tell Jan and me you are ready to build! (Paul Crouch, TBN newsletter, July 2011 <https://www.tbn.org/sites/default/files/1107%20July%20Newsletter.pdf>)
 
@@ -30662,9 +30662,9 @@ Micah describes the men who teach this way:
 
 In July 2004 the gift for a pledge was a vial of oil:
 
-> *this compact vial of pure olive oil mixed with spikenard can become your point of contact with faith so that the Lord may "raise you up" in Jesus' name!* (TBN, TBN newsletter, July 2004 <https://www.tbn.org/sites/default/files/0407%20July%20Newsletter.pdf>)
+> *this compact vial of pure olive oil mixed with spikenard can become your point of contact with faith so that the Lord may "raise you up" in Jesus' name!* (TBN, TBN newsletter, July 2004 <https://www.tbn.org/sites/default/files/0407%20July%20Newsletter.pdf>, italics in original)
 
-> *Your love gift or Praise-a-Thon pledge will bring this oil and container to you as ever with our love and prayers for YOUR HEALING and divine health.* (TBN, TBN newsletter, July 2004 <https://www.tbn.org/sites/default/files/0407%20July%20Newsletter.pdf>)
+> *Your love gift or Praise-a-Thon pledge will bring this oil and container to you as ever with our love and prayers for YOUR HEALING and divine health.* (TBN, TBN newsletter, July 2004 <https://www.tbn.org/sites/default/files/0407%20July%20Newsletter.pdf>, italics in original)
 
 It cites James 5:14. There the sick man calls the elders, and they come and pray over him. He does not send money for oil in the mail. When Simon thought God's gift could be had for money, Peter said,
 
@@ -30696,7 +30696,7 @@ In July 2012 the lesson was spiritual warfare:
 
 > The trouble with most Christians' warfare is that they don't do enough talking to the devil! (Paul Crouch, TBN newsletter, July 2012 <https://www.tbn.org/sites/default/files/1207%20July%20Newsletter.pdf>)
 
-He asked whether his readers had ever been taught to "take authority over him, repossess what he had stolen from you, make him pay back double for all his thievery <https://www.tbn.org/sites/default/files/1207%20July%20Newsletter.pdf>," and he told them what to say: "***I bind you, satan, in the name of Jesus Christ, Son of the living God!*** <https://www.tbn.org/sites/default/files/1207%20July%20Newsletter.pdf>" The apostles did cast out demons in His name (Acts 16:18). But they did not take the devil to task, and Scripture says who does not dare to:
+He asked whether his readers had ever been taught to "take authority over him, repossess what he had stolen from you, make him pay back double for all his thievery <https://www.tbn.org/sites/default/files/1207%20July%20Newsletter.pdf>," and he told them what to say: "***I bind you, satan, in the name of Jesus Christ, Son of the living God!*** <https://www.tbn.org/sites/default/files/1207%20July%20Newsletter.pdf>" (bold and italics in original). The apostles did cast out demons in His name (Acts 16:18). But they did not take the devil to task, and Scripture says who does not dare to:
 
 > **But Michael the chief messenger, when he was disputing with the devil, arguing concerning the body of Moses, did not dare to bring a judgment of blasphemy, but said, "May the Lord rebuke you!"** (Jude 1:9)
 
@@ -30710,9 +30710,9 @@ And if goods are lost, it is not a debt for the devil to pay back. Job lost all 
 
 Jan Crouch wrote in July 2004 of the keys that Christ took:
 
-> because He took the keys of Death, Hell and the Grave for *me*, and because He arose Triumphantly on the third day holding those keys high above His beautiful, victorious head, and because He now GIVES those keys to me and to you (Jan Crouch, TBN newsletter, July 2004 <https://www.tbn.org/sites/default/files/0407%20July%20Newsletter.pdf>)
+> because He took the keys of Death, Hell and the Grave for *me*, and because He arose Triumphantly on the third day holding those keys high above His beautiful, victorious head, and because He now GIVES those keys to me and to you (Jan Crouch, TBN newsletter, July 2004 <https://www.tbn.org/sites/default/files/0407%20July%20Newsletter.pdf>, italics and underlining in original)
 
-He had said to her, she wrote, "*I have given you*, Jan Crouch, My authority <https://www.tbn.org/sites/default/files/0407%20July%20Newsletter.pdf>." The keys of the kingdom He gave to Peter (Matthew 16:19). The keys of death and Hades He holds Himself, and years after He rose He still had them:
+He had said to her, she wrote, "*I have given you*, Jan Crouch, My authority <https://www.tbn.org/sites/default/files/0407%20July%20Newsletter.pdf>" (italics and underlining in original). The keys of the kingdom He gave to Peter (Matthew 16:19). The keys of death and Hades He holds Himself, and years after He rose He still had them:
 
 > **And when I saw him, I fell at his feet as dead. And he laid his right hand upon me, saying, "Do not be afraid. I am the first and the last, and the living one, and I became dead, and behold, I am living unto the ages of the ages. Amen. And I have the keys of the death and of the Hades.** (Revelation 1:17-18)
 
@@ -30722,9 +30722,9 @@ No one dies or lives because Jan Crouch says so. She has since died, on the day 
 
 ## IX. "His Holiness"
 
-TBN's newsletters for 2004 and 2005 tell of the Crouches' visits with the pope of the Coptic Orthodox Church. Paul Crouch "***had the high honor of meeting His Holiness Pope Shenouda III*** <https://www.tbn.org/sites/default/files/0408%20Aug%20Newsletter.pdf>," and then the pope came to California:
+TBN's newsletters for 2004 and 2005 tell of the Crouches' visits with the pope of the Coptic Orthodox Church. Paul Crouch "***had the high honor of meeting His Holiness Pope Shenouda III*** <https://www.tbn.org/sites/default/files/0408%20Aug%20Newsletter.pdf>" (bold and italics in original), and then the pope came to California:
 
-> *We were highly honored by a visit to TBN's international headquarters in Costa Mesa, CA by **His Holiness Pope Shenouda III**, head of the 10 million member Coptic Orthodox Church in Egypt. Pope Shenouda has agreed to provide a program for the **Healing Channel*** (TBN, TBN newsletter, January 2005 <https://www.tbn.org/sites/default/files/0501%20Jan%20Newsletter.pdf>)
+> *We were highly honored by a visit to TBN's international headquarters in Costa Mesa, CA by **His Holiness Pope Shenouda III**, head of the 10 million member Coptic Orthodox Church in Egypt. Pope Shenouda has agreed to provide a program for the **Healing Channel*** (TBN, TBN newsletter, January 2005 <https://www.tbn.org/sites/default/files/0501%20Jan%20Newsletter.pdf>, bold and italics in original)
 
 Of a cardinal of Rome he wrote, "He, too, was warm and open to our efforts for this historic meeting of Christians of all denominations. <https://www.tbn.org/sites/default/files/0408%20Aug%20Newsletter.pdf>" "Pope" means father. Christ said,
 
@@ -30742,7 +30742,7 @@ In 2007 TBN bought the Holy Land Experience, a theme park in Orlando, Florida. C
 
 > The world simply cannot miss us — we are right where Jesus would be if He were here bodily and of course He is here spiritually! (Paul Crouch, TBN newsletter, August 2009 <https://www.tbn.org/sites/default/files/0908%20Aug%20Newsletter.pdf>)
 
-The place he means is, in his words, "right across from Universal Studios <https://www.tbn.org/sites/default/files/0908%20Aug%20Newsletter.pdf>." And his wife, by taking the park over, had "**caused it to be BORN AGAIN** <https://www.tbn.org/sites/default/files/0908%20Aug%20Newsletter.pdf>." God chose His own land and His own city, and they are not in Florida (Psalms 132:13-14; see Jerusalem is God <https://holygods.org/atc/jerusalemisgod/>). When He comes bodily, His feet will stand on the Mount of Olives (Zechariah 14:4). And to be born again is to be born of God, without which no one sees His kingdom. It is not a thing for a joke about a renovated theme park:
+The place he means is, in his words, "right across from Universal Studios <https://www.tbn.org/sites/default/files/0908%20Aug%20Newsletter.pdf>." And his wife, by taking the park over, had "**caused it to be BORN AGAIN** <https://www.tbn.org/sites/default/files/0908%20Aug%20Newsletter.pdf>" (bold in original). God chose His own land and His own city, and they are not in Florida (Psalms 132:13-14; see Jerusalem is God <https://holygods.org/atc/jerusalemisgod/>). When He comes bodily, His feet will stand on the Mount of Olives (Zechariah 14:4). And to be born again is to be born of God, without which no one sees His kingdom. It is not a thing for a joke about a renovated theme park:
 
 > **But as many as received him, to them he gave the right to become children of God, to those who believe in his name. Who were born not of blood, nor of the will of the flesh, nor of the will of man, but of God.** (John 1:12-13)
 
