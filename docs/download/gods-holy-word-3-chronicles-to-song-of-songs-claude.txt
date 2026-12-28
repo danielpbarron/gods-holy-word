@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-27 from https://holygods.org
+Generated 2026-12-28 from https://holygods.org
 File 3 of 6: 1 Chronicles to Song of Songs, Claude's renderings
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -345,7 +345,7 @@ Web page: https://holygods.org/1-chronicles/2/
 1 Chronicles 2:48 Caleb's concubine Maacah, he[72] begot Sheber[73] and Tirhanah[74].
 1 Chronicles 2:49 And she bore Shaaph the father of Madmannah, Sheva the father of Machbenah[75] and the father of Gibea[76]. And Caleb's daughter was Achsah.[77]
 
-1 Chronicles 2:50 These were the sons of Caleb. The sons of Hur, the firstborn of Ephrathah: Shobal the father of Town of Forests,[78]
+1 Chronicles 2:50 These were the sons of Caleb. The son of Hur, the firstborn of Ephrathah: Shobal the father of Town of Forests,[78]
 1 Chronicles 2:51 Salma the father of House of Bread,[79] Hareph[80] the father of House of Wall.[81]
 1 Chronicles 2:52 And Shobal the father of Town of Forests had sons: Haroeh[82], half of the Menuhoth.[83]
 1 Chronicles 2:53 And the families of Town of Forests were the Ithrite, and the Puthite, and the Shumathite, and the Mishraite. From these came out the Zorathite and the Eshtaolite.[84]
@@ -529,55 +529,55 @@ Web page: https://holygods.org/1-chronicles/4/
 
 1 Chronicles 4:1 The sons of Judah were Perez, Hezron, and Carmi, and Hur, and Shobal.[1]
 1 Chronicles 4:2 And Reaiah[2] son of Shobal begot Jahath[3], and Jahath begot Ahumai[4] and Lahad[5]. These were the families of the Zorathite.
-1 Chronicles 4:3 And these were of the father of Etam: Jezreel, and Ishma[6], and Idbash[7]. And the name of their sister was Hazzelelponi[8].
-1 Chronicles 4:4 And Penuel was the father of Gedor, and Ezer[9] the father of Hushah[10]. These were the sons of Hur, the firstborn of Ephrathah, the father of House of Bread.
+1 Chronicles 4:3 And these were of the father of Etam[6]: Jezreel, and Ishma[7], and Idbash[8]. And the name of their sister was Hazzelelponi[9].
+1 Chronicles 4:4 And Penuel was the father of Gedor, and Ezer[10] the father of Hushah[11]. These were the sons of Hur, the firstborn of Ephrathah, the father of House of Bread.
 
-1 Chronicles 4:5 And Ashhur the father of Tekoa had two women, Helah[11] and Naarah[12].
-1 Chronicles 4:6 And Naarah bore to him Ahuzzam[13], and Hepher, and Temeni[14], and Haahashtari[15]. These were the sons of Naarah.
-1 Chronicles 4:7 And the sons of Helah were Zereth[16], and Zohar,[17] and Ethnan[18].
-1 Chronicles 4:8 And Koz[19] begot Anub[20] and Zobebah[21], and the families of Aharhel[22] son of Harum[23].
+1 Chronicles 4:5 And Ashhur the father of Tekoa had two women, Helah[12] and Naarah[13].
+1 Chronicles 4:6 And Naarah bore to him Ahuzzam[14], and Hepher, and Temeni[15], and Haahashtari[16]. These were the sons of Naarah.
+1 Chronicles 4:7 And the sons of Helah were Zereth[17], and Zohar,[18] and Ethnan[19].
+1 Chronicles 4:8 And Koz[20] begot Anub[21] and Zobebah[22], and the families of Aharhel[23] son of Harum[24].
 
-1 Chronicles 4:9 And Jabez[24] was more honored[25] than his brothers. And his mother called his name Jabez, saying, “Because I bore with pain.”[26]
-1 Chronicles 4:10 And Jabez called to the Gods of Israel, saying, “If blessing, you will bless me,[27] and enlarge my border, and your hand be with me, and you keep me from bad, so that it not pain me . . .”[28] And Gods, he brought what he asked.[29]
+1 Chronicles 4:9 And Jabez[25] was more honored[26] than his brothers. And his mother called his name Jabez, saying, “Because I bore with pain.”[27]
+1 Chronicles 4:10 And Jabez called to the Gods of Israel, saying, “If blessing, you will bless me,[28] and enlarge my border, and your hand be with me, and you keep me from bad, so that it not pain me . . .”[29] And Gods, he brought what he asked.[30]
 
-1 Chronicles 4:11 And Chelub[30], the brother of Shuhah[31], begot Mehir[32]; he was the father of Eshton[33].
-1 Chronicles 4:12 And Eshton begot House of Rapha[34], and Paseah[35], and Tehinnah[36] the father of City of Serpent.[37] These were the men of Recah[38].
+1 Chronicles 4:11 And Chelub[31], the brother of Shuhah[32], begot Mehir[33]; he was the father of Eshton[34].
+1 Chronicles 4:12 And Eshton begot House of Rapha[35], and Paseah[36], and Tehinnah[37] the father of City of Serpent.[38] These were the men of Recah[39].
 
-1 Chronicles 4:13 And the sons of Kenaz were Othniel and Seraiah. And the sons of Othniel were Hathath[39].
-1 Chronicles 4:14 And Meonothai[40] begot Ophrah. And Seraiah begot Joab, the father of the Valley of Craftsmen,[41] for they were craftsmen.
+1 Chronicles 4:13 And the sons of Kenaz were Othniel and Seraiah. And the sons of Othniel were Hathath[40].
+1 Chronicles 4:14 And Meonothai[41] begot Ophrah. And Seraiah begot Joab, the father of the Valley of Craftsmen,[42] for they were craftsmen.
 
-1 Chronicles 4:15 And the sons of Caleb son of Jephunneh were Iru[42], Terebinth,[43] and Naam[44]. And the sons of Terebinth were Kenaz.[45]
-1 Chronicles 4:16 And the sons of Jehallelel[46] were Ziph, and Ziphah[47], Tiria[48], and Asareel[49].
-1 Chronicles 4:17 And the son of Ezrah[50] was Jether, and Mered[51], and Epher, and Jalon[52]. And she conceived[53] Miriam, and Shammai, and Ishbah[54] the father of Eshtemoa.
-1 Chronicles 4:18 And his woman, the Jewess,[55] bore Jered the father of Gedor, and Heber the father of Sochoh, and Jekuthiel[56] the father of Zanoah. And these were the sons of Bithiah[57] Pharaoh's daughter, whom Mered took.
-1 Chronicles 4:19 And the sons of the woman of Hodiah[58], the sister of Naham[59], were the father of Keilah the Garmite, and Eshtemoa the Maachathite.
-1 Chronicles 4:20 And the sons of Shimon[60] were Amnon, and Rinnah[61], Ben-hanan[62], and Tilon.[63] And the sons of Ishi were Zoheth[64] and Ben-zoheth[65].
+1 Chronicles 4:15 And the sons of Caleb son of Jephunneh were Iru[43], Terebinth,[44] and Naam[45]. And the sons of Terebinth were Kenaz.[46]
+1 Chronicles 4:16 And the sons of Jehallelel[47] were Ziph, and Ziphah[48], Tiria[49], and Asareel[50].
+1 Chronicles 4:17 And the son of Ezrah[51] was Jether, and Mered[52], and Epher, and Jalon[53]. And she conceived[54] Miriam, and Shammai, and Ishbah[55] the father of Eshtemoa.
+1 Chronicles 4:18 And his woman, the Jewess,[56] bore Jered the father of Gedor, and Heber the father of Sochoh, and Jekuthiel[57] the father of Zanoah. And these were the sons of Bithiah[58] Pharaoh's daughter, whom Mered took.
+1 Chronicles 4:19 And the sons of the woman of Hodiah[59], the sister of Naham[60], were the father of Keilah the Garmite, and Eshtemoa the Maachathite.
+1 Chronicles 4:20 And the sons of Shimon[61] were Amnon, and Rinnah[62], Ben-hanan[63], and Tilon.[64] And the sons of Ishi were Zoheth[65] and Ben-zoheth[66].
 
-1 Chronicles 4:21 The sons of Shelah son of Judah were Er the father of Lecah[66], and Laadah[67] the father of Mareshah, and the families of the house of the work of the fine linen,[68] of the house of Ashbea[69],
-1 Chronicles 4:22 and Jokim[70], and the men of Chozeba[71], and Joash, and Saraph[72], who ruled in Moab, and Jashubi-lehem.[73] And the matters are ancient.[74]
-1 Chronicles 4:23 These were the potters, and the inhabitants of Plantings and Wall.[75] With the king, in his work, they dwelt there.
+1 Chronicles 4:21 The sons of Shelah son of Judah were Er the father of Lecah[67], and Laadah[68] the father of Mareshah, and the families of the house of the work of the fine linen,[69] of the house of Ashbea[70],
+1 Chronicles 4:22 and Jokim[71], and the men of Chozeba[72], and Joash, and Saraph[73], who ruled in Moab, and Jashubi-lehem.[74] And the matters are ancient.[75]
+1 Chronicles 4:23 These were the potters, and the inhabitants of Plantings and Wall.[76] With the king, in his work, they dwelt there.
 
-1 Chronicles 4:24 The sons of Simeon were Nemuel, and Jamin, Jarib[76], Zerah, Shaul.[77]
+1 Chronicles 4:24 The sons of Simeon were Nemuel, and Jamin, Jarib[77], Zerah, Shaul.[78]
 1 Chronicles 4:25 Shallum his son, Mibsam his son, Mishma his son.
-1 Chronicles 4:26 And the sons of Mishma were Hamuel[78] his son, Zaccur his son, Shimei his son.
-1 Chronicles 4:27 And Shimei had sixteen sons and six daughters, but his brothers did not have many sons, nor did all their family multiply like the sons of Judah.[79]
-1 Chronicles 4:28 And they dwelt in Beer Sheba,[80] and Moladah, and village of Fox,
-1 Chronicles 4:29 and in Bilhah,[81] and in Bone, and in Tolad,[82]
-1 Chronicles 4:30 and in Bethuel,[83] and in Hormah, and in Ziklag,
-1 Chronicles 4:31 and in House of the Chariots, and in Village of Horses,[84] and in House of Birei,[85] and in Two Gates.[86] These were their cities until David reigned.
-1 Chronicles 4:32 And their villages were Etam, and Eye, Pomegranate, and Tochen[87], and Smoke,[88] five cities,
-1 Chronicles 4:33 and all their villages that were around these cities unto Baal.[89] These were their dwellings, and they had their genealogy.[90]
+1 Chronicles 4:26 And the sons of Mishma were Hamuel[79] his son, Zaccur his son, Shimei his son.
+1 Chronicles 4:27 And Shimei had sixteen sons and six daughters, but his brothers did not have many sons, nor did all their family multiply like the sons of Judah.[80]
+1 Chronicles 4:28 And they dwelt in Beer Sheba,[81] and Moladah, and village of Fox,
+1 Chronicles 4:29 and in Bilhah,[82] and in Bone, and in Tolad,[83]
+1 Chronicles 4:30 and in Bethuel,[84] and in Hormah, and in Ziklag,
+1 Chronicles 4:31 and in House of the Chariots, and in Village of Horses,[85] and in House of Birei,[86] and in Two Gates.[87] These were their cities until David reigned.
+1 Chronicles 4:32 And their villages were Etam, and Eye, Pomegranate, and Tochen[88], and Smoke,[89] five cities,
+1 Chronicles 4:33 and all their villages that were around these cities unto Baal.[90] These were their dwellings, and they had their genealogy.[91]
 
-1 Chronicles 4:34 And Meshobab[91], and Jamlech[92], and Joshah[93] son of Amaziah,
-1 Chronicles 4:35 and Joel, and Jehu son of Joshibiah[94] son of Seraiah son of Asiel[95],
-1 Chronicles 4:36 and Elioenai, and Jaakobah[96], and Jeshohaiah[97], and Asaiah, and Adiel[98], and Jesimiel[99], and Benaiah,
-1 Chronicles 4:37 and Ziza[100] son of Shiphi[101] son of Allon son of Jedaiah[102] son of Shimri[103] son of Shemaiah.
-1 Chronicles 4:38 These who came by names were leaders in their families, and the house of their fathers broke out to a multitude.[104]
+1 Chronicles 4:34 And Meshobab[92], and Jamlech[93], and Joshah[94] son of Amaziah,
+1 Chronicles 4:35 and Joel, and Jehu son of Joshibiah[95] son of Seraiah son of Asiel[96],
+1 Chronicles 4:36 and Elioenai, and Jaakobah[97], and Jeshohaiah[98], and Asaiah, and Adiel[99], and Jesimiel[100], and Benaiah,
+1 Chronicles 4:37 and Ziza[101] son of Shiphi[102] son of Allon son of Jedaiah[103] son of Shimri[104] son of Shemaiah.
+1 Chronicles 4:38 These who came by names were leaders in their families, and the house of their fathers broke out to a multitude.[105]
 1 Chronicles 4:39 And they went to the entrance of Gedor, unto the east of the valley, to seek pasture for their flock.
-1 Chronicles 4:40 And they found fat and good pasture, and the land was broad of hands,[105] and quiet, and at ease, because from Ham were those who dwelt there before.
-1 Chronicles 4:41 And these who were written by names came in the days of Hezekiahu king of Judah, and they struck their tents and the Meunim[106] who were found there, and doomed them to destruction[107] unto this day. And they dwelt in their place, because there was pasture there for their flock.
+1 Chronicles 4:40 And they found fat and good pasture, and the land was broad of hands,[106] and quiet, and at ease, because from Ham were those who dwelt there before.
+1 Chronicles 4:41 And these who were written by names came in the days of Hezekiahu king of Judah, and they struck their tents and the Meunim[107] who were found there, and doomed them to destruction[108] unto this day. And they dwelt in their place, because there was pasture there for their flock.
 1 Chronicles 4:42 And from them, from the sons of Simeon, five hundred men went to Mount Seir, and Pelatiah, and Neariah, and Rephaiah, and Uzziel, the sons of Ishi, were at their head.
-1 Chronicles 4:43 And they struck the remnant of those who had escaped of Amalek,[108] and they have dwelt there unto this day.
+1 Chronicles 4:43 And they struck the remnant of those who had escaped of Amalek,[109] and they have dwelt there unto this day.
 
 Footnotes to 1 Chronicles 4 (Claude's rendering, not Darwin Fish's):
 [1] (1 Chronicles 4:1) These are not all sons, but sons and grandsons, a line from Judah: Perez (2:4), Hezron (2:5), Carmi (Chelubai? 2:9), Hur (2:19), Shobal (2:50).
@@ -585,109 +585,110 @@ Footnotes to 1 Chronicles 4 (Claude's rendering, not Darwin Fish's):
 [3] (1 Chronicles 4:2) יַחַת (yachat) “Jahath” - found also in 1 Chronicles 6:20(H5), 43(H28); 23:10-11; 24:22; 2 Chronicles 34:12.
 [4] (1 Chronicles 4:2) אֲחוּמַי ('achumay) “Ahumai” - only here.
 [5] (1 Chronicles 4:2) לַהַד (lahad) “Lahad” - only here.
-[6] (1 Chronicles 4:3) יִשְׁמָא (yishmâ') “Ishma” - only here.
-[7] (1 Chronicles 4:3) יִדְבָּשׁ (yidbâsh) “Idbash” - only here.
-[8] (1 Chronicles 4:3) צְלֶלְפּוֹנִי (tselelponiy) “Hazzelelponi” - only here.
-[9] (1 Chronicles 4:4) עֵזֶר (`êzer) “Ezer” (= help) - found also in 1 Chronicles 12:9(H10); Nehemiah 3:19; 12:42.
-[10] (1 Chronicles 4:4) חוּשָׁה (chushâh) “Hushah” - only here.
-[11] (1 Chronicles 4:5) חֶלְאָה (chel'âh) “Helah” - found also in 1 Chronicles 4:7.
-[12] (1 Chronicles 4:5) נַעֲרָה (na`arâh) “Naarah” (= young woman) - found also in 1 Chronicles 4:6(2x).
-[13] (1 Chronicles 4:6) אֲחֻזָּם ('achuzzâm) “Ahuzzam” - only here.
-[14] (1 Chronicles 4:6) תֵּימְנִי (têymeniy) “Temeni” - only here.
-[15] (1 Chronicles 4:6) אֲחַשְׁתָּרִי ('achashtâriy) “Haahashtari” - only here.
-[16] (1 Chronicles 4:7) צֶרֶת (tseret) “Zereth” - only here.
-[17] (1 Chronicles 4:7) Written יצחר; read וְצֹחַר (vetsochar). The written form would be read “Izhar.”
-[18] (1 Chronicles 4:7) אֶתְנַן ('etnan) “Ethnan” - only here.
-[19] (1 Chronicles 4:8) קוֹץ (qots) “Koz” (= thorn) - found also in 1 Chronicles 24:10; Ezra 2:61; Nehemiah 3:4, 21; 7:63.
-[20] (1 Chronicles 4:8) עָנוּב (`ânuv) “Anub” - only here.
-[21] (1 Chronicles 4:8) צֹבֵבָה (tsovêvâh) “Zobebah” - only here.
-[22] (1 Chronicles 4:8) אֲחַרְחֵל ('acharchêl) “Aharhel” - only here.
-[23] (1 Chronicles 4:8) הָרֻם (hârum) “Harum” - only here.
-[24] (1 Chronicles 4:9) יַעְבֵּץ (ya`bêts) “Jabez” - found also in 1 Chronicles 2:55; 4:10.
-[25] (1 Chronicles 4:9) נִכְבָּד (nikhbâd) “honored,” the same verb as in Genesis 34:19 (“honored more than all the house of his father”).
-[26] (1 Chronicles 4:9) בְּעֹצֶב (be`otsev) “with pain” (KJV “with sorrow”; YLT “with grief”). The name יַעְבֵּץ (ya`bêts) “Jabez” sounds like עֹצֶב (`otsev) “pain” with its letters turned around. See Genesis 3:16 (עֶצֶב (`etsev), “pain”).
-[27] (1 Chronicles 4:10) “If blessing, you will bless me” (KJV “Oh that thou wouldest bless me indeed”; YLT “If blessing Thou dost bless me”) - אִם בָּרֵךְ תְּבָרֲכֵנִי ('im bârêkh tevârakhêniy). This is the Hebrew way of saying, “Oh that you would surely bless me.” Compare 1 Samuel 1:11, “if seeing, you look.” The request ends without its result (“if . . .”), as in Exodus 32:32.
-[28] (1 Chronicles 4:10) עָצְבִּי (`otsbiy) “pain me” (KJV “grieve me”), the same root as “pain” in verse 9.
-[29] (1 Chronicles 4:10) “And Gods, he brought” (KJV “And God granted him that which he requested”; YLT “and God bringeth in”) - וַיָּבֵא אֱלֹהִים (vayyâvê' 'elohiym), singular verb with the plural noun. See Genesis 1:1 and footnote. For Gods granting a request, see Psalm 20:4-5(H5-6); 37:4; 145:19; Matthew 7:7-11; 1 John 5:14-15.
-[30] (1 Chronicles 4:11) כְּלוּב (keluv) “Chelub” - found also in 1 Chronicles 27:26.
-[31] (1 Chronicles 4:11) שׁוּחָה (shuchâh) “Shuhah” - only here.
-[32] (1 Chronicles 4:11) מְחִיר (mechiyr) “Mehir” (= price) - only here.
-[33] (1 Chronicles 4:11) אֶשְׁתּוֹן ('eshton) “Eshton” - found also in 1 Chronicles 4:12.
-[34] (1 Chronicles 4:12) בֵּית רָפָא (bêyt râphâ') “Rapha” - only here.
-[35] (1 Chronicles 4:12) פָּסֵחַ (pâsêach) “Paseah” (= limping) - found also in Ezra 2:49; Nehemiah 3:6; 7:51.
-[36] (1 Chronicles 4:12) תְּחִנָּה (techinnâh) “Tehinnah” (= supplication) - only here.
-[37] (1 Chronicles 4:12) עִיר נָחָשׁ (`iyr nâchâsh) “City of Serpent” - only here. NKJV “Ir Nahash.” Darwin translates נָחָשׁ (nâchâsh) as “Serpent” when it is a name (e.g. 1 Samuel 11:1; 2 Samuel 17:25).
-[38] (1 Chronicles 4:12) רֵכָה (rêkhâh) “Recah” - only here.
-[39] (1 Chronicles 4:13) חֲתַת (chatat) “Hathath” (= terror) - only here.
-[40] (1 Chronicles 4:14) מְעוֹנֹתַי (me`onotay) “Meonothai” - only here.
-[41] (1 Chronicles 4:14) גֵּיא חֲרָשִׁים (gêy' chârâshiym) “Valley of Craftsmen,” found also in Nehemiah 11:35. NKJV “Ge Harashim.”
-[42] (1 Chronicles 4:15) עִירוּ (`iyru) “Iru” - only here.
-[43] (1 Chronicles 4:15) אֵלָה ('êlâh) “Terebinth,” as Darwin translates this name in Genesis 36:41 and 1 Kings 16:6-14 (NKJV “Elah”).
-[44] (1 Chronicles 4:15) נַעַם (na`am) “Naam” (= pleasantness) - only here.
-[45] (1 Chronicles 4:15) וּקְנַז (uqnaz) “and Kenaz.” The “and” suggests another name has dropped out, perhaps, “the sons of Terebinth were . . . and Kenaz.”
-[46] (1 Chronicles 4:16) יְהַלֶּלְאֵל (yehallel'êl) “Jehallelel” (= he will praise God) - found also in 2 Chronicles 29:12.
-[47] (1 Chronicles 4:16) זִיפָה (ziyphâh) “Ziphah” - only here.
-[48] (1 Chronicles 4:16) תִּירְיָא (tiyreyâ') “Tiria” - only here.
-[49] (1 Chronicles 4:16) אֲשַׂרְאֵל ('asar'êl) “Asareel” - only here.
-[50] (1 Chronicles 4:17) עֶזְרָה (`ezrâh) “Ezrah” (= help) - only here.
-[51] (1 Chronicles 4:17) מֶרֶד (mered) “Mered” (= rebellion) - found also in 1 Chronicles 4:18.
-[52] (1 Chronicles 4:17) יָלוֹן (yâlon) “Jalon” - only here.
-[53] (1 Chronicles 4:17) וַתַּהַר (vattahar) “and she conceived” (KJV “and she bare”). The Hebrew does not say who “she” is. Verse 18 suggests she is Bithiah daughter of Pharaoh, the woman of Mered, and that the end of verse 18 belongs here.
-[54] (1 Chronicles 4:17) יִשְׁבַּח (yishbach) “Ishbah” - only here.
-[55] (1 Chronicles 4:18) הַיְהֻדִיָּה (hayehudiyyâh) “the Jewess” (NKJV “his wife Jehudijah”), the feminine of יְהוּדִי (yehudiy) “Jew” (= of Judah), found first in 2 Kings 16:6; 25:25.
-[56] (1 Chronicles 4:18) יְקוּתִיאֵל (yequtiy'êl) “Jekuthiel” - only here.
-[57] (1 Chronicles 4:18) בִּתְיָה (bityâh) “Bithiah” (= daughter of Yah) - only here.
-[58] (1 Chronicles 4:19) הוֹדִיָּה (hodiyyâh) “Hodiah” (= majesty of Yah) - found also in Nehemiah 10:10(H11), 13(H14), 18(H19).
-[59] (1 Chronicles 4:19) נַחַם (nacham) “Naham” (= comfort) - only here.
-[60] (1 Chronicles 4:20) שִׁימוֹן (shiymon) “Shimon” - only here.
-[61] (1 Chronicles 4:20) רִנָּה (rinnâh) “Rinnah” - only here.
-[62] (1 Chronicles 4:20) בֶּן־חָנָן (ben-chânân) “Ben-hanan” (= son of grace) - only here.
-[63] (1 Chronicles 4:20) Written ותולון; read וְתִילוֹן (vetiylon). The written form would be read “Tulon.”
-[64] (1 Chronicles 4:20) זוֹחֵת (zochêt) “Zoheth” - only here.
-[65] (1 Chronicles 4:20) בֶּן־זוֹחֵת (ben-zochêt) “Ben-zoheth” - only here.
-[66] (1 Chronicles 4:21) לֵכָה (lêkhâh) “Lecah” - only here.
-[67] (1 Chronicles 4:21) לַעְדָּה (la`dâh) “Laadah” - only here.
-[68] (1 Chronicles 4:21) “fine linen” - בּוּץ (buts), found also in 1 Chronicles 15:27; 2 Chronicles 2:14(H13); 3:14; 5:12; Esther 1:6; 8:15; Ezekiel 27:16.
-[69] (1 Chronicles 4:21) אַשְׁבֵּעַ ('ashbê`a) “Ashbea” - only here.
-[70] (1 Chronicles 4:22) יוֹקִים (yoqiym) “Jokim” - only here.
-[71] (1 Chronicles 4:22) כֹּזְבָא (kozevâ') “Chozeba” (= lying) - only here.
-[72] (1 Chronicles 4:22) שָׂרָף (sârâph) “Saraph” (= burning one) - only here.
-[73] (1 Chronicles 4:22) וְיָשֻׁבִי לָחֶם (veyâshuviy lâchem) “and Jashubi-lehem” - only here. It may also be read, “and they returned to Lehem,” or “to House of Bread” (Bethlehem).
-[74] (1 Chronicles 4:22) וְהַדְּבָרִים עַתִּיקִים (vehaddevâriym `attiyqiym) “And the matters are ancient” (KJV “And these are ancient things”; NAS “And the records are ancient”). The word for “ancient” is found also in Isaiah 28:9 (“taken from”) and, in Aramaic, in Daniel 7:9, 13, 22, “the Ancient of Days.”
-[75] (1 Chronicles 4:23) נְטָעִים (netâ`iym) “Plantings” and גְדֵרָה (gedêrâh) “Wall” (or “sheepfold,” as in Numbers 32:16). NKJV “Netaim and Gederah.” Gederah is found also in Joshua 15:36.
-[76] (1 Chronicles 4:24) יָרִיב (yâriyv) “Jarib” (= he will contend) - found also in Ezra 8:16; 10:18.
-[77] (1 Chronicles 4:24) Compare Genesis 46:10; Exodus 6:15; Numbers 26:12-14. “Nemuel” is “Jemuel” in Genesis 46:10 and Exodus 6:15, and “Jarib” is “Jachin.” “Zerah” is “Zohar” in Genesis 46:10 and Exodus 6:15.
-[78] (1 Chronicles 4:26) חַמּוּאֵל (chammu'êl) “Hamuel” - only here.
-[79] (1 Chronicles 4:27) See Numbers 1:22-23; 26:14 (Simeon 59,300, then 22,200). Compare Genesis 49:5-7, “I will divide them in Jacob and scatter them in Israel.”
-[80] (1 Chronicles 4:28) 1 Chronicles 4:28-33 follows Joshua 19:2-8 with some differences of spelling.
-[81] (1 Chronicles 4:29) בִּלְהָה (bilhâh) “Bilhah,” here a city, called בָּלָה (bâlâh) “Balah” in Joshua 19:3 (Darwin, “Worn Out”).
-[82] (1 Chronicles 4:29) תּוֹלָד (tolâd) “Tolad,” called אֶלְתּוֹלַד ('eltolad) “Eltolad” in Joshua 19:4.
-[83] (1 Chronicles 4:30) Called בְּתוּל (betul) “Bethul” in Joshua 19:4.
-[84] (1 Chronicles 4:31) חֲצַר סוּסִים (chatsar susiym) “Village of Horses” (KJV, YLT “Hazar-susim”) - only here. Joshua 19:5 has חֲצַר סוּסָה (chatsar susâh) “Village of Mare.”
-[85] (1 Chronicles 4:31) Called בֵּית לְבָאוֹת (bêyt levâ'ot) “House of Lebaoth” in Joshua 19:6.
-[86] (1 Chronicles 4:31) שַׁעֲרָיִם (sha`arayim) “Two Gates,” as Darwin translates it in Joshua 15:36 and 1 Samuel 17:52. NKJV “Shaaraim.” Joshua 19:6 has שָׁרוּחֶן (shâruchen) “Sharuhen.”
-[87] (1 Chronicles 4:32) תֹּכֶן (tokhen) “Tochen” - only here.
-[88] (1 Chronicles 4:32) עָשָׁן (`âshân) “Smoke” (KJV, YLT “Ashan”), as Darwin translates it in Joshua 19:7.
-[89] (1 Chronicles 4:33) בָּעַל (bâ`al) “Baal,” called בַּעֲלַת בְּאֵר (ba`alat be'êr) “Baalath Beer” in Joshua 19:8.
-[90] (1 Chronicles 4:33) “their genealogy” - הִתְיַחְשָׂם (hityachsâm), from the verb יָחַשׂ (yâchas) “be counted by genealogy,” found first here and only in Chronicles, Ezra and Nehemiah: 1 Chronicles 5:1, 7, 17; 7:5, 7, 9, 40; 9:1, 22; 2 Chronicles 12:15; 31:16-19; Ezra 2:62; 8:1, 3; Nehemiah 7:5, 64.
-[91] (1 Chronicles 4:34) מְשׁוֹבָב (meshovâv) “Meshobab” - only here.
-[92] (1 Chronicles 4:34) יַמְלֵךְ (yamlêkh) “Jamlech” (= he will reign) - only here.
-[93] (1 Chronicles 4:34) יוֹשָׁה (yoshâh) “Joshah” - only here.
-[94] (1 Chronicles 4:35) יוֹשִׁבְיָה (yoshivyâh) “Joshibiah” (= Yah causes to dwell) - only here.
-[95] (1 Chronicles 4:35) עֲשִׂיאֵל (`asiy'êl) “Asiel” (= made by God) - only here.
-[96] (1 Chronicles 4:36) יַעֲקֹבָה (ya`aqovâh) “Jaakobah” - only here.
-[97] (1 Chronicles 4:36) יְשׁוֹחָיָה (yeshochâyâh) “Jeshohaiah” - only here.
-[98] (1 Chronicles 4:36) עֲדִיאֵל (`adiy'êl) “Adiel” (= ornament of God) - found also in 1 Chronicles 9:12; 27:25.
-[99] (1 Chronicles 4:36) יְשִׁימָאֵל (yeshiymâ'êl) “Jesimiel” - only here.
-[100] (1 Chronicles 4:37) זִיזָא (ziyzâ') “Ziza” - found also in 2 Chronicles 11:20.
-[101] (1 Chronicles 4:37) שִׁפְעִי (shiph`iy) “Shiphi” (= abundance) - only here.
-[102] (1 Chronicles 4:37) יְדָיָה (yedâyâh) “Jedaiah” - found also in Nehemiah 3:10.
-[103] (1 Chronicles 4:37) שִׁמְרִי (shimriy) “Shimri” - found also in 1 Chronicles 11:45; 26:10; 2 Chronicles 29:13.
-[104] (1 Chronicles 4:38) פָּרְצוּ לָרוֹב (pâretsu lârov) “broke out to a multitude” (KJV “increased greatly”; YLT “have broken forth into a multitude”). See Genesis 28:14 (“spread out”); 30:30 (“increased”), 43; Exodus 1:12.
-[105] (1 Chronicles 4:40) “broad of hands” - רַחֲבַת יָדַיִם (rachavat yâdayim), that is, “wide on both sides,” as in Genesis 34:21 (Darwin, “wide on both hands”; NKJV “large enough”); Judges 18:10; Nehemiah 7:4; Psalm 104:25; Isaiah 22:18; 33:21. See Genesis 10:11 and footnote.
-[106] (1 Chronicles 4:41) Written המעינים; read הַמְּעוּנִים (hamme`uniym). מְעוּנִים (me`uniym) “Meunim” (KJV, YLT “habitations”), a people found also in 2 Chronicles 26:7; Ezra 2:50; Nehemiah 7:52. The written form would be read “the springs” or “the dwellings.”
-[107] (1 Chronicles 4:41) וַיַּחֲרִימֻם (vayyachariymum) “and doomed them to destruction” (KJV, NAS “destroyed them utterly”; YLT “devote them to destruction”), the verb of חֵרֶם (chêrem) (“that doomed to destruction”). See Joshua 6:17-21; 7:1 and footnotes.
-[108] (1 Chronicles 4:43) See Exodus 17:14-16; Deuteronomy 25:17-19; 1 Samuel 15:1-35; 30:1-20; 2 Samuel 8:12.
+[6] (1 Chronicles 4:3) “Of” is supplied, as in the KJV and YLT. The Hebrew has “And these, the father of Etam.”
+[7] (1 Chronicles 4:3) יִשְׁמָא (yishmâ') “Ishma” - only here.
+[8] (1 Chronicles 4:3) יִדְבָּשׁ (yidbâsh) “Idbash” - only here.
+[9] (1 Chronicles 4:3) צְלֶלְפּוֹנִי (tselelponiy) “Hazzelelponi” - only here.
+[10] (1 Chronicles 4:4) עֵזֶר (`êzer) “Ezer” (= help) - found also in 1 Chronicles 12:9(H10); Nehemiah 3:19; 12:42.
+[11] (1 Chronicles 4:4) חוּשָׁה (chushâh) “Hushah” - only here.
+[12] (1 Chronicles 4:5) חֶלְאָה (chel'âh) “Helah” - found also in 1 Chronicles 4:7.
+[13] (1 Chronicles 4:5) נַעֲרָה (na`arâh) “Naarah” (= young woman) - found also in 1 Chronicles 4:6(2x).
+[14] (1 Chronicles 4:6) אֲחֻזָּם ('achuzzâm) “Ahuzzam” - only here.
+[15] (1 Chronicles 4:6) תֵּימְנִי (têymeniy) “Temeni” - only here.
+[16] (1 Chronicles 4:6) אֲחַשְׁתָּרִי ('achashtâriy) “Haahashtari” - only here.
+[17] (1 Chronicles 4:7) צֶרֶת (tseret) “Zereth” - only here.
+[18] (1 Chronicles 4:7) Written יצחר; read וְצֹחַר (vetsochar). The written form would be read “Izhar.”
+[19] (1 Chronicles 4:7) אֶתְנַן ('etnan) “Ethnan” - only here.
+[20] (1 Chronicles 4:8) קוֹץ (qots) “Koz” (= thorn) - found also in 1 Chronicles 24:10; Ezra 2:61; Nehemiah 3:4, 21; 7:63.
+[21] (1 Chronicles 4:8) עָנוּב (`ânuv) “Anub” - only here.
+[22] (1 Chronicles 4:8) צֹבֵבָה (tsovêvâh) “Zobebah” - only here.
+[23] (1 Chronicles 4:8) אֲחַרְחֵל ('acharchêl) “Aharhel” - only here.
+[24] (1 Chronicles 4:8) הָרֻם (hârum) “Harum” - only here.
+[25] (1 Chronicles 4:9) יַעְבֵּץ (ya`bêts) “Jabez” - found also in 1 Chronicles 2:55; 4:10.
+[26] (1 Chronicles 4:9) נִכְבָּד (nikhbâd) “honored,” the same verb as in Genesis 34:19 (“honored more than all the house of his father”).
+[27] (1 Chronicles 4:9) בְּעֹצֶב (be`otsev) “with pain” (KJV “with sorrow”; YLT “with grief”). The name יַעְבֵּץ (ya`bêts) “Jabez” sounds like עֹצֶב (`otsev) “pain” with its letters turned around. See Genesis 3:16 (עֶצֶב (`etsev), “pain”).
+[28] (1 Chronicles 4:10) “If blessing, you will bless me” (KJV “Oh that thou wouldest bless me indeed”; YLT “If blessing Thou dost bless me”) - אִם בָּרֵךְ תְּבָרֲכֵנִי ('im bârêkh tevârakhêniy). This is the Hebrew way of saying, “Oh that you would surely bless me.” Compare 1 Samuel 1:11, “if seeing, you look.” The request ends without its result (“if . . .”), as in Exodus 32:32.
+[29] (1 Chronicles 4:10) עָצְבִּי (`otsbiy) “pain me” (KJV “grieve me”), the same root as “pain” in verse 9.
+[30] (1 Chronicles 4:10) “And Gods, he brought” (KJV “And God granted him that which he requested”; YLT “and God bringeth in”) - וַיָּבֵא אֱלֹהִים (vayyâvê' 'elohiym), singular verb with the plural noun. See Genesis 1:1 and footnote. For Gods granting a request, see Psalm 20:4-5(H5-6); 37:4; 145:19; Matthew 7:7-11; 1 John 5:14-15.
+[31] (1 Chronicles 4:11) כְּלוּב (keluv) “Chelub” - found also in 1 Chronicles 27:26.
+[32] (1 Chronicles 4:11) שׁוּחָה (shuchâh) “Shuhah” - only here.
+[33] (1 Chronicles 4:11) מְחִיר (mechiyr) “Mehir” (= price) - only here.
+[34] (1 Chronicles 4:11) אֶשְׁתּוֹן ('eshton) “Eshton” - found also in 1 Chronicles 4:12.
+[35] (1 Chronicles 4:12) בֵּית רָפָא (bêyt râphâ') “Rapha” - only here.
+[36] (1 Chronicles 4:12) פָּסֵחַ (pâsêach) “Paseah” (= limping) - found also in Ezra 2:49; Nehemiah 3:6; 7:51.
+[37] (1 Chronicles 4:12) תְּחִנָּה (techinnâh) “Tehinnah” (= supplication) - only here.
+[38] (1 Chronicles 4:12) עִיר נָחָשׁ (`iyr nâchâsh) “City of Serpent” - only here. NKJV “Ir Nahash.” Darwin translates נָחָשׁ (nâchâsh) as “Serpent” when it is a name (e.g. 1 Samuel 11:1; 2 Samuel 17:25).
+[39] (1 Chronicles 4:12) רֵכָה (rêkhâh) “Recah” - only here.
+[40] (1 Chronicles 4:13) חֲתַת (chatat) “Hathath” (= terror) - only here.
+[41] (1 Chronicles 4:14) מְעוֹנֹתַי (me`onotay) “Meonothai” - only here.
+[42] (1 Chronicles 4:14) גֵּיא חֲרָשִׁים (gêy' chârâshiym) “Valley of Craftsmen,” found also in Nehemiah 11:35. NKJV “Ge Harashim.”
+[43] (1 Chronicles 4:15) עִירוּ (`iyru) “Iru” - only here.
+[44] (1 Chronicles 4:15) אֵלָה ('êlâh) “Terebinth,” as Darwin translates this name in Genesis 36:41 and 1 Kings 16:6-14 (NKJV “Elah”).
+[45] (1 Chronicles 4:15) נַעַם (na`am) “Naam” (= pleasantness) - only here.
+[46] (1 Chronicles 4:15) וּקְנַז (uqnaz) “and Kenaz.” The “and” suggests another name has dropped out, perhaps, “the sons of Terebinth were . . . and Kenaz.”
+[47] (1 Chronicles 4:16) יְהַלֶּלְאֵל (yehallel'êl) “Jehallelel” (= he will praise God) - found also in 2 Chronicles 29:12.
+[48] (1 Chronicles 4:16) זִיפָה (ziyphâh) “Ziphah” - only here.
+[49] (1 Chronicles 4:16) תִּירְיָא (tiyreyâ') “Tiria” - only here.
+[50] (1 Chronicles 4:16) אֲשַׂרְאֵל ('asar'êl) “Asareel” - only here.
+[51] (1 Chronicles 4:17) עֶזְרָה (`ezrâh) “Ezrah” (= help) - only here.
+[52] (1 Chronicles 4:17) מֶרֶד (mered) “Mered” (= rebellion) - found also in 1 Chronicles 4:18.
+[53] (1 Chronicles 4:17) יָלוֹן (yâlon) “Jalon” - only here.
+[54] (1 Chronicles 4:17) וַתַּהַר (vattahar) “and she conceived” (KJV “and she bare”). The Hebrew does not say who “she” is. Verse 18 suggests she is Bithiah daughter of Pharaoh, the woman of Mered, and that the end of verse 18 belongs here.
+[55] (1 Chronicles 4:17) יִשְׁבַּח (yishbach) “Ishbah” - only here.
+[56] (1 Chronicles 4:18) הַיְהֻדִיָּה (hayehudiyyâh) “the Jewess” (NKJV “his wife Jehudijah”), the feminine of יְהוּדִי (yehudiy) “Jew” (= of Judah), found first in 2 Kings 16:6; 25:25.
+[57] (1 Chronicles 4:18) יְקוּתִיאֵל (yequtiy'êl) “Jekuthiel” - only here.
+[58] (1 Chronicles 4:18) בִּתְיָה (bityâh) “Bithiah” (= daughter of Yah) - only here.
+[59] (1 Chronicles 4:19) הוֹדִיָּה (hodiyyâh) “Hodiah” (= majesty of Yah) - found also in Nehemiah 10:10(H11), 13(H14), 18(H19).
+[60] (1 Chronicles 4:19) נַחַם (nacham) “Naham” (= comfort) - only here.
+[61] (1 Chronicles 4:20) שִׁימוֹן (shiymon) “Shimon” - only here.
+[62] (1 Chronicles 4:20) רִנָּה (rinnâh) “Rinnah” - only here.
+[63] (1 Chronicles 4:20) בֶּן־חָנָן (ben-chânân) “Ben-hanan” (= son of grace) - only here.
+[64] (1 Chronicles 4:20) Written ותולון; read וְתִילוֹן (vetiylon). The written form would be read “Tulon.”
+[65] (1 Chronicles 4:20) זוֹחֵת (zochêt) “Zoheth” - only here.
+[66] (1 Chronicles 4:20) בֶּן־זוֹחֵת (ben-zochêt) “Ben-zoheth” - only here.
+[67] (1 Chronicles 4:21) לֵכָה (lêkhâh) “Lecah” - only here.
+[68] (1 Chronicles 4:21) לַעְדָּה (la`dâh) “Laadah” - only here.
+[69] (1 Chronicles 4:21) “fine linen” - בּוּץ (buts), found also in 1 Chronicles 15:27; 2 Chronicles 2:14(H13); 3:14; 5:12; Esther 1:6; 8:15; Ezekiel 27:16.
+[70] (1 Chronicles 4:21) אַשְׁבֵּעַ ('ashbê`a) “Ashbea” - only here.
+[71] (1 Chronicles 4:22) יוֹקִים (yoqiym) “Jokim” - only here.
+[72] (1 Chronicles 4:22) כֹּזְבָא (kozevâ') “Chozeba” (= lying) - only here.
+[73] (1 Chronicles 4:22) שָׂרָף (sârâph) “Saraph” (= burning one) - only here.
+[74] (1 Chronicles 4:22) וְיָשֻׁבִי לָחֶם (veyâshuviy lâchem) “and Jashubi-lehem” - only here. It may also be read, “and they returned to Lehem,” or “to House of Bread” (Bethlehem).
+[75] (1 Chronicles 4:22) וְהַדְּבָרִים עַתִּיקִים (vehaddevâriym `attiyqiym) “And the matters are ancient” (KJV “And these are ancient things”; NAS “And the records are ancient”). The word for “ancient” is found also in Isaiah 28:9 (“taken from”) and, in Aramaic, in Daniel 7:9, 13, 22, “the Ancient of Days.”
+[76] (1 Chronicles 4:23) נְטָעִים (netâ`iym) “Plantings” and גְדֵרָה (gedêrâh) “Wall” (or “sheepfold,” as in Numbers 32:16). NKJV “Netaim and Gederah.” Gederah is found also in Joshua 15:36.
+[77] (1 Chronicles 4:24) יָרִיב (yâriyv) “Jarib” (= he will contend) - found also in Ezra 8:16; 10:18.
+[78] (1 Chronicles 4:24) Compare Genesis 46:10; Exodus 6:15; Numbers 26:12-14. “Nemuel” is “Jemuel” in Genesis 46:10 and Exodus 6:15, and “Jarib” is “Jachin.” “Zerah” is “Zohar” in Genesis 46:10 and Exodus 6:15.
+[79] (1 Chronicles 4:26) חַמּוּאֵל (chammu'êl) “Hamuel” - only here.
+[80] (1 Chronicles 4:27) See Numbers 1:22-23; 26:14 (Simeon 59,300, then 22,200). Compare Genesis 49:5-7, “I will divide them in Jacob and scatter them in Israel.”
+[81] (1 Chronicles 4:28) 1 Chronicles 4:28-33 follows Joshua 19:2-8 with some differences of spelling.
+[82] (1 Chronicles 4:29) בִּלְהָה (bilhâh) “Bilhah,” here a city, called בָּלָה (bâlâh) “Balah” in Joshua 19:3 (Darwin, “Worn Out”).
+[83] (1 Chronicles 4:29) תּוֹלָד (tolâd) “Tolad,” called אֶלְתּוֹלַד ('eltolad) “Eltolad” in Joshua 19:4.
+[84] (1 Chronicles 4:30) Called בְּתוּל (betul) “Bethul” in Joshua 19:4.
+[85] (1 Chronicles 4:31) חֲצַר סוּסִים (chatsar susiym) “Village of Horses” (KJV, YLT “Hazar-susim”) - only here. Joshua 19:5 has חֲצַר סוּסָה (chatsar susâh) “Village of Mare.”
+[86] (1 Chronicles 4:31) Called בֵּית לְבָאוֹת (bêyt levâ'ot) “House of Lebaoth” in Joshua 19:6.
+[87] (1 Chronicles 4:31) שַׁעֲרָיִם (sha`arayim) “Two Gates,” as Darwin translates it in Joshua 15:36 and 1 Samuel 17:52. NKJV “Shaaraim.” Joshua 19:6 has שָׁרוּחֶן (shâruchen) “Sharuhen.”
+[88] (1 Chronicles 4:32) תֹּכֶן (tokhen) “Tochen” - only here.
+[89] (1 Chronicles 4:32) עָשָׁן (`âshân) “Smoke” (KJV, YLT “Ashan”), as Darwin translates it in Joshua 19:7.
+[90] (1 Chronicles 4:33) בָּעַל (bâ`al) “Baal,” called בַּעֲלַת בְּאֵר (ba`alat be'êr) “Baalath Beer” in Joshua 19:8.
+[91] (1 Chronicles 4:33) “their genealogy” - הִתְיַחְשָׂם (hityachsâm), from the verb יָחַשׂ (yâchas) “be counted by genealogy,” found first here and only in Chronicles, Ezra and Nehemiah: 1 Chronicles 5:1, 7, 17; 7:5, 7, 9, 40; 9:1, 22; 2 Chronicles 12:15; 31:16-19; Ezra 2:62; 8:1, 3; Nehemiah 7:5, 64.
+[92] (1 Chronicles 4:34) מְשׁוֹבָב (meshovâv) “Meshobab” - only here.
+[93] (1 Chronicles 4:34) יַמְלֵךְ (yamlêkh) “Jamlech” (= he will reign) - only here.
+[94] (1 Chronicles 4:34) יוֹשָׁה (yoshâh) “Joshah” - only here.
+[95] (1 Chronicles 4:35) יוֹשִׁבְיָה (yoshivyâh) “Joshibiah” (= Yah causes to dwell) - only here.
+[96] (1 Chronicles 4:35) עֲשִׂיאֵל (`asiy'êl) “Asiel” (= made by God) - only here.
+[97] (1 Chronicles 4:36) יַעֲקֹבָה (ya`aqovâh) “Jaakobah” - only here.
+[98] (1 Chronicles 4:36) יְשׁוֹחָיָה (yeshochâyâh) “Jeshohaiah” - only here.
+[99] (1 Chronicles 4:36) עֲדִיאֵל (`adiy'êl) “Adiel” (= ornament of God) - found also in 1 Chronicles 9:12; 27:25.
+[100] (1 Chronicles 4:36) יְשִׁימָאֵל (yeshiymâ'êl) “Jesimiel” - only here.
+[101] (1 Chronicles 4:37) זִיזָא (ziyzâ') “Ziza” - found also in 2 Chronicles 11:20.
+[102] (1 Chronicles 4:37) שִׁפְעִי (shiph`iy) “Shiphi” (= abundance) - only here.
+[103] (1 Chronicles 4:37) יְדָיָה (yedâyâh) “Jedaiah” - found also in Nehemiah 3:10.
+[104] (1 Chronicles 4:37) שִׁמְרִי (shimriy) “Shimri” - found also in 1 Chronicles 11:45; 26:10; 2 Chronicles 29:13.
+[105] (1 Chronicles 4:38) פָּרְצוּ לָרוֹב (pâretsu lârov) “broke out to a multitude” (KJV “increased greatly”; YLT “have broken forth into a multitude”). See Genesis 28:14 (“spread out”); 30:30 (“increased”), 43; Exodus 1:12.
+[106] (1 Chronicles 4:40) “broad of hands” - רַחֲבַת יָדַיִם (rachavat yâdayim), that is, “wide on both sides,” as in Genesis 34:21 (Darwin, “wide on both hands”; NKJV “large enough”); Judges 18:10; Nehemiah 7:4; Psalm 104:25; Isaiah 22:18; 33:21. See Genesis 10:11 and footnote.
+[107] (1 Chronicles 4:41) Written המעינים; read הַמְּעוּנִים (hamme`uniym). מְעוּנִים (me`uniym) “Meunim” (KJV, YLT “habitations”), a people found also in 2 Chronicles 26:7; Ezra 2:50; Nehemiah 7:52. The written form would be read “the springs” or “the dwellings.”
+[108] (1 Chronicles 4:41) וַיַּחֲרִימֻם (vayyachariymum) “and doomed them to destruction” (KJV, NAS “destroyed them utterly”; YLT “devote them to destruction”), the verb of חֵרֶם (chêrem) (“that doomed to destruction”). See Joshua 6:17-21; 7:1 and footnotes.
+[109] (1 Chronicles 4:43) See Exodus 17:14-16; Deuteronomy 25:17-19; 1 Samuel 15:1-35; 30:1-20; 2 Samuel 8:12.
 
 === 1 Chronicles 5 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-chronicles/5/
@@ -698,7 +699,7 @@ Web page: https://holygods.org/1-chronicles/5/
 1 Chronicles 5:4 The sons of Joel were Shemaiah his son, Gog[6] his son, Shimei his son,
 1 Chronicles 5:5 Micah his son, Reaiah his son, Baal his son,
 1 Chronicles 5:6 Beerah[7] his son, whom Tiglath-Pilneser[8] king of Assyria carried away captive. He was a leader of the Reubenite.
-1 Chronicles 5:7 And his brothers, by their families, in the listing by genealogy of their generations, were: the head, Jeiel[9], and Zechariahu,
+1 Chronicles 5:7 And his brothers, by his families, in the listing by genealogy of their generations, were: the head, Jeiel[9], and Zechariahu,
 1 Chronicles 5:8 and Bela son of Azaz[10], son of Shema, son of Joel. He dwelt in Aroer, even unto Nebo and Baal Meon.[11]
 1 Chronicles 5:9 And to the east he dwelt unto the entrance of the wilderness from the river Euphrates, because their livestock had multiplied in the land of Gilead.
 1 Chronicles 5:10 And in the days of Saul they made war with the Hagrites,[12] and they fell by their hand. And they dwelt in their tents throughout all the east side of Gilead.
@@ -825,7 +826,7 @@ Web page: https://holygods.org/1-chronicles/6/
 1 Chronicles 6:55 [1] And they gave to them Hebron in the land of Judah, and her open lands around her.
 1 Chronicles 6:56 [1] And the field of the city and her villages they gave to Caleb son of Jephunneh.[47]
 1 Chronicles 6:57 [1] And to the sons of Aaron they gave the cities of refuge,[48] Hebron, and Libnah and her open lands, and Jattir, and Eshtemoa and her open lands,
-1 Chronicles 6:58 [1] and Hilen[49] and her open lands, Debir and her open lands,[50]
+1 Chronicles 6:58 [1] and Hilez[49] and her open lands, Debir and her open lands,[50]
 1 Chronicles 6:59 [1] and Smoke[51] and her open lands, and House of Sun and her open lands.
 1 Chronicles 6:60 [1] And from the tribe of Benjamin, Geba and her open lands, and Alemeth[52] and her open lands, and Anathoth and her open lands.[53] All their cities were thirteen cities in their families.
 1 Chronicles 6:61 [1] And to the sons of Kehath who remained, from the family of the tribe, from the half tribe, half of Manasseh,[54] by lot, ten cities.
@@ -859,7 +860,7 @@ Footnotes to 1 Chronicles 6 (Claude's rendering, not Darwin Fish's):
 [6] (1 Chronicles 6:6) מְרָיוֹת (merâyot) “Meraioth” - found also in 1 Chronicles 6:7 (H5:33), 52(H37); 9:11; Ezra 7:3; Nehemiah 11:11; 12:15.
 [7] (1 Chronicles 6:7) אֲמַרְיָה ('amaryâh) “Amariah” (= Yah has said) - found also in 1 Chronicles 6:11 (H5:37)(2x), 52(H37); 23:19; 24:23; 2 Chronicles 19:11; 31:15; Ezra 7:3; 10:42; Nehemiah 10:3(H4); 11:4; 12:2, 13; Zephaniah 1:1.
 [8] (1 Chronicles 6:8) Zadok was the priest in the days of David and Solomon (2 Samuel 8:17; 15:24-29; 1 Kings 1:32-45; 2:35). The line of Eli (from Ithamar) was removed from the priesthood as was prophesied (1 Samuel 2:30-36; 1 Kings 2:27, 35).
-[9] (1 Chronicles 6:10) This seems to say more fitly of the Azariah of verse 9, the grandson of Zadok, who was in Solomon's days (1 Kings 4:2). Some think it refers to Azariah who withstood Uzziah in the house of Yehvah (2 Chronicles 26:17-20).
+[9] (1 Chronicles 6:10) This seems to be said more fitly of the Azariah of verse 9, the grandson of Zadok, who was in Solomon's days (1 Kings 4:2). Some think it refers to Azariah who withstood Uzziah in the house of Yehvah (2 Chronicles 26:17-20).
 [10] (1 Chronicles 6:13) Hilkiah is the great priest in the days of Josiahu (2 Kings 22:4-14; 23:4).
 [11] (1 Chronicles 6:14) Seraiah was the chief priest when Jerusalem fell, and he was killed at Riblah (2 Kings 25:18-21; Jeremiah 52:24-27). Ezra was of his line (Ezra 7:1).
 [12] (1 Chronicles 6:14) יְהוֹצָדָק (yehotsâdâq) “Jehozadak,” also called יוֹצָדָק (yotsâdâq) “Jozadak” (Ezra 3:2, 8; 5:2; 10:18; Nehemiah 12:26). His son was Joshua the great priest (Haggai 1:1, 12, 14; 2:2, 4; Zechariah 6:11).
@@ -899,8 +900,8 @@ Footnotes to 1 Chronicles 6 (Claude's rendering, not Darwin Fish's):
 [46] (1 Chronicles 6:54) 1 Chronicles 6:54-81 follows Joshua 21:4-39 with some differences in the names of the cities.
 [47] (1 Chronicles 6:56) “And the field of the city and her villages they gave to Caleb, son of Jephunneh, in his possession.” (Joshua 21:12, Darwin Fish)
 [48] (1 Chronicles 6:57) עָרֵי הַמִּקְלָט (`ârêy hammiqlât) “the cities of refuge” (KJV “the cities of Judah, namely, Hebron, the city of refuge”). Joshua 21:13 has “the city of refuge of the killer” (Darwin), and only Hebron was a city of refuge (Joshua 20:7). Shechem (verse 67), Kedesh (verse 76), Bezer (verse 78), Heights in the Gilead (verse 80) and Golan (verse 71) were also cities of refuge (Joshua 20:7-8).
-[49] (1 Chronicles 6:58) חִילֵן (chiylên) “Hilen” - only here.
-[50] (1 Chronicles 6:58) “Hilen” is חֹלֹן (cholon) “Holon” in Joshua 21:15.
+[49] (1 Chronicles 6:58) חִילֵז (chiylêz) “Hilez” (KJV, YLT “Hilen”) - only here.
+[50] (1 Chronicles 6:58) “Hilez” is חֹלֹן (cholon) “Holon” in Joshua 21:15.
 [51] (1 Chronicles 6:59) עָשָׁן (`âshân) “Smoke” (KJV, YLT “Ashan”). Joshua 21:16 has עַיִן (`ayin) “Eye” (Ain). Joshua 21:16 also has Juttah, which is not here.
 [52] (1 Chronicles 6:60) עָלֶמֶת (`âlemet) “Alemeth” - found also in 1 Chronicles 7:8; 8:36; 9:42.
 [53] (1 Chronicles 6:60) Gibeon (Joshua 21:17) is not here. “Alemeth” is עַלְמוֹן (`almon) “Almon” in Joshua 21:18.
@@ -964,7 +965,7 @@ Web page: https://holygods.org/1-chronicles/7/
 1 Chronicles 7:31 And the sons of Beriah were Heber and Malchiel. He was the father of Birzaith.[50]
 1 Chronicles 7:32 And Heber begot Japhlet[51], and Shomer, and Hotham[52], and Shua their sister.
 1 Chronicles 7:33 And the sons of Japhlet were Pasach[53], and Bimhal[54], and Ashvath[55]. These were the sons of Japhlet.
-1 Chronicles 7:34 And the sons of Shemer: Ahi, and Rohgah,[56] Jehubbah,[57] and Aram.
+1 Chronicles 7:34 And the sons of Shemer: Ahi, and Rahgah,[56] and Hubbah,[57] and Aram.
 1 Chronicles 7:35 And the son of Helem[58] his brother was Zophah[59], and Imna[60], and Shelesh[61], and Amal[62].
 1 Chronicles 7:36 The sons of Zophah were Suah[63], and Harnepher[64], and Shual[65], and Beri[66], and Imrah[67],
 1 Chronicles 7:37 Bezer, and Hod[68], and Shamma, and Shilshah[69], and Ithran, and Beera[70].
@@ -1028,8 +1029,8 @@ Footnotes to 1 Chronicles 7 (Claude's rendering, not Darwin Fish's):
 [53] (1 Chronicles 7:33) פָּסַךְ (pâsakh) “Pasach” - only here.
 [54] (1 Chronicles 7:33) בִּמְהָל (bimhâl) “Bimhal” - only here.
 [55] (1 Chronicles 7:33) עַשְׁוָת (`ashvât) “Ashvath” - only here.
-[56] (1 Chronicles 7:34) Written ורוהגה; read וְרָהְגָּה (verâhgâh).
-[57] (1 Chronicles 7:34) Written יחבה; read וְחֻבָּה (vechubbâh).
+[56] (1 Chronicles 7:34) Written ורוהגה; read וְרָהְגָּה (verâhgâh) “and Rahgah” (KJV “Rohgah”).
+[57] (1 Chronicles 7:34) Written יחבה; read וְחֻבָּה (vechubbâh) “and Hubbah” (KJV “Jehubbah”).
 [58] (1 Chronicles 7:35) הֶלֶם (helem) “Helem” - only here.
 [59] (1 Chronicles 7:35) צוֹפַח (tsophach) “Zophah” - found also in 1 Chronicles 7:36.
 [60] (1 Chronicles 7:35) יִמְנָע (yimnâ`) “Imna” - only here.
@@ -1163,8 +1164,8 @@ Footnotes to 1 Chronicles 8 (Claude's rendering, not Darwin Fish's):
 === 1 Chronicles 9 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-chronicles/9/
 
-1 Chronicles 9:1 So all Israel were listed by genealogy, and behold, they are written in the book of Israel's kings and Judah.[1] And Judah was carried captive to Babel for their unfaithfulness.
-1 Chronicles 9:2 And the first inhabitants who were in their possession in their cities were Israel, the priests, the Levites, and the Nethinim.[2]
+1 Chronicles 9:1 So all Israel were listed by genealogy, and behold, they are written in the book of Israel's kings.[1] And Judah was carried captive to Babel for their unfaithfulness.
+1 Chronicles 9:2 And the first inhabitants who were in their possession in their cities were Israel, the priests, the Levites, and the Given Ones.[2]
 1 Chronicles 9:3 And in Jerusalem dwelt some of the sons of Judah, and of the sons of Benjamin, and of the sons of Ephraim and Manasseh:
 1 Chronicles 9:4 Uthai[3] son of Ammihud, son of Omri, son of Imri[4], son of Bani,[5] of the sons of Perez son of Judah.
 1 Chronicles 9:5 And of the Shilonite: Asaiah the firstborn and his sons.[6]
@@ -1198,7 +1199,7 @@ Web page: https://holygods.org/1-chronicles/9/
 1 Chronicles 9:30 And some of the sons of the priests made the ointment of the spices.[30]
 1 Chronicles 9:31 And Mattithiah[31], of the Levites, who was the firstborn of Shallum the Korahite, was in faithfulness over the things made in the pans.[32]
 1 Chronicles 9:32 And some of their brothers, of the sons of the Kehathite, were over the bread of the arrangement, to prepare it sabbath by sabbath.[33]
-1 Chronicles 9:33 And these were the singers, heads of fathers of the Levites, in the chambers, free,[34] because day and night they were upon them in the work.
+1 Chronicles 9:33 And these were the singers, heads of fathers of the Levites, in the chambers, free,[34] because day and night it was upon them to be in the work.
 1 Chronicles 9:34 These were heads of fathers of the Levites by their generations, heads. These dwelt in Jerusalem.
 
 1 Chronicles 9:35 And in Gibeon dwelt the father of Gibeon, Jeiel,[35] and the name of his woman was Maachah.
@@ -1213,8 +1214,8 @@ Web page: https://holygods.org/1-chronicles/9/
 1 Chronicles 9:44 And Azel had six sons, and these are their names: Azrikam, Bocheru, and Ishmael, and Sheariah, and Obadiah, and Hanan. These were the sons of Azel.
 
 Footnotes to 1 Chronicles 9 (Claude's rendering, not Darwin Fish's):
-[1] (1 Chronicles 9:1) “the book of the kings of Israel and Judah,” found also in 2 Chronicles 16:11; 25:26; 27:7; 28:26; 32:32; 35:27; 36:8. Compare “the book of the matters of the days to Israel's kings” (e.g. 1 Kings 15:31; 16:5).
-[2] (1 Chronicles 9:2) הַנְּתִינִים (hannetiyniym) “the Nethinim” (= the given ones), the temple servants, found also in Ezra 2:43, 58, 70; 7:7, 24; 8:17, 20(2x); Nehemiah 3:26, 31; 7:46, 60, 73; 10:28(H29); 11:3, 21(2x). See Joshua 9:23, 27 and Ezra 8:20 (“whom David and the rulers had given”). 1 Chronicles 9:2-17 is much like Nehemiah 11:3-19.
+[1] (1 Chronicles 9:1) The Hebrew division of the verse puts “and Judah” with what follows. The KJV has “the book of the kings of Israel and Judah, who were carried away.” Compare “the book of the kings of Israel and Judah” in 2 Chronicles 16:11; 25:26; 27:7; 28:26; 32:32; 35:27; 36:8. Compare “the book of the matters of the days to Israel's kings” (e.g. 1 Kings 15:31; 16:5).
+[2] (1 Chronicles 9:2) הַנְּתִינִים (hannetiyniym) “the Given Ones” (KJV “the Nethinims”), the temple servants, found also in Ezra 2:43, 58, 70; 7:7, 24; 8:17, 20(2x); Nehemiah 3:26, 31; 7:46, 60, 73; 10:28(H29); 11:3, 21(2x). See Joshua 9:23, 27 and Ezra 8:20 (“whom David and the rulers had given”). 1 Chronicles 9:2-17 is much like Nehemiah 11:3-19.
 [3] (1 Chronicles 9:4) עוּתַי (`utay) “Uthai” - found also in Ezra 8:14.
 [4] (1 Chronicles 9:4) אִמְרִי ('imriy) “Imri” - found also in Nehemiah 3:2.
 [5] (1 Chronicles 9:4) Written בנימן; read בָּנִי (bâniy). The written form has “Benjamin.” The qere also reads “from” before “the sons of Perez.”
@@ -1255,7 +1256,7 @@ Footnotes to 1 Chronicles 9 (Claude's rendering, not Darwin Fish's):
 === 1 Chronicles 10 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-chronicles/10/
 
-1 Chronicles 10:1 And Philistines were fighting against Israel. And the men of Israel fled from before Philistines, and fell slain on mount Gilboa.[1]
+1 Chronicles 10:1 And Philistines fought against Israel. And the men of Israel fled from before Philistines, and fell slain on mount Gilboa.[1]
 1 Chronicles 10:2 And Philistines followed hard after Saul and after his sons, and Philistines struck Jonathan, and Abinadab, and Malchishua, Saul's sons.
 1 Chronicles 10:3 And the battle was heavy against Saul, and the men shooting with the bow found him, and he was pained from the archers.[2]
 1 Chronicles 10:4 And Saul said to his equipment bearer, “Draw your sword and pierce me with her, lest these foreskined come and abuse me.”[3] And his equipment bearer was unwilling, for he was very afraid. And Saul took the sword and fell upon her.
@@ -1320,7 +1321,7 @@ Web page: https://holygods.org/1-chronicles/11/
 1 Chronicles 11:26 And the mighty men of the armies were Asahel the brother of Joab, Elhanan son of Dodo of House of Bread,
 1 Chronicles 11:27 Shammoth[22] the Harorite, Helez the Pelonite,
 1 Chronicles 11:28 Ira son of Perverse[23] the Tekoite, Abiezer the Anathothite,
-1 Chronicles 11:29 Sibbecai the Hushathite, Ilai[24] the Ahohite,
+1 Chronicles 11:29 Sibbechai the Hushathite, Ilai[24] the Ahohite,
 1 Chronicles 11:30 Maharai the Netophathite, Heled[25] son of Baanah the Netophathite,[26]
 1 Chronicles 11:31 Ithai son of Ribai from Hill of the sons of Benjamin,[27] Benaiah the Pirathonite,
 1 Chronicles 11:32 Hurai[28] from the brooks of Gaash, Abiel the Plainite,[29]
@@ -1427,7 +1428,7 @@ Web page: https://holygods.org/1-chronicles/12/
 1 Chronicles 12:24 [6] The sons of Judah, bearing shield and spear, six thousand eight hundred armed for the army.
 1 Chronicles 12:25 [6] Of the sons of Simeon, mighty men of valor for the army, seven thousand one hundred.
 1 Chronicles 12:26 [6] Of the sons of the Levi, four thousand six hundred.
-1 Chronicles 12:27 [6] And Jehoiada was the ruler of Aaron's line, and with him were three thousand seven hundred.
+1 Chronicles 12:27 [6] And Jehoiada was the ruler for Aaron, and with him were three thousand seven hundred.
 1 Chronicles 12:28 [6] And Zadok, a young man, a mighty man of valor, and his father's house, twenty two captains.
 1 Chronicles 12:29 [6] And of the sons of Benjamin, Saul's brothers, three thousand. And until then the greater part of them kept the charge of Saul's house.[34]
 1 Chronicles 12:30 [6] And of the sons of Ephraim, twenty thousand eight hundred, mighty men of valor, men of names in the house of their fathers.
@@ -1743,11 +1744,11 @@ Web page: https://holygods.org/1-chronicles/17/
 1 Chronicles 17:18 What more can David add to you for the honor of your servant? And you know your servant.
 1 Chronicles 17:19 Yehvah, for your servant's sake, and according to your heart, you have done all this greatness, to make known all the great things.
 1 Chronicles 17:20 Yehvah, there is none like you, and there are no Gods except you, according to all that we have heard with our ears.
-1 Chronicles 17:21 And who is like your people Israel, one nation on the earth, whom the Gods went to redeem for himself for a people, to set for yourself a name of greatness and fearful things, by driving out nations from before your people whom you redeemed from Egypt?[8]
+1 Chronicles 17:21 And who is like your people Israel, one nation on the earth, whom the Gods went to redeem for himself a people, to set for yourself a name of great things and fearful things, by driving out nations from before your people whom you redeemed from Egypt?[8]
 1 Chronicles 17:22 And you made your people Israel to be your people forever. And you, Yehvah, became for them for Gods.
 1 Chronicles 17:23 And now, Yehvah, let the word that you have spoken concerning your servant and concerning his house be confirmed forever, and do as you have spoken.
-1 Chronicles 17:24 And let it be confirmed, and let your name be great forever, saying, ‘Yehvah of hosts, Gods of Israel, is Gods to Israel.’ And let David's house your servant be established before you.
-1 Chronicles 17:25 For you, my Gods, have uncovered the ear of your servant, to build for him a house. Therefore your servant has found it in his heart to pray before you.
+1 Chronicles 17:24 And let it be confirmed, and let your name be great forever, saying, ‘Yehvah of hosts, Gods of Israel, is Gods to Israel.’ And let your servant David's house be established before you.
+1 Chronicles 17:25 For you, my Gods, have uncovered the ear of your servant, to build for him a house. Therefore your servant has found to pray before you.[9]
 1 Chronicles 17:26 And now, Yehvah, you are the Gods, and you have spoken this good thing to your servant.
 1 Chronicles 17:27 And now, you have been willing to bless your servant's house, to be forever before you. For you, Yehvah, have blessed, and it is blessed forever.”
 
@@ -1760,45 +1761,47 @@ Footnotes to 1 Chronicles 17 (Claude's rendering, not Darwin Fish's):
 [6] (1 Chronicles 17:16) 2 Samuel 7:18 has “Lords Yehvih” (Darwin). Here it is יְהוָה אֱלֹהִים (yehvâh 'elohiym) “Yehvah Gods,” as in Genesis 2:4 and following.
 [7] (1 Chronicles 17:17) כְּתוֹר הָאָדָם הַמַּעֲלָה (ketor hâ'âdâm hamma`alâh) “as the turn (or manner) of the man of the ascent.” The Hebrew is hard. 2 Samuel 7:19 has “and this the law of the Adam” (Darwin, וְזֹאת תּוֹרַת הָאָדָם (vezo't torat hâ'âdâm)). It may be read “according to the rank of a man of high degree” (NKJV), or “the man to come, on high.” See Hebrews 1:5-13; 2:6-9.
 [8] (1 Chronicles 17:21) 2 Samuel 7:23 has the plural verb, “Gods went” (הָלְכוּ־אֱלֹהִים (hâlkhu-'elohiym)). See Darwin's appendix, “He is Holy Gods <https://holygods.org/atc/heisholygods/>.” Here the verb is singular, הָלַךְ הָאֱלֹהִים (hâlakh hâ'elohiym) “the Gods went.”
+[9] (1 Chronicles 17:25) “Has found to pray” (so YLT; KJV “hath found in his heart to pray”). 2 Samuel 7:27 has “with his heart.”
 
 === 1 Chronicles 18 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-chronicles/18/
 
 1 Chronicles 18:1 And it was, after this, so David struck Philistines and subdued them, and took Winepress and her daughters from Philistines' hand.[1]
 1 Chronicles 18:2 And he struck Moab, and Moab became servants to David, bearing tribute.[2]
-1 Chronicles 18:3 And David struck Hadarezer[3] king of Zobah at Hamath, as he went to set up his hand at the river Euphrates.
+1 Chronicles 18:3 And David struck Hadadezer[3] king of Zobah at Hamath, as he went to set up his hand at the river Euphrates.
 1 Chronicles 18:4 And David captured from him a thousand chariots and seven thousand horsemen and twenty thousand footmen. And David hamstrung all the chariot horses, and he spared from them a hundred chariots.[4]
 1 Chronicles 18:5 And Aram of Damascus came to help Hadadezer king of Zobah, and David struck among Aram twenty two thousand men.
-1 Chronicles 18:6 And David put garrisons in Aram of Damascus, and Aram became servants to David, bearing tribute. And Yehvah saved David wherever he went.
+1 Chronicles 18:6 And David put garrisons[5] in Aram of Damascus, and Aram became servants to David, bearing tribute. And Yehvah saved David wherever he went.
 1 Chronicles 18:7 And David took the shields of gold that were on Hadadezer's servants, and brought them to Jerusalem.
-1 Chronicles 18:8 And from Tibhath[5] and from Cun[6], cities of Hadadezer, David took very much bronze. With it Solomon made the sea of bronze, and the pillars, and the vessels of bronze.[7]
-1 Chronicles 18:9 And Tou,[8] king of Hamath, heard that David had struck all the army of Hadadezer king of Zobah.
-1 Chronicles 18:10 And he sent Hadoram[9] his son to King David, to ask him of peace[10] and to bless him, because he had fought against Hadadezer and struck him, for Hadadezer was a man of wars with Tou. And he brought all kinds of vessels of gold and silver and bronze.
+1 Chronicles 18:8 And from Tibhath[6] and from Cun[7], cities of Hadadezer, David took very much bronze. With it Solomon made the sea of bronze, and the pillars, and the vessels of bronze.[8]
+1 Chronicles 18:9 And Tou,[9] king of Hamath, heard that David had struck all the army of Hadadezer king of Zobah.
+1 Chronicles 18:10 And he sent Hadoram[10] his son to King David, to ask him of peace[11] and to bless him, because he had fought against Hadadezer and struck him, for Hadadezer was a man of wars with Tou. And he brought all kinds of vessels of gold and silver and bronze.
 1 Chronicles 18:11 Also these King David sanctified to Yehvah, with the silver and the gold that he carried away from all the nations, from Edom, and from Moab, and from the sons of Ammon, and from Philistines, and from Amalek.
-1 Chronicles 18:12 And Abshai son of Zeruiah struck Edom in the Valley of Salt, eighteen thousand.[11]
+1 Chronicles 18:12 And Abshai son of Zeruiah struck Edom in the Valley of Salt, eighteen thousand.[12]
 1 Chronicles 18:13 And he put garrisons in Edom, and all Edom became servants to David. And Yehvah saved David wherever he went.
 
 1 Chronicles 18:14 And David reigned over all Israel, and he was doing judgment and righteousness for all his people.
 1 Chronicles 18:15 And Joab son of Zeruiah was over the army, and Jehoshaphat son of Ahilud was recorder,
-1 Chronicles 18:16 and Zadok son of Ahitub, and Abimelech son of Abiathar, were priests, and Shavsha[12] was scribe,[13]
-1 Chronicles 18:17 and Benaiahu son of Jehoiada was over the Cherethite and the Pelethite,[14] and David's sons were the first at the king's hand.[15]
+1 Chronicles 18:16 and Zadok son of Ahitub, and Abimelech son of Abiathar, were priests, and Shavsha[13] was scribe,[14]
+1 Chronicles 18:17 and Benaiahu son of Jehoiada was over the Cherethite and the Pelethite,[15] and David's sons were the first at the king's hand.[16]
 
 Footnotes to 1 Chronicles 18 (Claude's rendering, not Darwin Fish's):
 [1] (1 Chronicles 18:1) 1 Chronicles 18:1-17 follows 2 Samuel 8:1-18. 2 Samuel 8:1 has “the bridle of the mother city” (Darwin, מֶתֶג הָאַמָּה (meteg hâ'ammâh)). Here it is plainly “Winepress (Gath) and her daughters.”
 [2] (1 Chronicles 18:2) 2 Samuel 8:2 also tells how he measured them with a line.
 [3] (1 Chronicles 18:3) הֲדַדְעֶזֶר (hadad`ezer) “Hadadezer” (= Hadad is help). Hadad was the name of a false god of Aram.
 [4] (1 Chronicles 18:4) 2 Samuel 8:4 has “a thousand seven hundred horsemen” (Darwin). The Hebrew of 2 Samuel 8:4 lacks “chariots,” and the LXX of 2 Samuel 8:4 reads as here, “a thousand chariots and seven thousand horsemen.”
-[5] (1 Chronicles 18:8) טִבְחַת (tivchat) “Tibhath” - only here.
-[6] (1 Chronicles 18:8) כּוּן (kun) “Cun” - only here.
-[7] (1 Chronicles 18:8) 2 Samuel 8:8 has “Betach and Berothai.” See 1 Kings 7:15-47; 2 Chronicles 4:2-18.
-[8] (1 Chronicles 18:9) תֹּעוּ (to`u) “Tou,” called תֹּעִי (to`iy) “Toi” in 2 Samuel 8:9-10.
-[9] (1 Chronicles 18:10) הֲדוֹרָם (hadorâm) “Hadoram,” called “Joram” in 2 Samuel 8:10.
-[10] (1 Chronicles 18:10) Written לשאול; read לִשְׁאָל (lish'âl).
-[11] (1 Chronicles 18:12) 2 Samuel 8:13 says David made a name there. Abshai, under David, struck them. The title of Psalm 60 says Joab struck twelve thousand of Edom in the Valley of Salt.
-[12] (1 Chronicles 18:16) שַׁוְשָׁא (shavshâ') “Shavsha” - only here.
-[13] (1 Chronicles 18:16) 2 Samuel 8:17 has “Ahimelech” and “Seraiah.” “Shavsha” is called “Sheya” in 2 Samuel 20:25 and “Shisha” in 1 Kings 4:3.
-[14] (1 Chronicles 18:17) The king's guard. See 2 Samuel 8:18 and footnote; 15:18; 20:7, 23; 1 Kings 1:38, 44.
-[15] (1 Chronicles 18:17) 2 Samuel 8:18 has “and David's sons were priests” (כֹּהֲנִים, kohaniym). Here it is “the first (or chief ones) at the king's hand.” The word כֹּהֵן (kohên) can mean a chief officer (see 2 Samuel 20:26; 1 Kings 4:5).
+[5] (1 Chronicles 18:6) “Garrisons” is supplied from 2 Samuel 8:6 (so KJV, YLT). The Hebrew here has only “And David put in Aram of Damascus.”
+[6] (1 Chronicles 18:8) טִבְחַת (tivchat) “Tibhath” - only here.
+[7] (1 Chronicles 18:8) כּוּן (kun) “Cun” - only here.
+[8] (1 Chronicles 18:8) 2 Samuel 8:8 has “Betach and Berothai.” See 1 Kings 7:15-47; 2 Chronicles 4:2-18.
+[9] (1 Chronicles 18:9) תֹּעוּ (to`u) “Tou,” called תֹּעִי (to`iy) “Toi” in 2 Samuel 8:9-10.
+[10] (1 Chronicles 18:10) הֲדוֹרָם (hadorâm) “Hadoram,” called “Joram” in 2 Samuel 8:10.
+[11] (1 Chronicles 18:10) Written לשאול; read לִשְׁאָל (lish'âl).
+[12] (1 Chronicles 18:12) 2 Samuel 8:13 says David made a name there. Abshai, under David, struck them. The title of Psalm 60 says Joab struck twelve thousand of Edom in the Valley of Salt.
+[13] (1 Chronicles 18:16) שַׁוְשָׁא (shavshâ') “Shavsha” - only here.
+[14] (1 Chronicles 18:16) 2 Samuel 8:17 has “Ahimelech” and “Seraiah.” “Shavsha” is called “Sheya” in 2 Samuel 20:25 and “Shisha” in 1 Kings 4:3.
+[15] (1 Chronicles 18:17) The king's guard. See 2 Samuel 8:18 and footnote; 15:18; 20:7, 23; 1 Kings 1:38, 44.
+[16] (1 Chronicles 18:17) 2 Samuel 8:18 has “and David's sons were priests” (כֹּהֲנִים, kohaniym). Here it is “the first (or chief ones) at the king's hand.” The word כֹּהֵן (kohên) can mean a chief officer (see 2 Samuel 20:26; 1 Kings 4:5).
 
 === 1 Chronicles 19 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-chronicles/19/
@@ -1872,7 +1875,7 @@ Web page: https://holygods.org/1-chronicles/21/
 1 Chronicles 21:8 And David said to the Gods, “I have sinned greatly, because I have done this thing. And now, please cause the iniquity of your servant to pass, for I have acted very foolishly.”
 
 1 Chronicles 21:9 And Yehvah spoke to Gad, David's seer, saying,
-1 Chronicles 21:10 “Go and speak to David, saying, ‘Thus Yehvah said, “Three things I lay upon you. Choose for yourself one of them, and I will do it to you.”’”
+1 Chronicles 21:10 “Go and speak to David, saying, ‘Thus Yehvah said, “Three things I stretch out over you. Choose for yourself one of them, and I will do it to you.”’”
 1 Chronicles 21:11 And Gad came to David and said to him, “Thus Yehvah said, ‘Take for yourself
 1 Chronicles 21:12 either three years of famine,[4] or three months to be swept away before your foes, with the sword of your enemies overtaking you, or three days of the sword of Yehvah, even pestilence in the land, and Yehvah's messenger destroying in all the territory of Israel.’ And now, see what word I shall bring back to him who sent me.”
 1 Chronicles 21:13 And David said to Gad, “I am in great distress. Please let me fall into Yehvah's hand, for his mercies are very many, but let me not fall into the hand of man.”
@@ -1908,7 +1911,7 @@ Footnotes to 1 Chronicles 21 (Claude's rendering, not Darwin Fish's):
 === 1 Chronicles 22 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-chronicles/22/
 
-1 Chronicles 22:1 And David said, “This is Yehvah's house the Gods, and this is the altar for burnt offering for Israel.”[1]
+1 Chronicles 22:1 And David said, “This is the house of Yehvah the Gods, and this is the altar for burnt offering for Israel.”[1]
 1 Chronicles 22:2 And David said to gather the sojourners who were in Israel's land, and he set stonecutters to cut hewn stones to build the house of the Gods.
 1 Chronicles 22:3 And David prepared iron in abundance for the nails for the doors of the gates and for the joints, and bronze in abundance beyond weighing,
 1 Chronicles 22:4 and cedar trees without number, for the Sidonians and the Tyrians brought cedar trees in abundance to David.
@@ -1926,9 +1929,9 @@ Web page: https://holygods.org/1-chronicles/22/
 1 Chronicles 22:15 And with you in abundance are workmen, stonecutters, and craftsmen of stone and wood, and every wise man in every work,
 1 Chronicles 22:16 of the gold, of the silver, and of the bronze, and of the iron, without number. Arise and work, and may Yehvah be with you.”
 
-1 Chronicles 22:17 And David commanded all the captains of Israel to help Solomon his son, saying,
+1 Chronicles 22:17 And David commanded all the captains of Israel to help Solomon his son:
 1 Chronicles 22:18 “Is not Yehvah your Gods with you? And has he not given you rest all around? For he has given into my hand the inhabitants of the land, and the land is subdued before Yehvah and before his people.
-1 Chronicles 22:19 Now give your heart and your soul to seek Yehvah your Gods. And arise and build Yehvah's sanctuary the Gods, to bring the ark of the covenant of Yehvah and the holy vessels of the Gods into the house that is to be built for Yehvah's name.”
+1 Chronicles 22:19 Now give your heart and your soul to seek Yehvah your Gods. And arise and build the sanctuary of Yehvah the Gods, to bring the ark of the covenant of Yehvah and the holy vessels of the Gods into the house that is to be built for Yehvah's name.”
 
 Footnotes to 1 Chronicles 22 (Claude's rendering, not Darwin Fish's):
 [1] (1 Chronicles 22:1) This is Mount Moriah, where Abraham offered Isaac (Genesis 22:2, 14; 2 Chronicles 3:1).
@@ -1956,7 +1959,7 @@ Web page: https://holygods.org/1-chronicles/23/
 1 Chronicles 23:11 And Jahath was the head, and Zizah the second. But Jeush and Beriah did not have many sons, and so they became one father's house, one appointment.
 
 1 Chronicles 23:12 The sons of Kehath: Amram, Izhar, Hebron, and Uzziel, four.
-1 Chronicles 23:13 The sons of Amram: Aaron and Moses. And Aaron was separated to sanctify the most holy things,[10] he and his sons forever, to burn incense before Yehvah, to minister to him, and to bless in his name forever.[11]
+1 Chronicles 23:13 The sons of Amram: Aaron and Moses. And Aaron was separated for his sanctifying the most holy things,[10] he and his sons forever, to burn incense before Yehvah, to minister to him, and to bless in his name forever.[11]
 1 Chronicles 23:14 And Moses, the man of the Gods, his sons were called among the tribe of Levi.
 1 Chronicles 23:15 The sons of Moses: Gershom and Eliezer.[12]
 1 Chronicles 23:16 The sons of Gershom: Shebuel[13] the head.
@@ -1988,7 +1991,7 @@ Footnotes to 1 Chronicles 23 (Claude's rendering, not Darwin Fish's):
 [7] (1 Chronicles 23:9) Written שלמות; read שְׁלוֹמִית (shelomiyt).
 [8] (1 Chronicles 23:9) חֲזִיאֵל (chaziy'êl) “Haziel” (= seen of God) - only here.
 [9] (1 Chronicles 23:10) זִינָא (ziynâ') “Zina,” called זִיזָה (ziyzâh) “Zizah” in verse 11.
-[10] (1 Chronicles 23:13) קֹדֶשׁ קָדָשִׁים (qodesh qodâshiym) “holy of holies” (so YLT; KJV “the most holy things”), as in Exodus 29:37; 30:10, 29, 36; Leviticus 2:3, 10; 6:17(H10), 25(H18), 29(H22).
+[10] (1 Chronicles 23:13) קֹדֶשׁ קָדָשִׁים (qodesh qodâshiym) “holy of holies” (so YLT; KJV “the most holy things”), as in Exodus 29:37; 30:10, 29, 36; Leviticus 2:3, 10; 6:17(H10), 25(H18), 29(H22). “For his sanctifying” (so YLT; KJV “that he should sanctify”) may also be “to sanctify him” as most holy.
 [11] (1 Chronicles 23:13) See Numbers 6:22-27; Deuteronomy 10:8; 21:5.
 [12] (1 Chronicles 23:15) See Exodus 2:22; 18:3-4.
 [13] (1 Chronicles 23:16) שְׁבוּאֵל (shevu'êl) “Shebuel” - found also in 1 Chronicles 24:20(2x); 25:4, 20; 26:24.
@@ -2032,7 +2035,7 @@ Web page: https://holygods.org/1-chronicles/24/
 1 Chronicles 24:24 The sons of Uzziel: Micah; of the sons of Micah, Shamir.[22]
 1 Chronicles 24:25 The brother of Micah: Isshiah; of the sons of Isshiah, Zechariahu.
 1 Chronicles 24:26 The sons of Merari: Mahli and Mushi; the sons of Jaaziahu[23], his son.
-1 Chronicles 24:27 The sons of Merari by Jaaziahu his son: Shoham[24], and Zaccur, and Ibri[25].
+1 Chronicles 24:27 The sons of Merari by Jaaziahu his son, and Shoham[24], and Zaccur, and Ibri[25].
 1 Chronicles 24:28 Of Mahli: Eleazar, and he had no sons.
 1 Chronicles 24:29 Of Kish, the sons of Kish: Jerahmeel.
 1 Chronicles 24:30 And the sons of Mushi: Mahli, and Eder, and Jerimoth. These were the sons of the Levites by the house of their fathers.
@@ -2132,12 +2135,12 @@ Web page: https://holygods.org/1-chronicles/26/
 1 Chronicles 26:2 And Meshelemiahu had sons: Zechariahu the firstborn, Jediael the second, Zebadiahu[3] the third, Jathniel[4] the fourth,
 1 Chronicles 26:3 Elam[5] the fifth, Jehohanan[6] the sixth, Elyehoenai[7] the seventh.
 1 Chronicles 26:4 And Obed-Edom had sons: Shemaiah the firstborn, Jehozabad the second, Joah the third, and Sacar the fourth, and Nethanel the fifth,
-1 Chronicles 26:5 Ammiel the sixth, Issachar the seventh, Peullethai[8] the eighth, for the Gods blessed him.[9]
+1 Chronicles 26:5 Ammiel the sixth, Issachar the seventh, Peullethai[8] the eighth, for Gods blessed him.[9]
 1 Chronicles 26:6 And to Shemaiah his son were sons born who ruled over their father's house, for they were mighty men of strength.
 1 Chronicles 26:7 The sons of Shemaiah: Othni[10], and Rephael[11], and Obed, Elzabad, his brothers, sons of strength, Elihu and Semachiahu[12].
 1 Chronicles 26:8 All these were of the sons of Obed-Edom, they and their sons and their brothers, each a man of strength with power for the service, sixty-two of Obed-Edom.
 1 Chronicles 26:9 And Meshelemiahu had sons and brothers, sons of strength, eighteen.
-1 Chronicles 26:10 And Hosah, of the sons of Merari, had sons: Shimri the head, for there was no firstborn, and his father set him as head,
+1 Chronicles 26:10 And Hosah, of the sons of Merari, had sons: Shimri the head, for he was not firstborn, and his father set him as head,
 1 Chronicles 26:11 Hilkiahu the second, Tebaliahu[13] the third, Zechariahu the fourth. All the sons and brothers of Hosah were thirteen.
 
 1 Chronicles 26:12 To these were the divisions of the gatekeepers, to the heads of the men, charges alongside their brothers, to minister in Yehvah's house.
@@ -2201,7 +2204,7 @@ Web page: https://holygods.org/1-chronicles/27/
 1 Chronicles 27:8 The fifth for the fifth month was the prince Shamhuth[6] the Izrahite, and in his division were twenty-four thousand.
 1 Chronicles 27:9 The sixth for the sixth month was Ira son of Perverse the Tekoite, and in his division were twenty-four thousand.
 1 Chronicles 27:10 The seventh for the seventh month was Helez the Pelonite, of the sons of Ephraim, and in his division were twenty-four thousand.
-1 Chronicles 27:11 The eighth for the eighth month was Sibbecai the Hushathite, of the Zarhite, and in his division were twenty-four thousand.
+1 Chronicles 27:11 The eighth for the eighth month was Sibbechai the Hushathite, of the Zarhite, and in his division were twenty-four thousand.
 1 Chronicles 27:12 The ninth for the ninth month was Abiezer the Anathothite, of the Benjamite,[7] and in his division were twenty-four thousand.
 1 Chronicles 27:13 The tenth for the tenth month was Maharai the Netophathite, of the Zarhite, and in his division were twenty-four thousand.
 1 Chronicles 27:14 The eleventh for the eleventh month was Benaiah the Pirathonite, of the sons of Ephraim, and in his division were twenty-four thousand.
@@ -2221,7 +2224,7 @@ Web page: https://holygods.org/1-chronicles/27/
 1 Chronicles 27:26 And over those who did the work of the field, for the service of the ground, was Ezri[15] son of Chelub.
 1 Chronicles 27:27 And over the vineyards was Shimei the Ramathite. And over what was in the vineyards for the treasuries of the wine was Zabdi the Shiphmite.[16]
 1 Chronicles 27:28 And over the olive trees and the sycamores that were in the lowland was Baal Hanan the Gederite. And over the treasuries of the oil was Joash[17].
-1 Chronicles 27:29 And over the cattle that grazed in Sharon was Shitrai[18] the Sharonite. And over the cattle in the valleys was Shaphat son of Adlai[19].
+1 Chronicles 27:29 And over the cattle that grazed in Sharon was Shirtai[18] the Sharonite. And over the cattle in the valleys was Shaphat son of Adlai[19].
 1 Chronicles 27:30 And over the camels was Obil[20] the Ishmaelite. And over the female donkeys was Jehdeiahu the Meronothite.
 1 Chronicles 27:31 And over the flock was Jaziz[21] the Hagrite. All these were princes of the property which belonged to King David.
 
@@ -2247,7 +2250,7 @@ Footnotes to 1 Chronicles 27 (Claude's rendering, not Darwin Fish's):
 [15] (1 Chronicles 27:26) עֶזְרִי (`ezriy) “Ezri” (= my help) - only here.
 [16] (1 Chronicles 27:27) הַשִּׁפְמִי (hashshifmiy) “the Shiphmite,” only here, perhaps of Shepham (Numbers 34:10-11).
 [17] (1 Chronicles 27:28) יוֹעָשׁ (yo`âsh) “Joash” - found also in 1 Chronicles 7:8.
-[18] (1 Chronicles 27:29) Written שטרי; read שִׁרְטַי (shirtay).
+[18] (1 Chronicles 27:29) Written שטרי; read שִׁרְטַי (shirtay) “Shirtai” (KJV “Shitrai”).
 [19] (1 Chronicles 27:29) עַדְלַי (`adlay) “Adlai” - only here.
 [20] (1 Chronicles 27:30) אוֹבִיל ('oviyl) “Obil” (= camel driver) - only here.
 [21] (1 Chronicles 27:31) יָזִיז (yâziyz) “Jaziz” - only here.
@@ -2270,15 +2273,15 @@ Web page: https://holygods.org/1-chronicles/28/
 
 1 Chronicles 28:11 And David gave to Solomon his son the pattern[6] of the porch, and of its houses, and of its treasure rooms,[7] and of its upper rooms, and of its inner chambers, and of the house of the propitiatory,[8]
 1 Chronicles 28:12 and the pattern of all that he had by the spirit, for the courts of Yehvah's house, and for all the chambers all around, for the treasuries of the house of the Gods, and for the treasuries of the holy things,
-1 Chronicles 28:13 and for the divisions of the priests and the Levites, and for all the work of the service of Yehvah's house, and for all the vessels of the service of Yehvah's house.
-1 Chronicles 28:14 He gave gold by weight for the gold, for all the vessels of every kind of service; for all the vessels of silver by weight, for all the vessels of every kind of service;
+1 Chronicles 28:13 and for the divisions of the priests and the Levites, and for all the work of the service of Yehvah's house, and for all the vessels of the service of Yehvah's house;
+1 Chronicles 28:14 for the gold, by weight for the gold, for all the vessels of every kind of service; for all the vessels of silver by weight, for all the vessels of every kind of service;
 1 Chronicles 28:15 and the weight for the lampstands of gold and their lamps of gold, by the weight of each lampstand and its lamps; and for the lampstands of silver, by weight for a lampstand and its lamps, according to the service of each lampstand;
 1 Chronicles 28:16 and the gold by weight for the tables of the arrangement, for each table; and silver for the tables of silver;
 1 Chronicles 28:17 and the forks, and the bowls, and the pitchers of pure gold; and for the golden basins[9] by weight for each basin, and for the silver basins by weight for each basin;
 1 Chronicles 28:18 and for the incense altar refined gold by weight; and for the pattern of the chariot,[10] the cherubs of gold, spreading out and covering over the ark of the covenant of Yehvah.
-1 Chronicles 28:19 “All this,” said David, “in writing from Yehvah's hand upon me, he gave me insight into all the works of the pattern.”
+1 Chronicles 28:19 “All this, in writing from Yehvah's hand upon me, he gave me insight into all the works of the pattern.”[11]
 
-1 Chronicles 28:20 And David said to Solomon his son, “Be strong and courageous, and do it. Do not fear nor be dismayed, for Yehvah Gods, my Gods, is with you. He will not let you drop nor forsake you until all the work for the service of Yehvah's house is finished.[11]
+1 Chronicles 28:20 And David said to Solomon his son, “Be strong and courageous, and do it. Do not fear nor be dismayed, for Yehvah Gods, my Gods, is with you. He will not let you drop nor forsake you until all the work for the service of Yehvah's house is finished.[12]
 1 Chronicles 28:21 And see, the divisions of the priests and the Levites are for all the service of the house of the Gods. And with you in all the work will be every willing man with wisdom for any service, and the princes and all the people will be wholly at your word.”
 
 Footnotes to 1 Chronicles 28 (Claude's rendering, not Darwin Fish's):
@@ -2292,12 +2295,13 @@ Footnotes to 1 Chronicles 28 (Claude's rendering, not Darwin Fish's):
 [8] (1 Chronicles 28:11) הַכַּפֹּרֶת (hakkapporet) “the propitiatory,” as Darwin has it in Exodus 25:17 and footnote (KJV, NKJV “mercy seat”; LXX there “propitiatory”).
 [9] (1 Chronicles 28:17) כְּפוֹרֵי (kephorê) “basins,” found also in Ezra 1:10 (2x); 8:27 (the same word as “frost” in Exodus 16:14).
 [10] (1 Chronicles 28:18) הַמֶּרְכָּבָה (hammerkâvâh) “the chariot.” The cherubs are called the chariot of Gods. See Psalm 18:10(H11); Ezekiel 1; 10.
-[11] (1 Chronicles 28:20) Compare Deuteronomy 31:6, 8 and Joshua 1:5-6, 9 (Darwin: “Be strong and courageous… He will not forsake you nor leave you”).
+[11] (1 Chronicles 28:19) David speaks. The KJV and YLT supply “said David.”
+[12] (1 Chronicles 28:20) Compare Deuteronomy 31:6, 8 and Joshua 1:5-6, 9 (Darwin: “Be strong and courageous… He will not forsake you nor leave you”).
 
 === 1 Chronicles 29 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-chronicles/29/
 
-1 Chronicles 29:1 And David the king said to all the assembly, “Solomon my son, the one whom the Gods have chosen, is young and tender, and the work is great, for the palace[1] is not for man, but for Yehvah Gods.
+1 Chronicles 29:1 And David the king said to all the assembly, “Solomon my son, the one whom Gods has chosen, is young and tender, and the work is great, for the palace[1] is not for man, but for Yehvah Gods.
 1 Chronicles 29:2 And with all my power I have prepared for the house of my Gods the gold for things of gold, and the silver for things of silver, and the bronze for things of bronze, the iron for things of iron, and wood for things of wood, onyx stones, and setting stones,[2] stones of antimony[3] and of various colors, and every precious stone, and marble stones in abundance.
 1 Chronicles 29:3 And besides, because of my delight in the house of my Gods, I have a special treasure[4] of gold and silver. I have given it to the house of my Gods over and above all that I have prepared for the holy house:
 1 Chronicles 29:4 three thousand talents of gold, of the gold of Ophir, and seven thousand talents of refined silver, to overlay the walls of the houses;
@@ -2346,7 +2350,7 @@ Footnotes to 1 Chronicles 29 (Claude's rendering, not Darwin Fish's):
 [4] (1 Chronicles 29:3) סְגֻלָּה (segullâh) “special treasure” (KJV “mine own proper good”; YLT “peculiar treasure”), as Darwin has it in Exodus 19:5.
 [5] (1 Chronicles 29:5) To “fill the hand” is the expression for consecrating a priest (Exodus 28:41; 29:9; Leviticus 8:33). Here it is a willing giving of oneself and one's goods.
 [6] (1 Chronicles 29:7) וַאֲדַרְכֹנִים (va'adarkoniym) “and darics” (so NAS; KJV “drams”), Persian gold coins, found also in Ezra 8:27. The writer gives the value in the coin of his own day.
-[7] (1 Chronicles 29:11) Compare Matthew 6:13 (Darwin): “For yours is the kingdom and the power and the glory forever. Amen.” Darwin notes that the Critical Text does not have this part of the verse.
+[7] (1 Chronicles 29:11) “Is yours” after “on the earth” is supplied (so KJV “is thine”). The Hebrew has “yours” a second time only with “the kingdom.” Compare Matthew 6:13 (Darwin): “For yours is the kingdom and the power and the glory forever. Amen.” Darwin notes that the Critical Text does not have this part of the verse.
 [8] (1 Chronicles 29:15) Compare Leviticus 25:23 (Darwin: “you are strangers and sojourners with me”) and Psalm 39:12(H13).
 [9] (1 Chronicles 29:15) מִקְוֶה (miqveh) “hope” (so NAS, BSB; KJV “abiding”), or “staying,” from the root of Tikvah (“Hope”). The LXX has καὶ οὐκ ἔστιν ὑπομονή “and there is no remaining.”
 [10] (1 Chronicles 29:16) Written היא; read הוּא (hu').
@@ -3979,7 +3983,7 @@ Ezra 2:21 the sons of House of Bread,[24] a hundred and twenty-three;
 Ezra 2:22 the men of Netophah[25], fifty-six;[26]
 Ezra 2:23 the men of Anathoth, a hundred and twenty-eight;
 Ezra 2:24 the sons of Azmaveth, forty-two;
-Ezra 2:25 the sons of Town of Arim,[27] the Chephirah, and Beeroth, seven hundred and forty-three;
+Ezra 2:25 the sons of Town of Arim,[27] Chephirah, and Beeroth, seven hundred and forty-three;
 Ezra 2:26 the sons of the Height[28] and Geba, six hundred and twenty-one;
 Ezra 2:27 the men of Michmas, a hundred and twenty-two;
 Ezra 2:28 the men of House of God and the Ai,[29] two hundred and twenty-three;
@@ -4004,26 +4008,26 @@ Ezra 2:46 the sons of Hagab[45], the sons of Shalmai,[46] the sons of Hanan,
 Ezra 2:47 the sons of Giddel[47], the sons of Gahar[48], the sons of Reaiah,
 Ezra 2:48 the sons of Rezin, the sons of Nekoda[49], the sons of Gazzam[50],
 Ezra 2:49 the sons of Uzza, the sons of Paseah, the sons of Besai[51],
-Ezra 2:50 the sons of Asnah[52], the sons of Meunim,[53] the sons of Nephusim,[53]
-Ezra 2:51 the sons of Bakbuk[54], the sons of Hakupha[55], the sons of Harhur[56],
-Ezra 2:52 the sons of Bazluth[57], the sons of Mehida[58], the sons of Harsha[59],
-Ezra 2:53 the sons of Barkos[60], the sons of Sisera, the sons of Temah[61],
-Ezra 2:54 the sons of Neziah[62], the sons of Hatipha[63].
-Ezra 2:55 The sons of Solomon's servants: the sons of Sotai[64], the sons of Sophereth[65], the sons of Peruda[66],
-Ezra 2:56 the sons of Jaalah[67], the sons of Darkon[68], the sons of Giddel,
-Ezra 2:57 the sons of Shephatiah, the sons of Hattil[69], the sons of Pochereth-hazzebaim[70], the sons of Ami[71].
+Ezra 2:50 the sons of Asnah[52], the sons of Meunim,[53] the sons of Nephusim,[54]
+Ezra 2:51 the sons of Bakbuk[55], the sons of Hakupha[56], the sons of Harhur[57],
+Ezra 2:52 the sons of Bazluth[58], the sons of Mehida[59], the sons of Harsha[60],
+Ezra 2:53 the sons of Barkos[61], the sons of Sisera, the sons of Temah[62],
+Ezra 2:54 the sons of Neziah[63], the sons of Hatipha[64].
+Ezra 2:55 The sons of Solomon's servants: the sons of Sotai[65], the sons of Sophereth[66], the sons of Peruda[67],
+Ezra 2:56 the sons of Jaalah[68], the sons of Darkon[69], the sons of Giddel,
+Ezra 2:57 the sons of Shephatiah, the sons of Hattil[70], the sons of Pochereth-hazzebaim[71], the sons of Ami[72].
 Ezra 2:58 All the Given Ones and the sons of Solomon's servants were three hundred and ninety-two.
-Ezra 2:59 And these were those who went up from Mound of Salt,[72] Mound of Harsha[73], Cherub[74], Addan[75], Immer, but they were not able to declare their fathers' house and their seed, whether they were of Israel:
+Ezra 2:59 And these were those who went up from Mound of Salt,[73] Mound of Harsha[74], Cherub[75], Addan[76], Immer, but they were not able to declare their fathers' house and their seed, whether they were of Israel:
 Ezra 2:60 the sons of Delaiah, the sons of Tobiah, the sons of Nekoda, six hundred and fifty-two.
-Ezra 2:61 And of the sons of the priests: the sons of Habaiah[76], the sons of Koz, the sons of Barzillai, who took a woman from the daughters of Barzillai the Gileadite and was called by their name.[77]
-Ezra 2:62 These sought their writing among those enrolled by genealogy, but they were not found. So they were defiled from the priesthood.[78]
-Ezra 2:63 And the Tirshatha[79] said to them that they should not eat of the holy of holy things until a priest stood up for Urim and for Thummim.[80]
-Ezra 2:64 All the assembly together was forty-two thousand, three hundred and sixty,[81]
+Ezra 2:61 And of the sons of the priests: the sons of Habaiah[77], the sons of Koz, the sons of Barzillai, who took a woman from the daughters of Barzillai the Gileadite and was called by their name.[78]
+Ezra 2:62 These sought their writing among those enrolled by genealogy, but they were not found. So they were defiled from the priesthood.[79]
+Ezra 2:63 And the Tirshatha[80] said to them that they should not eat of the holy of holy things until a priest stood up for Urim and for Thummim.[81]
+Ezra 2:64 All the assembly together was forty-two thousand, three hundred and sixty,[82]
 Ezra 2:65 besides their male servants and their female servants; these were seven thousand, three hundred and thirty-seven. And they had two hundred singing men and singing women.
 Ezra 2:66 Their horses were seven hundred and thirty-six, their mules two hundred and forty-five,
 Ezra 2:67 their camels four hundred and thirty-five, donkeys six thousand, seven hundred and twenty.
 Ezra 2:68 And some of the heads of the fathers, when they came to Yehvah's house which is in Jerusalem, offered willingly for the house of the Gods, to stand it up on its place.
-Ezra 2:69 According to their strength they gave to the treasury of the work sixty-one thousand drachmas[82] of gold, and five thousand minas[83] of silver, and a hundred priests' tunics.
+Ezra 2:69 According to their strength they gave to the treasury of the work sixty-one thousand drachmas[83] of gold, and five thousand minas[84] of silver, and a hundred priests' tunics.
 Ezra 2:70 So the priests, and the Levites, and some of the people, and the singers, and the gatekeepers, and the Given Ones dwelt in their cities, and all Israel in their cities.
 
 Footnotes to Ezra 2 (Claude's rendering, not Darwin Fish's):
@@ -4080,36 +4084,37 @@ Footnotes to Ezra 2 (Claude's rendering, not Darwin Fish's):
 [51] (Ezra 2:49) בְּסַי (besay) “Besai” - found also in Nehemiah 7:52.
 [52] (Ezra 2:50) אַסְנָה ('asnâh) “Asnah” - only here.
 [53] (Ezra 2:50) Written מעינים; read מְעוּנִים (me`uniym).
-[54] (Ezra 2:51) בַּקְבּוּק (baqbuq) “Bakbuk” (= bottle) - found also in Nehemiah 7:53.
-[55] (Ezra 2:51) חֲקוּפָא (chaquphâ') “Hakupha” - found also in Nehemiah 7:53.
-[56] (Ezra 2:51) חַרְחוּר (charchur) “Harhur” - found also in Nehemiah 7:53.
-[57] (Ezra 2:52) בַּצְלוּת (batslut) “Bazluth” - found also in Nehemiah 7:54.
-[58] (Ezra 2:52) מְחִידָא (mechiydâ') “Mehida” - found also in Nehemiah 7:54.
-[59] (Ezra 2:52) חַרְשָׁא (charshâ') “Harsha” - found also in Nehemiah 7:54.
-[60] (Ezra 2:53) בַּרְקוֹס (barqos) “Barkos” - found also in Nehemiah 7:55.
-[61] (Ezra 2:53) תֶּמַח (temach) “Temah” - found also in Nehemiah 7:55.
-[62] (Ezra 2:54) נְצִיחַ (netsiyach) “Neziah” - found also in Nehemiah 7:56.
-[63] (Ezra 2:54) חֲטִיפָא (chatiyphâ') “Hatipha” - found also in Nehemiah 7:56.
-[64] (Ezra 2:55) סוֹטַי (sotay) “Sotai” - found also in Nehemiah 7:57.
-[65] (Ezra 2:55) סֹפֶרֶת (sopheret) “Sophereth” (= scribe) - found also in Nehemiah 7:57.
-[66] (Ezra 2:55) פְּרוּדָא (perudâ') “Peruda” - found also in Nehemiah 7:57.
-[67] (Ezra 2:56) יַעֲלָא (ya`alâ') “Jaalah” - found also in Nehemiah 7:58.
-[68] (Ezra 2:56) דַּרְקוֹן (darqon) “Darkon” - found also in Nehemiah 7:58.
-[69] (Ezra 2:57) חַטִּיל (chattiyl) “Hattil” - found also in Nehemiah 7:59.
-[70] (Ezra 2:57) פֹּכֶרֶת צְבָיִים (pokheret tsevâyiym) “Pochereth-hazzebaim” (= binder of the gazelles) - found also in Nehemiah 7:59(2x).
-[71] (Ezra 2:57) אָמִי ('âmiy) “Ami” - only here.
-[72] (Ezra 2:59) תֵּל מֶלַח (têl melach) “Mound of Salt” (KJV “Tel-melah”), translated as Darwin translates such place names (e.g. “House of Sun,” “Spring of Gedi”). תֵּל (têl) “mound” (Deuteronomy 13:16; Joshua 8:28; 11:13).
-[73] (Ezra 2:59) תֵּל חַרְשָׁא (têl charshâ') “Harsha” - found also in Nehemiah 7:61(2x).
-[74] (Ezra 2:59) כְּרוּב (keruv) “Cherub” - found also in Nehemiah 7:61.
-[75] (Ezra 2:59) אַדָּן ('addân) “Addan” - only here.
-[76] (Ezra 2:61) חֲבַיָּה (chavayyâh) “Habaiah” (= Yah has hidden) - found also in Nehemiah 7:63.
-[77] (Ezra 2:61) See 2 Samuel 17:27; 19:31-39 (Darwin), Barzillai the Gileadite who provided for David.
-[78] (Ezra 2:62) וַיְגֹאֲלוּ (vayego'alu) “and they were defiled” (KJV “as polluted, put from the priesthood”; YLT “they are redeemed”), as if unclean for the priesthood. Compare Numbers 3:10.
-[79] (Ezra 2:63) הַתִּרְשָׁתָא (hattirshâtâ') “the Tirshatha,” a Persian title, “the governor” (NKJV). Found also in Nehemiah 7:65, 70; 8:9; 10:1.
-[80] (Ezra 2:63) Darwin, “the Urim and the Thummim” (Exodus 28:30), put into “the breastpiece of judgment.”
-[81] (Ezra 2:64) אַרְבַּע רִבּוֹא (arba` ribbo') “four ten-thousands.” The numbers listed in verses 3-60 add up to 29,818; Nehemiah 7 gives 31,089. The total, 42,360, is the same in both, so it must count some not listed.
-[82] (Ezra 2:69) דַּרְכְּמוֹנִים (darkemoniym) “drachmas” (so NAS; or darics; KJV “drams”; ASV “darics”), found also in Nehemiah 7:70-72. Compare אֲדַרְכֹנִים (adarkoniym) in 8:27 and 1 Chronicles 29:7.
-[83] (Ezra 2:69) מָנִים (mâniym) “minas” (KJV “pound”). Darwin has “minas” in Luke 19:13 for the Greek μνᾶς (mnas).
+[54] (Ezra 2:50) Written נפיסים; read נְפוּסִים (nephusiym).
+[55] (Ezra 2:51) בַּקְבּוּק (baqbuq) “Bakbuk” (= bottle) - found also in Nehemiah 7:53.
+[56] (Ezra 2:51) חֲקוּפָא (chaquphâ') “Hakupha” - found also in Nehemiah 7:53.
+[57] (Ezra 2:51) חַרְחוּר (charchur) “Harhur” - found also in Nehemiah 7:53.
+[58] (Ezra 2:52) בַּצְלוּת (batslut) “Bazluth” - found also in Nehemiah 7:54.
+[59] (Ezra 2:52) מְחִידָא (mechiydâ') “Mehida” - found also in Nehemiah 7:54.
+[60] (Ezra 2:52) חַרְשָׁא (charshâ') “Harsha” - found also in Nehemiah 7:54.
+[61] (Ezra 2:53) בַּרְקוֹס (barqos) “Barkos” - found also in Nehemiah 7:55.
+[62] (Ezra 2:53) תֶּמַח (temach) “Temah” - found also in Nehemiah 7:55.
+[63] (Ezra 2:54) נְצִיחַ (netsiyach) “Neziah” - found also in Nehemiah 7:56.
+[64] (Ezra 2:54) חֲטִיפָא (chatiyphâ') “Hatipha” - found also in Nehemiah 7:56.
+[65] (Ezra 2:55) סוֹטַי (sotay) “Sotai” - found also in Nehemiah 7:57.
+[66] (Ezra 2:55) סֹפֶרֶת (sopheret) “Sophereth” (= scribe) - found also in Nehemiah 7:57.
+[67] (Ezra 2:55) פְּרוּדָא (perudâ') “Peruda” - found also in Nehemiah 7:57.
+[68] (Ezra 2:56) יַעֲלָא (ya`alâ') “Jaalah” - found also in Nehemiah 7:58.
+[69] (Ezra 2:56) דַּרְקוֹן (darqon) “Darkon” - found also in Nehemiah 7:58.
+[70] (Ezra 2:57) חַטִּיל (chattiyl) “Hattil” - found also in Nehemiah 7:59.
+[71] (Ezra 2:57) פֹּכֶרֶת צְבָיִים (pokheret tsevâyiym) “Pochereth-hazzebaim” (= binder of the gazelles) - found also in Nehemiah 7:59(2x).
+[72] (Ezra 2:57) אָמִי ('âmiy) “Ami” - only here.
+[73] (Ezra 2:59) תֵּל מֶלַח (têl melach) “Mound of Salt” (KJV “Tel-melah”), translated as Darwin translates such place names (e.g. “House of Sun,” “Spring of Gedi”). תֵּל (têl) “mound” (Deuteronomy 13:16; Joshua 8:28; 11:13).
+[74] (Ezra 2:59) תֵּל חַרְשָׁא (têl charshâ') “Harsha” - found also in Nehemiah 7:61(2x).
+[75] (Ezra 2:59) כְּרוּב (keruv) “Cherub” - found also in Nehemiah 7:61.
+[76] (Ezra 2:59) אַדָּן ('addân) “Addan” - only here.
+[77] (Ezra 2:61) חֲבַיָּה (chavayyâh) “Habaiah” (= Yah has hidden) - found also in Nehemiah 7:63.
+[78] (Ezra 2:61) See 2 Samuel 17:27; 19:31-39 (Darwin), Barzillai the Gileadite who provided for David.
+[79] (Ezra 2:62) וַיְגֹאֲלוּ (vayego'alu) “and they were defiled” (KJV “as polluted, put from the priesthood”; YLT “they are redeemed”), as if unclean for the priesthood. Compare Numbers 3:10.
+[80] (Ezra 2:63) הַתִּרְשָׁתָא (hattirshâtâ') “the Tirshatha,” a Persian title, “the governor” (NKJV). Found also in Nehemiah 7:65, 70; 8:9; 10:1.
+[81] (Ezra 2:63) Darwin, “the Urim and the Thummim” (Exodus 28:30), put into “the breastpiece of judgment.”
+[82] (Ezra 2:64) אַרְבַּע רִבּוֹא (arba` ribbo') “four ten-thousands.” The numbers listed in verses 3-60 add up to 29,818; Nehemiah 7 gives 31,089. The total, 42,360, is the same in both, so it must count some not listed.
+[83] (Ezra 2:69) דַּרְכְּמוֹנִים (darkemoniym) “drachmas” (so NAS; or darics; KJV “drams”; ASV “darics”), found also in Nehemiah 7:70-72. Compare אֲדַרְכֹנִים (adarkoniym) in 8:27 and 1 Chronicles 29:7.
+[84] (Ezra 2:69) מָנִים (mâniym) “minas” (KJV “pound”). Darwin has “minas” in Luke 19:13 for the Greek μνᾶς (mnas).
 
 === Ezra 3 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ezra/3/
@@ -4159,24 +4164,24 @@ Ezra 4:3 But Zerubbabel and Jeshua and the rest of the heads of the fathers of I
 Ezra 4:4 Then the people of the land were weakening the hands of the people of Judah and terrifying[4] them from building,
 Ezra 4:5 and hiring counselors against them to frustrate their counsel all the days of Cyrus king of Persia, and until the reign of Darius[5] king of Persia.
 Ezra 4:6 And in the reign of Ahasuerus[6], in the beginning of his reign, they wrote an accusation[7] against the inhabitants of Judah and Jerusalem.
-Ezra 4:7 And in the days of Artaxerxes[8], Bishlam[9], Mithredath, Tabeel[10], and the rest of his companions[11] wrote to Artaxerxes[11] king of Persia. And the writing of the letter was written in Aramaic and translated in Aramaic.[12]
-Ezra 4:8 Rehum the master of decree and Shimshai[13] the scribe wrote a letter against Jerusalem to Artaxerxes the king, as follows.[14]
-Ezra 4:9 Then wrote Rehum the master of decree and Shimshai the scribe and the rest of their companions, the judges, and the Apharsathchites, the Tarpelites, the Apharsites, the Archevites,[15] the Babylonians, the Shushanchites,[16] the Dehaites,[17] the Elamites,
-Ezra 4:10 and the rest of the nations whom the great and honorable Osnappar[18] exiled and settled in the city of Samaria, and the rest beyond the River,[19] and now.
+Ezra 4:7 And in the days of Artaxerxes[8], Bishlam[9], Mithredath, Tabeel[10], and the rest of his companions[11] wrote to Artaxerxes[12] king of Persia. And the writing of the letter was written in Aramaic and translated in Aramaic.[13]
+Ezra 4:8 Rehum the master of decree and Shimshai[14] the scribe wrote a letter against Jerusalem to Artaxerxes the king, as follows.[15]
+Ezra 4:9 Then wrote Rehum the master of decree and Shimshai the scribe and the rest of their companions, the judges, and the Apharsathchites, the Tarpelites, the Apharsites, the Archevites,[16] the Babylonians, the Shushanchites,[17] the Dehaites,[18] the Elamites,
+Ezra 4:10 and the rest of the nations whom the great and honorable Osnappar[19] exiled and settled in the city of Samaria, and the rest beyond the River,[20] and now.
 Ezra 4:11 This is the copy of the letter that they sent to him, to Artaxerxes the king: “Your servants, the men beyond the River, and now.
-Ezra 4:12 Let it be known to the king that the Jews who came up from you to us have come to Jerusalem. They are building the rebellious and bad city, and they are finishing[20] the walls[20] and repairing the foundations.
+Ezra 4:12 Let it be known to the king that the Jews who came up from you to us have come to Jerusalem. They are building the rebellious and bad city, and they are finishing[21] the walls[22] and repairing the foundations.
 Ezra 4:13 Now let it be known to the king that if this city is built and the walls are finished, they will not pay tribute, tax, or toll, and in the end it will damage the kings.
-Ezra 4:14 Now, because we eat the salt of the palace,[21] and it is not fitting for us to see the king's dishonor, for this we have sent and made it known to the king,
+Ezra 4:14 Now, because we eat the salt of the palace,[23] and it is not fitting for us to see the king's dishonor, for this we have sent and made it known to the king,
 Ezra 4:15 that search may be made in the book of the records of your fathers. And you will find in the book of the records and know that this city is a rebellious city, and damaging to kings and provinces, and that they have made revolt in its midst from days of old. For this this city was laid waste.
 Ezra 4:16 We make known to the king that if this city is built and its walls are finished, because of this you will have no portion beyond the River.”
 Ezra 4:17 The king sent a word to Rehum the master of decree, and Shimshai the scribe, and the rest of their companions who dwelt in Samaria, and the rest beyond the River: “Peace, and now.
 Ezra 4:18 The letter which you sent to us has been read plainly before me.
 Ezra 4:19 And from me a decree was set, and they searched and found that this city from days of old has lifted itself up against kings, and rebellion and revolt have been made in it.
-Ezra 4:20 And mighty kings have been over Jerusalem, ruling over all beyond the River, and tribute, tax, and toll were given to them.[22]
+Ezra 4:20 And mighty kings have been over Jerusalem, ruling over all beyond the River, and tribute, tax, and toll were given to them.[24]
 Ezra 4:21 Now set a decree to make these men cease, and that this city not be built until a decree is set from me.
 Ezra 4:22 And be careful not to be negligent in doing this. Why should damage grow to the hurt of kings?”
-Ezra 4:23 Then, when the copy of King Artaxerxes' letter[23] was read before Rehum and Shimshai the scribe and their companions, they went in haste to Jerusalem against the Jews and made them cease by arm and force.
-Ezra 4:24 Then the work of the house of God which is in Jerusalem ceased, and it was ceasing until the second year of the reign of Darius king of Persia.[24]
+Ezra 4:23 Then, when the copy of King Artaxerxes' letter[25] was read before Rehum and Shimshai the scribe and their companions, they went in haste to Jerusalem against the Jews and made them cease by arm and force.
+Ezra 4:24 Then the work of the house of God which is in Jerusalem ceased, and it was ceasing until the second year of the reign of Darius king of Persia.[26]
 
 Footnotes to Ezra 4 (Claude's rendering, not Darwin Fish's):
 [1] (Ezra 4:2) Written ולא; read וְלוֹ (velo). The written form, וְלֹא (velo') “and not,” would read “and we have not sacrificed.”
@@ -4190,19 +4195,21 @@ Footnotes to Ezra 4 (Claude's rendering, not Darwin Fish's):
 [9] (Ezra 4:7) בִּשְׁלָם (bishlâm) “Bishlam” - only here.
 [10] (Ezra 4:7) טָבְאֵל (tâv'êl) “Tabeel” - found also in Isaiah 7:6.
 [11] (Ezra 4:7) Written כנותו; read כְּנָוֺתָיו (kenâvotâyv).
-[12] (Ezra 4:7) אֲרָמִית (arâmiyt) “in Aramaic” (so NAS; KJV “in the Syrian tongue”; YLT “in Aramaean”), as in 2 Kings 18:26, Darwin, “Speak please to your servants Aramaic.” The words that follow, from 4:8 to 6:18, are in Aramaic.
-[13] (Ezra 4:8) שִׁמְשַׁי (shimshay) “Shimshai” - found also in Ezra 4:9, 17, 23.
-[14] (Ezra 4:8) Here the Aramaic begins. In Aramaic Jerusalem is spelled יְרוּשְׁלֶם (yerushlem).
-[15] (Ezra 4:9) Written ארכוי; read אַרְכְּוָיֵא ('arkevâyê'). The men of Erech (Genesis 10:10). The names before it are peoples or officers of the Persian empire; their meaning is not certain.
-[16] (Ezra 4:9) The men of Shushan (Susa), see Nehemiah 1:1; Esther 1:2.
-[17] (Ezra 4:9) Written ארכוי; read אַרְכְּוָיֵא ('arkevâyê'). Some read דִּי הוּא (diy hu') “that is,” as the written form allows: “the Shushanchites, that is, the Elamites.”
-[18] (Ezra 4:10) אׇסְנַפַּר ('osnappar) “Osnappar” - only here.
-[19] (Ezra 4:10) עֲבַר נַהֲרָה (`avar naharâh) “beyond the River” (so NAS, YLT; KJV “on this side the river”), the land west of the Euphrates. Compare Joshua 24:2 (Darwin), “In across the river your fathers dwelt,” there in Hebrew.
-[20] (Ezra 4:12) Written ובאישתא; read וּבִישְׁתָּא (uviyshettâ').
-[21] (Ezra 4:14) That is, we are maintained by the king.
-[22] (Ezra 4:20) David and Solomon ruled “from the river, land of Philistines, and unto Egypt's border” (1 Kings 4:21, Darwin).
-[23] (Ezra 4:23) Written ארתחששתא; read אַרְתַּחְשַׁשְׂתְּ ('artachshast).
-[24] (Ezra 4:24) אֱלָהָא ('elâhâ') “God,” the singular Aramaic word (see the introduction). Verses 6-23 tell of opposition under later kings, Ahasuerus and Artaxerxes; verse 24 returns to the time of Darius (520 B.C.), as Haggai 1:1 and Zechariah 1:1.
+[12] (Ezra 4:7) Written ארתחששתא; read אַרְתַּחְשַׁשְׂתְּ ('artachshast).
+[13] (Ezra 4:7) אֲרָמִית (arâmiyt) “in Aramaic” (so NAS; KJV “in the Syrian tongue”; YLT “in Aramaean”), as in 2 Kings 18:26, Darwin, “Speak please to your servants Aramaic.” The words that follow, from 4:8 to 6:18, are in Aramaic.
+[14] (Ezra 4:8) שִׁמְשַׁי (shimshay) “Shimshai” - found also in Ezra 4:9, 17, 23.
+[15] (Ezra 4:8) Here the Aramaic begins. In Aramaic Jerusalem is spelled יְרוּשְׁלֶם (yerushlem).
+[16] (Ezra 4:9) Written ארכוי; read אַרְכְּוָיֵא ('arkevâyê'). The men of Erech (Genesis 10:10). The names before it are peoples or officers of the Persian empire; their meaning is not certain.
+[17] (Ezra 4:9) The men of Shushan (Susa), see Nehemiah 1:1; Esther 1:2.
+[18] (Ezra 4:9) Written דהוא; read דֶּהָיֵא (dehâyê'). Some read דִּי הוּא (diy hu') “that is,” as the written form allows: “the Shushanchites, that is, the Elamites.”
+[19] (Ezra 4:10) אׇסְנַפַּר ('osnappar) “Osnappar” - only here.
+[20] (Ezra 4:10) עֲבַר נַהֲרָה (`avar naharâh) “beyond the River” (so NAS, YLT; KJV “on this side the river”), the land west of the Euphrates. Compare Joshua 24:2 (Darwin), “In across the river your fathers dwelt,” there in Hebrew.
+[21] (Ezra 4:12) Written אשכללו; read שַׁכְלִילוּ (shakhliylu).
+[22] (Ezra 4:12) Written ושורי; read וְשׁוּרַיָּא (veshurayyâ').
+[23] (Ezra 4:14) That is, we are maintained by the king.
+[24] (Ezra 4:20) David and Solomon ruled “from the river, land of Philistines, and unto Egypt's border” (1 Kings 4:21, Darwin).
+[25] (Ezra 4:23) Written ארתחששתא; read אַרְתַּחְשַׁשְׂתְּ ('artachshast).
+[26] (Ezra 4:24) אֱלָהָא ('elâhâ') “God,” the singular Aramaic word (see the introduction). Verses 6-23 tell of opposition under later kings, Ahasuerus and Artaxerxes; verse 24 returns to the time of Darius (520 B.C.), as Haggai 1:1 and Zechariah 1:1.
 
 === Ezra 5 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ezra/5/
@@ -4252,7 +4259,7 @@ Ezra 6:9 And whatever is needed, both young bulls and rams and lambs for burnt o
 Ezra 6:10 that they may offer soothing aromas[5] to the God of the heavens and pray for the life of the king and his sons.[6]
 Ezra 6:11 And from me a decree is set that any man who alters this word, a timber shall be pulled down from his house, and being lifted up he shall be struck on it, and his house shall be made a dunghill for this.
 Ezra 6:12 And may the God who has made his name dwell there overthrow any king and people who put out their hand to alter it, to destroy this house of God which is in Jerusalem. I, Darius, have set a decree. Let it be done diligently.”[7]
-Ezra 6:13 Then Tattenai, governor beyond the River, Shethar-bozenai, and their companions did diligently according to what Darius the king had sent.
+Ezra 6:13 Then Tattenai, governor beyond the River, Shethar-bozenai, and their companions, according to what Darius the king had sent, did this way diligently.
 Ezra 6:14 And the elders of the Jews were building and prospering through the prophesying of Haggai the prophet[8] and Zechariah son of Iddo. And they built and finished it by the decree of the God of Israel, and by the decree of Cyrus, and Darius, and Artaxerxes king of Persia.
 Ezra 6:15 And this house was completed on the third day of the month of Adar[9], which was the sixth year of the reign of Darius the king.[10]
 Ezra 6:16 And Israel's sons, the priests and the Levites and the rest of the sons of the exile, did the dedication of this house of God with joy.
@@ -4300,16 +4307,16 @@ Ezra 7:14 Because you are sent from before the king and his seven counselors to 
 Ezra 7:15 and to carry the silver and gold which the king and his counselors have freely offered to the God of Israel, whose dwelling is in Jerusalem,
 Ezra 7:16 and all the silver and gold that you find in all the province of Babel, with the freewill offering of the people and of the priests, offering willingly for the house of their God which is in Jerusalem.
 Ezra 7:17 Therefore you shall diligently buy with this silver bulls, rams, lambs, and their grain offerings and their drink offerings, and offer them on the altar of the house of your God which is in Jerusalem.
-Ezra 7:18 And whatever seems good to you[8] and to your brothers[8] to do with the rest of the silver and the gold, do it according to the will of your God.
+Ezra 7:18 And whatever seems good to you[8] and to your brothers[9] to do with the rest of the silver and the gold, do it according to the will of your God.
 Ezra 7:19 And the instruments that are given to you for the service of the house of your God, deliver in full before the God of Jerusalem.
 Ezra 7:20 And the rest of the needs of the house of your God, which falls to you to give, you shall give from the king's treasure house.
 Ezra 7:21 And from me, I, Artaxerxes the king, a decree is set to all the treasurers who are beyond the River, that whatever Ezra the priest, scribe of the law of the God of the heavens, asks of you, let it be done diligently,
-Ezra 7:22 up to a hundred talents of silver, and up to a hundred kors of wheat,[9] and up to a hundred baths of wine, and up to a hundred baths of oil, and salt without writing.
+Ezra 7:22 up to a hundred talents of silver, and up to a hundred kors of wheat,[10] and up to a hundred baths of wine, and up to a hundred baths of oil, and salt without writing.
 Ezra 7:23 All that is by the decree of the God of the heavens, let it be done exactly for the house of the God of the heavens. For why should there be wrath against the kingdom of the king and his sons?
 Ezra 7:24 And we make known to you that as for all the priests and Levites, singers, gatekeepers, Given Ones, and servants of this house of God, it is not permitted to impose tribute, tax, or toll upon them.
-Ezra 7:25 And you, Ezra, according to the wisdom of your God which is in your hand, appoint magistrates and judges who may judge[10] all the people who are beyond the River, all who know the laws of your God. And whoever does not know them, you shall teach.
-Ezra 7:26 And whoever does not do the law of your God and the law of the king, let judgment be diligently done on him, whether to death, or to banishment,[11] or to confiscation of goods, or to bonds.”
-Ezra 7:27 Blessed be Yehvah Gods of our fathers, who put such a thing as this in the king's heart, to beautify Yehvah's house which is in Jerusalem,[12]
+Ezra 7:25 And you, Ezra, according to the wisdom of your God which is in your hand, appoint magistrates and judges who may judge[11] all the people who are beyond the River, all who know the laws of your God. And whoever does not know them, you shall teach.
+Ezra 7:26 And whoever does not do the law of your God and the law of the king, let judgment be diligently done on him, whether to death, or to banishment,[12] or to confiscation of goods, or to bonds.”
+Ezra 7:27 Blessed be Yehvah Gods of our fathers, who put such a thing as this in the king's heart, to beautify Yehvah's house which is in Jerusalem,[13]
 Ezra 7:28 and has extended kindness to me before the king and his counselors and before all the king's mighty rulers. And I strengthened myself according to the hand of Yehvah my Gods upon me, and I gathered heads from Israel to go up with me.
 
 Footnotes to Ezra 7 (Claude's rendering, not Darwin Fish's):
@@ -4321,10 +4328,11 @@ Footnotes to Ezra 7 (Claude's rendering, not Darwin Fish's):
 [6] (Ezra 7:12) Here the Aramaic begins again, and continues through verse 26.
 [7] (Ezra 7:12) גְּמִיר (gemiyr) “perfect” (or “complete”), perhaps a greeting, “perfect peace” (so KJV).
 [8] (Ezra 7:18) Written עליך; read עֲלָךְ (`alâkh).
-[9] (Ezra 7:22) “kors” (KJV “measures”), as in 1 Kings 5:11 (Darwin). Darwin's footnote at Luke 16:7 lists this verse among the places of the word: “Ezra 7:22 (2x only in Aramaic plural, … koriyn).”
-[10] (Ezra 7:25) Written דאנין; read דָּאיְנִין (dâ'yniyn).
-[11] (Ezra 7:26) Written לשרשו; read לִשְׁרֹשִׁי (lishroshiy). לִשְׁרֹשִׁי (lishroshiy) “to rooting out,” that is, banishment.
-[12] (Ezra 7:27) Here the Hebrew resumes, and Ezra speaks in the first person.
+[9] (Ezra 7:18) Written אחיך; read אֶחָךְ ('echâkh).
+[10] (Ezra 7:22) “kors” (KJV “measures”), as in 1 Kings 5:11 (Darwin). Darwin's footnote at Luke 16:7 lists this verse among the places of the word: “Ezra 7:22 (2x only in Aramaic plural, … koriyn).”
+[11] (Ezra 7:25) Written דאנין; read דָּאיְנִין (dâ'yniyn).
+[12] (Ezra 7:26) Written לשרשו; read לִשְׁרֹשִׁי (lishroshiy). לִשְׁרֹשִׁי (lishroshiy) “to rooting out,” that is, banishment.
+[13] (Ezra 7:27) Here the Hebrew resumes, and Ezra speaks in the first person.
 
 === Ezra 8 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ezra/8/
@@ -4345,26 +4353,26 @@ Ezra 8:13 and of the sons of Adonikam, the last ones, and these are their names:
 Ezra 8:14 and of the sons of Bigvai, Uthai and Zakkur,[7] and with him seventy males.
 Ezra 8:15 And I gathered them to the river that goes to Ahava[8], and we camped there three days. And I looked closely at the people and the priests, and I did not find any of the sons of Levi there.
 Ezra 8:16 Then I sent for Eliezer, for Ariel[9], for Shemaiah, and for Elnathan, and for Jarib, and for Elnathan, and for Nathan, and for Zechariah, and for Meshullam, heads, and for Joiarib[10] and for Elnathan, men of understanding.
-Ezra 8:17 And I commanded[11] them to go to Iddo[12] the head at the place Casiphia[13], and I put words in their mouth to speak to Iddo and his brothers the Given Ones[11] at the place Casiphia, to bring us servants for the house of our Gods.
-Ezra 8:18 And according to the good hand of our Gods upon us, they brought us a man of understanding, of the sons of Mahli son of Levi son of Israel, and Sherebiah[14] and his sons and his brothers, eighteen;
+Ezra 8:17 And I commanded[11] them to go to Iddo[12] the head at the place Casiphia[13], and I put words in their mouth to speak to Iddo and his brothers the Given Ones[14] at the place Casiphia, to bring us servants for the house of our Gods.
+Ezra 8:18 And according to the good hand of our Gods upon us, they brought us a man of understanding, of the sons of Mahli son of Levi son of Israel, and Sherebiah[15] and his sons and his brothers, eighteen;
 Ezra 8:19 and Hashabiah, and with him Jeshaiah of the sons of Merari, his brothers and their sons, twenty;
 Ezra 8:20 and of the Given Ones, whom David and the rulers had given for the service of the Levites, two hundred and twenty Given Ones. All of them were designated by names.
-Ezra 8:21 Then I called a fast there at the river Ahava, that we might humble ourselves before our Gods, to seek from him a straight way for us and for our little ones and for all our property.[15]
+Ezra 8:21 Then I called a fast there at the river Ahava, that we might humble ourselves before our Gods, to seek from him a straight way for us and for our little ones and for all our property.[16]
 Ezra 8:22 For I was ashamed to ask the king for an army and horsemen to help us against the enemy on the way, because we had said to the king, saying, “The hand of our Gods is upon all who seek him for good, but his strength and his anger are against all who forsake him.”
 Ezra 8:23 So we fasted and sought our Gods for this, and he was entreated by us.
-Ezra 8:24 Then I separated twelve of the rulers of the priests, Sherebiah, Hashabiah, and with them ten of their brothers.[16]
-Ezra 8:25 And I weighed out[17] to them the silver and the gold and the instruments, the contribution for the house of our Gods, which the king and his counselors and his rulers and all Israel who were found had offered.
+Ezra 8:24 Then I separated twelve of the rulers of the priests, Sherebiah, Hashabiah, and with them ten of their brothers.[17]
+Ezra 8:25 And I weighed out[18] to them the silver and the gold and the instruments, the contribution for the house of our Gods, which the king and his counselors and his rulers and all Israel who were found had offered.
 Ezra 8:26 So I weighed into their hand six hundred and fifty talents of silver, and silver instruments of a hundred talents, and a hundred talents of gold,
-Ezra 8:27 and twenty bowls of gold of a thousand darics,[18] and two instruments of fine shining bronze, precious as gold.
+Ezra 8:27 and twenty bowls of gold of a thousand darics,[19] and two instruments of fine shining bronze, precious as gold.
 Ezra 8:28 And I said to them, “You are holy to Yehvah, and the instruments are holy, and the silver and the gold are a freewill offering to Yehvah Gods of your fathers.
 Ezra 8:29 Watch and keep them until you weigh them before the rulers of the priests and the Levites and the rulers of the fathers of Israel in Jerusalem, in the chambers of Yehvah's house.”
 Ezra 8:30 So the priests and the Levites received the weight of the silver and the gold and the instruments, to bring them to Jerusalem to the house of our Gods.
 Ezra 8:31 And we set out from the river Ahava on the twelfth of the first month to go to Jerusalem. And the hand of our Gods was upon us, and he delivered us from the palm of the enemy and of the one lying in wait on the way.
 Ezra 8:32 And we came to Jerusalem and stayed there three days.
-Ezra 8:33 And on the fourth day the silver and the gold and the instruments were weighed in the house of our Gods into the hand of Meremoth[19] son of Uriah the priest, and with him was Eleazar son of Phinehas, and with them were Jozabad son of Jeshua and Noadiah[20] son of Binnui[21], the Levites,
+Ezra 8:33 And on the fourth day the silver and the gold and the instruments were weighed in the house of our Gods into the hand of Meremoth[20] son of Uriah the priest, and with him was Eleazar son of Phinehas, and with them were Jozabad son of Jeshua and Noadiah[21] son of Binnui[22], the Levites,
 Ezra 8:34 by number and by weight for all. And all the weight was written at that time.
-Ezra 8:35 The sons of the exile who had come from the captivity offered up burnt offerings to the Gods of Israel: twelve bulls for all Israel, ninety-six rams, seventy-seven lambs, twelve bucks of a sin offering. All was a burnt offering to Yehvah.[22]
-Ezra 8:36 And they gave the king's laws to the king's satraps[23] and the governors beyond the River, and they lifted up the people and the house of the Gods.
+Ezra 8:35 The sons of the exile who had come from the captivity offered up burnt offerings to the Gods of Israel: twelve bulls for all Israel, ninety-six rams, seventy-seven lambs, twelve bucks of a sin offering. All was a burnt offering to Yehvah.[23]
+Ezra 8:36 And they gave the king's laws to the king's satraps[24] and the governors beyond the River, and they lifted up the people and the house of the Gods.
 
 Footnotes to Ezra 8 (Claude's rendering, not Darwin Fish's):
 [1] (Ezra 8:2) Hattush son of Shecaniah, of David's line (1 Chronicles 3:22).
@@ -4380,16 +4388,17 @@ Footnotes to Ezra 8 (Claude's rendering, not Darwin Fish's):
 [11] (Ezra 8:17) Written ואוצאה; read וָאֲצַוֶּה (vâ'atsavve).
 [12] (Ezra 8:17) אִדּוֹ ('iddo) “Iddo” - only here.
 [13] (Ezra 8:17) כָּסִפְיָא (kâsiphyâ') “Casiphia” - only here.
-[14] (Ezra 8:18) שֵׁרֵבְיָה (shêrêveyâh) “Sherebiah” - found also in Ezra 8:24; Nehemiah 8:7; 9:4-5; 10:12(H13); 12:8, 24.
-[15] (Ezra 8:21) לְהִתְעַנּוֹת (lehit`annot) “to humble ourselves” (KJV, YLT “afflict”), the verb of Leviticus 16:29 (Darwin), “you shall afflict your souls.”
-[16] (Ezra 8:24) לְשֵׁרֵבְיָה (lesherêvyâh) “to Sherebiah.” Sherebiah and Hashabiah were Levites (verses 18-19), so the twelve priests and these Levites seem to be set apart together; compare verse 30, “the priests and the Levites.” The LXX has τῷ Σαραια Ασαβια (tô Saraia Asabia) “to Saraia, Asabia.”
-[17] (Ezra 8:25) Written ואשקולה; read וָאֶשְׁקֳלָה (vâ'eshqolâh).
-[18] (Ezra 8:27) לַאֲדַרְכֹנִים (la'adarkoniym) “of darics” (KJV, YLT “drams”; NAS “darics”), as in 1 Chronicles 29:7. Compare 2:69.
-[19] (Ezra 8:33) מְרֵמוֹת (merêmot) “Meremoth” - found also in Ezra 10:36; Nehemiah 3:4, 21; 10:5(H6); 12:3.
-[20] (Ezra 8:33) נוֹעַדְיָה (no`adyâh) “Noadiah” (= Yah has met) - found also in Nehemiah 6:14.
-[21] (Ezra 8:33) בִּנּוּי (binnuy) “Binnui” - found also in Ezra 10:30, 38; Nehemiah 3:24; 7:15; 10:9(H10); 12:8.
-[22] (Ezra 8:35) Twelve for the twelve tribes, as in 6:17. See Numbers 7:87 (Darwin), “twelve bucks of the goats for a sin offering.”
-[23] (Ezra 8:36) לַאֲחַשְׁדַּרְפְּנֵי (la'achashdarpeney) “to the satraps” (KJV “the king's lieutenants”; NAS “to the king's satraps”), a Persian word, found also in Esther 3:12; 8:9; 9:3; Daniel 3:2-3, 27; 6:1-7.
+[14] (Ezra 8:17) Written הנתונים; read הַנְּתִינִים (hannethiyniym) “the Given Ones.” “And his brothers” (KJV “and to his brethren”) is אָחִיו ('âchiyv) “his brother,” without “and.”
+[15] (Ezra 8:18) שֵׁרֵבְיָה (shêrêveyâh) “Sherebiah” - found also in Ezra 8:24; Nehemiah 8:7; 9:4-5; 10:12(H13); 12:8, 24.
+[16] (Ezra 8:21) לְהִתְעַנּוֹת (lehit`annot) “to humble ourselves” (KJV, YLT “afflict”), the verb of Leviticus 16:29 (Darwin), “you shall afflict your souls.”
+[17] (Ezra 8:24) לְשֵׁרֵבְיָה (lesherêvyâh) “to Sherebiah.” Sherebiah and Hashabiah were Levites (verses 18-19), so the twelve priests and these Levites seem to be set apart together; compare verse 30, “the priests and the Levites.” The LXX has τῷ Σαραια Ασαβια (tô Saraia Asabia) “to Saraia, Asabia.”
+[18] (Ezra 8:25) Written ואשקולה; read וָאֶשְׁקֳלָה (vâ'eshqolâh).
+[19] (Ezra 8:27) לַאֲדַרְכֹנִים (la'adarkoniym) “of darics” (KJV, YLT “drams”; NAS “darics”), as in 1 Chronicles 29:7. Compare 2:69.
+[20] (Ezra 8:33) מְרֵמוֹת (merêmot) “Meremoth” - found also in Ezra 10:36; Nehemiah 3:4, 21; 10:5(H6); 12:3.
+[21] (Ezra 8:33) נוֹעַדְיָה (no`adyâh) “Noadiah” (= Yah has met) - found also in Nehemiah 6:14.
+[22] (Ezra 8:33) בִּנּוּי (binnuy) “Binnui” - found also in Ezra 10:30, 38; Nehemiah 3:24; 7:15; 10:9(H10); 12:8.
+[23] (Ezra 8:35) Twelve for the twelve tribes, as in 6:17. See Numbers 7:87 (Darwin), “twelve bucks of the goats for a sin offering.”
+[24] (Ezra 8:36) לַאֲחַשְׁדַּרְפְּנֵי (la'achashdarpeney) “to the satraps” (KJV “the king's lieutenants”; NAS “to the king's satraps”), a Persian word, found also in Esther 3:12; 8:9; 9:3; Daniel 3:2-3, 27; 6:1-7.
 
 === Ezra 9 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ezra/9/
@@ -4406,7 +4415,7 @@ Ezra 9:9 For we are slaves. Yet in our slavery our Gods has not forsaken us, but
 Ezra 9:10 And now, our Gods, what shall we say after this? For we have forsaken your commandments,
 Ezra 9:11 which you commanded by the hand of your servants the prophets, saying, ‘The land that you are going in to possess is an unclean land, with the impurity of the peoples of the lands, with their abominations with which they have filled it from mouth to mouth with their uncleanness.[5]
 Ezra 9:12 And now, do not give your daughters to their sons, and do not take their daughters for your sons, and do not seek their peace or their good forever, that you may be strong and eat the good of the land and leave it as an inheritance to your sons forever.’[6]
-Ezra 9:13 And after all that has come upon us for our bad works and for our great guilt (for you, our Gods, have held back below our iniquities and have given us an escaped remnant like this),
+Ezra 9:13 And after all that has come upon us for our bad works and for our great guilt (for you, our Gods, have held back below our iniquity and have given us an escaped remnant like this),
 Ezra 9:14 shall we again break your commandments and intermarry with the peoples of these abominations? Would you not be angry with us until you had finished us, so that there would be no remnant or escaped?
 Ezra 9:15 Yehvah Gods of Israel, you are righteous, for we are left an escaped remnant, as it is this day. See, we are before you in our guilt, for none can stand before you because of this.”
 
@@ -4455,7 +4464,7 @@ Ezra 10:31 And the sons of Harim: Eliezer, Isshijah, Malchijah, Shemaiah, Simeon
 Ezra 10:32 Benjamin, Malluch, Shemariah.
 Ezra 10:33 Of the sons of Hashum: Mattenai[23], Mattattah[24], Zabad, Eliphelet, Jeremai[25], Manasseh, Shimei.
 Ezra 10:34 Of the sons of Bani: Maadai[26], Amram, and Uel[27],
-Ezra 10:35 Benaiah, Bedeiah[28], Cheluhi,[29]
+Ezra 10:35 Benaiah, Bedeiah[28], Cheluhu,[29]
 Ezra 10:36 Vaniah[30], Meremoth, Eliashib,
 Ezra 10:37 Mattaniah, Mattenai, and Jaasai,[31]
 Ezra 10:38 and Bani, and Binnui, Shimei,
@@ -4495,7 +4504,7 @@ Footnotes to Ezra 10 (Claude's rendering, not Darwin Fish's):
 [26] (Ezra 10:34) מַעֲדַי (ma`aday) “Maadai” - only here.
 [27] (Ezra 10:34) אוּאֵל ('u'êl) “Uel” - only here.
 [28] (Ezra 10:35) בֵּדְיָה (bêdeyâh) “Bedeiah” - only here.
-[29] (Ezra 10:35) Written כלהי; read כְּלוּהוּ (keluhu).
+[29] (Ezra 10:35) Written כלהי; read כְּלוּהוּ (keluhu) “Cheluhu” (KJV “Chelluh”).
 [30] (Ezra 10:36) וַנְיָה (vanyâh) “Vaniah” - only here.
 [31] (Ezra 10:37) Written ויעשו; read וְיַעֲשָׂי (veya`asây).
 [32] (Ezra 10:40) מַכְנַדְבַי (makhnadvay) “Machnadebai” - only here.
@@ -4594,7 +4603,7 @@ Footnotes to Nehemiah 2 (Claude's rendering, not Darwin Fish's):
 [5] (Nehemiah 2:10) סַנְבַלַּט (sanvallat) “Sanballat” - found also in Nehemiah 2:19; 4:1 (H3:33), 7(H1); 6:1-2, 5, 12, 14; 13:28.
 [6] (Nehemiah 2:10) That is, of House of Horon (Darwin, “lower House of Horon,” Joshua 16:3), or of Horonaim in Moab.
 [7] (Nehemiah 2:13) עֵין הַתַּנִּין (`êyn hattanniyn) “the Spring of the Serpent” (NKJV “the Serpent Well”; KJV “the dragon well”; NAS “the Dragon's Well”). תַּנִּין (tanniyn) is the word Darwin renders “serpent” in Exodus 7:9, “and let it become a serpent.”
-[8] (Nehemiah 2:13) Written המפרוצים; read הֵם (hêm).
+[8] (Nehemiah 2:13) Written המפרוצים; read הֵם פְּרוּצִים (hêm perutsiym).
 [9] (Nehemiah 2:15) בַנַּחַל (vannachal) “in the brook” (KJV “by the brook”; YLT “through the brook”), that is, the Kidron, Darwin's “Kidron's brook” (2 Samuel 15:23).
 [10] (Nehemiah 2:19) גֶּשֶׁם (geshem) “Geshem” - found also in Nehemiah 6:1-2, 6.
 [11] (Nehemiah 2:20) Compare 2 Samuel 20:1 (Darwin), “We have no portion in David.”
@@ -4603,7 +4612,7 @@ Footnotes to Nehemiah 2 (Claude's rendering, not Darwin Fish's):
 Web page: https://holygods.org/nehemiah/3/
 
 Nehemiah 3:1 Then Eliashib the great priest rose up with his brothers the priests, and they built the Sheep Gate.[1] They sanctified it and stood up its doors. And to the Tower of the Hundred they sanctified it, to the Tower of Hananel.[2]
-Nehemiah 3:2 And next to him the men of Jericho built. And next to them Zaccur son of Imri built.
+Nehemiah 3:2 And next to him the men of Jericho built. And next to him Zaccur son of Imri built.
 Nehemiah 3:3 And the sons of Hassenaah built the Fish Gate.[3] They laid its beams and stood up its doors, its bolts, and its bars.
 Nehemiah 3:4 And next to them Meremoth son of Uriah, son of Hakkoz, repaired. And next to them Meshullam son of Berechiah, son of Meshezabel[4], repaired. And next to them Zadok son of Baana repaired.
 Nehemiah 3:5 And next to them the Tekoites repaired, but their nobles did not bring their necks to the service of their lords.
@@ -4628,9 +4637,9 @@ Nehemiah 3:23 After him Benjamin and Hasshub repaired opposite their house. Afte
 Nehemiah 3:24 After him Binnui son of Henadad repaired another measure, from the house of Azariah to the corner, even to the turning.
 Nehemiah 3:25 Palal[31] son of Uzai[32] repaired opposite the corner and the tower that goes out from the king's upper house, which is by the court of the guard. After him Pedaiah son of Parosh.
 Nehemiah 3:26 And the Given Ones were dwelling in the Ophel,[33] as far as opposite the Water Gate toward the east, and the tower that goes out.
-Nehemiah 3:27 After them the Tekoites repaired another measure, from opposite the great tower that goes out, to the wall of the Ophel.
+Nehemiah 3:27 After him the Tekoites repaired another measure, from opposite the great tower that goes out, to the wall of the Ophel.
 Nehemiah 3:28 Above the Horse Gate[34] the priests repaired, each man opposite his house.
-Nehemiah 3:29 After them Zadok son of Immer repaired opposite his house. And after him Shemaiah son of Shecaniah, the keeper of the East Gate, repaired.
+Nehemiah 3:29 After him Zadok son of Immer repaired opposite his house. And after him Shemaiah son of Shecaniah, the keeper of the East Gate, repaired.
 Nehemiah 3:30 After him[35] Hananiah son of Shelemiah and Hanun the sixth son of Zalaph[36] repaired another measure. After him Meshullam son of Berechiah repaired opposite his chamber.
 Nehemiah 3:31 After him[35] Malchijah, one of the goldsmiths, repaired as far as the house of the Given Ones and of the traders,[37] opposite the Inspection Gate,[38] and to the upper room of the corner.
 Nehemiah 3:32 And between the upper room of the corner and the Sheep Gate, the goldsmiths and the traders repaired.
@@ -4729,7 +4738,7 @@ Nehemiah 5:11 Please return to them, even today, their fields, their vineyards, 
 Nehemiah 5:12 And they said, “We will return it, and we will not seek anything from them. So we will do as you say.” Then I called the priests and made them swear to do according to this word.
 Nehemiah 5:13 Also I shook out the fold of my garment and said, “So may the Gods shake out every man from his house and from his labor who does not establish this word. And so may he be shaken out and empty.” And all the assembly said, “Amen,” and praised Yehvah. And the people did according to this word.[5]
 Nehemiah 5:14 Also from the day that he commanded me to be their governor in the land of Judah, from the twentieth year until the thirty-second year of Artaxerxes the king, twelve years, I and my brothers did not eat the governor's bread.
-Nehemiah 5:15 But the former governors who were before me laid heavy burdens upon the people and took from them bread and wine, besides forty shekels of silver. Also their young men ruled over the people. But I did not do so, because of the fear of the Gods.
+Nehemiah 5:15 But the former governors who were before me laid heavy burdens upon the people and took from them bread and wine, besides forty shekels of silver. Also their young men ruled over the people. But I did not do so, because of the fear of Gods.
 Nehemiah 5:16 And I also held fast to the work on this wall, and we bought no field. And all my young men were gathered there for the work.
 Nehemiah 5:17 And the Jews and the officials, a hundred and fifty men, and those who came to us from the nations that were around us, were at my table.
 Nehemiah 5:18 And what was prepared for one day was one ox, six choice sheep, and fowls were prepared for me, and once in ten days a supply of all kinds of wine. Yet with all this I did not seek the governor's bread, for the service was heavy upon this people.[6]
@@ -4758,11 +4767,11 @@ Nehemiah 6:8 And I sent to him, saying, “Nothing like these words that you say
 Nehemiah 6:9 For all of them were trying to make us afraid, saying, “Their hands will drop from the work, and it will not be done.” But now, strengthen my hands.
 Nehemiah 6:10 And I came to the house of Shemaiah son of Delaiah, son of Mehetabel, and he was shut in. And he said, “Let us meet at the house of the Gods, inside the temple, and let us shut the doors of the temple, for they are coming to kill you; and by night they are coming to kill you.”
 Nehemiah 6:11 And I said, “Should a man like me flee? And who is there like me who would go into the temple and live?[3] I will not go in.”
-Nehemiah 6:12 And I perceived, and see, the Gods had not sent him, but he spoke the prophecy against me because Tobiah and Sanballat had hired him.[4]
+Nehemiah 6:12 And I perceived, and see, the Gods had not sent him, but he spoke the prophecy against me, and Tobiah and Sanballat had hired him.[4]
 Nehemiah 6:13 For this reason he was hired, that I should be afraid and do so and sin, and that they might have a bad name to reproach me.
-Nehemiah 6:14 Remember, my Gods, Tobiah and Sanballat according to these works of theirs, and also Noadiah the prophetess and the rest of the prophets who were trying to make me afraid.
+Nehemiah 6:14 Remember, my Gods, Tobiah and Sanballat according to these works of his, and also Noadiah the prophetess and the rest of the prophets who were trying to make me afraid.
 Nehemiah 6:15 So the wall was finished on the twenty-fifth of Elul[5], in fifty-two days.[6]
-Nehemiah 6:16 And it was, when all our enemies heard, and all the nations who were around us saw, that they fell greatly in their own eyes. For they knew that this work had been done from our Gods.
+Nehemiah 6:16 And it was, when all our enemies heard, and all the nations who were around us saw, that they fell greatly in their own eyes. And they knew that this work had been done from our Gods.
 Nehemiah 6:17 Also in those days the nobles of Judah were sending many letters to Tobiah, and Tobiah's letters were coming to them.
 Nehemiah 6:18 For many in Judah were bound by oath to him, for he was son-in-law to Shecaniah son of Arah, and Jehohanan his son had taken the daughter of Meshullam son of Berechiah.
 Nehemiah 6:19 Also they were speaking of his good deeds before me, and they were carrying out my words to him. And Tobiah sent letters to make me afraid.
@@ -4806,7 +4815,7 @@ Nehemiah 7:25 the sons of Gibeon, ninety-five;[20]
 Nehemiah 7:26 the men of House of Bread and Netophah, a hundred and eighty-eight;[21]
 Nehemiah 7:27 the men of Anathoth, a hundred and twenty-eight;
 Nehemiah 7:28 the men of House of Azmaveth,[22] forty-two;
-Nehemiah 7:29 the men of Town of Forests,[23] the Chephirah, and Beeroth, seven hundred and forty-three;
+Nehemiah 7:29 the men of Town of Forests,[23] Chephirah, and Beeroth, seven hundred and forty-three;
 Nehemiah 7:30 the men of the Height and Geba, six hundred and twenty-one;
 Nehemiah 7:31 the men of Michmas, a hundred and twenty-two;
 Nehemiah 7:32 the men of House of God and the Ai, a hundred and twenty-three;[24]
@@ -4860,7 +4869,7 @@ Footnotes to Nehemiah 7 (Claude's rendering, not Darwin Fish's):
 [5] (Nehemiah 7:7) Ezra 2:2 has “Mispar.”
 [6] (Nehemiah 7:7) Ezra 2:2 has “Rehum.”
 [7] (Nehemiah 7:10) Ezra 2:5 has seven hundred and seventy-five.
-[8] (Nehemiah 7:11) Ezra 2:6 has eight hundred and twelve.
+[8] (Nehemiah 7:11) Ezra 2:6 has two thousand, eight hundred and twelve.
 [9] (Nehemiah 7:13) Ezra 2:8 has nine hundred and forty-five.
 [10] (Nehemiah 7:15) Ezra 2:10 has “Bani,” six hundred and forty-two.
 [11] (Nehemiah 7:16) Ezra 2:11 has six hundred and twenty-three.
@@ -4921,7 +4930,7 @@ Footnotes to Nehemiah 8 (Claude's rendering, not Darwin Fish's):
 [1] (Nehemiah 8:2) The day of the “memorial blast” (Leviticus 23:24, Darwin). Compare Deuteronomy 31:12 (Darwin), “Assemble the people, men and the women and the children.”
 [2] (Nehemiah 8:4) עֲנָיָה (`anâyâh) “Anaiah” (= Yah has answered) - found also in Nehemiah 10:22(H23).
 [3] (Nehemiah 8:4) חַשְׁבַּדָּנָה (chashbaddânâh) “Hashbaddanah” - only here.
-[4] (Nehemiah 8:7) הוֹדִיָּה (hodiyyâh) “Hodiah” - found also in Nehemiah 9:5.
+[4] (Nehemiah 8:7) הוֹדִיָּה (hodiyyâh) “Hodiah” - found also in Nehemiah 9:5; 10:10(H11), 13(H14), 18(H19); 1 Chronicles 4:19.
 [5] (Nehemiah 8:8) מְפֹרָשׁ (mefôrâsh) “distinctly” (so KJV; NAS “translating”; YLT “explaining”), the word of Ezra 4:18, “read plainly before me.”
 [6] (Nehemiah 8:10) לַאֲדֹנֵינוּ (la'adonêynu) “to our Lords,” plural, as Darwin renders this plural for God in Deuteronomy 10:17, “the Lords of the Lords.” Compare 10:29 (H10:30), “Yehvah our Lords.”
 [7] (Nehemiah 8:14) Darwin, “In huts you shall dwell seven days. Every native in Israel shall dwell in huts” (Leviticus 23:42).
@@ -5024,11 +5033,11 @@ Nehemiah 10:20 [1] Magpiash[10], Meshullam, Hezir,
 Nehemiah 10:21 [1] Meshezabel, Zadok, Jaddua[11],
 Nehemiah 10:22 [1] Pelatiah, Hanan, Anaiah,
 Nehemiah 10:23 [1] Hoshea, Hananiah, Hasshub,
-Nehemiah 10:24 [1] Hallohesh[12], Pilha[13], Shobek[14],
+Nehemiah 10:24 [1] the Whisperer[12], Pilha[13], Shobek[14],
 Nehemiah 10:25 [1] Rehum, Hashabnah[15], Maaseiah,
 Nehemiah 10:26 [1] and Ahiah, Hanan, Anan[16],
 Nehemiah 10:27 [1] Malluch, Harim, Baanah.
-Nehemiah 10:28 [1] And the rest of the people, the priests, the Levites, the gatekeepers, the singers, the temple servants, and all who had separated themselves from the peoples of the lands to the law of the Gods, their women, their sons and their daughters, all who had knowledge and understanding,
+Nehemiah 10:28 [1] And the rest of the people, the priests, the Levites, the gatekeepers, the singers, the Given Ones, and all who had separated themselves from the peoples of the lands to the law of the Gods, their women, their sons and their daughters, all who had knowledge and understanding,
 Nehemiah 10:29 [1] were holding fast to their brothers, their nobles, and entering into a curse and into an oath to walk in the law of the Gods, which was given by the hand of Moses the servant of the Gods, and to keep and to do all the commandments of Yehvah our Lords, and his judgments and his statutes,[17]
 Nehemiah 10:30 [1] and that we would not give our daughters to the peoples of the land, and their daughters we would not take for our sons;[18]
 Nehemiah 10:31 [1] and the peoples of the land who bring merchandise and any grain on the sabbath day to sell, we would not take from them on the sabbath or on a holy day; and that we would let the seventh year lie, and the exaction of every hand.[19]
@@ -5050,10 +5059,10 @@ Footnotes to Nehemiah 10 (Claude's rendering, not Darwin Fish's):
 [6] (Nehemiah 10:10) פְּלָיָה (pelâyâh) “Pelaiah” - found also in Nehemiah 8:7.
 [7] (Nehemiah 10:13) בְּנִינוּ (beniynu) “Beninu” (= our son) - only here.
 [8] (Nehemiah 10:17) עַזּוּר (`azzur) “Azzur” (= helped) - found also in Jeremiah 28:1; Ezekiel 11:1.
-[9] (Nehemiah 10:19) נוֹבַי (novay) “Nebai” - only here.
+[9] (Nehemiah 10:19) Written נובי; read נֵיבָי (nêyvây) “Nebai” - only here.
 [10] (Nehemiah 10:20) מַגְפִּיעָשׁ (magpiy`âsh) “Magpiash” - only here.
 [11] (Nehemiah 10:21) יַדּוּעַ (yaddu`a) “Jaddua” (= known) - found also in Nehemiah 12:11, 22.
-[12] (Nehemiah 10:24) לוֹחֵשׁ (lochêsh) “Hallohesh” (= the whisperer) - found also in Nehemiah 3:12.
+[12] (Nehemiah 10:24) לוֹחֵשׁ (lochêsh) “the Whisperer” (KJV “Hallohesh”) - found also in Nehemiah 3:12.
 [13] (Nehemiah 10:24) פִּלְחָא (pilchâ') “Pilha” - only here.
 [14] (Nehemiah 10:24) שׁוֹבֵק (shovêq) “Shobek” - only here.
 [15] (Nehemiah 10:25) חֲשַׁבְנָה (chashavnâh) “Hashabnah” - only here.
@@ -5072,7 +5081,7 @@ Web page: https://holygods.org/nehemiah/11/
 
 Nehemiah 11:1 And the princes of the people dwelt in Jerusalem. And the rest of the people cast lots to bring one of ten to dwell in Jerusalem the holy city, and nine parts in the cities.[1]
 Nehemiah 11:2 And the people blessed all the men who offered themselves willingly to dwell in Jerusalem.
-Nehemiah 11:3 And these are the heads of the province who dwelt in Jerusalem. But in the cities of Judah each man dwelt in his possession in their cities: Israel, the priests, and the Levites, and the temple servants, and the sons of Solomon's servants.
+Nehemiah 11:3 And these are the heads of the province who dwelt in Jerusalem. But in the cities of Judah each man dwelt in his possession in their cities: Israel, the priests, and the Levites, and the Given Ones, and the sons of Solomon's servants.
 Nehemiah 11:4 And in Jerusalem dwelt some of Judah's sons and of Benjamin's sons. Of Judah's sons: Athaiah[2] son of Uzziah, son of Zechariah, son of Amariah, son of Shephatiah, son of Mahalalel, of the sons of Perez;
 Nehemiah 11:5 and Maaseiah son of Baruch, son of Col-hozeh, son of Hazaiah[3], son of Adaiah, son of Joiarib, son of Zechariah, son of the Shilonite.
 Nehemiah 11:6 All the sons of Perez who dwelt in Jerusalem were four hundred sixty-eight valiant men.
@@ -5090,7 +5099,7 @@ Nehemiah 11:17 and Mattaniah son of Micah, son of Zabdi, son of Asaph, the head 
 Nehemiah 11:18 All the Levites in the holy city were two hundred eighty-four.
 Nehemiah 11:19 And the gatekeepers, Akkub, Talmon, and their brothers who kept watch at the gates, were a hundred seventy-two.
 Nehemiah 11:20 And the rest of Israel, the priests, the Levites, were in all the cities of Judah, each man in his inheritance.
-Nehemiah 11:21 But the temple servants dwelt in the Ophel. And Ziha and Gishpa[16] were over the temple servants.
+Nehemiah 11:21 But the Given Ones dwelt in the Ophel. And Ziha and Gishpa[16] were over the Given Ones.
 Nehemiah 11:22 And the overseer of the Levites in Jerusalem was Uzzi son of Bani, son of Hashabiah, son of Mattaniah, son of Mica, of the sons of Asaph, the singers, over the work of the house of the Gods.
 Nehemiah 11:23 For there was a commandment of the king concerning them, and a firm agreement for the singers, a matter of a day in its day.[17]
 Nehemiah 11:24 And Pethahiah son of Meshezabel, of the sons of Zerah son of Judah, was at the king's hand in every matter for the people.
@@ -5115,7 +5124,7 @@ Footnotes to Nehemiah 11 (Claude's rendering, not Darwin Fish's):
 [5] (Nehemiah 11:7) קוֹלָיָה (qolâyâh) “Kolaiah” (= voice of Yah) - found also in Jeremiah 29:21.
 [6] (Nehemiah 11:7) אִיתִיאֵל ('iytiy'êl) “Ithiel” (= God is with me) - found also in Proverbs 30:1(2x).
 [7] (Nehemiah 11:8) גַּבַּי (gabbay) “Gabbai” - only here.
-[8] (Nehemiah 11:8) סַלּוּ (sallu) “Sallai” - only here.
+[8] (Nehemiah 11:8) סַלַּי (sallay) “Sallai” - found also in Nehemiah 12:20.
 [9] (Nehemiah 11:10) 1 Chronicles 9:10 has “Jedaiah, and Jehoiarib, and Jachin.”
 [10] (Nehemiah 11:12) פְּלַלְיָה (pelalyâh) “Pelaliah” (= Yah has judged) - only here.
 [11] (Nehemiah 11:13) עֲמַשְׁסַי (`amashsay) “Amashsai” - only here.
@@ -5165,7 +5174,7 @@ Nehemiah 12:23 The sons of Levi, heads of the fathers, were written in the book 
 Nehemiah 12:24 And the heads of the Levites: Hashabiah, Sherebiah, and Jeshua son of Kadmiel, and their brothers opposite them, to praise and to give thanks according to the commandment of David the man of the Gods, watch alongside watch.
 Nehemiah 12:25 Mattaniah, and Bakbukiah, Obadiah, Meshullam, Talmon, Akkub were gatekeepers keeping the watch at the storehouses of the gates.
 Nehemiah 12:26 These were in the days of Joiakim son of Jeshua, son of Jozadak, and in the days of Nehemiah the governor and of Ezra the priest, the scribe.
-Nehemiah 12:27 And at the dedication of the wall of Jerusalem they sought out the Levites from all their places, to bring them to Jerusalem to do the dedication and with joy, and with thanksgivings and with song, cymbals, harps, and with lyres.[17]
+Nehemiah 12:27 And at the dedication of the wall of Jerusalem they sought out the Levites from all their places, to bring them to Jerusalem to do the dedication and joy, and with thanksgivings and with song, cymbals, harps, and with lyres.[17]
 Nehemiah 12:28 And the sons of the singers gathered, both from the circle around Jerusalem and from the villages of the Netophathite,
 Nehemiah 12:29 and from House of the Gilgal, and from the fields of Geba and Azmaveth, for the singers had built villages for themselves around Jerusalem.
 Nehemiah 12:30 And the priests and the Levites purified themselves, and they purified the people and the gates and the wall.
@@ -5184,7 +5193,7 @@ Nehemiah 12:42 and Maaseiah, and Shemaiah, and Eleazar, and Uzzi, and Jehohanan,
 Nehemiah 12:43 And they sacrificed great sacrifices on that day and rejoiced, for the Gods had made them rejoice with great joy. And the women and the children also rejoiced, and the joy of Jerusalem was heard from far away.[24]
 Nehemiah 12:44 And on that day men were appointed over the chambers for the treasures, for the contributions, for the firstfruits, and for the tithes, to gather into them from the fields of the cities the portions of the law for the priests and for the Levites. For Judah rejoiced over the priests and over the Levites who stood.
 Nehemiah 12:45 And they kept the charge of their Gods and the charge of the purification, as did the singers and the gatekeepers, according to the commandment of David and Solomon his son.
-Nehemiah 12:46 For in the days of David and Asaph of old there were heads of the singers, and songs of praise and thanksgiving to the Gods.[25]
+Nehemiah 12:46 For in the days of David and Asaph of old there were heads of the singers, and songs of praise and thanksgiving to Gods.[25]
 Nehemiah 12:47 And all Israel in the days of Zerubbabel and in the days of Nehemiah gave the portions of the singers and the gatekeepers, a matter of a day in its day. And they set apart holy things for the Levites, and the Levites set apart holy things for Aaron's sons.
 
 Footnotes to Nehemiah 12 (Claude's rendering, not Darwin Fish's):
@@ -5241,8 +5250,8 @@ Nehemiah 13:21 And I testified against them and said to them, “Why are you lod
 Nehemiah 13:22 And I said to the Levites that they should purify themselves and come keeping the gates, to sanctify the sabbath day. Remember this also for me, my Gods, and have pity upon me according to the abundance of your kindness.
 Nehemiah 13:23 In those days also I saw the Jews who had married Ashdodite, Ammonite, and Moabite women.[9]
 Nehemiah 13:24 And their sons, half spoke Ashdodite, and they did not know how to speak Judean, but according to the language of each people.[10]
-Nehemiah 13:25 So I contended with them and cursed them, and struck some of their men and pulled out their hair, and made them swear by the Gods, “You shall not give your daughters to their sons, and you shall not take any of their daughters for your sons or for yourselves.[11]
-Nehemiah 13:26 Did not Solomon king of Israel sin by these things? And among the many nations there was no king like him, and he was loved by his Gods, and the Gods gave him to be king over all Israel. Even him the foreign women caused to sin.[12]
+Nehemiah 13:25 So I contended with them and cursed them, and struck some of their men and pulled out their hair, and made them swear by Gods, “You shall not give your daughters to their sons, and you shall not take any of their daughters for your sons or for yourselves.[11]
+Nehemiah 13:26 Did not Solomon king of Israel sin by these things? And among the many nations there was no king like him, and he was loved by his Gods, and Gods gave him to be king over all Israel. Even him the foreign women caused to sin.[12]
 Nehemiah 13:27 And shall we listen to you, to do all this great bad, to act unfaithfully against our Gods by marrying foreign women?”
 Nehemiah 13:28 And one of the sons of Joiada, son of Eliashib the high priest, was son-in-law to Sanballat the Horonite. So I chased him away from me.[13]
 Nehemiah 13:29 Remember them, my Gods, for the defilings of the priesthood and the covenant of the priesthood and of the Levites.[14]
@@ -5299,7 +5308,7 @@ Esther 1:2 in those days, when King Ahasuerus sat upon the throne of his kingdom
 Esther 1:3 in the third year of his reign he made a feast for all his princes and his servants, the army of Persia and Media, the nobles and the princes of the provinces being before him,[4]
 Esther 1:4 when he showed the riches of the glory of his kingdom and the honor of the beauty of his greatness, many days, a hundred and eighty days.
 Esther 1:5 And when these days were fulfilled, the king made for all the people who were found in Shushan the fortress, from great even to small, a feast of seven days in the court of the garden of the king's palace.
-Esther 1:6 There were white and green and violet hangings, held with cords of fine linen and purple on silver rings and pillars of marble; couches of gold and silver on a pavement of porphyry and marble and mother-of-pearl and black stone.[5]
+Esther 1:6 There were white cotton and violet hangings, held with cords of fine linen and purple on silver rings and pillars of marble; couches of gold and silver on a pavement of porphyry and marble and mother-of-pearl and black stone.[5]
 Esther 1:7 And they gave drink in vessels of gold, the vessels being different from one another, and royal wine in abundance, according to the king's hand.
 Esther 1:8 And the drinking was according to the law; none was compelling. For so the king had established for every officer of his house, to do according to the will of each man.[6]
 Esther 1:9 Also Vashti[7] the queen made a feast for the women in the royal house which belonged to King Ahasuerus.
@@ -5321,7 +5330,7 @@ Footnotes to Esther 1 (Claude's rendering, not Darwin Fish's):
 [2] (Esther 1:1) הֹדוּ (hodu) “India” - found also in Esther 8:9.
 [3] (Esther 1:1) Ahasuerus is Xerxes I (486-465 B.C.), the king of Ezra 4:6. The LXX calls him Ἀρταξέρξης (Artaxerxês) “Artaxerxes” throughout. הֹדּוּ (hoddu) “India,” found only here and in 8:9.
 [4] (Esther 1:3) פַּרְתְּמִים (partemiym) “nobles,” a Persian word, found also in 6:9 and Daniel 1:3.
-[5] (Esther 1:6) תְכֵלֶת (tekêlet) “violet” (so NAS; KJV, YLT “blue”) and אַרְגָּמָן ('argâmân) “purple,” as Darwin renders them in Exodus 26:1, “fine woven linen, and violet, and purple, and scarlet thread.” שֵׁשׁ (shêsh) is “marble” here, the same word as Darwin's “fine linen.” The stones of the pavement are uncertain.
+[5] (Esther 1:6) “White cotton” (KJV “white, green”; YLT “white linen, white cotton”) is חוּר כַּרְפַּס (chur karpas). תְכֵלֶת (tekêlet) “violet” (so NAS; KJV, YLT “blue”) and אַרְגָּמָן ('argâmân) “purple,” as Darwin renders them in Exodus 26:1, “fine woven linen, and violet, and purple, and scarlet thread.” שֵׁשׁ (shêsh) is “marble” here, the same word as Darwin's “fine linen.” The stones of the pavement are uncertain.
 [6] (Esther 1:8) דָּת (dât) “law,” a Persian word used for the king's decrees throughout Esther, and in Ezra 7:12, 26 (Aramaic) for “the law of the Gods of the heavens.”
 [7] (Esther 1:9) וַשְׁתִּי (vashtiy) “Vashti” - found also in Esther 1:11-12, 15-17, 19; 2:1, 4, 17.
 [8] (Esther 1:10) מְהוּמָן (mehumân) “Mehuman” - only here.
@@ -5355,7 +5364,7 @@ Esther 2:5 There was a Jewish man in Shushan the fortress, and his name was Mord
 Esther 2:6 who had been exiled from Jerusalem with the exiles who were exiled with Jeconiah king of Judah, whom Nebuchadnezzar king of Babel exiled.[4]
 Esther 2:7 And he was bringing up Hadassah[5], that is, Esther[6], his uncle's daughter, for she had neither father nor mother. And the young woman was beautiful of form and good to look at. And when her father and her mother died, Mordecai took her for himself as a daughter.[7]
 Esther 2:8 And it was, when the king's word and his law were heard, and when many young women were gathered to Shushan the fortress into the hand of Hegai, that Esther was taken to the king's house, into the hand of Hegai, keeper of the women.
-Esther 2:9 And the young woman was good in his eyes, and she obtained kindness before him. And he hurried to give her cosmetics and her portions, and the seven chosen young women to be given to her from the king's house. And he moved her and her young women to the best place of the house of the women.[8]
+Esther 2:9 And the young woman was good in his eyes, and she obtained kindness before him. And he hurried to give her her cosmetics and her portions, and the seven chosen young women to be given to her from the king's house. And he moved her and her young women to the best place of the house of the women.[8]
 Esther 2:10 Esther had not told her people or her kindred, for Mordecai had commanded her that she should not tell.
 Esther 2:11 And every day Mordecai was walking before the court of the house of the women, to know Esther's peace, and what would be done with her.
 Esther 2:12 And when each young woman's turn came to go in to King Ahasuerus, after it had been to her according to the law for the women twelve months (for so the days of their beautifying were fulfilled: six months with oil of myrrh and six months with spices and with the cosmetics of the women),
@@ -5484,7 +5493,7 @@ Esther 6:5 And the king's young men said to him, “Look, Haman is standing in t
 Esther 6:6 So Haman came in, and the king said to him, “What is to be done with the man whom the king delights to honor?” And Haman said in his heart, “To whom would the king delight to do honor more than to me?”
 Esther 6:7 And Haman said to the king, “The man whom the king delights to honor,
 Esther 6:8 let them bring royal clothing which the king has worn, and a horse which the king has ridden, and on whose head a royal crown has been set.[3]
-Esther 6:9 And let the clothing and the horse be given into the hand of a man of the king's nobles among the princes, and let them clothe the man whom the king delights to honor, and make him ride upon the horse in the broad place of the city, and call out before him, ‘Thus it shall be done to the man whom the king delights to honor.’”
+Esther 6:9 And let the clothing and the horse be given into the hand of a man of the king's princes, the nobles, and let them clothe the man whom the king delights to honor, and make him ride upon the horse in the broad place of the city, and call out before him, ‘Thus it shall be done to the man whom the king delights to honor.’”
 Esther 6:10 Then the king said to Haman, “Hurry, take the clothing and the horse, as you have spoken, and do so to Mordecai the Jew who sits in the king's gate. Do not let a word fall from all that you have spoken.”
 Esther 6:11 So Haman took the clothing and the horse, and clothed Mordecai, and made him ride in the broad place of the city, and called out before him, “Thus it shall be done to the man whom the king delights to honor.”
 Esther 6:12 And Mordecai returned to the king's gate. But Haman hurried to his house, mourning and with his head covered.[4]
