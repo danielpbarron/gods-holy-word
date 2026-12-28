@@ -37,7 +37,7 @@ P('In October 2006 Crouch taught that God\'s promise to supply our needs ' + il(
 tq('The apostle Paul makes a shocking admission to the church at Corinth: "DID I DO WRONG AND CHEAPEN MYSELF AND MAKE YOU LOOK DOWN ON ME BECAUSE I PREACHED GOD\'S GOOD NEWS TO YOU WITHOUT CHARGING YOU ANYTHING?"', 'October 2006')
 P('He found the same in the next chapter:')
 tq('Paul later goes on to make an even more shocking confession to the Corinthian church who apparently still refused to give', 'October 2006')
-P('What he then quotes as the confession is, "<b>PLEASE FORGIVE ME FOR THIS WRONG.</b>" So, by TBN\'s reading, Paul did wrong by not asking the Corinthians for money, and was sorry. Read what Paul wrote:')
+P('What he then quotes as the confession is, "<b>PLEASE FORGIVE ME FOR THIS WRONG</b>" (bold in original). So, by TBN\'s reading, Paul did wrong by not asking the Corinthians for money, and was sorry. Read what Paul wrote:')
 V('2 Corinthians', 11, 7, 9)
 V('2 Corinthians', 12, 13)
 P('He is mocking the charge. In the same breath he says that he will go on doing it, and he says why:')

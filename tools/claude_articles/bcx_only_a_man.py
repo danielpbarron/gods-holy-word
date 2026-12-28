@@ -106,7 +106,7 @@ P('They have some true things to say here. Joshua prayed to His Father. He said,
 P('But they go wrong in what they put in its place. From "greater than I" they conclude,')
 Q(web(T31[0], 'clearly, it says that Jesus is lesser than God in some way at least. And so he said, so that means he was a man.', MC + T31[1], words=('clearly, it says that Jesus is lesser than God', 'so that means he was a man')))
 P('A son is less than his father, and he is still what his father is. The Father Himself calls the Son God: "But to the son, \'Your throne, the God, is forever and ever\'" (Hebrews 1:8). He was "existing in God\'s form," and "considered it not a robbery to be equal to God" (Philippians 2:6).')
-P('They also say that if He is God there are many gods, which the Old Testament forbids. It forbids other gods. It never says that God is only one person. "He is holy Gods" (Joshua 24:19), and He said, "Let <b>us</b> make man in our image" (Genesis 1:26). See ' + A('heisholygods', 'He Is Holy Gods') + ' and ' + AS('lordisaman', 'iii-distinctions-between-the-father-and-the-son', 'The Lord Is A Man') + '.')
+P('They also say that if He is God there are many gods, which the Old Testament forbids. It forbids other gods. It never says that God is only one person. "He is holy Gods" (Joshua 24:19), and He said, "Let <b>us</b> make man in our image" (Genesis 1:26, bold added). See ' + A('heisholygods', 'He Is Holy Gods') + ' and ' + AS('lordisaman', 'iii-distinctions-between-the-father-and-the-son', 'The Lord Is A Man') + '.')
 
 H('VIII', '"At The Same Scale As Jesus"')
 P('Once He is only a man, He can be put on a list with other men. In "Tract 1" Malcolm Collins says of the Protestant reformers,')

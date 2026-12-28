@@ -15,14 +15,14 @@ def frag(url, words): return url + '#:~:text=' + urllib.parse.quote(words, safe=
 # (Claude's own Whisper transcripts: /mnt/project-files/charlie-kirk/transcripts/). Podcast files carry
 # different inserted ads per download, so a timestamp in the original would not land reliably.
 CLIPS = [  # (opening words of the quote, clip file in docs/claude/charlie-kirk/audio/)
-    ('Grace would be Jesus', 'grace'), ('I mean, I still had to make the decision', 'decision'),
-    ('But let me first say', 'mary'), ('I think that we, as Evangelicals', 'mary'),
-    ('This is not a major issue', 'ecumenical'), ('Catholicism goes way too far', 'ecumenical'), ('sinful like all the rest', 'ecumenical'), ("we're very ecumenical", 'ecumenical'),
-    ('So I get asked all the time', 'ancient-churches'), ('find yourself back to church', 'young-men'),
-    ('do what the church tells you', 'young-men'), ("That means you're a true Christian", 'true-christian'),
-    ("That's why you're a good Christian", 'good-christian'), ('And I think young people want', 'unchanging-church'),
-    ("Like, if you're a Catholic father", 'catholic-father'), ('for courage for my faith', 'remembered'),
-    ('you presented it in a way', 'peterson'),
+    ('Grace would be Jesus', 'grace-would-be-jesus-serving-that-prison'), ('I mean, I still had to make the decision', 'decision'),
+    ('But let me first say', 'but-let-me-first-say-i-think'), ('I think that we, as Evangelicals', 'i-think-that-we-as-evangelicals-and'),
+    ('This is not a major issue', 'this-is-not-a-major-issue-for'), ('Catholicism goes way too far', 'catholicism-goes-way-too-far'), ('sinful like all the rest', 'sinful-like-all-the-rest-of-us'), ("we're very ecumenical", 'were-very-ecumenical-i-just-want-to'),
+    ('So I get asked all the time', 'ancient-churches'), ('find yourself back to church', 'find-yourself-back-to-church-that-will'),
+    ('do what the church tells you', 'do-what-the-church-tells-you-to'), ("That means you're a true Christian", 'that-means-youre-a-true-christian'),
+    ("That's why you're a good Christian", 'thats-why-youre-a-good-christian'), ('And I think young people want', 'and-i-think-young-people-want-to'),
+    ("Like, if you're a Catholic father", 'catholic-father'), ('for courage for my faith', 'for-courage-for-my-faith'),
+    ('you presented it in a way', 'you-presented-it-in-a-way-that'),
 ]
 def clip(text):
     for start, f in CLIPS:
