@@ -110,6 +110,11 @@ addresses must never change. `tools/tract_previews.js` holds how each design is 
 An unlisted page for Daniel with every translation into another language: what is done, links, and what is still to be decided.
 Edit `docs/translations/index.html` by hand when a translation is started, finished or changed. Nothing on the site links to it.
 
+## Thank you (`thanks/`)
+
+An unlisted page (Daniel 2026-12-27) with the site's features and who suggested each. Edit `docs/thanks/index.html` by hand:
+when a feature is added, add a line with the person who suggested it. Nothing on the site links to it.
+
 ## Spanish (`espanol/`)
 
 Genesis and John in Spanish (Daniel 2026-12-25), Claude's translation following Darwin's, with his footnotes translated:
