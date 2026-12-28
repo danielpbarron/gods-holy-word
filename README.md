@@ -126,11 +126,16 @@ add a line with the person who suggested it, with `class="other"` when that is n
 
 ## Spanish (`espanol/`)
 
-Genesis and John in Spanish (Daniel 2026-12-25), Claude's translation following Darwin's, with his footnotes translated:
-`espanol/` is the list of books, `espanol/juan/` a book and `espanol/juan/3/` a chapter. They work like the English pages
-and are written by the same functions (`tools/pages.py`, with the Spanish words in `tools/spanish.py`); `tools/cachebust.py`
-runs both.
+The books in Spanish (Daniel 2026-12-25: Genesis and John; 2026-12-27: all the others, each when it is finished), Claude's
+translation. Darwin's 18 books follow his English, with his footnotes translated; Claude's 48 follow Claude's English and
+have its footnotes, and their label says so. `espanol/` is the list of books, `espanol/juan/` a book and `espanol/juan/3/` a
+chapter. They work like the English pages and are written by the same functions (`tools/pages.py`, with the Spanish words in
+`tools/spanish.py`); `tools/cachebust.py` runs both.
 
+- **A new book** needs only its file in `docs/data/spanish/`, which `tools/site.py` of the translation's working files writes
+  (below). Then run `python3 tools/cachebust.py` and `python3 tools/link_previews.py`. The list, the order of the chapters,
+  the names and addresses, the links between the Spanish books, and the "How this translation was made" at the bottom of a
+  book's page come from there by themselves.
 - **The addresses are in Spanish** (Daniel 2026-12-26): `espanol/`, and each book under its Spanish name without accents
   (`slug()` in `tools/spanish.py`). For their first day the pages were at `spanish/john/3/`, and links to them were posted,
   so the Worker forwards everything under `/spanish/` to its page under `/espanol/` (`worker/index.js`; `wrangler.jsonc`
@@ -155,7 +160,9 @@ runs both.
   files), so after a change to a Spanish verse the matching is made again there. Until then that verse is shown without
   partners: `docs/orig.js` compares each verse's words with the number kept in the file. John 18:31-32 is divided as the
   Greek editions divide it (Darwin's English has the number 32 twice), so the file carries those two verses' Greek itself.
-  The matching is Claude's.
+  A book without a folder in `docs/data/spanish/orig/` has not been matched yet: the button shows its original without
+  partners, a word of it still opens its box, and `tools/cachebust.py` lists the book as "not matched yet". The matching is
+  Claude's.
 - **The word box is in Spanish** (Daniel 2026-12-26). The form of a word ("sustantivo, masculino, singular") is put into
   Spanish by `GHW_FORM` in `docs/es.js` from the English line in the chapter file; `node tools/spanish_forms.js` checks that
   every line of every book comes out wholly in Spanish, so **a new kind of form description needs its Spanish there**. "En
@@ -164,7 +171,7 @@ runs both.
   is in Spanish (`GHW_HAVE` in `docs/es.js`, written by `tools/spanish.py`) and on the English pages otherwise.
 - **Reader's own notes**: a Spanish chapter is saved as `#spanish/john-3` (the English one is `#john-3`), so highlights,
   notes, bookmarks and "Continue at" keep the two apart.
-- Links in the notes to Genesis and John stay in Spanish; links to any other book go to the English page.
+- Links in the notes to a book that is in Spanish stay in Spanish; links to any other book go to the English page.
 
 ## The tract (`atc/tract/`)
 

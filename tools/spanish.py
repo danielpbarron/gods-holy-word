@@ -1,5 +1,5 @@
 # The Spanish pages, https://holygods.org/espanol/ (Daniel 2026-12-25: Genesis and John, to work like the English pages and,
-# for now, to be linked from nowhere):
+# for now, to be linked from nowhere; 2026-12-27: all the other books too, as each is finished):
 #
 #   docs/espanol/                         the list of books
 #   docs/espanol/<book>/                  a book: its chapters, and a note on how it was translated
@@ -18,9 +18,12 @@
 # Spanish). The text is docs/data/spanish/<book>.json, in the form of docs/data/<book>.json, with two things more: "lang",
 # and in a chapter "tnotes", the translator's own notes, which have letters where Darwin Fish's have numbers
 # (<sup class="fn tn"><a data-t="a">a</a></sup> in the text). Those files are made from the translation's working files
-# (the project's spanish/full/ folder: tools/site.py there writes them), so change the Spanish there, not here.
+# (the project's spanish/full/ folder: tools/site.py there writes them), so change the Spanish there, not here. A book is on
+# the Spanish pages as soon as its file is there: nothing else has to be told about it.
 #
-# The Spanish is Claude's translation. The numbered notes are Darwin Fish's, translated; nothing here changes his English.
+# The Spanish is Claude's translation. In Darwin Fish's 18 books the numbered notes are his, translated; nothing here changes
+# his English. In Claude's 48 books it follows Claude's own English, and the notes are Claude's; "his" in the data lists the
+# verses that Darwin Fish has translated in them himself, and "intro" is "How this rendering was made" in Spanish.
 #
 # While the pages are linked from nowhere they are kept out of the sitemap (tools/link_previews.py gives them a link
 # preview all the same, as UNLINKED, because Daniel shares their addresses by hand), the search data and the files for AI (both read docs/data/books.json), and every page says
@@ -30,13 +33,48 @@
 import html, json, os, re, sys, unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import addresses, heb_shift, pages
+import addresses, heb_shift, how_translated, pages
 
 D = pages.D
 EMAIL = 'feedback@atruechurch.info'
-# (the book's folder, its English name, its Spanish name, Old or New Testament, the language it was translated from)
-BOOKS = [('genesis', 'Genesis', 'Génesis', 'ot', 'hebreo'), ('john', 'John', 'Juan', 'nt', 'griego')]
+# the books' Spanish names, as the Reina-Valera has them
+NAMES = {
+    'genesis': 'Génesis', 'exodus': 'Éxodo', 'leviticus': 'Levítico', 'numbers': 'Números', 'deuteronomy': 'Deuteronomio',
+    'joshua': 'Josué', 'judges': 'Jueces', 'ruth': 'Rut', '1-samuel': '1 Samuel', '2-samuel': '2 Samuel', '1-kings': '1 Reyes',
+    '2-kings': '2 Reyes', '1-chronicles': '1 Crónicas', '2-chronicles': '2 Crónicas', 'ezra': 'Esdras', 'nehemiah': 'Nehemías',
+    'esther': 'Ester', 'job': 'Job', 'psalms': 'Salmos', 'proverbs': 'Proverbios', 'ecclesiastes': 'Eclesiastés',
+    'song-of-songs': 'Cantares', 'isaiah': 'Isaías', 'jeremiah': 'Jeremías', 'lamentations': 'Lamentaciones', 'ezekiel': 'Ezequiel',
+    'daniel': 'Daniel', 'hosea': 'Oseas', 'joel': 'Joel', 'amos': 'Amós', 'obadiah': 'Abdías', 'jonah': 'Jonás', 'micah': 'Miqueas',
+    'nahum': 'Nahúm', 'habakkuk': 'Habacuc', 'zephaniah': 'Sofonías', 'haggai': 'Hageo', 'zechariah': 'Zacarías',
+    'malachi': 'Malaquías', 'matthew': 'Mateo', 'mark': 'Marcos', 'luke': 'Lucas', 'john': 'Juan', 'acts': 'Hechos',
+    'romans': 'Romanos', '1-corinthians': '1 Corintios', '2-corinthians': '2 Corintios', 'galatians': 'Gálatas',
+    'ephesians': 'Efesios', 'philippians': 'Filipenses', 'colossians': 'Colosenses', '1-thessalonians': '1 Tesalonicenses',
+    '2-thessalonians': '2 Tesalonicenses', '1-timothy': '1 Timoteo', '2-timothy': '2 Timoteo', 'titus': 'Tito',
+    'philemon': 'Filemón', 'hebrews': 'Hebreos', 'james': 'Santiago', '1-peter': '1 Pedro', '2-peter': '2 Pedro', '1-john': '1 Juan',
+    '2-john': '2 Juan', '3-john': '3 Juan', 'jude': 'Judas', 'revelation': 'Apocalipsis'}
+# (the book's folder, its Spanish name, Old or New Testament, whether it is Darwin Fish's own book, its chapters), in the Bible's
+# order: every book that has a file in docs/data/spanish/
+BOOKS = [(b['s'], NAMES[b['s']], b['t'], b['d'], b['c']) for b in json.load(open(f'{D}/data/books.json', encoding='utf-8'))
+         if os.path.isfile(f'{D}/data/spanish/{b["s"]}.json')]
 OURS = {s for s, *_ in BOOKS}
+# What the list of books says under a book without a subtitle of its own, as LIST_SUB of tools/pages.py does on the English list
+LIST_SUB = {
+    'judges': 'Los que juzgaron', 'ruth': 'En los días del juzgar de los jueces', '1-samuel': 'Reinos, primero', '2-samuel': 'Reinos, segundo',
+    '1-kings': 'Reinos, tercero', '2-kings': 'Reinos, cuarto', '1-chronicles': 'Asuntos de los días', '2-chronicles': 'Asuntos de los días',
+    'ezra': 'En el año uno de Ciro', 'nehemiah': 'Palabras de Nehemías', 'esther': 'En los días de Asuero',
+    'job': 'Hubo un hombre en la tierra de Uz', 'psalms': 'Alabanzas', 'proverbs': 'Proverbios de Salomón',
+    'ecclesiastes': 'Palabras del Predicador', 'song-of-songs': 'Que es de Salomón', 'isaiah': 'La visión de Isaías',
+    'jeremiah': 'Palabras de Jeremías', 'lamentations': 'Cómo', 'ezekiel': 'Visiones de Dioses', 'daniel': 'En Babilonia',
+    'hosea': 'Toma una mujer de fornicaciones', 'joel': 'Oíd esto, ancianos', 'amos': 'Entre los pastores de Tecoa',
+    'obadiah': 'La visión de Abdías', 'jonah': 'Levántate, ve a Nínive', 'micah': 'Oíd, pueblos todos', 'nahum': 'La carga de Nínive',
+    'habakkuk': 'La carga que vio Habacuc', 'zephaniah': 'Cercano está el día de Yehvah', 'haggai': 'Edificad la casa',
+    'zechariah': 'Volveos a mí', 'malachi': 'Mi mensajero', 'romans': 'A Romanos', '1-corinthians': 'A Corintios, primera',
+    '2-corinthians': 'A Corintios, segunda', 'galatians': 'A Gálatas', 'ephesians': 'A Efesios', 'philippians': 'A Filipenses',
+    'colossians': 'A Colosenses', '1-thessalonians': 'A Tesalonicenses, primera', '2-thessalonians': 'A Tesalonicenses, segunda',
+    '1-timothy': 'A Timoteo, primera', '2-timothy': 'A Timoteo, segunda', 'titus': 'A Tito', 'philemon': 'A Filemón', 'hebrews': 'A Hebreos',
+    'james': 'Carta de Santiago', '1-peter': 'Carta de Pedro, primera', '2-peter': 'Carta de Pedro, segunda',
+    '1-john': 'Carta de Juan, primera', '2-john': 'Carta de Juan, segunda', '3-john': 'Carta de Juan, tercera', 'jude': 'Carta de Judas',
+    'revelation': 'Revelación de Josué Cristo'}
 FOLDER, KEY = 'espanol/', 'spanish/'      # where the pages are; what stands before a book in data-page
 
 
@@ -45,12 +83,18 @@ def slug(name):
     return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', name).encode('ascii', 'ignore').decode().lower()).strip('-')
 
 
-SLUG = {s: slug(es) for s, _, es, *_ in BOOKS}
+SLUG = {s: slug(es) for s, es in NAMES.items()}
 esc = pages.esc
 
 LABEL = ('<div class="claude-label">Traducción al español hecha por Claude, que sigue la traducción al inglés de Darwin Fish, '
          '<i>God\'s Holy Word</i>. No es una traducción de Darwin Fish. Las notas numeradas son las suyas, traducidas; '
          'las notas con letra son de esta traducción.</div>')
+# On Claude's 48 books. The verses that Darwin Fish has translated in them himself are named (pages.label() on the English pages)
+CLAUDES = ('<div class="claude-label">Traducción al español hecha por Claude, que sigue su propia versión en inglés, hecha al estilo de '
+           '<i>God\'s Holy Word</i>, de Darwin Fish. No es una traducción de Darwin Fish%s. Las notas también son de Claude.</div>')
+# On the list, once it has some of those books
+MIXED = LABEL.replace('</div>', ' Los libros que él no ha traducido (de 1 Crónicas a Malaquías y de 1 Corintios a Apocalipsis) siguen la versión '
+                      'en inglés de Claude, hecha a su estilo, y sus notas son de Claude.</div>')
 # Darwin's notice stands as he has it, with what it says in Spanish after it
 FOOTER = ('<footer class="site">God\'s Holy Word, una traducción con notas, por Darwin Fish · P. O. Box 130, Moodys, OK 74444, USA · 1-800-HOW-TRUE · '
           '<a href="https://www.atruechurch.info">atruechurch.info</a> · <a href="https://www.800howtrue.com">800howtrue.com</a><br>'
@@ -71,12 +115,13 @@ class Spanish(pages.Lang):
     books = (FOLDER, 'Español')
     back, title, text = 'volver a', 'título', 'texto'
     footnotes, all_chapters, chapters = 'Notas', 'Todos los capítulos', 'Capítulos'
+    book_heading = r'Libro \w+'
     # "ver la nota de <Génesis 1:1>": the word "nota" links to that verse's notes
     footnote_word = re.compile(r'\b(notas?)((?:\s+(?:de|en|del versículo|de los versículos|del v\.))?\s+(?:<b>\s*)?(?:(?:[1-3] )?[A-ZÁÉÍÓÚ][a-záéíóúñ]+ )?'
                                r'<a class="ref" href="#([a-z0-9-]+-\d+-\d+)")', re.I)
 
     def near(self, short, here):
-        """A verse of Genesis or John is the Spanish one; any other book is the English page."""
+        """A verse of a book that is in Spanish is the Spanish one; any other book is the English page."""
         if re.fullmatch(r'fn-\d+', short): return '#' + short      # a note of this page (numbered() below)
         p = addresses.parts(short.split('~')[0])
         if p and p[0] in OURS:      # in another book of ours the folder has the Spanish name
@@ -86,8 +131,11 @@ class Spanish(pages.Lang):
         return '../' * (len(here) + 1) + addresses.page(short)
 
     def slug(self, s): return SLUG[s]
-    def label(self, b, d, n=None): return LABEL
-    def notes_title(self, b, n): return f'Notas de {esc(b["n"])} {n} (de Darwin Fish, traducidas)'
+    def label(self, b, d, n=None):
+        if b['d']: return LABEL
+        his = [v if n is None else f'el versículo {v.split(":")[1]}' for v in d.get('his', []) if n is None or v.split(':')[0] == str(n)]
+        return CLAUDES % (f', pero {" y ".join(his)} {"sigue" if len(his) == 1 else "siguen"} la suya' if his else '')
+    def notes_title(self, b, n): return f'Notas de {esc(b["n"])} {n} ' + ('(de Darwin Fish, traducidas)' if b['d'] else '(de Claude)')
     def lettered_title(self, b, n): return 'Notas de la traducción al español (de Claude)'
 
     def correction(self, root, verse, b):
@@ -97,13 +145,16 @@ class Spanish(pages.Lang):
                 f'Si&nbsp;algo en esta traducción está mal, <span class="nw">por favor, díganoslo:</span> <a class="nw" href="mailto:{EMAIL}">{EMAIL}</a>.</p></aside>\n')
 
     def about_chapter(self, b, words):
+        if not b['d']: return f'Traducción de Claude al español, que sigue su versión en inglés al estilo de la de Darwin Fish, con notas: {words}'
         return f'Traducción de Claude al español, que sigue la de Darwin Fish, con sus notas: {words}'
 
     def about_book(self, b):
-        return (f'{b["n"]} en español: traducción de Claude que sigue la traducción al inglés de Darwin Fish, con sus notas traducidas. '
-                f'{b["c"]} capítulos. No es una traducción de Darwin Fish.')
+        whose = ('la traducción al inglés de Darwin Fish, con sus notas traducidas' if b['d'] else
+                 'su propia versión en inglés, al estilo de la traducción de Darwin Fish, con notas')
+        return (f'{b["n"]} en español: traducción de Claude que sigue {whose}. '
+                f'{b["c"]} capítulo{"" if b["c"] == 1 else "s"}. No es una traducción de Darwin Fish.')
 
-    def how(self, b, d): return how(b)
+    def how(self, b, d): return how(b) if b['d'] else how_claudes(b, d)
     def verses(self, n): return f'{n} v.'
 
 
@@ -112,7 +163,8 @@ ES = Spanish()
 
 def how(b):
     """The note at the bottom of a book's page (the English ones are tools/how_translated.py)."""
-    he = b['s'] == 'genesis'
+    he = b['t'] == 'ot'
+    at = lambda ref: f'<a class="ref" href="#genesis-{ref.replace(":", "-")}~fn">{"" if b["s"] == "genesis" else "Génesis "}{ref}</a>'
     source = ('<li><b>Texto hebreo.</b> El hebreo es el texto de Leningrado, el mismo que se ve junto al español con el botón '
               '<span class="he" lang="he" dir="rtl">א</span>. Darwin Fish tradujo de la Biblia Hebraica Stuttgartensia (BHS), el texto de '
               'Leningrado (WTT) y la edición de Ginsburg del texto masorético de Bomberg/Ben Chayyim; donde su traducción o una nota suya '
@@ -121,11 +173,11 @@ def how(b):
               'Darwin Fish, y la de Robinson y Pierpont, que es la que se ve junto al español con el botón '
               '<span class="gr" lang="grc">α</span>. Donde las dos difieren, el español sigue la que sigue su inglés.</li>')
     gods = ('<li><b>Los nombres de Dios.</b> <span class="he" lang="he" dir="rtl">אֱלֹהִים</span> (\'elohiym) es un nombre plural y se traduce '
-            '«Dioses», con el verbo en singular como en el hebreo: «Dioses, él creó» (<a class="ref" href="#genesis-1-1~fn">1:1</a>). '
-            'El nombre personal de Dios, <span class="he" lang="he" dir="rtl">יְהוָה</span>, es «Yehvah» (<a class="ref" href="#genesis-2-4~fn">2:4</a>). '
+            f'«Dioses», con el verbo en singular como en el hebreo: «Dioses, él creó» ({at("1:1")}). '
+            'El nombre personal de Dios, <span class="he" lang="he" dir="rtl">יְהוָה</span>, es «Yehvah» (' + at('2:4') + '). '
             'Los pronombres que se refieren a Dios no llevan mayúscula, como en su traducción.</li>' if he else
-            '<li><b>«Josué» y «Judá».</b> El nombre del Salvador es «Josué», como “Joshua” en la traducción de Darwin Fish, porque es el mismo '
-            'nombre que el del Josué del Antiguo Testamento; y el que lo entregó es «Judá». Los pronombres que se refieren a Dios no llevan '
+            f'<li><b>«Josué»{"" if b["s"] == "romans" else " y «Judá»"}.</b> El nombre del Salvador es «Josué», como “Joshua” en la traducción de Darwin Fish, porque es el mismo '
+            f'nombre que el del Josué del Antiguo Testamento{"" if b["s"] == "romans" else "; y el que lo entregó es «Judá»"}. Los pronombres que se refieren a Dios no llevan '
             'mayúscula, como en su traducción.</li>')
     orig = 'hebreo' if he else 'griego'
     return (f'<h2>Cómo se hizo esta traducción</h2>\n'
@@ -144,6 +196,35 @@ def how(b):
             'mismo cuando la hay: la Reina-Valera de 1960 (RV1960), la de 1909 (RV1909) o La Biblia de las Américas (LBLA). Cuando no la hay, '
             'quedan sus palabras inglesas entre “ ” con su sentido en español entre corchetes. Las notas con letra (a, b, c) son de esta '
             'traducción y dicen solo lo que hace falta en español.</li>\n</ul>')
+
+
+def how_claudes(b, d):
+    """The same for Claude's books: "intro" of the data, which is "How this rendering was made" in Spanish, with a line on the
+    Spanish before it and the line on the verse numbers after it (numbers() of tools/how_translated.py on the English pages)."""
+    orig = 'griego' if b['t'] == 'nt' else 'hebreo y del arameo' if b['s'] in ('ezra', 'daniel') else 'hebreo'
+    here = (f'<li><b>El español.</b> Claude tradujo {esc(b["n"])} al español del {orig}, siguiendo en cada lugar su propia versión en inglés, y '
+            'tradujo también las notas de esa versión. El español distingue lo que el inglés no puede: «tú» y «vosotros», masculino y femenino; '
+            'cada uno sigue al original. Donde una nota cita una Biblia inglesa, se cita una española que diga lo mismo cuando la hay: la Reina-Valera '
+            'de 1960 (RV1960), la de 1909 (RV1909) o La Biblia de las Américas (LBLA). Cuando no la hay, quedan las palabras inglesas entre “ ” con su '
+            'sentido en español entre corchetes. Las notas con letra (a, b, c), donde las hay, son solo del español.</li>\n')
+    start, ul, end = how_translated.marked(d['intro']).rpartition('</ul>')
+    start = start.replace('<ul>\n', '<ul>\n' + here, 1)
+    return start + (numbers(b, d) if b['t'] == 'ot' else '') + ul + end
+
+
+def numbers(b, d):
+    runs = d['shifted']      # build() counts them in the English data, which has every note
+    says = 'y una nota en cada uno de esos versículos dice cómo.'
+    if b['s'] == 'psalms':
+        more = (f'. En {len(runs)} salmos el texto hebreo cuenta el título como versículo 1, o como versículos 1 y 2; por eso numera de otro modo los '
+                f'versículos que siguen, {says}')
+    elif runs:
+        ref = lambda x: f'<a class="ref" href="#{b["s"]}-{x[0]}-{x[1]}~fn">{x[0]}:{x[1]}</a>'
+        s = [f'desde {ref(r[0])} hasta {ref(r[-1])}' for r in runs]
+        s = s[0] if len(s) == 1 else ', '.join(s[:-1]) + ' y ' + s[-1]
+        more = f'. El texto {"arameo" if b["s"] == "daniel" else "hebreo"} numera de otro modo {s}, {says}'
+    else: more = ', y el texto hebreo los numera igual.'
+    return f'<li><b>Números de los versículos.</b> Los versículos llevan los números de las Biblias inglesas{more}</li>\n'
 
 
 ABBR = [('AF', 'años después del diluvio (“After the Flood”)'),
@@ -168,43 +249,82 @@ OURS_ABBR = [('RV1960', 'Reina-Valera, revisión de 1960'), ('RV1909', 'Reina-Va
 
 
 def book_list(books):
-    row = lambda b: (f'<a class="bk c" href="{SLUG[b["s"]]}/"><span class="n">{esc(b["n"])}</span><em>{esc(b["sub"])}</em><i></i>'
+    row = lambda b: (f'<a class="bk c" href="{SLUG[b["s"]]}/"><span class="n">{esc(b["n"])}</span><em>{esc(b["sub"] or LIST_SUB.get(b["s"], ""))}</em><i></i>'
                      f'<small>Claude · {b["c"]} cap.</small></a>')
     part = lambda t: ''.join(row(b) for b in books if b['t'] == t)
     dl = lambda rows: '<dl>' + ''.join(f'<dt>{a}</dt><dd>{t}</dd>' for a, t in rows) + '</dl>'
-    main = ('\n<div class="read books"><h1 class="book">Español</h1>' + LABEL
-            + '<p class="legend"><span>Por ahora, dos libros: Génesis y Juan</span><a href="#notes">Abreviaturas de las notas</a></p></div>\n'
-            f'<h2 class="t" id="ot">Antiguo Testamento</h2><div class="blist">{part("ot")}</div>'
-            f'<h2 class="t" id="nt">Nuevo Testamento</h2><div class="blist">{part("nt")}</div>\n'
+    # "dos libros: Génesis y Juan" while they are few, then only how many
+    names = [b['n'] for b in books]; n = len(books)
+    many = ['', 'un libro', 'dos libros', 'tres libros', 'cuatro libros'][n] if n < 5 else f'{n} libros'
+    few = ', '.join(names[:-1]) + (' e ' if names[-1].startswith(('I', 'Hi')) else ' y ') + names[-1] if 1 < n < 5 else names[0] if n == 1 else ''
+    legend = f'{n} libros' if n == len(NAMES) else f'Por ahora, {many}' + (f': {few}' if few else '')
+    what = few or ('La Biblia' if n == len(NAMES) else f'{n} libros de la Biblia')
+    of = lambda t, title: f'<h2 class="t" id="{t}">{title}</h2><div class="blist">{part(t)}</div>' if part(t) else ''
+    main = ('\n<div class="read books"><h1 class="book">Español</h1>' + (LABEL if all(b['d'] for b in books) else MIXED)
+            + f'<p class="legend"><span>{legend}</span><a href="#notes">Abreviaturas de las notas</a></p></div>\n'
+            f'{of("ot", "Antiguo Testamento")}{of("nt", "Nuevo Testamento")}\n'
             '<div class="read about"><h2 class="t" id="notes">Abreviaturas de las notas</h2>\n'
             '<p>Las de Darwin Fish, de sus notas de traducción:</p>\n' + dl(ABBR)
             + '\n<p>Las que añade esta traducción al español:</p>\n' + dl(OURS_ABBR) + '</div>\n')
-    return pages.page(FOLDER.rstrip('/'), 'Español', 'Génesis y Juan en español: traducción de Claude que sigue la traducción al inglés de Darwin Fish, '
+    return pages.page(FOLDER.rstrip('/'), 'Español', f'{what} en español: traducción de Claude que sigue la traducción al inglés de Darwin Fish, '
                       'con sus notas traducidas. No es una traducción de Darwin Fish.', main, ('share.js', 'mine.js'), L=ES)
 
 
-SHARED = re.compile(r'The Hebrew text numbers ([\d:]+) through ([\d:]+) differently: ([\d:]+) is ([\d:]+), and (<span[^>]*>[\d:-]+</span>) are '
-                    r'(<span[^>]*>[\d:-]+</span>)\. The numbers agree again at ([\d:]+)\.' + re.escape(heb_shift.WHO))
+# What heb_shift.py says of the verses that the Hebrew numbers differently -> Spanish; every form that it writes, in this order
+N = r'((?:<span[^>]*>)?\d[\d:-]*(?:</span>)?)'      # 32:1, or <span ...>32:2-33</span>
+SAID = [(r'^The Hebrew text ', 'El texto hebreo '), (r'^The Aramaic text ', 'El texto arameo '),
+        (rf'numbers {N} through {N} differently: ', r'numera de otro modo desde \1 hasta \2: '),
+        (rf'numbers {N} to the end of the book differently: ', r'numera de otro modo desde \1 hasta el final del libro: '),
+        (r'numbers this psalm differently: ', 'numera de otro modo este salmo: '),
+        # DIVIDED there
+        (rf'the last sentence of {N} is ', r'la última oración de \1 es '), (rf'the last two sentences of {N} are ', r'las dos últimas oraciones de \1 son '),
+        (rf'{N} is two verses, ', r'\1 son dos versículos, '), (rf'{N} is left out by the Leningrad Codex', r'el Códice de Leningrado omite \1'),
+        (rf'{N} is the second half of ', r'\1 es la segunda mitad de '),
+        (rf'the title is verse {N}', r'el título es el versículo \1'), (rf'the title is verses {N}', r'el título son los versículos \1'),
+        (rf'\bverse {N}', r'el versículo \1'), (rf'\bverses {N}', r'los versículos \1'),
+        (r' is ', ' es '), (r' are ', ' son '), (r', and ', ', y '),
+        (rf' The numbers agree again at {N}\.', r' Los números vuelven a coincidir en \1.'),
+        (re.escape(heb_shift.WHO) + '$', ' (Nota de Claude, según los números hebreos impresos en el libro de Darwin Fish.)')]
+ENGLISH = re.compile(r'\b(?:the|this|is|are|and|of|by|verses?|title|numbers|half|begins|text)\b', re.I)
 
 
-def shift(d, slug):
-    """The one note on the verses that the Hebrew numbers differently (tools/heb_shift.py), as the English page of the
-    chapter has it, in Spanish. The Spanish data keeps a note for each verse, like the English data."""
-    en = heb_shift.shared(json.load(open(f'{D}/data/{slug}.json', encoding='utf-8')), True)
+def said(note, where):
+    """The one note on a stretch of such verses, in Spanish. docs/app.js reads its first words, "El texto hebreo "."""
+    for a, b in SAID: note = re.sub(a, b, note)
+    if ENGLISH.search(re.sub(r'<[^>]+>', '', note)): sys.exit(f'{where}: tools/spanish.py does not know how to say this note on the Hebrew verse numbers in Spanish: {note}')
+    return note
+
+
+def this(t, where):
+    """What one verse is in the Hebrew, for its popover: "This is 32:10" -> "Este es 32:10"."""
+    if not t: return ''
+    m = re.fullmatch(r'(?:(This|The title) is (?:the (first|second) half of )?)?(?:(verses?) )?([\d:-]+)( begins here)?', t)
+    if not m or bool(m[1]) == bool(m[5]): sys.exit(f'{where}: tools/spanish.py does not know how to say "{t}" in Spanish')
+    ref = {'verse': 'el versículo ', 'verses': 'los versículos ', None: ''}[m[3]] + m[4]
+    if m[5]: return f'Aquí empieza {ref}'
+    if m[2]: return f'Esta es la {"primera" if m[2] == "first" else "segunda"} mitad de {ref}'.replace(' de el ', ' del ')
+    many = m[3] == 'verses'
+    return (('El título ' if m[1] == 'The title' else 'Estos ' if many else 'Este ') + ('son ' if many else 'es ') + ref)
+
+
+def shift(d, b):
+    """The one note on each stretch of verses that the Hebrew numbers differently (tools/heb_shift.py), as the English pages
+    have it, in Spanish. The Spanish data keeps a note for each verse, like the English data."""
+    en = json.load(open(f'{D}/data/{b["s"]}.json', encoding='utf-8'))
+    d['shifted'] = heb_shift.stretches(en) if b['t'] == 'ot' else []
+    if b['t'] == 'ot': heb_shift.shared(en, b['d'])
     for ch, e in zip(d['chapters'], en['chapters']):
         if not e.get('shift'): continue
+        where = f'{b["s"]} {ch["n"]}'
         first, here = e['shift']
         ids = [n for n, _ in ch['notes'] if heb_shift.FIRST < n < heb_shift.LAST]
-        m = SHARED.fullmatch(dict(map(tuple, e['notes']))[first])
-        if not m or ids[0] != first or any(not re.fullmatch(r'This is [\d:]+', t) for t in here.values()):
-            sys.exit(f'{slug} {ch["n"]}: tools/spanish.py does not know how to say this note on the Hebrew verse numbers in Spanish')
-        note = (f'El texto hebreo numera de otro modo desde {m[1]} hasta {m[2]}: {m[3]} es {m[4]}, y {m[5]} son {m[6]}. '
-                f'Los números vuelven a coincidir en {m[7]}. (Nota de Claude, según los números hebreos impresos en el libro de Darwin Fish.)')
+        if not ids or ids[0] != first: sys.exit(f'{where}: the notes on the Hebrew verse numbers are not those of the English')
+        note = said(dict(map(tuple, e['notes']))[first], where)
         def one(k):
             return f'{k.group(2)}{first}{k.group(4)}{first}{k.group(5)}' if k.group(3) and int(k.group(3)) in ids else k.group(0)
-        for p in ch['paras']: p['h'] = heb_shift.VERSE_OR_MARK.sub(one, p['h'])
+        for box, k in heb_shift.pieces(ch): box[k] = heb_shift.VERSE_OR_MARK.sub(one, box[k])
         ch['notes'] = [[n, note if n == first else h] for n, h in ch['notes'] if n not in ids[1:]]
-        ch['shift'] = first, {v: t.replace('This is', 'Este es') for v, t in here.items()}
+        ch['shift'] = first, {v: this(t, where) for v, t in here.items()}
     return d
 
 
@@ -226,10 +346,13 @@ def numbered(d, slug):
 def build():
     """Returns the number of pages written."""
     books, data = [], {}
-    for s, en, es, t, _ in BOOKS:
-        d = numbered(shift(json.load(open(f'{D}/data/spanish/{s}.json', encoding='utf-8')), s), s)
-        assert d['name'] == es and [c['n'] for c in d['chapters']] == list(range(1, addresses.CHAPTERS[s] + 1)), s
-        books.append({'s': s, 'n': es, 't': t, 'd': False, 'c': len(d['chapters']), 'sub': d['sub'][0]}); data[s] = d
+    for s, es, t, his, c in BOOKS:
+        b = {'s': s, 'n': es, 't': t, 'd': his, 'c': c}
+        d = numbered(shift(json.load(open(f'{D}/data/spanish/{s}.json', encoding='utf-8')), b), s)
+        assert d['name'] == es and [x['n'] for x in d['chapters']] == list(range(1, c + 1)), s
+        if not his and not d.get('intro'): sys.exit(f'{s}: docs/data/spanish/{s}.json has no "intro"')
+        b['sub'] = d['sub'][0] if d.get('sub') else ''
+        books.append(b); data[s] = d
     order = [(b, n) for b in books for n in range(1, b['c'] + 1)]
     k = i = 0
     for b in books:
