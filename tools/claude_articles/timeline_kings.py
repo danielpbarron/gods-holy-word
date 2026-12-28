@@ -418,9 +418,10 @@ SUB('B', 'The Kingdoms After Babylon')
 P('Daniel was also shown the kingdoms that would rule in those years. Scripture names three of them. Babylon is the first, the head of gold (Daniel 2:38). Then Belshazzar\'s kingdom was given to the Medes and the Persians (Daniel 5:28). In the third year of Cyrus '
   'Daniel was told that there would be three more kings in Persia, and that a fourth would stir up all against Javan (Daniel 11:2). ' + 'Javan is Greece.' + own('Darwin\'s footnote on ' + r('Genesis', 10, 2) + ' gives the places where Javan is translated "Greece."') +
   ' Its first king would break the Medes and Persians, and then his kingdom would be broken into four (Daniel 8:5-8, 20-22; 11:3-4). After that come wars between the kings of the south and of the north (Daniel 11:5-20).')
+P('Among these kings Daniel saw one who comes with cunning and flatteries, takes away the daily sacrifice and profanes the holy place (Daniel 8:9-14, 23-25; 11:21-35). He comes out of one of the four kingdoms, ' + sq('in the latter time of their kingdom', 'Daniel', 8, 23)
+  + ', and Scripture does not name him. Darwin counts the people who knew God in his days (Daniel 11:32-35) among the believers of this time, as <a href="#the-years-no-book-tells-of">part C</a> below shows. But Gabriel said that the vision was ' + sq('for the time of the end', 'Daniel', 8, 17)
+  + ', and what this king did shows what the man of sin will do. ' + part('end-times', 'The Timeline Of The End', 'a-king-before-him') + ' tells the two apart.')
 P('Daniel saw a fourth kingdom too, strong as iron (Daniel 2:40; 7:23). Scripture does not name it. When Christ was born, a decree went out from Caesar Augustus to register all the inhabited world (Luke 2:1).')
-P('Among these kings Daniel saw one who comes with cunning and flatteries, takes away the daily sacrifice and profanes the holy place (Daniel 8:9-14, 23-25; 11:21-35). Gabriel said that the vision was ' + sq('for the time of the end', 'Daniel', 8, 17) + '. So '
-  'the passages on him are in ' + part('end-times', 'The Timeline Of The End') + '.')
 SUB('C', 'The Years No Book Tells Of')
 P('After Nehemiah no book of Scripture tells what happened until the days of Herod (Luke 1:5). One thing that the books on the return do not tell, the Lord told the scribes and Pharisees:')
 Q(S('Matthew 23:35', keep=['“Zechariah, son of Berechiah” - Zechariah 1:1, 7']))

@@ -22,9 +22,9 @@ NAMES.update({k.removesuffix('.html'): v for k, v in ast.literal_eval(re.search(
 
 
 def exists(slug): return os.path.exists(f'{common.ROOT}/claude/{slug}/index.html')
-def part(slug, text):
-    """A link to another article of the timeline, or only the words as long as that article is not there yet."""
-    return f'<a href="../{slug}/">{text}</a>' if exists(slug) else text
+def part(slug, text, at=''):
+    """A link to another article of the timeline, or to its section `at`; only the words as long as that article is not there yet."""
+    return f'<a href="../{slug}/{"#" + at if at else ""}">{text}</a>' if exists(slug) else text
 
 
 def how(color, text, key=''):
