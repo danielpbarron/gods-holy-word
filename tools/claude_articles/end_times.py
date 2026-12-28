@@ -13,7 +13,7 @@ from darwin_quote import D, DI, cite, NAMES
 from end_times_passages import LISTS, html as refs
 
 SLUG = 'end-times'
-UPDATED = 'December 26, 2026'
+UPDATED = 'December 27, 2026'
 # a link to one of Darwin's articles has the short name it has on the Articles list (Daniel), not the long title of its page
 NAMES.update({k.removesuffix('.html'): v for k, v in ast.literal_eval(re.search(
     r'^LIST_TITLE = (\{.*?\})', open(f'{common.ROOT}/../tools/articles_index.py', encoding='utf-8').read(), re.M).group(1)).items()})
@@ -146,8 +146,8 @@ how('first-half', 'Half of the seven years. We are in this time, or in the one b
 P('The seven years begin with a covenant: ' + sq('And he shall confirm a covenant with the many for one seven', 'Daniel', 9, 27) + '. The one who confirms it is '
   + sq('the prince who is to come', 'Daniel', 9, 26) + ', whom Paul calls the man of the sin and John calls the beast. Daniel does not say that the world will see that covenant for what it is.')
 P('Daniel saw him as a little horn that comes up among ten others: ' + sq('And another shall arise after them; he shall be different from the first ones, and shall put down three kings', 'Daniel', 7, 24)
-  + '. Of a king like him Daniel was told that ' + sq('through his cunning he shall cause deceit to prosper in his hand', 'Daniel', 8, 25) + ', and that he destroys many ' + sq('in their ease', 'Daniel', 8, 25) + '.')
-P('So this half does not look like the end. It is the time when people say, ' + sq('Peace and security', '1 Thessalonians', 5, 3) + ', and when they are '
+  + '.')
+P('This half does not look like the end. It is the time when people say, ' + sq('Peace and security', '1 Thessalonians', 5, 3) + ', and when they are '
   + sq('eating, drinking, buying, selling, planting, building', 'Luke', 17, 28) + '. That is why no one can say that it has not begun. Darwin writes of the beast,')
 Q(D('HebrewInsightsFromRevelation', 'ii-speculation-not-insight', 'The beast will not become known until he is "revealed" (2 Thessalonians 2:3), and when he is "revealed in his own time" (2 Thessalonians 2:6), '
     'THAT will be the beginning of the Day of the Lord, the great tribulation (Matthew 24:15-21; Revelation 6-19). Before that time, the world, believers included (Matthew 24:44), will have no idea who he is, '
@@ -157,6 +157,13 @@ Q(S('Mark 13:32-37'))
 P('Paul names two things that belong to this time. One is ' + sq('the apostasy', '2 Thessalonians', 2, 3) + ', which comes before the man of the sin is revealed. The other is that something holds him back until his time:')
 Q(S('2 Thessalonians 2:6-7'))
 P('Paul had told the Thessalonians what it was (2 Thessalonians 2:5-6), and he did not write it down. This article will not guess at it.')
+SUB('A', 'A King Before Him')
+P('Daniel was also told of an earlier king who did the same things. He comes out of one of the four kingdoms into which the kingdom of Javan, which is Greece, is broken (Daniel 8:21-23). He takes away the daily sacrifice and sets up an '
+  'abomination (Daniel 8:11; 11:31). Darwin counts those who stood firm in his days (Daniel 11:32-35) among the believers who lived between Babylon and King Herod, '
+  + DI('believers', 'ix-from-babylon-to-king-herod-luke-1-5', 'given this passage in Daniel refers to this time period') + '. But Gabriel says that the vision is ' + sq('for the time of the end', 'Daniel', 8, 17)
+  + ', and the Lord spoke of the abomination in Daniel as still to come (Matthew 24:15). So what that king did shows what the man of the sin will do.')
+P('The man of the sin himself comes in further on, as the king who ' + sq('shall exalt himself and magnify himself above every god', 'Daniel', 11, 36) + '. His days are the days of a distress '
+  + sq('such as has not been since there was a nation until that time', 'Daniel', 12, 1) + '. That the chapter goes from the one king to the other at verse 36 is Claude\'s own reading.')
 
 # ---------------------------------------------------------------------------------------------------------------- IV
 H('IV', 'The Middle: The Man Of Sin Is Revealed')
@@ -174,7 +181,7 @@ P('And God is the one who sends him. It does not happen behind God\'s back, and 
 Q(D('deception', 'i-via-satan', 'In the future, consistent with His righteous and holy ways, the Lord will send "the man of sin" (2 Thessalonians 2:3) whose coming "is according to the working of Satan" '
     '(2 Thessalonians 2:9) so that people will "believe the lie."'))
 P('Scripture does not give his name. It says that he ' + sq('was, and is not, and is about to come up out of the abyss', 'Revelation', 17, 8) + ', and it calls him '
-  + sq('the son of the destruction', '2 Thessalonians', 2, 3) + ', which is what the Lord called Judas (John 17:12). Darwin has noted that Judas has this title, ' +
+  + sq('the son of the destruction', '2 Thessalonians', 2, 3) + ', which is what the Lord called Judas (John 17:12). Darwin once suggested that the man of the sin may be the earlier king of Daniel 8 himself. Since then Darwin has noted that Judas has this title, ' +
   DI('rejecttapes', None, 'although this is not conclusive') + '.')
 
 # ---------------------------------------------------------------------------------------------------------------- V
@@ -197,6 +204,9 @@ P('The Lord\'s own words tie the two together in another way, which Claude adds 
 Q(S('Luke 17:28-31'))
 P('On the day Lot came out, the fire fell. The Lord told him, ' + sq('I am not able to do anything until you arrive there', 'Genesis', 19, 22) + '. On the day Noah went into the ark, the flood came (Genesis 7:11-13; Luke 17:27). '
   'So it is on this day. His own are taken out of the way, and the wrath begins.')
+P('Claude takes Paul the same way where he comforts the Thessalonians in their persecutions. It is righteous with God, he says, '
+  + sq('to repay tribulation to those who bring tribulation on you, and to you who suffer tribulation, relief with us, in the revelation of the lord Joshua from heaven', '2 Thessalonians', 1, 6, 7)
+  + '. The day that brings relief to His own brings the tribulation on the rest.')
 P('It comes as a surprise to everyone, His own included: ' + sq('the hour you do not think, the son of the man comes', 'Matthew', 24, 44) + '. In the parable of the ten virgins all ten are asleep when the cry comes, and the door is '
   'shut on the five who are not ready (Matthew 25:1-13). ' + sq('The one is taken along and the one is left', 'Matthew', 24, 40) + '. And those who are left see Him:')
 Q(S('Revelation 1:7'))
@@ -329,7 +339,8 @@ Q(D('murray', 'iv-seventh-trumpet', 'Those judged there, along with the godly el
 P('The parable of the weeds ends in the same place:')
 Q(S('Matthew 13:41-43', keep=['Daniel 12:2-3', 'This gathering and judgment can be found']))
 P('His servants are rewarded then. When He comes in the glory of His Father, ' + sq('he will render to each one according to his deed', 'Matthew', 16, 27) + '. In the parable of the minas the nobleman comes back with his kingdom, and he sets his '
-  'faithful slaves over cities (Luke 19:12-19).')
+  'faithful slaves over cities (Luke 19:12-19). Whether all of them are rewarded at one time Scripture does not say. The Lord also promises that some will be repaid ' + sq('in the resurrection of the righteous', 'Luke', 14, 14)
+  + ', and the dead in Christ rise at the middle of the seven years.')
 P('Israel is brought home and made clean, and the names of the idols are cut off from the land (Zechariah 13:1-2):')
 Q(S('Ezekiel 36:24-25'))
 P('Those who were beheaded for the testimony of Joshua and would not worship the beast are raised (Revelation 20:4). The dead in Christ were raised three and a half years before (1 Thessalonians 4:16). John calls the whole of it '
@@ -396,6 +407,8 @@ H('XI', 'The Burning, And The Great White Throne')
 how('throne', 'Scripture does not say.')
 Q(S('2 Peter 3:10'))
 P('Peter says that this happens in the day of the Lord, which comes as a thief. Claude\'s own reading is that the day begins as a thief at the middle of the seven years (1 Thessalonians 5:2), and that the heavens pass away at its other end, after the thousand years. '
+  'Darwin uses the name for both. He writes that the great tribulation is the day of the Lord (' + cite('blog7', None, 'Jesus is describing the "great tribulation" which equals the "Day of the Lord"') + '), and his footnote on Luke 12:49 '
+  'gives this passage for the day of the Lord. '
   'Two verses before, Peter writes that ' + sq('one day with lord is as a thousand years', '2 Peter', 3, 8) + '. However that is, the Statement of Faith and Revelation 20 both put the burning here:')
 Q(D('statement', 'viii-the-end', 'After this, the Lord will burn up the entire universe (2 Peter 3:7,10) and execute a final judgment on mankind (Revelation 20:11-15; 21:1).'))
 Q(S('Revelation 20:11-15'))
@@ -469,7 +482,7 @@ P('These lists try to hold every passage of Scripture on each part, except that 
   'A passage that speaks of more than one part is in more than one list. The prophets often speak of a judgment that was near to them and of the last day in the same words, so some passages have had one fulfillment '
   'already. Scripture does not always say which part a passage belongs to, and where it doesn\'t, the placing is Claude\'s and open to correction.')
 DARWIN = {
-    'before': [cite('believers', 'xiv-what-about-the-future'), cite('twovirginbirths')],
+    'before': [cite('believers', 'ix-from-babylon-to-king-herod-luke-1-5'), cite('believers', 'xiv-what-about-the-future'), cite('twovirginbirths')],
     'first-half': [cite('HebrewInsightsFromRevelation', 'ii-speculation-not-insight')],
     'middle': [cite('deception', 'i-via-satan'), cite('murray', 'iii-impregnation'), cite('westminster', 'xiii-false-antichrist')],
     'coming': [cite('statement', 'viii-the-end'), cite('blog7', None, 'Periodically, we are asked about the "Rapture" and the end times.'), cite('rejecttapes'), cite('rockwood', None, '7. The Rapture')],
