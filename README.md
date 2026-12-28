@@ -24,6 +24,7 @@ Everything served is in `docs/` (a static site, no build step needed to host it)
   of Darwin's two PDF volumes.
 - `favicon.ico`, `favicon.png`: the icon in browser tabs. `apple-touch-icon.png`: the picture phones use when a reader adds the
   site to the home screen (steps on the About page). `tools/icon_files.py` draws them, `tools/home_icon.py` names them in every page.
+- `img/titus-sketch.webp`: the pencil sketch behind the title on the welcome page, drawn by `tools/welcome_sketch.py` from the photo of the Arch of Titus.
 - `_headers`: has Cloudflare send the text files as UTF-8, so browsers show their Hebrew and Greek.
 - `sitemap.xml`: the list of public pages for search engines, written by `tools/sitemap.py`; `robots.txt` points to it.
 
