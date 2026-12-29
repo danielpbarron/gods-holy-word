@@ -74,6 +74,8 @@ const SHAPE = {
   sinai: 'header{height:420px;min-height:0;padding:8px 0 0}h1{font-size:122px;line-height:.86;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:12px;padding:3px 12px 4px}.say p+p{font-size:13px}.scene{--k:300px;bottom:-14px}',
   korah: 'header{height:420px;min-height:0;padding:12px 0 0}h1{font-size:66px;line-height:1.1;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:8px;padding:3px 12px 4px}.say p+p{font-size:13px}.scene{--k:300px;bottom:-30px}',
   serpent: 'header{height:420px;min-height:0;padding:12px 0 0}h1{font-size:66px;line-height:1.15;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:6px;padding:3px 12px 4px}.say p+p{font-size:13px}.scene{--k:300px;bottom:-30px}',
+  jericho: 'header{height:420px;min-height:0;padding:12px 0 0}h1{font-size:72px;line-height:1.05;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:8px;padding:3px 12px 4px}.say p+p{font-size:13px}.scene{--k:300px;bottom:-40px}',
+  sunstill: 'header{height:420px;min-height:0;padding:12px 0 0}h1{font-size:78px;line-height:1;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:10px;padding:3px 12px 4px}.say p+p{font-size:13px}.scene{--k:300px;bottom:-24px}',
 };
 // The card of the list page, /tracts/: five of the designs as phone screens (Daniel 2026-12-26; he keeps adding designs, so it
 // doesn't try to show them all). They were chosen by hand to look as different from one another as possible side by side.
