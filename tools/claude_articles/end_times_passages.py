@@ -114,6 +114,7 @@ LISTS = [
  ('The seventy sevens end, and what they were for is done', 'Daniel 9:24'),
 ]),
 ('cleanup', 'The Cleanup', [
+ ('How long it is', 'Daniel 12:11-13'),
  ('The beast and the false prophet thrown into the lake of fire', 'Daniel 7:11; Revelation 19:20'),
  ('The birds eat the slain', 'Revelation 19:17-18, 21'),
  ('Satan bound and shut in the abyss', 'Isaiah 24:21-22; Revelation 20:1-3'),
@@ -126,7 +127,6 @@ LISTS = [
   '31:7-14; 32:37; 46:27-28; 50:4-5, 19-20; Ezekiel 11:17-20; 20:40-44; 28:25-26; 34:11-16; 36:22-38; 37:1-14, 21-23; 39:25-29; Hosea 1:10-11; 11:9-11; Joel 3:1; Amos 9:14-15; '
   'Micah 2:12-13; 4:6-7; 7:11-17; Zephaniah 3:18-20; Zechariah 8:7-8; 10:6-12; Romans 11:26-27'),
  ('Jerusalem washed, and the idols and false prophets put away', 'Isaiah 4:3-4; Ezekiel 36:25; 37:23; Micah 5:10-14; Zechariah 13:1-6'),
- ('Days counted past the 1,260', 'Daniel 12:11-13'),
 ]),
 ('thousand-years', 'The Thousand Years', [
  ('How long it is', 'Revelation 20:2-7'),
