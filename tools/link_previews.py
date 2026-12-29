@@ -10,6 +10,7 @@
 # (README, "Publishing"). Drawing needs node, Playwright and the network (for the fonts). What each kind of page looks like:
 #   chapters    an open Bible turned to the chapter (Daniel 2026-12-28)               tools/chapter_previews.js
 #   articles    the front page of a newspaper, the title its headline (the same day)  tools/article_previews.js
+#   book lists  a closed Bible, for english/ and espanol/ (Daniel 2026-12-29)           tools/cover_previews.js
 #   tracts      the design itself                                                     tools/tract_previews.js
 #   the rest    a printed sheet on a desk                                             tools/link_previews_shoot.js
 #
@@ -31,7 +32,9 @@ SHOOT = os.path.join(HERE, 'link_previews_shoot.js')
 SHOOT_TRACTS = os.path.join(HERE, 'tract_previews.js')
 SHOOT_CHAPTERS = os.path.join(HERE, 'chapter_previews.js')
 SHOOT_ARTICLES = os.path.join(HERE, 'article_previews.js')
-SHARED = os.path.join(HERE, 'preview_run.js')   # used by the last two
+SHOOT_COVERS = os.path.join(HERE, 'cover_previews.js')
+COVER = os.path.join(HERE, 'note_card.html')    # the Bible it draws
+SHARED = os.path.join(HERE, 'preview_run.js')   # used by the last three scripts
 SITE = 'https://holygods.org/'
 W, H = 1200, 630
 ARTICLES = 'atc/articles/index.html'
@@ -126,7 +129,8 @@ def page_hash(page):
     h = hashlib.md5(s.encode())
     script = script_for(page)
     h.update(file_hash(script).encode())   # the drawing's own style
-    if script in (SHOOT_CHAPTERS, SHOOT_ARTICLES): h.update(file_hash(SHARED).encode())
+    if script in (SHOOT_CHAPTERS, SHOOT_ARTICLES, SHOOT_COVERS): h.update(file_hash(SHARED).encode())
+    if script == SHOOT_COVERS: h.update(file_hash(COVER).encode())
     if script == SHOOT_CHAPTERS:
         for p in then(page): h.update(verses(p).encode())
     here = os.path.dirname(os.path.join(D, page))
@@ -248,6 +252,7 @@ ORDER = [(b, n) for b, last in addresses.CHAPTERS.items() for n in range(1, last
 def script_for(page):
     """The script that draws this page's picture."""
     if is_tract(page): return SHOOT_TRACTS
+    if page in ('english/index.html', 'espanol/index.html'): return SHOOT_COVERS
     if CHAPTER.match(page): return SHOOT_CHAPTERS
     if page.startswith(('atc/', 'claude/')): return SHOOT_ARTICLES
     return SHOOT
@@ -297,7 +302,7 @@ def build(redraw=False, only=None):
     # a page whose tags don't name today's hash gets its picture drawn again
     draw = [p for p in chosen if redraw or not have(p) or read(p) != with_tags(p)]
     print(f'{len(public)} pages with a preview, {len(draw)} images to draw')
-    for script in (SHOOT, SHOOT_TRACTS, SHOOT_ARTICLES, SHOOT_CHAPTERS):
+    for script in (SHOOT, SHOOT_TRACTS, SHOOT_ARTICLES, SHOOT_COVERS, SHOOT_CHAPTERS):
         shoot(script, [job(p, have(p)) for p in draw if script_for(p) == script])
     for p in chosen:
         t = with_tags(p)

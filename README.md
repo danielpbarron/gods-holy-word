@@ -81,7 +81,7 @@ Whenever a page is added or changed, before pushing:
 2. Run `python3 tools/link_previews.py`. It redraws the link preview image (the picture chat apps show when a link is
    pasted) of every page that changed and updates the page's preview tags. The Articles list changes when something is
    added to it, so it is redrawn too. A chapter's picture is an open Bible turned to it (`tools/chapter_previews.js`), an
-   article's is a newspaper with its title as the headline (`tools/article_previews.js`); Daniel, December 28, 2026.
+   article's is a newspaper with its title as the headline (`tools/article_previews.js`), and the two lists of books have the closed Bible of the note groups' card (`tools/cover_previews.js`); Daniel, December 28, 2026.
 3. Run `python3 tools/link_previews.py --check`. It must say every public page is up to date.
 4. Commit the pages, `docs/download/` and `docs/img/previews/` (new and changed images) together, in the same push.
 
