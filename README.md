@@ -252,8 +252,8 @@ can play the clip, and follows the link when a clip doesn't start. So nobody see
   where his thought begins, and ends where the thought ends. When it has other quotes of the article in it, only the first of them
   has the button: no two clips of an article have the same talk in them. In `play_clips.json` the longer clip's line has `len`
   (seconds) and `at` (where the quote is in it), and a covered quote's line has `in` (the clip it is heard in) and `at`, no `clip`.
-  The button then says "0:48, 3 quotes", each quote lights up while it is said, and a covered quote in a block or in another
-  section says where its clip is. How they were chosen and cut: project folder `website-changes/play-buttons/context/`. The clips of
+  The button of a longer clip says how long it is ("0:48") and nothing about other quotes in it (Daniel 2026-12-29). Each quote lights
+  up while it is said, and a covered quote in a block or in another section says where its clip is. How they were chosen and cut: project folder `website-changes/play-buttons/context/`. The clips of
   only the quoted words are kept in `quote-check/clips-tight/`; the checking list still plays them.
 - `sound` in `worker/index.js` serves the clips in parts, which iPhones and Safari need to play them.
 
