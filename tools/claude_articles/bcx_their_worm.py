@@ -51,7 +51,12 @@ Q(S('Matthew 10:28'))
 P('Malcolm Collins says that this means,')
 Q(say('T9', 'do not be afraid of someone who can kill your body, but someone who could have your name removed from the book of life',
       words=('do not be afraid of someone who', 'name removed from the book of life')))
-P('Joshua named two things, the body and the soul, and He said that men can kill the one and cannot kill the other. If the soul were only the working of the brain, whoever killed the body would have killed the soul with it. In Luke the same warning reads, "You should be afraid of the one, after he kills, has the authority to cast into the hell" (Luke 12:5). So hell is what comes after a man has been killed. If a dead man feels nothing, it is no matter to him what is done with his corpse, and Joshua told His disciples to be afraid of nothing at all.')
+# Daniel 2026-12-29: they hold that the working of the brain can be simulated; "maybe it's better to be a footnote, as it's not something malcolm is arguing in this particular case".
+SIM = own('In another episode Malcolm Collins says that a man could be read, and raised again in a simulation: ' +
+          inl('predictive', 'If an entity can see into the past, why couldn’t it just read us now and then raise us in the future in some sort of simulated environment?',
+              words=('if an entity can see into the past', 'in some sort of simulated environment')) +
+          ' But that would be a copy, and a copy is not the man. If it were made while he was still alive, there would be two of them, and he would feel nothing that was done to the other.')
+P('Joshua named two things, the body and the soul, and He said that men can kill the one and cannot kill the other. If the soul were only the working of the brain, whoever killed the body would have killed the soul with it.' + SIM + ' In Luke the same warning reads, "You should be afraid of the one, after he kills, has the authority to cast into the hell" (Luke 12:5). So hell is what comes after a man has been killed. If a dead man feels nothing, it is no matter to him what is done with his corpse, and Joshua told His disciples to be afraid of nothing at all.')
 P('He does say that God is able to "destroy" the soul in hell. Paul tells us what kind of destruction it is. It is "eternal destruction" (2 Thessalonians 1:9). Darwin Fish writes that it "is a continual state of being destroyed" (' + AS('hell', 'ii-the-pain', 'Hell, section II') + ').')
 P('"What will a man give in exchange for his soul?" Joshua asked (Matthew 16:26). When Stephen was being stoned, he said, "Lord Joshua, receive my spirit" (Acts 7:59). He had no doubt that there was something for the Lord to receive, and that the stones could not touch it.')
 

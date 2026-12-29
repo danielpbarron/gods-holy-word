@@ -253,7 +253,7 @@ can play the clip, and follows the link when a clip doesn't start. So nobody see
   has the button: no two clips of an article have the same talk in them. In `play_clips.json` the longer clip's line has `len`
   (seconds) and `at` (where the quote is in it), and a covered quote's line has `in` (the clip it is heard in) and `at`, no `clip`.
   The button of a longer clip says how long it is ("0:48") and nothing about other quotes in it (Daniel 2026-12-29). Each quote lights
-  up while it is said, and a covered quote in a block or in another section says where its clip is. How they were chosen and cut: project folder `website-changes/play-buttons/context/`. The clips of
+  up while it is said, and a covered block quote says "in the clip above". A covered quote that stands under another heading than its clip's button, or has another button between it and that one, gets a button of its own for the same clip and says "same clip as in section I" (Daniel, December 29, 2026: the link that stood there took him away from his place, and he could not tell which button was meant); `docs/play.js` works that out by itself. A quote in a footnote also plays in the footnote's pop-up, which is a copy of the note: the copied button is made to work when it is first pressed, and its clip stops when the pop-up is closed. How they were chosen and cut: project folder `website-changes/play-buttons/context/`. The clips of
   only the quoted words are kept in `quote-check/clips-tight/`; the checking list still plays them.
 - `sound` in `worker/index.js` serves the clips in parts, which iPhones and Safari need to play them.
 

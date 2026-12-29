@@ -3925,6 +3925,13 @@
    "clip": "audio/but-here-is-a-quote-from-it-which-context.mp3",
    "len": 15,
    "at": "12.9 14.9"
+  },
+  {
+   "href": "https://basedcamppodcast.substack.com/p/are-we-just-advanced-predictive-models?timestamp=2782#:~:text=if%20an%20entity%20can%20see%20into%20the%20past,in%20some%20sort%20of%20simulated%20environment",
+   "quote": "If an entity can see into the past, why couldn’t it just read us now and then raise us in the future in some sort of simulated environment?",
+   "clip": "audio/like-if-you-actually-take-a-strict-context.mp3",
+   "len": 27,
+   "at": "18.7 24.6"
   }
  ],
  "claude/basedcamp/one-blood/": [

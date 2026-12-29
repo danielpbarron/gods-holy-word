@@ -95,6 +95,7 @@ EPS = {   # key: (transcript address, how the episode is named)
  'literature': ('the-girl-gooner-apocalypse-is-a-good', '“The Girl Gooner Apocalypse”'),
  'technology': ('the-technology-behind-the-soul-mysticism', '“The Technology Behind the Soul”'),
  'stark': ('early-christian-growth-was-it-actually', '“Early Christian Growth”'),
+ 'predictive': ('are-we-just-advanced-predictive-models', '“Are We Just Advanced Predictive Models?”'),
 }
 def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t)).strip()
 def _frag(words):
