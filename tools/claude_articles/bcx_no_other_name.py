@@ -57,7 +57,7 @@ Q(S('John 5:45-47', keep=['Yes indeed, every time']))
 P('And how will he keep it? The covenant has sacrifices in it. "For it is the blood that atones in the soul," Moses wrote (Leviticus 17:11), and it could be offered in one place only (Deuteronomy 12:13-14). There has been no altar there for a very long time. Malcolm Collins sees this, and he passes over it:')
 Q(say('T10', 'The destruction of the temple makes it harder. Judaism has to reform. It’s the way it relates to God after that. But I think that all of that’s actually okay.',
       words=('The destruction of the temple makes it harder', 'actually okay')))
-P('It does not make it harder. It makes it impossible. God took away the only place where the sins of Israel could be covered, and He had already sent the one sacrifice that takes them away. "By his stripes we are healed," Isaiah told Israel (Isaiah 53:5). See <a href="../our-sins/">Without Shedding Of Blood There Is No Forgiveness</a>.')
+P('It does not make it harder. It makes it impossible. God took away the only place where the sins of Israel could be covered, and He had already sent the one sacrifice that takes them away. "By his stripe we are healed," Isaiah told Israel (Isaiah 53:5). See <a href="../our-sins/">Without Shedding Of Blood There Is No Forgiveness</a>.')
 
 H('V', 'We Have Father Abraham')
 P('The Jews of that day thought much as Malcolm Collins does. They were the children of Abraham, and they had a covenant. John the Immerser met them at the river with this:')

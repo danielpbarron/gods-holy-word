@@ -46,7 +46,7 @@ P('The extended surface of the heavens (Genesis 1:6-8) is where the flying creat
 H('IV', 'The Scripture Agrees With A Spheroid, But Does Not Set Out To Teach It')
 P('Some verses fit the round earth well, and <a href="../spheroid-earth/">He Hangs The Earth Upon Nothing</a> goes through them. But we should not say they prove it, because they were not given to prove it.')
 P('He "hangs the earth upon nothing" (Job 26:7). That is just how the earth is. But a disk could hang upon nothing too, so the verse tells us what holds the earth up, not its shape.')
-P('"He has drawn a circle upon the face of the waters, at the boundary of light with darkness" (Job 26:10). On a round earth the line between day and night is a circle. '
+P('"He has drawn a circle upon the face of the waters, unto the boundary of light with darkness" (Job 26:10). On a round earth the line between day and night is a circle. '
   'But Job may be speaking of the horizon, and he does not say.')
 P('In Luke 17 the same coming is "that day" for some and "this night" for others (Luke 17:31, 34). That is how it is on a round earth, where it is always day somewhere and night somewhere else. '
   'But the Lord was teaching that one will be taken and the other left. He was not teaching the shape of the earth.')

@@ -160,7 +160,7 @@ P('Nor did all of it come true. The cartoon reads out what flying machines were 
 Q(say('cartoon', 'which, by annihilating distance, will speedily extinguish national distinctions;', who='Winwood Reade', words='will speedily extinguish national distinctions'))
 P('Men have flown for more than a hundred years, and the nations are still here. And Reade himself speaks of ' + inl('cartoon', 'Three inventions which perhaps may be long delayed, but which possibly are near at hand.') + ' When Yehvah speaks of what is to come, He does not say perhaps:')
 Q(S('Isaiah 46:9-10'))
-P('He named the town where Christ would be born, hundreds of years before (Micah 5:2). He told how He would be pierced (Psalm 22:16), and buried with the rich (Isaiah 53:9), and would see light again (Isaiah 53:11). Those are the predictions that "anyone could independently verify," and they are not in a forgotten book. Then God gave the greatest proof of all: "providing faith to all, raising him from the dead" (Acts 17:31).')
+P('He named the town where Christ would be born, hundreds of years before (Micah 5:2). He told how He would be pierced (Psalm 22:16), and be with a rich man in His death (Isaiah 53:9), and would prolong His days after it (Isaiah 53:10). Those are the predictions that "anyone could independently verify," and they are not in a forgotten book. Then God gave the greatest proof of all: "providing faith to all, raising him from the dead" (Acts 17:31).')
 
 H('IX', '"We Look At Its Efficacy, Its Spread"')
 P('There is another way that they judge which religions are from God:')

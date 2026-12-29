@@ -45,7 +45,7 @@ P('Singer says, ' + fq('So scripture says that God gives us complete free will.'
 Q(fs('Judaism teaches what the Bible says, and that is if you turn back to the Lord, the Lord will take you back.', 'Tovia Singer'))
 P('Singer is right that God takes back whoever turns to Him. ' + sq('Return to me, and I will return to you, says Yehvah of hosts', 'Malachi', 3, 7) + ', and ' + sq('let him return to Yehvah, and he will have compassion on him, and to our Gods, for he will abundantly pardon', 'Isaiah', 55, 7) + '. But no man turns back by his own free will. "Can the Ethiopian change his skin, or the leopard his spots? Then you also can do good, who are accustomed to do bad" (' + r('Jeremiah', 13, 23) + '). Moses said the turning would be God\'s work:')
 Q(darwin('Deuteronomy', 30, 6))
-P('So it is prayed, ' + sq('Bring us back, Yehvah, to you, and we will return', 'Lamentations', 5, 21) + ', and God heard Ephraim say, ' + sq('Turn me back, and I will be turned back, for you are Yehvah my Gods', 'Jeremiah', 31, 18) + '.')
+P('So it is prayed, ' + sq('Bring us back, Yehvah, to you, and we will return', 'Lamentations', 5, 21) + ', and God heard Ephraim say, ' + sq('Turn me back, and I will turn back, for you are Yehvah my Gods', 'Jeremiah', 31, 18) + '.')
 
 H('IV', '"It\'s Not Of God, It\'s Of Men"')
 P('Singer says,')
