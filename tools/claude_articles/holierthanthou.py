@@ -72,7 +72,7 @@ P('A True Church answers that ' + r('Matthew', 25, 46) + ' speaks of "eternal pu
 H('IV', 'Everyone Is Deceived, Except Us')
 P('A True Church says of itself:')
 Q(atc('We unashamedly stand OUTSIDE what is called "Christianity" today.', 'stand1', 'Where Do We Stand?'))
-P('Its list of articles names thirty churches and ministries as false, and sixty-five teachers as false teachers. '
+P('Its list of articles names dozens of churches and ministries as false, and more teachers still. '
   'Yet it also teaches, in ' + A('deceived', 'Everyone Is Deceived') + ':')
 Q(atc('We all are deceived. It’s just a matter on what and the extent of it.', 'deceived', 'Everyone Is Deceived'))
 P('We agree with this sentence. But if it is true, it is true of A True Church too. A church that says every believer '
@@ -90,7 +90,7 @@ P('We do not say A True Church is wrong about everything. It is right that God w
 H('VI', 'Conclusion')
 P('We have brought Scripture, as A True Church asked. A God who loves His enemies, whose punishments fit the wrong, '
   'and whose Messiah told his disciples not to forbid those outside their circle, is the God of the Bible read '
-  'literally. A True Church quotes Solomon on this point, and we close with him too:')
+  'literally. A True Church points to Solomon on this point, and we close with him:')
 Q(kjv('Proverbs', 12, 1))
 
 write('holierthanthou', 'Holier Than Thou Gods: A Techno-Puritan Answer To A True Church',

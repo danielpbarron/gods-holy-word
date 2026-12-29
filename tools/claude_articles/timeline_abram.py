@@ -113,7 +113,7 @@ table('when', YEARS, [
     ('2253', 'Abraham dies at 175.', 'Genesis 25:7-10'),
     ('About 2315', 'Jacob flees to Haran. On the way, in a dream, he sees Yehvah upon the ladder.', 'Genesis 27:41-28:15'),
     ('About 2335', 'He comes back after twenty years, and a Man wrestles with him.', 'Genesis 31:41; 32:22-30'),
-    ('About 2346', 'Joseph, at 17, is sold into Egypt.', 'Genesis 37:2, 28'),
+    ('About 2346', 'Joseph, at 17, tends the flock with his brothers. He is sold into Egypt.', 'Genesis 37:2, 28'),
     ('2358', 'Isaac dies at 180.', 'Genesis 35:28-29'),
     ('About 2359', 'Joseph, at 30, stands before Pharaoh.', 'Genesis 41:46'),
     ('2368', 'Jacob, at 130, comes into Egypt. It is the second year of the famine.', 'Genesis 45:6; 47:9')])
@@ -154,7 +154,7 @@ P('He served Laban, whom Darwin\'s translation calls White, for twenty years, fo
 Q(S('Genesis 32:24-30', keep=["יִשְׂרָאֵל (yisrâ'êl)"]))
 P('Hosea says who the Man was: ' + sq('even Yehvah, Gods of the hosts', 'Hosea', 12, 5) + '. Benjamin was born after this (Genesis 35:16-18). So there were twelve sons, and from them came the twelve tribes of Israel (Genesis 35:22-26; 49:28).')
 SUB('E', 'Joseph')
-P('Joseph\'s brothers hated him (Genesis 37:4). At seventeen he was sold for twenty pieces of silver and brought to Egypt (Genesis 37:2, 28). Thirteen years later he stood before Pharaoh, who set him over all the land (Genesis 41:41, 46). Famine brought '
+P('Joseph\'s brothers hated him (Genesis 37:4). He was seventeen when he tended the flock with his brothers (Genesis 37:2). He was sold for twenty pieces of silver and brought to Egypt (Genesis 37:28). At thirty he stood before Pharaoh, who set him over all the land (Genesis 41:41, 46). Famine brought '
   'his brothers to him, and he told them who had sent him there:')
 Q(S('Genesis 45:5-8', keep=['This sentence is completely true']))
 P('When their father was dead, he said it again: ' + sq('you meant bad against me. Gods, he meant it for good', 'Genesis', 50, 20) + '.')
@@ -308,7 +308,7 @@ points('A star from Jacob. Balaam, who had been hired to curse Israel, said, ' +
        'Israel brought back. ' + sq('And Yehvah your Gods will bring you into the land that your fathers possessed', 'Deuteronomy', 30, 5) + '. Darwin\'s footnote on ' + r('Deuteronomy', 30, 6) + ' says that this was "fulfilled in the books of Ezra and Nehemiah."')
 P('The scattering and the return under Ezra and Nehemiah belong to the next part of the timeline, ' + part('judges-to-christ', 'From The Judges To Christ') + '.')
 SUB('G', 'The Death Of Moses')
-P('At Kadesh God told Moses to speak to the rock, and he struck it (Numbers 20:8-11). So he was not to bring them into the land (Numbers 20:12). God showed it to him from the top of the Pisgah (Deuteronomy 34:1-4).')
+P('At Kadesh God told Moses to speak to the rock, and he struck it (Numbers 20:8-11). Yehvah said to him and to Aaron, ' + sq('Because you did not believe in me to make me holy to the eyes of the sons of Israel, therefore you will not bring this assembly to the land which I have given to them', 'Numbers', 20, 12) + '. God showed it to him from the top of the Pisgah (Deuteronomy 34:1-4).')
 Q(S('Deuteronomy 34:5-7'))
 P('Michael and the devil argued over his body (Jude 9). More than fourteen hundred years later three of the disciples saw Moses and Elijah in glory, speaking with the Lord (Luke 9:28-32).')
 SUB('H', 'Job')

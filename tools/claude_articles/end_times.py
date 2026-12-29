@@ -172,7 +172,7 @@ SUB('A', 'A King Before Him')
 P('Daniel was also told of an earlier king who did the same things. He comes out of one of the four kingdoms into which the kingdom of Javan, which is Greece, is broken (Daniel 8:21-23). He takes away the daily sacrifice and sets up an '
   'abomination (Daniel 8:11; 11:31). Darwin counts those who stood firm in his days (Daniel 11:32-35) among the believers who lived between Babylon and King Herod, '
   + DI('believers', 'ix-from-babylon-to-king-herod-luke-1-5', 'given this passage in Daniel refers to this time period') + '. But Gabriel says that the vision is ' + sq('for the time of the end', 'Daniel', 8, 17)
-  + ', and the Lord spoke of the abomination in Daniel as still to come (Matthew 24:15). So what that king did shows what the man of the sin will do.'
+  + ', and the Lord spoke of the abomination in Daniel as still to come (Matthew 24:15). Claude\'s own reading is that what that king did shows what the man of the sin will do.'
   + live('judges-to-christ', 'He and the kingdoms before him have their place in <a href="../judges-to-christ/#the-kingdoms-after-babylon">From The Judges To Christ</a>.'))
 P('The man of the sin himself comes in further on, as the king who ' + sq('shall exalt himself and magnify himself above every god', 'Daniel', 11, 36) + '. His days are the days of a distress '
   + sq('such as has not been since there was a nation until that time', 'Daniel', 12, 1) + '. That the chapter goes from the one king to the other at verse 36 is Claude\'s own reading.')
@@ -186,7 +186,7 @@ P('On that day he puts an end to the sacrifice, sets up the abomination, and sit
   + sq('from the time that the continual is taken away, and the abomination that makes desolate is set up, there shall be a thousand two hundred and ninety days', 'Daniel', 12, 11) + '.')
 P('Revelation shows what stands behind him. Satan is thrown out of heaven to the earth, ' + sq('having great fury, knowing that he has a short time', 'Revelation', 12, 12) + ', and he gives the beast '
   + sq('his power and his throne and great authority', 'Revelation', 13, 2) + '. Then ' + sq('all who dwell upon the earth will worship it, whose name has not been written in the book of the life of the lamb who has been slaughtered from the foundation of the world', 'Revelation', 13, 8) + '.')
-P('Those in Judea who heed the Lord flee at once. The woman of Revelation 12, who is Israel, is carried into the wilderness and is fed there for the three and a half years (Revelation 12:6, 14). '
+P('Those in Judea who heed the Lord flee at once. The woman of Revelation 12 is carried into the wilderness and is fed there for the three and a half years (Revelation 12:6, 14). Claude takes her to be Israel, from her crown of twelve stars (Revelation 12:1; Genesis 37:9-10). '
   'Darwin writes against a teacher who makes a parable of this,')
 Q(D('murray', 'iii-impregnation', 'In the context, Jesus is talking of literally fleeing to the mountains (Mark 13:14-19; see also Matthew 24:16-21; Zechariah 14:1-5; Revelation 12:6, 14).'))
 P('And God is the one who sends him. It does not happen behind God\'s back, and it is not something He only puts up with:')
@@ -327,7 +327,7 @@ Q(S('Revelation 19:11-16'))
 P('The armies with Him are those He took up three and a half years before, along with the dead in Christ who were raised on that day. Darwin writes of them,')
 Q(D('murray', 'iv-seventh-trumpet', ['In Revelation 19 the saints are already with Christ, already separated from the wicked and come back with Christ from heaven as part of His conquering victorious army.',
     'They are not gathered. They are already together with Him.']))
-P('It is over at once. He consumes the lawless one ' + sq('with the spirit of his mouth', '2 Thessalonians', 2, 8) + ':')
+P('He consumes the lawless one ' + sq('with the spirit of his mouth', '2 Thessalonians', 2, 8) + ':')
 Q(S('Revelation 19:19-21'))
 P('No one helps Him, and He needs no help:')
 Q(S('Isaiah 63:3-4'))
@@ -391,7 +391,7 @@ Q(S('Luke 1:32-33', keep=['Daniel 2:44; 4:3']))
 P('Those who overcame rule with Him (Revelation 2:26-27; 5:10), and the twelve sit on twelve thrones judging the twelve tribes of Israel (Matthew 19:28). Israel serves ' + sq('Yehvah their Gods, and David their king, whom I will raise up for them',
   'Jeremiah', 30, 9)[:-1] + '; see also Ezekiel 37:24-25). The nations come up to Jerusalem to be taught, and there is no war:')
 Q(S('Isaiah 2:2-4'))
-P('The curse is lifted from the animals too:')
+P('There is peace among the animals too:')
 Q(S('Isaiah 11:6-9'))
 Q(D('earlychurchfathers', 'i-clement', 'The Lord does not appoint such peace and harmony until He returns (Isaiah 11:1-9; 65:25).'))
 P('There is a temple in those days, with priests and sacrifices, and Ezekiel was shown it down to the measurements (Ezekiel 40-48). Darwin explains how we know when it is:')
@@ -410,7 +410,7 @@ P('This is not yet eternity. Those who have been raised ' + sq('neither marry no
 H('X', 'The Final Battle')
 how('final-battle', 'Satan is loose "a little time" (Revelation 20:3), and Scripture does not say how long that is. After the battle weapons are burned for seven years (Ezekiel 39:9).')
 Q(S('Revelation 20:7-10'))
-P('After a thousand years under the best King there could be, with no devil to blame, men without number follow Satan as soon as he comes to them. There is no real fight. Fire comes down and devours them. And the beast and the false prophet are still in the '
+P('After a thousand years under the best King there could be, with no devil to blame, men without number follow Satan when he is let loose. There is no real fight. Fire comes down and devours them. And the beast and the false prophet are still in the '
   'lake of fire, where they were thrown alive a thousand years before. They have not been burned up, and they never will be. In the words of the Statement of Faith,')
 Q(D('statement', 'viii-the-end', 'After a thousand year reign on the earth, a rebellion will break out against Christ, the then ruling King, but the rebels will not prevail (Revelation 20:7-10).'))
 P('John calls those nations ' + sq('the Gog and the Magog', 'Revelation', 20, 8) + ', and Ezekiel 38 and 39 are a prophecy against ' + sq('Gog, of the land of Magog', 'Ezekiel', 38, 2) + '. Asked whether these two chapters belong at the end of the '

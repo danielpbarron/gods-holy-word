@@ -79,7 +79,7 @@ P('Some put millions or billions of years between the first verse of the Bible a
 Q(D('feldick', 'i-creation', 'Genesis 1:2 is simply describing the state of the earth in the very beginning of the creation of God on that first day (Genesis 1:5).'))
 Q(D('mcgee', 'iv-additions', 'By the time God finishes His creation it is only 7 days into the existence of time.'))
 SUB('C', 'It Was Made Full Grown')
-P('Adam was a man on the day he was made, and the trees had fruit on the day they were made. So the world looked older than it was:')
+P('Adam was a man on the day he was made, and three days after the trees were made their fruit was given to him for food (Genesis 1:12, 29). So the world looked older than it was:')
 Q(D('blog4', None, 'God created a mature creation. Within six days, He completed a mature heavens and earth with animals, birds, sea creatures, etc., and a man and a woman (not babies). Even though the man and woman were only a few minutes or '
     'hours old on that 6th day, they would have appeared to be years old. So it is with the earth and the heavens (and the stars, sun and moon).'))
 SUB('D', 'The Seventh Day')
@@ -143,7 +143,7 @@ lives([('Adam', (0, 'made'), 930, 930), ('Seth', 130, 1042, 912), ('Enosh', 235,
 P('The ages of the fathers add up to the flood: 130 + 105 + 90 + 70 + 65 + 162 + 65 + 187 + 182 + 600 = 1656 (Genesis 5:3-29; 7:6).')
 P(f'Of each of them but Hanoch it is written, "and he died" ({passages.html("Genesis 5:5, 8, 11, 14, 17, 20, 27, 31; 9:29")}). It is written first of Adam:')
 Q(S('Genesis 5:5', keep=['Adam was never born']))
-P('Adam lived until Lamech, the father of Noach, was 56 years old, and Noach was born 126 years after Adam died. Methuselah lived longer than any other man in Scripture. He died in the year of the flood, and Scripture does not say whether he died in it.')
+P('Adam lived until Lamech, the father of Noach, was 56 years old, and Noach was born 126 years after Adam died. No man\'s years in Scripture are more than Methuselah\'s 969. He died in the year of the flood, and Scripture does not say whether he died in it.')
 SUB('D', 'Hanoch')
 Q(S('Genesis 5:24', keep=['Hanoch was born in 622 SC']))
 P('He was taken before the first thousand years were over, and he had already prophesied how it all ends:')
@@ -220,7 +220,7 @@ P('Many say that they built the tower for a false religion.')
 Q(D('babylonreligion', 'ii-pages-12-21', 'Scripture says no such thing (Pro. 30). The Word gives the motive: "lest we be scattered abroad upon the face of the whole earth" (Genesis 11:4 KJV).'))
 P('Nor does it say that Nimrod built it.')
 Q(D('babylonreligion', 'iii-pages-24-25', 'It explicitly says who built the city and tower: "the whole earth" (Genesis 11:1-2).'))
-P('Later in the timeline people from many lands hear the apostles ' + sq('speak in our languages the great things of God', 'Acts', 2, 11) + ', and John sees a multitude before the throne ' +
+P('Later in the timeline people from many lands say, ' + sq('we are hearing them speak in our languages the great things of God', 'Acts', 2, 11) + ', and John sees a multitude before the throne ' +
   'from every nation and tribe and people and tongue (Revelation 7:9).')
 SUB('C', 'When It Was')
 P('Scripture does not give the year, but it does say in whose days it was:')

@@ -23,7 +23,7 @@ ATC = lambda page, anchor, name: f'<a href="../../atc/{page}/#{anchor}">{name}</
 Q(darwin('Deuteronomy', 18, 20))
 
 P('Jesse Lee Peterson hosts ' + SHOW_LINK + '.' + show_note() + ' His guests change every week, but what he teaches does not. He puts the same few questions to nearly every guest and gives the same few answers, and many of them he gives as the words of God or of Christ. '
-  'In the 101 episodes transcribed for these articles, Peterson himself says something contrary to the Scripture more than 1,200 times, and about three quarters of those fall under five teachings: that God said things He never said, that Satan is the woman\'s god, that anger is always of the devil, that Jesus is not God, and that a man is born again by forgiving his mother. '
+  'In the 102 episodes transcribed for these articles, Peterson himself says something contrary to the Scripture more than 1,200 times, and about three quarters of those fall under five teachings: that God said things He never said, that Satan is the woman\'s god, that anger is always of the devil, that Jesus is not God, and that a man is born again by forgiving his mother. '
   'This article answers those and the lesser ones that go with them. The guests are answered in the articles on their own episodes. '
   'The show publishes no transcripts, so the quotations below are from Claude\'s own transcription of each episode\'s audio, and each one links to its moment in the audio.')
 
@@ -53,7 +53,7 @@ P('He also says, in ' + ep('218') + ', ' + fq('She\'s made in the man\'s image, 
 Q(darwin('Genesis', 1, 27))
 
 H('III', '"Anyone That Has Anger Is Of The Devil"')
-P('In 49 of the episodes Peterson teaches that all anger is evil. In ' + ep('371') + ':')
+P('In 50 of the episodes Peterson teaches that all anger is evil. In ' + ep('371') + ':')
 Q(fs('But anger is evil, is wicked, is of the mind and emotions, and is of the devil. Anyone that has anger is of their father, the devil.', JLP))
 P('In ' + ep('430') + ' he says, ' + fq('Because God is not an emotional God. Satan is, but not God. God is a dispassionate God. And Satan is a passionate god.', 'Because God is not an emotional God. Satan is, but not God. God is a dispassionate God. And Satan is a passionate God.') + ' And when a guest in ' + ep('291') + ' reminds him that Christ overturned the tables, he answers, ' + fq('He wasn\'t angry, he discerned.', 'He wasn\'t angry, he\'s discerned.') + ' But God is angry, and says so:')
 Q(rendering('', 'Psalms', 7, 11))
@@ -82,7 +82,7 @@ Q(darwin('John', 14, 12))
 P('That the son prays to the Father and does the Father\'s will shows that the Father and the son are two. It does not show that the son is not God. See ' + ATC('lordisaman', 'iii-distinctions-between-the-father-and-the-son', 'The Lord Is A Man of War, section III') + ' and ' + ATC('heisholygods', 'i-various-testimonies', 'He Is Holy Gods') + ', and ' + FS('calvin-robinson', 'Thus Says The Church') + ', section II.')
 
 H('V', '"Forgive Your Mother"')
-P('Peterson\'s gospel, given in 34 of the episodes, is that a man is born again when he forgives his mother. In ' + ep('365') + ':')
+P('Peterson\'s gospel, given in 35 of the episodes, is that a man is born again when he forgives his mother. In ' + ep('365') + ':')
 Q(fs('Anyone that\'s born through the woman must be born again, meaning that they must forgive and return to the father and be born of the spirit of the father.', JLP))
 P('In ' + ep('300') + ', ' + fq('God said that before you enter into the kingdom of heaven, you must go and forgive.') + ' And in ' + ep('444') + ' he presses a pastor, ' + fq('is there any way in the Bible where Jesus said, you must confess Jesus as your Lord and Savior in order to be born again?') + ' It is true that we must forgive:')
 Q(darwin('Matthew', 6, 14, 15))
@@ -137,7 +137,7 @@ Q(darwin('Romans', 9, 13))
 P('He loves those whom He hates. See ' + ATC('godhateseveryone', 'i-god-hates-sinners', 'God Hates Everyone, section I') + ' and ' + A('godislove', 'God Is Love') + '. In ' + ep('173') + ', when an atheist says the God of the Bible sends disasters, Peterson answers, ' + fq('But you got it wrong when you say that God is doing it.', 'Well, you got it wrong when you say that God is doing it.') + ' But God says, "Forming light and creating darkness, making peace and creating bad, I, Yehvah, do all these" (' + r('Isaiah', 45, 7) + ').')
 P('And Peterson teaches that it is wrong to help those who suffer. In ' + ep('472') + ':')
 Q(fs('But if we try to help them, we get in the way of their suffering and that prevents them from crying out to God, and that\'s not love.', JLP))
-P('In ' + ep('386') + ', ' + fq('God did not give us the right to feel sorry for anyone.') + ' But the Samaritan whom Christ commends "felt compassion" and "took care of him" (' + r('Luke', 10, 33) + '), and Christ said, "Go and you do likewise" (' + r('Luke', 10, 37) + '). "Weep with weeping ones" (' + r('Romans', 12, 15) + '). "He who is gracious to the poor lends to Yehvah" (' + r('Proverbs', 19, 17) + ').')
+P('In ' + ep('386') + ', ' + fq('God did not give us the right to feel sorry for anyone.') + ' But the Samaritan whom Christ commends "felt compassion" and "took care of him" (' + r('Luke', 10, 33, 'Luke 10:33-34') + '), and Christ said, "Go and you do likewise" (' + r('Luke', 10, 37) + '). "Weep with weeping ones" (' + r('Romans', 12, 15) + '). "He who is gracious to the poor lends to Yehvah" (' + r('Proverbs', 19, 17) + ').')
 
 H('XI', 'His Guests')
 import glob as _glob

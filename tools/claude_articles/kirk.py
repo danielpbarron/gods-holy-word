@@ -79,7 +79,7 @@ MCCOY = 'https://www.foxnews.com/lifestyle/who-pastor-rob-mccoy-charlie-kirks-pa
 Q(S('Matthew', 7, 21, 23))
 P('Charlie Kirk founded <a href="' + TPUSA + '">Turning Point USA</a> in 2012, when he was eighteen,' + own_note('Turning Point USA is a 501(c)(3) non-profit organization headquartered in Phoenix, Arizona. Its website says its mission is "to identify, educate, train, and organize students to promote the principles of fiscal responsibility, free markets, and limited government," and that Kirk created it "to empower generations of patriots to stand for freedom, defend liberty, and win the American culture war." It claims over 3,500 chapters in high schools and over 1,500 at colleges, and its Turning Point Faith branch works with churches and pastors. An archived copy of the website is at <a href="https://archive.is/newest/' + TPUSA + '">archive.is</a>.') + ' and in time became one of the best known Christians in America. '
   'On September 10, 2025, he was shot and killed while speaking at Utah Valley University. Since then many have asked whether he went to heaven. '
-  'Scripture says that "it is appointed to men once to die, and after this, judgment" (' + r('Hebrews', 9, 27) + '). God has told us how to tell a true faith from a false one, and to judge by what He has said is simply to believe Him. The Lord said of false prophets, "from their fruits you will know them" (' + r('Matthew', 7, 16) + '), '
+  'Scripture says that "it is appointed to men once to die, and after this, judgment" (' + r('Hebrews', 9, 27) + '). God has told us how to tell a true faith from a false one, and to judge by what He has said is simply to believe Him. The Lord said of false prophets, "from their fruit you will recognize them" (' + r('Matthew', 7, 20) + '), '
   'and the test of a man\'s faith is what he believes and teaches, measured against the word of God:')
 Q(S('2 John', 1, 9, 11))
 Q(S('Isaiah', 8, 20))
@@ -169,7 +169,7 @@ P('and then, "' + f'<a href="{frag(BOOK, "It is prophetic")}">It is prophetic.</
   '(see ' + A('adventists', 'Seventh-day Adventists', '#i-false-gospel-galatians-1-8-9') + '). Keeping a Saturday Sabbath is not itself wrong; a man may keep it or not (see ' + A('sabbath', 'The Sabbath') + '). '
   'But to hold up a false church as the example, and call what it does "prophetic," is to bless what God has cursed (' + r('Galatians', 1, 8) + '). '
   'In the same book he wrote that the Christian God is his "ultimate authority," but ' + il('not everyone who reads this book shares this belief and I deeply respect that.', BOOK, 'not everyone who reads this book') + ' '
-  'Scripture does not respect unbelief. It says, "he who does not believe God has made him a liar" (' + r('1 John', 5, 10) + ').')
+  'Scripture does not respect unbelief. It says, "He who does not believe the God has made him a liar" (' + r('1 John', 5, 10) + ').')
 
 H('VI', 'Doctrine Below Liberty')
 P('At the TPUSA Faith Pastors Summit in 2023, Kirk told the pastors that spreading Jesus was the most important thing, and then:')
