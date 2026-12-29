@@ -2300,7 +2300,7 @@ Isaiah 29:5 But the multitude of your strangers will be like fine dust,
 Isaiah 29:6 You will be visited by Yehvah of hosts
     with thunder and earthquake and great noise,
     whirlwind and storm,
-    and the flame of a devouring fire.
+    and the flame of a consuming fire.[3]
 Isaiah 29:7 And it will be like a dream, a vision of the night,
     the multitude of all the nations who fight against Ariel,
     all who fight against her and her stronghold,
@@ -2321,20 +2321,20 @@ Isaiah 29:9 Delay and wonder!
     They stagger, but not with strong drink.
 Isaiah 29:10 For Yehvah has poured out upon you a spirit of deep sleep,
     and has shut your eyes, the prophets,
-    and covered your heads, the seers.[3]
+    and covered your heads, the seers.[4]
 
-Isaiah 29:11 And the vision of all this has become to you like the words of a sealed book, which they give to one who knows how to read, saying, “Read this, please,” and he says, “I cannot, for it is sealed.”[4]
+Isaiah 29:11 And the vision of all this has become to you like the words of a sealed book, which they give to one who knows how to read, saying, “Read this, please,” and he says, “I cannot, for it is sealed.”[5]
 Isaiah 29:12 And the book is given to one who does not know how to read, saying, “Read this, please,” and he says, “I do not know how to read.”
 
 Isaiah 29:13 And my Lords said,
     “Because this people draws near with their mouth
     and honor me with their lips,
     but have removed their heart far from me,
-    and their fear of me is a commandment of men that is taught,[5]
+    and their fear of me is a commandment of men that is taught,[6]
 Isaiah 29:14 therefore, behold, I will again do a wonderful thing with this people,
     a wonder and a marvel.
     And the wisdom of their wise men will perish,
-    and the understanding of their understanding men will be hidden.”[6]
+    and the understanding of their understanding men will be hidden.”[7]
 
 Isaiah 29:15 Woe to those who go deep to hide their counsel from Yehvah,
     and their works are in the dark,
@@ -2345,7 +2345,7 @@ Isaiah 29:16 Your perversity!
     that the thing made should say of its maker,
     “He did not make me,”
     or the thing formed say of the one who formed it,
-    “He has no understanding”?[7]
+    “He has no understanding”?[8]
 
 Isaiah 29:17 Is it not yet a very little while
     and the Lebanon will be turned into a fruitful field,
@@ -2376,11 +2376,12 @@ Isaiah 29:24 And those who err in spirit will know understanding,
 Footnotes to Isaiah 29 (Claude's rendering, not Darwin Fish's):
 [1] (Isaiah 29:1) אֲרִיאֵל ('ariy'êl) “Ariel,” a name for Jerusalem, meaning “lion of God,” or “altar hearth” as in Ezekiel 43:15-16.
 [2] (Isaiah 29:4) כְּאוֹב (ke'ov) “as a medium” (KJV “as of one that hath a familiar spirit”). Darwin's footnote at Leviticus 19:31 words this line, “your voice will be as a medium from the earth.”
-[3] (Isaiah 29:10) תַּרְדֵּמָה (tardêmâh) “deep sleep,” as Genesis 2:21 (Darwin), “So Yehvah Gods caused a deep sleep to fall upon the man.” Paul joins this verse with Deuteronomy 29:4 in Romans 11:8 (Darwin), “The God gave to them a spirit of deep sleep, eyes which are not to see, and ears which are not to hear.”
-[4] (Isaiah 29:11) Written הספר; read סֵפֶר (sêpher). The written text has “the book,” the read text “a book,” that is, one who knows letters.
-[5] (Isaiah 29:13) Jesus quotes this in Matthew 15:8-9 (Darwin), “These people draw near to me with their mouth, and honor me with the lips, but their heart is far away from me. And in vain they worship me, teaching teachings, commandments of men,” following the LXX in the last line, and in Mark 7:6-7 (Darwin), “Well did Isaiah prophesy concerning you hypocrites.”
-[6] (Isaiah 29:14) Paul quotes this in 1 Corinthians 1:19, “I will destroy the wisdom of the wise, and the understanding of the understanding ones I will set aside,” following the LXX.
-[7] (Isaiah 29:16) Compare Romans 9:20 (Darwin), “The thing formed will not say to the one who forms, ‘Why did you make me this way,’ will it?”
+[3] (Isaiah 29:6) אֵשׁ אוֹכֵלָה ('êsh 'okhêlâh) “consuming fire” (KJV, YLT “devouring fire”), as Darwin has it in Exodus 24:17 and Deuteronomy 4:24. So also 30:27, 30 and 33:14.
+[4] (Isaiah 29:10) תַּרְדֵּמָה (tardêmâh) “deep sleep,” as Genesis 2:21 (Darwin), “So Yehvah Gods caused a deep sleep to fall upon the man.” Paul joins this verse with Deuteronomy 29:4 in Romans 11:8 (Darwin), “The God gave to them a spirit of deep sleep, eyes which are not to see, and ears which are not to hear.”
+[5] (Isaiah 29:11) Written הספר; read סֵפֶר (sêpher). The written text has “the book,” the read text “a book,” that is, one who knows letters.
+[6] (Isaiah 29:13) Jesus quotes this in Matthew 15:8-9 (Darwin), “These people draw near to me with their mouth, and honor me with the lips, but their heart is far away from me. And in vain they worship me, teaching teachings, commandments of men,” following the LXX in the last line, and in Mark 7:6-7 (Darwin), “Well did Isaiah prophesy concerning you hypocrites.”
+[7] (Isaiah 29:14) Paul quotes this in 1 Corinthians 1:19, “I will destroy the wisdom of the wise, and the understanding of the understanding ones I will set aside,” following the LXX.
+[8] (Isaiah 29:16) Compare Romans 9:20 (Darwin), “The thing formed will not say to the one who forms, ‘Why did you make me this way,’ will it?”
 
 === Isaiah 30 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/isaiah/30/
@@ -2497,7 +2498,7 @@ Isaiah 30:26 And the light of the moon will be like the light of the sun,
 Isaiah 30:27 Behold, the name of Yehvah comes from far away,
     burning with his anger, and heavy with smoke.
     His lips are full of indignation,
-    and his tongue is like a devouring fire.
+    and his tongue is like a consuming fire.[5]
 Isaiah 30:28 And his breath is like an overflowing stream
     that reaches up to the neck,
     to sift the nations with a sieve of worthlessness,
@@ -2510,27 +2511,28 @@ Isaiah 30:29 You will have a song
     to the Rock of Israel.
 Isaiah 30:30 And Yehvah will cause the majesty of his voice to be heard,
     and will show the descent of his arm,
-    with raging anger and the flame of a devouring fire,
+    with raging anger and the flame of a consuming fire,
     with cloudburst and storm and hailstones.
 Isaiah 30:31 For at the voice of Yehvah Assyria will be shattered.
     With a rod he will strike.
 Isaiah 30:32 And every passing of the appointed staff
     which Yehvah lays upon him
     will be with tambourines and lyres,
-    and in battles of brandishing he will fight with them.[5]
+    and in battles of brandishing he will fight with them.[6]
 Isaiah 30:33 For Topheth is arranged from of old.
     It also is prepared for the king.
     He has made it deep and wide.
     Its pyre is fire and much wood.
-    The breath of Yehvah, like a stream of brimstone, kindles it.[6]
+    The breath of Yehvah, like a stream of brimstone, kindles it.[7]
 
 Footnotes to Isaiah 30 (Claude's rendering, not Darwin Fish's):
 [1] (Isaiah 30:5) Written הבאיש; read הֹבִישׁ (hoviysh). Two forms of “will be ashamed”; the written text may mean “made to stink.”
 [2] (Isaiah 30:6) וְשָׂרָף מְעוֹפֵף (vesârâph me`ophêph) “and a flying fiery one” (KJV “fiery flying serpent”; YLT “flying saraph”), as 14:29.
 [3] (Isaiah 30:7) רַהַב הֵם שָׁבֶת (rahav hêm shâvet) “Rahab, they are sitting still” (KJV “Their strength is to sit still”; NAS “Rahab who has been exterminated”). Rahab, “arrogance,” is a name for Egypt and for the sea monster (51:9; Psalms 87:4; 89:10).
 [4] (Isaiah 30:8) לָעַד (lâ`ad) “forever” (KJV “for ever and ever”). With other vowels the same letters would be “for a witness” (YLT “for a witness unto the age”).
-[5] (Isaiah 30:32) Written בה; read בָּם (bâm). The written text has “with her,” the read text “with them.”
-[6] (Isaiah 30:33) תָּפְתֶּה (tofteh) “Topheth,” the place of burning in the valley of the sons of Hinnom, 2 Kings 23:10 (Darwin), “And he defiled the Topheth which was in valley of sons of Hinnom.” Written הוא; read הִיא (hiy'). The written text has “he,” the read text “it,” feminine.
+[5] (Isaiah 30:27) “Consuming fire” is as in 29:6; see the footnote there. So also verse 30.
+[6] (Isaiah 30:32) Written בה; read בָּם (bâm). The written text has “with her,” the read text “with them.”
+[7] (Isaiah 30:33) תָּפְתֶּה (tofteh) “Topheth,” the place of burning in the valley of the sons of Hinnom, 2 Kings 23:10 (Darwin), “And he defiled the Topheth which was in valley of sons of Hinnom.” Written הוא; read הִיא (hiy'). The written text has “he,” the read text “it,” feminine.
 
 === Isaiah 31 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/isaiah/31/
@@ -2705,7 +2707,7 @@ Isaiah 33:13 Hear, you who are far away, what I have done,
 
 Isaiah 33:14 The sinners in Zion are in dread.
     Trembling has seized the profane.
-    “Who among us can dwell with the devouring fire?
+    “Who among us can dwell with the consuming fire?[2]
     Who among us can dwell with everlasting burnings?”
 Isaiah 33:15 He who walks righteously and speaks uprightly,
     who rejects the gain of oppressions,
@@ -2750,6 +2752,7 @@ Isaiah 33:24 And the inhabitant will not say, “I am sick.”
 
 Footnotes to Isaiah 33 (Claude's rendering, not Darwin Fish's):
 [1] (Isaiah 33:7) אֶרְאֶלָּם ('er'ellâm) “their valiant ones” (so KJV; YLT “Their Ariel”), of uncertain meaning. Some connect it with Ariel (29:1).
+[2] (Isaiah 33:14) אֵשׁ אוֹכֵלָה ('êsh 'okhêlâh) “consuming fire” (so YLT; KJV “the devouring fire”), as Darwin has it in Deuteronomy 4:24, “For Yehvah your Gods is a consuming fire, a jealous God.” His footnote there says, “or ‘a fire who eats,’” and names this verse.
 
 === Isaiah 34 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/isaiah/34/
@@ -6415,15 +6418,15 @@ Jeremiah 7:27 And you will speak all these words to them, but they will not list
 Jeremiah 7:28 And you will say to them, ‘This is the nation that has not listened to the voice of Yehvah their Gods, nor received discipline. Faithfulness has perished and is cut off from their mouth.’
 
 Jeremiah 7:29 Cut off your hair and cast it away,
-    and take up a lament upon the bare heights;
+    and take up an elegy[7] upon the bare heights;
     for Yehvah has rejected and forsaken
-    the generation of his wrath.[7]
+    the generation of his wrath.[8]
 
 Jeremiah 7:30 “For the sons of Judah have done bad in my eyes,” says Yehvah. “They have set their detestable things in the house upon which my name is called, to defile it.
-Jeremiah 7:31 And they have built the high places of Topheth, which is in the valley of the son of Hinnom, to burn their sons and their daughters in the fire, which I did not command, nor did it come up upon my heart.[8]
+Jeremiah 7:31 And they have built the high places of Topheth, which is in the valley of the son of Hinnom, to burn their sons and their daughters in the fire, which I did not command, nor did it come up upon my heart.[9]
 Jeremiah 7:32 Therefore behold, days are coming,” says Yehvah, “when it will no more be called Topheth, or the valley of the son of Hinnom, but the valley of Slaughter; for they will bury in Topheth until there is no room.
-Jeremiah 7:33 And the carcasses of this people will be food for the birds of the heavens and for the beasts of the earth, and no one will frighten them away.[9]
-Jeremiah 7:34 And I will cause to cease from the cities of Judah and from the streets of Jerusalem the voice of joy and the voice of gladness, the voice of the bridegroom and the voice of the bride; for the land will become a waste.[10]
+Jeremiah 7:33 And the carcasses of this people will be food for the birds of the heavens and for the beasts of the earth, and no one will frighten them away.[10]
+Jeremiah 7:34 And I will cause to cease from the cities of Judah and from the streets of Jerusalem the voice of joy and the voice of gladness, the voice of the bridegroom and the voice of the bride; for the land will become a waste.[11]
 
 Footnotes to Jeremiah 7 (Claude's rendering, not Darwin Fish's):
 [1] (Jeremiah 7:9) Five of the ten words broken in one breath: Exodus 20:3, 7, 13-15.
@@ -6432,16 +6435,17 @@ Footnotes to Jeremiah 7 (Claude's rendering, not Darwin Fish's):
 [4] (Jeremiah 7:18) מְלֶכֶת הַשָּׁמַיִם (melekhet hashâmayim) “the queen of the heavens,” a goddess (44:17-19, 25). The pointing may hint at מְלֶאכֶת (mele'khet) “the work,” to avoid the word queen.
 [5] (Jeremiah 7:22) Written הוציא, “the bringing out”; read הוֹצִיאִי (hotsiy'iy) “my bringing out,” that is, “I brought out.” The first command at Sinai was obedience (Exodus 19:5), before the laws of sacrifice. Compare 1 Samuel 15:22 and Hosea 6:6.
 [6] (Jeremiah 7:23) Leviticus 26:12 (Darwin), “And I will walk in your midst and be your Gods, and you will be my people.”
-[7] (Jeremiah 7:29) נִזְרֵךְ (nizrêkh) “your crown” (KJV “thine hair”; YLT “thy crown”), the hair of the Nazirite's separation (Numbers 6:5).
-[8] (Jeremiah 7:31) 2 Kings 23:10 (Darwin), “And he defiled the Topheth which was in valley of sons of Hinnom, so that no man might cause his son or daughter to pass through in the fire to the Molech.” This valley gave its name to Gehenna, Darwin's “hell fire” in Matthew 5:22.
-[9] (Jeremiah 7:33) Deuteronomy 28:26.
-[10] (Jeremiah 7:34) Repeated in 16:9 and 25:10, and reversed in 33:11. Compare Revelation 18:23.
+[7] (Jeremiah 7:29) קִינָה (qiynâh) “elegy” (KJV “a lamentation”), as Darwin has it in 2 Samuel 1:17, “And David recited this elegy over Saul.” His footnote there names this verse and 9:10, 20.
+[8] (Jeremiah 7:29) נִזְרֵךְ (nizrêkh) “your crown” (KJV “thine hair”; YLT “thy crown”), the hair of the Nazirite's separation (Numbers 6:5).
+[9] (Jeremiah 7:31) 2 Kings 23:10 (Darwin), “And he defiled the Topheth which was in valley of sons of Hinnom, so that no man might cause his son or daughter to pass through in the fire to the Molech.” This valley gave its name to Gehenna, Darwin's “hell fire” in Matthew 5:22.
+[10] (Jeremiah 7:33) Deuteronomy 28:26.
+[11] (Jeremiah 7:34) Repeated in 16:9 and 25:10, and reversed in 33:11. Compare Revelation 18:23.
 
 === Jeremiah 8 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/jeremiah/8/
 
 Jeremiah 8:1 “At that time,” says Yehvah, “they will bring out the bones of the kings of Judah, and the bones of its princes, and the bones of the priests, and the bones of the prophets, and the bones of the inhabitants of Jerusalem, from their graves.[1]
-Jeremiah 8:2 And they will spread them before the sun and the moon and all the host of the heavens, which they have loved and which they have served and after which they have walked and which they have sought and to which they have bowed down. They will not be gathered or buried; they will be dung upon the face of the ground.[2]
+Jeremiah 8:2 And they will spread them before the sun and the moon and all the host of the heavens, which they have loved and which they have served and after which they have walked and which they have sought and to which they have bowed down. They will not be gathered or buried; they will be manure[2] upon the face of the ground.[3]
 Jeremiah 8:3 And death will be chosen rather than life by all the remnant of those who remain of this bad family, who remain in all the places where I have driven them,” says Yehvah of hosts.
 
 Jeremiah 8:4 “And you will say to them, ‘Thus says Yehvah:
@@ -6457,13 +6461,13 @@ Jeremiah 8:6 I listened and heard;
     No man repents of his bad,
     saying, ‘What have I done?’
     Everyone turns to his own course,
-    like a horse rushing into battle.[3]
+    like a horse rushing into battle.[4]
 Jeremiah 8:7 Even the stork in the heavens
     knows her appointed times,
     and the turtledove and the swift and the crane
     keep the time of their coming;
     but my people do not know
-    the judgment of Yehvah.[4]
+    the judgment of Yehvah.[5]
 
 Jeremiah 8:8 How can you say, ‘We are wise,
     and Yehvah's law is with us’?
@@ -6472,7 +6476,7 @@ Jeremiah 8:8 How can you say, ‘We are wise,
 Jeremiah 8:9 The wise men are ashamed,
     they are dismayed and taken.
     Behold, they have rejected Yehvah's word,
-    so what wisdom do they have?[5]
+    so what wisdom do they have?[6]
 Jeremiah 8:10 Therefore I will give their women to others,
     and their fields to those who will inherit them;
     because from the least even to the greatest,
@@ -6487,13 +6491,13 @@ Jeremiah 8:12 Were they ashamed when they had done abomination?
     nor did they know how to blush.
     Therefore they will fall among those who fall;
     in the time of their visitation they will stumble,”
-    says Yehvah.[6]
+    says Yehvah.[7]
 
 Jeremiah 8:13 “I will surely gather them,” says Yehvah.
     “There will be no grapes on the vine,
     nor figs on the fig tree,
     and the leaf will wither;
-    and what I have given them will pass away from them.”’”[7]
+    and what I have given them will pass away from them.”’”[8]
 
 Jeremiah 8:14 “Why do we sit still?
     Gather yourselves,
@@ -6501,7 +6505,7 @@ Jeremiah 8:14 “Why do we sit still?
     and let us be silent there.
     For Yehvah our Gods has put us to silence
     and given us water of poison to drink,
-    because we have sinned against Yehvah.[8]
+    because we have sinned against Yehvah.[9]
 Jeremiah 8:15 We looked for peace, but no good came;
     for a time of healing, and behold, terror!
 Jeremiah 8:16 The snorting of his horses is heard from Dan.
@@ -6512,7 +6516,7 @@ Jeremiah 8:16 The snorting of his horses is heard from Dan.
 Jeremiah 8:17 “For behold, I am sending serpents among you,
     adders which cannot be charmed,
     and they will bite you,”
-    says Yehvah.[9]
+    says Yehvah.[10]
 
 Jeremiah 8:18 Oh my comfort in sorrow!
     My heart is faint upon me.
@@ -6521,7 +6525,7 @@ Jeremiah 8:19 Behold, the voice of the cry of the daughter of my people
     “Is not Yehvah in Zion?
     Is not her King in her?”
     “Why have they provoked me with their carved images,
-    with foreign vanities?”[10]
+    with foreign vanities?”[11]
 Jeremiah 8:20 “The harvest is past,
     the summer is ended,
     and we are not saved!”
@@ -6530,20 +6534,21 @@ Jeremiah 8:21 For the breach of the daughter of my people I am broken.
 Jeremiah 8:22 Is there no balm in Gilead?
     Is there no physician there?
     Why then has the health of the daughter of my people
-    not come up?[11]
+    not come up?[12]
 
 Footnotes to Jeremiah 8 (Claude's rendering, not Darwin Fish's):
 [1] (Jeremiah 8:1) Written ויציאו; read יוֹצִיאוּ (yotsiy'u), “and they will bring out” against “they will bring out.”
-[2] (Jeremiah 8:2) Compare 2 Kings 23:5 and 23:16, where Josiahu burned bones from the graves on the altar at Bethel.
-[3] (Jeremiah 8:6) Written במרצותם; read בִּמְרוּצָתָם (bimrutsâtâm), two spellings of “in their course.”
-[4] (Jeremiah 8:7) “Stork,” Darwin's word in Leviticus 11:19, “and the stork, the heron.” Written וסוס; read וְסִיס (vesiys), two spellings of “swift.” Compare Isaiah 1:3.
-[5] (Jeremiah 8:9) Compare Matthew 23:13 and 1 Corinthians 1:20, “Where is a wise one? Where is a scribe?”
-[6] (Jeremiah 8:12) Verses 10-12 repeat 6:12-15.
-[7] (Jeremiah 8:13) Compare Matthew 21:19 and Luke 13:6-9, the fig tree without fruit. The last line is difficult; the LXX lacks it.
-[8] (Jeremiah 8:14) מֵי רֹאשׁ (mêy ro'sh) “water of poison” (KJV, YLT “water of gall”), Darwin's “poison” in Deuteronomy 29:18, “a root bearing poison and wormwood.” Also 9:15 and 23:15.
-[9] (Jeremiah 8:17) נְחָשִׁים (nechâshiym) “serpents,” as in Numbers 21:6 (Darwin), “the fiery snakes, and they bit the people.” Compare Psalm 58:4-5.
-[10] (Jeremiah 8:19) בְּהַבְלֵי נֵכָר (behavlêy nêkhâr) “with foreign vanities.” Compare Deuteronomy 32:21 (Darwin), “They have provoked me with their vain things.”
-[11] (Jeremiah 8:22) Gilead's balm, as in Genesis 37:25 (Darwin), “a caravan of Ishmaelites was coming from Gilead with their camels carrying spices and balm and myrrh.” Compare 46:11.
+[2] (Jeremiah 8:2) דֹמֶן (domen) “manure” (KJV, YLT “dung”), as Darwin has it in 2 Kings 9:37, “And Jezebel's corpse shall be as manure on the face of the field.” His footnote there names this verse; 9:22; 16:4 and 25:33.
+[3] (Jeremiah 8:2) Compare 2 Kings 23:5 and 23:16, where Josiahu burned bones from the graves on the altar at Bethel.
+[4] (Jeremiah 8:6) Written במרצותם; read בִּמְרוּצָתָם (bimrutsâtâm), two spellings of “in their course.”
+[5] (Jeremiah 8:7) “Stork,” Darwin's word in Leviticus 11:19, “and the stork, the heron.” Written וסוס; read וְסִיס (vesiys), two spellings of “swift.” Compare Isaiah 1:3.
+[6] (Jeremiah 8:9) Compare Matthew 23:13 and 1 Corinthians 1:20, “Where is a wise one? Where is a scribe?”
+[7] (Jeremiah 8:12) Verses 10-12 repeat 6:12-15.
+[8] (Jeremiah 8:13) Compare Matthew 21:19 and Luke 13:6-9, the fig tree without fruit. The last line is difficult; the LXX lacks it.
+[9] (Jeremiah 8:14) מֵי רֹאשׁ (mêy ro'sh) “water of poison” (KJV, YLT “water of gall”), Darwin's “poison” in Deuteronomy 29:18, “a root bearing poison and wormwood.” Also 9:15 and 23:15.
+[10] (Jeremiah 8:17) נְחָשִׁים (nechâshiym) “serpents,” as in Numbers 21:6 (Darwin), “the fiery snakes, and they bit the people.” Compare Psalm 58:4-5.
+[11] (Jeremiah 8:19) בְּהַבְלֵי נֵכָר (behavlêy nêkhâr) “with foreign vanities.” Compare Deuteronomy 32:21 (Darwin), “They have provoked me with their vain things.”
+[12] (Jeremiah 8:22) Gilead's balm, as in Genesis 37:25 (Darwin), “a caravan of Ishmaelites was coming from Gilead with their camels carrying spices and balm and myrrh.” Compare 46:11.
 
 === Jeremiah 9 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/jeremiah/9/
@@ -6589,24 +6594,24 @@ Jeremiah 9:9 [1] Will I not visit them for these things?” says Yehvah.
     on such a nation as this?”
 
 Jeremiah 9:10 [1] For the mountains I will take up weeping and wailing,
-    and for the pastures of the wilderness a lament,
+    and for the pastures of the wilderness an elegy,[5]
     because they are burned up, so that no one passes through,
     and they do not hear the sound of the cattle.
     Both the birds of the heavens and the beasts
     have fled; they are gone.
 Jeremiah 9:11 [1] “And I will make Jerusalem heaps,
-    a dwelling of jackals,[5]
+    a dwelling of jackals,[6]
     and I will make the cities of Judah a desolation,
     without inhabitant.”
 
 Jeremiah 9:12 [1] Who is the wise man who may understand this? And who is he to whom the mouth of Yehvah has spoken, that he may declare it? Why has the land perished and been burned up like a wilderness, so that no one passes through?
 Jeremiah 9:13 [1] And Yehvah said, “Because they have forsaken my law which I set before them, and have not listened to my voice, nor walked in it,
 Jeremiah 9:14 [1] but they have walked after the stubbornness of their own heart and after the Baals, which their fathers taught them,”
-Jeremiah 9:15 [1] therefore thus says Yehvah of hosts, Gods of Israel: “Behold, I will feed them, this people, with wormwood, and give them water of poison to drink.[6]
+Jeremiah 9:15 [1] therefore thus says Yehvah of hosts, Gods of Israel: “Behold, I will feed them, this people, with wormwood, and give them water of poison to drink.[7]
 Jeremiah 9:16 [1] And I will scatter them among the nations whom neither they nor their fathers have known. And I will send the sword after them until I have consumed them.”
 
 Jeremiah 9:17 [1] Thus says Yehvah of hosts:
-    “Consider, and call for the mourning women,
+    “Consider, and call for the women who recite,[8]
     that they may come;
     and send for the skillful women,
     that they may come.
@@ -6622,14 +6627,14 @@ Jeremiah 9:19 [1] For a voice of wailing is heard from Zion:
 Jeremiah 9:20 [1] Yet hear Yehvah's word, you women,
     and let your ear receive the word of his mouth;
     teach your daughters wailing,
-    and each one her neighbor a lament.
+    and each one her neighbor an elegy.
 Jeremiah 9:21 [1] For death has come up through our windows,
     it has entered our palaces,
     to cut off the child from the street,
     the young men from the open places.
 Jeremiah 9:22 [1] Speak, “Thus says Yehvah:
     ‘The carcass of man will fall
-    like dung upon the face of the field,
+    like manure[9] upon the face of the field,
     and like a sheaf after the reaper,
     and no one will gather them.’”
 
@@ -6642,20 +6647,23 @@ Jeremiah 9:24 [1] but let him who glories glory in this,
     that I am Yehvah, doing kindness,
     judgment, and righteousness in the earth.
     For in these I delight,”
-    says Yehvah.[7]
+    says Yehvah.[10]
 
 Jeremiah 9:25 [1] “Behold, days are coming,” says Yehvah, “when I will visit upon all who are circumcised with the uncircumcised:
-Jeremiah 9:26 [1] upon Egypt, and upon Judah, and upon Edom, and upon the sons of Ammon, and upon Moab, and upon all who clip the corners of their hair, who dwell in the wilderness. For all the nations are uncircumcised, and all the house of Israel are uncircumcised in heart.”[8]
+Jeremiah 9:26 [1] upon Egypt, and upon Judah, and upon Edom, and upon the sons of Ammon, and upon Moab, and upon all who clip the corners of their hair, who dwell in the wilderness. For all the nations are uncircumcised, and all the house of Israel are uncircumcised in heart.”[11]
 
 Footnotes to Jeremiah 9 (Claude's rendering, not Darwin Fish's):
 [1] (Jeremiah 9:1-26) The Hebrew text numbers 9:1 through 9:26 differently: 9:1 is 8:23, and 9:2-26 are 9:1-25. The numbers agree again at 10:1.
 [2] (Jeremiah 9:2) עֲצֶרֶת (`atseret). Darwin's footnote at Numbers 29:35 says that this verse has “assembly” in the KJV, “but should be ‘sacred assembly.’”
 [3] (Jeremiah 9:4) עָקוֹב יַעְקֹב (`âqov ya`qov) “will utterly supplant,” the name Jacob. Genesis 27:36 (Darwin), “Is indeed his name called Jacob? And he has supplanted me these two times.”
 [4] (Jeremiah 9:8) Written שוחט; read שָׁחוּט (shâchut), “slaughtering” against “slaughtered,” that is, a deadly or sharpened arrow.
-[5] (Jeremiah 9:11) “Jackals” (so NAS; KJV, YLT “dragons”) is תַּנִּים (tanniym). So also in 10:22, 14:6, 49:33, and 51:37.
-[6] (Jeremiah 9:15) Deuteronomy 29:18 (Darwin), “a root bearing poison and wormwood.” Compare 23:15 and Revelation 8:11.
-[7] (Jeremiah 9:24) Paul quotes this in 1 Corinthians 1:31, “The one who boasts, let him boast in the Lord,” and 2 Corinthians 10:17.
-[8] (Jeremiah 9:26) The cut corners were forbidden to Israel in Leviticus 19:27 (Darwin), “You shall not go around the side of your head.” Compare Romans 2:29 (Darwin), “a circumcision of heart, in spirit, not in letter.”
+[5] (Jeremiah 9:10) “Elegy” is as in 7:29; see the footnote there. So also verse 20.
+[6] (Jeremiah 9:11) “Jackals” (so NAS; KJV, YLT “dragons”) is תַּנִּים (tanniym). So also in 10:22, 14:6, 49:33, and 51:37.
+[7] (Jeremiah 9:15) Deuteronomy 29:18 (Darwin), “a root bearing poison and wormwood.” Compare 23:15 and Revelation 8:11.
+[8] (Jeremiah 9:17) מְקוֹנְנוֹת (meqonenot) “women who recite” (KJV “the mourning women”), from the root of “elegy” (verses 10 and 20). Darwin has the verb as “recited” in 2 Samuel 1:17, “And David recited this elegy over Saul.”
+[9] (Jeremiah 9:22) “Manure” is as in 8:2; see the footnote there.
+[10] (Jeremiah 9:24) Paul quotes this in 1 Corinthians 1:31, “The one who boasts, let him boast in the Lord,” and 2 Corinthians 10:17.
+[11] (Jeremiah 9:26) The cut corners were forbidden to Israel in Leviticus 19:27 (Darwin), “You shall not go around the side of your head.” Compare Romans 2:29 (Darwin), “a circumcision of heart, in spirit, not in letter.”
 
 === Jeremiah 10 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/jeremiah/10/
@@ -7201,10 +7209,10 @@ Web page: https://holygods.org/jeremiah/16/
 Jeremiah 16:1 And Yehvah's word came to me, saying,
 Jeremiah 16:2 “You will not take a woman for yourself, nor will you have sons or daughters in this place.”[1]
 Jeremiah 16:3 For thus says Yehvah concerning the sons and the daughters who are born in this place, and concerning their mothers who bore them, and concerning their fathers who begot them in this land:
-Jeremiah 16:4 “They will die of deadly diseases. They will not be lamented, nor will they be buried; they will be dung upon the face of the ground. And they will be consumed by the sword and by famine, and their carcasses will be food for the birds of the heavens and for the beasts of the earth.”
+Jeremiah 16:4 “They will die of deadly diseases. They will not be lamented, nor will they be buried; they will be manure[2] upon the face of the ground. And they will be consumed by the sword and by famine, and their carcasses will be food for the birds of the heavens and for the beasts of the earth.”
 Jeremiah 16:5 For thus says Yehvah: “Do not enter the house of mourning, nor go to lament or grieve for them; for I have taken away my peace from this people,” says Yehvah, “the kindness and the compassion.
-Jeremiah 16:6 Both the great and the small will die in this land. They will not be buried, nor will men lament for them, nor cut themselves, nor make themselves bald for them.[2]
-Jeremiah 16:7 Nor will men break bread for them in mourning,[3] to comfort him for the dead; nor will they give them the cup of comfort to drink for his father or for his mother.
+Jeremiah 16:6 Both the great and the small will die in this land. They will not be buried, nor will men lament for them, nor cut themselves, nor make themselves bald for them.[3]
+Jeremiah 16:7 Nor will men break bread for them in mourning,[4] to comfort him for the dead; nor will they give them the cup of comfort to drink for his father or for his mother.
 Jeremiah 16:8 And you will not enter the house of feasting to sit with them, to eat and to drink.”
 Jeremiah 16:9 For thus says Yehvah of hosts, Gods of Israel: “Behold, I will cause to cease from this place, before your eyes and in your days, the voice of joy and the voice of gladness, the voice of the bridegroom and the voice of the bride.
 
@@ -7214,11 +7222,11 @@ Jeremiah 16:12 And you have done worse than your fathers, for behold, you walk, 
 Jeremiah 16:13 Therefore I will cast you from upon this land upon the land that you do not know, neither you nor your fathers; and there you will serve other gods day and night, for I will not show you favor.’
 
 Jeremiah 16:14 “Therefore behold, days are coming,” says Yehvah, “when it will no more be said, ‘Yehvah lives, who brought up the sons of Israel from the land of Egypt,’
-Jeremiah 16:15 but, ‘Yehvah lives, who brought up the sons of Israel from the land of the north and from all the lands where he had driven them.’ For I will bring them back upon their land which I gave to their fathers.[4]
+Jeremiah 16:15 but, ‘Yehvah lives, who brought up the sons of Israel from the land of the north and from all the lands where he had driven them.’ For I will bring them back upon their land which I gave to their fathers.[5]
 
-Jeremiah 16:16 “Behold, I will send for many fishermen,” says Yehvah, “and they will fish them; and afterward I will send for many hunters, and they will hunt them from upon every mountain and from upon every hill and from the clefts of the rocks.[5]
+Jeremiah 16:16 “Behold, I will send for many fishermen,” says Yehvah, “and they will fish them; and afterward I will send for many hunters, and they will hunt them from upon every mountain and from upon every hill and from the clefts of the rocks.[6]
 Jeremiah 16:17 For my eyes are upon all their ways; they are not hidden from my face, nor is their iniquity concealed from my eyes.
-Jeremiah 16:18 And first I will repay double for their iniquity and their sin, because they have defiled my land; they have filled my inheritance with the carcasses of their detestable things and their abominations.”[6]
+Jeremiah 16:18 And first I will repay double for their iniquity and their sin, because they have defiled my land; they have filled my inheritance with the carcasses of their detestable things and their abominations.”[7]
 
 Jeremiah 16:19 Yehvah, my strength and my stronghold,
     and my refuge in the day of distress,
@@ -7227,21 +7235,22 @@ Jeremiah 16:19 Yehvah, my strength and my stronghold,
     “Surely our fathers have inherited falsehood,
     vanity, and there is no profit in them.”
 Jeremiah 16:20 Will a man make gods for himself,
-    which are not Gods?[7]
+    which are not Gods?[8]
 Jeremiah 16:21 “Therefore behold, I will make them know,
     this once I will make them know
     my hand and my might;
-    and they will know that my name is Yehvah.”[8]
+    and they will know that my name is Yehvah.”[9]
 
 Footnotes to Jeremiah 16 (Claude's rendering, not Darwin Fish's):
 [1] (Jeremiah 16:2) Jeremiahu's single life was itself a sign of the coming distress. Compare 1 Corinthians 7:26, “because of the present necessity.”
-[2] (Jeremiah 16:6) Things forbidden in Deuteronomy 14:1 (Darwin), “You shall not cut yourselves, and you shall not put baldness between your eyes for the dead.”
-[3] (Jeremiah 16:7) “Bread” is supplied (KJV “Neither shall men tear themselves for them in mourning”; YLT “Nor do they deal out to them for mourning”).
-[4] (Jeremiah 16:15) Verses 14-15 are repeated in 23:7-8.
-[5] (Jeremiah 16:16) Written לדוגים; read לְדַיָּגִים (ledayyâgiym), two spellings of “fishermen.” Compare Mark 1:17 (Darwin), “I will make you to be fishermen of men,” though here the fishermen and hunters bring judgment.
-[6] (Jeremiah 16:18) Compare Isaiah 40:2 and Revelation 18:6.
-[7] (Jeremiah 16:20) As at 2:11, the same אֱלֹהִים ('elohiym) is the idols and the true Gods. Compare Acts 19:26 (Darwin), “Those made by hands are not Gods.”
-[8] (Jeremiah 16:21) Compare Exodus 6:3 (Darwin), “by my name Yehvah I was not known to them.”
+[2] (Jeremiah 16:4) “Manure” is as in 8:2; see the footnote there.
+[3] (Jeremiah 16:6) Things forbidden in Deuteronomy 14:1 (Darwin), “You shall not cut yourselves, and you shall not put baldness between your eyes for the dead.”
+[4] (Jeremiah 16:7) “Bread” is supplied (KJV “Neither shall men tear themselves for them in mourning”; YLT “Nor do they deal out to them for mourning”).
+[5] (Jeremiah 16:15) Verses 14-15 are repeated in 23:7-8.
+[6] (Jeremiah 16:16) Written לדוגים; read לְדַיָּגִים (ledayyâgiym), two spellings of “fishermen.” Compare Mark 1:17 (Darwin), “I will make you to be fishermen of men,” though here the fishermen and hunters bring judgment.
+[7] (Jeremiah 16:18) Compare Isaiah 40:2 and Revelation 18:6.
+[8] (Jeremiah 16:20) As at 2:11, the same אֱלֹהִים ('elohiym) is the idols and the true Gods. Compare Acts 19:26 (Darwin), “Those made by hands are not Gods.”
+[9] (Jeremiah 16:21) Compare Exodus 6:3 (Darwin), “by my name Yehvah I was not known to them.”
 
 === Jeremiah 17 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/jeremiah/17/
@@ -7879,7 +7888,7 @@ Jeremiah 25:32 Thus says Yehvah of hosts:
     and a great whirlwind will be raised up
     from the farthest parts of the earth.
 
-Jeremiah 25:33 “And the slain of Yehvah will be in that day from one end of the earth even to the other end of the earth. They will not be lamented, or gathered, or buried; they will become dung upon the face of the ground.
+Jeremiah 25:33 “And the slain of Yehvah will be in that day from one end of the earth even to the other end of the earth. They will not be lamented, or gathered, or buried; they will become manure[15] upon the face of the ground.
 
 Jeremiah 25:34 “Wail, shepherds, and cry!
     Roll about,
@@ -7896,7 +7905,7 @@ Jeremiah 25:37 And the peaceful folds are cut down
 Jeremiah 25:38 He has left his lair like the young lion;
     for their land is a desolation
     because of the fierceness of the oppressor,
-    and because of his fierce anger.”[15]
+    and because of his fierce anger.”[16]
 
 Footnotes to Jeremiah 25 (Claude's rendering, not Darwin Fish's):
 [1] (Jeremiah 25:1) About 605 B.C., the year of Carchemish (46:2) and of Daniel's exile (Daniel 1:1).
@@ -7913,7 +7922,8 @@ Footnotes to Jeremiah 25 (Claude's rendering, not Darwin Fish's):
 [12] (Jeremiah 25:26) שֵׁשַׁךְ (shêshakh) “Sheshach” is Babel written in a cipher (atbash) that exchanges the letters of the alphabet from both ends, as 51:41 shows: “How Sheshach is taken ... How Babel has become a desolation.” The LXX lacks the line.
 [13] (Jeremiah 25:29) Compare 1 Peter 4:17, “it is the time for the judgment to begin from the house of the God.”
 [14] (Jeremiah 25:30) Compare Amos 1:2 and Joel 3:16. The grape treaders' shout, also 48:33, is the image of Isaiah 63:3 and Revelation 14:19-20.
-[15] (Jeremiah 25:38) הַיּוֹנָה (hayyonâh) “the oppressor” (so KJV; NAS “the oppressing sword”), or “the dove”; many manuscripts and the LXX read “the sword,” as in 46:16 and 50:16.
+[15] (Jeremiah 25:33) “Manure” is as in 8:2; see the footnote there.
+[16] (Jeremiah 25:38) הַיּוֹנָה (hayyonâh) “the oppressor” (so KJV; NAS “the oppressing sword”), or “the dove”; many manuscripts and the LXX read “the sword,” as in 46:16 and 50:16.
 
 === Jeremiah 26 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/jeremiah/26/
@@ -10091,7 +10101,7 @@ Web page: https://holygods.org/lamentations/
 Title: Lamentations[1]
 
 Footnotes to the title of Lamentations (Claude's rendering, not Darwin Fish's):
-[1] This is the English title, from the LXX and Vulgate, “Lamentations” (Greek Θρῆνοι, thrênoi, “dirges”). The Hebrew name is the book's first word, אֵיכָה ('êykhâh) “How!,” the cry that opens a dirge (also 2:1 and 4:1). The book names no author. The LXX opens it, “And it came to pass, after Israel was taken captive and Jerusalem laid waste, Jeremiah sat weeping and lamented this lament over Jerusalem, and said,” and 2 Chronicles 35:25 says that Jeremiah lamented for Josiahu.
+[1] This is the English title, from the LXX and Vulgate, “Lamentations” (Greek Θρῆνοι, thrênoi, “dirges”). The Hebrew name is the book's first word, אֵיכָה ('êykhâh) “How!,” the cry that opens a dirge (also 2:1 and 4:1). The book names no author. The LXX opens it, “And it came to pass, after Israel was taken captive and Jerusalem laid waste, Jeremiah sat weeping and lamented this lament over Jerusalem, and said,” and 2 Chronicles 35:25 says that Jeremiah “recited over Josiahu.”
 
 Introduction to Claude's rendering of Lamentations:
 
@@ -10850,7 +10860,7 @@ Introduction to Claude's rendering of Ezekiel:
 How this rendering was made
 
 **Hebrew text.** The Masoretic text as found in the Westminster Leningrad Codex (the Leningrad text that underlies the BHS), with the written (ketiv) and read (qere) forms noted in the footnotes as Darwin does (“Written … ; read …”). Darwin's Preface names the BHS, Leningrad and Ginsburg editions; the Ginsburg readings were not available to check here.
-**Darwin's own wording.** Ezekiel is mostly prose, with poetic laments and oracles (for example chapters 19, 27, 28 and 32) set out in lines. It is not quoted directly in Matthew through Romans, but its shepherd chapter (34) lies behind John 10, its new heart and new spirit (36:25-27) behind John 3:5, and its temple river (47) behind John 7:38; Darwin's wording of those passages is given in the footnotes. Its laws for priests and offerings (chapters 40-48) and its many echoes of Leviticus are compared with Darwin's Leviticus and Numbers. The Hebrew text of Ezekiel is often difficult, and the Greek (LXX) is shorter in places; larger differences are noted. The names of God are kept apart as in his translation: יְהוָה “Yehvah”; אֲדֹנָי יְהוִה “Lords Yehvih” (as Darwin's 2 Samuel 7:18); אֱלֹהִים “Gods”; אֵל “God”; שַׁדַּי “Almighty.” Ezekiel is called בֶּן אָדָם (ben 'âdâm) “son of man”; Darwin writes “son of Adam” for the same words in Numbers 23:19.
+**Darwin's own wording.** Ezekiel is mostly prose, with poetic elegies and oracles (for example chapters 19, 27, 28 and 32) set out in lines. It is not quoted directly in Matthew through Romans, but its shepherd chapter (34) lies behind John 10, its new heart and new spirit (36:25-27) behind John 3:5, and its temple river (47) behind John 7:38; Darwin's wording of those passages is given in the footnotes. Its laws for priests and offerings (chapters 40-48) and its many echoes of Leviticus are compared with Darwin's Leviticus and Numbers. The Hebrew text of Ezekiel is often difficult, and the Greek (LXX) is shorter in places; larger differences are noted. The names of God are kept apart as in his translation: יְהוָה “Yehvah”; אֲדֹנָי יְהוִה “Lords Yehvih” (as Darwin's 2 Samuel 7:18); אֱלֹהִים “Gods”; אֵל “God”; שַׁדַּי “Almighty.” Ezekiel is called בֶּן אָדָם (ben 'âdâm) “son of man”; Darwin writes “son of Adam” for the same words in Numbers 23:19.
 **Set renderings from *God's Holy Word*.** אֱלֹהִים ('elohiym) is “Gods” when it refers to the true God and “gods” for false gods; יְהוָה is “Yehvah”; אֲדֹנָי יְהוִה is “Lords Yehvih”; יְהוָה צְבָאוֹת is “Yehvah of hosts”; חֶסֶד (chesed) is “kindness”; אִשָּׁה ('ishâh) is “woman” where others have “wife”; “begot” for the verb ילד (yâlad). Pronouns for God are not capitalized. The word order of the Hebrew is kept where English allows.
 **Names.** Names are spelled as they have been handed down in English Bibles, and as Darwin spells them (e.g. Hilkiahu, Hezekiahu, Josiahu where the Hebrew has the longer ‑yâhu ending). A name gets a footnote the first time it appears in Scripture, with the Hebrew, a transliteration, and where else it is found. Names already footnoted in Genesis through 2 Kings (Darwin) or in 1 Chronicles through Lamentations (this series) are not footnoted again.
 **Lists of where a word is found** in the footnotes were generated from the whole Hebrew Old Testament, with English chapter and verse and the Hebrew verse given as (H…) where the two differ.
@@ -10921,7 +10931,7 @@ Ezekiel 2:6 And you, son of man, do not be afraid of them, and do not be afraid 
 Ezekiel 2:7 And you shall speak my words to them, whether they hear or whether they refuse, for they are rebellious.
 Ezekiel 2:8 And you, son of man, hear what I speak to you. Do not be rebellious like the rebellious house. Open your mouth and eat what I give you.”
 Ezekiel 2:9 And I looked, and behold, a hand was sent out to me, and behold, in it was the scroll of a book.
-Ezekiel 2:10 And he spread it out before me; and it was written on the front and on the back, and there was written on it laments and mourning and woe.[6]
+Ezekiel 2:10 And he spread it out before me; and it was written on the front and on the back, and there was written on it elegies[6] and mourning and woe.[7]
 
 Footnotes to Ezekiel 2 (Claude's rendering, not Darwin Fish's):
 [1] (Ezekiel 2:1) בֶּן אָדָם (ben 'âdâm) “son of man,” Yehvah's name for Ezekiel throughout the book, word for word “son of Adam,” as Darwin renders the same words in Numbers 23:19, “God is not a man that he should lie, nor a son of Adam that he should repent.” Compare Daniel 8:17.
@@ -10929,7 +10939,8 @@ Footnotes to Ezekiel 2 (Claude's rendering, not Darwin Fish's):
 [3] (Ezekiel 2:4) אֲדֹנָי יְהוִה ('adonây yehvih) “Lords Yehvih” (KJV, NAS “the Lord GOD”; YLT “the Lord Jehovah”), as 2 Samuel 7:18 (Darwin), “Who am I, Lords Yehvih.” Yehvih is written with the vowels of אֱלֹהִים after אֲדֹנָי. The name is found in Ezekiel more than in all the rest of Scripture together.
 [4] (Ezekiel 2:5) Compare Matthew 13:15 (Darwin), “and the ears, they hardly heard.”
 [5] (Ezekiel 2:6) Compare Luke 10:19 (Darwin), “Behold, I give to you the authority of which to trample on snakes and scorpions.”
-[6] (Ezekiel 2:10) Compare Revelation 5:1.
+[6] (Ezekiel 2:10) קִנִים (qiniym) “elegies” (KJV, YLT “lamentations”), the word that Darwin has as “elegy” in 2 Samuel 1:17, “And David recited this elegy over Saul.” His footnote there names this verse; 19:1, 14; 26:17; 27:2, 32; 28:12 and 32:2, 16.
+[7] (Ezekiel 2:10) Compare Revelation 5:1.
 
 === Ezekiel 3 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ezekiel/3/
@@ -10948,7 +10959,7 @@ Ezekiel 3:11 And go, come to the exiles, to the sons of your people, and speak t
 
 Ezekiel 3:12 Then spirit lifted me up, and I heard behind me the sound of a great quaking: “Blessed is Yehvah's glory from his place!”[6]
 Ezekiel 3:13 And the sound of the wings of the living creatures touching each its companion, and the sound of the wheels beside them, and the sound of a great quaking.
-Ezekiel 3:14 And spirit lifted me up and took me, and I went bitter, in the heat of my spirit; and Yehvah's hand was strong upon me.
+Ezekiel 3:14 And spirit lifted me up and took me, and I went bitter, in the fury of my spirit; and Yehvah's hand was strong upon me.
 Ezekiel 3:15 And I came to the exiles at Tel Abib, who dwelt by the river Chebar, and I sat where they sat. And I sat there seven days, appalled, in their midst.[7]
 
 Ezekiel 3:16 And it came to pass at the end of seven days that Yehvah's word came to me, saying,
@@ -11811,7 +11822,7 @@ Footnotes to Ezekiel 18 (Claude's rendering, not Darwin Fish's):
 === Ezekiel 19 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ezekiel/19/
 
-Ezekiel 19:1 “And you, take up a lament for the princes of Israel,[1]
+Ezekiel 19:1 “And you, take up an elegy for the princes of Israel,[1]
 Ezekiel 19:2 and say,
 
 Ezekiel 19:2 (continued) ‘What was your mother? A lioness!
@@ -11871,10 +11882,10 @@ Ezekiel 19:14 And fire has gone out from a rod of her branches
     so that there is in her no strong rod,
     no scepter to rule.’”
 
-Ezekiel 19:14 (continued) This is a lament, and it has become a lament.[9]
+Ezekiel 19:14 (continued) This is an elegy, and it has become an elegy.[9]
 
 Footnotes to Ezekiel 19 (Claude's rendering, not Darwin Fish's):
-[1] (Ezekiel 19:1) קִינָה (qîynâh) “lament,” a dirge in the limping measure of Lamentations. The princes are the last kings of Judah.
+[1] (Ezekiel 19:1) קִינָה (qîynâh) “elegy,” as in 2:10, a dirge in the limping measure of Lamentations. The princes are the last kings of Judah.
 [2] (Ezekiel 19:2) The mother is Judah or the royal house, as Genesis 49:9, “A lion’s cub is Judah.”
 [3] (Ezekiel 19:3) Jehoahaz, son of Josiahu, taken to Egypt by Pharaoh Necho, 2 Kings 23:31-34.
 [4] (Ezekiel 19:4) חַחִים (chachîym) “hooks” (KJV, YLT “chains”), such as were put through the noses of captives and of beasts, as 2 Kings 19:28.
@@ -12331,7 +12342,7 @@ Ezekiel 25:14 And I will lay my vengeance on Edom by the hand of my people Israe
 
 Ezekiel 25:15 “‘Thus says Lords Yehvih: “Because the Philistines have acted in vengeance, and have taken vengeance with scorn of soul, to destroy with perpetual enmity,
 Ezekiel 25:16 therefore thus says Lords Yehvih: ‘Behold, I will stretch out my hand against the Philistines, and I will cut off the Cherethites, and I will destroy the remnant of the seacoast.[11]
-Ezekiel 25:17 And I will execute great vengeance on them with furious rebukes. And they shall know that I am Yehvah, when I lay my vengeance on them.’”’”
+Ezekiel 25:17 And I will execute great vengeance on them with rebukes of fury. And they shall know that I am Yehvah, when I lay my vengeance on them.’”’”
 
 Footnotes to Ezekiel 25 (Claude's rendering, not Darwin Fish's):
 [1] (Ezekiel 25:1) Chapters 25-32 are oracles against the nations: Ammon, Moab, Edom and Philistia (chapter 25), Tyre and Sidon (26-28), and Egypt (29-32). Compare Jeremiah 46-51.
@@ -12367,7 +12378,7 @@ Ezekiel 26:14 And I will make you a bare rock. You shall be a place for spreadin
 
 Ezekiel 26:15 “Thus says Lords Yehvih to Tyre: ‘Will not the coastlands shake at the sound of your fall, when the wounded groan, when the slaughter is made in your midst?
 Ezekiel 26:16 Then all the princes of the sea shall come down from their thrones, and lay aside their robes, and strip off their embroidered garments. They shall clothe themselves with trembling; they shall sit upon the ground, and tremble every moment, and be appalled at you.
-Ezekiel 26:17 And they shall take up a lament for you and say to you:
+Ezekiel 26:17 And they shall take up an elegy[11] for you and say to you:
 
 Ezekiel 26:17 (continued) “How you have perished,
     you who were inhabited from the seas,
@@ -12375,15 +12386,15 @@ Ezekiel 26:17 (continued) “How you have perished,
     who was strong in the sea,
     she and her inhabitants,
     who caused their terror
-    to be on all her inhabitants![11]
+    to be on all her inhabitants![12]
 Ezekiel 26:18 Now the coastlands tremble
     on the day of your fall;
     and the coastlands that are in the sea
-    are dismayed at your departure.”[12]
+    are dismayed at your departure.”[13]
 
-Ezekiel 26:19 “For thus says Lords Yehvih: ‘When I make you a desolate city, like the cities that are not inhabited, when I bring up the deep over you, and the great waters cover you,[13]
-Ezekiel 26:20 then I will bring you down with those who go down to the pit, to the people of old. And I will make you dwell in the lowest parts of the earth, like the places desolate from of old, with those who go down to the pit, so that you will not be inhabited; and I will set glory in the land of the living.[14]
-Ezekiel 26:21 I will make you a terror, and you shall be no more. Though you are sought for, you shall never be found again,’ says Lords Yehvih.”[15]
+Ezekiel 26:19 “For thus says Lords Yehvih: ‘When I make you a desolate city, like the cities that are not inhabited, when I bring up the deep over you, and the great waters cover you,[14]
+Ezekiel 26:20 then I will bring you down with those who go down to the pit, to the people of old. And I will make you dwell in the lowest parts of the earth, like the places desolate from of old, with those who go down to the pit, so that you will not be inhabited; and I will set glory in the land of the living.[15]
+Ezekiel 26:21 I will make you a terror, and you shall be no more. Though you are sought for, you shall never be found again,’ says Lords Yehvih.”[16]
 
 Footnotes to Ezekiel 26 (Claude's rendering, not Darwin Fish's):
 [1] (Ezekiel 26:1) The month is not named. The eleventh year is 587-586 BC, the year Jerusalem fell. Tyre, the great sea-trading city of Phoenicia, stood partly on the shore and partly on an island half a mile off the coast. Its king Hiram had been the friend of David and Solomon, 2 Samuel 5:11 (Darwin), “And Hiram, king of Tyre, sent messengers to David, and cedar trees.”
@@ -12396,70 +12407,71 @@ Footnotes to Ezekiel 26 (Claude's rendering, not Darwin Fish's):
 [8] (Ezekiel 26:12) About 332 BC Alexander the Great took the island city by building a causeway from the mainland with the stones and timber of the ruined shore city.
 [9] (Ezekiel 26:13) Compare Isaiah 24:8 and Revelation 18:22, “the voice of harpists and musicians and flute players and trumpeters shall by no means be heard in you any longer.”
 [10] (Ezekiel 26:14) Compare Matthew 11:22 (Darwin), “it will be more tolerable for Tyre and Sidon on the day of judgment than for you,” and Matthew 15:21 (Darwin), “Joshua withdrew into the parts of Tyre and Sidon.” Later towns were built near the site, but the ancient city was not restored to its former glory.
-[11] (Ezekiel 26:17) “From the seas” (KJV “of seafaring men”), the LXX reads “destroyed from the sea.” חִתִּיתָם (chittîytâm) “their terror,” also in chapter 32. Compare Revelation 18:9-19.
-[12] (Ezekiel 26:18) הָאִיִּן (hâ'iyyin) “the coastlands” (so NAS; KJV “the isles”), with the Aramaic plural ending, and then הָאִיִּים (hâ'iyyîym), the Hebrew.
-[13] (Ezekiel 26:19) תְּהוֹם (tehôm) “the deep,” the word of Genesis 1:2.
-[14] (Ezekiel 26:20) בּוֹר (bôr) “the pit,” the grave and the realm of the dead, as 31:14-18 and 32:18-32. The LXX reads “nor stand” for “and I will set glory,” that is, “so that you will not be inhabited nor stand in the land of the living.”
-[15] (Ezekiel 26:21) Compare 27:36; 28:19 and Revelation 18:21, “and shall by no means be found any longer.”
+[11] (Ezekiel 26:17) “Elegy” is as in 2:10; see the footnote there.
+[12] (Ezekiel 26:17) “From the seas” (KJV “of seafaring men”), the LXX reads “destroyed from the sea.” חִתִּיתָם (chittîytâm) “their terror,” also in chapter 32. Compare Revelation 18:9-19.
+[13] (Ezekiel 26:18) הָאִיִּן (hâ'iyyin) “the coastlands” (so NAS; KJV “the isles”), with the Aramaic plural ending, and then הָאִיִּים (hâ'iyyîym), the Hebrew.
+[14] (Ezekiel 26:19) תְּהוֹם (tehôm) “the deep,” the word of Genesis 1:2.
+[15] (Ezekiel 26:20) בּוֹר (bôr) “the pit,” the grave and the realm of the dead, as 31:14-18 and 32:18-32. The LXX reads “nor stand” for “and I will set glory,” that is, “so that you will not be inhabited nor stand in the land of the living.”
+[16] (Ezekiel 26:21) Compare 27:36; 28:19 and Revelation 18:21, “and shall by no means be found any longer.”
 
 === Ezekiel 27 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ezekiel/27/
 
 Ezekiel 27:1 And Yehvah's word came to me, saying,
-Ezekiel 27:2 “And you, son of man, take up a lament for Tyre,
+Ezekiel 27:2 “And you, son of man, take up an elegy[1] for Tyre,
 Ezekiel 27:3 and say to Tyre, you who dwell at the entrances of the sea, merchant of the peoples to many coastlands, ‘Thus says Lords Yehvih:
 
 Ezekiel 27:3 (continued) “Tyre, you have said,
-    ‘I am perfect in beauty.’[1]
+    ‘I am perfect in beauty.’[2]
 Ezekiel 27:4 Your borders are in the heart of the seas;
     your builders have perfected your beauty.
 Ezekiel 27:5 They made all your planks
     of fir trees from Senir;
     they took a cedar from Lebanon
-    to make a mast for you.[2]
+    to make a mast for you.[3]
 Ezekiel 27:6 Of oaks from Bashan
     they made your oars;
     they made your deck of ivory
-    inlaid in cypress from the coastlands of Kittim.[3]
+    inlaid in cypress from the coastlands of Kittim.[4]
 Ezekiel 27:7 Fine embroidered linen from Egypt
     was your sail,
     to serve as your banner;
     blue and purple from the coastlands of Elishah
-    was your awning.[4]
+    was your awning.[5]
 Ezekiel 27:8 The inhabitants of Sidon and Arvad
     were your rowers;
     your wise men, Tyre, were in you;
-    they were your sailors.[5]
+    they were your sailors.[6]
 Ezekiel 27:9 The elders of Gebal and its wise men were in you,
     repairing your seams.
     All the ships of the sea and their mariners were in you
-    to trade your merchandise.[6]
+    to trade your merchandise.[7]
 
-Ezekiel 27:10 “‘“Persia and Lud and Put were in your army, your men of war. They hung shield and helmet in you; they gave you your splendor.[7]
-Ezekiel 27:11 The sons of Arvad, with your army, were upon your walls all around, and the Gammadites were in your towers. They hung their shields upon your walls all around; they perfected your beauty.[8]
+Ezekiel 27:10 “‘“Persia and Lud and Put were in your army, your men of war. They hung shield and helmet in you; they gave you your splendor.[8]
+Ezekiel 27:11 The sons of Arvad, with your army, were upon your walls all around, and the Gammadites were in your towers. They hung their shields upon your walls all around; they perfected your beauty.[9]
 
-Ezekiel 27:12 “‘“Tarshish was your trader because of the abundance of every kind of wealth. With silver, iron, tin, and lead they paid for your wares.[9]
-Ezekiel 27:13 Javan, Tubal, and Meshech, they were your merchants. With the souls of men and vessels of bronze they paid for your merchandise.[10]
-Ezekiel 27:14 From the house of Togarmah they paid for your wares with horses, and horsemen, and mules.[11]
-Ezekiel 27:15 The sons of Dedan were your merchants. Many coastlands were the market of your hand. They brought back to you as payment horns of ivory and ebony.[12]
-Ezekiel 27:16 Aram was your trader because of the abundance of your works. They paid for your wares with turquoise, purple, embroidered work, fine linen, coral, and rubies.[13]
-Ezekiel 27:17 Judah and the land of Israel, they were your merchants. With wheat of Minnith, and millet, and honey, and oil, and balm they paid for your merchandise.[14]
-Ezekiel 27:18 Damascus was your trader because of the abundance of your works, because of the abundance of every kind of wealth, with the wine of Helbon and white wool.[15]
-Ezekiel 27:19 And Vedan and Javan from Uzal paid for your wares. Wrought iron, cassia, and calamus were in your merchandise.[16]
-Ezekiel 27:20 Dedan was your merchant in saddlecloths for riding.[17]
-Ezekiel 27:21 Arabia and all the princes of Kedar, they were the traders of your hand. In lambs and rams and goats, in these they were your traders.[18]
-Ezekiel 27:22 The merchants of Sheba and Raamah, they were your merchants. With the chief of all spices, and with every precious stone, and gold they paid for your wares.[19]
-Ezekiel 27:23 Haran and Canneh and Eden, the merchants of Sheba, Asshur and Chilmad were your merchants.[20]
-Ezekiel 27:24 They were your merchants in choice garments, in cloaks of blue and embroidered work, and in chests of multicolored cloth, bound with cords and made of cedar, in your market.[21]
+Ezekiel 27:12 “‘“Tarshish was your trader because of the abundance of every kind of wealth. With silver, iron, tin, and lead they paid for your wares.[10]
+Ezekiel 27:13 Javan, Tubal, and Meshech, they were your merchants. With the souls of men and vessels of bronze they paid for your merchandise.[11]
+Ezekiel 27:14 From the house of Togarmah they paid for your wares with horses, and horsemen, and mules.[12]
+Ezekiel 27:15 The sons of Dedan were your merchants. Many coastlands were the market of your hand. They brought back to you as payment horns of ivory and ebony.[13]
+Ezekiel 27:16 Aram was your trader because of the abundance of your works. They paid for your wares with turquoise, purple, embroidered work, fine linen, coral, and rubies.[14]
+Ezekiel 27:17 Judah and the land of Israel, they were your merchants. With wheat of Minnith, and millet, and honey, and oil, and balm they paid for your merchandise.[15]
+Ezekiel 27:18 Damascus was your trader because of the abundance of your works, because of the abundance of every kind of wealth, with the wine of Helbon and white wool.[16]
+Ezekiel 27:19 And Vedan and Javan from Uzal paid for your wares. Wrought iron, cassia, and calamus were in your merchandise.[17]
+Ezekiel 27:20 Dedan was your merchant in saddlecloths for riding.[18]
+Ezekiel 27:21 Arabia and all the princes of Kedar, they were the traders of your hand. In lambs and rams and goats, in these they were your traders.[19]
+Ezekiel 27:22 The merchants of Sheba and Raamah, they were your merchants. With the chief of all spices, and with every precious stone, and gold they paid for your wares.[20]
+Ezekiel 27:23 Haran and Canneh and Eden, the merchants of Sheba, Asshur and Chilmad were your merchants.[21]
+Ezekiel 27:24 They were your merchants in choice garments, in cloaks of blue and embroidered work, and in chests of multicolored cloth, bound with cords and made of cedar, in your market.[22]
 
 Ezekiel 27:25 “‘“The ships of Tarshish
     were your caravans for your merchandise.
     And you were filled and made very glorious
-    in the heart of the seas.[22]
+    in the heart of the seas.[23]
 Ezekiel 27:26 Your rowers have brought you
     into many waters;
     the east wind has broken you
-    in the heart of the seas.[23]
+    in the heart of the seas.[24]
 Ezekiel 27:27 Your wealth and your wares,
     your merchandise, your mariners and your sailors,
     those who repair your seams,
@@ -12469,7 +12481,7 @@ Ezekiel 27:27 Your wealth and your wares,
     shall fall into the heart of the seas
     on the day of your fall.
 Ezekiel 27:28 At the sound of the cry of your sailors
-    the shores shall shake.[24]
+    the shores shall shake.[25]
 Ezekiel 27:29 And all who handle the oar,
     the mariners, all the sailors of the sea,
     shall come down from their ships;
@@ -12477,19 +12489,19 @@ Ezekiel 27:29 And all who handle the oar,
 Ezekiel 27:30 And they shall make their voice heard over you,
     and cry out bitterly,
     and cast dust upon their heads;
-    they shall wallow in ashes.[25]
+    they shall wallow in ashes.[26]
 Ezekiel 27:31 And they shall make themselves bald for you,
     and gird themselves with sackcloth,
     and weep for you with bitterness of soul,
     with bitter mourning.
-Ezekiel 27:32 And in their wailing they shall take up a lament for you,
-    and lament over you:
+Ezekiel 27:32 And in their wailing they shall take up an elegy for you,
+    and recite over you:[27]
     ‘Who is like Tyre,
-    like her who is silenced in the midst of the sea?’[26]
+    like her who is silenced in the midst of the sea?’[28]
 Ezekiel 27:33 When your wares went out from the seas,
     you satisfied many peoples;
     with the abundance of your wealth and your merchandise
-    you enriched the kings of the earth.[27]
+    you enriched the kings of the earth.[29]
 Ezekiel 27:34 Now you are broken by the seas
     in the depths of the waters;
     your merchandise and all your assembly
@@ -12497,42 +12509,44 @@ Ezekiel 27:34 Now you are broken by the seas
 Ezekiel 27:35 All the inhabitants of the coastlands
     are appalled at you;
     and their kings are horribly afraid;
-    faces will thunder.[28]
+    faces will thunder.[30]
 Ezekiel 27:36 The merchants among the peoples
     hiss at you;
     you have become a terror,
-    and you shall be no more forever.”’”[29]
+    and you shall be no more forever.”’”[31]
 
 Footnotes to Ezekiel 27 (Claude's rendering, not Darwin Fish's):
-[1] (Ezekiel 27:3) Written הישבתי; read הַיֹּשֶׁבֶת (hayyoshevet), with the old feminine ending, as 16:13. Tyre is pictured as a great merchant ship, built of the best materials of every land (verses 3-11), laden with the goods of the world (verses 12-25), and wrecked at sea (verses 26-36). Compare Revelation 18.
-[2] (Ezekiel 27:5) Senir is Mount Hermon, Deuteronomy 3:9 (Darwin), “and the Amorites call it Senir.”
-[3] (Ezekiel 27:6) בַּת אֲשֻׁרִים (bat 'ashuriym) “inlaid in cypress” (KJV “the company of the Ashurites”), or, as one word, בִּתְאַשּׁוּרִים (bit'ashshûrîym) “in boxwood” (NAS “your deck of boxwood”). Written כתים (kittîym); read כִּתִּיִּים (kittiyyîym). Both mean “Kittim,” Cyprus and the western islands, Genesis 10:4 and Numbers 24:24 (Darwin), “And ships will be from the hand of Kittim.”
-[4] (Ezekiel 27:7) Elishah, a son of Javan, Genesis 10:4 (Darwin), “And the sons of Javan were Elishah, and Tarshish, Kittim, and Dodanim,” perhaps Cyprus or Sicily.
-[5] (Ezekiel 27:8) Arvad, an island city north of Sidon, home of the Arvadite of Genesis 10:18 (Darwin), “and the Arvadite and the Zemarite and the Hamathite.”
-[6] (Ezekiel 27:9) Gebal is Byblos, north of Sidon, home of the Gebalites, the stone-cutters of 1 Kings 5:18 (Darwin), “And Solomon's builders and Hirom's builders and the Gebalites quarried.”
-[7] (Ezekiel 27:10) Lud and Put, peoples of Africa, Genesis 10:6, 13 (Darwin), “And the sons of Ham were Cush and Mizraim and Put and Canaan.” Compare 30:5 and 38:5. Ezekiel names Persia only here and in 38:5.
-[8] (Ezekiel 27:11) גַּמָּדִים (gammâdîym) “Gammadites,” found only here, a people unknown, perhaps of northern Syria.
-[9] (Ezekiel 27:12) Tarshish in the far west, perhaps Tartessus in Spain. Verses 12-25 are a list of the trading partners of Tyre, from west to east.
-[10] (Ezekiel 27:13) Genesis 10:2 (Darwin), “and Javan, and Tubal, and Meshech.” Javan is Ionia, the Greeks; Tubal and Meshech are peoples of Asia Minor, also 32:26 and 38:2. “The souls of men” (KJV “the persons of men”) are slaves. Compare Joel 3:6 and Revelation 18:13, “and of bodies, and souls of men.”
-[11] (Ezekiel 27:14) Genesis 10:3 (Darwin), “and Togarmah,” perhaps Armenia.
-[12] (Ezekiel 27:15) The LXX reads “Rhodes” (רֹדָן, rôdân) for Dedan (דְּדָן), the letters ר and ד being alike. Written והובנים (vehôvnîym); read וְהָבְנִים (vehâvnîym). Both mean “and ebony.”
-[13] (Ezekiel 27:16) Many Hebrew manuscripts and the Syriac read “Edom” for “Aram,” as 16:57. Several of these stones are of uncertain identity.
-[14] (Ezekiel 27:17) Minnith, a town of Ammon, Judges 11:33 (Darwin), “unto your going in to Minnith.” פַּנַּג (pannag), a word found only here, perhaps a kind of cake or millet. Balm, as Genesis 37:25 (Darwin), “carrying spices and balm and myrrh.”
-[15] (Ezekiel 27:18) Helbon, a valley northwest of Damascus, famous for its wine. צָחַר (tsâchar) “white,” or the name of a place.
-[16] (Ezekiel 27:19) וְדָן (vedân), perhaps a place in Arabia, Vedan, or “and Dan” (KJV “Dan also and Javan”; NAS “Vedan and Javan”). Uzal, in Arabia, Genesis 10:27 (Darwin), “and Hadoram and Uzal and Diklah.”
-[17] (Ezekiel 27:20) Dedan in Arabia, Genesis 10:7 and 25:3.
-[18] (Ezekiel 27:21) Kedar, a son of Ishmael, Genesis 25:13 (Darwin), “the firstborn of Ishmael, Nebajoth, then Kedar.”
-[19] (Ezekiel 27:22) Genesis 10:7. Compare 1 Kings 10:1-2, 10.
-[20] (Ezekiel 27:23) 2 Kings 19:12 (Darwin), “Gozan, and Haran, and Rezeph, and sons of Eden who were in Telassar.” Canneh and Chilmad are found only here.
-[21] (Ezekiel 27:24) Several words here are of uncertain meaning. אֲרֻזִים ('aruzîym) “made of cedar,” or “firmly made.”
-[22] (Ezekiel 27:25) “Ships of Tarshish” are the great ocean-going ships, as 1 Kings 10:22 and Isaiah 2:16.
-[23] (Ezekiel 27:26) Compare Psalm 48:7, “With an east wind you break the ships of Tarshish.” Acts 27:14.
-[24] (Ezekiel 27:28) מִגְרֹשׁוֹת (migrôshôt) “the shores” (KJV, YLT “The suburbs”), or “the open lands,” the word used for the pasture lands of the Levitical cities, 45:2; 48:17.
-[25] (Ezekiel 27:30) Compare Revelation 18:17-19, “they cast dust upon their heads and were crying out, weeping and mourning.”
-[26] (Ezekiel 27:32) כְּדֻמָה (kedumâh) “like her who is silenced” (KJV “like the destroyed”; YLT “As the cut-off one”), of uncertain meaning, perhaps “like a ruin.” Compare Revelation 18:18, “What is like the great city?”
-[27] (Ezekiel 27:33) Compare Revelation 18:3, 19.
-[28] (Ezekiel 27:35) “Faces will thunder” is Darwin's literal wording in his footnote at 1 Samuel 1:6, where he adds, “context dictates great fear” (KJV “they shall be troubled in their countenance”).
-[29] (Ezekiel 27:36) To hiss is to whistle in astonishment and scorn, as 1 Kings 9:8 and Jeremiah 19:8. The same refrain closes 26:21 and 28:19.
+[1] (Ezekiel 27:2) “Elegy” is as in 2:10; see the footnote there.
+[2] (Ezekiel 27:3) Written הישבתי; read הַיֹּשֶׁבֶת (hayyoshevet), with the old feminine ending, as 16:13. Tyre is pictured as a great merchant ship, built of the best materials of every land (verses 3-11), laden with the goods of the world (verses 12-25), and wrecked at sea (verses 26-36). Compare Revelation 18.
+[3] (Ezekiel 27:5) Senir is Mount Hermon, Deuteronomy 3:9 (Darwin), “and the Amorites call it Senir.”
+[4] (Ezekiel 27:6) בַּת אֲשֻׁרִים (bat 'ashuriym) “inlaid in cypress” (KJV “the company of the Ashurites”), or, as one word, בִּתְאַשּׁוּרִים (bit'ashshûrîym) “in boxwood” (NAS “your deck of boxwood”). Written כתים (kittîym); read כִּתִּיִּים (kittiyyîym). Both mean “Kittim,” Cyprus and the western islands, Genesis 10:4 and Numbers 24:24 (Darwin), “And ships will be from the hand of Kittim.”
+[5] (Ezekiel 27:7) Elishah, a son of Javan, Genesis 10:4 (Darwin), “And the sons of Javan were Elishah, and Tarshish, Kittim, and Dodanim,” perhaps Cyprus or Sicily.
+[6] (Ezekiel 27:8) Arvad, an island city north of Sidon, home of the Arvadite of Genesis 10:18 (Darwin), “and the Arvadite and the Zemarite and the Hamathite.”
+[7] (Ezekiel 27:9) Gebal is Byblos, north of Sidon, home of the Gebalites, the stone-cutters of 1 Kings 5:18 (Darwin), “And Solomon's builders and Hirom's builders and the Gebalites quarried.”
+[8] (Ezekiel 27:10) Lud and Put, peoples of Africa, Genesis 10:6, 13 (Darwin), “And the sons of Ham were Cush and Mizraim and Put and Canaan.” Compare 30:5 and 38:5. Ezekiel names Persia only here and in 38:5.
+[9] (Ezekiel 27:11) גַּמָּדִים (gammâdîym) “Gammadites,” found only here, a people unknown, perhaps of northern Syria.
+[10] (Ezekiel 27:12) Tarshish in the far west, perhaps Tartessus in Spain. Verses 12-25 are a list of the trading partners of Tyre, from west to east.
+[11] (Ezekiel 27:13) Genesis 10:2 (Darwin), “and Javan, and Tubal, and Meshech.” Javan is Ionia, the Greeks; Tubal and Meshech are peoples of Asia Minor, also 32:26 and 38:2. “The souls of men” (KJV “the persons of men”) are slaves. Compare Joel 3:6 and Revelation 18:13, “and of bodies, and souls of men.”
+[12] (Ezekiel 27:14) Genesis 10:3 (Darwin), “and Togarmah,” perhaps Armenia.
+[13] (Ezekiel 27:15) The LXX reads “Rhodes” (רֹדָן, rôdân) for Dedan (דְּדָן), the letters ר and ד being alike. Written והובנים (vehôvnîym); read וְהָבְנִים (vehâvnîym). Both mean “and ebony.”
+[14] (Ezekiel 27:16) Many Hebrew manuscripts and the Syriac read “Edom” for “Aram,” as 16:57. Several of these stones are of uncertain identity.
+[15] (Ezekiel 27:17) Minnith, a town of Ammon, Judges 11:33 (Darwin), “unto your going in to Minnith.” פַּנַּג (pannag), a word found only here, perhaps a kind of cake or millet. Balm, as Genesis 37:25 (Darwin), “carrying spices and balm and myrrh.”
+[16] (Ezekiel 27:18) Helbon, a valley northwest of Damascus, famous for its wine. צָחַר (tsâchar) “white,” or the name of a place.
+[17] (Ezekiel 27:19) וְדָן (vedân), perhaps a place in Arabia, Vedan, or “and Dan” (KJV “Dan also and Javan”; NAS “Vedan and Javan”). Uzal, in Arabia, Genesis 10:27 (Darwin), “and Hadoram and Uzal and Diklah.”
+[18] (Ezekiel 27:20) Dedan in Arabia, Genesis 10:7 and 25:3.
+[19] (Ezekiel 27:21) Kedar, a son of Ishmael, Genesis 25:13 (Darwin), “the firstborn of Ishmael, Nebajoth, then Kedar.”
+[20] (Ezekiel 27:22) Genesis 10:7. Compare 1 Kings 10:1-2, 10.
+[21] (Ezekiel 27:23) 2 Kings 19:12 (Darwin), “Gozan, and Haran, and Rezeph, and sons of Eden who were in Telassar.” Canneh and Chilmad are found only here.
+[22] (Ezekiel 27:24) Several words here are of uncertain meaning. אֲרֻזִים ('aruzîym) “made of cedar,” or “firmly made.”
+[23] (Ezekiel 27:25) “Ships of Tarshish” are the great ocean-going ships, as 1 Kings 10:22 and Isaiah 2:16.
+[24] (Ezekiel 27:26) Compare Psalm 48:7, “With an east wind you break the ships of Tarshish.” Acts 27:14.
+[25] (Ezekiel 27:28) מִגְרֹשׁוֹת (migrôshôt) “the shores” (KJV, YLT “The suburbs”), or “the open lands,” the word used for the pasture lands of the Levitical cities, 45:2; 48:17.
+[26] (Ezekiel 27:30) Compare Revelation 18:17-19, “they cast dust upon their heads and were crying out, weeping and mourning.”
+[27] (Ezekiel 27:32) “Recite” is from the root of “elegy,” as Darwin has it in 2 Samuel 1:17, “And David recited this elegy over Saul.”
+[28] (Ezekiel 27:32) כְּדֻמָה (kedumâh) “like her who is silenced” (KJV “like the destroyed”; YLT “As the cut-off one”), of uncertain meaning, perhaps “like a ruin.” Compare Revelation 18:18, “What is like the great city?”
+[29] (Ezekiel 27:33) Compare Revelation 18:3, 19.
+[30] (Ezekiel 27:35) “Faces will thunder” is Darwin's literal wording in his footnote at 1 Samuel 1:6, where he adds, “context dictates great fear” (KJV “they shall be troubled in their countenance”).
+[31] (Ezekiel 27:36) To hiss is to whistle in astonishment and scorn, as 1 Kings 9:8 and Jeremiah 19:8. The same refrain closes 26:21 and 28:19.
 
 === Ezekiel 28 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ezekiel/28/
@@ -12549,7 +12563,7 @@ Ezekiel 28:9 Will you still say, ‘I am Gods,’ before the one who kills you? 
 Ezekiel 28:10 You shall die the deaths of the uncircumcised by the hand of strangers; for I have spoken,” says Lords Yehvih.’”[3]
 
 Ezekiel 28:11 And Yehvah's word came to me, saying,
-Ezekiel 28:12 “Son of man, take up a lament for the king of Tyre, and say to him, ‘Thus says Lords Yehvih:
+Ezekiel 28:12 “Son of man, take up an elegy for the king of Tyre, and say to him, ‘Thus says Lords Yehvih:
 
 Ezekiel 28:12 (continued) “You were the seal of perfection,
     full of wisdom and perfect in beauty.[4]
@@ -12606,7 +12620,7 @@ Footnotes to Ezekiel 28 (Claude's rendering, not Darwin Fish's):
 [1] (Ezekiel 28:2) אֵל ('êl) “God,” singular, and אֱלֹהִים ('elohîym) “Gods,” plural, set side by side. Compare Acts 12:22-23 (Darwin), “‘Voice of a God and not a man!’ And Immediately a messenger of Lord struck him, because he did not give glory to the God,” and 2 Thessalonians 2:4. The ruler in 587 BC was Ithobaal III.
 [2] (Ezekiel 28:3) Written מדנאל (midân'êl) “than Danel”; read מִדָּנִיֵּאל (midânîyyê'l) “than Daniel,” as 14:14. Daniel's wisdom was known in Babel, Daniel 1:20; 2:48.
 [3] (Ezekiel 28:10) To die uncircumcised was to die in disgrace. The Phoenicians practiced circumcision, so this was a shame to them. Compare 31:18; 32:19-32.
-[4] (Ezekiel 28:12) The lament speaks to the king of Tyre in words that go beyond any man: he was in Eden, an anointed cherub, perfect until iniquity was found in him, and cast out from the mountain of Gods. He was “in Eden, the garden of Gods” (verse 13), which Yehvah planted on the earth after making it (Genesis 2:8, Darwin, “And Yehvah Gods planted a garden in Eden”), so his iniquity was found after the six days of creation, not before them. Compare Luke 10:18 (Darwin), “I was watching Satan fall as lightning out of the heaven.” See Fred Price <https://holygods.org/atc/fredprice/#ii-fables-2-timothy-4-4>, section II, and The Pearls <https://holygods.org/atc/pearls/#i-lies-about-lucifer>, section I. חוֹתֵם תָּכְנִית (chotêm tokhniyt) “the seal of perfection,” or “the signet of the pattern.”
+[4] (Ezekiel 28:12) The elegy (see the footnote at 2:10) speaks to the king of Tyre in words that go beyond any man: he was in Eden, an anointed cherub, perfect until iniquity was found in him, and cast out from the mountain of Gods. He was “in Eden, the garden of Gods” (verse 13), which Yehvah planted on the earth after making it (Genesis 2:8, Darwin, “And Yehvah Gods planted a garden in Eden”), so his iniquity was found after the six days of creation, not before them. Compare Luke 10:18 (Darwin), “I was watching Satan fall as lightning out of the heaven.” See Fred Price <https://holygods.org/atc/fredprice/#ii-fables-2-timothy-4-4>, section II, and The Pearls <https://holygods.org/atc/pearls/#i-lies-about-lucifer>, section I. חוֹתֵם תָּכְנִית (chotêm tokhniyt) “the seal of perfection,” or “the signet of the pattern.”
 [5] (Ezekiel 28:13) Genesis 2:8 (Darwin), “And Yehvah Gods planted a garden in Eden.” The nine stones are nine of the twelve stones of the high priest's breastpiece, named as Darwin names them in Exodus 28:17-20 (Darwin), “a row of sardius, topaz, and emerald ... turquoise, sapphire, and a diamond ... beryl, and onyx, and jasper.” The LXX lists all twelve. תֻּפֶּיךָ וּנְקָבֶיךָ (tuppeykhâ uneqâveykhâ) “your timbrels and your settings” (KJV “thy tabrets and of thy pipes”), of uncertain meaning; or “your settings and your sockets.”
 [6] (Ezekiel 28:14) אַתְּ ('at) “you,” here with a feminine form; the LXX reads “with,” אֶת ('et): “With the cherub I set you.” “Who covers,” as the cherubs over the ark, Exodus 25:20 (Darwin), “and the wings of the cherubs shall be spread out above covering with their wings over the propitiatory.”
 [7] (Ezekiel 28:16) Compare Genesis 3:24 (Darwin), “So he cast out the man and caused cherubs, and the flaming turning sword, to dwell east of the garden of Eden.”
@@ -12851,13 +12865,13 @@ Footnotes to Ezekiel 31 (Claude's rendering, not Darwin Fish's):
 Web page: https://holygods.org/ezekiel/32/
 
 Ezekiel 32:1 And it came to pass in the twelfth year, in the twelfth month, on the first of the month, that Yehvah's word came to me, saying,[1]
-Ezekiel 32:2 “Son of man, take up a lament for Pharaoh king of Egypt, and say to him:
+Ezekiel 32:2 “Son of man, take up an elegy[2] for Pharaoh king of Egypt, and say to him:
 
 Ezekiel 32:2 (continued) ‘You likened yourself to a young lion of the nations,
     but you are like a serpent in the seas;
     and you burst forth in your rivers,
     and troubled the waters with your feet,
-    and fouled their rivers.[2]
+    and fouled their rivers.[3]
 Ezekiel 32:3 Thus says Lords Yehvih:
     “I will spread my net over you
     with an assembly of many peoples,
@@ -12867,7 +12881,7 @@ Ezekiel 32:4 And I will leave you on the land;
     and I will make all the birds of the heavens settle upon you,
     and I will satisfy the beasts of all the earth with you.
 Ezekiel 32:5 And I will put your flesh upon the mountains,
-    and fill the valleys with your carcass.[3]
+    and fill the valleys with your carcass.[4]
 Ezekiel 32:6 And I will water the land with what flows from you,
     with your blood, to the mountains;
     and the ravines shall be full of you.
@@ -12875,13 +12889,13 @@ Ezekiel 32:7 And when I put you out,
     I will cover the heavens
     and make their stars dark;
     I will cover the sun with a cloud,
-    and the moon shall not give its light.[4]
+    and the moon shall not give its light.[5]
 Ezekiel 32:8 All the bright lights of the heavens
     I will make dark over you,
     and I will set darkness on your land,”
-    says Lords Yehvih.[5]
+    says Lords Yehvih.[6]
 
-Ezekiel 32:9 ‘“And I will trouble the hearts of many peoples, when I bring your destruction among the nations, into the countries which you have not known.[6]
+Ezekiel 32:9 ‘“And I will trouble the hearts of many peoples, when I bring your destruction among the nations, into the countries which you have not known.[7]
 Ezekiel 32:10 And I will make many peoples appalled at you, and their kings shall be horribly afraid of you, when I brandish my sword before them. And they shall tremble every moment, each for his own soul, in the day of your fall.”
 
 Ezekiel 32:11 For thus says Lords Yehvih:
@@ -12902,45 +12916,46 @@ Ezekiel 32:15 “When I make the land of Egypt desolate,
     when I strike all who dwell in it,
     then they shall know that I am Yehvah.”’
 
-Ezekiel 32:16 “This is a lament, and they shall lament it. The daughters of the nations shall lament it. Over Egypt and over all her multitude they shall lament it,” says Lords Yehvih.[7]
+Ezekiel 32:16 “This is an elegy, and they shall recite it. The daughters of the nations shall recite it. Over Egypt and over all her multitude they shall recite it,” says Lords Yehvih.[8]
 
-Ezekiel 32:17 And it came to pass in the twelfth year, on the fifteenth of the month, that Yehvah's word came to me, saying,[8]
-Ezekiel 32:18 “Son of man, wail over the multitude of Egypt, and bring them down, her and the daughters of majestic nations, to the lowest parts of the earth, with those who go down to the pit:[9]
+Ezekiel 32:17 And it came to pass in the twelfth year, on the fifteenth of the month, that Yehvah's word came to me, saying,[9]
+Ezekiel 32:18 “Son of man, wail over the multitude of Egypt, and bring them down, her and the daughters of majestic nations, to the lowest parts of the earth, with those who go down to the pit:[10]
 Ezekiel 32:19 ‘Whom do you surpass in beauty? Go down, and be laid with the uncircumcised.’
 Ezekiel 32:20 They shall fall in the midst of those slain by the sword. She is given to the sword; drag her away and all her multitude.
-Ezekiel 32:21 The gods of mighty ones shall speak to him out of the midst of sheol, with those who helped him: ‘They have gone down; they lie still, the uncircumcised, slain by the sword.’[10]
+Ezekiel 32:21 The gods of mighty ones shall speak to him out of the midst of sheol, with those who helped him: ‘They have gone down; they lie still, the uncircumcised, slain by the sword.’[11]
 
-Ezekiel 32:22 “Assyria is there, and all her assembly; his graves are all around him, all of them slain, fallen by the sword,[11]
-Ezekiel 32:23 whose graves are set in the farthest parts of the pit, and her assembly is all around her grave, all of them slain, fallen by the sword, who caused terror in the land of the living.[12]
-Ezekiel 32:24 “Elam is there, and all her multitude, all around her grave, all of them slain, fallen by the sword, who went down uncircumcised to the lowest parts of the earth, who caused their terror in the land of the living. And they have borne their disgrace with those who go down to the pit.[13]
+Ezekiel 32:22 “Assyria is there, and all her assembly; his graves are all around him, all of them slain, fallen by the sword,[12]
+Ezekiel 32:23 whose graves are set in the farthest parts of the pit, and her assembly is all around her grave, all of them slain, fallen by the sword, who caused terror in the land of the living.[13]
+Ezekiel 32:24 “Elam is there, and all her multitude, all around her grave, all of them slain, fallen by the sword, who went down uncircumcised to the lowest parts of the earth, who caused their terror in the land of the living. And they have borne their disgrace with those who go down to the pit.[14]
 Ezekiel 32:25 They have set a bed for her in the midst of the slain, with all her multitude, her graves all around it, all of them uncircumcised, slain by the sword. For their terror was caused in the land of the living, and they have borne their disgrace with those who go down to the pit; he is put in the midst of the slain.
-Ezekiel 32:26 “Meshech and Tubal are there, and all her multitude, her graves all around it, all of them uncircumcised, slain by the sword, because they caused their terror in the land of the living.[14]
-Ezekiel 32:27 And they do not lie with the mighty who are fallen of the uncircumcised, who went down to sheol with their weapons of war, and whose swords were laid under their heads, and whose iniquities are on their bones, because the terror of the mighty was in the land of the living.[15]
+Ezekiel 32:26 “Meshech and Tubal are there, and all her multitude, her graves all around it, all of them uncircumcised, slain by the sword, because they caused their terror in the land of the living.[15]
+Ezekiel 32:27 And they do not lie with the mighty who are fallen of the uncircumcised, who went down to sheol with their weapons of war, and whose swords were laid under their heads, and whose iniquities are on their bones, because the terror of the mighty was in the land of the living.[16]
 Ezekiel 32:28 And you, in the midst of the uncircumcised you shall be broken, and you shall lie with those slain by the sword.
 Ezekiel 32:29 “Edom is there, her kings and all her princes, who for all their might are laid with those slain by the sword. They shall lie with the uncircumcised and with those who go down to the pit.
 Ezekiel 32:30 “The princes of the north are there, all of them, and all the Sidonians, who went down with the slain in their terror, ashamed of their might. And they lie uncircumcised with those slain by the sword, and bear their disgrace with those who go down to the pit.
 
-Ezekiel 32:31 “Pharaoh shall see them, and he shall be comforted for all his multitude, Pharaoh and all his army, slain by the sword,” says Lords Yehvih.[16]
-Ezekiel 32:32 “For I have caused my terror in the land of the living. And he shall be laid in the midst of the uncircumcised with those slain by the sword, Pharaoh and all his multitude,” says Lords Yehvih.[17]
+Ezekiel 32:31 “Pharaoh shall see them, and he shall be comforted for all his multitude, Pharaoh and all his army, slain by the sword,” says Lords Yehvih.[17]
+Ezekiel 32:32 “For I have caused my terror in the land of the living. And he shall be laid in the midst of the uncircumcised with those slain by the sword, Pharaoh and all his multitude,” says Lords Yehvih.[18]
 
 Footnotes to Ezekiel 32 (Claude's rendering, not Darwin Fish's):
 [1] (Ezekiel 32:1) March 585 BC, after the fall of Jerusalem.
-[2] (Ezekiel 32:2) כַּתַּנִּים (kattannîym) “like a serpent” (KJV “as a whale”; NAS “like the monster”; YLT “as a dragon”), as 29:3. Verses 2-8 are set in lines.
-[3] (Ezekiel 32:5) רָמוּתֶךָ (râmûtekhâ), a word found only here, perhaps “your height,” “your heap,” or “your carcass” (KJV “thy height”; NAS “your refuse”; YLT “thy hugeness”). Many Hebrew manuscripts read רִמָּתְךָ (rimmâtekhâ) “your worms.”
-[4] (Ezekiel 32:7) Matthew 24:29 (Darwin), “the sun will be darkened, and the moon will not give its light; and the stars shall fall from the heaven.” Compare Isaiah 13:10; Joel 2:10, 31 and Revelation 6:12-13.
-[5] (Ezekiel 32:8) Exodus 10:22 (Darwin), “and there was thick darkness in all the land of Egypt for three days.”
-[6] (Ezekiel 32:9) The LXX reads “your captivity” for “your destruction,” שִׁבְיְךָ (shivyekhâ) for שִׁבְרְךָ (shivrekhâ).
-[7] (Ezekiel 32:16) Mourning women sang the laments, Jeremiah 9:17-20.
-[8] (Ezekiel 32:17) The month is not given; the LXX reads “in the first month.” If the twelfth month of verse 1 is meant, this is two weeks later.
-[9] (Ezekiel 32:18) The prophet's word brings to pass what it speaks, as Jeremiah 1:10.
-[10] (Ezekiel 32:21) אֵלֵי גִבּוֹרִים ('êlêy gibboriym) “gods of mighty ones” is Darwin's literal wording in Arnold Murray <https://holygods.org/atc/murray/#n-1>, endnote 1 (KJV “The strong among the mighty”; YLT “the gods of the mighty”). אֵלֵי is the plural of אֵל ('êl) “god.” Compare Isaiah 14:9-10 and Luke 16:23 (Darwin), “And in Hades, lifting up his eyes, being in torment.”
-[11] (Ezekiel 32:22) Verses 22-30 list the nations in the pit: Assyria, Elam, Meshech-Tubal, Edom, the princes of the north, and the Sidonians. The first three “caused terror in the land of the living.”
-[12] (Ezekiel 32:23) יַרְכְּתֵי בוֹר (yarketêy vor) “the farthest parts of the pit” (KJV “the sides of the pit”), as Isaiah 14:15.
-[13] (Ezekiel 32:24) Elam, east of Babel, Genesis 10:22 (Darwin), “The sons of Shem were Elam and Asshur.” Compare Jeremiah 49:34-39.
-[14] (Ezekiel 32:26) Compare 27:13 and 38:2.
-[15] (Ezekiel 32:27) The mighty of old were buried with honor, their swords under their heads. Some read the verse as a question: “Do they not lie with the mighty?” The LXX reads “of old” (מֵעוֹלָם, mê‘ôlâm) for “of the uncircumcised” (מֵעֲרֵלִים, mê‘arêlîym). “Their iniquities” is perhaps for “their shields” (צִנּוֹתָם, tsinnôtâm).
-[16] (Ezekiel 32:31) Written המונה; read הֲמוֹנוֹ (hamono), “her multitude” and “his multitude.” He is “comforted” only in seeing that others share his fate.
-[17] (Ezekiel 32:32) Written חתיתו (chittîytô) “his terror”; read חִתִּיתִי (chittîytîy) “my terror.”
+[2] (Ezekiel 32:2) “Elegy” is as in 2:10; see the footnote there.
+[3] (Ezekiel 32:2) כַּתַּנִּים (kattannîym) “like a serpent” (KJV “as a whale”; NAS “like the monster”; YLT “as a dragon”), as 29:3. Verses 2-8 are set in lines.
+[4] (Ezekiel 32:5) רָמוּתֶךָ (râmûtekhâ), a word found only here, perhaps “your height,” “your heap,” or “your carcass” (KJV “thy height”; NAS “your refuse”; YLT “thy hugeness”). Many Hebrew manuscripts read רִמָּתְךָ (rimmâtekhâ) “your worms.”
+[5] (Ezekiel 32:7) Matthew 24:29 (Darwin), “the sun will be darkened, and the moon will not give its light; and the stars shall fall from the heaven.” Compare Isaiah 13:10; Joel 2:10, 31 and Revelation 6:12-13.
+[6] (Ezekiel 32:8) Exodus 10:22 (Darwin), “and there was thick darkness in all the land of Egypt for three days.”
+[7] (Ezekiel 32:9) The LXX reads “your captivity” for “your destruction,” שִׁבְיְךָ (shivyekhâ) for שִׁבְרְךָ (shivrekhâ).
+[8] (Ezekiel 32:16) “Recite” is as in 27:32; see the footnote there. Women recited the elegies, Jeremiah 9:17-20.
+[9] (Ezekiel 32:17) The month is not given; the LXX reads “in the first month.” If the twelfth month of verse 1 is meant, this is two weeks later.
+[10] (Ezekiel 32:18) The prophet's word brings to pass what it speaks, as Jeremiah 1:10.
+[11] (Ezekiel 32:21) אֵלֵי גִבּוֹרִים ('êlêy gibboriym) “gods of mighty ones” is Darwin's literal wording in Arnold Murray <https://holygods.org/atc/murray/#n-1>, endnote 1 (KJV “The strong among the mighty”; YLT “the gods of the mighty”). אֵלֵי is the plural of אֵל ('êl) “god.” Compare Isaiah 14:9-10 and Luke 16:23 (Darwin), “And in Hades, lifting up his eyes, being in torment.”
+[12] (Ezekiel 32:22) Verses 22-30 list the nations in the pit: Assyria, Elam, Meshech-Tubal, Edom, the princes of the north, and the Sidonians. The first three “caused terror in the land of the living.”
+[13] (Ezekiel 32:23) יַרְכְּתֵי בוֹר (yarketêy vor) “the farthest parts of the pit” (KJV “the sides of the pit”), as Isaiah 14:15.
+[14] (Ezekiel 32:24) Elam, east of Babel, Genesis 10:22 (Darwin), “The sons of Shem were Elam and Asshur.” Compare Jeremiah 49:34-39.
+[15] (Ezekiel 32:26) Compare 27:13 and 38:2.
+[16] (Ezekiel 32:27) The mighty of old were buried with honor, their swords under their heads. Some read the verse as a question: “Do they not lie with the mighty?” The LXX reads “of old” (מֵעוֹלָם, mê‘ôlâm) for “of the uncircumcised” (מֵעֲרֵלִים, mê‘arêlîym). “Their iniquities” is perhaps for “their shields” (צִנּוֹתָם, tsinnôtâm).
+[17] (Ezekiel 32:31) Written המונה; read הֲמוֹנוֹ (hamono), “her multitude” and “his multitude.” He is “comforted” only in seeing that others share his fate.
+[18] (Ezekiel 32:32) Written חתיתו (chittîytô) “his terror”; read חִתִּיתִי (chittîytîy) “my terror.”
 
 === Ezekiel 33 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/ezekiel/33/
@@ -15113,7 +15128,7 @@ Hosea 7:4 They are all adulterers,
     like an oven heated by the baker;
     he ceases stirring from the kneading of the dough
     until it is leavened.[1]
-Hosea 7:5 In the day of our king the princes made him sick with the heat of wine;
+Hosea 7:5 In the day of our king the princes made him sick with the heat of wine;[2]
     he stretched out his hand with scorners.
 Hosea 7:6 For they have drawn near their heart like an oven, in their lying in wait;
     their baker sleeps all the night;
@@ -15121,23 +15136,23 @@ Hosea 7:6 For they have drawn near their heart like an oven, in their lying in w
 Hosea 7:7 They are all hot like an oven,
     and they devour their judges;
     all their kings have fallen;
-    there is none among them who calls to me.[2]
+    there is none among them who calls to me.[3]
 
 Hosea 7:8 Ephraim mixes himself among the peoples;
-    Ephraim is a cake not turned.[3]
+    Ephraim is a cake not turned.[4]
 Hosea 7:9 Strangers have devoured his strength,
     and he does not know it;
     also gray hair is sprinkled on him,
     and he does not know it.
 Hosea 7:10 And the pride of Israel testifies to his face,
     and they do not return to Yehvah their Gods,
-    nor seek him for all this.[4]
+    nor seek him for all this.[5]
 
 Hosea 7:11 And Ephraim is like a silly dove without heart;
-    they call to Egypt; they go to Assyria.[5]
+    they call to Egypt; they go to Assyria.[6]
 Hosea 7:12 When they go, I will spread my net over them;
     I will bring them down like the birds of the heavens;
-    I will chastise them according to the report to their congregation.[6]
+    I will chastise them according to the report to their congregation.[7]
 Hosea 7:13 Woe to them, for they have fled from me!
     Destruction to them, for they have transgressed against me!
     And I would redeem them,
@@ -15145,25 +15160,26 @@ Hosea 7:13 Woe to them, for they have fled from me!
 Hosea 7:14 And they did not cry out to me with their heart
     when they wailed upon their beds;
     they gather themselves for grain and new wine;
-    they turn aside against me.[7]
+    they turn aside against me.[8]
 Hosea 7:15 And I disciplined, I strengthened their arms,
     yet they devise bad against me.
-Hosea 7:16 They return, but not to the Most High;[8]
+Hosea 7:16 They return, but not to the Most High;[9]
     they are like a deceitful bow;
     their princes shall fall by the sword
     for the rage of their tongue.
-    This shall be their derision in the land of Egypt.[9]
+    This shall be their derision in the land of Egypt.[10]
 
 Footnotes to Hosea 7 (Claude's rendering, not Darwin Fish's):
 [1] (Hosea 7:4) The baker leaves the fire banked through the night while the dough rises, and then it blazes (verse 6); so their lust and their plots smoulder and break out.
-[2] (Hosea 7:7) In the last years of Israel four kings were murdered one after another, 2 Kings 15:10 (Darwin), “And Shallum son of Jabesh, conspired against him and struck him and killed him in front of the people, and he reigned in his place.” See 2 Kings 15:14, 25, 30.
-[3] (Hosea 7:8) A flat cake on hot stones, burnt on one side and raw on the other.
-[4] (Hosea 7:10) The first line repeats 5:5.
-[5] (Hosea 7:11) 2 Kings 17:4 (Darwin), “And Assyria's king found in Hoshea a conspiracy, where he sent messengers to So, king of Egypt.” פוֹתָה (fôthâh) “silly,” easily enticed.
-[6] (Hosea 7:12) “According to the report to their congregation” (KJV “as their congregation hath heard”), as was told them in the law, Leviticus 26:14-39; Deuteronomy 28:15-68.
-[7] (Hosea 7:14) “They gather themselves” (KJV, NAS “they assemble themselves”) is יִתְגּוֹרָרוּ (yithgôrârû). Some Hebrew copies and the LXX read יִתְגּוֹדָדוּ (yithgôdâdû), “they cut themselves” (BSB “They slash themselves”), as the prophets of Baal did, 1 Kings 18:28 (Darwin), “And they called out in a great voice and cut themselves (as was their judgment) with swords and with the spears until blood poured out upon them.”
-[8] (Hosea 7:16) “Not to the Most High” is לֹא עָל (lo' `âl), literally “not upward”; compare 11:7.
-[9] (Hosea 7:16) Psalm 78:57 (this series), “They were turned aside like a deceitful bow.”
+[2] (Hosea 7:5) חֲמַת (chamat) “heat” (YLT “poison”) is the word that Darwin has as “fury” in Genesis 27:44. His footnote at Deuteronomy 32:24 names this verse with a question mark, and has “inflamed from wine.”
+[3] (Hosea 7:7) In the last years of Israel four kings were murdered one after another, 2 Kings 15:10 (Darwin), “And Shallum son of Jabesh, conspired against him and struck him and killed him in front of the people, and he reigned in his place.” See 2 Kings 15:14, 25, 30.
+[4] (Hosea 7:8) A flat cake on hot stones, burnt on one side and raw on the other.
+[5] (Hosea 7:10) The first line repeats 5:5.
+[6] (Hosea 7:11) 2 Kings 17:4 (Darwin), “And Assyria's king found in Hoshea a conspiracy, where he sent messengers to So, king of Egypt.” פוֹתָה (fôthâh) “silly,” easily enticed.
+[7] (Hosea 7:12) “According to the report to their congregation” (KJV “as their congregation hath heard”), as was told them in the law, Leviticus 26:14-39; Deuteronomy 28:15-68.
+[8] (Hosea 7:14) “They gather themselves” (KJV, NAS “they assemble themselves”) is יִתְגּוֹרָרוּ (yithgôrârû). Some Hebrew copies and the LXX read יִתְגּוֹדָדוּ (yithgôdâdû), “they cut themselves” (BSB “They slash themselves”), as the prophets of Baal did, 1 Kings 18:28 (Darwin), “And they called out in a great voice and cut themselves (as was their judgment) with swords and with the spears until blood poured out upon them.”
+[9] (Hosea 7:16) “Not to the Most High” is לֹא עָל (lo' `âl), literally “not upward”; compare 11:7.
+[10] (Hosea 7:16) Psalm 78:57 (this series), “They were turned aside like a deceitful bow.”
 
 === Hosea 8 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/hosea/8/
@@ -16359,12 +16375,12 @@ Footnotes to Amos 4 (Claude's rendering, not Darwin Fish's):
 === Amos 5 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/amos/5/
 
-Amos 5:1 Hear this word which I take up against you, a lament, house of Israel:
+Amos 5:1 Hear this word which I take up against you, an elegy,[1] house of Israel:
 
 Amos 5:2 She has fallen; she will not rise again,
     the virgin of Israel;
     she is forsaken on her ground;
-    there is none to raise her up.[1]
+    there is none to raise her up.[2]
 
 Amos 5:3 For thus says Lords Yehvih:
 
@@ -16379,34 +16395,34 @@ Amos 5:5 but do not seek House of God,
     nor go to Gilgal,
     nor pass over to Beer Sheba;
     for Gilgal shall surely go into captivity,
-    and House of God shall come to iniquity.[2]
+    and House of God shall come to iniquity.[3]
 Amos 5:6 Seek Yehvah and live,
     lest he break out like fire in the house of Joseph,
     and it devour, and there be none to quench it for House of God;
 Amos 5:7 those who turn judgment to wormwood,
-    and have cast down righteousness to the earth.[3]
+    and have cast down righteousness to the earth.[4]
 
 Amos 5:8 He who made the Pleiades and Orion,
     and turns the shadow of death into the morning,
     and darkens the day into night;
     who calls for the waters of the sea,
     and pours them out upon the face of the earth,
-    Yehvah is his name;[4]
+    Yehvah is his name;[5]
 Amos 5:9 who flashes destruction on the strong,
     so that destruction comes on the fortress.
 
 Amos 5:10 They hate him who rebukes in the gate,
-    and they abhor him who speaks perfectly.[5]
+    and they abhor him who speaks perfectly.[6]
 Amos 5:11 Therefore, because you trample on the poor,
     and take from him levies of grain,
     you have built houses of hewn stone,
     but you shall not dwell in them;
     you have planted desirable vineyards,
-    but you shall not drink their wine.[6]
+    but you shall not drink their wine.[7]
 Amos 5:12 For I know your many transgressions and your mighty sins:
     afflicting the righteous,
     taking a ransom,
-    and turning aside the needy in the gate.[7]
+    and turning aside the needy in the gate.[8]
 Amos 5:13 Therefore the prudent keeps silent at that time,
     for it is a bad time.
 Amos 5:14 Seek good and not bad, that you may live;
@@ -16415,17 +16431,17 @@ Amos 5:14 Seek good and not bad, that you may live;
 Amos 5:15 Hate bad, and love good,
     and establish judgment in the gate;
     it may be that Yehvah Gods of hosts
-    will be gracious to the remnant of Joseph.[8]
+    will be gracious to the remnant of Joseph.[9]
 
 Amos 5:16 Therefore thus says Yehvah Gods of hosts, my Lords:
 
 Amos 5:16 (continued) In all the plazas there shall be mourning,
     and in all the streets they shall say, “Alas! Alas!”
     And they shall call the farmer to grieving,
-    and to mourning those skilled in lament.[9]
+    and to mourning those skilled in lament.[10]
 Amos 5:17 And in all vineyards there shall be mourning,
     for I will pass through your midst,
-    says Yehvah.[10]
+    says Yehvah.[11]
 
 Amos 5:18 Woe to you who desire the day of Yehvah!
     Why would you have the day of Yehvah?
@@ -16434,12 +16450,12 @@ Amos 5:19 as when a man flees from a lion,
     and a bear meets him;
     or he goes into the house,
     and leans his hand upon the wall,
-    and a serpent bites him.[11]
+    and a serpent bites him.[12]
 Amos 5:20 Is not the day of Yehvah darkness, and not light,
     even gloom, with no brightness in it?
 
 Amos 5:21 I hate, I reject your feasts,
-    and I will not smell your sacred assemblies.[12]
+    and I will not smell your sacred assemblies.[13]
 Amos 5:22 Though you offer me burnt offerings and your grain offerings,
     I will not accept them;
     and the peace offering of your fattened animals
@@ -16447,34 +16463,35 @@ Amos 5:22 Though you offer me burnt offerings and your grain offerings,
 Amos 5:23 Take away from me the noise of your songs,
     and I will not hear the melody of your harps.
 Amos 5:24 But let judgment roll down like waters,
-    and righteousness like an ever-flowing stream.[13]
+    and righteousness like an ever-flowing stream.[14]
 
-Amos 5:25 Sacrifices and offering did you bring to me[14]
+Amos 5:25 Sacrifices and offering did you bring to me[15]
     in the wilderness forty years, house of Israel?
 Amos 5:26 And you carried Sikkuth your king,
     and Chiun your images,
     the star of your gods
-    which you made for yourselves.[15]
+    which you made for yourselves.[16]
 Amos 5:27 And I will make you go into captivity beyond Damascus,
-    says Yehvah, whose name is Gods of hosts.[16]
+    says Yehvah, whose name is Gods of hosts.[17]
 
 Footnotes to Amos 5 (Claude's rendering, not Darwin Fish's):
-[1] (Amos 5:2) A lament in the limping measure of a funeral song, as Lamentations (this series).
-[2] (Amos 5:5) “Gilgal shall surely go into captivity” is הַגִּלְגָּל גָּלֹה יִגְלֶה (haggilgâl gâloh yigleh), a play on sound. “House of God shall come to iniquity” is וּבֵית אֵל יִהְיֶה לְאָוֶן (uvêyt 'êl yihyeh le'âven); Bethel becomes Beth-aven, “House of Iniquity,” as Hosea 4:15 (this series). Beer Sheba, Genesis 21:31 (Darwin), “Therefore, he called that place Beer Sheba, because the two of them swore there.”
-[3] (Amos 5:7) Deuteronomy 29:18 (Darwin), “Lest there be in you a root bearing poison and wormwood.” Compare 6:12.
-[4] (Amos 5:8) “The Pleiades and Orion” (so NAS; KJV “the seven stars and Orion”; YLT “Kimah and Kesil”) is כִּימָה וּכְסִיל (kiymâh ukhesiyl), as Job 9:9 (this series) and Job 38:31. “Shadow of death” is צַלְמָוֶת (tsalmâveth), as Psalm 23:4 (this series). Compare Genesis 7:11 and Job 38:34. Compare 4:13; 9:6.
-[5] (Amos 5:10) The gate was the place of judgment, Deuteronomy 21:19 (Darwin), “and bring him out to the elders of his city and to the gate of his place.” “Perfectly” (KJV “uprightly”) is תָּמִים (tâmîym), as Darwin renders it, Genesis 17:1 (Darwin), “Walk before me and be perfect.”
-[6] (Amos 5:11) Deuteronomy 28:30, 39 (Darwin), “A house you will build, and you will not dwell in it. A vineyard you will plant, and you will not make use of it… Vineyards you will plant and work and will not drink wine.” Compare 9:14, where it is reversed. “Hewn stone” is גָזִית (gâzîyth), as 1 Kings 5:17 (Darwin), “hewn stones.”
-[7] (Amos 5:12) “Ransom” (KJV “a bribe”) is כֹפֶר (kôfer), a bribe to buy off justice, as 1 Samuel 12:3 (Darwin), “And from whose hand have I taken a ransom and hidden my eyes.” Exodus 23:6, 8 (Darwin), “You shall not pervert the judgment of your needy in his dispute… And you shall not receive a bribe, for the bribe blinds perceptions, and perverts the words of the righteous.”
-[8] (Amos 5:15) Romans 12:9 (Darwin), “abhorring the evil, cling to the good.”
-[9] (Amos 5:16) “Those skilled in lament,” the hired mourners, Jeremiah 9:17 (this series).
-[10] (Amos 5:17) As he passed through Egypt, Exodus 12:12 (Darwin), “And I will pass through the land of Egypt on that night, and I will strike all the firstborn.” Now Israel is as Egypt.
-[11] (Amos 5:19) Compare Joel 2:1-2 (this series) and Zephaniah 1:15.
-[12] (Amos 5:21) Leviticus 26:31 (Darwin), “and I will not smell the scent of your soothing aroma.” “Sacred assemblies” (KJV, NAS “solemn assemblies”), as Deuteronomy 16:8 (Darwin). Isaiah 1:11-14 (this series).
-[13] (Amos 5:24) Micah 6:8. Matthew 23:23 (Darwin), “and leave the weightier things of the law, the justice and the mercy and the faith.”
-[14] (Amos 5:25) So Darwin words this verse, “more literally,” in his footnote at Acts 7:42, where Stephen quotes it (KJV “Have ye offered unto me sacrifices and offerings”).
-[15] (Amos 5:26) So Darwin words this verse from the Hebrew in his footnote at Acts 7:43, where Stephen quotes it as it is in the LXX (KJV “But ye have borne the tabernacle of your Moloch and Chiun your images, the star of your god, which ye made to yourselves”).
-[16] (Amos 5:27) Acts 7:42-43 (Darwin), “just as it has been written in the book of the prophets, ‘Not offerings and sacrifices did you offer me forty years in the wilderness, house of Israel? And you took up the tent of Moloch and the star of your god Remphan, the images which you made to worship them. And I will move you beyond Babylon.’” Stephen follows the LXX, which reads “the tent of Moloch” for סִכּוּת מַלְכְּכֶם (sikkut malkekhem), “Sikkuth your king” (so NAS; KJV “the tabernacle of your Moloch”), and “Raiphan” for כִּיּוּן (kiyyûn), “Chiun,” and he says “beyond Babylon,” where Judah was later taken, for “beyond Damascus.” Sikkuth and Chiun are taken by many as names of the star god Saturn (Akkadian Sakkut and Kaiwanu), with the vowels of שִׁקּוּץ (shiqqûts), “abomination.” Some render the first “the booth of your king.” “The star of your gods” is כּוֹכַב אֱלֹהֵיכֶם (kokhav 'elohêykhem).
+[1] (Amos 5:1) קִינָה (qiynâh) “elegy” (KJV, YLT “a lamentation”), as Darwin has it in 2 Samuel 1:17, “And David recited this elegy over Saul.” His footnote there names this verse and 8:10.
+[2] (Amos 5:2) An elegy in the limping measure of a funeral song, as Lamentations (this series).
+[3] (Amos 5:5) “Gilgal shall surely go into captivity” is הַגִּלְגָּל גָּלֹה יִגְלֶה (haggilgâl gâloh yigleh), a play on sound. “House of God shall come to iniquity” is וּבֵית אֵל יִהְיֶה לְאָוֶן (uvêyt 'êl yihyeh le'âven); Bethel becomes Beth-aven, “House of Iniquity,” as Hosea 4:15 (this series). Beer Sheba, Genesis 21:31 (Darwin), “Therefore, he called that place Beer Sheba, because the two of them swore there.”
+[4] (Amos 5:7) Deuteronomy 29:18 (Darwin), “Lest there be in you a root bearing poison and wormwood.” Compare 6:12.
+[5] (Amos 5:8) “The Pleiades and Orion” (so NAS; KJV “the seven stars and Orion”; YLT “Kimah and Kesil”) is כִּימָה וּכְסִיל (kiymâh ukhesiyl), as Job 9:9 (this series) and Job 38:31. “Shadow of death” is צַלְמָוֶת (tsalmâveth), as Psalm 23:4 (this series). Compare Genesis 7:11 and Job 38:34. Compare 4:13; 9:6.
+[6] (Amos 5:10) The gate was the place of judgment, Deuteronomy 21:19 (Darwin), “and bring him out to the elders of his city and to the gate of his place.” “Perfectly” (KJV “uprightly”) is תָּמִים (tâmîym), as Darwin renders it, Genesis 17:1 (Darwin), “Walk before me and be perfect.”
+[7] (Amos 5:11) Deuteronomy 28:30, 39 (Darwin), “A house you will build, and you will not dwell in it. A vineyard you will plant, and you will not make use of it… Vineyards you will plant and work and will not drink wine.” Compare 9:14, where it is reversed. “Hewn stone” is גָזִית (gâzîyth), as 1 Kings 5:17 (Darwin), “hewn stones.”
+[8] (Amos 5:12) “Ransom” (KJV “a bribe”) is כֹפֶר (kôfer), a bribe to buy off justice, as 1 Samuel 12:3 (Darwin), “And from whose hand have I taken a ransom and hidden my eyes.” Exodus 23:6, 8 (Darwin), “You shall not pervert the judgment of your needy in his dispute… And you shall not receive a bribe, for the bribe blinds perceptions, and perverts the words of the righteous.”
+[9] (Amos 5:15) Romans 12:9 (Darwin), “abhorring the evil, cling to the good.”
+[10] (Amos 5:16) “Those skilled in lament,” the hired mourners, Jeremiah 9:17 (this series).
+[11] (Amos 5:17) As he passed through Egypt, Exodus 12:12 (Darwin), “And I will pass through the land of Egypt on that night, and I will strike all the firstborn.” Now Israel is as Egypt.
+[12] (Amos 5:19) Compare Joel 2:1-2 (this series) and Zephaniah 1:15.
+[13] (Amos 5:21) Leviticus 26:31 (Darwin), “and I will not smell the scent of your soothing aroma.” “Sacred assemblies” (KJV, NAS “solemn assemblies”), as Deuteronomy 16:8 (Darwin). Isaiah 1:11-14 (this series).
+[14] (Amos 5:24) Micah 6:8. Matthew 23:23 (Darwin), “and leave the weightier things of the law, the justice and the mercy and the faith.”
+[15] (Amos 5:25) So Darwin words this verse, “more literally,” in his footnote at Acts 7:42, where Stephen quotes it (KJV “Have ye offered unto me sacrifices and offerings”).
+[16] (Amos 5:26) So Darwin words this verse from the Hebrew in his footnote at Acts 7:43, where Stephen quotes it as it is in the LXX (KJV “But ye have borne the tabernacle of your Moloch and Chiun your images, the star of your god, which ye made to yourselves”).
+[17] (Amos 5:27) Acts 7:42-43 (Darwin), “just as it has been written in the book of the prophets, ‘Not offerings and sacrifices did you offer me forty years in the wilderness, house of Israel? And you took up the tent of Moloch and the star of your god Remphan, the images which you made to worship them. And I will move you beyond Babylon.’” Stephen follows the LXX, which reads “the tent of Moloch” for סִכּוּת מַלְכְּכֶם (sikkut malkekhem), “Sikkuth your king” (so NAS; KJV “the tabernacle of your Moloch”), and “Raiphan” for כִּיּוּן (kiyyûn), “Chiun,” and he says “beyond Babylon,” where Judah was later taken, for “beyond Damascus.” Sikkuth and Chiun are taken by many as names of the star god Saturn (Akkadian Sakkut and Kaiwanu), with the vowels of שִׁקּוּץ (shiqqûts), “abomination.” Some render the first “the booth of your king.” “The star of your gods” is כּוֹכַב אֱלֹהֵיכֶם (kokhav 'elohêykhem).
 
 === Amos 6 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/amos/6/
@@ -16623,28 +16640,28 @@ Amos 8:9 And it shall be in that day,
     that I will make the sun go down at noon,
     and darken the earth in the clear day.[8]
 Amos 8:10 And I will turn your feasts into mourning,
-    and all your songs into lamentation;
+    and all your songs into an elegy;[9]
     and I will bring sackcloth upon all loins,
     and baldness upon every head;
     and I will make it like the mourning for an only son,
-    and its end like a bitter day.[9]
+    and its end like a bitter day.[10]
 
 Amos 8:11 Behold, days are coming,
     says Lords Yehvih,
     when I will send a famine on the land,
     not a famine of bread,
     nor a thirst for water,
-    but of hearing the words of Yehvah.[10]
+    but of hearing the words of Yehvah.[11]
 Amos 8:12 And they shall wander from sea to sea,
     and from the north even to the east;
     they shall run to and fro to seek the word of Yehvah,
-    and shall not find it.[11]
+    and shall not find it.[12]
 Amos 8:13 In that day the beautiful virgins
     and the young men shall faint for thirst.
 Amos 8:14 Those who swear by the guilt of Samaria,
     and say, “Your gods live, Dan!”
     and, “The way of Beer Sheba lives!”
-    they shall fall, and never rise again.[12]
+    they shall fall, and never rise again.[13]
 
 Footnotes to Amos 8 (Claude's rendering, not Darwin Fish's):
 [1] (Amos 8:2) “Summer fruit” is קָיִץ (qâyits), and “the end” is הַקֵּץ (haqqêts), a play on sound; the ripe fruit means the time is ripe. Ezekiel 7:2, 6 (this series), “An end! The end has come.”
@@ -16655,10 +16672,11 @@ Footnotes to Amos 8 (Claude's rendering, not Darwin Fish's):
 [6] (Amos 8:7) “The pride of Jacob” (KJV, YLT “the excellency of Jacob”), Yehvah himself, as 1 Samuel 15:29 (Darwin), “Israel's eternal one,” or else in irony, by the pride he abhors (6:8).
 [7] (Amos 8:8) Written ונשקה; read וְנִשְׁקְעָה (venishqe`âh). “Like the River” (KJV “as a flood”) is כָאֹר (khâ'ôr), for כַיְאֹר (khay'ôr) as in 9:5, the Nile, which rises and falls each year.
 [8] (Amos 8:9) Deuteronomy 28:29 (Darwin), “And you will grope at noon just as the blind one gropes in the darkness.” Matthew 27:45 (Darwin), “And from the sixth hour darkness was upon all the earth until the ninth hour.”
-[9] (Amos 8:10) Zechariah 12:10 (this series), “and they shall mourn for him, as one mourns for an only son.” Compare 5:16-17.
-[10] (Amos 8:11) Deuteronomy 8:3 (Darwin), “that he might cause you to know that not upon the bread only does the Adam live, but upon all that goes out of the mouth of Yehvah.” Matthew 4:4 (Darwin), “Not by bread alone shall man live, but by every word going out through the mouth of God.” 1 Samuel 3:1 and 28:6.
-[11] (Amos 8:12) John 7:34 (Darwin), “You shall seek me and not find me.” Compare Hosea 5:6 (this series).
-[12] (Amos 8:14) “The guilt of Samaria” (KJV “the sin of Samaria”) is אַשְׁמַת שֹׁמְרוֹן ('ashmat shomeron), perhaps a play on Ashima, the god of Hamath, 2 Kings 17:30 (Darwin), “and men of Hamath made Ashima,” or the calf of Samaria, Hosea 8:5-6 (this series). “Your gods, Dan” is אֱלֹהֶיךָ דָּן ('eloheykhâ dân), the calf at Dan, 1 Kings 12:29 (Darwin). “The way of Beer Sheba,” the pilgrimage there (5:5).
+[9] (Amos 8:10) “Elegy” is as in 5:1; see the footnote there.
+[10] (Amos 8:10) Zechariah 12:10 (this series), “and they shall mourn for him, as one mourns for an only son.” Compare 5:16-17.
+[11] (Amos 8:11) Deuteronomy 8:3 (Darwin), “that he might cause you to know that not upon the bread only does the Adam live, but upon all that goes out of the mouth of Yehvah.” Matthew 4:4 (Darwin), “Not by bread alone shall man live, but by every word going out through the mouth of God.” 1 Samuel 3:1 and 28:6.
+[12] (Amos 8:12) John 7:34 (Darwin), “You shall seek me and not find me.” Compare Hosea 5:6 (this series).
+[13] (Amos 8:14) “The guilt of Samaria” (KJV “the sin of Samaria”) is אַשְׁמַת שֹׁמְרוֹן ('ashmat shomeron), perhaps a play on Ashima, the god of Hamath, 2 Kings 17:30 (Darwin), “and men of Hamath made Ashima,” or the calf of Samaria, Hosea 8:5-6 (this series). “Your gods, Dan” is אֱלֹהֶיךָ דָּן ('eloheykhâ dân), the calf at Dan, 1 Kings 12:29 (Darwin). “The way of Beer Sheba,” the pilgrimage there (5:5).
 
 === Amos 9 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/amos/9/
@@ -17142,7 +17160,7 @@ Footnotes to Micah 1 (Claude's rendering, not Darwin Fish's):
 [8] (Micah 1:7) “The hire of a harlot” is אֶתְנַן זוֹנָה ('etnan zonâh), Deuteronomy 23:18 (Darwin), “You shall not bring the wages of a prostitute… into the house of Yehvah your Gods.” Hosea 9:1 (this series). The riches given to her idols will be carried off to the temples of Assyria.
 [9] (Micah 1:8) Written שילל; read שׁוֹלָל (sholâl). Isaiah 20:2-3 (this series). “The jackals” (so NAS; KJV “the dragons”) and “the ostriches” (so NAS; KJV “the owls”) stand together also in Job 30:29 and Isaiah 34:13 (this series).
 [10] (Micah 1:9) In the days of Hezekiah, Sennacherib came up against all the fortified cities of Judah, 2 Kings 18:13 (Darwin), “Sennacherib, king of Assyria, came up against all of the fortified cities of Judah and seized them,” and to the gate of Jerusalem.
-[11] (Micah 1:10) Written התפלשתי; read הִתְפַּלָּשִׁי (hitpallâshiy). “Tell it not in Winepress” (KJV “Declare ye it not at Gath”) is בְּגַת אַל תַּגִּידוּ (begat 'al taggiydu), the words of David's lament, 2 Samuel 1:20 (Darwin), “Tell not in Winepress. Proclaim no news in Ashkelon's streets.” “Winepress” is Gath, as Darwin renders it. Verses 10-15 are a play on the names of the towns of the lowland, which are rendered here by their meaning, as Darwin renders such names: “House of Dust” is בֵּית לְעַפְרָה (bêyt le`aphrâh), Beth-leaphrah, and “dust” is עָפָר (`âfâr).
+[11] (Micah 1:10) Written התפלשתי; read הִתְפַּלָּשִׁי (hitpallâshiy). “Tell it not in Winepress” (KJV “Declare ye it not at Gath”) is בְּגַת אַל תַּגִּידוּ (begat 'al taggiydu), the words of David's elegy, 2 Samuel 1:20 (Darwin), “Tell not in Winepress. Proclaim no news in Ashkelon's streets.” “Winepress” is Gath, as Darwin renders it. Verses 10-15 are a play on the names of the towns of the lowland, which are rendered here by their meaning, as Darwin renders such names: “House of Dust” is בֵּית לְעַפְרָה (bêyt le`aphrâh), Beth-leaphrah, and “dust” is עָפָר (`âfâr).
 [12] (Micah 1:11) “Beautiful” (KJV “Saphir”; YLT “Shaphir”) is שָׁפִיר (shâfîyr), Shaphir, who goes into captivity naked. “Going Out” (KJV, YLT “Zaanan”) is צַאֲנָן (tsa'anân), Zaanan, a sound play on יָצְאָה (yâts'âh), “gone out”; she dares not go out. “House of Nearness” (KJV “Beth-ezel”) is בֵּית הָאֵצֶל (bêyt hâ'êtsel), Beth-ezel; the neighbor town gives no support. The last line is hard.
 [13] (Micah 1:12) “Bitterness” (KJV “Maroth”) is מָרוֹת (mârôth), Maroth; she looks for good, and receives bitterness. Amos 3:6 (this series), “If there is bad in a city, has not Yehvah done it?”
 [14] (Micah 1:13) “Swift steed” (KJV “the swift beast”; NAS “the team of horses”) is רֶכֶשׁ (rekhesh), which sounds like Lachish, לָכִישׁ (lâkhîysh). Lachish may have been one of the chariot cities (1 Kings 10:26), trusting in horses, Deuteronomy 17:16 (Darwin), “Only, he shall not multiply for himself horses.” Sennacherib besieged it, 2 Kings 18:14, 17.
@@ -17687,7 +17705,7 @@ Nahum 1:5 The mountains quake before him,
     the world and all who dwell in it.[7]
 Nahum 1:6 Who can stand before his indignation?
     And who can endure the heat of his anger?
-    His wrath is poured out like fire,
+    His fury is poured out like fire,
     and the rocks are broken down by him.[8]
 Nahum 1:7 Yehvah is good,
     a stronghold in the day of distress;
@@ -17737,7 +17755,7 @@ Footnotes to Nahum 1 (Claude's rendering, not Darwin Fish's):
 [5] (Nahum 1:3) Written וגדול; read וּגְדָל (ugedâl). Exodus 34:6-7 (Darwin), “slow to anger, and abounding in kindness and truth, keeping kindness for thousands, forgiving iniquity and transgression and sin, and by no means acquitting.” Compare Jonah 4:2 (this series), where the same words are spoken of his mercy to Nineveh.
 [6] (Nahum 1:4) Exodus 14:21 (Darwin), “and he made the sea into dry ground and the waters were divided.” Matthew 8:26 (Darwin), “he rebuked the winds and the sea, and there was a great calm.”
 [7] (Nahum 1:5) Exodus 19:18 (Darwin), “And the whole mountain trembled exceedingly!” Micah 1:4 (this series).
-[8] (Nahum 1:6) Joel 2:11 (this series). Revelation 6:17 (this series), “Because the great day of his anger has come, and who is able to stand?” Deuteronomy 4:24 (Darwin), “For Yehvah your Gods is a consuming fire, a jealous God.”
+[8] (Nahum 1:6) Joel 2:11 (this series). Revelation 6:17 (this series), “Because the great day of his anger has come, and who is able to stand?” Deuteronomy 4:24 (Darwin), “For Yehvah your Gods is a consuming fire, a jealous God.” “Fury” is חֵמָה (chêmâh), as in verse 2. Darwin's footnote at Deuteronomy 32:24 names both verses for this word.
 [9] (Nahum 1:7) Psalm 46:1 (this series), “Gods is our refuge and strength.” John 10:14 (Darwin), “I am the good shepherd, and I know those who are mine.” 2 Timothy 2:19 (this series), “Lord knew those who are his.”
 [10] (Nahum 1:8) “Her place,” Nineveh's; the LXX reads “those who rise up against him.” Compare 2:6, 8.
 [11] (Nahum 1:10) “Tangled… drunken… drunkards” is סְבֻכִים וּכְסָבְאָם סְבוּאִים (sevukhiym ukhesov'âm sevu'iym), a play on sound; the sense is hard.
