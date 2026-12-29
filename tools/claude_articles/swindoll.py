@@ -107,7 +107,7 @@ V('Romans', 9, 22)
 P('And of those the Father gave to the son, He loses none:')
 V('John', 6, 37, 39)
 P('In the same piece Swindoll asks how a good God can allow evil to continue, and answers, ' + il('because He loves us', SKIN) + '. '
-  'God does not merely allow it. ' + sq('I make peace and create bad. I, Yehvah, do all these things', 'Isaiah', 45, 7) + '.')
+  'God does not merely allow it. ' + sq('Forming light and creating darkness, making peace and creating bad, I, Yehvah, do all these', 'Isaiah', 45, 7) + '.')
 
 H('VII', '"No Longer Doing Something Due To Fear"')
 P('Swindoll describes the liberty that grace brings as')

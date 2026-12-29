@@ -18,7 +18,7 @@ P('Peterson asks whether she went to school to be a pastor or was called by God.
 Q(fs('I was definitely called by God.', 'Krissy Miles'))
 P('and later, ' + fq('Well, I do because I\'m a pastor') + '. God does not call a woman to what He has forbidden to women. The passage at the top is His word on it, and He says it again:')
 Q(S('1 Corinthians', 14, 34, 35))
-P('Paul says the things he writes are ' + sq("the lord's commandments", '1 Corinthians', 14, 37) + '. An overseer is to be ' + sq('a man of one woman', '1 Timothy', 3, 2) + '. A woman who says God called her to pastor is saying that God called her to break His commandment. See <a href="../../atc/women/#ii-authority">Scriptural View Of Women, section II</a>, and ' + FS('garland-hunt', 'Let A Woman Teach') + '.')
+P('Paul says the things he writes are ' + sq("the lord's commandments", '1 Corinthians', 14, 37) + '. An overseer is to be ' + sq('a one-woman man', '1 Timothy', 3, 2) + '. A woman who says God called her to pastor is saying that God called her to break His commandment. See <a href="../../atc/women/#ii-authority">Scriptural View Of Women, section II</a>, and ' + FS('garland-hunt', 'Let A Woman Teach') + '.')
 
 H('II', '"No Difference Between Male And Female"')
 P('Asked whether she obeys her husband, Miles says,')

@@ -39,7 +39,7 @@ P('Of marriage Gadberry says,')
 Q(fs('As a priest, I have foregone that for the sake of the kingdom. In heaven, you\'re not given or taken in marriage, as scripture says.', 'Stephen Gadberry'))
 P('A man may remain unmarried to serve the Lord, as Paul did. But Paul calls it a gift that not all have, and says, ' + sq('if they do not have self-control, let them marry', '1 Corinthians', 7, 7, 9) + '. Gadberry did not simply choose it. His church requires it of every priest, and that is the thing foretold:')
 Q(S('1 Timothy', 4, 1, 3))
-P('God\'s rule for an overseer is that he be ' + sq('a man of one woman', '1 Timothy', 3, 2) + ', and Peter had a wife (' + r('1 Corinthians', 9, 5) + ').')
+P('God\'s rule for an overseer is that he be ' + sq('a one-woman man', '1 Timothy', 3, 2) + ', and Peter had a wife (' + r('1 Corinthians', 9, 5) + ').')
 
 H('VI', '"Side By Side"')
 P('Asked whether the man is over the woman, Gadberry says, ' + fq('No, I think the Lord put them side by side.', words='No, I think the Lord put him side by side.') + ' Asked whether the Scripture says so, he admits, ' + fq('I don\'t know if he says either way.') + ' It does say: ' + sq('head of a woman is the man', '1 Corinthians', 11, 3) + ', and ' + sq('the husband is head of the wife, as also the Christ is head of the assembly', 'Ephesians', 5, 23) + '. A priest of many years does not know it because his authority is not the Scripture.')

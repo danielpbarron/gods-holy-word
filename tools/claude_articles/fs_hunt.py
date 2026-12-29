@@ -19,7 +19,7 @@ P('Hunt says of his wife, ' + fq('So when we started the church, we began a chur
 Q(fs('Because I believe that God also has a calling, and a calling is not based on gender, the calling is based on the anointing.', 'Garland Hunt'))
 P('He points to Jeremiah, called from the womb. But Jeremiah was a man, and God\'s word to him says nothing of women pastors (' + r('Jeremiah', 1, 5) + '). Where God speaks of who may teach and rule in the assembly, He does base it on man and woman. After the words quoted at the top Paul gives the reason:')
 Q(S('1 Timothy', 2, 13, 14))
-P('The overseer must be ' + sq('a man of one woman', '1 Timothy', 3, 2) + ', and so must the elder (' + r('Titus', 1, 6) + '). A "calling" or an "anointing" that sends a woman to do what God forbids is not from God. See Darwin Fish, ' + WOMEN + ', section III.C, "Submission In The Church."')
+P('The overseer must be ' + sq('a one-woman man', '1 Timothy', 3, 2) + ', and so must the elder (' + r('Titus', 1, 6) + '). A "calling" or an "anointing" that sends a woman to do what God forbids is not from God. See Darwin Fish, ' + WOMEN + ', section III.C, "Submission In The Church."')
 
 H('II', '"It Was The Hebrew Tradition"')
 P('Paul wrote,')
