@@ -50,7 +50,7 @@ async function build({ path, LINK, CSS }) {
   await new Promise((ok, no) => { font.onload = ok; font.onerror = () => no(new Error('the fonts did not load')); });
 
   const clean = s => s.replace(/\s+/g, ' ').trim(), el = (tag, cls, text) => { const e = document.createElement(tag); e.className = cls; if (text) e.textContent = text; return e; };
-  const main = d.querySelector('main'); main.querySelectorAll('sup, script, style, audio, video, iframe, form, button, .notes, .toc, .correction, .trackbacks, .endnote').forEach(x => x.remove());
+  const main = d.querySelector('main'); main.querySelectorAll('sup, script, style, audio, video, iframe, form, button, .notes, .toc, .correction, .trackbacks, .endnote, .tl').forEach(x => x.remove());
   const h1 = main.querySelector('h1.book'), title = clean(h1.textContent) || clean(d.title).split(' · ')[0];
   const by = clean(main.querySelector('.crumbs')?.textContent || ''), sub = clean(main.querySelector('p.sub')?.textContent || '');
   // the byline as it stands, with a date at its end set apart on the right
