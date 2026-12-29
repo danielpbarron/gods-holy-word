@@ -106,7 +106,7 @@ Q(S('Hebrews', 10, 26, 27))
 Q(S('Philippians', 2, 12, 13))
 P('God working in us is the reason we work it out with fear and trembling, not a reason to have no fear. Darwin Fish answers the Calvinist and the Arminian on this together: '
   '"We might typically think that since God is doing it all, then we need to do nothing. But, in reality, just the opposite is true" '
-  '(' + A('security', 'Eternal Security? Yes and No.', '#vi-his-conclusion') + ', VI. His Conclusion). The warnings are given so that the elect heed them, and those who do not heed them show they were never His (' + r('1 John', 2, 19) + '). '
+  '(' + A('security', 'Eternal Security? Yes and No.', '#vi-his-conclusion') + ', VI. His Conclusion). The warnings are given so that the elect heed them, and those who go out are ' + fslib.sq('manifested that they all are not of us', '1 John', 2, 19) + '. '
   'McCoy\'s "case closed" leaves the warnings with nothing to say.')
 P('Where this leads came out in March 2025. Speaking of those who call unbelieving Jews the synagogue of Satan, he turned to his church:')
 Q(mq('Let me ask you this, how many of you profess Christ as your savior, raise your hand. All right, now it\'s gonna get real personal. I won\'t ask you to stand. '
@@ -154,7 +154,7 @@ Q(S('1 Timothy', 2, 12, 13))
 P('(See ' + A('women', 'Scriptural View Of Women', '#ii-authority') + ', II. Authority.) What Scripture teaches about the last things is not tertiary either; denying the resurrection to come overthrows faith (' + r('2 Timothy', 2, 17, ) + '-18). '
   'To sort God\'s word into essentials and non-essentials is the broad way, where "wide and broad makes room for many divergent views" '
   '(' + A('savednot', 'You Think You\'re Saved, But You\'re Not!', '#i-the-broad-way') + ', I. The Broad Way). The Lord said to teach them "to keep all things which I commanded you" (' + r('Matthew', 28, 20) + ').')
-P('With the bar set there, McCoy finds brothers and sisters everywhere. In the same sermon he said of Catholics, ' + il('I think Catholics venerate her too much and I don\'t think Protestants venerate her enough', '16041352', 1145) + ' '
+P('With the bar set there, McCoy can call a Roman Catholic his sister. In the same sermon he said of Catholics, ' + il('I think Catholics venerate her too much and I don\'t think Protestants venerate her enough', '16041352', 1145) + ' '
   '(of Mary; the error of "venerating" her is answered in ' + KIRK + ', III), and of the Roman Catholic activist Lila Rose,')
 Q(mq('We hold many of the same fundamentals. Some of our doctrines are different. I hold her to be a believer in Jesus Christ. She\'s my sister in the Lord.', '16041352', 2740))
 P('Rome teaches another gospel and a false Christ in the Mass (' + A('catholicism', 'Roman Catholicism Leads to Hell', '#vi-false-gospel') + ', VI. False Gospel; VII. A False Christ). '
@@ -182,7 +182,7 @@ P('After Charlie Kirk was killed, McCoy went further:')
 Q(mq('If pastors would make a stand and quit being gnostics, heretics, by saying, I don\'t do politics, politics is dirty. I just preach the gospel. You\'re a heretic, you are a gnostic. '
      'You can read about it, it was an early church heresy, and that\'s exactly what it was. Again, politics is the highest form of community.', '17843044', 3975))
 P('In that sermon he likened Kirk to Moses, and said the churches were seeing ' + il('the outpouring of love for a man that contended for the gospel more than any pulpit in America', '17843044', 3846) + '. '
-  'The Gnostic heresy the apostles named was denying that Joshua Christ came in the flesh (' + r('1 John', 4, 2, ) + '-3; ' + r('2 John', 1, 7) + '), not declining to do politics. '
+  'Scripture names no heresy called Gnostic. The denial it does name is not confessing "Joshua Christ having come in flesh" (' + r('1 John', 4, 2, ) + '-3; see ' + r('2 John', 1, 7) + '), and that has nothing to do with declining politics. '
   'And the apostle who said "I determined not to know anything among you except Joshua Christ, and him crucified" (' + r('1 Corinthians', 2, 2) + ') is the one McCoy\'s words call a heretic. '
   'The Lord said,')
 Q(S('John', 18, 36))
@@ -207,7 +207,7 @@ Q(S('1 Corinthians', 2, 4, 5))
 
 H('VII', 'Conclusion')
 P('Rob McCoy preaches a predestination that determines nothing, a salvation with nothing to fear and nothing to keep, Christ-rejecting Jews who are still in the Father\'s hand, '
-  'a "tertiary" word of God, a Catholic for a sister and a heretic\'s work for good work, and politics for the gospel. That is the broad way, and it is the way he taught Charlie Kirk. '
+  'a "tertiary" word of God, a Catholic for a sister and a heretic\'s work for good work, and politics for the gospel. That is the broad way, and he was Charlie Kirk\'s pastor in it. '
   'What Scripture says of the one who "teaches differently and does not come to healthy words, those of our lord Joshua Christ" is plain:')
 Q(S('1 Timothy', 6, 3, 5))
 Q(S('Matthew', 7, 13, 14))

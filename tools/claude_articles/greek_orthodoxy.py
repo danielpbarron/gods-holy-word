@@ -24,7 +24,7 @@ JDL = 'Joint Declaration of Pope Leo XIV and Ecumenical Patriarch Bartholomew, N
 
 Q(R('Isaiah', 8, 20))
 P('The Greek Orthodox Church is the part of Eastern Orthodoxy led by the Greek patriarchs: the Ecumenical Patriarch of Constantinople, '
-  'whom all the Orthodox call "first among equals," the Patriarch of Jerusalem, and the Church of Greece. What the Orthodox churches hold in common is answered in '
+  'whom the Orthodox call "first among equals," the Patriarch of Jerusalem, and the Church of Greece. What the Orthodox churches hold in common is answered in '
   '<a href="../orthodoxy/">Eastern Orthodoxy Leads To Hell</a>, and what they share with Rome in ' + A('catholicism', 'Roman Catholicism Leads to Hell') + '. '
   'This article answers three things the Greek patriarchs themselves teach and do in the sight of the whole world.')
 
@@ -37,12 +37,12 @@ Q(oq('This is an experience of the Uncreated Light that shines from the Holy Tom
      FIRE, FIREL, 'This is an experience of the Uncreated Light'))
 Q(oq('From the same place from which the Holy Fire emerges every year our Lord himself emerged after his three-day burial, to declare that death had been destroyed forever',
      FIRE, FIREL, 'From the same place from which the Holy Fire emerges'))
-P('The Lord told His disciples exactly where not to look for Him, and the very words they would hear:')
+P('The Lord warned His disciples of signs and wonders, and of men who would point to a place:')
 Q(darwin('Matthew', 24, 23, 26))
 P('"Behold, in the inner rooms! Do not believe." The tomb chamber is such an inner room, and the patriarch comes out of it with "the Uncreated Light" to show the world. '
   'But the messenger at the tomb said,')
 Q(darwin('Matthew', 28, 5, 6))
-P('"Why are you seeking the living among the dead?" (' + r('Luke', 24, 5, 'Luke 24:5') + '). He is not in that tomb, nor does He send fire out of it once a year. '
+P('"Why are you seeking the living among the dead?" (' + r('Luke', 24, 5, 'Luke 24:5') + '). He is not in that tomb. '
   'He ascended into heaven and will come from there (' + r('Acts', 1, 11) + '). Jerusalem is holy, for Jerusalem is God (see ' + A('jerusalemisgod', 'Jerusalem is God') + '). But the Lord said the true worshippers would worship the Father in spirit and truth, not by going to a place, "neither on this mountain nor in Jerusalem":')
 Q(darwin('John', 4, 21, 24))
 P('A wonder does not prove that a thing is of God. God Himself tests His people by signs that come to pass, to see whether they will follow another god:')
@@ -70,9 +70,9 @@ P('When God wanted a tree spared, He said so, and said which one and why: in a s
   '(' + r('Deuteronomy', 20, 19, 'Deuteronomy 20:19-20') + '). He made no law against clearing a forest or ending a kind of beast. To call these things sins is to add to His word:')
 Q(darwin('Deuteronomy', 4, 2))
 Q(R('Proverbs', 30, 6))
-P('Yehvah Himself wiped out every beast and bird of the earth outside the ark (' + r('Genesis', 6, 7) + '). The Lord sent two thousand pigs into the sea to drown (' + r('Mark', 5, 13, 'Mark 5:13') + ') '
-  'and dried up a fig tree with a word (' + r('Mark', 11, 14, 'Mark 11:14') + ', 20). He will burn up the earth and the works in it (' + r('2 Peter', 3, 10) + '). '
-  'And He alone governs the seasons and the weather:')
+P('Yehvah Himself wiped out every beast and bird of the earth outside the ark (' + r('Genesis', 6, 7) + '). The Lord permitted the demons to enter about two thousand pigs, and the herd rushed into the sea and drowned (' + r('Mark', 5, 13, 'Mark 5:13') + '; ' + r('Luke', 8, 33, 'Luke 8:33') + '), '
+  'and He dried up a fig tree with a word (' + r('Mark', 11, 14, 'Mark 11:14') + ', 20). He will burn up the earth and the works in it (' + r('2 Peter', 3, 10) + '). '
+  'And it is He who keeps the seasons:')
 Q(darwin('Genesis', 8, 22))
 P('Bartholomew also explains away what God said to man. He says,')
 Q(oq('We have been called by God, to “be fruitful, increase and have dominion in the earth” (Gen 1:28). Dominion is a type of the Kingdom of Heaven. . . . '

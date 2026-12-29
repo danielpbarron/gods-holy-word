@@ -84,7 +84,7 @@ P('Not every image is forbidden. God Himself commanded the cherubim and the bron
   'What He forbids is bowing to an image and serving it, which is exactly what the Orthodox do with theirs. He forbade it even as an image of Himself, the true God:')
 Q(darwin('Deuteronomy', 4, 15, 16))
 P('The golden calf was made as an image of the God who brought Israel out of Egypt, and Aaron called its feast "a feast to Yehvah" (' + r('Exodus', 32, 5) + '). '
-  'Its honor was supposed to pass to Him. God was so angry He would have destroyed them (' + r('Exodus', 32, 10) + '). '
+  'God was so angry He would have destroyed them (' + r('Exodus', 32, 10) + '). '
   'Even the bronze serpent, which God Himself commanded Moses to make, became an idol once Israel burned incense to it, and King Hezekiah, who "did the right in Yehvah\'s eyes" (' + r('2 Kings', 18, 3) + '), crushed it:')
 Q(darwin('2 Kings', 18, 4))
 P('The Orthodox kiss and bow to their images and curse those who will not. Scripture curses them instead (' + r('Deuteronomy', 27, 15) + '). '
@@ -95,9 +95,9 @@ P('"Theotokos" (God-bearer) is the Orthodox title for Mary. Fr. John Breck, a fo
 Q(oq('For this reason, we conclude most of our liturgical services with a word of supplication that to many people, including many other Christians, sounds scandalous or blasphemous: “Most holy Theotokos, save us!”',
      BRECK, 'Fr. John Breck, "Most Holy Theotokos, Save Us!", ' + OCA + ', 2003', 'we conclude most of our liturgical services'))
 P('He also says of Mary, "she is able to intercede for us before her Son and our God, and thereby to \'deliver our souls from death,\'" and that "the liturgy at times attributes to her the title Mediatrix." '
-  'It does sound blasphemous, because it is. Mary herself said she needed a Savior:')
+  'It does sound blasphemous, because it is. Mary herself called God her Savior:')
 Q(darwin('Luke', 1, 46, 47))
-P('There is one Savior and one name:')
+P('There is salvation in no other, and no other name:')
 Q(darwin('Acts', 4, 12))
 P('The Confession of Dositheus says the Orthodox give Mary "the adoration of <i>hyperdulia</i>" (italics in original), that she is "beyond compare, as well as above all Angels as Saints" (Question 4), '
   'and that "the Mother of God the Word, the ever-virgin Mary," never sinned (Decree 6). But "all sinned" (' + r('Romans', 3, 23) + '), and the Lord Himself turned the praise of His mother to the praise of obedience:')
@@ -114,7 +114,7 @@ Q(oq('He continually repeats the prayer with each aspiration and breath, placing
 P('The Lord said,')
 Q(darwin('Matthew', 6, 7))
 P('Paul prayed "with the mind" (' + r('1 Corinthians', 14, 15) + '). We are to gird up the loins of our minds (' + r('1 Peter', 1, 13) + '), not empty them. '
-  'A mind emptied of thought by breathing and repeating words is the way of the heathen, and it is open to any spirit that comes. The same OCA page also says,')
+  'A mind emptied of thought by breathing and repeating words is the way of the nations (' + r('Matthew', 6, 7) + '). The same OCA page also says,')
 Q(oq('Thus, to pray “Lord Jesus Christ, Son of God” is already to be a child of God, and already to be certain that the Holy Spirit is in you.',
      JESUS, 'The Jesus Prayer, ' + OCA, 'Thus, to pray'))
 P('The Lord says otherwise:')
@@ -128,7 +128,7 @@ P('And before communion each one prays, "<i>I believe also that this is truly Th
   '(<a href="' + frag(COMM, 'I believe also that this is truly') + '">Communion, ' + OCA + '</a>, italics in original). '
   'But the Lord said the bread and the cup are "in remembrance of Me," and the one who eats must first examine himself:')
 Q(R('1 Corinthians', 11, 24, '1 Corinthians 11:24-29'))
-P('A baby cannot remember the Lord\'s death, examine himself, or discern anything. The Orthodox put into infants\' mouths what they say is the very body of God and teach them from birth that it takes away their sins. '
+P('A baby at the breast does not remember the Lord\'s death or examine himself, as the one who eats is told to do. The Orthodox put into infants\' mouths what they say is the very body of God and teach them from birth that it takes away their sins. '
   'But "the flesh profits nothing" (' + r('John', 6, 63) + '), and "where there is forgiveness of these, there is no longer an offering for sin" (' + r('Hebrews', 10, 18) + '). '
   'See ' + A('catholicism', 'Roman Catholicism Leads to Hell', '#vii-a-false-christ') + ', VII. A False Christ.')
 
@@ -144,12 +144,12 @@ Q(darwin('Luke', 16, 25, 26))
 Q(R('Hebrews', 9, 27))
 P('When David\'s child died, David stopped fasting and praying for him:')
 Q(darwin('2 Samuel', 12, 22, 23))
-P('Each one is judged "according to what he practiced" through the body (' + r('2 Corinthians', 5, 10) + '), not by what his relatives pay a priest to do after he is gone. '
+P('Each one is judged "according to what he practiced" through the body (' + r('2 Corinthians', 5, 10) + '), not by what his relatives and a priest do after he is gone. '
   'See ' + A('hell2', 'Once In Hell, Always In Hell?') + '.')
 
 H('VII', 'Forbidding To Marry')
 Q(R('1 Timothy', 4, 1, '1 Timothy 4:1-3'))
-P('The Orthodox let a married man become a priest, and they boast that they are not like Rome in this. But the OCA writes,')
+P('The Orthodox let a married man become a priest. But the OCA writes,')
 Q(oq('His marriage, however, must be the first for both him and his wife, and he may not remarry and continue in his ministry if his wife should die. If a single man is ordained, he may not marry and retain his service.',
      ORDERS, 'Holy Orders, ' + OCA, 'His marriage, however, must be the first'))
 Q(oq('Since the sixth century it has been the rule in the Orthodox Church that the bishops be single men or widowers.',
@@ -165,7 +165,7 @@ Q(oq('men who after baptism have been married twice or are married to a widow ar
      ENCYC, ENCYCL, 'men who after baptism have been married twice'))
 P('Scripture says death does end the bond. There is no marriage in the resurrection (' + r('Matthew', 22, 30) + '), and')
 Q(darwin('Romans', 7, 2, 3))
-P('Paul does not merely "tolerate" a widow\'s marriage. He commands it: "let them marry" (' + r('1 Corinthians', 7, 9) + '), "she is free to be married to whom she wants" (' + r('1 Corinthians', 7, 39) + '), '
+P('Paul does not merely "tolerate" a widow\'s marriage. He leaves her free, and for some he wills it: "let them marry" (' + r('1 Corinthians', 7, 9) + '), "she is free to be married to whom she wants" (' + r('1 Corinthians', 7, 39) + '), '
   'and "I want then younger women to marry" (' + r('1 Timothy', 5, 14) + '). A fourth marriage after three deaths is as lawful as the first. '
   'To forbid it, to punish a widow for remarrying, and to bar a man from service for marrying a widow is "forbidding to marry." '
   'See ' + A('letthemmarry', 'Let Them Marry') + '.')
@@ -232,7 +232,7 @@ P('He came "taking a servant\'s form" (' + r('Philippians', 2, 7) + '), and He s
 
 H('XII', 'Conclusion')
 P('The Orthodox put their tradition beside the Word of God and forbid their people to read parts of it. They curse those who will not worship images, '
-  'pray to Mary to save them, repeat words like the heathen, feed bread to babies for the remission of sins, pay priests to pray souls out of Hades, '
+  'pray to Mary to save them, repeat words like the heathen, feed bread to babies for the remission of sins, have priests pray souls out of Hades, '
   'forbid marriage while they bless adultery, command abstaining from foods, deny that Yehvah creates the bad (' + r('Isaiah', 45, 7) + '), and curse the Son\'s own words about His God. '
   'Their claim to be the one ancient Church does not change what they teach. The Jews of old held the Scriptures too, yet "The priests did not say, \'Where is Yehvah?\'" '
   '(' + r('Jeremiah', 2, 8) + '). The Lord says,')
