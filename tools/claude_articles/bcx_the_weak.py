@@ -81,7 +81,7 @@ P('To Malcolm Collins the thing is over, for he says that they have done their p
 H('VII', '"His Line Ends With Him"')
 P('If birth is the judgment, then whoever has no children has been condemned. They say it openly. Malcolm Collins says of a man whose girlfriend does not want any,')
 Q(say('gamers', 'And so his life ends with him. His line ends with him. He is a genetic dead end', words=('And so his life ends with him', 'He is a genetic dead end')))
-P('A man and wife who choose not to have children are living in sin, by his account, about as much as two men together: he does not see that as ' + inl('obamacare', 'a particularly higher life of sin than a couple that is childless by choice') + '. And whoever persuades another person not to have a child is a murderer:')
+P('A man and wife who choose not to have children are living in sin, by his account, about as much as two men together: he does not see that as a ' + inl('obamacare', 'particularly higher life of sin than a couple that is childless by choice', words='a particularly higher life of sin than a couple that is childless by choice') + '. And whoever persuades another person not to have a child is a murderer:')
 Q(say('babies', 'If you convince somebody to not have a kid, you have also killed somebody.', words='If you convince somebody to not have a kid, you have also killed somebody'))
 P('Then what was Paul? And what was Joshua Christ? The disciples once said to Him that it might be better not to marry at all, and He did not correct them:')
 Q(S('Matthew 19:11-12', keep=['1 Corinthians 7:6-7']))
