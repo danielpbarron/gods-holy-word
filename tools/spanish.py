@@ -21,9 +21,12 @@
 # (the project's spanish/full/ folder: tools/site.py there writes them), so change the Spanish there, not here. A book is on
 # the Spanish pages as soon as its file is there: nothing else has to be told about it.
 #
-# The Spanish is Claude's translation. In Darwin Fish's 18 books the numbered notes are his, translated; nothing here changes
-# his English. In Claude's 48 books it follows Claude's own English, and the notes are Claude's; "his" in the data lists the
-# verses that Darwin Fish has translated in them himself, and "intro" is "How this rendering was made" in Spanish.
+# The Spanish is Claude's translation, "translated from the hebrew and greek with consideration of how darwin translated the
+# hebrew and greek to english" (Daniel 2026-12-29). The labels, the descriptions and the notes on the book pages say it that
+# way: never that it "follows" the English. In Darwin Fish's 18 books the numbered notes are his, translated; nothing here
+# changes his English. In the 48 books that he has not translated, Claude's own English was considered too, and the notes are
+# Claude's; "his" in the data lists the verses that Darwin Fish has translated in them himself, and "intro" is "How this
+# rendering was made" in Spanish.
 #
 # While the pages are linked from nowhere they are kept out of the sitemap (tools/link_previews.py gives them a link
 # preview all the same, as UNLINKED, because Daniel shares their addresses by hand), the search data and the files for AI (both read docs/data/books.json), and every page says
@@ -86,15 +89,23 @@ def slug(name):
 SLUG = {s: slug(es) for s, es in NAMES.items()} | {'song-of-songs': 'cantares'}      # cited as «Cantares 5:2»
 esc = pages.esc
 
-LABEL = ('<div class="claude-label">Traducción al español hecha por Claude, que sigue la traducción al inglés de Darwin Fish, '
-         '<i>God\'s Holy Word</i>. No es una traducción de Darwin Fish. Las notas numeradas son las suyas, traducidas; '
-         'las notas con letra son de esta traducción.</div>')
+def tongue(b):
+    """What a book was translated from, after "del"."""
+    return 'griego' if b['t'] == 'nt' else 'hebreo y del arameo' if b['s'] in ('ezra', 'daniel') else 'hebreo'
+
+
+NOTES = ('No es una traducción de Darwin Fish. Las notas numeradas son las suyas, traducidas; las notas con letra son de esta traducción.')
+LABEL = ('<div class="claude-label">Traducción al español hecha por Claude a partir del %s, teniendo en cuenta cómo lo tradujo Darwin Fish '
+         f'al inglés en <i>God\'s Holy Word</i>. {NOTES}</div>')
 # On Claude's 48 books. The verses that Darwin Fish has translated in them himself are named (pages.label() on the English pages)
-CLAUDES = ('<div class="claude-label">Traducción al español hecha por Claude, que sigue su propia versión en inglés, hecha al estilo de '
-           '<i>God\'s Holy Word</i>, de Darwin Fish. No es una traducción de Darwin Fish%s. Las notas también son de Claude.</div>')
+CLAUDES = ('<div class="claude-label">Traducción al español hecha por Claude a partir del %s, teniendo en cuenta cómo traduce Darwin Fish en '
+           '<i>God\'s Holy Word</i> y la versión en inglés de Claude, hecha al mismo estilo. No es una traducción de Darwin Fish%s. '
+           'Las notas también son de Claude.</div>')
 # On the list, once it has some of those books
-MIXED = LABEL.replace('</div>', ' Los libros que él no ha traducido (de 1 Crónicas a Malaquías y de 1 Corintios a Apocalipsis) siguen la versión '
-                      'en inglés de Claude, hecha a su estilo, y sus notas son de Claude.</div>')
+MIXED = ('<div class="claude-label">Traducción al español hecha por Claude a partir del hebreo, del arameo y del griego, teniendo en cuenta '
+         f'cómo los tradujo Darwin Fish al inglés en <i>God\'s Holy Word</i>. {NOTES} En los libros que él no ha traducido (de 1 Crónicas a '
+         'Malaquías y de 1 Corintios a Apocalipsis), Claude tuvo en cuenta además su propia versión en inglés, hecha al mismo estilo, y las notas '
+         'son de Claude.</div>')
 # Darwin's notice stands as he has it, with what it says in Spanish after it
 FOOTER = ('<footer class="site">God\'s Holy Word, una traducción con notas, por Darwin Fish · P. O. Box 130, Moodys, OK 74444, USA · 1-800-HOW-TRUE · '
           '<a href="https://www.atruechurch.info">atruechurch.info</a> · <a href="https://www.800howtrue.com">800howtrue.com</a><br>'
@@ -132,9 +143,9 @@ class Spanish(pages.Lang):
 
     def slug(self, s): return SLUG[s]
     def label(self, b, d, n=None):
-        if b['d']: return LABEL
+        if b['d']: return LABEL % tongue(b)
         his = [v if n is None else f'el versículo {v.split(":")[1]}' for v in d.get('his', []) if n is None or v.split(':')[0] == str(n)]
-        return CLAUDES % (f', pero {" y ".join(his)} {"sigue" if len(his) == 1 else "siguen"} la suya' if his else '')
+        return CLAUDES % (tongue(b), f', aunque {" y ".join(his)} sí {"lo" if len(his) == 1 else "los"} tradujo él al inglés' if his else '')
     def notes_title(self, b, n): return f'Notas de {esc(b["n"])} {n} ' + ('(de Darwin Fish, traducidas)' if b['d'] else '(de Claude)')
     def lettered_title(self, b, n): return 'Notas de la traducción al español (de Claude)'
 
@@ -145,13 +156,14 @@ class Spanish(pages.Lang):
                 f'Si&nbsp;algo en esta traducción está mal, <span class="nw">por favor, díganoslo:</span> <a class="nw" href="mailto:{EMAIL}">{EMAIL}</a>.</p></aside>\n')
 
     def about_chapter(self, b, words):
-        if not b['d']: return f'Traducción de Claude al español, que sigue su versión en inglés al estilo de la de Darwin Fish, con notas: {words}'
-        return f'Traducción de Claude al español, que sigue la de Darwin Fish, con sus notas: {words}'
+        what = f'Traducción de Claude del {tongue(b)} al español, que tiene en cuenta '
+        if not b['d']: return f'{what}su versión en inglés al estilo de la de Darwin Fish, con notas: {words}'
+        return f'{what}la de Darwin Fish al inglés, con sus notas: {words}'
 
     def about_book(self, b):
-        whose = ('la traducción al inglés de Darwin Fish, con sus notas traducidas' if b['d'] else
-                 'su propia versión en inglés, al estilo de la traducción de Darwin Fish, con notas')
-        return (f'{b["n"]} en español: traducción de Claude que sigue {whose}. '
+        whose = ('la de Darwin Fish al inglés, con sus notas traducidas' if b['d'] else
+                 'la versión en inglés de Claude, al estilo de la de Darwin Fish, con notas')
+        return (f'{b["n"]} en español: traducción de Claude del {tongue(b)}, que tiene en cuenta {whose}. '
                 f'{b["c"]} capítulo{"" if b["c"] == 1 else "s"}. No es una traducción de Darwin Fish.')
 
     def how(self, b, d): return how(b) if b['d'] else how_claudes(b, d)
@@ -182,8 +194,8 @@ def how(b):
     orig = 'hebreo' if he else 'griego'
     return (f'<h2>Cómo se hizo esta traducción</h2>\n'
             f'<p><b>Esta nota es de Claude, no de Darwin Fish.</b></p>\n<ul>\n'
-            f'<li><b>Qué es.</b> Claude tradujo {esc(b["n"])} al español del {orig}, tomando en cada lugar las decisiones que Darwin Fish tomó en su '
-            f'traducción al inglés: el sentido que da a cada palabra, dónde es más literal que las Biblias conocidas, sus párrafos, sus '
+            f'<li><b>Qué es.</b> Claude tradujo {esc(b["n"])} del {orig} al español, teniendo en cuenta en cada lugar las decisiones que Darwin Fish '
+            f'tomó en su traducción al inglés: el sentido que da a cada palabra, dónde es más literal que las Biblias conocidas, sus párrafos, sus '
             f'cursivas y el lugar de cada nota. Donde el inglés y el {orig} no dicen lo mismo y ninguna nota suya lo explica, el español '
             f'sigue el {orig}; esos lugares están anotados para preguntárselos a él. Darwin Fish no ha revisado esta traducción.</li>\n'
             f'{source}\n{gods}\n'
@@ -201,9 +213,8 @@ def how(b):
 def how_claudes(b, d):
     """The same for Claude's books: "intro" of the data, which is "How this rendering was made" in Spanish, with a line on the
     Spanish before it and the line on the verse numbers after it (numbers() of tools/how_translated.py on the English pages)."""
-    orig = 'griego' if b['t'] == 'nt' else 'hebreo y del arameo' if b['s'] in ('ezra', 'daniel') else 'hebreo'
-    here = (f'<li><b>El español.</b> Claude tradujo {esc(b["n"])} al español del {orig}, siguiendo en cada lugar su propia versión en inglés, y '
-            'tradujo también las notas de esa versión. El español distingue lo que el inglés no puede: «tú» y «vosotros», masculino y femenino; '
+    here = ('<li><b>El español.</b> Donde la versión en inglés no dice lo mismo que el original, el español sigue el original. Las notas son las '
+            'de esa versión, traducidas. El español distingue lo que el inglés no puede: «tú» y «vosotros», masculino y femenino; '
             'cada uno sigue al original. Donde una nota cita una Biblia inglesa, se cita una española que diga lo mismo cuando la hay: la Reina-Valera '
             'de 1960 (RV1960), la de 1909 (RV1909) o La Biblia de las Américas (LBLA). Cuando no la hay, quedan las palabras inglesas entre “ ” con su '
             'sentido en español entre corchetes. Las notas con letra (a, b, c), donde las hay, son solo del español.</li>\n')
@@ -260,14 +271,14 @@ def book_list(books):
     legend = f'{n} libros' if n == len(NAMES) else f'Por ahora, {many}' + (f': {few}' if few else '')
     what = few or ('La Biblia' if n == len(NAMES) else f'{n} libros de la Biblia')
     of = lambda t, title: f'<h2 class="t" id="{t}">{title}</h2><div class="blist">{part(t)}</div>' if part(t) else ''
-    main = ('\n<div class="read books"><h1 class="book">Español</h1>' + (LABEL if all(b['d'] for b in books) else MIXED)
+    main = ('\n<div class="read books"><h1 class="book">Español</h1>' + (LABEL % 'hebreo y del griego' if all(b['d'] for b in books) else MIXED)
             + f'<p class="legend"><span>{legend}</span><a href="#notes">Abreviaturas de las notas</a></p></div>\n'
             f'{of("ot", "Antiguo Testamento")}{of("nt", "Nuevo Testamento")}\n'
             '<div class="read about"><h2 class="t" id="notes">Abreviaturas de las notas</h2>\n'
             '<p>Las de Darwin Fish, de sus notas de traducción:</p>\n' + dl(ABBR)
             + '\n<p>Las que añade esta traducción al español:</p>\n' + dl(OURS_ABBR) + '</div>\n')
-    return pages.page(FOLDER.rstrip('/'), 'Español', f'{what} en español: traducción de Claude que sigue la traducción al inglés de Darwin Fish, '
-                      'con sus notas traducidas. No es una traducción de Darwin Fish.', main, ('share.js', 'mine.js'), L=ES)
+    return pages.page(FOLDER.rstrip('/'), 'Español', f'{what} en español: traducción de Claude del hebreo, del arameo y del griego, que tiene en cuenta '
+                      'la de Darwin Fish al inglés, con sus notas traducidas. No es una traducción de Darwin Fish.', main, ('share.js', 'mine.js'), L=ES)
 
 
 # What heb_shift.py says of the verses that the Hebrew numbers differently -> Spanish; every form that it writes, in this order

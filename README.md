@@ -129,10 +129,12 @@ add a line with the person who suggested it, with `class="other"` when that is n
 ## Spanish (`espanol/`)
 
 The books in Spanish (Daniel 2026-12-25: Genesis and John; 2026-12-27: all the others, each when it is finished), Claude's
-translation. Darwin's 18 books follow his English, with his footnotes translated; Claude's 48 follow Claude's English and
-have its footnotes, and their label says so. `espanol/` is the list of books, `espanol/juan/` a book and `espanol/juan/3/` a
-chapter. They work like the English pages and are written by the same functions (`tools/pages.py`, with the Spanish words in
-`tools/spanish.py`); `tools/cachebust.py` runs both.
+translation from the Hebrew, Aramaic and Greek, "with consideration of how darwin translated the hebrew and greek to
+english" (Daniel 2026-12-29). The label on each page says so, and never that it "follows" the English. In Darwin's 18 books the
+numbered footnotes are his, translated; in the other 48 Claude's English was considered too, and the footnotes are Claude's.
+`espanol/` is the list of books, `espanol/juan/` a book and `espanol/juan/3/` a chapter. They work like the English pages and
+are written by the same functions (`tools/pages.py`, with the Spanish words in `tools/spanish.py`); `tools/cachebust.py`
+runs both.
 
 - **A new book** needs only its file in `docs/data/spanish/`, which `tools/site.py` of the translation's working files writes
   (below). Then run `python3 tools/cachebust.py` and `python3 tools/link_previews.py`. The list, the order of the chapters,
