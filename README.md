@@ -22,8 +22,9 @@ Everything served is in `docs/` (a static site, no build step needed to host it)
   volumes because the PDF's text layer loses their vowel points.
 - `download/`: the whole translation and the articles as text files for loading into an AI (see "Files for AI"), and copies
   of Darwin's two PDF volumes.
-- `apple-touch-icon.png`: the picture phones use when a reader adds the site to the home screen (steps on the About page);
-  `tools/home_icon.py` names it in every page.
+- `favicon.ico`, `favicon.png`: the icon in browser tabs. `apple-touch-icon.png`: the picture phones use when a reader adds the
+  site to the home screen (steps on the About page). `tools/icon_files.py` draws them, `tools/home_icon.py` names them in every page.
+- `img/titus-sketch.webp`: the pencil sketch behind the title on the welcome page, drawn by `tools/welcome_sketch.py` from the photo of the Arch of Titus.
 - `_headers`: has Cloudflare send the text files as UTF-8, so browsers show their Hebrew and Greek.
 - `sitemap.xml`: the list of public pages for search engines, written by `tools/sitemap.py`; `robots.txt` points to it.
 
@@ -48,13 +49,15 @@ Until December 2026 every chapter was a `#` address on the home page (`https://h
 What the pages do in the browser: `app.js` runs a chapter (footnotes, marking the verse in the address, hiding numbers),
 `search.js` and `near.js` the search page (see "Search"), `refs.js` reads references and old addresses, `share.js` makes links
 to selected words, and `mine.js` is My Notes. A reader's notes, highlights and bookmarks can be kept in named groups (Daniel
-2026-12-27): while a group is chosen, everything saved goes into it. One group can be sent to someone as a file and added to their own notes, or put on
+2026-12-27): while a group is chosen, everything saved goes into it. A group can have a short description (`about`). A group can be turned off, and then doesn't show on the pages (`off`). One group can be sent to someone as a file and added to their own notes, or put on
 the website and opened by a link (`holygods.org/notes/<id>`, kept by `worker/index.js`, which also
-draws the link's preview card, a Bible with the group's name on a sticky note: `worker/card.js`, `tools/note_card.py`; Daniel can remove any at `/admin/groups`). How they are stored is at the top of `mine.js`. Passages mentioned in a note are links (`mentions` in `refs.js`).
+draws the link's preview card, a Bible with the group's name on a sticky note: `worker/card.js`, `tools/note_card.py`; Daniel can remove any at `/admin/groups`). A group can be one of questions, with an answer box under each and a "Send answers" button; only we can make one, and the answers are kept by the Worker and shown only at `/admin/groups` or with our key (`answers` in `worker/index.js`). How they are stored is at the top of `mine.js`. Passages mentioned in a note are links (`mentions` in `refs.js`).
 
-The header is the same on every page: the site name, a search button and a menu button. `tools/searchbox.py` writes it
-into each page (change the markup or the menu's links there), `docs/header.js` opens the search box and the menu, and
-the styles are in `style.css`. After changing any page, style or script, run `python3 tools/cachebust.py`: it rewrites the
+The header is the same on every page: the site name and three icons, a book (Books), a newspaper (Articles) and an i in a
+circle (About). `tools/searchbox.py` writes it into each page (change the markup or the links there), and the styles are in
+`style.css`. The search button is in the row of icons under the header (see "Buttons above the title"). The home page and the
+search page have a search box of their own instead, and on the welcome page, which has neither, the button is in the header
+(`docs/header.js` runs that one). After changing any page, style or script, run `python3 tools/cachebust.py`: it rewrites the
 shared parts of every page and refreshes the `?v=` stamps, so browsers load the new files.
 
 The fonts, colors, corners, buttons and note boxes are set once, at the top of `style.css`, and used by the reader, the
@@ -79,7 +82,8 @@ Whenever a page is added or changed, before pushing:
    book and chapter pages, the files for AI and the sitemap. Its last line says how many link previews are out of date.
 2. Run `python3 tools/link_previews.py`. It redraws the link preview image (the picture chat apps show when a link is
    pasted) of every page that changed and updates the page's preview tags. The Articles list changes when something is
-   added to it, so it is redrawn too.
+   added to it, so it is redrawn too. A chapter's picture is an open Bible turned to it (`tools/chapter_previews.js`), a book's the same Bible at the start of the book (`tools/book_previews.js`), an
+   article's is a newspaper with its title as the headline (`tools/article_previews.js`), and the two lists of books have the closed Bible of the note groups' card (`tools/cover_previews.js`); Daniel, December 28, 2026.
 3. Run `python3 tools/link_previews.py --check`. It must say every public page is up to date.
 4. Commit the pages, `docs/download/` and `docs/img/previews/` (new and changed images) together, in the same push.
 
@@ -97,11 +101,18 @@ quote against its source. To put one back: add its address to `CHECKED` in `tool
 `python3 tools/articles_index.py refresh`, then the steps above. The home page, the search, the sitemap and the files for AI follow
 the list by themselves.
 
+**Bold, italics and underlining in a quote.** Claude's articles keep what the source has, and say so in the parentheses after the
+quote, in Darwin's words: "bold in original", "italics in original" (Daniel, December 28, 2026). `tools/claude_articles/source_marks.py`
+adds it when an article is written. When the emphasis is ours, write it by hand: "(Luke 8:12, italics added)".
+
+**A quote's clip has only the words quoted.** Where one recording was used for several quotes, `cuts` in
+`tools/claude_articles/godlogic_clips.json` names the clip of each.
+
 ## The tract designs (`tract/`)
 
 `docs/tract/<name>/` are the designs of the tract, written by `tools/tracts.py` (run by `cachebust.py`) from the words of
 `docs/atc/tract/index.html`; change the words there only. The table `TOPIC` says which article each statement leads to.
-`docs/tract/index.html` lists them by hand. `tools/tract_codes.py` draws the QR codes, each in its tract's style, and
+`docs/tracts/index.html` lists them by hand (it was at `tract/` until 2026-12-28, which forwards to it). `tools/tract_codes.py` draws the QR codes, each in its tract's style, and
 `tools/tract_pictures.py` the pictures (after a change of a design's look). People have the codes saved on their phones, so the
 addresses must never change. `tools/tract_previews.js` holds how each design is laid out in its link preview; a new design needs a line there. `tools/tract_blocks.py` draws the pixel pictures of the block world.
 
@@ -117,11 +128,16 @@ add a line with the person who suggested it, with `class="other"` when that is n
 
 ## Spanish (`espanol/`)
 
-Genesis and John in Spanish (Daniel 2026-12-25), Claude's translation following Darwin's, with his footnotes translated:
-`espanol/` is the list of books, `espanol/juan/` a book and `espanol/juan/3/` a chapter. They work like the English pages
-and are written by the same functions (`tools/pages.py`, with the Spanish words in `tools/spanish.py`); `tools/cachebust.py`
-runs both.
+The books in Spanish (Daniel 2026-12-25: Genesis and John; 2026-12-27: all the others, each when it is finished), Claude's
+translation. Darwin's 18 books follow his English, with his footnotes translated; Claude's 48 follow Claude's English and
+have its footnotes, and their label says so. `espanol/` is the list of books, `espanol/juan/` a book and `espanol/juan/3/` a
+chapter. They work like the English pages and are written by the same functions (`tools/pages.py`, with the Spanish words in
+`tools/spanish.py`); `tools/cachebust.py` runs both.
 
+- **A new book** needs only its file in `docs/data/spanish/`, which `tools/site.py` of the translation's working files writes
+  (below). Then run `python3 tools/cachebust.py` and `python3 tools/link_previews.py`. The list, the order of the chapters,
+  the names and addresses, the links between the Spanish books, and the "How this translation was made" at the bottom of a
+  book's page come from there by themselves.
 - **The addresses are in Spanish** (Daniel 2026-12-26): `espanol/`, and each book under its Spanish name without accents
   (`slug()` in `tools/spanish.py`). For their first day the pages were at `spanish/john/3/`, and links to them were posted,
   so the Worker forwards everything under `/spanish/` to its page under `/espanol/` (`worker/index.js`; `wrangler.jsonc`
@@ -141,12 +157,15 @@ runs both.
 - **Hebrew and Greek**: a Spanish chapter uses the English chapter's file in `docs/data/orig/` for the original, and its own
   file `docs/data/spanish/orig/<book>/<chapter>.json` for which Spanish word belongs to which word of the original (Daniel
   2026-12-25). What is in those files is at the top of `tools/spanish_orig.py`, which checks them against the Spanish text
-  (`tools/cachebust.py` runs it). They are made in the translation's working files (`tools/match/` there: a program matches
-  the Spanish to the original by way of the English matching, Claude read the doubtful words, `m5_site.py` writes the
-  files), so after a change to a Spanish verse the matching is made again there. Until then that verse is shown without
-  partners: `docs/orig.js` compares each verse's words with the number kept in the file. John 18:31-32 is divided as the
-  Greek editions divide it (Darwin's English has the number 32 twice), so the file carries those two verses' Greek itself.
-  The matching is Claude's.
+  (`tools/cachebust.py` runs it). All 66 books have it since 2026-12-29. They are made in the translation's working files
+  (`tools/match/` there: a program matches the Spanish to the original by way of the English matching, Claude read Genesis
+  and John word by word and the kinds of slip found in the other books, `m5_site.py` writes the files), so after a change to
+  a Spanish verse the matching is made again there. Until then that verse is shown without partners: `docs/orig.js` compares
+  each verse's words with the number kept in the file. John 18:31-32 is divided as the Greek editions divide it (Darwin's
+  English has the number 32 twice), and so is Matthew 21:25-26, so the files carry those four verses' Greek themselves.
+  A book without a folder in `docs/data/spanish/orig/` has not been matched yet: the button shows its original without
+  partners, a word of it still opens its box, and `tools/cachebust.py` lists the book as "not matched yet". The matching is
+  Claude's.
 - **The word box is in Spanish** (Daniel 2026-12-26). The form of a word ("sustantivo, masculino, singular") is put into
   Spanish by `GHW_FORM` in `docs/es.js` from the English line in the chapter file; `node tools/spanish_forms.js` checks that
   every line of every book comes out wholly in Spanish, so **a new kind of form description needs its Spanish there**. "En
@@ -155,7 +174,7 @@ runs both.
   is in Spanish (`GHW_HAVE` in `docs/es.js`, written by `tools/spanish.py`) and on the English pages otherwise.
 - **Reader's own notes**: a Spanish chapter is saved as `#spanish/john-3` (the English one is `#john-3`), so highlights,
   notes, bookmarks and "Continue at" keep the two apart.
-- Links in the notes to Genesis and John stay in Spanish; links to any other book go to the English page.
+- Links in the notes to a book that is in Spanish stay in Spanish; links to any other book go to the English page.
 
 ## The tract (`atc/tract/`)
 
@@ -166,9 +185,24 @@ page. The PDF stays as it is. The words are the tract's own, misprints included,
 ## Buttons above the title
 
 `tools/page_buttons.py` (run by `tools/cachebust.py`) writes a row of icons above the title of every page except the home, welcome,
-search and 404 pages and the exact copies of Darwin's files: bookmark, copy link, and, where the page has them, show or hide verse
-numbers and footnote markers. When the page is scrolled the row stops under the site header and becomes the title bar
-(`docs/pagebar.js` and `.pagerow` in `docs/style.css`). `docs/mine.js` runs the first two icons. Chapter pages have a fifth one:
+search and 404 pages and the exact copies of Darwin's files: bookmark, copy link, where the page has them, show or hide verse
+numbers and footnote markers, on a chapter the Hebrew or Greek beside the English, and last the search button. `docs/mine.js`
+runs the first two.
+
+As the page is scrolled down, the site header and this row go out of view with it. When it is scrolled up, from anywhere, the row
+comes back, stuck to the top of the screen, and at the top of the page the header is above it again (Daniel 2026-12-29;
+`docs/pagebar.js` and `.pagerow` in `docs/style.css`). A page opened partway down, at a verse, has the row in view until the
+reader scrolls down. The search page has only the search box in its row.
+
+## Searching the page itself
+
+The search button opens the box over the row (`docs/find.js`). While one types, every match on the page is marked, the page goes to
+the nearest one, and two small buttons on the matched word go to the one before it and the next. Closing the box takes the marks
+away. The Search button and Enter look through the whole site, as below. What counts as a match is at the top of the script.
+The marks are drawn by the browser (`::highlight` in `docs/style.css`), so nothing in the page changes.
+
+While the box is being typed in, `scroll-padding-top` must be 0 (`html:has(#q:focus)` in `docs/style.css`): with that space
+above, iPhones move the page a little at every letter.
 
 ## Hebrew and Greek beside the English
 
@@ -200,6 +234,15 @@ can play the clip, and follows the link when a clip doesn't start. So nobody see
 - `tools/play_clips.py` (run by `tools/cachebust.py`) marks the links. Links to a clip itself (`href="audio/..."`) are marked as they
   are. Links to the show are looked up in `tools/claude_articles/play_clips.json` by address and by the words quoted, so **a changed or
   new quote needs a line there and a clip in the article's `audio/` folder**; until then it keeps its plain link, and the tool prints it.
+- **What a clip holds** (Daniel 2026-12-28: "some of the audio clips don't prove our point because they lack the context to
+  understand what the speaker means. but i don't want the clips to repeat what other clips have already said"). A quote that is
+  clear by itself has a clip of its own words only. Otherwise the clip ("...-context.mp3") starts at the question he was answering, or
+  where his thought begins, and ends where the thought ends. When it has other quotes of the article in it, only the first of them
+  has the button: no two clips of an article have the same talk in them. In `play_clips.json` the longer clip's line has `len`
+  (seconds) and `at` (where the quote is in it), and a covered quote's line has `in` (the clip it is heard in) and `at`, no `clip`.
+  The button then says "0:48, 3 quotes", each quote lights up while it is said, and a covered quote in a block or in another
+  section says where its clip is. How they were chosen and cut: project folder `website-changes/play-buttons/context/`. The clips of
+  only the quoted words are kept in `quote-check/clips-tight/`; the checking list still plays them.
 - `sound` in `worker/index.js` serves the clips in parts, which iPhones and Safari need to play them.
 
 ## Block timelines in the articles
@@ -212,7 +255,7 @@ page with an example of each kind, to look at and then delete.
 
 ## Search (`search/`)
 
-All searching happens in the reader's browser (`docs/search.js`). It loads the text of all verses and articles
+This is the search of the whole site; it all happens in the reader's browser (`docs/search.js`). It loads the text of all verses and articles
 (`data/search-verses.json` and `data/search-articles.json`, rebuilt by `tools/cachebust.py`) and lists those that have every
 word typed. An article whose title, or name on the Articles list, is what was typed comes first among the articles. A word
 found in no verse is taken for a misspelling only when the articles don't use it either, and

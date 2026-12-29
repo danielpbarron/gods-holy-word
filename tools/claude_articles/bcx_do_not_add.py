@@ -15,7 +15,7 @@ P('And what is it to do something for God? In "Tract 12," which is the episode a
 Q(say('T12', 'Anything you don’t do for God or anything you cannot say to be doing for God is a sin, and if God’s goal is the long-term flourishing of humanity, anything that’s not contributing to that is sinful.',
       words=('do for God or anything you cannot', 'not contributing to that is sinful')))
 P('So the list of sins becomes a long one. In the episodes that we have heard they call these things sins: music, dancing, acting, movies, sports, video games, art, hiking where a man could fall, a glass of wine, a trip that is taken to satisfy one\'s curiosity, the marriage bed when no child can come of it, sadness, and pointless busywork. And the list is meant to grow, because the New Testament is old:')
-Q(say('T12', 'More is expected of us or a more advanced understanding of morality is expected from us than what- Yeah ... was laid out in the New Testament',
+Q(say('T12', 'More is expected of us or a more advanced understanding of morality is expected from us than what was laid out in the New Testament',
       words=('More is expected of us or a', 'was laid out in the New Testament')))
 P('On one matter he says outright that ' + inl('T12', 'the Bible needs to be updated on this point') + '.')
 P('Behind all of this there is a rule for telling good from bad, and it is not a commandment. Simone Collins gives it in a few words:')
@@ -31,7 +31,7 @@ Q(S('Romans 14:6', keep=['Giving thanks']))
 P('The man who eats, eats to the Lord, "for he gives thanks to the God." Paul does not ask him to show that his dinner moved mankind forward. In the other letter, in the verse just before the famous one, he asks, "If I partake with thanks, why am I blasphemed for that for which I give thanks?" (1 Corinthians 10:30). Malcolm Collins says that this cannot be done. (The transcript has "act Avoid of" where he means "act devoid of.")')
 Q(say('abortion', 'Can you do an act, which is primarily for your own pleasure for the glory of God. And the answer here is just no, an act devoid of industry cannot be for the glory of God.',
       words=('Can you do an act, which is', 'cannot be for the glory of God')))
-P('Paul says, "Whether, then, you <i>eat or drink</i>."')
+P('Paul says, "Whether, then, you <i>eat or drink</i>" (italics added).')
 P('And what is the sin in the other verse? It is to do what one believes that God forbids. "But, the one who doubts, if he eats, has been condemned, because it\'s not from faith" (Romans 14:23). The meat was clean, and the man sinned anyway, because he thought that it was unclean and he ate it. "Happy is the one who does not judge himself in what he approves" (Romans 14:22). Malcolm Collins says that wine is a sin, and he drinks it. Of all the people at the table he is the one whom this verse condemns.')
 P('He is also wrong about whom sin is against. He says of the sins in the Bible,')
 Q(say('cross', 'They are sins against yourself. They are things that make your own life worse, and they are God just giving you advice.', words=('They are sins against yourself', 'they are God just giving you advice')))
@@ -59,13 +59,13 @@ H('IV', 'The Bed Undefiled')
 P('One of these rules goes further than the others, because God has spoken about the matter very plainly. In an episode of 2024 Malcolm Collins says,')
 Q(say('abortion', 'I actually do believe that sex within marriage, that is no chance of leading to a kid is a form of sin.', words=('I actually do believe that sex within', 'leading to a kid is a form of sin')))
 P('In "Tract 8" he calls it ' + inl('T8', 'a form of mutual masturbation', words='with your spouse is just a form of mutual masturbation') + '. And in 2026 Simone Collins says (the word is "procreative"),')
-Q(say('evola', 'The only version of sex that we say is not a sin is, is procreative sex, just, period.', SC, words='not a sin is, is proative sex'))
+Q(say('evola', 'The only version of sex that we say is not a sin is procreative sex, just, period.', SC, words='not a sin is, is proative sex'))
 P('Think of who is under this rule. A wife who is past the age of bearing sins with her husband every time. So does a wife who is already with child, and so do a man and a woman who have found out that they can have no children. This is what God says about their bed:')
 Q(S('Hebrews 13:4', keep=['ἡ κοίτη']))
 Q(S('1 Corinthians 7:3-5', keep=['τὴν ὀφειλομένην']))
 P('Paul does not mention a child. He says that the husband and the wife owe this to each other, that neither may refuse the other except for a time and by agreement, and why it matters. It keeps them from being tempted by Satan. He tells them to do it so that they will <i>not</i> sin. Solomon says to a husband, "Let her breasts satisfy you at all times. Be intoxicated always with her love" (Proverbs 5:19). The king of the Philistines looked out of a window and "Isaac was playing with Rebekah his woman" (Genesis 26:8), and from that he knew that she was his wife. Elkanah loved Hannah, "and Yehvah had closed her womb" (1 Samuel 1:5).')
 P('Malcolm Collins knows this. His wife told him that anyone who goes by the Bible alone has to allow it, and he gave way, ' + inl('abortion', 'Sex within marriage is fine. I will break on that.', words='Sex within marriage is fine') + ' Afterwards he thought better of it, and put this in:')
-Q(say('abortion', 'I have thought about this further and I was wrong on this point. Uh, I think we need to view the lines in the Bible that approve of sex within marriage that is non procreative as fine, as being equivalent to the lines of the Bible that give rules around slavery.',
+Q(say('abortion', 'I have thought about this further and I was wrong on this point. I think we need to view the lines in the Bible that approve of sex within marriage that is non procreative as fine, as being equivalent to the lines of the Bible that give rules around slavery.',
       words=('I have thought about this further', 'that give rules around slavery')))
 P('He admits that the Bible approves of it. He would rather have his rule, so he says that the Bible is out of date on this, as he believes it is on slavery (we will come to that). Paul foretold teachers of this kind:')
 Q(S('1 Timothy 4:1-5', keep=[]))
@@ -83,7 +83,7 @@ P('"How does crying bring them back?" Joshua was about to bring Lazarus back ali
 P('Godly men have always wept for their dead. Abraham came "to mourn for Sarah and to weep for her" (Genesis 23:2). Joseph ruled Egypt, and he had a great deal of work to do, and he "observed for his father seven days of mourning" (Genesis 50:10). "And devout men buried Stephen and made great lamentation over him" (Acts 8:2). Solomon says that it is wise:')
 Q(S('Ecclesiastes 7:2-4'))
 P('It is a commandment as well. "Rejoice with rejoicing ones, and weep with weeping ones" (Romans 12:15). "Bear one another\'s burdens, and so fulfill the law of the Christ" (Galatians 6:2). How is a brother to bear my burden if it is a sin for me to tell him of it? David told his to God: "I pour out my complaint before him. I declare my distress before him" (Psalm 142:2). He did not think that God would find it a waste of time. "Put my tears in your bottle. Are they not in your book?" (Psalm 56:8).')
-P('Christians do mourn in a different way from other people. Paul writes about those who have fallen asleep, "so that you not grieve, just as also the rest who do not have hope" (1 Thessalonians 4:13). They have a hope, because their dead in Christ will rise. Malcolm Collins does not give people that hope. He tells them to be efficient.')
+P('Christians do mourn in a different way from other people. Paul writes about those who have fallen asleep, "so that you may not grieve, just as also the rest who do not have hope" (1 Thessalonians 4:13). They have a hope, because their dead in Christ will rise. Malcolm Collins does not give people that hope. He tells them to be efficient.')
 P('As for gladness, Paul says, "Rejoice in lord always; again I will say, rejoice" (Philippians 4:4). God told Israel that He would make them slaves of their enemies if they did <i>not</i> serve Him "in joy and in a good heart from the abundance of everything" (Deuteronomy 28:47-48).')
 
 H('VI', 'Be Miserable And Mourn And Weep')
@@ -92,7 +92,7 @@ Q(say('T12', 'You have permission to take time to meditate on those past failing
       words=('You have permission to take time', 'more than 10 minutes of emotion')))
 P('James says to sinners,')
 Q(S('James 4:8-10', keep=[]))
-P('David wrote, "I am weary with my groaning. All night I make my bed swim. I melt my couch with my tears" (Psalm 6:6), and, "For I declare my iniquity. I am anxious because of my sin" (Psalm 38:18). When there was great sin among the Corinthians, and they went on as if nothing had happened, Paul did not commend them for their good spirits. He told them that they should have mourned (1 Corinthians 5:2). And when they did, he was glad:')
+P('David wrote, "I am weary with my groaning. Every night I make my bed swim. I melt my couch with my tears" (Psalm 6:6), and, "For I declare my iniquity. I am anxious because of my sin" (Psalm 38:18). When there was great sin among the Corinthians, and they went on as if nothing had happened, Paul did not commend them for their good spirits. He told them that they should have mourned (1 Corinthians 5:2). And when they did, he was glad:')
 Q(S('2 Corinthians 7:9-10', keep=[]))
 P('Paul knows of two sorrows. The sorrow of the world is sorry for what the sin has cost. The Collinses know only that one, since for them the cost is the only thing that is wrong with a sin. When the lesson has been learned there is nothing left to be sad about, and ten minutes may be enough. The other sorrow is "according to God." It is sorry because He has been sinned against, and it "works out repentance unto salvation." The tax collector stood at a distance, "beating on his breast, saying, \'God, be merciful to me, the sinner!\'" and he went home justified (Luke 18:13-14). A religion that has no time for that has no time for repentance.')
 
@@ -138,7 +138,7 @@ P('There will always be poor people, and so the commandment always stands. Malco
 P('He quotes the words, "Be merciful just as your father is merciful," and because God had the Amalekites killed he concludes that ' + inl('T12', 'whatever is meant by mercy here is not the standard definition of mercy', words=('whatever is meant by mercy here', 'the standard definition of mercy')) + '. Joshua had just said in the verse before what He means by it:')
 Q(S('Luke 6:35-36', keep=['And why is He kind']))
 P('In "Tract 13," two weeks later, we find out where the updated mercy leads. Malcolm Collins is speaking of people who use up what could go to the next generation:')
-Q(say('T13', 'A parent who is draining resources that should be going to the next generation and isn’t contributing, cut ‘em off. Because the next generation, the younger generation matters more than the older generation. And, and, and cut ‘em off can mean pull the plug.',
+Q(say('T13', 'A parent who is draining resources that should be going to the next generation and isn’t contributing, cut ‘em off. Because the next generation, the younger generation matters more than the older generation. And cut ‘em off can mean pull the plug.',
       words=('A parent who is draining resources', 'can mean pull the plug')))
 P('To "pull the plug" is to turn off the machine that keeps a sick person alive. God says,')
 Q(S('Exodus 20:12', keep=['“Honor your father and your mother”']))
@@ -151,18 +151,18 @@ H('X', 'Straining Out The Gnat')
 P('We have seen what is on the new list. Here is how some of the old sins are doing. In 2026 Malcolm Collins explains why it is a sin for men to live as homosexuals:')
 Q(say('bdsm', 'it’s because it’s just not the most efficient way to live your life.', words='just not the most efficient way to live your life'))
 P('He means that they have few children. And if a man accepts that, then')
-Q(say('bdsm', 'you can still, like, net be a good person and be right with God while being gay, so long as you accept the negative externalities that may have on your life and, and society',
+Q(say('bdsm', 'you can still, like, net be a good person and be right with God while being gay, so long as you accept the negative externalities that may have on your life and society',
       words=('net be a good person and be right', 'the negative externalities that may have')))
 P('In "Tract 13" they speak of a man who spent a great deal of money on his desire to be made like a woman. Simone Collins says that if it had not cost so much,')
 Q(say('T13', 'I would not have really seen it as sinful. It’s like, you do you. Like, that’s fun for you.', SC, words='I would not have really seen it as sinful'))
 P('And of drawn pornography Malcolm Collins says,')
 Q(say('T8', 'There is no more sin in something like hentai than there is in video games, music, or sports.', words=('There is no more sin in something', 'video games, music, or sports')))
 P('The music may even be worse:')
-Q(say('T8', 'something like watching a pervy anime, or reading a slash fanfic, is magnitudes less sinful, and less dangerous, than enjoying a night watching a symphony, , or reading classical literature for entertainment.',
+Q(say('T8', 'something like watching a pervy anime, or reading a slash fanfic, is magnitudes less sinful, and less dangerous, than enjoying a night watching a symphony, or reading classical literature for entertainment.',
       words=('something like watching a pervy anime', 'classical literature for entertainment')))
 P('So David with his harp stands beside a man with his pornography, and David comes off worse. But God says, "And with a male you shall not lay the beds of a woman. It is an abomination" (Leviticus 18:22). He says, "a man shall not wear a garment of a woman. For an abomination of Yehvah your Gods is everyone who does these" (Deuteronomy 22:5). And Paul writes,')
 Q(S('1 Corinthians 6:9-10', keep=['μαλακοί', 'ἀρσενοκοῖται']))
-P('He does not say, "unless they accept the negative externalities." There were such men in Corinth who were right with God, but not while they went on with it. "And these things some of you <i>were</i>. But you were washed" (1 Corinthians 6:11).')
+P('He does not say, "unless they accept the negative externalities." There were such men in Corinth who were right with God, but not while they went on with it. "And these things some of you <i>were</i>. But you were washed" (1 Corinthians 6:11, italics added).')
 P('Joshua had a word for teachers who are strict about small things and easy about great ones:')
 Q(S('Matthew 23:23-24', keep=['Mercy in the law']))
 P('The Pharisees at least had God\'s word for the mint. Nobody has God\'s word against a symphony.')
@@ -182,7 +182,7 @@ P('And in the sermon on the mount Joshua said,')
 Q(S('Matthew 5:48', keep=['τέλειοι']))
 P('Every one of us has sinned, and whoever says that he has no sin is lying to himself (1 John 1:8). Malcolm Collins has seen that much. But he concludes from it that God must not have meant the commandment. John tells us both things in one breath:')
 Q(S('1 John 2:1-2', keep=[]))
-P('First, "that you do not sin." Then, "if anyone sins, we have a helper with the father." The Christian has a commandment and a Savior. Malcolm Collins has put away the commandment, since nobody can keep it, and he has put away the propitiation, since he does not believe in it (see <a href="../our-sins/">Without Shedding Of Blood There Is No Forgiveness</a>). All that he has left is to admit his sins and go on with them. But "he who confesses <i>and forsakes</i> them will obtain mercy" (Proverbs 28:13).')
+P('First, "that you do not sin." Then, "if anyone sins, we have a helper with the father." The Christian has a commandment and a Savior. Malcolm Collins has put away the commandment, since nobody can keep it, and he has put away the propitiation, since he does not believe in it (see <a href="../our-sins/">Without Shedding Of Blood There Is No Forgiveness</a>). All that he has left is to admit his sins and go on with them. But "he who confesses <i>and forsakes</i> them will obtain mercy" (Proverbs 28:13, italics added).')
 P('He even teaches people to live in it. The old way was to stay out of the water, he says, but now the whole world is under water:')
 Q(say('T8', 'We must learn to breathe sin and allow it to pass through us without possessing our hearts.', words=('We must learn to breathe sin', 'without possessing our hearts')))
 P('"Can a man take fire in his bosom, and his garments not be burned?" (Proverbs 6:27). Of the path of the wicked Solomon says, "Avoid it. Do not pass over on it. Turn aside from it and pass on" (Proverbs 4:15). Paul says, "flee the youthful desires" (2 Timothy 2:22), and, "put on the Lord Joshua Christ, and make no provision for desires of the flesh" (Romans 13:14). And he asks,')

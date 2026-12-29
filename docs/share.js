@@ -59,13 +59,16 @@
     const prefix = tk[0].endsWith('-') ? dec(tk.shift().slice(0, -1)) : '';
     if (tk.length && tk[tk.length - 1].startsWith('-')) tk.pop();
     const start = dec(tk[0] || ''), end = tk[1] ? dec(tk[1]) : '';
-    const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s*');
-    function locate(prefix) {
+    const esc = (s, gap) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, gap);
+    // first with the spaces as written, so "A True Church" isn't found in www.atruechurch.info; then without them
+    // (there are none on the page between one paragraph and the next)
+    const locate = prefix => seek(prefix, '\\s+') || seek(prefix, '\\s*');
+    function seek(prefix, gap) {
       const root = document.querySelector('main') || document.body;
       const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentNode.closest(og ? '.mine-x' : 'script, style, .toggles, .pairs') || (og && !n.parentNode.closest('.sbs .og')) ? 2 : 1 });
       let full = '', map = [], n;
       while ((n = w.nextNode())) { for (let i = 0; i < n.data.length; i++) { full += n.data[i]; map.push([n, i]); } }
-      const re = new RegExp((prefix ? esc(prefix) + '\\s*' : '') + '(' + esc(start) + ')' + (end ? '[\\s\\S]*?(' + esc(end) + ')' : ''), 'i');
+      const re = new RegExp((prefix ? esc(prefix, gap) + '\\s*' : '') + '(' + esc(start, gap) + ')' + (end ? '[\\s\\S]*?(' + esc(end, gap) + ')' : ''), 'i');
       const m = re.exec(full);
       if (!m) return null;
       const s0 = m.index + m[0].indexOf(m[1], prefix ? prefix.length : 0);
@@ -88,9 +91,10 @@
     })();
   }
 })();
-// iPhone (Daniel 2026-12-20): typing in the header search box on a scrolled-down page nudged the page up about half a
-// line per letter. The box sits in the sticky header, and the phone's browser keeps "scrolling it into view" on each
-// keystroke although it is already in view. Undo such small scrolls that come right after a keystroke.
+// iPhone (Daniel 2026-12-20): typing in the search box on a scrolled-down page nudged the page up about half a line per
+// letter. The box sits in a bar stuck to the top of the screen, and the phone's browser keeps "scrolling it into view" on each
+// keystroke although it is already in view. Undo such small scrolls that come right after a keystroke. When find.js itself
+// takes the page to a place it says so ("moved"; detail: the page is still on its way there).
 (() => {
   const q = document.getElementById('q'); if (!q) return;
   let y = null, until = 0;
@@ -98,8 +102,9 @@
   q.addEventListener('beforeinput', mark);
   q.addEventListener('keydown', mark);
   q.addEventListener('pointerdown', mark); // tapping into the box did the same once
+  q.addEventListener('moved', e => { if (e.detail) y = null; else mark(); });
   q.addEventListener('blur', () => { y = null; });
   addEventListener('scroll', () => {
-    if (y !== null && Date.now() < until && (document.activeElement === q || Date.now() < until) && scrollY !== y && Math.abs(scrollY - y) < 120) scrollTo(scrollX, y);
+    if (y !== null && Date.now() < until && scrollY !== y && Math.abs(scrollY - y) < 120) scrollTo(scrollX, y);
   }, {passive: true});
 })();

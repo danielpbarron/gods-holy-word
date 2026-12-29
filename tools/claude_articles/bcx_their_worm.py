@@ -24,8 +24,8 @@ DENY = own('The show\'s transcript has "to make sure you know this to deny this 
 Q(say('T9', 'The same thing happens to you that happens to animals. You have the same type of soul as animals. God specifically is testing to make sure you know this. To deny this is a sin.' + DENY,
       words=('The same thing happens to you', 'know this to deny this as a sin')))
 P('He begins to read at Ecclesiastes 3:18. Here is the passage, with the verse that comes before it:')
-Q(S('Ecclesiastes 3:17-21', keep=['The Masoretic pointing reads']))
-P('Solomon says that a man dies as a beast dies, that both of them have breath, and that both go back to the dust. That is so. But right before he says it, he says that "the Gods will judge the righteous and the wicked." He does not say that the beasts will be. And he says that the spirit of man "goes upward." Malcolm Collins tells his listeners the opposite, and says that Solomon is the one who says it:')
+Q(S('Ecclesiastes 3:17-21', keep=['So Darwin words this verse in God In The Feminine', 'So Darwin words this verse in Douay-Rheims']))
+P('Solomon says that a man dies as a beast dies, that both of them have breath, and that both go back to the dust. That is so. But right before he says it, he says that "the Gods will judge the righteous and the wicked." He does not say that the beasts will be. And he says that the spirit of man "ascends up." Malcolm Collins tells his listeners the opposite, and says that Solomon is the one who says it:')
 Q(say('T9', 'we’re told in Ecclesiastes very explicitly that if anyone tells you that an animal soul goes down and a human soul goes up, they are lying to you.',
       words=('told in Ecclesiastes very explicitly', 'they are lying to you')))
 P('Solomon ends the book this way:')
@@ -103,7 +103,7 @@ P('As to the first, Joshua does not call it a parable. He says, "There was a cer
 P('He explains the second in another episode: ' + inl('muslim', 'it would say Sheol if it meant like the real Jewish hell, right? But it didn’t. It said Hades.', words=('it would say Sheol if it meant', 'It said Hades')) + ' But Luke wrote in Greek, and Hades is the Greek word for Sheol. David wrote, "you will not leave my soul to sheol" (Psalm 16:10), and when Peter quotes him, Luke writes, "you will not forsake my soul into Hades" (Acts 2:27). If the word makes Luke 16 a story about Greek gods, then it does the same to the psalm. Joshua says it in other places where He is telling no story. Capernaum "will be brought down to Hades" (Matthew 11:23). The gates of Hades shall not prevail against His assembly (Matthew 16:18). And when He had risen from the dead, He said, "I have the keys of the death and of the Hades" (Revelation 1:18).') 
 P('Nor were the dead silent in the Sheol of the Jews. Isaiah tells the king of Babylon what will happen when he dies:')
 Q(S('Isaiah 14:9-10', keep=['רְפָאִים']))
-P('Ezekiel says the same of Pharaoh: "The strong among the mighty shall speak to him out of the midst of sheol" (Ezekiel 32:21). Neither of these men learned it from the Greeks.')
+P('Ezekiel says the same of Pharaoh: "The gods of mighty ones shall speak to him out of the midst of sheol" (Ezekiel 32:21). Neither of these men learned it from the Greeks.')
 P('What does he say, then, that Joshua was doing when He told this to the Pharisees?')
 Q(say('T9', 'So, he used an alternate afterlife, I think, assuming that people would know that the afterlife wasn’t real',
       words=('So, he used an alternate afterlife', 'people would know that the afterlife')))
@@ -111,7 +111,7 @@ P('By this account Christ warned men of a flame that He knew was not there. The 
 
 H('VIII', '"More Like A Trash Dump"')
 P('The word that Joshua most often uses for hell is <i>Gehenna</i>. It is the Greek for "valley of Hinnom," as Darwin Fish notes at Matthew 5:22 and Joshua 15:8. That valley lies beside Jerusalem, and in it the people of Judah burned their sons and daughters to Molech (2 Kings 23:10; Jeremiah 7:31). Malcolm Collins says that Joshua was talking about nothing more than this place, which he says was ' + inl('T9', 'more like a trash dump') + ' in those days:')
-Q(say('T9', 'He is saying the worms that eat them don’t die because they are wellfed and the fire does not go out because it literally did not go out. It was a constant fire. But notably does not say they do not die.',
+Q(say('T9', 'He is saying the worms that eat them don’t die because they are well fed and the fire does not go out because it literally did not go out. It was a constant fire. But notably does not say they do not die.',
       words=('the fire does not go out because', 'notably does not say they do not die')))
 P('The Scripture says nothing of a garbage fire in that valley. But the name does come from there. Does that mean that Joshua was speaking of the valley? Look at what He says about hell.')
 P('Men cannot put anyone in it. It is God who, "after he kills, has the authority to cast into the hell" (Luke 12:5). Any man could throw a corpse on a dump.')
@@ -124,7 +124,7 @@ P('A man who is thrown into the sea with a millstone around his neck is dead, an
 
 H('IX', '"It Is The Worms That Never Die, Not The People"')
 P('Of the worm Malcolm Collins says,')
-Q(say('T9', 'it is the worms that never die, not the people that never die. Okay? It is the fires that don’t go out, not the people that that don’t die.',
+Q(say('T9', 'it is the worms that never die, not the people that never die. Okay? It is the fires that don’t go out, not the people that don’t die.',
       words=('it is the worms that never die', 'It is the fires that')))
 P('Joshua said it three times:')
 Q(S('Mark 9:43-44', keep=['Job 24:19-20', 'τελευτα']))
@@ -135,7 +135,7 @@ Q(say('T9', 'the opposite of life is death, not torture. So the punishment is an
       words=('the opposite of life is death', 'the torments, go on forever')))
 P('But the verse does not say that only the flames are eternal. It says that the punishment is. A man who does not exist is not being punished. The article itself says of this annihilation that ' + inl('T9', 'it will not hurt once it is finished') + '. The punishment that Joshua spoke of is not finished. It lasts as long as the life of the righteous, for He used the same word for both in the same sentence. And of the torments John writes,')
 Q(S('Revelation 14:11'))
-P('The beast and the false prophet are cast into the lake of fire alive (Revelation 19:20). A thousand years go by, and then the devil is cast into it, "where also the beast and the false prophet are. And they will be tormented day and night forever and ever" (Revelation 20:10). They were not gone after a thousand years. "He who disobeys the son shall not see life; but the wrath of God remains upon him" (John 3:36).')
+P('The beast and the false prophet are cast into the lake of fire alive (Revelation 19:20). A thousand years go by, and then the devil is cast into it, "where also the beast and the false prophet are. And they will be tormented day and night unto the ages of the ages" (Revelation 20:10). They were not gone after a thousand years. "He who disobeys the son shall not see life; but the wrath of God remains upon him" (John 3:36).')
 P('Malcolm Collins has another way to say that they are gone. He says that the book of life is a store of data, and that those who are not written in it cannot be raised:')
 Q(say('T9', 'Those not written cannot be constructed. They remain in a state of non-existence that Jesus and early Jews understood as a default after death.',
       words=('Those not written cannot be constructed', 'understood as a default after death')))
@@ -159,7 +159,7 @@ P('He had met the man who says otherwise. "Is not the God who inflicts the wrath
 P('Malcolm Collins calls the sins of men minor. Through one sin of one man death came to all men (Romans 5:12). James says that whoever keeps the whole law "and will stumble in one, has become guilty of all" (James 2:10). Joshua says that a man who calls his brother a fool "is subject to hell fire" (Matthew 5:22), and that men will give account of every idle word (Matthew 12:36). God is the one who says how great a sin is, and He is the one who was sinned against.')
 P('What of those whom the message did not reach? They too know God, "for the God manifested to them," and "they are without excuse" (Romans 1:19-20). "For as many as sinned without law will also perish without law" (Romans 2:12). Idolaters, and "all the liars," have their part in the lake that burns with fire and brimstone (Revelation 21:8). And God weighs what each one knew. The one who did not know is beaten little, and the one who knew is beaten much.')
 P('In the episode about the Muslims\' heaven it is said that ' + inl('muslim', 'you can’t make it right by hurting someone', words='make it right by hurting someone') + '. The Lord says, "Vengeance is mine. I will repay" (Romans 12:19). "It is a fearful thing to fall into the hands of living God" (Hebrews 10:31).')
-P('And the same God says, "I have no pleasure in the death of the wicked, but that the wicked turn from his way and live. Turn, turn from your bad ways! For why should you die?" (Ezekiel 33:11). See ' + A('howcanagodoflovesendpeopletohell', 'How Can A God Of Love Send People To Hell?'))
+P('And the same God says, "I have no pleasure in the death of the wicked, but that the wicked turn from his way and live. Turn, turn from your bad ways! And why should you die?" (Ezekiel 33:11). See ' + A('howcanagodoflovesendpeopletohell', 'How Can A God Of Love Send People To Hell?'))
 
 H('XI', 'A Great Chasm')
 P('He does not say that all sinners are erased. He finds three classes of people in the Bible:')
@@ -168,7 +168,7 @@ Q(say('T9', 'The people who are blotted from the book of life, the people who ar
 P('The third class is the righteous, who will do the educating. As for the punishment of the second class, ' + inl('T9', 'you show up at a cocktail party in God’s metaverse and everyone pulls up your history', words=('show up at a cocktail party', 'everyone pulls up your history')) + '. He takes the three classes from Daniel:')
 Q(S('Daniel 12:2-3'))
 P('Daniel tells of two, those who awake to everlasting life and those who awake to "everlasting abhorrence." Malcolm Collins says of the second, ' + inl('T9', 'the rise to shame and contempt, not to torture', words='rise to shame and contempt, not to torture') + '. But the word for "abhorrence" is <i>dera\'on</i>, and it is found in only one other verse of the Scripture. That verse is about those whose "worm will not die, and their fire will not be quenched, and they will be an abhorrence to all flesh" (Isaiah 66:24). It is the verse that Joshua quotes when He speaks of hell. The second class in Daniel is not at a party. They are in the place which he says does not exist. He sees it himself for a moment, and says that ' + inl('T9', 'the wicked may also be brought back to be eternally punished') + ', and then he explains it away.')
-P('He says that the righteous will ' + inl('T9', 'rehabilitate the the souls of the sinners in heaven') + '. Abraham told the rich man,')
+P('He says that the righteous will ' + inl('T9', 'rehabilitate the souls of the sinners in heaven', words='rehabilitate the the souls of the sinners in heaven') + '. Abraham told the rich man,')
 Q(S('Luke 16:26'))
 P('In the last chapter of the Scripture it is said, "He who does unrighteousness, let him do unrighteousness still" (Revelation 22:11). The city of God will never let in "he who does an abomination and a lie" (Revelation 21:27). Those who turn many to righteousness do it now, while there is time.')
 P('The Scripture does tell of one generation to whom good news was announced after they had died, those who "once disobeyed, when the long-suffering of the God waited out in days of Noah" (1 Peter 3:20; 4:6; see ' + AS('hell2', 'i-salvation-after-death', 'Once In Hell, Always In Hell?') + '). It is a wonder, and it is not told of any others. It is also one more proof against him. They had been dead since the flood, and Peter says that Christ "preached to the spirits in prison" (1 Peter 3:19). No one preaches to those who have been erased, or to those who are not awake.')
@@ -191,14 +191,14 @@ H('XIII', '"Not My Heaven"')
 P('Last, what does he think of being with God forever? In the episode about souls he pictures it as sitting in a chorus, and says,')
 Q(say('souls', 'If I’m living a existence where I can no longer affect anything and all I’m doing is just sitting there with my own pleasant experience, that to me sounds like a form of hell.',
       words=('living a existence where I can no', 'that to me sounds like a form of hell')))
-P('The answer comes back, ' + inl('souls', 'Yeah, not, not my heaven', words='not, not my heaven') + '. In "Tract 9" they agree that a heaven with a cocktail party in it is better than one where ' + inl('T9', 'you’re just hanging out around God', words='just hanging out around God') + '. There is one thing missing from his picture of heaven, and it is God. David had one thing to ask for:')
+P('The answer comes back, ' + inl('souls', 'Yeah, not my heaven', words='not, not my heaven') + '. In "Tract 9" they agree that a heaven with a cocktail party in it is better than one where ' + inl('T9', 'you’re just hanging out around God', words='just hanging out around God') + '. There is one thing missing from his picture of heaven, and it is God. David had one thing to ask for:')
 Q(S('Psalm 27:4'))
-P('Asaph writes, "Whom have I in the heavens? And besides you I desire none in the earth" (Psalm 73:25). "In your presence is fullness of joy," David says. "At your right hand are pleasures forever" (Psalm 16:11). Of the new Jerusalem it is written that "his servants serve him. And they will see his face" (Revelation 22:3-4). They are not idle, and they are not bored.')
+P('Asaph writes, "Whom have I in the heavens? And besides you I desire none in the earth" (Psalm 73:25). "In your presence is fullness of joys," David says. "At your right hand are pleasures forever" (Psalm 16:11). Of the new Jerusalem it is written that "his servants serve him. And they will see his face" (Revelation 22:3-4). They are not idle, and they are not bored.')
 P('Against this he reads from Winwood Reade, an enemy of Christ whose book he believes is from God. (See <a href="../god-breathed/">Every Writing Is God-Breathed</a>.) Reade said that the hope of living after death will be thought ' + inl('souls', 'a strange and selfish idea') + '. Paul says, "If in this life we have only hoped in Christ, we are more pitiable than all men" (1 Corinthians 15:19). He says that Christ "abolished the death, and brought to light life and immortality through the good news" (2 Timothy 1:10).')
 
 H('XIV', 'Conclusion')
 P('Malcolm and Simone Collins tell those who listen to them that the worst thing which can happen to a wicked man is that he will be gone, and will not feel it. Joshua says,')
 Q(S('Luke 12:4-5'))
-P('"It is appointed to men once to die, and after this judgment" (Hebrews 9:27). The one who warned us of hell more than any other is the one who gave Himself so that we should not go there. "For so God loved the world that he gave his only begotten son, that everyone who believes in him should not perish but have eternal life" (John 3:16). See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
+P('"It is appointed to men once to die, and after this, judgment" (Hebrews 9:27). The one who warned us of hell more than any other is the one who gave Himself so that we should not go there. "For so God loved the world that he gave his only begotten son, that everyone who believes in him should not perish but have eternal life" (John 3:16). See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
 done('their-worm', 'Their Worm Does Not End (Based Camp)', 'Their Worm Does Not End', 'Based Camp Falsely Says That There Is No Soul And No Hell')

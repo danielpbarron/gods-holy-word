@@ -5,6 +5,10 @@
 # second time with another speech model; every quotation links to its source and to a short clip in docs/claude/godlogic/audio/
 # (podcast files carry changing ads, so a time in the original does not land reliably).
 # godlogic_clips.json: clip name -> source page, show, date, time and the words on the clip; quotes are checked against it.
+# "cuts": the quotes taken from it, each with its own clip of only those words (Daniel 2026-12-28: "tighten the clip to just
+# have the quoted audio"); a few words alone play the sentence they are in. Where the words alone don't show what he meant, the
+# clip has the talk around them ("...-context", Daniel the same evening), and other quotes heard in it are "covered": they link to
+# the recording only, and play_clips.json says which clip has them.
 import os, re, sys, json, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
@@ -12,7 +16,7 @@ import common, fslib
 from fslib import sq
 
 SLUG = 'godlogic'
-UPDATED = 'December 25, 2026'
+UPDATED = 'December 28, 2026'
 CLIPS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'godlogic_clips.json'), encoding='utf-8'))
 USED = set()
 
@@ -22,6 +26,9 @@ def checked(text, c):
     for part in re.split(r'\.\.\.|\[[^\]]*\]', text):
         if not any(norm(part) in s for s in said): raise ValueError(f'not on clip {c}: {part}')
     USED.add(c)
+def piece(text, c):
+    """The clip with only the words quoted, or the whole one."""
+    return CLIPS[c].get('cuts', {}).get(norm(text), c)
 def label(c):
     m = CLIPS[c]; d = datetime.date.fromisoformat(m['date']); t = int(m['t'])
     ts = f'{t // 3600}:{t % 3600 // 60:02d}:{t % 60:02d}' if t >= 3600 else f'{t // 60}:{t % 60:02d}'
@@ -29,11 +36,13 @@ def label(c):
 def gq(text, c, also=None):
     """A block quotation of GodLogic, linked to its source and to our clip of him saying it."""
     checked(text, c)
-    return f'<blockquote class="tp"><p>{text} (<a href="{CLIPS[c]["url"]}">{label(c)}</a> · <a href="audio/{c}.mp3">listen</a>)</p></blockquote>'
+    if norm(text) in CLIPS[c].get('covered', []): return f'<blockquote class="tp"><p>{text} (<a href="{CLIPS[c]["url"]}">{label(c)}</a>)</p></blockquote>'
+    return f'<blockquote class="tp"><p>{text} (<a href="{CLIPS[c]["url"]}">{label(c)}</a> · <a href="audio/{piece(text, c)}.mp3">listen</a>)</p></blockquote>'
 def il(text, c):
     """An inline quotation of GodLogic, linked to our clip of him saying it."""
     checked(text, c)
-    return f'"<a href="audio/{c}.mp3">{text}</a>"'
+    if norm(text) in CLIPS[c].get('covered', []): return f'"<a href="{CLIPS[c]["url"]}">{text}</a>"'
+    return f'"<a href="audio/{piece(text, c)}.mp3">{text}</a>"'
 def A(page, name, anchor=''): return f'<a href="../../atc/{page}/{anchor}">{name}</a>'
 def S(book, ch, v1, v2=None):
     if book in fslib.DARWIN: return darwin(book, ch, v1, v2)
@@ -58,7 +67,7 @@ P('The Quran is false and Allah is a false god (see ' + A('quran', 'The Quran') 
   'Every one of these things is true of Yehvah. GodLogic thinks he is answering Muhammad, but he is answering back to God.')
 
 H('I', 'What He Gets Wrong Most Often')
-P('For this article Claude transcribed 84 debates, interviews and other long recordings of GodLogic and 299 of his TikTok videos, dated July 2023 to December 2026, and counted 225 statements that go against Scripture, about two thirds of them plainly and the rest arguably. '
+P('For this article Claude transcribed 84 debates, interviews and other long recordings of GodLogic and 299 of his TikTok videos, dated July 2023 to December 2026, and counted 224 statements that go against Scripture, about two thirds of them plainly and the rest arguably. '
   'Most are errors that Protestants and Catholics have in common, and other articles here answer them. These are the ones he repeats most.')
 SUB('A', 'The Creed (46 times)')
 P(il('One divine essence, one divine nature that consists of three distinct persons, inseparable', 'one-essence') + ' is how he defines God. To a church in November 2026 he said the Bible')
@@ -67,8 +76,8 @@ P('Scripture does not make us choose. "Yehvah is one" (' + r('Deuteronomy', 6, 4
 Q(S('Joshua', 24, 19))
 P('"One essence" is the language of the creeds, and so is the denial that He is Gods. See ' + A('heisholygods', 'He Is Holy Gods', '#v-an-unholy-creed') + ', V. An Unholy Creed.')
 SUB('B', 'God Became A Man (33 times)')
-P(il('I don\'t believe that God is a man, essentially', 'not-essentially-man') + ', he tells a Muslim in a video posted in August 2026, and then,')
-Q(gq('I do believe that God took on human nature eventually, but He\'s not essentially man like before.', 'not-essentially-man'))
+P(il('I don\'t believe that God is a man, essentially', 'man-essentially') + ', he tells a Muslim in a video posted in August 2026, and then,')
+Q(gq('I do believe that God took on human nature eventually, but He\'s not essentially man like before.', 'not-man-before'))
 P('But ' + sq('Yehvah is a man of war', 'Exodus', 15, 3) + ', and the Son was a Man before He was born of Mary: ' + sq('The second man is the lord out of heaven', '1 Corinthians', 15, 47) + '. See ' + A('lordisaman', 'The Lord Is A Man of War') + ' and section VI below.')
 SUB('C', 'The Son\'s Place Under His Father Explained Away (39 times)')
 P('The Lord says that ' + sq('my father is greater than I', 'John', 14, 28) + '. GodLogic says this is true only of the Son as a servant, and that the Father was not His God before He was born:')
@@ -192,7 +201,7 @@ P('And when Ezekiel saw Him on His throne, He looked like a man:')
 Q(S('Ezekiel', 1, 26, 28))
 P('Is this "some type of strange creature"? What GodLogic says to shame the Muslim, he says to shame Moses and Ezekiel. Then he gives the Muslim the one thing he should never have given him:')
 Q(gq('the Muslims are right in that God entering into creation, taking on flesh, is beneath his majesty. They\'re right. They\'re right. That absolutely goes against the holiness and perfection of God.', 'beneath-majesty'))
-P('They are not right. God does nothing against His holiness. He is ' + sq('righteous in all his ways, and kind in all his works', 'Psalm', 145, 17) + '. The Son ' + sq('humbled himself', 'Philippians', 2, 8) + ', and His lowliness is part of His glory, not a stain on it (' + r('Matthew', 11, 29) + '). '
+P('He says this to praise the love of God, who left His throne, he goes on, and came down among sinful men to die for them. That is love indeed (' + r('Romans', 5, 8) + '). But the Muslims are not right. God does nothing against His holiness. He is ' + sq('righteous in all his ways, and kind in all his works', 'Psalm', 145, 17) + '. The Son ' + sq('humbled himself', 'Philippians', 2, 8) + ', and His lowliness is part of His glory, not a stain on it (' + r('Matthew', 11, 29) + '). '
   'That ' + sq('God was manifested in flesh', '1 Timothy', 3, 16) + ' is the mystery of godliness. And it was not strange for God to be seen as a man, since man was made in His image from the beginning. '
   'The Muslim denies the Son because he thinks flesh is unworthy of God, and GodLogic told him he is right to think so.')
 P('He tells his own hearers the same: ' + il('There\'s nothing in creation that is like your God', 'nothing-like-god') + '. Yet Paul calls man ' + sq('image and glory of God', '1 Corinthians', 11, 7) + '. '
@@ -253,7 +262,7 @@ P('He holds that the Father and the Son have one divine will between them. Then 
 P('The Son had a will of His own that was not the Father\'s before He ever came to that garden, and before He was born:')
 Q(S('John', 6, 38))
 P('GodLogic has seen this. In December 2024 he was arguing with someone who holds that the Father and the Son are one person, and that only the flesh is speaking in this verse. GodLogic told him,')
-Q(gq('the flesh did not come down from heaven, right? No. Okay. So the I who came down from heaven is not in flesh yet. Yet he says he\'s going to do, not his own will, but the will of him who sent him.', 'own-will-before-flesh'))
+Q(gq('the flesh did not come down from heaven, right? Okay. So the I who came down from heaven is not in flesh yet. Yet he says he\'s gonna do, not his own will, but the will of him who sent him.', 'own-will-before-flesh'))
 P('He is wrong that the Son was not yet a Man (section I above), but the rest is right, and it takes away his human will and his divine will together. The One who came down out of heaven already had His own will, and already came to do Another\'s. '
   'So "not my will" needs no second will and no second mind. There is one Son, who says "I," and there is His Father, who is greater than He is. ' + sq('I do not seek my will, but the will of the father who sent me', 'John', 5, 30) + '.')
 P('The teaching of two wills in Christ does not come from the apostles. It was decreed by a council at Constantinople in 681, and GodLogic himself speaks of how such things were settled in "the councils."')
@@ -280,15 +289,13 @@ Q(S('Acts', 19, 8))
 Q(S('Acts', 28, 23, 24))
 P('Timothy was told that by his teaching he would ' + sq('save both yourself and those who hear you', '1 Timothy', 4, 16) + '. God does the convincing, and He does it by men who set out to convince. About a minute before he said "that is your only job," GodLogic had told the same church that in Acts the hearers ' + il('heard and were persuaded', 'were-persuaded') + '. Someone was persuading them.')
 P('At the same time he puts his own work ahead of the gospel. Muslims, he says, will not receive the gospel if you simply preach it to them:')
-Q(gq('I do not like when Christians think that they, if they preach to the Muslim, that they\'re going to accept Christ. Meaning, they\'re going up there, hey, guys, you know, all respect, Jesus loves you. You know, and you know, I respect your religion. Jesus loves you and wants you to be saved. Repent of your sins.', 'never-work'))
+Q(gq('I do not like when Christians think that they, if they preach to the Muslim, that they\'re gonna accept Christ. Meaning, they\'re going up there, hey, guys, you know, all respect, Jesus loves you. You know, and you know, I respect your religion. Jesus loves you and wants you to be saved. Repent of your sins.', 'never-work'))
 Q(gq('What I\'ve noticed with Muslims, you have to break down the wall of Islam first. Then, miraculously, the gospel makes sense to them.', 'wall-first'))
 P('A Christian should not tell a Muslim that he respects his religion, and it is right to pull down false reasonings (' + r('2 Corinthians', 10, 4) + '-5) and to ' + sq('reprove those who speak against it', 'Titus', 1, 9) + '. But it is not true that the gospel must wait until a debater has cleared the way for it. It clears its own way. '
   'It is ' + sq('power of God unto salvation to everyone who believes', 'Romans', 1, 16) + ', and Paul preached it to people who thought it was nonsense:')
 Q(S('1 Corinthians', 1, 20, 25))
 P('At Athens he told idolaters who had never heard of Moses that God ' + sq('commands all men everywhere to repent', 'Acts', 17, 30) + '. He came to Corinth not with ' + sq('persuasive words of human wisdom', '1 Corinthians', 2, 4) + ', so that their faith ' + sq('would not be in wisdom of men, but in power of God', '1 Corinthians', 2, 5) + '. '
   'A man argued out of Islam by GodLogic\'s logic, who has learned that a God who chooses is satanic and a God who sends calamity cannot be trusted, has not been brought to the gospel. He has been given one more wall between him and Yehvah.')
-P('He has also said that he would tell a Muslim, ' + il('you probably are a good person', 'good-person') + '. The gospel begins somewhere else:')
-Q(S('Romans', 3, 10, 12))
 
 H('XII', 'Conclusion')
 P('GodLogic is well named. He has a picture of what God must be like, and he tests Allah by it. God must leave the choice to us. God must never deceive. God must do no evil. God must not look like a man. Allah fails the test. But Yehvah fails the same test, for He hardens whom He wills, He puts a spirit of deception in the mouth of prophets, He creates bad, and He is a man of war. '

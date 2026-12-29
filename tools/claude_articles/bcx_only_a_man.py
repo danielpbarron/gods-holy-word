@@ -13,7 +13,7 @@ H('I', 'What They Teach')
 P('Their website asks whether they believe "that Jesus is God\'s literal son," and it answers no:')
 Q(web('faq/', 'Jesus is held to be the human Messiah of the house of David, a son of God only in the sense that God chose to relate to him as a son, as he adopts all believers through him.', 'technopuritan.com'))
 P('Malcolm Collins says in "Tract 10,"')
-Q(say('T10', 'the Messiah, as he\'s written in the Old Testament, is very clearly a, a man, which is the way that we or our branch of technopuritanism, relates to Jesus. I think that he as we\'ve argued, did not claim to be literally the Son of God.'))
+Q(say('T10', 'the Messiah, as he\'s written in the Old Testament, is very clearly a man, which is the way that we or our branch of techno-puritanism, relates to Jesus. I think that he as we\'ve argued, did not claim to be literally the Son of God.', words='the Messiah, as he\'s written in the Old Testament, is very clearly a man, which is the way that we or our branch of technopuritanism, relates to Jesus. I think that he as we\'ve argued, did not claim to be literally the Son of God.'))   # Daniel 2026-12-29: "techno-puritanism"
 P('And in "Tract 27,"')
 Q(web(T27[0], 'I will never buy that Jesus is God.', MC + T27[1]))
 P('He adds there that this is "not a part of techno puritanism necessarily." But it is what they teach, over and over, in at least twenty-seven episodes and on the website.')
@@ -106,7 +106,7 @@ P('They have some true things to say here. Joshua prayed to His Father. He said,
 P('But they go wrong in what they put in its place. From "greater than I" they conclude,')
 Q(web(T31[0], 'clearly, it says that Jesus is lesser than God in some way at least. And so he said, so that means he was a man.', MC + T31[1], words=('clearly, it says that Jesus is lesser than God', 'so that means he was a man')))
 P('A son is less than his father, and he is still what his father is. The Father Himself calls the Son God: "But to the son, \'Your throne, the God, is forever and ever\'" (Hebrews 1:8). He was "existing in God\'s form," and "considered it not a robbery to be equal to God" (Philippians 2:6).')
-P('They also say that if He is God there are many gods, which the Old Testament forbids. It forbids other gods. It never says that God is only one person. "He is holy Gods" (Joshua 24:19), and He said, "Let <b>us</b> make man in our image" (Genesis 1:26). See ' + A('heisholygods', 'He Is Holy Gods') + ' and ' + AS('lordisaman', 'iii-distinctions-between-the-father-and-the-son', 'The Lord Is A Man') + '.')
+P('They also say that if He is God there are many gods, which the Old Testament forbids. It forbids other gods. It never says that God is only one person. "He is holy Gods" (Joshua 24:19), and He said, "Let <b>us</b> make man in our image" (Genesis 1:26, bold added). See ' + A('heisholygods', 'He Is Holy Gods') + ' and ' + AS('lordisaman', 'iii-distinctions-between-the-father-and-the-son', 'The Lord Is A Man') + '.')
 
 H('VIII', '"At The Same Scale As Jesus"')
 P('Once He is only a man, He can be put on a list with other men. In "Tract 1" Malcolm Collins says of the Protestant reformers,')

@@ -8,34 +8,40 @@ from common import *
 import common, fslib
 
 SLUG = 'charlie-kirk'  # was e71afd7588 (now a forwarding stub)
-UPDATED = 'December 21, 2026'
+UPDATED = 'December 28, 2026'
 
 def frag(url, words): return url + '#:~:text=' + urllib.parse.quote(words, safe='')
 # Daniel 2026-12-20: quotes from recorded audio link to a short clip of the words themselves, cut from the episode
 # (Claude's own Whisper transcripts: /mnt/project-files/charlie-kirk/transcripts/). Podcast files carry
 # different inserted ads per download, so a timestamp in the original would not land reliably.
-CLIPS = [  # (opening words of the quote, clip file in docs/claude/charlie-kirk/audio/)
-    ('Grace would be Jesus', 'grace'), ('I mean, I still had to make the decision', 'decision'),
-    ('But let me first say', 'mary'), ('I think that we, as Evangelicals', 'mary'),
-    ('This is not a major issue', 'ecumenical'), ('Catholicism goes way too far', 'ecumenical'), ('sinful like all the rest', 'ecumenical'), ("we're very ecumenical", 'ecumenical'),
-    ('So I get asked all the time', 'ancient-churches'), ('find yourself back to church', 'young-men'),
-    ('do what the church tells you', 'young-men'), ("That means you're a true Christian", 'true-christian'),
-    ("That's why you're a good Christian", 'good-christian'), ('And I think young people want', 'unchanging-church'),
-    ("Like, if you're a Catholic father", 'catholic-father'), ('for courage for my faith', 'remembered'),
-    ('you presented it in a way', 'peterson'),
+# A clip has the talk around a quote where the words alone don't show what he meant (Daniel 2026-12-28); play_clips.json says how
+# long it is and where the quote is in it. A quote heard in another quote's clip has no link of its own: third, where it is in that clip.
+CLIPS = [  # (opening words of the quote, clip file in docs/claude/charlie-kirk/audio/, from and to when it is another quote's clip)
+    ('Grace would be Jesus', 'so-we-believe-jesus-gives-us-grace-context'), ('I mean, I still had to make the decision', 'youre-in-a-christian-school-theres-no-context'),
+    ('But let me first say', 'but-let-me-first-say-i-think-context'), ('I think that we, as Evangelicals', 'but-let-me-first-say-i-think-context', '9.5 30.0'),
+    ('This is not a major issue', 'this-is-not-a-major-issue-for-context'), ('Catholicism goes way too far', 'however-i-would-say-catholicism-goes-way-context'), ('sinful like all the rest', 'i-find-biblical-evidence-to-show-that-context'), ("we're very ecumenical", 'this-is-not-a-major-issue-for-context', '25.8 30.7'),
+    ('So I get asked all the time', 'its-men-young-men-are-going-back-context'), ('find yourself back to church', 'if-any-young-man-is-listening-to-context'),
+    ('do what the church tells you', 'if-any-young-man-is-listening-to-context', '10.3 12.1'), ("That means you're a true Christian", 'i-know-youve-been-reading-the-bible-context'),
+    ("That's why you're a good Christian", 'how-has-god-been-at-work-in-context'), ('And I think young people want', 'and-so-we-see-modernity-constantly-changing-context'),
+    ("Like, if you're a Catholic father", 'no-you-have-a-moral-obligation-to-context'), ('for courage for my faith', 'how-would-you-want-to-be-remembered-context-2'),
+    ('you presented it in a way', 'i-love-your-biblical-series-your-exodus-context'),
 ]
 def clip(text):
-    for start, f in CLIPS:
-        if text.replace("\\'", "'").startswith(start): return f'audio/{f}.mp3'
+    for start, f, *at in CLIPS:
+        if text.replace("\\'", "'").startswith(start): return f'audio/{f}.mp3', *at
     return None
+def heard(c, words): return f'<span data-in="{c[0]}" data-at="{c[1]}">{words}</span>'
 def kq(text, url, label, words=None):
     """A block quotation of Kirk, linked to a clip of him saying it, or else to the place it is found on its source page."""
     c = clip(text)
-    if c: return f'<blockquote class="tp"><p>{text} ({label} · <a href="{c}">listen</a>)</p></blockquote>'
+    if c and c[1:]: return f'<blockquote class="tp"><p>{text} ({heard(c, label)})</p></blockquote>'
+    if c: return f'<blockquote class="tp"><p>{text} ({label} · <a href="{c[0]}">listen</a>)</p></blockquote>'
     return f'<blockquote class="tp"><p>{text} (<a href="{frag(url, words or text[:60])}">{label}</a>)</p></blockquote>'
 def il(text, url, words=None):
     """An inline quotation of Kirk, linked to a clip of him saying it, or else to its source."""
-    return f'"<a href="{clip(text) or frag(url, words or text)}">{text}</a>"'
+    c = clip(text)
+    if c and c[1:]: return f'"{heard(c, text)}"'
+    return f'"<a href="{c[0] if c else frag(url, words or text)}">{text}</a>"'
 def A(page, name, anchor=''): return f'<a href="../../atc/{page}/{anchor}">{name}</a>'
 def S(book, ch, v1, v2=None):
     if book in fslib.DARWIN: return darwin(book, ch, v1, v2)
@@ -73,7 +79,7 @@ MCCOY = 'https://www.foxnews.com/lifestyle/who-pastor-rob-mccoy-charlie-kirks-pa
 Q(S('Matthew', 7, 21, 23))
 P('Charlie Kirk founded <a href="' + TPUSA + '">Turning Point USA</a> in 2012, when he was eighteen,' + own_note('Turning Point USA is a 501(c)(3) non-profit organization headquartered in Phoenix, Arizona. Its website says its mission is "to identify, educate, train, and organize Americans to champion the principles of fiscal responsibility, free markets, and limited government," and that Kirk built it "to win the American Culture War by instilling a love for conservatism, faith, family, and America in the hearts of the youth." It claims a presence on over 6,200 high school and college campuses, and its Turning Point Faith branch works with churches and pastors. An archived copy of the website is at <a href="https://archive.is/newest/' + TPUSA + '">archive.is</a>.') + ' and in time became one of the best known Christians in America. '
   'On September 10, 2025, he was shot and killed while speaking at Utah Valley University. Since then many have asked whether he went to heaven. '
-  'Scripture says that "it is appointed to men once to die, and after this judgment" (' + r('Hebrews', 9, 27) + '). God has told us how to tell a true faith from a false one, and to judge by what He has said is simply to believe Him. The Lord said of false prophets, "from their fruits you will know them" (' + r('Matthew', 7, 16) + '), '
+  'Scripture says that "it is appointed to men once to die, and after this, judgment" (' + r('Hebrews', 9, 27) + '). God has told us how to tell a true faith from a false one, and to judge by what He has said is simply to believe Him. The Lord said of false prophets, "from their fruits you will know them" (' + r('Matthew', 7, 16) + '), '
   'and the test of a man\'s faith is what he believes and teaches, measured against the word of God:')
 Q(S('2 John', 1, 9, 11))
 Q(S('Isaiah', 8, 20))
@@ -109,7 +115,7 @@ P('A man does believe, and he does choose, but the choice is caused by God. As D
 
 H('III', 'Mary And The Mass')
 P('In July 2025, two months before he died, Kirk said on his show,')
-Q(kq('But let me first say, I think we as Protestants and Evangelicals under venerate Mary. She was very important. She was a vessel for our Lord and Savior.', MARY, MARYL, 'But let me first say'))
+Q(kq('But let me first say, I think we as Protestants and Evangelicals under-venerate Mary. She was very important. She was a vessel for our Lord and Savior.', MARY, MARYL, 'But let me first say'))
 Q(kq('I think that we, as Evangelicals and Protestants, we\'ve over-corrected. We don\'t talk about Mary enough, we don\'t venerate her enough. Mary was clearly important to early Christians. There\'s something there. In fact, I believe one of the ways that we fix toxic feminism in America is Mary is the solution.', MARY, MARYL, 'overcorrected'))
 P('In the same answer he said that ' + il('Catholicism goes way too far', MARY) + ', that Mary was ' + il('sinful like all the rest of us', MARY) + ', and that he could not enter a faith that holds anyone but Christ to be without sin. Yet he went on,')
 Q(kq('This is not a major issue for me between me getting along with Catholics, me loving Catholics, me thinking that Catholics are doing a great job for the planet and for the world', MARY, MARYL, 'This is not a major issue'))
@@ -171,13 +177,14 @@ Q(kq('The second most important thing is make sure we can do that first thing', 
 Q(kq('If we don\'t get this right, though, and if we continue theological disputes and don\'t focus on liberty, then we\'re gonna be having those theological disputes from prison.', SUMMIT + '/3', SUMMITL, 'get this right, though'))
 P('This is the broad way Darwin Fish describes, where doctrine is set aside so that men who disagree on the gospel can stand together (' + A('savednot', 'You Think You\'re Saved, But You\'re Not!', '#i-the-broad-way') + ', I. The Broad Way). '
   'The apostles did not set doctrine aside to stay out of prison. Paul wrote several of his letters from prison (' + r('Ephesians', 6, 20) + '; ' + r('Philippians', 1, 13) + '). '
-  'And Scripture tells us to contend for the faith, to fear Him who can destroy soul and body rather than those who can only kill the body, and to withdraw from any who do not come to healthy words:')
+  'And Scripture tells us to fight for the faith, to fear Him who can destroy soul and body rather than those who can only kill the body, and to withdraw from any who do not come to healthy words:')
 Q(S('Jude', 1, 3))
 Q(S('Matthew', 10, 28))
 Q(S('1 Timothy', 6, 3, 5))
-P('So it was with the men Kirk praised. When Tucker Carlson, who was raised Episcopalian and said "I don\'t know what I am," told him he had not read the Bible at all before, and that he was "such a flawed person" that he did not even want to be associated with Christianity,' + own_note('Carlson meant mainstream Christianity, which a true believer rightly does not want to be associated with (' + r('2 Corinthians', 6, 17) + '). But that is not how Carlson meant it: he views mainstream Christianity as a good thing, and himself as too flawed to be associated with it.') + ' Kirk answered,')
+P('So it was with the men Kirk praised. When Tucker Carlson, who was raised Episcopalian and said "I don\'t know what I am," told him that before the last couple of years he had not read the Bible at all,' + own_note('A person does not need to read the Bible to be a true Christian, but this is not a very positive sign. A man in Carlson\'s position surely had the opportunity and means to read it, and a believer has a desire to search these things out to see if they are true, as the Bereans did: "They received the word with all readiness, daily examining the writings, if they have these things so" (' + r('Acts', 17, 11) + ').') + ' and that he was "such a flawed person" that he did not even want to be associated with Christianity,' + own_note('Carlson meant mainstream Christianity, which a true believer rightly does not want to be associated with (' + r('2 Corinthians', 6, 17) + '). But that is not how Carlson meant it: he views mainstream Christianity as a good thing, and himself as too flawed to be associated with it.') + ' Kirk answered,')
 Q(kq('That means you\'re a true Christian.', TUCK, TUCKL))
 P('Earlier, when Carlson spoke of his "inherent shittiness," Kirk said, ' + il('That\'s why you\'re a good Christian.', TUCK) + own_note('A true believer rightly knows that he is inherently bad (' + r('Romans', 7, 18) + '; ' + r('Jeremiah', 17, 9) + '), but that knowledge on its own does not prove that someone is a good Christian. Even Judas said, "I sinned" (' + r('Matthew', 27, 4) + ').') + ' '
+  'He went on to say that Christianity begins with understanding that you are totally depraved. '
   'But the Lord said His true disciples are those who remain in His word:')
 Q(S('John', 8, 31, 32))
 P('And to Jordan Peterson, about his lecture series on the Bible, Kirk said,')
@@ -188,7 +195,7 @@ H('VII', 'Conclusion')
 P('Kirk said he wanted to be remembered ' + il('for courage for my faith', ICED, 'courage for my faith') + '. Courage is not the test,' + own_note('True believers do have courage: "The wicked flee when no one pursues, but the righteous are confident like a young lion" (' + r('Proverbs', 28, 1) + '). But courage alone is not evidence that someone is saved.') + ' nor fame, nor even dying for what one says:')
 Q(S('1 Corinthians', 13, 3))
 P('Love "rejoices with the truth" (' + r('1 Corinthians', 13, 6) + '). The faith Kirk taught made a man\'s salvation his own decision, called Mary the solution and the Mass something to be open-minded about, '
-  'called the Catholic and Orthodox churches a positive trend, Mormons great people, Adventists prophetic, and a man who had not read the Bible a true Christian,' + own_note('A person does not need to read the Bible to be a true Christian, but this is not a very positive sign. A man in Carlson\'s position surely has the opportunity and means to read it, and a believer has a desire to search these things out to see if they are true, as the Bereans did: "They received the word with all readiness, daily examining the writings, if they have these things so" (' + r('Acts', 17, 11) + ').') + ' '
+  'called the Catholic and Orthodox churches a positive trend, Mormons great people, Adventists prophetic, and a man who said he was too flawed to be associated with Christianity a true Christian, '
   'and put doctrine below liberty. That is the broad way the Lord warned of, and Christ\'s sheep do not follow it:')
 Q(S('John', 10, 5))
 P('He died holding these things. Minutes before he was shot at Utah Valley University, he told the crowd ' + il('Mormons are great people', UVU) + ', and he was still speaking live to that crowd when he was shot. '

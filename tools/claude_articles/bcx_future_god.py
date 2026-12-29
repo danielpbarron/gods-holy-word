@@ -65,7 +65,7 @@ P('To LLMs he makes the same argument.' + llm_note() + ' ' + inl('align', 'This 
 P('This is not faith in God. It is a guess that some day there may be one. The Scripture says,')
 Q(S('Hebrews 11:6'))
 P('It says "that he is," not that He might be one day. To believe that a God will come to exist is to believe that there is not one now, except as he reaches back from a day that has not come.')
-P('Then the cartoon has someone ask, ' + inl('cartoon', 'who’s to say that god will be good?') + ' and the answer given to the children is,')
+P('Then the cartoon has someone ask, ' + inl('cartoon', 'who’s to say that God will be good?', words='who’s to say that god will be good?') + ' and the answer given to the children is,')
 Q(say('cartoon', 'Whether it is good is up to us: how we live, and how we raise our children.', who=''))
 P('So God\'s goodness is left in the hands of men. But Joshua said, "There is no one good except one, God" (Mark 10:18). Men do not make God good. "For Yehvah is good. His kindness is forever" (Psalm 100:5).')
 
@@ -74,7 +74,7 @@ P('They say the first chapter of Genesis supports them. God said, "Let us make m
 Q(say('T9', 'Well, if our interpretation of God is correct in that he is what man eventually evolves into millions of years from now, then this text basically lays that out while also pointing out that we are fundamentally not different from animals in our current state.'))
 P('This is the text:')
 Q(S('Genesis 1:26-27', keep=['“our image” - ', 'God, who is One God (Deuteronomy 6:4)']))
-P('His argument is that the Hebrew word for "created" in verse 27 need not be past. He says that if the writer had meant that man was already made, there were ' + inl('T9', 'three three easy ways they could have done that') + '. Moses used all three.')
+P('His argument is that the Hebrew word for "created" in verse 27 need not be past. He says that if the writer had meant that man was already made, there were ' + inl('T9', 'three easy ways they could have done that', words='three three easy ways they could have done that') + '. Moses used all three.')
 # Daniel 2026-12-26: he says "wayyiqtol" (the show's transcript leaves the word out, the written tract has it), and the note on the Hebrew word
 SEEN = own('<a href="../../../genesis/1/#~hl=og:%s">See this word in the Hebrew of Genesis 1:27</a>.' % urllib.parse.quote('וַיִּבְרָ֨א'))
 P('<b>1.</b> ' + inl('T9', 'They could have used the narrative past form called wayyiqtol or something which is commonly used in Hebrew to describe sequential past events.', words=('They could have used the narrative', 'Hebrew to describe sequential past events.')) +
@@ -87,7 +87,7 @@ P('<b>3.</b> ' + inl('T9', 'Or they could have used adverbs or phrases that spec
 P('Yet he concludes,')
 Q(say('T9', 'In other words, this line literally reads, "We are in the process of being crafted into God\'s image.'))
 P('It does not. After the flood God gave the reason why a murderer must die: "because in the image of Gods he made the Adam" (Genesis 9:6). He made him so. '
-  'Paul says of a man living now, "being image and glory of God" (1 Corinthians 11:7). He does not say that he will be.')
+  'Paul says of a man living now, "being an image and glory of God" (1 Corinthians 11:7). He does not say that he will be.')
 P('In one thing he is right. The word for "image" is used for a physical image, and many who call themselves Christians will not have it so. He used to think as they do, that it could not mean ' + inl('T9', 'a big naked guy', words='a big naked guy doesn\'t exist floating in space') + '. But the Scripture says, "Yehvah is a man of war" (Exodus 15:3). God is a Man, and He made Adam in His likeness (see Darwin Fish\'s article ' + AS('lordisaman', 'i-god-appears-as-a-man', 'The Lord Is A Man') + '). He was a Man before He made any man, which is how He could make one in His image.')
 P('He also asks who the "us" and "our" are, and he is right that this should not be brushed off. His answer is that God is ' + inl('T9', 'likely a hive mind made up of interconnected brains of whatever humans evolve into in the next few million years') +
   '. But the ones who said "Let us make man" were there before man was made. Scripture says who they are: "he is holy Gods" (Joshua 24:19; see ' + A('heisholygods', 'He Is Holy Gods') + ').')
@@ -97,7 +97,7 @@ P('This teaching is their answer to why there is suffering. "Tract 9" says,')
 Q(say('T9', 'God\'s current state of development is bound by causality. If future humanity becomes God or forms part of what we call God, then obviously God cannot prevent all past suffering without negating its own existence.', words='God\'s current state of Development is bound by causality. If future humanity becomes God or forms part of what we call God, then obviously God cannot prevent all past suffering without negating its own existence.'))
 P('He said in 2026 that ' + inl('split', 'He cannot just erase evil') + ' because it would make a paradox in time, and that this ' + inl('split', 'solves it for me') + '.')
 P('That is a God who would stop it if he could. The God of the Bible is not tied. "He has done whatever he pleased" (Psalm 115:3). And He does not say that evil came because He could not help it. He says that He does it:')
-Q(S('Isaiah 45:7', keep=['רָע (râ`) “bad”']))
+Q(S('Isaiah 45:7', keep=['So Darwin words this verse']))
 P('"Is it not from the mouth of the Most High that the bad and the good go out?" (Lamentations 3:38). He subjected the creation to futility, and He did it "upon hope, that the creation itself will also be set free" (Romans 8:20-21). And for those who are His He will end it, without "negating" Himself: '
   '"the death will be no more, nor mourning nor crying nor pain will be any more" (Revelation 21:4). To the man who finds fault with this, God says, "O man, who are you who answers back to the God?" (Romans 9:20).')
 P('They say too that God must get better. Of those who say that God is perfect and so cannot improve, he says,')
@@ -109,7 +109,7 @@ CANNOT = own('Scripture says that God "cannot lie" (Titus 1:2), and that "he can
   'What is real is made by His speech. "For he spoke, and it was" (Psalm 33:9). Whatever He says becomes the truth, and so no word of His can be a lie. Darwin Fish writes, '
   '"It is true that God cannot lie, but when You are the Truth (John 14:6), and everything You say becomes reality (Hebrews 1:3; Colossians 1:16), this reality (Titus 1:2) is not a limiting factor" '
   '(<a class="art" href="../../../atc/hank/#~hl=everything%20You%20say%20becomes%20reality">Hank Hanegraaff</a>). '
-  'And God does cause men to be deceived, by causing others to tell them lies. He gave "a spirit of deception into the mouth" of Ahab\'s prophets (1 Kings 22:23). He says, "And the prophet, if he is deceived and speaks a word, I Yehvah have deceived that prophet" (Ezekiel 14:9). '
+  'And God does cause men to be deceived, by causing others to tell them lies. He gave "a spirit of deception into the mouth" of Ahab\'s prophets (1 Kings 22:23). He says, "And the prophet who is deceived and speaks a word, I Yehvah deceived that prophet" (Ezekiel 14:9). '
   'Paul says that He "will send them a working of deception, for them to believe the lie" (2 Thessalonians 2:11). See ' + AS('deception', 'i-via-satan', 'Yehvah Is The Cause Of Deception, section I') + '.')
 P('But God does not lack the power to improve Himself, "because with God nothing shall be impossible" (Luke 1:37).' + CANNOT + ' He does not do it, because He needs no improvement. '
   'Whatever needs to get better is not yet perfect. God says, "For I, Yehvah, do not change" (Malachi 3:6), and Joshua says, "your father who is in the heavens is perfect" (Matthew 5:48). He says "is." And who would God get His improvement from? "Who has directed the Spirit of Yehvah, or as his counselor has taught him?" (Isaiah 40:13).')

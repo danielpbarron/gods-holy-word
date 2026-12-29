@@ -15,7 +15,7 @@ Q(say('infants', 'While he may have died for our sins, we do not believe in sin 
 P('Simone Collins had just said it more plainly:')
 Q(say('infants', 'And we don’t think that Jesus died for our sins, or at least I don’t.', who='Simone Collins', words='And we don’t think that Jesus died for our sins. Or at least I don’t.'))
 P('In "Tract 8" he says what he thinks of a God who would lay our sins on Jesus:')
-Q(say('T8', 'I\'m like, , , that sounds like a malevolent entity to me.'))
+Q(say('T8', 'I\'m like, that sounds like a malevolent entity to me.', words='I\'m like, , , that sounds like a malevolent entity to me.'))
 P('What do they have instead? Each man must take away his own sin:')
 Q(say('T8', 'No individual can sacrifice another to relieve themselves of their own sin. Only in your own martyrdom, in your own sacrifice, can your sin be forgiven.', words='No individual can sacrifice another to relieve themselves of their own sin. Only in your own martyrdom in your own sacrifice. Can your sin be forgiven?'))
 P('"For the word of the cross is foolishness to those who are perishing, but to us who are being saved it is power of God" (1 Corinthians 1:18).')
@@ -52,10 +52,10 @@ P('Isaiah wrote it long before Christ was born. "Tract 9" reads the passage alou
 Q(say('T9', 'The only lane here that could credibly argue for sin transference is quote the punishment that brought us peace." End quote. Which seems like a remarkably indirect way to reference such a specific and well-known concept as sin transference.', who=''))
 P('He had just read the line. What would a direct way be, if "Yehvah has laid on him the iniquity of us all" is not one? And he stops reading at verse 6. This is how Isaiah goes on:')
 Q(S('Isaiah 53:10-12', keep=['אָשָׁם', 'Jesus applied this']))
-P('"He bore the sin of many." The Hebrew word for "bore" here is the same one as in Leviticus 16:22, "the buck shall <i>carry</i> upon it all their iniquities." Isaiah says of Christ exactly what Moses says of the goat. And if anyone asks whether Isaiah means Christ, a eunuch asked that question once, and Philip, "beginning from this writing, preached good news to him, the Joshua" (Acts 8:35).')
+P('"He bore the sin of many." The Hebrew word for "bore" here is the same one as in Leviticus 16:22, "the buck shall <i>carry</i> upon it all their iniquities" (italics added). Isaiah says of Christ exactly what Moses says of the goat. And if anyone asks whether Isaiah means Christ, a eunuch asked that question once, and Philip, "beginning from this writing, preached good news to him, the Joshua" (Acts 8:35).')
 P('The apostles say it again. Peter says that He "himself bore up our sins in his body upon the tree" (1 Peter 2:24). Hebrews says that He was "offered once to bear sins of many" (Hebrews 9:28). And Paul,')
 Q(S('2 Corinthians 5:21'))
-P('Of that verse "Tract 9" says that ' + inl('T9', 'This could simply mean that the message was needed so that we might become righteous before God') + '. There is no message in the verse. There is One who did not know sin, whom God made to be sin for us. Darwin writes about this in ' + AS('justification', 'i-false-justification', 'False Justification') + '.')
+P('Of that verse "Tract 9" says that ' + inl('T9', 'This could simply mean that the message was needed so that we might become righteous before God') + '. There is no message in the verse. There is One who did not know sin, whom God made sin for us. Darwin writes about this in ' + AS('justification', 'i-false-justification', 'False Justification') + '.')
 
 H('V', 'The Lamb Of God Who Removes The Sin Of The World')
 P('To get around John the Baptist, "Tract 9" goes to the Greek. It says that the word for "take away" in John 1:29 ' + inl('T9', 'is a form of anaphero', words='which is a form of anaphero') + ', to carry up, and so,')
@@ -89,7 +89,7 @@ H('VIII', '"I Don\'t Consent To That"')
 P('They think that taking this gift would be wicked. God, they suppose, may have left it in the Bible as a test, to see who would be bad enough to accept:')
 # Daniel 2026-12-27: 'i think he says "Like somebody" (he pauses between some and body)'; "give it a footnote"
 SOMEBODY = own('The show\'s transcript has "some somebody." In the recording he says the word once, with a short pause between "some" and "body."')
-Q(say('T9', 'Like somebody' + SOMEBODY + ' tells me they\'re the sinless person who died and was tortured for you and so you can just give all your sins to that person. And I\'d be like, I don\'t I don\'t consent to that. Like that seems unjust. It seems like it would make me a bad person.', who='',
+Q(say('T9', 'Like somebody' + SOMEBODY + ' tells me they\'re the sinless person who died and was tortured for you and so you can just give all your sins to that person. And I\'d be like, I don\'t consent to that. Like that seems unjust. It seems like it would make me a bad person.', who='',
       words=('Like some somebody tells me', 'would make me a bad person')))
 # Daniel 2026-12-27, on "That is not what happened": 'it is technically what happened, but still under romans 11:36'
 P('An innocent man was seized and punished for what others did. That is what happened. One of the men crucified beside Him said, "But this one did nothing wrong" (Luke 23:41), and Isaiah says, "For the transgression of my people the stroke was upon him" (Isaiah 53:8). The men who did it did evil. They took Him "by lawless hands" (Acts 2:23).')
@@ -105,7 +105,7 @@ P('It sounds noble to refuse. It is pride. It supposes that we are the good ones
 H('IX', '"Only In Your Own Martyrdom"')
 P('In place of the blood of Christ they put our own lives, spent for our children\'s sake, one generation after another:')
 Q(say('T0', 'Only through generational martyrdom can God\'s son, representing all of us, but also God, because we will eventually become God, remove mankind\'s flaws that prevent us from joining with God.'))
-P('It is good to give up one\'s life for others. He left us "a pattern" (1 Peter 2:21), and "we ought to lay down the souls on behalf of the brethren" (1 John 3:16). But no one\'s sin was ever taken away by it. "If I deliver my body so that I will be burned, but do not have love, I am profited nothing" (1 Corinthians 13:3). We cannot pay with our lives, for our lives are what is unclean: "all our righteousnesses are like a garment of menstruations" (Isaiah 64:6). '
+P('It is good to give up one\'s life for others. He left us "a pattern" (1 Peter 2:21), and "we ought to lay down the souls on behalf of the brethren" (1 John 3:16). But no one\'s sin was ever taken away by it. "If I deliver my body so that I will be burned, but do not have love, I am profited nothing" (1 Corinthians 13:3). We cannot pay with our lives, for our lives are what is unclean: "all our righteousnesses are like a rag of periods" (Isaiah 64:6). '
   'And if we could, then He died for no reason. "For if righteousness is through law, then Christ died for nothing" (Galatians 2:21). See <a href="../by-grace/">By Grace You Have Been Saved</a>.')
 P('They have the generations of men offering themselves, century after century, and never finishing. That is the priests of the old covenant all over again:')
 Q(S('Hebrews 10:11-14'))
@@ -115,7 +115,7 @@ P('They say that God already told us, on the mountain with Abraham and Isaac, th
 Q(say('T0', 'But God told us that he was not the type of entity to demand a father sacrifice his son to appease him in the story of Abraham.'))
 P('Look at what is in that story. Isaac asks where the lamb is, and Abraham says,')
 Q(S('Genesis 22:8', keep=['יִרְאֶה (yir']))
-P('Then "Abraham went and took the ram and offered him up for a burnt offering <i>instead of his son</i>" (Genesis 22:13). One dies in the place of another, and it is God who provides him. That is the very thing they say the story denies. Abraham\'s son was spared, and God\'s was not: "Indeed, he who did not spare his own son, but for us all delivered him up, how will he not freely give us with him all things?" (Romans 8:32).')
+P('Then "Abraham went and took the ram and offered him up for a burnt offering <i>instead of his son</i>" (Genesis 22:13, italics added). One dies in the place of another, and it is God who provides him. That is the very thing they say the story denies. Abraham\'s son was spared, and God\'s was not: "Indeed, he who did not spare his own son, but for us all delivered him up, how will he not freely give us with him all things?" (Romans 8:32).')
 
 H('XI', '"The Type Of Entity That Needs To Forgive Humans"')
 P('Under all of this is something else. They do not think that God needs to forgive them. Malcolm Collins says in "Tract 5,"')
