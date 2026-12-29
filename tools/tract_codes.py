@@ -1,4 +1,4 @@
-"""The QR codes on docs/tract/ (qr.png in each design's folder): a 1428x3360 picture in the style of its own tract, for people to
+"""The QR codes on docs/tracts/ (qr.png in each design's folder, docs/tract/<name>/): a 1428x3360 picture in the style of its own tract, for people to
 keep on their phones (Daniel 2026-12-26). Beside it goes a small copy for the list page, qr-small.jpg. It fills a phone's screen: whatever the screen's shape, only background is cut off. Run by hand, not by cachebust.py:
     python3 tools/tract_codes.py            draws all of them
     python3 tools/tract_codes.py poster     draws the ones named
@@ -112,7 +112,30 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'levels': 'Saira+Stencil+One&family=Saira:wght@700',
         'camper': 'Bungee&family=Rubik:wght@700',
         'midnight': 'Antonio:wght@700&family=Barlow+Semi+Condensed:wght@700',
-        'toon': 'Chango&family=Comic+Neue:wght@700'}
+        'toon': 'Chango&family=Comic+Neue:wght@700',
+        'jerusalem': 'Suez+One&family=David+Libre:wght@700',
+        'daniel7': 'Uncial+Antiqua&family=Alegreya:wght@700',
+        'daniel2': 'Cinzel:wght@900&family=Spectral:wght@700',
+        'redsea': 'Yeseva+One&family=Mulish:wght@800',
+        'writing': 'Marcellus+SC&family=Crimson+Text:wght@700',
+        'carmel': 'Passion+One:wght@900&family=Asap:wght@800',
+        'plagues': 'Metamorphous&family=Gelasio:wght@700',
+        'passover': 'Chonburi&family=Nunito+Sans:wght@800',
+        'bush': 'Almendra:wght@700&family=Lora:wght@700',
+        'sinai': 'League+Gothic&family=PT+Serif:wght@700',
+        'korah': 'Sigmar+One&family=Hind:wght@700',
+        'serpent': 'Kumar+One&family=Mukta:wght@800',
+        'jericho': 'Bevan&family=Cabin:wght@700',
+        'sunstill': 'Poppins:wght@600;800',
+        'samson': 'Caesar+Dressing&family=Cardo:wght@700',
+        'assyria': 'Forum&family=Sorts+Mill+Goudy',
+        'furnace': 'Oxanium:wght@800&family=Exo+2:wght@400;700',
+        'bones': 'Oswald:wght@700&family=Roboto+Condensed:wght@400;700',
+        'jonah': 'IM+Fell+DW+Pica+SC&family=IM+Fell+DW+Pica',
+        'crucifixion': 'Cormorant+SC:wght@700&family=EB+Garamond:wght@400;700',
+        'tomb': 'Philosopher:wght@400;700',
+        'ananias': 'Playfair+Display+SC:wght@900&family=Libre+Caslon+Text:wght@400;700',
+        'whitethrone': 'Bodoni+Moda:opsz,wght@6..96,900&family=Newsreader:opsz,wght@6..72,400;6..72,700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1112,9 +1135,232 @@ def toon():
     return b + f'<g transform="translate(0 1490)"><g transform="translate(-75 0) scale(1.5)">{tn.brick(0, 0, 900, 540, "#3a3745", "#25222f")}</g><rect x="-60" y="-5" width="1320" height="10" fill="{tn.INK}"/><ellipse cx="600" cy="470" rx="600" ry="62" fill="{tn.GREEN}" stroke="{tn.INK}" stroke-width="9"/><ellipse cx="600" cy="462" rx="530" ry="42" fill="{tn.LIME}"/>{put(tn.barrel(), 600, 466, 1.62)}</g>'
 
 
+
+def jerusalem():
+    import tract_jerusalem as jm
+    from tract_creatures import put
+    b = f'<rect x="-60" y="-760" width="1320" height="3000" fill="{jm.WHITE}"/>' + jm.rays(600, -300, 1500, 48, jm.GOLD, .5) + f'<g transform="translate(0 -560)">{jm.far(400, 3, x0=-60, x1=1300)}{jm.hill("#8fc08a", 500, 130, -60, 1300, 600, 700)}</g><g transform="translate(600 -72) scale(1.34)">{jm.zion(0, 0, wide=400)}{jm.wall(0, 0, 420, 66, th=112)}</g>'
+    b += f'<rect x="-60" y="-72" width="1320" height="60" fill="#5aa66a"/>' + jm.joints(-60, -760, 1260, -60, 110) + f'<rect x="-60" y="-52" width="1320" height="1580" fill="{jm.COB}"/>' + jm.R(-60, -52, 1320, 12, jm.GOLD)
+    b += text(600, 148, 172, 'Suez One', 400, jm.WHITE, 'JESUS KILLS!', 'text-anchor="middle" textLength="1070" lengthAdjust="spacingAndGlyphs"')
+    b += f'<rect x="160" y="204" width="880" height="880" fill="{jm.GOLD}"/><rect x="170" y="214" width="860" height="860" fill="#fffdf4" stroke="{jm.NAVY}" stroke-width="5"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{jm.NAVY}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#7a1c12" d="{cores()}"/>')
+    b += text(600, 1160, 56, 'David Libre', 700, jm.GOLD, addr('jerusalem'), 'text-anchor="middle"') + ''.join(text(600, y, 124, 'Suez One', 400, jm.WHITE, w, 'text-anchor="middle" textLength="1010" lengthAdjust="spacingAndGlyphs"') for y, w in ((1310, 'REPENT BEFORE'), (1450, "IT'S TOO LATE!")))
+    b += f'<rect x="-60" y="1510" width="1320" height="760" fill="{jm.PALE}"/>' + f'<g clip-path="url(#jc)">{jm.rays(600, 1800, 1500, 72, jm.GOLD, .55, 0, 6.2832)}</g><clipPath id="jc"><rect x="-60" y="1510" width="1320" height="760"/></clipPath><rect x="-60" y="1504" width="1320" height="12" fill="{jm.GOLD}"/>'
+    b += f'<g transform="translate(600 1940) scale(1.2)">{jm.holy()}</g>' + ''.join(put(jm.cloud(), x, y, 1.6) for x, y in ((60, 1960), (270, 2000), (480, 1985), (720, 1995), (930, 1985), (1150, 1960), (160, 2070), (400, 2080), (640, 2080), (880, 2080), (1100, 2070)))
+    return b + jm.joints(-60, 1516, 1260, 2240, 110)
+
+def daniel7():
+    import tract_daniel7 as d
+    from tract_creatures import put
+    b = d.night(-760, (d.PLUM, d.VER, d.SAF), 180, -60, 1320, 4) + d.R(-60, -220, 1320, 200, d.SAF) + ''.join(put(d.wind(), x, y, 1.05, g) for x, y, g in ((250, -470, 1), (950, -470, -1), (230, -650, 1), (970, -650, -1)))
+    b += put(d.lion(), 320, -76, 1.12) + put(d.bear(), 890, -76, 1.12, -1) + ''.join(d.waves(y, 200, c, k, -60 - q, 1260) for y, c, k, q in ((-130, d.BLUE, d.SKY, 0), (-84, '#2f63a8', d.PARCH, 30)))
+    b += d.R(-60, -34, 1320, 1560, d.PLUM) + d.L('M-60 -34H1260', d.INK, 10)
+    b += text(600, 144, 148, 'Uncial Antiqua', 400, d.SAF, 'JESUS KILLS!', 'text-anchor="middle" textLength="1080" lengthAdjust="spacingAndGlyphs"')
+    b += f'<rect x="156" y="200" width="888" height="888" fill="{d.VER}"/><rect x="170" y="214" width="860" height="860" fill="#fdf5e2" stroke="{d.INK}" stroke-width="5"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="{d.INK}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#7a1c12" d="{cores()}"/>')
+    b += text(600, 1164, 58, 'Alegreya', 700, d.PARCH, addr('daniel7'), 'text-anchor="middle"') + ''.join(text(600, y, 112, 'Uncial Antiqua', 400, d.SAF, w, 'text-anchor="middle" textLength="1010" lengthAdjust="spacingAndGlyphs"') for y, w in ((1310, 'REPENT BEFORE'), (1450, "IT'S TOO LATE!")))
+    b += d.night(1512, (d.VER, d.SAF, d.ROSE), 150, -60, 1320, 9) + d.L('M-60 1512H1260', d.INK, 10)
+    return b + put(d.leopard(), 300, 1960, 1.12) + put(d.fourth(), 906, 1960, 1.06, -1) + ''.join(d.waves(y, 320, c, k, -60 - q, 1260) for y, c, k, q in ((1900, d.BLUE, d.SKY, 0), (1950, '#2f63a8', d.PARCH, 30), (2000, '#17306a', d.SKY, 0), (2050, d.BLUE, d.PARCH, 30), (2100, '#2f63a8', d.SKY, 0), (2150, '#17306a', d.PARCH, 30), (2200, d.BLUE, d.SKY, 0)))
+
+def daniel2():
+    import tract_daniel2 as d
+    b = d.DEFS + f'<rect x="-60" y="-760" width="1320" height="3000" fill="{d.NIGHT}"/>' + d.rays(600, -330, '#e0a526', .4, 40) + d.glow('qg', 600, -330, 620, '#f9d868', .8)
+    b += f'<svg x="-60" y="-760" width="1320" height="742" viewBox="-60 -760 1320 742"><g transform="translate(600 -620) scale(1.34)">{d.image()}</g></svg>'
+    b += f'<rect x="-60" y="-24" width="1320" height="1560" fill="{d.DEEP}"/><rect x="-60" y="-30" width="1320" height="10" fill="#f9d868"/>'
+    b += '<linearGradient id="qt" x1="0" y1="0" x2="0" y2="1"><stop offset=".1" stop-color="#fff7cf"/><stop offset=".45" stop-color="#f0be3c"/><stop offset=".6" stop-color="#c98a1a"/><stop offset=".85" stop-color="#f9d868"/></linearGradient><linearGradient id="qs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c8894"/><stop offset=".3" stop-color="#fff"/><stop offset=".6" stop-color="#8b97a3"/><stop offset="1" stop-color="#e2e8ed"/></linearGradient>'
+    b += text(600, 146, 142, 'Cinzel', 900, 'url(#qt)', 'JESUS KILLS!', 'text-anchor="middle" textLength="1070" lengthAdjust="spacingAndGlyphs"')
+    b += f'<rect x="152" y="196" width="896" height="896" fill="url(#qs)"/><rect x="170" y="214" width="860" height="860" fill="#fdfaf0" stroke="{d.INK}" stroke-width="5"/>'
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b += place(220, 264, 760, f'<g fill="#14181c">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="#6b2208" d="{cores()}"/>')
+    b += text(600, 1166, 54, 'Spectral', 700, '#e2e8ed', addr('daniel2'), 'text-anchor="middle"') + ''.join(text(600, y, 108, 'Cinzel', 900, 'url(#qt)', w, 'text-anchor="middle" textLength="1010" lengthAdjust="spacingAndGlyphs"') for y, w in ((1310, 'REPENT BEFORE'), (1450, "IT'S TOO LATE!")))
+    b += f'<rect x="-60" y="1510" width="1320" height="760" fill="#12171b"/><svg x="-60" y="1510" width="1320" height="760" viewBox="-60 1510 1320 760">' + d.rays(600, 1900, '#66727d', .45) + d.glow('qi', 600, 1880, 560, '#a3afb9', .7) + '</svg>'
+    b += f'<svg x="-60" y="1516" width="1320" height="760" viewBox="-60 1516 1320 760"><g transform="translate(540 470) scale(1.3)">{d.image(True)}</g></svg><rect x="-60" y="2026" width="1320" height="260" fill="#2a1c14"/><rect x="-60" y="1506" width="1320" height="10" fill="#a3afb9"/>'
+    b += ''.join(d.L(f'M{x} {y}L{x+q} {y-q*.5:.0f}', '#ffe9b0', 8) for x, y, q in ((960, 1830, 200), (990, 1890, 250), (1000, 1950, 200))) + d.bits(40, (640, 1700, 960, 1990), 9, (12, 30), ('clay', 'iron')) + d.bits(60, (-40, 2030, 1240, 2220), 4, (14, 30), ('clay', 'iron', 'bronze', 'silver', 'gold'))
+    return b + f'<g transform="translate(880 1950)">{d.stone(1.75)}</g>'
+
+def card(name, back, paper, ink, eye, title, adr, words, over='', w=(1070, 1010), y=(146, 1166, 1310, 1450)):
+    """The picture of one of the designs of events in Scripture. back: all that lies behind; paper: the square the code stands on; title, adr, words: (font, weight, size, paint, more)."""
+    t = lambda q, x, s, k, n=0: text(600, x, q[2], q[0], q[1], q[3], s, 'text-anchor="middle" ' + (f'textLength="{n}" lengthAdjust="spacingAndGlyphs" ' if n else '') + (q[4] if len(q) > 4 else ''))
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b = back + t(title, y[0], 'JESUS KILLS!', 0, w[0]) + paper + place(220, 264, 760, f'<g fill="{ink}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{eye}" d="{cores()}"/>')
+    return b + t(adr, y[1], addr(name), 0) + ''.join(t(words, q, s, 0, w[1]) for q, s in ((y[2], 'REPENT BEFORE'), (y[3], "IT'S TOO LATE!"))) + over
+
+
+def redsea():
+    import tract_redsea as d
+    b = d.R(-60, -760, 1320, 3000, d.NIGHT) + d.pane(-760, 2240, f'<g transform="translate(-180 -1010) scale(1.74)">{d.cover(2000)}</g>')
+    b = d.R(-60, -760, 1320, 3000, d.NIGHT) + d.pane(-760, 90, f'<g transform="translate(-75 -560) scale(1.5)">{d.cover()}</g>') + d.pane(1500, 2240, d.lin('qb', ((0, d.SEA), (1, d.NIGHT)), 0, 1500, 0, 2240) + d.R(-60, 1500, 1320, 760, 'url(#qb)') + f'<g transform="translate(-160 1470) scale(1.7)">{d.four()}</g>')
+    b += d.R(-60, 0, 1320, 1510, d.DEEP) + ''.join(d.R(x, 0, 1320, 1510, c) for x, c in ()) + f'<g transform="translate(0 0)">{"".join(d.L(f"M-60 {y}q55 -16 110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0", d.TEAL, 5, chr(111)+"pacity=" + chr(34) + ".5" + chr(34)) for y in range(24, 1500, 46))}</g>'
+    return card('redsea', b, d.R(152, 196, 896, 896, d.AQUA) + d.R(170, 214, 860, 860, '#f6fffb'), '#071f36', '#8a2415', ('Yeseva One', 400, 150, d.FOAM), ('Mulish', 800, 52, '#fff'), ('Yeseva One', 400, 112, d.GOLD))
+
+
+def writing():
+    import tract_writing as d
+    b = d.METAL + d.plaster('qp', 600, 620, 1500, -60, -760, 1320, 3000, 4, 420) + d.words(d.MENE + ' ' + d.MENE, 600, -510, 230) + d.words(d.TEKEL + ' ' + d.PERES, 600, -300, 210) + d.glow('qg', 214, -286, 170, '#fff1c0', .7) + d.turn(d.hand('qh'), 212, -300, 12, 1.12)
+    b += d.pane(1500, 2240, d.glow('ql', 600, 1640, 700, '#ffb347', .6) + ''.join(d.put(d.noble(c, d.mixd(c), u, q), x, y, k) for x, y, k, c, u, q in ((40, 2150, 1.7, d.UMB, 1, 0), (1160, 2150, 1.7, d.UMB, 2, 0), (330, 2230, 1.7, d.DARK, 0, 0), (900, 2230, 1.7, d.DARK, 2, 0), (610, 2160, 2, d.WINE, 2, 1))))
+    return card('writing', b + d.R(-60, 20, 1320, 1490, d.UMB).replace('/>', ' opacity=".9"/>'), d.R(156, 200, 888, 888, d.GOLD) + d.R(170, 214, 860, 860, '#fff6dd'), '#2a0d06', '#7a1c10', ('Marcellus SC', 400, 150, '#ffe3a0'), ('Crimson Text', 700, 58, '#fff4d2'), ('Marcellus SC', 400, 118, '#ffc65a'))
+
+
+def carmel():
+    import tract_carmel as d
+    b = d.R(-60, -760, 1320, 3000, d.INK) + d.pane(-760, 10, d.burst(600, -130, 190, 900, d.PAPER, 9, 2, 5, dens=30) + d.burst(600, -130, 150, 560, d.YEL, 5, 5, 4.6) + d.P(d.ORANGE, 'M-60 -70H1260V20H-60Z') + d.put(d.trench(330, 40), 600, -50, 1.4) + d.put(d.stones(230, 124), 600, -40, 1.5) + d.put(d.firefall(-700), 600, -204, 1.5) + d.put(d.prophet(), 190, -16, 2.7) + d.put(d.low(), 1010, -14, 1.9, -1) + d.put(d.low(), 1180, -44, 1.6, -1))
+    b += d.pane(1500, 2240, d.R(-60, 1500, 1320, 760, d.ORANGE) + d.burst(600, 1640, 60, 1000, d.YEL, 9, 51, 6, dens=30) + d.burst(600, 1640, 60, 620, d.PAPER, 5, 52, 5, dens=20) + d.P(d.INK, d.jag([(-60, 1770), (300, 1720), (600, 1700), (900, 1722), (1260, 1770), (1260, 2260), (-60, 2260)], 6, 3)) + d.grain(-60, 1260, 1760, 2240, d.RED, 160, 5, 0, (40, 120), 4) + ''.join(d.put(d.low((d.PAPER, d.YEL, d.BLUE, d.CLAY)[(i + j) % 4], d.INK, d.INK), x + (j % 2) * 90, y, k, 1 if x < 600 else -1) for j, (y, k, st) in enumerate(((1800, 1.3, 170), (1880, 1.6, 200), (1975, 1.95, 240), (2090, 2.3, 280), (2220, 2.7, 330))) for i, x in enumerate(range(-40, 1260, st))))
+    return card('carmel', b + d.R(-60, 6, 1320, 12, d.YEL) + d.R(-60, 1496, 1320, 12, d.YEL) + d.grain(-60, 140, 200, 1100, d.ORANGE, 50, 21, 1.57, (40, 110), 4) + d.grain(1060, 1260, 200, 1100, d.ORANGE, 50, 22, 1.57, (40, 110), 4), d.P(d.ORANGE, d.jag([(150, 194), (1050, 194), (1050, 1094), (150, 1094)], 5, 4)) + d.R(170, 214, 860, 860, '#fdf6e6'), d.INK, '#8e1c08', ('Passion One', 900, 190, d.PAPER), ('Asap', 800, 54, d.PAPER), ('Passion One', 900, 150, d.YEL), y=(150, 1168, 1312, 1452))
+
+
+def plagues():
+    import tract_plagues as d
+    b = d.heaven(-760, 20, -60, 1260, 110, 26) + d.pane(-380, 12, d.wall(-380, 400, d.PLASTER, 3, -60, 1260) + d.blocks(-372, 30, -60, 1260) + ''.join(d.put(d.locust(('#c8922e', '#8f8a34')[i % 2]), x, y, 1.5) for i, (x, y) in enumerate(((150, -230), (430, -210), (710, -236), (990, -214), (1230, -236)))) + ''.join(d.put(d.frog(c), x, -22, 1.75, g) for x, c, g in ((70, d.GREEN, 1), (290, '#7f9a3c', 1), (500, d.GREEN, 1), (740, '#7f9a3c', -1), (950, d.GREEN, -1), (1160, '#7f9a3c', -1))))
+    b += d.R(-60, 20, 1320, 1490, d.NIGHT) + d.blocks(-4, 28, -60, 1260)
+    b += d.pane(1500, 2240, d.R(-60, 1500, 1320, 760, d.RED) + d.ripple(1580, 2260, -60, 1260, '#8f2616', 44, 30, 8) + ''.join(d.turn(d.fish(c), x, y, a, k, g) for x, y, a, k, g, c in ((200, 1690, 174, 2.1, 1, '#9fb4a6'), (640, 1650, 186, 1.9, -1, '#c9a35a'), (1040, 1740, 170, 2.1, 1, '#9fb4a6'), (420, 1860, 188, 2.1, -1, '#c9a35a'), (860, 1920, 176, 2.1, 1, '#9fb4a6'), (150, 2030, 172, 2, 1, '#c9a35a'), (600, 2110, 184, 2.1, -1, '#9fb4a6'), (1080, 2120, 176, 2, 1, '#c9a35a')))) + d.blocks(1496, 28, -60, 1260)
+    return card('plagues', b, d.R(146, 190, 908, 908, d.GOLD) + d.R(156, 200, 888, 888, d.RED) + d.R(170, 214, 860, 860, '#fdf6e4'), d.BLACK, '#8e2412', ('Metamorphous', 400, 132, '#f4c654'), ('Gelasio', 700, 56, d.WHITE), ('Metamorphous', 400, 104, '#f4c654'))
+
+
+def passover():
+    import tract_passover as d
+    b = d.cloth(-60, 1260, -760, 2240, 5, n=150) + d.pane(-760, 10, d.moon(190, -540, 66) + ''.join(d.star(x, y, q) for x, y, q in ((420, -600, 26), (760, -650, 22), (980, -500, 30), (1130, -640, 24), (90, -300, 24), (330, -380, 20), (1140, -330, 24), (620, -540, 18))) + d.put(d.house(1000, 700, 560, 300, wins=False, seed=2), 600, 60, 1))
+    b += d.pane(1500, 2240, d.hem(1520, -60, 1260) + d.put(d.basin(170), 580, 2084, 1.5) + d.turn(d.hyssop(320, 3, True), 620, 1996, 12, 1.05) + ''.join(d.flower(x, y, q) for x, y, q in ((170, 1720, 74), (1040, 1700, 80), (150, 1960, 54), (1070, 1960, 60), (330, 1660, 34), (880, 1880, 34), (250, 2140, 44), (1000, 2150, 44))))
+    b += d.R(-60, 20, 1320, 1484, d.DYE) + d.L('M-60 20H1260M-60 1502H1260', d.WHITE, 8) + d.DOT('M-60 42H1260M-60 1482H1260', 10, 22) + d.DOT('M40 230V1070M1160 230V1070', 12, 28) + d.DOT('M90 230V1070M1110 230V1070', 8, 28, d.PALE)
+    return card('passover', b, d.R(142, 186, 916, 916, d.WHITE) + d.R(152, 196, 896, 896, d.RED) + d.R(170, 214, 860, 860, '#ffffff'), d.DEEP, '#a50c24', ('Chonburi', 400, 136, d.WHITE), ('Nunito Sans', 800, 54, d.WHITE), ('Chonburi', 400, 108, d.WHITE), y=(148, 1166, 1310, 1448))
+
+
+def bush():
+    import tract_bush as d
+    hot = d.blend(((0, '#fff6c8'), (.16, '#ffd84d'), (.36, '#f59a1c'), (.6, '#c9551f'), (1, '#6b2a2a')))
+    b = d.R(-60, -760, 1320, 3000, d.LEAD) + d.pane(-760, 12, d.glass(-60, 1260, -760, 20, 128, d.night(600, -300, 980), 3, 7) + d.glow('qg', 600, -260, 520, '#fff2b0', .5) + d.put(d.fire(560, 430), 600, 10, 1.42) + d.put(d.bush(1.3), 600, 10, 1.42)) + d.pane(1500, 2240, d.glass(-60, 1260, 1500, 2240, 120, lambda x, y: hot(d.math.hypot(x - 600, y - 1800) / 1050), 23, 7) + d.glow('qh', 600, 1800, 420, '#fffbe0', .7) + d.turn(d.sandal(), 490, 1790, -9, 2.2) + d.turn(d.sandal(), 712, 1806, 7, 2.2, -1))
+    c = ('#1f4fa8', '#b3181d', '#1f9a55', '#f5a21c', '#6a2f96'); b += d.R(-60, 6, 1320, 1500, d.LEAD) + ''.join(d.G(d.shade(c[(i * 2 + k) % 5], .1 * (i % 2)), f'M{x} {y}h76v104h-76Z', 7) for k, x in enumerate((36, 1088)) for i, y in enumerate(range(214, 1070, 108)))
+    return card('bush', b, d.R(146, 190, 908, 908, '#f5a21c') + d.R(160, 204, 880, 880, d.LEAD) + d.R(170, 214, 860, 860, '#fff8e4'), d.LEAD, '#8f1218', ('Almendra', 700, 172, '#ffe27a'), ('Lora', 700, 54, '#fff8e4'), ('Almendra', 700, 134, '#ffc83d'), y=(150, 1168, 1312, 1450))
+
+
+def sinai():
+    import tract_sinai as d
+    m = d.math; lit = lambda x, y: max(.16, 1 - m.hypot(x - 600, (y + 330) * .9) / 760); hot = lambda x, y: max(0, .95 - m.hypot(x - 600, y + 330) / 230)
+    b = d.R(-60, -760, 1320, 3000, d.BLACK) + d.pane(-760, 16, d.rays_(600, -330, 150, 900, 300, 3, w=2.6) + d.smoke(600, -370, -900, 5, 1, 44, 130, .7, w=2.6) + d.bolt(250, -720, -170, 4, 10) + d.bolt(980, -720, -190, 9, 10) + d.mountain(((600, 640, 350), (60, 420, 170), (1150, 420, 170)), 20, -60, 1260, lit, 2, 1500, l=(14, 46), w=2.8, warm=hot) + d.flames_(600, -318, 250, 190, 8, 240) + d.crowd(14, 1.2, -40, 1260, 70, 21))
+    b += d.pane(1500, 2240, d.rays_(600, 1830, 260, 1000, 420, 71, d.HOT, 2.8, 0, m.tau, .8) + d.rays_(600, 1830, 270, 1000, 300, 73, d.WHITE, 2.4, 0, m.tau, .7) + d.turn(d.tablet(3), 432, 2060, -4, 1.86) + d.turn(d.tablet(9), 770, 2060, 4, 1.86))
+    b += d.S(d.WHITE, 'M-60 1504H1260M-60 18H1260', 4)
+    return card('sinai', b, d.R(146, 190, 908, 908, d.WHITE) + d.R(152, 196, 896, 896, d.BLACK) + d.R(160, 204, 880, 880, d.AMBER) + d.R(170, 214, 860, 860, '#fbf7ee'), d.BLACK, '#8f4a04', ('League Gothic', 400, 214, d.WHITE), ('PT Serif', 700, 54, d.WHITE), ('League Gothic', 400, 168, '#ffb347'), y=(168, 1168, 1322, 1476), w=(880, 900))
+
+
+def korah():
+    import tract_korah as d
+    b = d.R(-60, -760, 1320, 3000, '#4c2220') + d.pane(-760, 14, d.lin('qs', ((0, '#5b2418'), (.5, '#c4532a'), (1, '#f7cf86')), 0, -760, 0, -420) + d.R(-60, -760, 1320, 400, 'url(#qs)') + d.hills(-400, '#b0592f', 60, 170, 4, -60, 1260, 20, 5, d.INK) + d.bed(0, -330, -190, 1, -60, 1260) + d.bed(1, -190, 40, 2, -60, 1260) + d.crack(-340, 40, 700, 520, 5, 600, '#5c1410') + d.P(d.SAND, 'M-60 -350H240L276 -338L252 -316H-60ZM1260 -350H956L926 -338L946 -316H1260Z') + d.L('M-60 -350H240L276 -338L252 -316H-60M1260 -350H956L926 -338L946 -316H1260', d.INK, 6) + d.turn(d.tent('#8a2f1f'), 392, -214, 26, 1.7) + d.turn(d.tent('#3f6f86', '#f3dfb4'), 806, -230, -30, 1.6) + d.turn(d.man(0, (150, 140)), 606, -196, -12, 1.7) + d.turn(d.man(3, (120, 165)), 500, -30, 30, 1.5) + d.turn(d.man(1, (160, 130)), 716, -40, -36, 1.5) + d.stones(330, 880, -300, 10, 22, 7) + d.put(d.runner(0), 90, -350, 1.5, -1) + d.put(d.runner(2), 1100, -350, 1.5))
+    b += d.pane(1500, 2240, d.bed(5, 1490, 1700, 3, -60, 1260) + d.bed(6, 1690, 1900, 4, -60, 1260) + d.bed(7, 1890, 2260, 5, -60, 1260) + d.crack(1480, 2260, 520, 760, 6, 600, '#a8281a') + d.rad('qr', 600, 2120, 640, ((0, ('#ff7a2e', .9)), (.35, ('#c4321c', .6)), (1, ('#3a0c0c', 0)))) + d.R(-60, 1500, 1320, 760, 'url(#qr)') + ''.join(d.turn(d.dark(d.man(i, (150, 150))), x, y, a, k) for i, x, y, a, k in ((1, 500, 1690, 24, 1.3), (0, 700, 1760, -40, 1.15), (3, 560, 1880, 160, 1), (2, 690, 1960, 30, .85), (4, 610, 2040, -24, .7), (1, 540, 2080, 150, .55))))
+    b += d.pane(8, 1504, d.bed(3, 0, 560, 7, -60, 1260) + d.bed(4, 550, 1130, 8, -60, 1260) + d.bed(5, 1120, 1520, 9, -60, 1260)) + d.L('M-60 8H1260M-60 1504H1260', d.INK, 8)
+    return card('korah', b, d.R(144, 188, 912, 912, d.INK) + d.R(156, 200, 888, 888, '#dfa253') + d.R(170, 214, 860, 860, '#fff8ea'), d.INK, '#8f1d12', ('Sigmar One', 400, 132, d.CREAM, 'stroke="#2a120c" stroke-width="22" paint-order="stroke" stroke-linejoin="round"'), ('Hind', 700, 58, d.CREAM), ('Sigmar One', 400, 104, '#ffd98a', 'stroke="#2a120c" stroke-width="18" paint-order="stroke" stroke-linejoin="round"'), y=(140, 1168, 1306, 1440))
+
+
+def serpent():
+    import tract_serpent as d
+    T = d.Loom(-60, 1260, -760, 20, 13, 'r'); c, _ = T.at(600, 0); T.rhomb(c, 31, 50, 'kwbbbbggggwwwwrrrr'); T.rhomb(c, 31, 28, 'ky'); d.pole(T, c, 7, 58, 8, 3, 12)
+    for i, q in ((-42, 'b'), (-28, 'o'), (28, 'v'), (42, 'g')): d.person_(T, c + i, 56, q, True)
+    M = d.Loom(-60, 1260, 20, 1510, 12, 'k'); [M.rhomb(i, j, 6, q) for i in (6, 104) for j, q in zip(range(20, 88, 13), ('wrrg', 'wbbg', 'wvvg', 'woog', 'wrrg', 'wbbg'))]; M.band(0, ['wwwgggwwwooo']); M.band(123, ['wwwgggwwwooo'])
+    U = d.Loom(-60, 1260, 1510, 2240, 13, 'g'); c, _ = U.at(600, 0); U.band(0, d.TOOTH, 6); [d.snake(U, c + i, j, 4, q, 'w', f, 14, 5) for i, j, q, f in ((-32, 26, 'r', False), (30, 41, 'b', True), (-32, 56, 'v', False))]
+    return card('serpent', d.pane(-760, 20, T.svg('qa')) + d.pane(20, 1512, M.svg('qb')) + d.pane(1510, 2240, U.svg('qc')), d.R(140, 184, 920, 920, d.RED) + d.R(152, 196, 896, 896, d.GOLD) + d.R(164, 208, 872, 872, d.DARK) + d.R(170, 214, 860, 860, '#fdf6e4'), d.DARK, '#7d1512', ('Kumar One', 400, 130, '#f7cf73'), ('Mukta', 800, 58, d.IVORY), ('Kumar One', 400, 104, d.IVORY), y=(152, 1168, 1306, 1440))
+
+
+def jericho():
+    import tract_jericho as d
+    r = d.random.Random(3); o = d.Iso(600 - 12 * 30 * d.C30, -330, 30); q = d.random.Random(5); u = d.random.Random(8)
+    b = d.R(-60, -760, 1320, 3000, '#7c3f63') + d.pane(-760, 16, d.lin('qs', ((0, '#53396b'), (.5, '#b0597a'), (1, '#fbd79c')), 0, -760, 0, -160) + d.R(-60, -760, 1320, 800, 'url(#qs)') + d.kinds(30, 'qa') + d.ground(-190, 40, 4, -60, 1260, n=60) + d.zig(d.Iso(600 - 8 * 30 * d.C30, -390, 30), 'qa', r, -3, 4, 8, 8) + ''.join(d.put(d.guy(d.IVORY, 'horn'), 70 + i * 176, 2, 2.9) for i in range(7)))
+    b += d.pane(1500, 2240, d.R(-60, 1500, 1320, 760, '#d98a72') + d.ground(1800, 2260, 6, -60, 1260, n=90) + d.kinds(34, 'qb') + d.dust([(q.uniform(-60, 1260), 1800 + q.gauss(0, 60), q.uniform(24, 70)) for _ in range(50)], o=.55) + ''.join(d.tumble('qb', [(x + u.uniform(-20, 20), y + u.uniform(-26, 26)) for x in range(-40, 1280, s)], u) for y, s in ((1600, 210), (1700, 170), (1800, 130), (1900, 96), (1980, 80), (2060, 74), (2140, 70))))
+    b += d.R(-60, 8, 1320, 1496, '#5a2c50') + d.R(-60, 8, 1320, 10, '#fbd079') + d.R(-60, 1494, 1320, 10, '#fbd079')
+    return card('jericho', b, d.R(164, 208, 896, 896, '#2a1420') + d.R(150, 194, 900, 900, '#d99a5c') + d.R(160, 204, 880, 880, d.INK) + d.R(170, 214, 860, 860, '#fff6e4'), '#32161f', '#8f2a20', ('Bevan', 400, 138, '#fbe3b4'), ('Cabin', 700, 58, d.IVORY), ('Bevan', 400, 108, '#fbd079'), y=(148, 1168, 1306, 1440))
+
+
+def sunstill():
+    import tract_sunstill as d
+    b = d.R(-60, -760, 1320, 3000, d.BLUE) + d.pane(-760, 20, ''.join(f'<circle cx="600" cy="-320" r="{q}" fill="{c}"/>' for q, c in ((900, '#1a4da6'), (720, '#2360c4'), (560, d.BLUE), (420, '#4f93e6'), (330, d.PALE))) + d.sun(600, -320, 200, 20)) + d.R(-60, 14, 1320, 1492, d.INK)
+    b += d.pane(1506, 2240, d.R(-60, 1500, 1320, 760, d.NAVY) + ''.join(d.R(x, y, 9, 9, d.WHITE) for x, y in ((80, 1600), (260, 1700), (420, 1590), (900, 1640), (1080, 1580), (1130, 1760), (180, 1840), (980, 1820))) + d.T(d.BLUE, (-60, 2260), (-60, 1840), (600, 2130), (1260, 1840), (1260, 2260)) + d.T('#0c1a3a', (-60, 2260), (-60, 2010), (600, 2240), (1260, 2010), (1260, 2260)) + d.moon(600, 1780, 170))
+    return card('sunstill', b, d.R(150, 194, 900, 900, d.YEL) + d.R(170, 214, 860, 860, '#ffffff'), d.INK, '#c4230f', ('Poppins', 800, 152, d.WHITE), ('Poppins', 600, 54, d.YEL), ('Poppins', 800, 120, d.YEL), y=(152, 1172, 1312, 1448))
+
+
+def samson():
+    import tract_samson as d
+    b = d.slip(-60, 1260, -760, 2240, 3, n=120) + d.cast('qm') + d.pane(-760, 16, d.tongues(-712, 44, -60, 1260, 40) + d.turn(d.pillar(620, 96, 3, True), 262, 0, -5, 1) + d.turn(d.pillar(620, 96, 7, True), 938, 0, 5, 1) + d.put(d.samson(), 600, 0, 1.86) + ''.join(d.block(*q) for q in ((540, -640, 84, 40, 24), (690, -610, 70, 36, -36), (420, -610, 60, 32, 50), (800, -640, 60, 32, -18))) + d.falling('qm', ((90, -430, 1.7), (1120, -400, 1.7)), 5) + d.R(-60, -4, 1320, 10, d.INK))
+    b += d.R(-60, 6, 1320, 1504, d.INK) + d.pane(1510, 2240, d.key(1528, 66, -60, 1260) + ''.join(d.turn(d.pillar(420, 66, i, True), x, 2110, a, 1.1) for i, (x, a) in enumerate(((160, -40), (420, 52), (700, -28), (940, 46), (1180, -56)))) + ''.join(d.block(*q) for q in ((300, 1700, 90, 44, 30), (560, 1680, 80, 40, -20), (860, 1720, 96, 46, 50), (1100, 1690, 70, 40, -40), (110, 1840, 80, 40, 10), (640, 1860, 90, 44, 70), (1000, 1900, 80, 40, 20), (350, 1960, 100, 46, -30))) + d.falling('qm', ((220, 1840, 1.7), (520, 1960, 1.7), (800, 1880, 1.7), (1080, 2010, 1.7), (400, 2090, 1.6), (700, 2100, 1.6)), 9))
+    return card('samson', b, d.R(146, 190, 908, 908, d.CLAY) + d.R(158, 202, 884, 884, d.INK) + d.R(170, 214, 860, 860, '#fbeed6'), d.INK, d.WINE, ('Caesar Dressing', 400, 172, '#f0995a'), ('Cardo', 700, 60, d.CREAM), ('Caesar Dressing', 400, 134, d.CREAM), y=(152, 1168, 1312, 1452))
+
+
+def assyria():
+    import tract_assyria as d
+    p = d.NIGHT; a, T = d.used('qat', d.tent(p)); e, F = d.used('qaf', d.fallen(p)); g, G_ = d.used('qag', d.fallen(d.DAWN))
+    b = d.stone(p, -60, 1260, -760, 1510, 3) + a + e + g + d.pane(-760, 14, ''.join(d.star(p, x, y, q) for x, y, q in ((120, -640, 26), (330, -560, 20), (880, -600, 24), (1100, -520, 28), (1000, -690, 18), (240, -430, 18))) + ''.join(T(x, -170, 1.7) for x in (60, 420, 780, 1140)) + ''.join(T(x, -90, 1.9) for x in (240, 600, 960)) + d.light('qal', 600, -760, 0, 110, 520, .7) + d.glow('qav', 600, -200, 460, '#fff6dc', .45) + ''.join(F(x, -14, 1.9, 1 if i % 2 else -1) for i, x in enumerate((110, 490, 880, 1240))))
+    b += d.pane(1504, 2240, d.stone(d.DAWN, -60, 1260, 1500, 2260, 6) + d.rays(600, 1700, 1200, 40, '#fff3dc', .4, d.math.pi, d.math.tau, .5) + d.put(d.relief('M-90 0A90 90 0 0 1 90 0Z', d.DAWN, 'M-72 0A72 72 0 0 1 72 0M-46 0A46 46 0 0 1 46 0'), 600, 1702, 1.3) + d.relief('M-70 1700H1270V2270H-70Z', d.DAWN) + ''.join(G_(x, y, k, 1 if (x // 10) % 2 else -1) for y, k, xs in ((1770, 1.1, (40, 270, 500, 730, 960, 1190)), (1850, 1.4, (140, 430, 720, 1010)), (1950, 1.75, (40, 400, 760, 1120)), (2070, 2.1, (200, 640, 1080))) for x in xs))
+    t = 'stroke="#2b3142" stroke-width="5" paint-order="stroke"'
+    return card('assyria', b, d.R(150, 194, 900, 900, '#a4b0cb') + d.R(158, 202, 900, 900, '#363d50') + d.R(170, 214, 860, 860, '#faf5ea'), '#262c3c', '#6e2f18', ('Forum', 400, 172, '#e6ecf8', t), ('Sorts Mill Goudy', 400, 62, '#ffffff'), ('Forum', 400, 136, '#e6ecf8', t), y=(152, 1172, 1314, 1452))
+
+
+def furnace():
+    import tract_furnace as d
+    T = d.T; b = d.R(-60, -760, 1320, 3000, T[0]) + ''.join(d.B(c, d.arch(600, 1700, w, t)) for w, t, c in ((900, -1560, '#0c0533'), (840, -1300, T[1]), (740, -1050, T[2]), (650, -880, T[3])))
+    b += d.pane(-760, 14, d.mouth(600, 60, 440, -640, 90, 21) + d.clip('qfu', d.arch(600, 60, 440, -640), d.B('#ffa21f', d.flames(40, 620, 130, 3, 120, 1080)) + d.B('#ffc02c', d.flames(40, 480, 116, 4, 120, 1080)) + d.B('#ffd84a', d.flames(40, 330, 100, 5, 120, 1080)) + d.light(660, 10, 540, 84) + d.put(d.walking(k=1), 286, -20, 1.72) + d.put(d.walking(k=0), 466, -14, 1.86) + d.turn(d.walking(k=2), 868, -18, 0, 1.78, -1) + d.B(T[6], d.flames(30, 190, 100, 6, 120, 1080)) + d.B(T[7], d.flames(34, 136, 86, 7, 120, 1080)) + d.B(T[8], d.flames(38, 84, 70, 8, 120, 1080))))
+    b += d.R(-60, 12, 1320, 1500, T[1]) + d.R(-60, 1180, 1320, 330, T[0]) + d.pane(1500, 2240, d.R(-60, 1500, 1320, 740, T[0]) + ''.join(d.B(c, d.flames(y, h, s, 20 + i, -60, 1260, 2260)) for i, (y, h, s, c) in enumerate(((1800, 250, 200, T[2]), (1850, 250, 180, T[3]), (1900, 240, 164, T[4]), (1950, 220, 146, T[5]), (2000, 200, 128, T[6]), (2050, 170, 110, T[7]), (2100, 130, 92, T[8])))))
+    b += d.scale(56, 230, 1060, 34) + d.scale(1096, 230, 1060, 34).replace('h10', 'h8').replace('h18', 'h14') + d.grid(-60, 1260, -760, 2240)
+    return card('furnace', b, d.R(150, 194, 900, 900, T[5]) + d.R(158, 202, 884, 884, T[7]) + d.R(170, 214, 860, 860, '#fff8dc'), T[1], '#a3123f', ('Oxanium', 800, 150, T[8], 'style="text-shadow:0 0 8px #e8402f"'), ("'Exo 2'", 700, 58, '#fffdf0'), ('Oxanium', 800, 118, T[8]), y=(146, 1166, 1306, 1440))
+
+
+def bones():
+    import tract_bones as d
+    b = d.film(-60, 1260, -760, 2240, 3) + d.glow('qbo', 600, -420, 620, '#2f6079', .9); e, fs = d.loose('qbl'); s, S_ = d.used('qbs', d.standing(.95)); b += e + s
+    b += d.pane(-760, 14, d.dim(''.join(S_(x, -30, 1.3) for x in (70, 1130)), .55) + d.dim(''.join(S_(x, 0, 1.7) for x in (262, 938)), .8) + d.put(d.standing(1, (-24, 24)), 600, 10, 2.02))
+    b += d.pane(1500, 2240, d.R(-60, 1500, 1320, 740, d.FILM) + d.dim(d.strewn(fs, 5, -40, 1260, ((1556, 1.2, 130), (1640, 1.4, 150))), .7) + d.strewn(fs, 6, -40, 1270, ((1750, 1.9, 200), (1890, 2.2, 230), (2050, 2.5, 260))))
+    b += d.R(84, 176, 1032, 936, '#eaf5f9', x_='opacity=".16"') + d.clips(-60, 1260, 178, 330, 330)
+    return card('bones', b, d.R(140, 184, 920, 920, '#b9d6e4') + d.R(154, 198, 892, 892, '#f4fbfd'), d.DEEP, '#0f4260', ('Oswald', 700, 158, d.WHITE), ('Roboto Condensed', 700, 62, d.WHITE), ('Oswald', 700, 124, d.WHITE), y=(144, 1172, 1312, 1448))
+
+
+def jonah():
+    import tract_jonah as d
+    b = d.chart(-60, 1260, -760, 2240, 3) + d.rhumbs(600, -380, 32, 2600, .05, .24) + d.pane(-760, 14, d.put(d.cloud(1.5), 150, -640, 1) + d.put(d.cloud(1.4), 1060, -650, 1) + d.blast(260, -690, 300, 1, 3) + d.storm('qj1', -330, 1.5, '#c4d5bd', -80, 1280, 4) + d.turn(d.ship(), 560, -270, -10, 1.62) + d.storm('qj2', -160, 1.6, d.SEA, -80, 1280, 5) + d.turn(d.dove(), 1010, -190, 60, 1.5) + d.storm('qj3', -40, 1.5, '#8fb5a6', -80, 1280, 6))
+    b += d.R(-60, 12, 1320, 1500, d.PAPER) + d.chart(-60, 1260, 12, 1510, 6) + d.rhumbs(600, 640, 32, 1500, .05, .2)
+    b += d.pane(1504, 2240, d.R(-60, 1504, 1320, 740, d.DEEP) + d.rippled(-60, 1260, 1520, 2110, 7, 130, .5) + d.turn(d.great_fish(), 610, 1826, -8, 1.96) + d.storm('qj6', 2090, 1.5, d.SEA, -80, 1280, 9, low=2300))
+    b += d.border(1488, 30, -60, 1260, 60) + d.border(2, 30, -60, 1260, 60)
+    t = f'stroke="{d.PAPER}" stroke-width="10" paint-order="stroke"'
+    return card('jonah', b, d.R(140, 184, 920, 920, d.INK) + d.R(147, 191, 906, 906, d.OCHRE) + d.R(158, 202, 884, 884, d.INK) + d.R(163, 207, 874, 874, '#fbf4e0'), '#2b190d', '#8f2d18', ('IM Fell DW Pica SC', 400, 168, '#8f2d18', t), ('IM Fell DW Pica', 400, 66, d.INK, t), ('IM Fell DW Pica SC', 400, 134, '#8f2d18', t), y=(154, 1166, 1304, 1440))
+
+
+def crucifixion():
+    import tract_crucifixion as d
+    b = d.pats() + d.cloth(d.NIGHT, -60, 1260, -760, 2240)
+    c = d.curtain('qxc', -760, 20, -60, 1260, (-60,), 1.16, 580).replace('translate(300 ', 'translate(300 ')
+    b += d.pane(-760, 16, d.cloth(d.VIOLET, -60, 1260, -760, 20) + f'<defs><g id="qxc">{d.cherub()}</g></defs>' + ''.join(f'<use href="#qxc" transform="translate({x} -64) scale(1.16)"/>' for x in (286, 914, -250, 1450)) + d.turn(d.stripes(0, -60, 1260), 0, -718, 0, 1) + d.turn(d.stripes(0, -60, 1260), 0, -34, 0, 1) + d.R(-60, -760, 1320, 780, 'url(#xf)') + d.split('qx1', -770, 24, 60, 130, 4, 600, 15))
+    b += d.R(-60, 12, 1320, 1500, d.DARK) + d.R(-60, 12, 1320, 1500, 'url(#xw)')
+    b += d.pane(1504, 2240, d.cloth('#3a3346', -60, 1260, 1504, 2240) + d.P('#ffe7a6', 'M470 2060H730L860 2240H340Z') + d.cloth(d.VIOLET, -60, 1260, 1504, 2060) + ''.join(f'<use href="#qxc" transform="translate({x} 1956) scale(1.02)"/>' for x in (286, 914, -250, 1450)) + d.turn(d.stripes(0, -60, 1260), 0, 1512, 0, 1) + d.band(1976, 40, 'xG', -60, 1260) + d.stripes(2022, -60, 1260) + d.R(-60, 1504, 1320, 556, 'url(#xf)') + ''.join(d.L(''.join(f'M{x} 2060v{44+(x*7)%13}' for x in range(-60 + 11 * j, 1260, 44)), k, 5) for j, k in enumerate(('#4a48b4', '#c32a3e', '#8a3f94', '#e8dcc0'))) + d.split('qx2', 1496, 2108, 150, 210, 9, 600, 15))
+    return card('crucifixion', b, d.R(140, 184, 920, 920, 'url(#xG)') + d.R(152, 196, 896, 896, d.SCARLET) + d.R(163, 207, 874, 874, '#faf3e3'), '#2a1030', '#8c1526', ('Cormorant SC', 700, 172, '#ffe7a6'), ('EB Garamond', 700, 62, '#f1e6cf'), ('Cormorant SC', 700, 136, '#ffe7a6'), y=(150, 1170, 1312, 1450))
+
+
+def tomb():
+    import tract_tomb as d
+    b = d.sky(-60, 1260, -760, 200, 900, d.DAWN[:1] + d.DAWN, 3, 190, 46) + d.pane(-760, 14, d.rockface(-60, 1260, lambda x: -330 - 250 * d.math.exp(-((x - 560) / 420) ** 2) + 30 * d.math.sin(x / 150), 30, 4, (820, -330)) + d.door(380, -40, 130, 400) + d.mass('M-70 -52C300 -70 800 -40 1270 -58V40H-70Z', '#e0bf9e', d.EARTH, (-60, 1260, -60, 30), 160, 90, 20, -3, 9, .55) + d.put(d.stone(182, 3), 800, -212, 1) + d.light(800, -492, 1.4))
+    b += d.R(-60, 12, 1320, 1500, '#4b4f8f') + d.chalk(-60, 1260, 20, 1500, d.fade(('#6b68a8', '#565a9a', '#4b4f8f', '#43447f'), 12, 1500, .2), 620, 170, 40, -10, 6, .4)
+    k, K = d.used('qtk', d.keeper()); q, Q = d.used('qtq', d.keeper('#8f4a78', '#b97a9c')); s, S_ = d.used('qts', d.shield())
+    b += d.pane(1504, 2240, d.mass('M-70 1500H1270V2250H-70Z', '#a9b98c', d.SAGE, (-60, 1260, 1500, 2240), 620, 90, 24, -6, 11, .5) + d.mass('M-70 1640C300 1610 800 1660 1270 1626V1960C800 1990 300 1940 -70 1970Z', '#e0bf9e', d.EARTH, (-60, 1260, 1610, 1990), 360, 120, 26, -3, 12, .55) + k + q + s + d.L('M120 1690L620 1780M700 1930L1130 1820', '#7a5a62', 10) + K(330, 1800, 2.3) + Q(860, 1910, 2.3, -1) + S_(660, 1700, 1.7, 1, 74) + d.grass(-60, 1260, 1560, 1650, 220, 13, h=44) + d.grass(-60, 1260, 2010, 2200, 620, 14, h=54) + d.blooms(-40, 1240, 1540, 1620, 24, 15, 2.6) + d.blooms(-40, 1240, 2000, 2130, 44, 16, 3))
+    return card('tomb', b, d.R(138, 182, 924, 924, '#f3b8a8', x_='rx="26"') + d.R(152, 196, 896, 896, '#fffaf0', x_='rx="16"'), '#2f2c5c', '#8a3a6a', ('Philosopher', 700, 168, '#fff3cf'), ('Philosopher', 700, 62, '#ffffff'), ('Philosopher', 700, 132, '#fff3cf'), y=(150, 1172, 1312, 1448))
+
+
+def ananias():
+    import tract_ananias as d
+    b = d.pats() + d.paper(-60, 1260, -760, 2240) + ''.join(d.braid(y, 70, -60, 1260, '#9db39a', '#dcb79c', 180, 7, 1.4) for y in range(-700, 2240, 140))
+    s = d.R(60, -712, 1080, 740, d.PALE) + d.R(60, -712, 1080, 500, 'url(#aT)', x_='opacity=".75"') + d.E('M40 -214H1160V60H40Z', 'S', '#e4ead2', 3) + d.ln(''.join(f'M{600+(x-600)*.6:.0f} -212L{x} 30' for x in range(-400, 1700, 150)), 1.6, d.INK, .6) + d.put(d.hem(330, 58, 'A', '#dfe7cf', d.RUST, 3), 270, -150, 1.75) + d.put(d.hem(330, 58, 'R', '#f3dcc6', d.INK, 4), 930, -150, 1.75) + d.put(d.hem(330, 62, 'S', d.PALE, d.RUST, 5), 600, -166, 1.75) + d.put(d.pile(330, 100, 5, 27), 640, -30, 1) + d.put(d.turn(d.purse(1.9), 0, 0, -72), 440, -50, 1)
+    b += d.pane(-760, 14, d.clip('qac', 'M60 -712H1140V40H60Z', s)) + d.R(60, -712, 1080, 752, 'none', 34, d.INK) + d.R(60, -712, 1080, 752, 'none', 2, d.PALE, 'stroke-dasharray="16 7"') + d.R(48, -724, 1104, 776, 'none', 2, d.PALE, 'stroke-dasharray="11 6"') + d.R(72, -700, 1056, 728, 'none', 2, d.PALE, 'stroke-dasharray="11 6"')
+    b += d.R(-60, 18, 1320, 1486, d.PAPER) + d.R(-60, 18, 1320, 10, d.INK) + d.R(-60, 1494, 1320, 10, d.INK)
+    b += d.pane(1504, 2240, ''.join(d.put(d.star(r, d.INK, d.RUST, 24, 1.6), x, y, 1) for x, y, r in ((600, 1820, 300), (60, 1820, 220), (1140, 1820, 220))) + d.C(600, 1820, 118, d.PALE, 3, d.INK) + d.put(d.coin(110, 0), 600, 1820, 1) + d.put(d.coin(74, 1), 60, 1820, 1) + d.put(d.coin(74, 2), 1140, 1820, 1) + ''.join(d.put(d.coin(64, k, k == 1), x, y, 1) for x, y, k in ((300, 1600, 1), (900, 1600, 2), (300, 2050, 2), (900, 2050, 1))))
+    return card('ananias', b, ''.join(d.R(*q) for q in ((136, 180, 928, 928, d.INK), (143, 187, 914, 914, d.PAPER), (150, 194, 900, 900, d.RUST), (154, 198, 892, 892, d.PALE))), d.INK, d.RUST, ('Playfair Display SC', 900, 152, d.INK), ('Libre Caslon Text', 700, 52, d.INK), ('Playfair Display SC', 900, 120, d.INK), y=(148, 1172, 1308, 1444))
+
+
+def whitethrone():
+    import tract_whitethrone as d
+    c, F = d.folk('tq'); b = d.tones() + c + d.R(-60, -760, 1320, 3000, '#ffffff')
+    s = d.light('qL', 600, -560, 1000, '#c3ced8', -60, 1260, -760, 60) + ''.join(d.turn(d.scroll(210, 128, 2, 6, i + 3, 3), x, y, a, 1) for i, (x, y, a) in enumerate(((150, -500, -8), (1050, -500, 8), (380, -590, -4), (820, -590, 4)))) + d.put(d.scroll(290, 176, 2, 7, 40, 3.4), 600, -470, 1)
+    b += d.pane(-760, 26, s + d.crowd(F, ((-210, 1.5, .4, 82), (-120, 2.1, .6, 112), (10, 3, .8, 160), (190, 4.2, 1, 226)), -60, 1260, 5)) + d.lin('qW', ((0, ('#ffffff', 0)), (1, '#ffffff')), 0, -60, 0, 26) + d.R(-60, -60, 1320, 88, 'url(#qW)')
+    b += d.pane(1500, 2240, d.lin('qF', ((0, '#ffffff'), (1, '#f6d9c4')), 0, 1500, 0, 1640) + d.R(-60, 1500, 1320, 150, 'url(#qF)') + d.lake(1636, 2240, -60, 1260, 4, 3, 14))
+    return card('whitethrone', b, d.R(136, 180, 928, 928, '#15191e') + d.R(150, 194, 900, 900, '#ffffff'), '#15191e', '#c4260e', ('Bodoni Moda', 900, 158, '#15191e', 'style="font-variation-settings:\'opsz\' 13"'), ('Newsreader', 700, 56, '#22272d'), ('Bodoni Moda', 900, 124, '#c4260e', 'style="font-variation-settings:\'opsz\' 13"'), y=(148, 1174, 1310, 1446))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent, 'jericho': jericho, 'sunstill': sunstill, 'samson': samson, 'assyria': assyria, 'furnace': furnace, 'bones': bones, 'jonah': jonah, 'crucifixion': crucifixion, 'tomb': tomb, 'ananias': ananias, 'whitethrone': whitethrone}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

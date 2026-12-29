@@ -13,7 +13,8 @@
 # tools/match/ there: a program matches the Spanish to the original by way of the English matching, and Claude read the
 # doubtful words; m5_site.py writes the files). This script only checks them against the Spanish text, and tools/cachebust.py
 # runs it. A verse whose Spanish has changed since it was matched is "out of step": on the page its words are shown without
-# their partners (docs/orig.js compares "h" too) until the matching is made again. The matching is Claude's.
+# their partners (docs/orig.js compares "h" too) until the matching is made again. A book without a folder there has not been
+# matched yet: its pages show the original without the partners, and say so. The matching is Claude's.
 #
 # The word box of a Spanish page is in Spanish (Daniel 2026-12-26), and this script writes and checks two things for it:
 # - docs/data/spanish/orig/words/<file>.json: how the Spanish books translate each word of the original, counted from the
@@ -37,9 +38,11 @@ def parts(x):
 
 def check():
     books = verses = words = 0
-    wrong = []
+    wrong, later = [], []
     for path in sorted(glob.glob(os.path.join(DATA, 'spanish', '*.json'))):
         slug = os.path.basename(path)[:-5]
+        if not os.path.isdir(os.path.join(DATA, 'spanish', 'orig', slug)):
+            later.append(slug); continue
         text = orig.english(json.load(open(path, encoding='utf-8')), slug)
         books += 1
         for c in sorted({k[0] for k in text}):
@@ -62,7 +65,8 @@ def check():
                     verses += 1; words += len(w)
     for x in wrong[:20]:
         print('  ', x)
-    return f'{books} books, {verses} verses, {words} words in step' + (f'; {len(wrong)} NOT in step' if wrong else '')
+    return (f'{books} books, {verses} verses, {words} words in step' + (f'; {len(wrong)} NOT in step' if wrong else '')
+            + (f'; not matched yet: {", ".join(later)}' if later else ''))
 
 
 # words that begin a sentence with a capital and are otherwise small: the word box shows them small

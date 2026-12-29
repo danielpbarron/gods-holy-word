@@ -1,11 +1,14 @@
 // The words that the page scripts show, in Spanish. The Spanish pages (holygods.org/espanol/, tools/spanish.py) load this
-// file before the others; app.js, mine.js, orig.js and pagebar.js ask it for each English phrase and keep the English
+// file before the others; app.js, find.js, mine.js, orig.js and pagebar.js ask it for each English phrase and keep the English
 // where it has none. {0} and {1} stand for what a script puts into a phrase.
 window.GHW_T = {
   // app.js: footnote popovers
   'Show in notes': 'Ver en las notas',
   // pagebar.js
   'Back to the top': 'Volver arriba',
+  // find.js: the search box
+  '{0} of {1}': '{0} de {1}', 'Previous match': 'Resultado anterior', 'Next match': 'Resultado siguiente', 'Matches on this page': 'Resultados en esta página',
+  'Not on this page. Press Search for the whole site.': 'No está en esta página. Pulsa Buscar para buscar en todo el sitio (en inglés).',
   // mine.js: highlights, notes and bookmarks
   'Yellow': 'Amarillo', 'Pink': 'Rosa', 'Blue': 'Azul', 'Orange': 'Naranja',
   'Highlight {0}': 'Resaltar en {0}',
@@ -18,7 +21,7 @@ window.GHW_T = {
   'Your note (only you can see it)': 'Tu nota (solo tú puedes verla)',
   'Save note': 'Guardar la nota', 'Cancel': 'Cancelar', 'Edit note': 'Editar la nota', 'Add note': 'Añadir nota', 'Remove': 'Quitar',
   'Saved only in this browser. No one else can see it.': 'Guardado solo en este navegador. Nadie más puede verlo.',
-  'Groups': 'Grupos', 'Done': 'Listo', 'New group': 'Grupo nuevo', 'No group': 'Ningún grupo', 'Name of the group': 'Nombre del grupo',
+  'Groups': 'Grupos', 'Done': 'Listo', 'New group': 'Grupo nuevo', 'No group': 'Ningún grupo', '{0} (off)': '{0} (apagado)', 'Name of the group': 'Nombre del grupo',
   'Name, such as {0} Bible study': 'Nombre, como Estudio del {0}', 'Save in which group?': '¿En qué grupo guardar?',
   'Saving in: {0}': 'Se guarda en: {0}', 'Not saving in a group': 'No se guarda en ningún grupo',
   'In the group: {0}': 'En el grupo: {0}', 'In the groups: {0}': 'En los grupos: {0}',
@@ -61,7 +64,7 @@ window.GHW_T = {
 // orig.js: the names of the books where the word box lists verses, in the order of the Bible, and (written by
 // tools/spanish.py) the books that are in Spanish and where their pages are, so that their verses open on the Spanish pages
 window.GHW_BOOKS = 'Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|1 Samuel|2 Samuel|1 Reyes|2 Reyes|1 Crónicas|2 Crónicas|Esdras|Nehemías|Ester|Job|Salmos|Proverbios|Eclesiastés|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|1 Corintios|2 Corintios|Gálatas|Efesios|Filipenses|Colosenses|1 Tesalonicenses|2 Tesalonicenses|1 Timoteo|2 Timoteo|Tito|Filemón|Hebreos|Santiago|1 Pedro|2 Pedro|1 Juan|2 Juan|3 Juan|Judas|Apocalipsis';
-window.GHW_HAVE = {"genesis":"espanol/genesis","john":"espanol/juan"};
+window.GHW_HAVE = {"genesis":"espanol/genesis","exodus":"espanol/exodo","leviticus":"espanol/levitico","numbers":"espanol/numeros","deuteronomy":"espanol/deuteronomio","joshua":"espanol/josue","judges":"espanol/jueces","ruth":"espanol/rut","1-samuel":"espanol/1-samuel","2-samuel":"espanol/2-samuel","1-kings":"espanol/1-reyes","2-kings":"espanol/2-reyes","1-chronicles":"espanol/1-cronicas","2-chronicles":"espanol/2-cronicas","ezra":"espanol/esdras","nehemiah":"espanol/nehemias","esther":"espanol/ester","job":"espanol/job","psalms":"espanol/salmos","proverbs":"espanol/proverbios","ecclesiastes":"espanol/eclesiastes","song-of-songs":"espanol/cantares","isaiah":"espanol/isaias","jeremiah":"espanol/jeremias","lamentations":"espanol/lamentaciones","ezekiel":"espanol/ezequiel","daniel":"espanol/daniel","hosea":"espanol/oseas","joel":"espanol/joel","amos":"espanol/amos","obadiah":"espanol/abdias","jonah":"espanol/jonas","micah":"espanol/miqueas","nahum":"espanol/nahum","habakkuk":"espanol/habacuc","zephaniah":"espanol/sofonias","haggai":"espanol/hageo","zechariah":"espanol/zacarias","malachi":"espanol/malaquias","matthew":"espanol/mateo","mark":"espanol/marcos","luke":"espanol/lucas","john":"espanol/juan","acts":"espanol/hechos","romans":"espanol/romanos","1-corinthians":"espanol/1-corintios","2-corinthians":"espanol/2-corintios","galatians":"espanol/galatas","ephesians":"espanol/efesios","philippians":"espanol/filipenses","colossians":"espanol/colosenses","1-thessalonians":"espanol/1-tesalonicenses","2-thessalonians":"espanol/2-tesalonicenses","1-timothy":"espanol/1-timoteo","2-timothy":"espanol/2-timoteo","titus":"espanol/tito","philemon":"espanol/filemon","hebrews":"espanol/hebreos","james":"espanol/santiago","1-peter":"espanol/1-pedro","2-peter":"espanol/2-pedro","1-john":"espanol/1-juan","2-john":"espanol/2-juan","3-john":"espanol/3-juan","jude":"espanol/judas","revelation":"espanol/apocalipsis"};
 
 // orig.js: the form of a Hebrew, Aramaic or Greek word. The chapter files (data/orig/) say it in English, with a fixed set
 // of plain words: "noun, masculine, singular, with “of” after it (construct)". GHW_FORM puts such a line into Spanish piece

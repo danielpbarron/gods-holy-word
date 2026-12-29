@@ -19,7 +19,7 @@ P('Hunt says of his wife, ' + fq('So when we started the church, we began a chur
 Q(fs('Because I believe that God also has a calling, and a calling is not based on gender, the calling is based on the anointing.', 'Garland Hunt'))
 P('He points to Jeremiah, called from the womb. But Jeremiah was a man, and God\'s word to him says nothing of women pastors (' + r('Jeremiah', 1, 5) + '). Where God speaks of who may teach and rule in the assembly, He does base it on man and woman. After the words quoted at the top Paul gives the reason:')
 Q(S('1 Timothy', 2, 13, 14))
-P('The overseer must be ' + sq('a man of one woman', '1 Timothy', 3, 2) + ', and so must the elder (' + r('Titus', 1, 6) + '). A "calling" or an "anointing" that sends a woman to do what God forbids is not from God. See Darwin Fish, ' + WOMEN + ', section III.C, "Submission In The Church."')
+P('The overseer must be ' + sq('a one-woman man', '1 Timothy', 3, 2) + ', and so must the elder (' + r('Titus', 1, 6) + '). A "calling" or an "anointing" that sends a woman to do what God forbids is not from God. See Darwin Fish, ' + WOMEN + ', section III.C, "Submission In The Church."')
 
 H('II', '"It Was The Hebrew Tradition"')
 P('Paul wrote,')
@@ -31,8 +31,8 @@ Q(S('1 Corinthians', 14, 37))
 
 H('III', '"A Woman Can Be A Pastor"')
 P('Hunt says,')
-Q(fs('I do believe that God calls Esther, I mean, you\'d go different women in Deborah as a judge.', 'Garland Hunt'))
-P('and, ' + fq('He\'s called women to do even those that first proclaim, he first appeared to women.') + ' and, of the gifts in Ephesians 4, ' + fq('so a woman can be an evangelist a woman can be a pastor woman can be a prophet'))
+Q(fs('I do believe that God calls Esther, I mean, you\'d call different women.. Deborah as a judge.', 'Garland Hunt', words='I do believe that God calls Esther, I mean, you\'d go different women in Deborah as a judge.'))
+P('and, ' + fq('He\'s called women to do even those that first proclaim, he first appeared to women.') + ' and, of the gifts in Ephesians 4, ' + fq('so a woman can be an evangelist, a woman can be a pastor, a woman can be a prophet', words='so a woman can be an evangelist a woman can be a pastor woman can be a prophet'))
 P('None of these proves it. Esther was a queen who obeyed Mordecai (' + r('Esther', 2, 20) + '). She did not teach in an assembly. God did set Deborah to judge Israel (' + r('Judges', 4, 4) + '), and He still puts women in authority (' + r('Romans', 13, 1) + '). But Isaiah counts it a mark of a people led astray: ' + sq('women rule over them', 'Isaiah', 3, 12) + '. The risen Christ did appear first to Mary Magdalene (' + r('Mark', 16, 9) + '), and He told the women, ' + sq('Go, announce to my brethren that they should go into Galilee', 'Matthew', 28, 10) + '. That was an errand, not a pulpit. When a witness of His resurrection was to be chosen in Judas\'s place, it had to be one ' + sq('of the men', 'Acts', 1, 21) + '.')
 P('There were women who prophesied. Philip had ' + sq('four virgin daughters who prophesied', 'Acts', 21, 9) + ', and a woman may pray or prophesy with her head covered (' + r('1 Corinthians', 11, 5) + '). Older women are to be ' + sq('teachers of good, so that they may train the young women', 'Titus', 2, 3, 4) + '. But Ephesians 4:11 does not say a woman may be a shepherd over men, and the same apostle wrote, "I do not permit a woman to teach, nor to have authority over a man."')
 

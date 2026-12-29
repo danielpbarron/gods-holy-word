@@ -17,7 +17,7 @@ Q(say('hippy', 'this is saying that you get rewarded if you are a Christian for 
 TECHNO = own('The show\'s transcript has "the techno tradition." In the recording he says "techno-puritan."')
 P('So a man can join their religion and go on being what he was: ' + inl('sneako', 'within the techno-puritan tradition, you can still be a Muslim', words='within the techno tradition, you can still be a Muslim') + '.' + TECHNO + ' He would not want everyone to believe one thing. He says that ' + inl('T1', 'to have the whole world under one religion, is to silence the voice of God') + '.')
 P('Not every religion is on his list. The prophets on it are Moses, Christ, Muhammad, Joseph Smith, and Reade, and at times the reformers and others. Their cartoon for children puts their own religion at the end of the line:')
-Q(say('cartoon', 'Our understanding of God has grown as our ability to understand Him has grown: from Abraham, to Moses, to Jesus, to the Reformation, to Technopuritans like you.', who=''))
+Q(say('cartoon', 'Our understanding of God has grown as our ability to understand Him has grown: from Abraham, to Moses, to Jesus, to the Reformation, to Techno-Puritans like you.', who='', words='Our understanding of God has grown as our ability to understand Him has grown: from Abraham, to Moses, to Jesus, to the Reformation, to Technopuritans like you.'))
 P('What they say about the Lord Himself, that He was only a man and a prophet among others, is answered in <a href="../only-a-man/">The Son Of The Living God</a>. This article is about the other prophets and the other ways.')
 
 H('II', '"The Him Here Could Be Any Believer"')
@@ -142,7 +142,7 @@ P('A religion that deceives whole nations is from God in that way. It is His jud
 
 H('VIII', '"It Adds One Book To The Bible"')
 P('That is how their website answers the question of what their Bible is:')
-Q(web('faq/', 'It adds one book to the Bible. William Winwood Reade’s The Martyrdom of Man (1872). Revelation is not accepted as scripture.', 'technopuritan.com', words='It adds one book to the Bible.'))
+Q(web('faq/', '<b>It adds one book to the Bible.</b> William Winwood Reade’s The Martyrdom of Man (1872). Revelation is not accepted as scripture.', 'technopuritan.com', words='It adds one book to the Bible.'))
 P('Malcolm Collins says that they see Reade\'s book ' + inl('T8', 'as sort of canonical within our larger biblical canon') + '. How does he know that it is from God? He says that there was one way for God to show him:')
 Q(say('T6', 'the only way he could prove to me the text was actually directly inspired by him was to include something totally unfakeable that anyone could independently verify, like a detailed prediction of future events in a widely printed yet somehow almost entirely forgotten Victorian work.',
       words=('the only way he could prove to me the text', 'almost entirely forgotten Victorian work')))
@@ -160,7 +160,7 @@ P('Nor did all of it come true. The cartoon reads out what flying machines were 
 Q(say('cartoon', 'which, by annihilating distance, will speedily extinguish national distinctions;', who='Winwood Reade', words='will speedily extinguish national distinctions'))
 P('Men have flown for more than a hundred years, and the nations are still here. And Reade himself speaks of ' + inl('cartoon', 'Three inventions which perhaps may be long delayed, but which possibly are near at hand.') + ' When Yehvah speaks of what is to come, He does not say perhaps:')
 Q(S('Isaiah 46:9-10'))
-P('He named the town where Christ would be born, hundreds of years before (Micah 5:2). He told how He would be pierced (Psalm 22:16), and buried with the rich (Isaiah 53:9), and would see light again (Isaiah 53:11). Those are the predictions that "anyone could independently verify," and they are not in a forgotten book. Then God gave the greatest proof of all: "providing faith to all, raising him from the dead" (Acts 17:31).')
+P('He named the town where Christ would be born, hundreds of years before (Micah 5:2). He told how He would be pierced (Psalm 22:16), and be with a rich man in His death (Isaiah 53:9), and would prolong His days after it (Isaiah 53:10). Those are the predictions that "anyone could independently verify," and they are not in a forgotten book. Then God gave the greatest proof of all: "providing faith to all, raising him from the dead" (Acts 17:31).')
 
 H('IX', '"We Look At Its Efficacy, Its Spread"')
 P('There is another way that they judge which religions are from God:')
@@ -187,7 +187,7 @@ Q(say('T2', 'And that in general, you know, as we say with conversions in our ot
       words=('if somebody was going to leave your community', 'they are following a true revelation of God')))
 P('He would send the man back to say that God has no Son. Joshua said to men who did this,')
 Q(S('Matthew 23:14', keep=['“those entering” - this is']))
-P('This is the opposite of what God tells those who know Him to do. "And on some have mercy, making a distinction," Jude writes, "but others save with fear, snatching them out of the fire" (Jude 22-23). James says that "the one who turned back a sinner out of the wandering of his way will save a soul from death" (James 5:20). It is not kindness to leave a man on the wrong road, and it is worse to turn him around when he had begun to leave it.')
+P('This is the opposite of what God tells those who know Him to do. "And on some have mercy, making a distinction," Jude writes, "but others save with fear, snatching them out of fire" (Jude 22-23). James says that "the one who turned back a sinner out of the wandering of his way will save a soul from death" (James 5:20). It is not kindness to leave a man on the wrong road, and it is worse to turn him around when he had begun to leave it.')
 
 H('XI', 'Conclusion')
 P('There are many religions and many prophets, and Malcolm Collins has made room for the ones that he admires. Elijah stood before people who wanted to have room for two, and said, "Until when will you falter over the two opinions? If Yehvah is the Gods, go after him. If the Baal, go after him" (1 Kings 18:21). God does not share: "my glory I will not give to another" (Isaiah 42:8).')

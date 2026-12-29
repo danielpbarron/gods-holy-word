@@ -57,6 +57,7 @@ def verses():
 def articles():
     sys.path.insert(0, T)
     from articles_index import CLAUDE_LIST
+    from page_buttons import ROW
     claude = [os.path.normpath(os.path.join('atc', u)) for g in CLAUDE_LIST.values() for u, _ in g]
     pages = sorted(os.path.relpath(os.path.dirname(p), D) for p in glob.glob(f'{D}/atc/*/index.html'))
     # the names on the Articles list, often shorter than the titles ("Christmas"): search.js puts an article first when
@@ -77,7 +78,7 @@ def articles():
             m = re.search(r'<title>(.*?)</title>', s, re.S)
             title = plain(m.group(1)).split(' · ')[0] if m else rel
         i = s.find('<div class="body">')
-        body = s[i:] if i >= 0 else s
+        body = s[i:] if i >= 0 else ROW.sub('', s[max(0, s.find('<main')):])   # without the words of the search box
         body = re.split(r'<aside class="correction">|<section aria-label="Footnotes"|</main>', body)[0]
         body = re.sub(r'<(script|style)\b.*?</\1>', ' ', body, flags=re.S)
         name = names.get(rel, title)

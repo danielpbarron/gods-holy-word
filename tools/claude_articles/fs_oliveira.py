@@ -15,7 +15,7 @@ P('In July 2021 Jesse Lee Peterson had <a href="https://www.dailylivechurch.com/
 
 H('I', '"I Found Out That I Had A Lot Of Demons In Me"')
 P('Oliveira says he was saved in 1989,')
-Q(fs('And then right after that, I joined a church and start working and learning about deliverance and then I found out that I had a lot of demons in me and I needed to find a way to get them out.', 'Carlos Oliveira'))
+Q(fs('And then right after that, I joined a church and started working and learning about deliverance and then I found out that I had a lot of demons in me and I needed to find a way to get them out.', 'Carlos Oliveira', words='And then right after that, I joined a church and start working and learning about deliverance and then I found out that I had a lot of demons in me and I needed to find a way to get them out.'))
 P('Demons are real, and Jesus cast them out. But a man God has saved is not a house for them:')
 Q(rendering('', '2 Corinthians', 6, 15, ref='2 Corinthians 6:15-16'))
 P('When Christ takes a man, the strong one has already been bound and robbed:')
@@ -24,7 +24,7 @@ P('God "delivered us out of the authority of the darkness" (' + r('Colossians', 
 
 H('II', '"Through Diarrhea Or Through Vomiting Or Coughing Or Yawning"')
 P('Oliveira says,')
-Q(fs('When you cast a demon out, for the most part, that demon is going to come out through your mouth or through your ears or through diarrhea or through vomiting or coughing or yawning.', 'Carlos Oliveira'))
+Q(fs('When you cast a demon out, for the most part, that demon is gonna come out through your mouth or through your ears or through diarrhea or through vomiting or coughing or yawning.', 'Carlos Oliveira', words='When you cast a demon out, for the most part, that demon is going to come out through your mouth or through your ears or through diarrhea or through vomiting or coughing or yawning.'))
 P('and that he has authority over the demons in his son and his wife because ' + fq('he is my son, my bloodline, he\'s under my spiritual authority') + '. None of this is in the Scripture. Jesus "cast out the spirits with a word" (quoted at the top). There is no teaching of exits through the body, of a bloodline authority, or of a ministry of casting demons out of believers. There is a warning about men who used Jesus\' name as a formula:')
 Q(darwin('Acts', 19, 13, 16))
 P('And Jesus said that a spirit cast out of a man who is not filled with Christ comes back with seven worse (' + r('Matthew', 12, 43, 'Matthew 12:43-45') + '). The answer to demons is not deliverance sessions but the new birth.')

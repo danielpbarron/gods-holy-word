@@ -29,7 +29,7 @@ Q(darwin('John', 6, 44))
 P('and the Scripture says,')
 Q(darwin('Romans', 9, 16))
 P('Those who receive Christ "were born not of blood, nor of the will of the flesh, nor of the will of man, but of God" (' + r('John', 1, 13) + '). '
-  'Forrester says she ' + fq('received Jesus Christ as my Savior as a child') + ', and so she speaks of salvation as something she did. But faith itself is given: ' + sq('this not out of yourselves; the gift is God\'s', 'Ephesians', 2, 8) + '. See <a href="../../atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend">Calvinism &amp; Arminianism, Neither Are In The Truth, section I</a>.')
+  'Forrester says she ' + fq('received Jesus Christ as my Savior as a child') + ', and so she speaks of salvation as something she did. But faith itself is given: ' + sq('this not from yourselves. It is the gift of God', 'Ephesians', 2, 8) + '. See <a href="../../atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend">Calvinism &amp; Arminianism, Neither Are In The Truth, section I</a>.')
 
 H('III', '"Hate Is Not A Christian Value"')
 P('Forrester wears a shirt that reads, in her words, ' + fq('hate is not a Christian value.', 'hate is not a Christian value.') + ' She means it of everything: ' + fq('All forms of hate against all forms of people.') + ' And she says,')
@@ -40,19 +40,19 @@ P('And Jesus commends the assembly in Ephesus, ' + sq('you hate the works of the
 
 H('IV', '"Of Course They\'re God\'s Children"')
 P('Asked about those who enter the country unlawfully, Forrester says,')
-Q(fs('Of course they\'re God\'s children. What made them God\'s children? The refugee in the caravan coming over from Central America is the same before God as I am, or you are, anyone in America who\'s documented.', 'Christina Forrester', 'Of course they\'re God\'s children.'))
+Q(fs('Of course they\'re God\'s children. The refugee in the caravan coming over from Central America is the same before God as I am, or you are, anyone in America who\'s documented.', 'Christina Forrester', 'Of course they\'re God\'s children.'))
 P('It is true that God shows no partiality between nations (' + r('Acts', 10, 34, 'Acts 10:34-35') + '). But no one is a child of God by being a human being. Children of God are made:')
 Q(S('John', 1, 12, 13))
 P('To men who claimed God as their father Jesus said, ' + sq('You are of the devil father', 'John', 8, 44) + '. There are two families: ' + sq('By this the children of the God and the children of the devil are manifest: everyone who does not practice righteousness is not of the God', '1 John', 3, 10) + '.')
 
 H('V', '"Jesus Never Talked About Those Issues"')
 P('Forrester says,')
-Q(fs('Jesus never talked about any of those issues that he talked about taking care of the least of these.', 'Christina Forrester'))
+Q(fs('Jesus never talked about any of those issues, and he talked about taking care of the least of these.', 'Christina Forrester', words='Jesus never talked about any of those issues that he talked about taking care of the least of these.'))
 P('and of abortion, ' + fq('Jesus and Paul never brought it up.') + ' But Jesus is God, and every word of the Scripture is His. He said,')
 Q(darwin('Matthew', 19, 4))
-P('God said of the child in the womb that if he is harmed, "you shall give soul for soul" (' + r('Exodus', 21, 22, 'Exodus 21:22-23') + '), and ' + sq('You shall not kill', 'Exodus', 20, 13) + '. The one in the womb is a man from his conception. Job says of the night he was conceived that it said, ' + sq('A man is conceived', 'Job', 3, 3).replace('A man', 'A <u>man</u>', 1) + '. And of the homosexual God said,')
+P('God said of the child in the womb that if he is harmed, "you shall give soul for soul" (' + r('Exodus', 21, 22, 'Exodus 21:22-23') + '), and ' + sq('You shall not kill', 'Exodus', 20, 13) + '. The one in the womb is a man from his conception. Job says of the night he was conceived that it said, ' + sq('A man is conceived', 'Job', 3, 3).replace('A man', 'A <u>man</u>', 1)[:-1] + ', underlining added)' + '. And of the homosexual God said,')
 Q(darwin('Leviticus', 18, 22))
-P('Forrester says, ' + fq('I think there is such a thing as sexual orientation and God creates all children.') + ' God does make every man (' + r('Isaiah', 45, 7) + '; ' + r('Romans', 11, 36) + '), but the desire of a man for a man is not a natural "orientation." It is a punishment:')
+P('Forrester says, ' + fq('I think that people are created by God') + ', and, ' + fq('I think there\'s such a thing as sexual orientation', words='I think there is such a thing as sexual orientation') + '. God does make every man (' + r('Isaiah', 45, 7) + '; ' + r('Romans', 11, 36) + '), but the desire of a man for a man is not a natural "orientation." It is a punishment:')
 Q(darwin('Romans', 1, 26, 27))
 P('See ' + A('homosexuality', 'Homosexuality &amp; Marriage') + '.')
 

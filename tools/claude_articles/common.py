@@ -4,6 +4,7 @@ import os, re, sys, urllib.parse
 from bs4 import BeautifulSoup
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ed  # reads Darwin's text and notes from the Unicode editions
+import source_marks  # says "bold in original" after a quote whose source has bold, italics or underlining
 
 ROOT = '/home/user/gods-holy-word/docs'
 SRC = 'https://technopuritan.com/llms.txt'
@@ -191,7 +192,7 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes='', head
     """head: more lines for the page's head, such as another stylesheet."""
     keep_relevant(slug)
     merge_same_notes()
-    body = section_links(top_quote_links('\n'.join(sections) + before_notes))
+    body = source_marks.mark(section_links(top_quote_links('\n'.join(sections) + before_notes)))   # "bold in original"
     sub_html = f'<p class="sub">{sub}</p>' if sub else ''
     # "footnote for <Leviticus 17:7>": the word "footnote" links to that verse's footnotes on the site
     fnl = lambda t: re.sub(r'\b(footnotes?)((?:\s+(?:for|on|in|at|to))?\s+(?:<b>\s*)?(?:(?:[1-3] )?[A-Z][a-z]+ )?<a class="ref" href="(\.\./\.\./#[a-z0-9-]+-\d+-\d+)")', lambda m: f'<a class="ref" href="{m.group(3)}~fn">{m.group(1)}</a>{m.group(2)}', t, flags=re.I)
@@ -243,10 +244,10 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes='', head
     page = byline_parts.mark(page)
     import hostmove
     page = hostmove.add(page)
-    import searchbox
-    page = searchbox.add(page)
     import minebox
     page = minebox.add(page)
+    import searchbox
+    page = searchbox.add(page)
     import page_buttons
     page = page_buttons.add(page)
     import trackbacks
