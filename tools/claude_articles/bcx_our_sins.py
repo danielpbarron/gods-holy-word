@@ -15,7 +15,7 @@ Q(say('infants', 'While he may have died for our sins, we do not believe in sin 
 P('Simone Collins had just said it more plainly:')
 Q(say('infants', 'And we don’t think that Jesus died for our sins, or at least I don’t.', who='Simone Collins', words='And we don’t think that Jesus died for our sins. Or at least I don’t.'))
 P('In "Tract 8" he says what he thinks of a God who would lay our sins on Jesus:')
-Q(say('T8', 'I\'m like, , , that sounds like a malevolent entity to me.'))
+Q(say('T8', 'I\'m like, that sounds like a malevolent entity to me.', words='I\'m like, , , that sounds like a malevolent entity to me.'))
 P('What do they have instead? Each man must take away his own sin:')
 Q(say('T8', 'No individual can sacrifice another to relieve themselves of their own sin. Only in your own martyrdom, in your own sacrifice, can your sin be forgiven.', words='No individual can sacrifice another to relieve themselves of their own sin. Only in your own martyrdom in your own sacrifice. Can your sin be forgiven?'))
 P('"For the word of the cross is foolishness to those who are perishing, but to us who are being saved it is power of God" (1 Corinthians 1:18).')
