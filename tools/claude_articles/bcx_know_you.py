@@ -147,4 +147,4 @@ P('And if you want to know what He is like, He has shown us. It is not an insult
 Q(S('2 Corinthians 4:6', keep=[]))
 P('"Let us know, let us pursue to know Yehvah. His going out is sure as the dawn; and he will come to us like the rain" (Hosea 6:3). Go into your room, and shut your door, and speak to Him. He hears.')
 P('See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
-done('know-you', 'That They Might Know You: Based Camp Falsely Says That Man Cannot Know God', 'That They Might Know You', 'Based Camp Falsely Says That Man Cannot Know God')
+done('know-you', 'That They Might Know You: Based Camp Falsely Says Man Cannot Know God', 'That They Might Know You', 'Based Camp Falsely Says Man Cannot Know God')

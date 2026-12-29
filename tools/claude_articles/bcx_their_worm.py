@@ -201,4 +201,4 @@ P('Malcolm and Simone Collins tell those who listen to them that the worst thing
 Q(S('Luke 12:4-5'))
 P('"It is appointed to men once to die, and after this, judgment" (Hebrews 9:27). The one who warned us of hell more than any other is the one who gave Himself so that we should not go there. "For so God loved the world that he gave his only begotten son, that everyone who believes in him should not perish but have eternal life" (John 3:16). See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
-done('their-worm', 'Their Worm Does Not End (Based Camp)', 'Their Worm Does Not End', 'Based Camp Falsely Says That There Is No Soul And No Hell')
+done('their-worm', 'Their Worm Does Not End (Based Camp)', 'Their Worm Does Not End', 'Based Camp Falsely Says There Is No Soul And No Hell')
