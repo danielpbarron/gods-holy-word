@@ -158,7 +158,7 @@ Q(say('T13', 'I would not have really seen it as sinful. It’s like, you do you
 P('And of drawn pornography Malcolm Collins says,')
 Q(say('T8', 'There is no more sin in something like hentai than there is in video games, music, or sports.', words=('There is no more sin in something', 'video games, music, or sports')))
 P('The music may even be worse:')
-Q(say('T8', 'something like watching a pervy anime, or reading a slash fanfic, is magnitudes less sinful, and less dangerous, than enjoying a night watching a symphony, , or reading classical literature for entertainment.',
+Q(say('T8', 'something like watching a pervy anime, or reading a slash fanfic, is magnitudes less sinful, and less dangerous, than enjoying a night watching a symphony, or reading classical literature for entertainment.',
       words=('something like watching a pervy anime', 'classical literature for entertainment')))
 P('So David with his harp stands beside a man with his pornography, and David comes off worse. But God says, "And with a male you shall not lay the beds of a woman. It is an abomination" (Leviticus 18:22). He says, "a man shall not wear a garment of a woman. For an abomination of Yehvah your Gods is everyone who does these" (Deuteronomy 22:5). And Paul writes,')
 Q(S('1 Corinthians 6:9-10', keep=['μαλακοί', 'ἀρσενοκοῖται']))
