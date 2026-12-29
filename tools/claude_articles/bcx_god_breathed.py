@@ -2,6 +2,7 @@
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bcx import *
+GOD = 'Their transcript has "god," but he is clearly talking about God.'   # Daniel 2026-12-28; one note, the same marker at both places
 MC = 'Malcolm Collins, '; SC = 'Simone Collins, '
 
 Q(S('2 Timothy 3:16-17'))
@@ -50,7 +51,7 @@ P('That is how He speaks of all of it. Of a Psalm He says, "David himself said i
 P('He never said that any of it was mistaken. When two of His disciples had believed only part of it, He did not praise them for reading with care:')
 Q(S('Luke 24:25-27'))
 P('Malcolm Collins admits what this means:')
-Q(web(T31[0], 'The books that Jesus believed and the god that was the god of Jesus was the god of the old testament. So that’s what affirms all of the books before Jesus for us.', MC + T31[1]))
+Q(web(T31[0], 'The books that Jesus believed and the God that was the God of Jesus was the God of the old testament.' + own(GOD) + ' So that’s what affirms all of the books before Jesus for us.', MC + T31[1]))
 P('Then he must believe those books the way Joshua believed them.')
 
 H('V', '"The Same Way We Tell Children About Santa"')
@@ -64,7 +65,7 @@ P('Malcolm Collins puts the flood down to the sea slowly filling the Persian Gul
 Q(S('Luke 17:26-27'))
 P('Matthew has the same saying (Matthew 24:37-39), so it is even in the Q that they say they trust. So are Jonah and the men of Nineveh, and the Queen of the south who came to hear Solomon (Luke 11:30-32; Matthew 12:40-42), and Abel (Luke 11:51; Matthew 23:35). Joshua says that the men of Nineveh "will stand up in the judgment with this generation and condemn it" (Luke 11:32). Men in a fairy tale will not stand up in the judgment.')
 SUB('B', 'Job')
-Q(web(T67[0], 'I don’t think God really did that to a guy just to make a point. No. Actually, I’m fairly certain that, like, if if god is a remotely decent god, he didn’t intentionally choose to have all those things happen to Job just to prove a point to Satan.', MC + T67[1]))
+Q(web(T67[0], 'I don’t think God really did that to a guy just to make a point. No. Actually, I’m fairly certain that, like, if God' + own(GOD) + ' is a remotely decent god, he didn’t intentionally choose to have all those things happen to Job just to prove a point to Satan.', MC + T67[1]))
 # Daniel 2026-12-27: 'even if it were a parable, that wouldn’t make it not true. God is not a liar. footnote?'
 PARABLE = own('Nothing in the book says that it is a parable, and it is for the Scripture to say so, not for us (see ' + AS('hermeneutics', 'iv-no-subtractions', 'Hermeneutics, section IV') + '). But even if it were a parable, that would not make it untrue. God is not a liar. "Let the God be true and every man a liar" (Romans 3:4). What He tells us in a parable is true. So Job would still be God telling us about Himself, that He gave a righteous man into the hand of Satan (Job 2:6), and that what came upon Job was "all the bad that Yehvah had brought upon him" (Job 42:11). That is what Malcolm Collins denies, and calling it a parable does not get rid of it.')
 P('He says that it is ' + webi(T67[0], 'clearly meant to be, like, a parable') + '.' + PARABLE + ' God names Job beside Noah and Daniel (Ezekiel 14:14), and James, whose letter they rank above Luke and John, tells us to look at Job and learn what God is like: "You heard of the endurance of Job, and saw the end of lord, that he is very compassionate and merciful" (James 5:11). '
@@ -84,7 +85,7 @@ P('"When that one comes, the spirit of truth, he will lead you into all the trut
 Q(S('Luke 10:16', keep=['Herein is real Christianity']))
 P('One of the books He even ordered to be written, and told John which assemblies to send it to: "What you see write in a book" (Revelation 1:11). That is the book that they say is not inspired.')
 P('Of Paul they say that ' + webi(T31[0], 'Paul never even met Jesus') + ', and Simone Collins says,')
-Q(say('dating', 'I do not think he had a personal relationship with Jesus. I I think he was a zealot who hitched his ride to a wagon he knew was gonna go stellar.', who='Simone Collins'))
+Q(say('dating', 'I do not think he had a personal relationship with Jesus. I think he was a zealot who hitched his ride to a wagon he knew was gonna go stellar.', who='Simone Collins'))
 P('Paul met Him on the road to Damascus, on his way to arrest His disciples, and Joshua said to him, "unto this I appeared to you, to appoint you a servant and a witness, both of things you saw and of things I will show you" (Acts 26:16). "Have I not seen Joshua Christ our lord?" (1 Corinthians 9:1). As for the wagon, Paul gave up his place among the Pharisees (Philippians 3:5-8), and got beatings, prison and hunger (2 Corinthians 11:23-27). Of his gospel he says,')
 Q(S('Galatians 1:11-12'))
 P('They will study what he wrote, Malcolm Collins says, but only ' + inl('dating', 'under advisement') + '. Paul says how it is to be received:')

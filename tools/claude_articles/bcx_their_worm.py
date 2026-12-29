@@ -124,7 +124,7 @@ P('A man who is thrown into the sea with a millstone around his neck is dead, an
 
 H('IX', '"It Is The Worms That Never Die, Not The People"')
 P('Of the worm Malcolm Collins says,')
-Q(say('T9', 'it is the worms that never die, not the people that never die. Okay? It is the fires that don’t go out, not the people that that don’t die.',
+Q(say('T9', 'it is the worms that never die, not the people that never die. Okay? It is the fires that don’t go out, not the people that don’t die.',
       words=('it is the worms that never die', 'It is the fires that')))
 P('Joshua said it three times:')
 Q(S('Mark 9:43-44', keep=['Job 24:19-20', 'τελευτα']))
@@ -168,7 +168,7 @@ Q(say('T9', 'The people who are blotted from the book of life, the people who ar
 P('The third class is the righteous, who will do the educating. As for the punishment of the second class, ' + inl('T9', 'you show up at a cocktail party in God’s metaverse and everyone pulls up your history', words=('show up at a cocktail party', 'everyone pulls up your history')) + '. He takes the three classes from Daniel:')
 Q(S('Daniel 12:2-3'))
 P('Daniel tells of two, those who awake to everlasting life and those who awake to "everlasting abhorrence." Malcolm Collins says of the second, ' + inl('T9', 'the rise to shame and contempt, not to torture', words='rise to shame and contempt, not to torture') + '. But the word for "abhorrence" is <i>dera\'on</i>, and it is found in only one other verse of the Scripture. That verse is about those whose "worm will not die, and their fire will not be quenched, and they will be an abhorrence to all flesh" (Isaiah 66:24). It is the verse that Joshua quotes when He speaks of hell. The second class in Daniel is not at a party. They are in the place which he says does not exist. He sees it himself for a moment, and says that ' + inl('T9', 'the wicked may also be brought back to be eternally punished') + ', and then he explains it away.')
-P('He says that the righteous will ' + inl('T9', 'rehabilitate the the souls of the sinners in heaven') + '. Abraham told the rich man,')
+P('He says that the righteous will ' + inl('T9', 'rehabilitate the souls of the sinners in heaven', words='rehabilitate the the souls of the sinners in heaven') + '. Abraham told the rich man,')
 Q(S('Luke 16:26'))
 P('In the last chapter of the Scripture it is said, "He who does unrighteousness, let him do unrighteousness still" (Revelation 22:11). The city of God will never let in "he who does an abomination and a lie" (Revelation 21:27). Those who turn many to righteousness do it now, while there is time.')
 P('The Scripture does tell of one generation to whom good news was announced after they had died, those who "once disobeyed, when the long-suffering of the God waited out in days of Noah" (1 Peter 3:20; 4:6; see ' + AS('hell2', 'i-salvation-after-death', 'Once In Hell, Always In Hell?') + '). It is a wonder, and it is not told of any others. It is also one more proof against him. They had been dead since the flood, and Peter says that Christ "preached to the spirits in prison" (1 Peter 3:19). No one preaches to those who have been erased, or to those who are not awake.')

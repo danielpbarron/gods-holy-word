@@ -65,7 +65,7 @@ P('To LLMs he makes the same argument.' + llm_note() + ' ' + inl('align', 'This 
 P('This is not faith in God. It is a guess that some day there may be one. The Scripture says,')
 Q(S('Hebrews 11:6'))
 P('It says "that he is," not that He might be one day. To believe that a God will come to exist is to believe that there is not one now, except as he reaches back from a day that has not come.')
-P('Then the cartoon has someone ask, ' + inl('cartoon', 'who’s to say that god will be good?') + ' and the answer given to the children is,')
+P('Then the cartoon has someone ask, ' + inl('cartoon', 'who’s to say that God will be good?', words='who’s to say that god will be good?') + ' and the answer given to the children is,')
 Q(say('cartoon', 'Whether it is good is up to us: how we live, and how we raise our children.', who=''))
 P('So God\'s goodness is left in the hands of men. But Joshua said, "There is no one good except one, God" (Mark 10:18). Men do not make God good. "For Yehvah is good. His kindness is forever" (Psalm 100:5).')
 
@@ -74,7 +74,7 @@ P('They say the first chapter of Genesis supports them. God said, "Let us make m
 Q(say('T9', 'Well, if our interpretation of God is correct in that he is what man eventually evolves into millions of years from now, then this text basically lays that out while also pointing out that we are fundamentally not different from animals in our current state.'))
 P('This is the text:')
 Q(S('Genesis 1:26-27', keep=['“our image” - ', 'God, who is One God (Deuteronomy 6:4)']))
-P('His argument is that the Hebrew word for "created" in verse 27 need not be past. He says that if the writer had meant that man was already made, there were ' + inl('T9', 'three three easy ways they could have done that') + '. Moses used all three.')
+P('His argument is that the Hebrew word for "created" in verse 27 need not be past. He says that if the writer had meant that man was already made, there were ' + inl('T9', 'three easy ways they could have done that', words='three three easy ways they could have done that') + '. Moses used all three.')
 # Daniel 2026-12-26: he says "wayyiqtol" (the show's transcript leaves the word out, the written tract has it), and the note on the Hebrew word
 SEEN = own('<a href="../../../genesis/1/#~hl=og:%s">See this word in the Hebrew of Genesis 1:27</a>.' % urllib.parse.quote('וַיִּבְרָ֨א'))
 P('<b>1.</b> ' + inl('T9', 'They could have used the narrative past form called wayyiqtol or something which is commonly used in Hebrew to describe sequential past events.', words=('They could have used the narrative', 'Hebrew to describe sequential past events.')) +

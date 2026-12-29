@@ -2,6 +2,7 @@
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bcx import *
+GOD = 'Their transcript has "god," but he is clearly talking about God.'   # Daniel 2026-12-28; one note, the same marker at both places
 SC = 'Simone Collins'; MC = 'Malcolm Collins, '
 
 Q(S('Ephesians 2:8-10', keep=[]))
@@ -17,7 +18,7 @@ P('So a man is right with God if he means to be useful to mankind, and he is con
 Q(web('faq/', 'What condemns a person is not a broken rule or private doubt but a lack of intention to align with God’s goal of long-term human flourishing.', 'technopuritan.com',
       words=('What condemns a person is not a', 'goal of long-term human flourishing')))
 P('In an earlier tract he read the words of James about faith and works aloud, and then he said,')
-Q(say('T24', 'I think it’s a it’s a good argument for deeds mattering in addition to faith, and the the faith alone interpretation is not one that techno puritans or our tradition believes',
+Q(say('T24', 'I think it’s a good argument for deeds mattering in addition to faith, and the faith alone interpretation is not one that techno puritans or our tradition believes',
       words=('a good argument for deeds mattering in', 'interpretation is not one that techno puritans')))
 P('And they say that the other teaching is wicked. Malcolm Collins says of salvation by faith alone that it ' + webi(T31[0], 'will cause, I think, most people of good moral character to deconvert, because it’s just obviously evil', words=('will cause, I think, most people of', 'because it’s just obviously evil')) + '.')
 
@@ -51,7 +52,7 @@ P('And Paul does not always say "works of law." Often he simply says "works," an
 Q(S('Titus 3:4-5', keep=[]))
 P('"Works which are in righteousness." He could not have said it more plainly. God called us "not according to our works, but according to his own purpose and grace which was given to us in Christ Joshua before eternal times" (2 Timothy 1:9). He chose Jacob when the boys had not been born yet, "not having done anything good or bad," so that His purpose would stand "not from works, but from the one who calls" (Romans 9:11). There was no Jewish law for Jacob to keep, and no circumcision for Abraham when it was counted to him as righteousness that he believed (Romans 4:10). And see what the opposite of works is:')
 Q(S('Romans 4:4-5', keep=[]))
-P('If a man works for a thing, then it is owed to him. God owes nobody. He "justifies the ungodly." In a religion that is "works based" that sentence cannot be said at all, because by that rule the ungodly are the ones who are left out. Malcolm Collins grants, when he comes to the words at the top of this page, that works come from faith, and faith from grace, ' + webi(T31[0], 'so it all comes down to god') + '. That is true. But then the religion is not based upon works, and he should stop saying that it is. "And if by grace, it is no longer from works, otherwise the grace is no longer grace" (Romans 11:6).')
+P('If a man works for a thing, then it is owed to him. God owes nobody. He "justifies the ungodly." In a religion that is "works based" that sentence cannot be said at all, because by that rule the ungodly are the ones who are left out. Malcolm Collins grants, when he comes to the words at the top of this page, that works come from faith, and faith from grace, ' + webi(T31[0], 'so it all comes down to God', words='so it all comes down to god') + '.' + own(GOD) + ' That is true. But then the religion is not based upon works, and he should stop saying that it is. "And if by grace, it is no longer from works, otherwise the grace is no longer grace" (Romans 11:6).')
 
 H('V', '"That’s Just Like Paul Stuff"')
 P('In the end they do not mind very much what Paul says. When people quote Ephesians to him, Malcolm Collins answers, ' + webi(T31[0], 'That’s just like Paul stuff, which I take seriously.') + ' And his wife says,')
@@ -77,7 +78,7 @@ P('Speaking about the religions that say a man may repent and be forgiven, Malco
 OVER = own('The show\'s transcript has "That repent on your- No ... deathbed thing doesn’t work." The "No" is Simone Collins, talking over him.')
 Q(say('muslim', 'That repent on your deathbed' + OVER + ' thing doesn’t work.', words='deathbed thing doesn’t work'))
 P('He goes on to say that it might work after all if it were a real repentance, because after death a machine will test the man, to see whether his soul has improved enough. Simone Collins says that what counts is what you have done. And when somebody says that we are saved through Christ alone and by faith alone, they say,')
-Q(say('muslim', 'And I don’t, I don’t think that sounds moral to me at all. No. It’s not, it’s not a religion I wanna be a part of.', 'Malcolm and Simone Collins', words=('that sounds moral to me at all', 'not a religion I wanna be')))
+Q(say('muslim', 'And I don’t think that sounds moral to me at all. No. It’s not a religion I wanna be a part of.', 'Malcolm and Simone Collins', words=('that sounds moral to me at all', 'not a religion I wanna be')))
 P('We should say who it is that they are talking about. There was a man who really did repent on his deathbed, and we have the whole account of it. He was a criminal, and at first he reviled Joshua, as the other one did (Matthew 27:44). Then he repented:')
 Q(S('Luke 23:40-43', keep=[]))
 # Daniel 2026-12-27, on "He could not do one good work": 'he did do good works: he repented, and he warned the other condemned man'
@@ -107,7 +108,7 @@ Q(S('Micah 7:18-19', keep=[]))
 
 H('VIII', '"Would God Punish One Of Those People?"')
 P('If the thing that counts is a useful life, then it cannot matter very much whether a man believes. Malcolm Collins imagines two men. Both of them spend their lives trying to do what God wants, but one of them has doubts in his heart:')
-Q(web(T31[0], 'Would god punish one of those people? That to me seems absurd', MC + T31[1], words='That to me seems absurd because the doubt that they have'))
+Q(web(T31[0], 'Would God' + own(GOD) + ' punish one of those people? That to me seems absurd', MC + T31[1], words='That to me seems absurd because the doubt that they have'))
 P('He says that a man cannot help his doubts. A doubt is ' + webi(T31[0], 'something that God has allowed to exist in their head') + ', and a God who judged him for it would be immoral. It is true that God rules over a man\'s heart. But Paul had heard this objection already. "You will say then to me, \'Why does he still find fault? For who has resisted his plan?\'" And he answers, "Yet indeed, O man, who are you who answers back to the God?" (Romans 9:19-20).')
 P('Doubt is not a small and innocent thing. When God has spoken, to doubt Him is to say that He may not be telling the truth:')
 Q(S('1 John 5:10', keep=[]))
@@ -118,7 +119,7 @@ P('"Help my unbelief." And Joshua healed the boy.')
 
 H('IX', '"If You Have The Hubris"')
 P('Can a man know that he is saved? In a religion of works he cannot, because he can never know that he has done enough. Malcolm Collins once spoke of the early Puritans, whom they admire, and of how they used to torment themselves with the question:')
-Q(say('determinists', 'if you have the hubris to believe that you are that you are redeemed, you are saved, maybe that means that you\'re depraved and that you\'re not saved because what kind of holy person would believe that they\'re superior and actually good, right?',
+Q(say('determinists', 'if you have the hubris to believe that you are redeemed, you are saved, maybe that means that you\'re depraved and that you\'re not saved because what kind of holy person would believe that they\'re superior and actually good, right?',
       words=('if you have the hubris to believe', 'that they\'re superior and actually good')))
 P('That would follow, if being saved meant being superior. But a man who is saved by grace does not believe that he is "actually good." He believes that God is. There is no pride in saying that you have been pulled out of the water. John wrote to such people so that they would be sure of it:')
 Q(S('1 John 5:13', keep=[]))

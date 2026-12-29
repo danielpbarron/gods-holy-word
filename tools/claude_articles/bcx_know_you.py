@@ -18,7 +18,7 @@ Q(say('T4', 'To attempt to grasp God\'s majesty with our fallen minds is a crime
       words=('majesty with our fallen minds is', 'it is more harmful to our souls')))
 P('Then how can anyone come to God? "Tract 5" answers,')
 Q(say('T5', 'The only path to God is logic and pragmatism. All shortcuts lead one\'s soul to enslavement.', words='The only path to God is logic and pragmatism'))
-P('And because a man cannot have anything to do with God Himself, what he does for God he must do for mankind. Of the other kind he speaks as ' + inl('h3h3', 'the time that I waste solely on god', words='time that I waste solely on god') + '.')
+P('And because a man cannot have anything to do with God Himself, what he does for God he must do for mankind. Of the other kind he speaks as ' + inl('h3h3', 'the time that I waste solely on God', words='time that I waste solely on god') + '.')
 P('Some of what they say in these tracts is true. God does forbid the worship of images. There is no gold on any wall that brings Him nearer. Nobody finds Him by saying one phrase over and over until his mind goes blank, or by taking a drug. And it is true that no man has ever found God out by himself. But they go on from there to say that God has not made Himself known, and that is false from one end of the Scripture to the other.')
 
 H('II', '"Incapable Of Conceiving Of God"')
@@ -49,10 +49,10 @@ P('In "Tract 7" it is all of God\'s feelings that go: ' + inl('T7', 'I don\'t th
 P('They think that such things were written by men who imagined God to be like themselves. It is the other way around. He made man in His image (Genesis 1:27). We are able to grieve and be glad and be jealous because He is. There is nothing petty in it when He does it, and there is no envy in Him at all (see ' + AS('godislove', 'iii-god-does-not-envy-1-corinthians-13-4', 'God Does Not Envy') + '). And if anyone still wonders whether God can feel what we feel, "Joshua wept" (John 11:35).')
 
 H('IV', '"God Is Just So Obviously Not Compassionate"')
-P('Malcolm Collins once told some Mormons, ' + inl('transhuman', 'We don\'t, we don\'t think he\'s a compassionate God at all.', words='s a compassionate God at all') + ' He spoke of the people who are born to nothing but misery, whose lives are ' + inl('transhuman', 'cruelly and painfully snuffed out') + '. The most that he could grant was that ' + inl('transhuman', 'God is allowing our species to intergenerationally improve, but doesn\'t particularly care for any individual', words=('God is allowing our species to', 'particularly care for any individual')) + '. A week later he said it again:')
+P('Malcolm Collins once told some Mormons, ' + inl('transhuman', 'We don\'t think he\'s a compassionate God at all.', words='s a compassionate God at all') + ' He spoke of the people who are born to nothing but misery, whose lives are ' + inl('transhuman', 'cruelly and painfully snuffed out') + '. The most that he could grant was that ' + inl('transhuman', 'God is allowing our species to intergenerationally improve, but doesn\'t particularly care for any individual', words=('God is allowing our species to', 'particularly care for any individual')) + '. A week later he said it again:')
 Q(say('backup', 'Whereas, from our perspective, God is just so obviously not compassionate.', words='God is just so obviously not compassionate'))
 P('And he says that it is not honest to speak of God in any other way:')
-Q(say('backup', 'But when you use words like compassion or love to describe God, from my perspective, you are miss. You, you are manipulating people, intentionally manipulating people because you, you, you mean words differently than what humans mean when they say compassion',
+Q(say('backup', 'But when you use words like compassion or love to describe God, from my perspective, you are miss... you are manipulating people, intentionally manipulating people because you mean words differently than what humans mean when they say compassion',
       words=('when you use words like compassion', 'what humans mean when they say compassion')))
 P('Who was it that first used those words to describe God? Moses had asked to see His glory. This is what happened:')
 Q(S('Exodus 34:5-7', keep=[]))
@@ -117,7 +117,7 @@ H('VIII', '"The Time That I Waste Solely On God"')
 P('So what are we to do for God? "Tract 31" says,')
 Q(web(T31[0], 'We show our love to God by showing care for the thing that God loves, which is humanity.', 'Malcolm Collins, ' + T31[1]))
 P('He thinks of it as a marriage:')
-Q(say('h3h3', 'it’s similar to the relationship you have with your spouse, where if I wasted all my time showing my wife directly love, that would that would undermine her because she is a mature adult',
+Q(say('h3h3', 'it’s similar to the relationship you have with your spouse, where if I wasted all my time showing my wife directly love, that would undermine her because she is a mature adult',
       words=('similar to the relationship you have', 'because she is a mature adult')))
 P('Half of this is true. God does not need anything from us. Paul told the Athenians that He is not cared for by human hands, "needing something, himself giving to all life and breath throughout all" (Acts 17:25). And no one loves God who does not love his brother. "For he who does not love his brother whom he has seen, how is he able to love the God whom he has not seen?" (1 John 4:20). But when Joshua was asked for the greatest commandment, He did not make one out of the two:')
 Q(S('Matthew 22:37-39', keep=['What does loving God look like']))
@@ -130,7 +130,7 @@ P('Ten lepers were healed, and nine of them went on their way. One came back and
 P('As for the marriage, there was an assembly in Ephesus that loved God in just the way that Malcolm Collins recommends. They worked at what mattered to Him, and they did not get tired. He wrote to them:')
 Q(S('Revelation 2:2-4', keep=[]))
 P('A wife can tell the difference too. A husband may work all day for the things that she cares about, and she will be glad of it. If he then tells her that he considers it a waste to spend time on her, she will not say that this is because she is a mature adult.')
-P('And it is not true that God wants it only for our sake. "Tract 31" says that ' + webi(T31[0], 'any relationship god desires to have with us is for our benefit, not his benefit', words='any relationship god desires to have with us is for our benefit') + '. It is for our benefit. But He calls Israel those "whom I have created for my glory" (Isaiah 43:7). He says, "I, I am he who wipes out your transgressions for my own sake" (Isaiah 43:25). Malcolm Collins reads out the psalm in which God says that if He were hungry He would not tell us. The psalm goes on:')
+P('And it is not true that God wants it only for our sake. "Tract 31" says that ' + webi(T31[0], 'any relationship God desires to have with us is for our benefit, not his benefit', words='any relationship god desires to have with us is for our benefit') + '.' + own('Their transcript has "god," but Malcolm Collins is clearly talking about God.') + ' It is for our benefit. But He calls Israel those "whom I have created for my glory" (Isaiah 43:7). He says, "I, I am he who wipes out your transgressions for my own sake" (Isaiah 43:25). Malcolm Collins reads out the psalm in which God says that if He were hungry He would not tell us. The psalm goes on:')
 Q(S('Psalm 50:14-15', keep=[]))
 P('We get the rescue, and He gets the glory. "Because, from him and through him and unto him are all things" (Romans 11:36). It is no small matter to leave that out. When Paul tells us why the wrath of God is revealed from heaven against men, this is the first thing that he says about them:')
 Q(S('Romans 1:21', keep=[]))

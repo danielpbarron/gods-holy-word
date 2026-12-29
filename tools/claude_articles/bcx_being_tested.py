@@ -106,7 +106,7 @@ P('God found fault "with them," because they did not continue in it. And look at
 
 H('VIII', '"He Never Talks Directly To Abraham Again"')
 P('Malcolm Collins finds one more sign that God was displeased. He says that God had always spoken to Abraham Himself, and that now He sent an angel:')
-Q(say('T24', 'After this, god\'s like, I\'m done with you. Like, he he never talks directly to Abraham again. He always uses an intermediary, which I take is is pretty important in a story where God was pretty close to a guy.',
+Q(say('T24', 'After this, God\'s like, I\'m done with you. Like, he never talks directly to Abraham again. He always uses an intermediary, which I take is pretty important in a story where God was pretty close to a guy.',
       words=('done with you. Like, he he never', 'God was pretty close to a guy')))
 P('Read what this messenger says. "You did not withhold your son, your only one, <i>from me</i>" (italics added). "<i>By myself I swear, says Yehvah</i>" (italics added). The letter to the Hebrews says that it was God who "swore by himself" that day (Hebrews 6:13). The messenger of Yehvah is Yehvah. He did not send somebody else to deal with Abraham. He called to him out of the heavens with His own voice, and then He called to him again.')
 P('He says too that the angel ' + inl('T24', 'freaks out') + ' and yells at Abraham to wake up, because He says his name twice. God called to Jacob, "Jacob, Jacob" (Genesis 46:2), and to Moses out of the bush, "Moses, Moses" (Exodus 3:4). Neither of them had done anything to alarm Him. And Abraham answers, "Here I am," as he had answered the first time.')
@@ -117,7 +117,7 @@ P('His friend, and "forever" (2 Chronicles 20:7). Joshua tells us who His friend
 H('IX', '"This Was The Beginning Of Your Fortune"')
 P('Before he comes to the mountain, Malcolm Collins tries to make us think less of the man who climbed it. ' + inl('T24', 'First of all, Abraham was not a good guy.') + ' Twice Abraham said that Sarah was his sister, and twice a king took her. We are told that this was a trick for getting rich:')
 Q(say('T24', 'He had a habit of pulling this trick where he would have his wife marry other men, then extorts things from them.', words='He had a habit of pulling this trick where he would have his wife'))
-P('Then, as though he were speaking to Abraham, he says, ' + inl('T24', 'This was this was the beginning of your fortune. You made your fortune doing this.', words='You made your fortune doing this') + ' None of this is in the Scripture. Abraham had possessions, and many people with him, before he ever saw Egypt (Genesis 12:5). He tells us why he said what he said:')
+P('Then, as though he were speaking to Abraham, he says, ' + inl('T24', 'This was the beginning of your fortune. You made your fortune doing this.', words='You made your fortune doing this') + ' None of this is in the Scripture. Abraham had possessions, and many people with him, before he ever saw Egypt (Genesis 12:5). He tells us why he said what he said:')
 Q(S('Genesis 12:11-13', keep=['It is evident Abram foresaw']))
 P('He was afraid of being murdered. He says the same thing the second time: "Surely, there is no fear of Gods in this place, and they will kill me on account of my woman" (Genesis 20:11). It was true that she was his sister, the daughter of his father (Genesis 20:12). He did not ask either king for anything. Pharaoh gave him gifts, and Abimelech gave him sheep and oxen and servants <i>after</i> he had learned the truth (Genesis 20:14). When another king offered him the goods of Sodom, he would not take so much as "a thread to a sandal strap," so that nobody could say, "I have made Abram rich" (Genesis 14:23). Malcolm Collins hears even in that a guilty conscience: ' + inl('T24', 'He knows what he\'s doing here.', words='doing here. He knows') + ' Who did make him rich? "Yehvah has blessed my lord exceedingly," said his servant (Genesis 24:35).')
 P('And what did God say about it? He came to Abimelech in a dream, and He did not call Abraham a cheat. He called him a prophet:')
@@ -132,16 +132,16 @@ P('God provided a ram, and Abraham "offered him up for a burnt offering instead 
 Q(S('Romans 8:32', keep=[]))
 P('Paul is using the words of Genesis 22. Abraham received his son back "in a parable" (Hebrews 11:19), and the parable is about Christ. That is why God says there that all the nations will be blessed in Abraham\'s seed, "who is Christ" (Galatians 3:16). Paul says that the writing "preached the good news beforehand to Abraham" (Galatians 3:8).')
 P('Malcolm Collins says that the story is prophetic also. But he has it prophesy that Christians would be mistaken. They would think that God wanted Abraham to offer Isaac, and in the same way they would think that God gave His Son as a sacrifice for sin, and he says that they are wrong both times:')
-Q(say('T24', 'And the the reveal that, no, God is not a deity that is at all or in any way ever satiated from child sacrifices or human sacrifices.',
+Q(say('T24', 'And the reveal that, no, God is not a deity that is at all or in any way ever satiated from child sacrifices or human sacrifices.',
       words=('And the the reveal that, no, God', 'from child sacrifices or human sacrifices')))
 P('Here is where it all leads. If Abraham was wrong to give his son, then the Father was wrong to give His. But "Yehvah was pleased to crush him" and to make "his soul a guilt offering" (Isaiah 53:10), and "without shedding of blood there is no forgiveness" (Hebrews 9:22). Whoever is ashamed of the altar on Moriah will be ashamed of the cross. We have answered what they teach about it in <a href="../our-sins/">Without Shedding Of Blood There Is No Forgiveness</a>.')
 
 H('XI', '"I Have Ownership Of My Own Morality"')
 P('Under all of this there is something simple. They do not want to be told. This is what Malcolm Collins says that the Jews are missing:')
-Q(say('T24', 'You guys lack the moral clarity to step back and be like, okay. I get that I think god just asked me to do a child sacrifice, but I also have the ability to interpret god\'s law on my own. I have intellectual... I I have ownership of my own morality.',
+Q(say('T24', 'You guys lack the moral clarity to step back and be like, okay. I get that I think God just asked me to do a child sacrifice, but I also have the ability to interpret God\'s law on my own. I have intellectual... I have ownership of my own morality.',
       words=('You guys lack the moral clarity to', 'I I have ownership of my own')))
 P('And this is what he puts in the place of obedience:')
-Q(say('T24', 'god gave us these rules to increase human flourishing, and we need to determine ourselves what maximizes human flourishing, not just blindly follow a set of rules.',
+Q(say('T24', 'God gave us these rules to increase human flourishing, and we need to determine ourselves what maximizes human flourishing, not just blindly follow a set of rules.',
       words=('god gave us these rules to increase', 'not just blindly follow a set of')))
 P('"You are not your own," says Paul, "for you were bought with a price" (1 Corinthians 6:19-20). God never told us to work out for ourselves what is good. The serpent told us that, when he promised that we would be "like Gods knowing good and bad" (Genesis 3:5). The Scripture says of the worst days of Israel, "Each did the right in his eyes" (Judges 21:25). And it says to us,')
 Q(S('Proverbs 3:5-7', keep=[]))

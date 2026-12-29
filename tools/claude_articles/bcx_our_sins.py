@@ -89,7 +89,7 @@ H('VIII', '"I Don\'t Consent To That"')
 P('They think that taking this gift would be wicked. God, they suppose, may have left it in the Bible as a test, to see who would be bad enough to accept:')
 # Daniel 2026-12-27: 'i think he says "Like somebody" (he pauses between some and body)'; "give it a footnote"
 SOMEBODY = own('The show\'s transcript has "some somebody." In the recording he says the word once, with a short pause between "some" and "body."')
-Q(say('T9', 'Like somebody' + SOMEBODY + ' tells me they\'re the sinless person who died and was tortured for you and so you can just give all your sins to that person. And I\'d be like, I don\'t I don\'t consent to that. Like that seems unjust. It seems like it would make me a bad person.', who='',
+Q(say('T9', 'Like somebody' + SOMEBODY + ' tells me they\'re the sinless person who died and was tortured for you and so you can just give all your sins to that person. And I\'d be like, I don\'t consent to that. Like that seems unjust. It seems like it would make me a bad person.', who='',
       words=('Like some somebody tells me', 'would make me a bad person')))
 # Daniel 2026-12-27, on "That is not what happened": 'it is technically what happened, but still under romans 11:36'
 P('An innocent man was seized and punished for what others did. That is what happened. One of the men crucified beside Him said, "But this one did nothing wrong" (Luke 23:41), and Isaiah says, "For the transgression of my people the stroke was upon him" (Isaiah 53:8). The men who did it did evil. They took Him "by lawless hands" (Acts 2:23).')
