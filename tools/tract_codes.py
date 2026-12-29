@@ -120,7 +120,9 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'writing': 'Marcellus+SC&family=Crimson+Text:wght@700',
         'carmel': 'Passion+One:wght@900&family=Asap:wght@800',
         'plagues': 'Metamorphous&family=Gelasio:wght@700',
-        'passover': 'Chonburi&family=Nunito+Sans:wght@800'}
+        'passover': 'Chonburi&family=Nunito+Sans:wght@800',
+        'bush': 'Almendra:wght@700&family=Lora:wght@700',
+        'sinai': 'League+Gothic&family=PT+Serif:wght@700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1211,9 +1213,26 @@ def passover():
     return card('passover', b, d.R(142, 186, 916, 916, d.WHITE) + d.R(152, 196, 896, 896, d.RED) + d.R(170, 214, 860, 860, '#ffffff'), d.DEEP, '#a50c24', ('Chonburi', 400, 136, d.WHITE), ('Nunito Sans', 800, 54, d.WHITE), ('Chonburi', 400, 108, d.WHITE), y=(148, 1166, 1310, 1448))
 
 
+def bush():
+    import tract_bush as d
+    hot = d.blend(((0, '#fff6c8'), (.16, '#ffd84d'), (.36, '#f59a1c'), (.6, '#c9551f'), (1, '#6b2a2a')))
+    b = d.R(-60, -760, 1320, 3000, d.LEAD) + d.pane(-760, 12, d.glass(-60, 1260, -760, 20, 128, d.night(600, -300, 980), 3, 7) + d.glow('qg', 600, -260, 520, '#fff2b0', .5) + d.put(d.fire(560, 430), 600, 10, 1.42) + d.put(d.bush(1.3), 600, 10, 1.42)) + d.pane(1500, 2240, d.glass(-60, 1260, 1500, 2240, 120, lambda x, y: hot(d.math.hypot(x - 600, y - 1800) / 1050), 23, 7) + d.glow('qh', 600, 1800, 420, '#fffbe0', .7) + d.turn(d.sandal(), 490, 1790, -9, 2.2) + d.turn(d.sandal(), 712, 1806, 7, 2.2, -1))
+    c = ('#1f4fa8', '#b3181d', '#1f9a55', '#f5a21c', '#6a2f96'); b += d.R(-60, 6, 1320, 1500, d.LEAD) + ''.join(d.G(d.shade(c[(i * 2 + k) % 5], .1 * (i % 2)), f'M{x} {y}h76v104h-76Z', 7) for k, x in enumerate((36, 1088)) for i, y in enumerate(range(214, 1070, 108)))
+    return card('bush', b, d.R(146, 190, 908, 908, '#f5a21c') + d.R(160, 204, 880, 880, d.LEAD) + d.R(170, 214, 860, 860, '#fff8e4'), d.LEAD, '#8f1218', ('Almendra', 700, 172, '#ffe27a'), ('Lora', 700, 54, '#fff8e4'), ('Almendra', 700, 134, '#ffc83d'), y=(150, 1168, 1312, 1450))
+
+
+def sinai():
+    import tract_sinai as d
+    m = d.math; lit = lambda x, y: max(.16, 1 - m.hypot(x - 600, (y + 330) * .9) / 760); hot = lambda x, y: max(0, .95 - m.hypot(x - 600, y + 330) / 230)
+    b = d.R(-60, -760, 1320, 3000, d.BLACK) + d.pane(-760, 16, d.rays_(600, -330, 150, 900, 300, 3, w=2.6) + d.smoke(600, -370, -900, 5, 1, 44, 130, .7, w=2.6) + d.bolt(250, -720, -170, 4, 10) + d.bolt(980, -720, -190, 9, 10) + d.mountain(((600, 640, 350), (60, 420, 170), (1150, 420, 170)), 20, -60, 1260, lit, 2, 1500, l=(14, 46), w=2.8, warm=hot) + d.flames_(600, -318, 250, 190, 8, 240) + d.crowd(14, 1.2, -40, 1260, 70, 21))
+    b += d.pane(1500, 2240, d.rays_(600, 1830, 260, 1000, 420, 71, d.HOT, 2.8, 0, m.tau, .8) + d.rays_(600, 1830, 270, 1000, 300, 73, d.WHITE, 2.4, 0, m.tau, .7) + d.turn(d.tablet(3), 432, 2060, -4, 1.86) + d.turn(d.tablet(9), 770, 2060, 4, 1.86))
+    b += d.S(d.WHITE, 'M-60 1504H1260M-60 18H1260', 4)
+    return card('sinai', b, d.R(146, 190, 908, 908, d.WHITE) + d.R(152, 196, 896, 896, d.BLACK) + d.R(160, 204, 880, 880, d.AMBER) + d.R(170, 214, 860, 860, '#fbf7ee'), d.BLACK, '#8f4a04', ('League Gothic', 400, 214, d.WHITE), ('PT Serif', 700, 54, d.WHITE), ('League Gothic', 400, 168, '#ffb347'), y=(168, 1168, 1322, 1476), w=(880, 900))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
