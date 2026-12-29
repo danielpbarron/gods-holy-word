@@ -4,6 +4,10 @@
 #   - links to the place in the show it was said, listed in claude_articles/play_clips.json: for each article, the link's
 #     address, the quote as the page has it, and the clip. The link stays as it is.
 # A quote that isn't in the list, or was changed since, keeps its plain link and is printed.
+# A clip with the talk around a quote (Daniel 2026-12-28: "the context to understand what the speaker means") also has "len", its
+# seconds, and "at", where the quote is in it (from and to, in seconds). Other quotes of the page heard in the same clip have no
+# button of their own ("the other quotes shouldn't get a play button because their clip is covered by another"): "in" names that
+# clip in place of "clip". They become data-len, data-at and data-in on the links; docs/play.js uses them.
 # Run by tools/cachebust.py, so a rebuilt article gets its buttons back. Safe to run again.
 import glob, html, json, os, re
 
@@ -23,7 +27,7 @@ def quote(s, m):
     last of them), the quoted words before a link like "(at 28:09)", or its own words."""
     label = clean(m[2])
     b, e = s.rfind('<blockquote', 0, m.start()), s.rfind('</blockquote>', 0, m.start())
-    if b > e and re.search(r'^(.*, )?(Based Camp|The Fallen State)(, [\d:]+)?$|^Rob McCoy, .*, at [\d:]+$', label):
+    if b > e and re.search(r'^(.*, )?(Based Camp|The Fallen State)(, [\d:]+)?$|^(Rob McCoy, .*|[^"]*, \w+ \d+, \d{4}), at [\d:]+$|^TikTok, "', label):
         return clean(s[b:m.start()].split('</a>)')[-1]).rstrip('( ').strip()
     if re.match(r'at [\d:]+$', label):
         return re.search(r'"([^"]*)"\W*$', clean(s[max(0, m.start() - 2000):m.start()]))[1]
@@ -31,14 +35,16 @@ def quote(s, m):
 
 
 def mark(s, clips, page='', plain=None):
-    s = re.sub(r'(<a\b[^>]*?) data-clip="[^"]*"', r'\1', s)
-    known = {(c['href'], c['quote']): c['clip'] for c in clips}
+    s = re.sub(r'<a\b[^>]*>', lambda m: re.sub(r' data-(clip|len|at|in)="[^"]*"', '', m[0]), s)
+    known = {(c['href'], c['quote']): c for c in clips}
 
     def one(m):
         href = re.search(r'href="([^"]*)"', m[1])[1]
-        clip = href if re.match(r'audio/[^"/]+\.mp3$', href) else known.get((html.unescape(href), quote(s, m)))
+        c = known.get((html.unescape(href), quote(s, m))) or {}
+        clip = href if re.match(r'audio/[^"/]+\.mp3$', href) else c.get('clip') or c.get('in')
         if clip and os.path.isfile(os.path.join(D, page, clip)):
-            return f'<a{m[1]} data-clip="{clip}">{m[2]}</a>'
+            more = ''.join(f' data-{k}="{c[k]}"' for k in ('len', 'at') if k in c)
+            return f'<a{m[1]} data-{"in" if "in" in c else "clip"}="{clip}"{more}>{m[2]}</a>'
         if plain is not None and (clip or SHOW.search(href)): plain.append((page, quote(s, m)))
         return m[0]
     s = re.sub(r'<a\b([^>]*\bhref="[^"]*"[^>]*)>(.*?)</a>', one, s, flags=re.S)
