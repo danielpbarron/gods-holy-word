@@ -35,6 +35,9 @@ def answer(words):
 def fnote(book, ch, v):
     """"footnote on Luke 12:56": the word goes to that verse's footnotes, the reference to the verse."""
     return f'<a class="ref" href="{common.site(book, ch, v)}~fn">footnote</a> on ' + r(book, ch, v)
+def live(slug, words):
+    """A sentence that leads to another part of the series (the pages timeline_*.py write), as soon as that page is in docs/."""
+    return ' ' + words if os.path.exists(f'{common.ROOT}/claude/{slug}/index.html') else ''
 def rev(spec):
     """A reference to Revelation written without the book's name: '6:1-2'."""
     c, v = re.match(r'(\d+):(\d+)', spec).groups(); return r('Revelation', int(c), int(v), spec)
@@ -51,7 +54,8 @@ def table(cls, head, rows):
 Q(S('Isaiah 46:9-11'))
 P('God has told us how this world ends. He has told us in what order things come and how long some of them last, and He has not told us when they begin. '
   'This article goes through it in order, from the time before the last seven years to eternity, and it ends with '
-  '<a href="#xv-the-passages-on-each-part">a list of the passages of Scripture on each part</a>.')
+  '<a href="#xv-the-passages-on-each-part">a list of the passages of Scripture on each part</a>.'
+  + live('timeline', 'What came before is told in <a href="../timeline/">From Creation To Eternity</a>, and this is its last part.'))
 P('Darwin Fish gives the outline in the Statement of Faith:')
 Q(D('statement', 'viii-the-end', 'There is yet to occur on this earth a certain seven year period known as the last week of the seventy weeks in the prophecy of the book of Daniel '
     '(Daniel 9:24-27). The latter half of this seven years is a time of wrath and judgment from God, described in detail in Revelation chapters 6-19.'))
@@ -167,7 +171,8 @@ SUB('A', 'A King Before Him')
 P('Daniel was also told of an earlier king who did the same things. He comes out of one of the four kingdoms into which the kingdom of Javan, which is Greece, is broken (Daniel 8:21-23). He takes away the daily sacrifice and sets up an '
   'abomination (Daniel 8:11; 11:31). Darwin counts those who stood firm in his days (Daniel 11:32-35) among the believers who lived between Babylon and King Herod, '
   + DI('believers', 'ix-from-babylon-to-king-herod-luke-1-5', 'given this passage in Daniel refers to this time period') + '. But Gabriel says that the vision is ' + sq('for the time of the end', 'Daniel', 8, 17)
-  + ', and the Lord spoke of the abomination in Daniel as still to come (Matthew 24:15). So what that king did shows what the man of the sin will do.')
+  + ', and the Lord spoke of the abomination in Daniel as still to come (Matthew 24:15). So what that king did shows what the man of the sin will do.'
+  + live('judges-to-christ', 'He and the kingdoms before him have their place in <a href="../judges-to-christ/#the-kingdoms-after-babylon">From The Judges To Christ</a>.'))
 P('The man of the sin himself comes in further on, as the king who ' + sq('shall exalt himself and magnify himself above every god', 'Daniel', 11, 36) + '. His days are the days of a distress '
   + sq('such as has not been since there was a nation until that time', 'Daniel', 12, 1) + '. That the chapter goes from the one king to the other at verse 36 is Claude\'s own reading.')
 
