@@ -2093,6 +2093,35 @@ footer{background:#0b141b;color:#dfe7ed;--b:#f9d868}
 
 
 
+# ---- The designs of events in Scripture (Daniel 2026-12-28: "make a list of events in Scripture that might make for good tract themes", then "please make all of these").
+# Each has its own look; what they share is only the way the page is put together, here, and the drawing tools in tract_kit.py.
+def event(n,fonts,hf,bf,strips,cuts,front,c,size=(25,14.5,11.5,19),h2=(26,7.2,34),bw=(60,18,170),lh=.98,css='',end='',scheme='only light'):
+    """strips: the four that lead the panels, 340 high; cuts: the two before "Christmas is a lie" and "He is holy Gods", 180 high; hf: weight and family of the headings; c: the colors."""
+    global LIB
+    LIB={}; h=lambda s,q:dstrip(s,q)
+    layers=bands([h(s,340) for s in strips],{'christmas-is-a-lie':h(cuts[0],180),'he-is-holy-gods':h(cuts[1],180)})
+    lays=''.join(f'.l{i}{{background:{b};color:{k};--h:{t};--b:{s}}}' for i,(b,k,t,s) in enumerate(c['l']))
+    page(n,fonts+'&family=Frank+Ruhl+Libre:wght@700',FILM+f'''
+body{{background:{c['page']};color:{c['l'][0][1]};font:400 19px/1.42 {bf}}}
+header{{background:{c['head']};padding-top:3.2svh}}
+h1{{font:{hf[0]} min({size[0]}vw,{size[1]}svh)/{lh} {hf[1]};{c['h1']}}}
+.say{{margin-top:2.2svh;{c['say']}}}
+{lays}
+h2{{font:{hf[0]} clamp({h2[0]}px,{h2[1]}vw,{h2[2]}px)/1.12 {hf[1]}}}
+.plain{{position:relative;{c['plain']}}}
+#beware{{{c['beware']}}}#beware h2{{font-size:clamp({bw[0]}px,{bw[1]}vw,{bw[2]}px);color:{c['bh']}}}
+footer{{{c['foot']}}}
+@media(min-width:860px){{body{{font-size:21px}}h1{{font-size:min({size[2]}vw,{size[3]}svh)}}}}
+{css}''',f'<header>{H1}<div class="say">{"".join(cover)}</div><svg class="scene" viewBox="0 0 900 640" aria-hidden="true">{front}</svg></header><main>{layers}{f"""<div style="overflow-x:clip">{h(end,340)}</div>""" if end else ""}</main>{foot}',scheme)
+
+# ---- 60. The Red Sea (Exodus 14): layers of clear blue water, a path between two walls of it. Drawings in tract_redsea.py.
+import tract_redsea as rs
+event('redsea','family=Yeseva+One&family=Mulish:ital,wght@0,400;0,800;1,400',('400','"Yeseva One",Georgia,serif'),'"Mulish",sans-serif',[rs.one(),rs.two(),rs.three(),rs.four()],[rs.crests(),rs.between()],rs.cover(),{
+ 'page':'#0a2f4d','head':'linear-gradient(#06172b,#0d3352 45%,#1d5a74)','h1':'color:#f1fffb;text-shadow:0 .03em 0 #12788a,0 .06em .2em #06172b','say':'background:#f1fffb;color:#0a2f4d;--b:#b5301c;border-radius:4px;box-shadow:0 0 0 4px #35aeb4',
+ 'l':[('#0a2f4d','#e8fbf7','#ffd27a','#fff'),('linear-gradient(#d9f3ee,#f1fbf6 30%,#e6f6ef)','#0b2a40','#0b6273','#a62f1b'),('linear-gradient(#f3dcae,#f8e9c9)','#33200f','#0b5566','#a62f1b'),('linear-gradient(#0a2f4d,#06172b)','#e8fbf7','#ffd27a','#fff')],
+ 'plain':'background:#0d4f6e;color:#f1fffb;--b:#ffd27a;border-radius:6px;box-shadow:0 0 0 4px #35aeb4','beware':'background:#a62f1b;color:#fff;--b:#ffd98f;border-radius:6px;box-shadow:0 0 0 5px #ffd27a','bh':'#ffe3a6','foot':'background:#06172b;color:#dff6f0;--b:#ffd27a'},
+ size=(22.5,13,10.5,17.5),bw=(50,15.5,150),end=rs.morning())
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)

@@ -115,7 +115,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'toon': 'Chango&family=Comic+Neue:wght@700',
         'jerusalem': 'Suez+One&family=David+Libre:wght@700',
         'daniel7': 'Uncial+Antiqua&family=Alegreya:wght@700',
-        'daniel2': 'Cinzel:wght@900&family=Spectral:wght@700'}
+        'daniel2': 'Cinzel:wght@900&family=Spectral:wght@700',
+        'redsea': 'Yeseva+One&family=Mulish:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1160,10 +1161,24 @@ def daniel2():
     b += ''.join(d.L(f'M{x} {y}L{x+q} {y-q*.5:.0f}', '#ffe9b0', 8) for x, y, q in ((960, 1830, 200), (990, 1890, 250), (1000, 1950, 200))) + d.bits(40, (640, 1700, 960, 1990), 9, (12, 30), ('clay', 'iron')) + d.bits(60, (-40, 2030, 1240, 2220), 4, (14, 30), ('clay', 'iron', 'bronze', 'silver', 'gold'))
     return b + f'<g transform="translate(880 1950)">{d.stone(1.75)}</g>'
 
+def card(name, back, paper, ink, eye, title, adr, words, over='', w=(1070, 1010), y=(146, 1166, 1310, 1450)):
+    """The picture of one of the designs of events in Scripture. back: all that lies behind; paper: the square the code stands on; title, adr, words: (font, weight, size, paint, more)."""
+    t = lambda q, x, s, k, n=0: text(600, x, q[2], q[0], q[1], q[3], s, 'text-anchor="middle" ' + (f'textLength="{n}" lengthAdjust="spacingAndGlyphs" ' if n else '') + (q[4] if len(q) > 4 else ''))
+    body = ''.join(f'<rect x="{c*10-.1:.1f}" y="{r*10-.1:.1f}" width="{n*10+.2:.1f}" height="10.2"/>' for r, c, n in runs())
+    b = back + t(title, y[0], 'JESUS KILLS!', 0, w[0]) + paper + place(220, 264, 760, f'<g fill="{ink}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{eye}" d="{cores()}"/>')
+    return b + t(adr, y[1], addr(name), 0) + ''.join(t(words, q, s, 0, w[1]) for q, s in ((y[2], 'REPENT BEFORE'), (y[3], "IT'S TOO LATE!"))) + over
+
+def redsea():
+    import tract_redsea as d
+    b = d.R(-60, -760, 1320, 3000, d.NIGHT) + d.pane(-760, 2240, f'<g transform="translate(-180 -1010) scale(1.74)">{d.cover(2000)}</g>')
+    b = d.R(-60, -760, 1320, 3000, d.NIGHT) + d.pane(-760, 90, f'<g transform="translate(-75 -560) scale(1.5)">{d.cover()}</g>') + d.pane(1500, 2240, d.lin('qb', ((0, d.SEA), (1, d.NIGHT)), 0, 1500, 0, 2240) + d.R(-60, 1500, 1320, 760, 'url(#qb)') + f'<g transform="translate(-160 1470) scale(1.7)">{d.four()}</g>')
+    b += d.R(-60, 0, 1320, 1510, d.DEEP) + ''.join(d.R(x, 0, 1320, 1510, c) for x, c in ()) + f'<g transform="translate(0 0)">{"".join(d.L(f"M-60 {y}q55 -16 110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0t110 0", d.TEAL, 5, chr(111)+"pacity=" + chr(34) + ".5" + chr(34)) for y in range(24, 1500, 46))}</g>'
+    return card('redsea', b, d.R(152, 196, 896, 896, d.AQUA) + d.R(170, 214, 860, 860, '#f6fffb'), '#071f36', '#8a2415', ('Yeseva One', 400, 150, d.FOAM), ('Mulish', 800, 52, '#fff'), ('Yeseva One', 400, 112, d.GOLD))
+
 
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'redsea': redsea}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
