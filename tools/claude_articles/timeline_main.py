@@ -48,7 +48,7 @@ LINE = [
         Mark('The Lord comes', '', P5, lane=1),
         Period('', 1, 'red', href=P5, tops='5'),
         Mark('The battle', '', P5, lane=2),
-        Period('The cleanup', 1, 'gray', '', P5, tops='3', kind='hollow', lane=2),
+        Period('The cleanup', 1, 'gray', '', P5, tops='3', lane=2),   # 75 days: 1,335 less 1,260 (Daniel 12:11-12; Darwin's "Yes" of December 29, 2026)
         Period('The thousand years', 10, 'yellow', '', P5, tops='2323323232'),
         Period('A little time', 1, 'gray', '', P5, tops='3', kind='hollow', lane=1, right=True),
         Mark('Final battle', '', P5, lane=1),
@@ -161,10 +161,11 @@ full('christ-until-now')
 
 # ------------------------------------------------------------------------------------------------------------ V
 H('V', 'The End')
-how('red gray- yellow gray- aqua', 'seven years, and later a thousand years, with times between whose length Scripture does not give (Daniel 9:27; Revelation 20:2-7). Eternity has no end (Revelation 22:5).')
+how('red gray yellow gray- aqua', 'seven years, then seventy-five days, then a thousand years, and after them times whose length Scripture does not give (Daniel 9:27; 12:11-12; Revelation 20:2-7). Eternity has no end (Revelation 22:5).')
 Q(S('1 Corinthians 15:24-26', keep=['Psalm 110:1']))
 P('The last of Daniel\'s seventy sevens, a time of seven years, has not been fulfilled (Daniel 9:27). In the middle of it the man of sin is revealed, and on that day the Lord comes for His own (2 Thessalonians 2:1-4; 1 Thessalonians 4:16-17). After that day there is great '
-  'tribulation for three and a half years (Matthew 24:21; Revelation 13:5). Then He comes with His armies, the beast is thrown into the lake of fire, and Satan is bound (Revelation 19:11-20:3).')
+  'tribulation for three and a half years (Matthew 24:21; Revelation 13:5). Then He comes with His armies, the beast is thrown into the lake of fire, and Satan is bound (Revelation 19:11-20:3). '
+  'Daniel was told of 1,335 days, which is seventy-five more than the tribulation lasts, and when they are over the thousand years begin (Daniel 12:11-12; Revelation 11:3). ' + part('end-times', 'The Timeline Of The End', 'viii-the-cleanup') + ' has more on this.')
 P('By then the earth is broken so badly that men would not know it. Every island has fled, and the mountains are not found (Isaiah 24:19-20; Revelation 16:18-20). So God makes new heavens and a new earth, and on this earth men still build houses and plant '
   'vineyards, and one who dies at a hundred years old dies young (Isaiah 65:17-25). There Christ reigns a thousand years.')
 P('When they are over, Satan is released for a little time, and the nations he gathers are devoured by fire from heaven (Revelation 20:3-10). For seven years their weapons are burned (Ezekiel 39:9-10). The dead are judged before the great white throne, and this time the heavens and the earth are burned up, down to the elements they are '
@@ -173,7 +174,7 @@ table('when', ['How long', 'What happens', 'Where'], [
     ('Half of seven years', 'A covenant is confirmed with many. We may be in this time already.', 'Daniel 9:27'),
     ('One day', 'The man of sin is revealed, and the Lord comes for His own.', '2 Thessalonians 2:1-4'),
     ('42 months', 'The great tribulation.', 'Matthew 24:21; Revelation 13:5'),
-    ('Not given', 'The battle, and the cleanup after it.', 'Matthew 25:31-46; Revelation 19:11-20:3'),
+    ('75 days', 'The battle, and the cleanup after it.', 'Daniel 12:11-12; Matthew 25:31-46; Revelation 19:11-20:3'),
     ('1000 years', 'Christ reigns on the earth, which God has made new.', 'Isaiah 65:17-25; Revelation 20:4-6'),
     ('A little time', 'Satan is released, and there is the final battle.', 'Revelation 20:3, 7-10'),
     ('At least 7 years', 'The weapons are burned, and the land is cleansed.', 'Ezekiel 39:9-16'),
