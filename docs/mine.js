@@ -82,6 +82,9 @@
   // whether a thing shows on the pages: it is in no group, or also the reader's own apart from its groups, or one of its groups is on
   function seen(it, gs = groups()) { const mine = gs.filter(g => inGroup(it, g.id)); return !mine.length || !!it.own || mine.some(g => !g.off); }
   function turn(g, on) { if (!on && cur() && cur().id === g.id) setCur(''); setGroup(g.id, {off: on ? null : 1}); }
+  // whether the reader saved it, and did not get it with a group someone made. got: 1 marks the latter since 2026-12-29; before that
+  // only the id tells: newId() begins with the time it was saved, and the ids in Claude's groups don't
+  const byMe = it => !it.got && /^[a-z0-9]{9,13}$/.test(it.id) && Math.abs(parseInt(it.id.slice(0, 8), 36) - it.t) < 6e4;
   const offName = g => g.off ? t('{0} (off)', g.name) : g.name;
   function setIn(it, id, on) {
     const g = (it.g || []).filter(x => x !== id); if (on) g.push(id);
@@ -338,7 +341,7 @@
     const icon = x.k === 'p' || x.k === 'b' ? `<span class="ic bm">${RIBBON}</span>` : x.c === 'n' ? `<span class="ic nt">${PEN}</span>` : `<span class="ic sw mine-c-${esc(x.c)}"></span>`;
     const what = x.k === 'p' ? 'Whole page' : esc(x.ref || '');
     const names = where && where !== 'pick' && where !== 'gone' ? [] : groups().filter(g => inGroup(x, g.id)).map(g => g.name);
-    const date = `<span class="dt">${[(where === 'gone' ? 'Deleted ' : '') + new Date(where === 'gone' ? more.at : x.t).toLocaleDateString(undefined, {month: 'short', day: 'numeric', year: 'numeric'}), ...names.map(esc)].join(' · ')}</span>`;
+    const date = `<span class="dt">${[(where === 'gone' ? 'Deleted ' : '') + new Date(where === 'gone' ? more.at : x.t).toLocaleDateString(undefined, {month: 'short', day: 'numeric', year: 'numeric'}), ...names.map(esc), ...(where === 'pick' && !byMe(x) ? ['Came with a group'] : [])].join(' · ')}</span>`;
     const inside = `${icon}<span class="tx">${what ? `<span class="rf">${what}</span>` : ''}${x.q ? `<q>${esc(snippet(x.d || x.q.x, 160))}</q>` : ''}${where === 'gone' && x.n ? `<span class="nt">${noteHtml(x.n)}</span>` : x.n ? `<span class="nt">${esc(x.n)}</span>` : ''}${date}</span>`;
     // a note with links in it stands beside the row's own link, since a link can't be inside another
     const place = data => mentioned(x.n).length
@@ -665,6 +668,7 @@
     if (e.target.closest && e.target.closest('.mine-ui')) {
       e.stopPropagation();
       if (e.key === 'Escape') closeCard();
+      if (e.key === 'Enter' && e.target.matches('.mine-home [data-name]') && !e.isComposing) { e.preventDefault(); if (moving.size) moveThem(); return; }
       if (e.key === 'Enter' && e.target.matches('.gnew input') && !e.isComposing) { e.preventDefault(); (e.target.nextElementSibling || e.target.closest('.grp').querySelector('.sv')).click(); return; }
       if (e.key === 'Enter' && (e.metaKey || e.ctrlKey) && card) { const b = card.querySelector('[data-act="savenote"]'); if (b) b.click(); }
       return;
@@ -680,7 +684,7 @@
   // until one has been picked it is the group that new things go into
   const VIEW = 'ghw-mine-view';
   let view = cur() ? cur().id : ''; try { const v = localStorage.getItem(VIEW); if (v === '' || v && groupOf(v)) view = v; } catch (e) {}
-  let kept = view, tab = first(view), form = '', said = '', news = '';      // the kind and the group shown ('' is everything); form: new, rename, delete, send, pick or seen (which groups are on); news is said at the top, said at the bottom; gone (what was deleted) or empty (asking whether to delete it for good)
+  let kept = view, tab = first(view), form = '', said = '', news = '';      // the kind and the group shown ('' is everything); form: new, rename, delete, send, pick, move or seen (which groups are on); news is said at the top, said at the bottom; gone (what was deleted) or empty (asking whether to delete it for good)
   function snippet(s, n) { s = s.replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n).replace(/\s\S*$/, '') + '…' : s; }
   // A file may come from another person, so only what a saved thing is made of is taken from it, each part of the right kind
   const str = (v, n = 20000) => typeof v === 'string' ? v.slice(0, n) : '';
@@ -697,6 +701,7 @@
     if (str(x.n).trim()) it.n = str(x.n, 1e6);
     if (Array.isArray(x.g)) it.g = x.g.filter(okId);
     if (x.own) it.own = 1;
+    if (x.got) it.got = 1;
     return it;
   }
   const cleanGroups = a => (Array.isArray(a) ? a : []).filter(g => g && okId(g.id) && str(g.name).trim()).map(g => ({id: g.id, name: str(g.name, 80).replace(/\s+/g, ' ').trim(), t: +g.t || Date.now(), ...(aboutOf(str(g.about)) && {about: aboutOf(str(g.about))})}));
@@ -705,7 +710,7 @@
   const many = n => `${n} saved thing${n === 1 ? '' : 's'}`;
   // what is shared of a group: its name and what is in it, not its key or the reader's other groups
   function shared(g) {
-    const items = all().filter(x => inGroup(x, g.id)).map(x => { const y = Object.assign({}, x, {g: [g.id]}); delete y.own; delete y.fresh; return y; });
+    const items = all().filter(x => inGroup(x, g.id)).map(x => { const y = Object.assign({}, x, {g: [g.id]}); delete y.own; delete y.got; delete y.fresh; return y; });
     return {site: 'holygods.org', share: 1, saved: new Date().toISOString(), groups: [{id: g.id, name: g.name, t: g.t, ...(g.about && {about: g.about})}], items};
   }
   // a short mark of what is shared, the same whatever order its parts are kept in (a restored backup keeps them in another)
@@ -864,7 +869,7 @@
       // a page has one bookmark: the reader's own goes into the group too
       if (!mine && x.k === 'p') mine = have.find(i => i.k === 'p' && i.u === x.u);
       if (mine) { if (!inGroup(mine, id)) { if (!mine.g) mine.own = 1; mine.g = (mine.g || []).concat(id); add++; } }
-      else { x.g = [id]; delete x.own; have.push(x); byId.set(x.id, x); add++; }
+      else { x.g = [id]; x.got = 1; delete x.own; have.push(x); byId.set(x.id, x); add++; }
     }
     // the description comes along; one that the reader has already written stays
     if (had && g.about && !had.about) { setGroup(had.id, {about: g.about}); longer++; }
@@ -889,6 +894,25 @@
       <p class="priv">What you delete is kept here for ${DAYS} days, only in this browser on this device.</p>`;
     said = '';
   }
+  // moving several things from one group to another at once (Daniel 2026-12-29); the bar stays in view under the list
+  let moving = new Set(), moveTo = '', moveName = '', fromWhere = '';      // the ids picked, the group they go to ('new' for a new one), its name; which notes "Add saved notes" lists
+  function moveBar(g, gs) {
+    const to = gs.filter(x => x !== g), n = moving.size; if (moveTo !== 'new' && !to.some(x => x.id === moveTo)) moveTo = to.length ? '' : 'new';
+    return `<div class="mv"><select data-to aria-label="Move to which group">${[...(to.length ? [['', 'Move to which group?']] : []), ['new', 'New group'], ...to.map(x => [x.id, offName(x)])].map(([v, l]) => `<option value="${esc(v)}"${v === moveTo ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>` +
+      `${moveTo === 'new' ? `<input type="text" data-name maxlength="80" aria-label="Name of the new group" placeholder="Name of the new group" value="${esc(moveName)}" autocomplete="off" enterkeyhint="done">` : ''}` +
+      `<button type="button" class="btn sv" data-act="domove"${n && moveTo ? '' : ' disabled'}>${n ? `Move ${n}` : 'Move'}</button></div>`;
+  }
+  function moveThem() {
+    const from = groupOf(view);
+    if (moveTo === 'new' && !moveName.trim()) { panel.querySelector('[data-name]').focus(); return; }
+    const to = moveTo === 'new' ? addGroup(moveName) : groupOf(moveTo); if (!to || !from) return;
+    if (to.id === from.id) { news = `“${from.name}” is the group they are in. Give the new one another name.`; renderPanel(); return; }
+    let n = 0;
+    const a = all().map(x => { if (moving.has(x.id) && inGroup(x, from.id)) { n++; x.g = [...new Set(x.g.filter(i => i !== from.id).concat(to.id))]; } return x; });
+    if (!save(a)) return;
+    form = moveTo = moveName = ''; moving = new Set(); news = `Moved ${many(n)} to “${to.name}”.`;
+    redraw(); panel.scrollIntoView({block: 'start'});
+  }
   function renderPanel() {
     if (!panel) return;
     if (form === 'gone' || form === 'empty') { renderGone(); return; }
@@ -896,13 +920,14 @@
     const gs = groups(), g = gs.find(x => x.id === view) || null, now = cur(), every = all();
     if (!g) { view = ''; if (form !== 'new' && (form !== 'seen' || !gs.length)) form = ''; }
     if (view !== kept) { kept = view; try { localStorage.setItem(VIEW, view); } catch (e) {} }
-    const pick = form === 'pick', items = g && !pick ? every.filter(x => inGroup(x, g.id)) : every;
+    const pick = form === 'pick', move = form === 'move', from = !pick ? null : fromWhere === 'me' ? byMe : fromWhere === 'none' ? x => !(x.g || []).length : fromWhere ? x => inGroup(x, fromWhere) : null;
+    const items = g && !pick ? every.filter(x => inGroup(x, g.id)) : from ? every.filter(from) : every;
     const kinds = {all: () => true, bm: x => x.k === 'p' || x.k === 'b', hl: x => x.k === 'h' && x.c !== 'n', nt: x => !!x.n};
     const shown = items.filter(kinds[tab]);
     shown.sort((a, b) => b.t - a.t);
     const cnt = k => items.filter(kinds[k]).length;
     const tabs = [['all', 'All'], ['bm', 'Bookmarks'], ['hl', 'Highlights'], ['nt', 'Notes']].map(([k, n]) => `<button type="button" role="tab" aria-selected="${tab === k}" data-tab="${k}">${n} <small>${cnt(k)}</small></button>`).join('');
-    const list = shown.length ? byPage(shown, x => row(x, pick ? 'pick' : view, g && inGroup(x, g.id)))
+    const list = shown.length ? byPage(shown, x => row(x, pick || move ? 'pick' : view, move ? moving.has(x.id) : g && inGroup(x, g.id)))
       : `<p class="empty">${items.length ? 'Nothing here yet.' : g && every.length ? 'This group is empty. ' + (now && now.id === g.id ? 'What you save from now on goes into it.' : '') : 'Select any words in Scripture or an article to highlight them, write a note on them, or bookmark that line. Use the bookmark button above a page\u2019s title to save the whole page.'}</p>`;
     const bar = gs.length ? `<select aria-label="Group">${[['', 'Everything', every.length], ...gs.map(x => [x.id, x.name, every.filter(i => inGroup(i, x.id)).length])].map(([id, n, k]) => `<option value="${esc(id)}"${id === view ? ' selected' : ''}>${esc(n)} (${k}${(gs.find(x => x.id === id) || {}).off ? ', off' : ''})</option>`).join('')}</select>` : '';
     const addFile = '<label class="btn">Add a group file<input type="file" accept="application/json,.json" hidden></label>';
@@ -915,8 +940,9 @@
       : form === 'rename' ? groupForm('namegroup', g, 'Save') + btn('noform', 'Cancel')
       : form === 'delete' ? `<p>Delete the group “${esc(g.name)}”? What is in it stays under Everything, unless you delete its notes too. (Those in another group too, and those you had before you added the group, are kept.)${g.off ? ' What stays shows on the pages again.' : ''}${g.link ? ' It is also taken off the website, and its link stops working.' : ''}</p>${btn('dropgroup', 'Delete group', ' del')}${items.length ? btn('dropall', 'Delete its notes too', ' del') : ''}${btn('noform', 'Keep it')}`
       : form === 'seen' ? `<p>Choose which groups show on the pages. One that is off stays saved here.</p><div class="gl">${gs.map(x => `<button type="button" class="gc" data-seen="${esc(x.id)}" aria-pressed="${!x.off}"><span class="ck">${x.off ? '' : TICK}</span><span>${esc(x.name)}</span></button>`).join('')}</div>${btn('noform', 'Done', ' sv')}`
-      : pick ? `<p>Tap what belongs in “${esc(g.name)}”.</p>${btn('noform', 'Done', ' sv')}`
-      : bar + btn('new', 'New group') + (g ? btn('pick', 'Add saved notes') + (items.length || g.link ? btn('send', 'Share group') : '') + btn('rename', g.about ? 'Edit name or description' : 'Rename or describe') + btn('delete', 'Delete') : (gs.length ? btn('seen', 'Turn groups on or off') : '') + addFile);
+      : pick ? `<p>Tap what belongs in “${esc(g.name)}”.</p><select data-from aria-label="Which notes to show">${[['', 'From everything'], ['me', 'Only what I saved myself'], ['none', 'Only what is in no group'], ...gs.filter(x => x !== g).map(x => [x.id, 'From ' + x.name])].map(([v, n]) => `<option value="${esc(v)}"${v === fromWhere ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select>${btn('noform', 'Done', ' sv')}`
+      : move ? `<p>Tap what you want to move out of “${esc(g.name)}”.</p>${items.some(byMe) && !items.every(byMe) ? btn('moveme', `Pick what I saved myself (${items.filter(byMe).length})`) : ''}${btn('moveall', moving.size === items.length ? 'Pick none' : `Pick all (${items.length})`)}${btn('noform', 'Cancel')}`
+      : bar + btn('new', 'New group') + (g ? btn('pick', 'Add saved notes') + (items.length ? btn('move', 'Move to another group') : '') + (items.length || g.link ? btn('send', 'Share group') : '') + btn('rename', g.about ? 'Edit name or description' : 'Rename or describe') + btn('delete', 'Delete') : (gs.length ? btn('seen', 'Turn groups on or off') : '') + addFile);
     // where new things go, said wherever it matters
     const ln = (act, label) => `<button type="button" class="ln" data-act="${act}">${label}</button>`;
     const lost = gone().length;
@@ -925,7 +951,7 @@
       : g ? `<p class="now">${ln('here', 'Save new notes in this group')}</p>` : '';
     panel.innerHTML = `<h2>My Notes</h2>
       ${news ? `<p class="now news" role="status">${esc(news)}</p>` : ''}<div class="grp">${top}</div>${g && form !== 'rename' ? aboutLine(g) : ''}${g && g.link && !form ? linkLine(g) : ''}${shows}${goes}
-      <div class="tabs" role="tablist">${tabs}</div><div class="list">${list}</div>${lost && !form ? `<p class="now">${ln('gone', `Recently deleted (${lost})`)}</p>` : ''}
+      <div class="tabs" role="tablist">${tabs}</div><div class="list">${list}</div>${move ? moveBar(g, gs) : ''}${lost && !form ? `<p class="now">${ln('gone', `Recently deleted (${lost})`)}</p>` : ''}
       <div class="ft"><button type="button" class="btn" data-act="export"${every.length || gs.length ? '' : ' disabled'}>Download backup</button><label class="btn">Restore backup<input type="file" accept="application/json,.json" hidden></label><span class="msg" aria-live="polite">${esc(said)}</span></div>
       <p class="priv">Your bookmarks, highlights and notes are saved only in this browser on this device. No one else can see them, unless you share a group. To keep them safe or move them to another device, download a backup.</p>`;
     if (!asking) said = news = '';
@@ -939,7 +965,9 @@
     const ug = (act === 'dropgroup' || act === 'dropall') && groupOf(view);
     if (ug && ug.link) { ask(async () => { await unlink(ug); groupAct(act); return news; }); return true; }
     const name = () => panel.querySelector('.gnew input').value, about = () => aboutOf(panel.querySelector('.ga').value);
-    if (['new', 'rename', 'delete', 'pick', 'send', 'seen'].includes(act)) { form = act; if (act === 'pick') tab = 'all'; }
+    if (['new', 'rename', 'delete', 'pick', 'send', 'seen', 'move'].includes(act)) { form = act; if (act === 'pick' || act === 'move') tab = 'all'; if (act === 'pick') fromWhere = ''; if (act === 'move') { moving = new Set(); moveTo = moveName = ''; } }
+    else if (act === 'moveme' || act === 'moveall') { const a = all().filter(x => inGroup(x, view)), b = act === 'moveme' ? a.filter(byMe) : moving.size === a.length ? [] : a; moving = new Set(b.map(x => x.id)); }
+    else if (act === 'domove') { moveThem(); return true; }
     else if (act === 'gone' || act === 'empty') form = act;
     else if (act === 'emptybin') { setBin([]); hideUndo(); }
     else if (act === 'noform') form = '';
@@ -983,7 +1011,7 @@
     if (sn) { const g = groupOf(sn.dataset.seen); if (g) turn(g, g.off); redraw(); const again = panel.querySelector(`[data-seen="${CSS.escape(sn.dataset.seen)}"]`); if (again) again.focus({preventScroll: true}); return; }
     const pk = t.closest('[data-pick]');
     if (pk) {
-      const id = pk.dataset.pick, it = all().find(x => x.id === id); if (it) setIn(it, view, !inGroup(it, view));
+      const id = pk.dataset.pick, it = all().find(x => x.id === id); if (form === 'move') { if (!moving.delete(id)) moving.add(id); } else if (it) setIn(it, view, !inGroup(it, view));
       renderPanel(); const again = panel.querySelector(`[data-pick="${CSS.escape(id)}"]`); if (again) again.focus({preventScroll: true}); return;
     }
     // in a group, × takes the thing out of that group and never deletes it
@@ -998,7 +1026,10 @@
       download(blob, 'holygods-my-notes-' + new Date().toISOString().slice(0, 10) + '.json');
     }
   });
+  document.addEventListener('input', e => { if (panel && e.target.matches('.mine-home [data-name]')) moveName = e.target.value; });
   document.addEventListener('change', e => {
+    if (panel && e.target.matches('.mine-home [data-from]')) { fromWhere = e.target.value; renderPanel(); panel.querySelector('[data-from]').focus({preventScroll: true}); return; }
+    if (panel && e.target.matches('.mine-home [data-to]')) { moveTo = e.target.value; renderPanel(); panel.querySelector(moveTo === 'new' ? '[data-name]' : '[data-to]').focus({preventScroll: true}); return; }
     if (panel && e.target.matches('.mine-home .grp select')) { view = e.target.value; renderPanel(); panel.querySelector('.grp select').focus({preventScroll: true}); return; }
     if (!panel || !e.target.matches('.mine-home input[type=file]')) return;
     const f = e.target.files[0]; if (!f) return;
@@ -1072,7 +1103,9 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-home .grp{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:14px}
 .mine-home .cp{position:relative}.mine-home .cp .pb-tip{right:0}.mine-home .about-g{margin:10px auto 0;max-width:34em;text-align:center;text-wrap:pretty;overflow-wrap:anywhere}.mine-home .ga{flex:1 1 100%;padding:8px 10px;border:1px solid var(--rule);border-radius:var(--r);background:light-dark(#fff,var(--bg));color:var(--ink);font:16px/1.4 var(--ui);resize:vertical}
 .mine-home .lk{display:flex;flex:1 1 100%;justify-content:center;align-items:center;gap:2px;margin:10px 0 0;font-size:15px}.mine-home .grp .lk{margin:0}.mine-home .lk a{overflow-wrap:anywhere}.mine-home .lk .pb svg{width:24px;height:24px}
-.mine-home .grp .btn:disabled{opacity:.5}.mine-home .grp .or{margin-top:8px;color:var(--mute);font-size:15px}
+.mine-home :is(.grp,.mv) .btn:disabled{opacity:.5}
+.mine-home .mv{position:sticky;bottom:0;z-index:4;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:10px 0 calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--rule)}.mine-home .mv select{flex:0 1 300px;min-width:0}.mine-home .mv input{flex:1 1 200px;max-width:420px;height:40px;padding:0 10px;border:1px solid var(--rule);border-radius:var(--r);background:light-dark(#fff,var(--bg));color:var(--ink);font:16px/1.4 var(--ui)}
+.mine-home .grp .or{margin-top:8px;color:var(--mute);font-size:15px}
 .mine-home .grp .btn{min-height:40px;font-size:15px}.mine-home .grp>p{flex:1 1 100%;margin:0;text-align:center;overflow-wrap:anywhere}
 .mine-home select{flex:0 1 auto;max-width:100%;height:40px;padding:0 8px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink);font:600 16px/1.3 var(--ui);text-overflow:ellipsis}
 .mine-home .now{margin:10px 0 0;text-align:center;font-size:15px;color:var(--mute);overflow-wrap:anywhere}

@@ -49,7 +49,7 @@ Until December 2026 every chapter was a `#` address on the home page (`https://h
 What the pages do in the browser: `app.js` runs a chapter (footnotes, marking the verse in the address, hiding numbers),
 `search.js` and `near.js` the search page (see "Search"), `refs.js` reads references and old addresses, `share.js` makes links
 to selected words, and `mine.js` is My Notes. A reader's notes, highlights and bookmarks can be kept in named groups (Daniel
-2026-12-27): while a group is chosen, everything saved goes into it. A group can have a short description (`about`). A group can be turned off, and then doesn't show on the pages (`off`). One group can be sent to someone as a file and added to their own notes, or put on
+2026-12-27): while a group is chosen, everything saved goes into it. A group can have a short description (`about`). A group can be turned off, and then doesn't show on the pages (`off`). Several things can be moved from one group to another at once. One group can be sent to someone as a file and added to their own notes, or put on
 the website and opened by a link (`holygods.org/notes/<id>`, kept by `worker/index.js`, which also
 draws the link's preview card, a Bible with the group's name on a sticky note: `worker/card.js`, `tools/note_card.py`; Daniel can remove any at `/admin/groups`). A group can be one of questions, with an answer box under each and a "Send answers" button; only we can make one, and the answers are kept by the Worker and shown only at `/admin/groups` or with our key (`answers` in `worker/index.js`). How they are stored is at the top of `mine.js`. Passages mentioned in a note are links (`mentions` in `refs.js`).
 
