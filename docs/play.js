@@ -5,9 +5,10 @@
 // followed, as if there had been no button. Written in old-style JavaScript, so that old browsers get as far as asking.
 // A longer clip, with the talk around a quote (Daniel 2026-12-28), says how long it is: data-len="48" is its seconds. When it
 // has other quotes of the page in it, those have no button: data-in="audio/its-words.mp3" names the clip they are heard in,
-// data-at="12.3 15.2" is where in it (also on the clip's own link), and the button says how many quotes it has. Each quote
-// is marked in the text while it is being said. A quote with no button says "in the clip above" when the reader could miss that:
-// in a block quote, and under another heading than the clip's button (then the note names that section and links to it).
+// data-at="12.3 15.2" is where in it (also on the clip's own link). Each quote is marked in the text while it is being said.
+// A quote with no button says "in the clip above" when the reader could miss that: in a block quote, and under another heading
+// than the clip's button (then the note names that section and links to it). The button itself only says the time, not how many
+// quotes the clip has (Daniel 2026-12-29).
 (function () {
   var links = document.querySelectorAll('a[data-clip]'), KEY = 'ghw-noclips', off = false, au;
   try { off = !!sessionStorage.getItem(KEY); } catch (e) {}
@@ -42,16 +43,16 @@
     (parts[clip] = parts[clip] || []).push([a.closest('blockquote') && a.closest('p') || a, +at[0], +at[1]]);
   });
   function saying(clip, t) { each(parts[clip] || [], function (p) { p[0].classList.toggle('saying', t >= p[1] - .15 && t < p[2] + .15); }); }
-  function about(a) {                     // what a longer clip is: "0:48, 3 quotes"
-    var n = +a.getAttribute('data-len'), q = (parts[a.getAttribute('data-clip')] || []).length;
-    return n ? Math.floor(n / 60) + ':' + ('0' + n % 60).slice(-2) + (q > 1 ? ', ' + q + ' quotes' : '') : '';
+  function time(a) {                      // how long a longer clip is: "0:48"
+    var n = +a.getAttribute('data-len');
+    return n ? Math.floor(n / 60) + ':' + ('0' + n % 60).slice(-2) : '';
   }
   var now = null, timer = 0, frame = 0;   // the button whose clip is loaded, the wait for its start, the ring's next step
 
   function face(b, state) {               // '', 'wait' or 'play'
     b.className = state;
     b.querySelector('.sign').setAttribute('d', state === 'play' ? PAUSE : PLAY);
-    var more = b.clipAbout ? ' (' + b.clipAbout + ', with what was said around ' + (/quotes/.test(b.clipAbout) ? 'them)' : 'it)') : '';
+    var more = b.clipTime ? ' (' + b.clipTime + ', with what was said around it)' : '';
     b.setAttribute('aria-label', (state ? 'Pause this clip' : 'Play this clip') + more);
     b.title = state ? 'Pause' : 'Play here' + more;
   }
@@ -95,19 +96,19 @@
     var box = document.createElement('span'), b = document.createElement('button'), before = a.previousSibling;
     box.className = 'clip'; b.type = 'button'; b.clipLink = a;
     b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle class="disc" cx="12" cy="12" r="11"/><path class="sign"/><circle class="ring" cx="12" cy="12" r="11" pathLength="100"/></svg>';
-    b.clipAbout = about(a);
-    if (b.clipAbout) { b.appendChild(document.createTextNode(b.clipAbout)); }
+    b.clipTime = time(a);
+    if (b.clipTime) b.appendChild(document.createTextNode(b.clipTime));
     face(b, ''); ring(b, 0);
     b.addEventListener('click', function () { press(b); });
     box.appendChild(b);
     // a block quote's link is its source, at the end: the button goes to the start, before the words (Daniel 2026-12-27)
     var para = a.closest('blockquote') && a.closest('p,blockquote');
-    if (para && para.querySelectorAll('a[data-clip]').length === 1) { box.className = b.clipAbout ? 'clip first long' : 'clip first'; para.insertBefore(box, para.firstChild); }
+    if (para && para.querySelectorAll('a[data-clip]').length === 1) { box.className = b.clipTime ? 'clip first long' : 'clip first'; para.insertBefore(box, para.firstChild); }
     else {
       // before the quotation mark, and never parted from it at the end of a line
       if (before && before.nodeType === 3 && /["\u201c]$/.test(before.data)) box.appendChild(before.splitText(before.data.length - 1));
       a.parentNode.insertBefore(box, a);
-      if (b.clipAbout) box.className = 'clip long';
+      if (b.clipTime) box.className = 'clip long';
       if (!/\s/.test(a.textContent)) box.appendChild(a);   // a one-word link ("listen") stays on the button's line
     }
     // a link that is only the clip itself plays it here too; a link to the source still goes there
