@@ -87,7 +87,7 @@ NOTES = {
         names('Some names are translated, like “House of God” for Bethel ({12:8}) and “Two Camps” for Mahanaim ({32:2}).'),
         ('Years.',
          'From the ages in the text, the footnotes count years since creation (SC), after the flood (AF), and before Christ in lunar '
-         'years (BCL). Creation is 4258 BCL ({1:1}), and the flood is 1656 SC ({7:11}). “Because there are no specifics in the text '
+         'years (BCL). Creation is 4260 BCL ({1:1}), and the flood is 1656 SC ({7:11}). “Because there are no specifics in the text '
          'regarding what time of year is indicated, these numbers may not be accurate.”'),
         same('The word for “perfect” at {6:9}, for example, is “whole” in {Leviticus 3:9!}.'),
         NUMBERS,
@@ -104,7 +104,7 @@ NOTES = {
         names('Moses appears to mean “drawn out one” ({2:10}). Some names are translated, like “Bitterness” for Marah ({15:23}), and “Test” '
               'and “Contention” for Massah and Meribah ({17:7}).'),
         ('Years.',
-         'The footnote at {2:2} puts the birth of Moses in 2718 SC (years since creation), 1062 AF (after the flood), and 1540 BCL '
+         'The footnote at {2:2} puts the birth of Moses in 2718 SC (years since creation), 1062 AF (after the flood), and 1542 BCL '
          '(before Christ, in lunar years). “Because there are no specifics in the text regarding what time of year is indicated, these '
          'numbers may not be accurate.”'),
         same('The word for “destroyed” at {22:20}, for example, is “devotes” in {Leviticus 27:28}.'),
