@@ -55,7 +55,7 @@ P('And peace is exactly what Christ gives His own: ' + sq('Peace I leave to you.
 H('VI', '"Not Everything He Said Was Right"')
 P('When Peterson brings Paul\'s words about the man and the woman, Pacatte says of the apostle,')
 Q(fs('But not everything he said was right.', 'Rose Pacatte'))
-P('and, ' + fq('I think that our understanding of Christian teaching has grown from those initial words on a page.') + ' She says the Scripture is true and ' + fq('some of it really happened') + ', and she will not say ' + fq('whether or not God took a rib from Adam to make a woman') + '. But Paul wrote, ' + sq('let him acknowledge the things which I write to you, that they are the lord\'s commandments', '1 Corinthians', 14, 37) + '. ' + sq('Every writing is God-breathed', '2 Timothy', 3, 16) + ', and ' + sq('The sum of your word is truth', 'Psalms', 119, 160) + '. The rib is written as plainly as anything:')
+P('and, ' + fq('I think that our understanding of Christian teaching has grown from those initial words on a page.') + ' She says the Scripture is true and ' + fq('some of it really happened') + ', and she will not say ' + fq('whether or not God took a rib from Adam to make a woman') + '. But Paul wrote, ' + sq('let him acknowledge the things which I write to you, that they are the lord\'s commandments', '1 Corinthians', 14, 37) + '. ' + sq('Every writing is God-breathed', '2 Timothy', 3, 16) + ', and ' + sq('The head of your word is truth', 'Psalms', 119, 160) + '. The rib is written as plainly as anything:')
 Q(S('Genesis', 2, 21, 22))
 P('And God wrote the days of creation with His own finger:')
 Q(darwin('Exodus', 20, 11))

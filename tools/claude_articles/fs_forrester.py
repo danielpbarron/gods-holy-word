@@ -29,7 +29,7 @@ Q(darwin('John', 6, 44))
 P('and the Scripture says,')
 Q(darwin('Romans', 9, 16))
 P('Those who receive Christ "were born not of blood, nor of the will of the flesh, nor of the will of man, but of God" (' + r('John', 1, 13) + '). '
-  'Forrester says she ' + fq('received Jesus Christ as my Savior as a child') + ', and so she speaks of salvation as something she did. But faith itself is given: ' + sq('this not out of yourselves; the gift is God\'s', 'Ephesians', 2, 8) + '. See <a href="../../atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend">Calvinism &amp; Arminianism, Neither Are In The Truth, section I</a>.')
+  'Forrester says she ' + fq('received Jesus Christ as my Savior as a child') + ', and so she speaks of salvation as something she did. But faith itself is given: ' + sq('this not from yourselves. It is the gift of God', 'Ephesians', 2, 8) + '. See <a href="../../atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend">Calvinism &amp; Arminianism, Neither Are In The Truth, section I</a>.')
 
 H('III', '"Hate Is Not A Christian Value"')
 P('Forrester wears a shirt that reads, in her words, ' + fq('hate is not a Christian value.', 'hate is not a Christian value.') + ' She means it of everything: ' + fq('All forms of hate against all forms of people.') + ' And she says,')

@@ -24,8 +24,8 @@ DENY = own('The show\'s transcript has "to make sure you know this to deny this 
 Q(say('T9', 'The same thing happens to you that happens to animals. You have the same type of soul as animals. God specifically is testing to make sure you know this. To deny this is a sin.' + DENY,
       words=('The same thing happens to you', 'know this to deny this as a sin')))
 P('He begins to read at Ecclesiastes 3:18. Here is the passage, with the verse that comes before it:')
-Q(S('Ecclesiastes 3:17-21', keep=['The Masoretic pointing reads']))
-P('Solomon says that a man dies as a beast dies, that both of them have breath, and that both go back to the dust. That is so. But right before he says it, he says that "the Gods will judge the righteous and the wicked." He does not say that the beasts will be. And he says that the spirit of man "goes upward." Malcolm Collins tells his listeners the opposite, and says that Solomon is the one who says it:')
+Q(S('Ecclesiastes 3:17-21', keep=['So Darwin words this verse in God In The Feminine', 'So Darwin words this verse in Douay-Rheims']))
+P('Solomon says that a man dies as a beast dies, that both of them have breath, and that both go back to the dust. That is so. But right before he says it, he says that "the Gods will judge the righteous and the wicked." He does not say that the beasts will be. And he says that the spirit of man "ascends up." Malcolm Collins tells his listeners the opposite, and says that Solomon is the one who says it:')
 Q(say('T9', 'we’re told in Ecclesiastes very explicitly that if anyone tells you that an animal soul goes down and a human soul goes up, they are lying to you.',
       words=('told in Ecclesiastes very explicitly', 'they are lying to you')))
 P('Solomon ends the book this way:')
@@ -103,7 +103,7 @@ P('As to the first, Joshua does not call it a parable. He says, "There was a cer
 P('He explains the second in another episode: ' + inl('muslim', 'it would say Sheol if it meant like the real Jewish hell, right? But it didn’t. It said Hades.', words=('it would say Sheol if it meant', 'It said Hades')) + ' But Luke wrote in Greek, and Hades is the Greek word for Sheol. David wrote, "you will not leave my soul to sheol" (Psalm 16:10), and when Peter quotes him, Luke writes, "you will not forsake my soul into Hades" (Acts 2:27). If the word makes Luke 16 a story about Greek gods, then it does the same to the psalm. Joshua says it in other places where He is telling no story. Capernaum "will be brought down to Hades" (Matthew 11:23). The gates of Hades shall not prevail against His assembly (Matthew 16:18). And when He had risen from the dead, He said, "I have the keys of the death and of the Hades" (Revelation 1:18).') 
 P('Nor were the dead silent in the Sheol of the Jews. Isaiah tells the king of Babylon what will happen when he dies:')
 Q(S('Isaiah 14:9-10', keep=['רְפָאִים']))
-P('Ezekiel says the same of Pharaoh: "The strong among the mighty shall speak to him out of the midst of sheol" (Ezekiel 32:21). Neither of these men learned it from the Greeks.')
+P('Ezekiel says the same of Pharaoh: "The gods of mighty ones shall speak to him out of the midst of sheol" (Ezekiel 32:21). Neither of these men learned it from the Greeks.')
 P('What does he say, then, that Joshua was doing when He told this to the Pharisees?')
 Q(say('T9', 'So, he used an alternate afterlife, I think, assuming that people would know that the afterlife wasn’t real',
       words=('So, he used an alternate afterlife', 'people would know that the afterlife')))
