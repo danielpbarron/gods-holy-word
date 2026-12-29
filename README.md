@@ -126,6 +126,14 @@ Edit `docs/translations/index.html` by hand when a translation is started, finis
 The site's features and who suggested each (Daniel 2026-12-27). Edit `docs/thanks/index.html` by hand: when a feature is added,
 add a line with the person who suggested it, with `class="other"` when that is not Daniel, so that it stands out. Only the About page links to it.
 
+## Scripture read aloud, the plan (`voices/`)
+
+An unlisted page for the believers Daniel wants to ask before anything is recorded (Daniel 2026-12-29): what the recording is to be,
+what he has chosen so far, and passages to read for the three things that are still open. Nothing links to it, and it is not in the
+sitemap or the search; it has a link preview, because he sends the address by hand. Its words and passages are in the project's
+`speakers/work/examples/` folder: `python3 build_site.py <this folder>` there writes `docs/voices/index.html` again, then
+`tools/cachebust.py` and `tools/link_previews.py --only voices` as always.
+
 ## Spanish (`espanol/`)
 
 The books in Spanish (Daniel 2026-12-25: Genesis and John; 2026-12-27: all the others, each when it is finished), Claude's

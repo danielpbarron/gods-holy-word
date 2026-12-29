@@ -49,6 +49,7 @@ EXTRA = ['home/index.html', 'english/index.html', 'about/index.html'] + [
 # Pages that are shared by hand but linked from nowhere yet: the Spanish pages (Daniel 2026-12-26: a link he pasted had no
 # preview) and the tract designs (tools/tracts.py; shared by QR code, their list linked from About). They get a picture and tags like any public page, and stay out of pages(), so out of the sitemap.
 UNLINKED = ['espanol', 'tract', 'tracts', 'thanks',
+            'voices',      # the plan to have Scripture read aloud, for the believers Daniel sends it to (2026-12-29)
             # From Creation To Eternity and its five parts, until Daniel puts them on the Articles list
             'claude/timeline', 'claude/creation-to-babel', 'claude/abram-to-joshua', 'claude/judges-to-christ', 'claude/christ-until-now', 'claude/end-times']
 # Claude's articles taken off the Articles list until Daniel has checked them (articles_index.py) keep their pictures too.
