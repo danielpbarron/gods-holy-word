@@ -130,7 +130,9 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'samson': 'Caesar+Dressing&family=Cardo:wght@700',
         'assyria': 'Forum&family=Sorts+Mill+Goudy',
         'furnace': 'Oxanium:wght@800&family=Exo+2:wght@400;700',
-        'bones': 'Oswald:wght@700&family=Roboto+Condensed:wght@400;700'}
+        'bones': 'Oswald:wght@700&family=Roboto+Condensed:wght@400;700',
+        'jonah': 'IM+Fell+DW+Pica+SC&family=IM+Fell+DW+Pica',
+        'crucifixion': 'Cormorant+SC:wght@700&family=EB+Garamond:wght@400;700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1305,9 +1307,29 @@ def bones():
     return card('bones', b, d.R(140, 184, 920, 920, '#b9d6e4') + d.R(154, 198, 892, 892, '#f4fbfd'), d.DEEP, '#0f4260', ('Oswald', 700, 158, d.WHITE), ('Roboto Condensed', 700, 62, d.WHITE), ('Oswald', 700, 124, d.WHITE), y=(144, 1172, 1312, 1448))
 
 
+def jonah():
+    import tract_jonah as d
+    b = d.chart(-60, 1260, -760, 2240, 3) + d.rhumbs(600, -380, 32, 2600, .05, .24) + d.pane(-760, 14, d.put(d.cloud(1.5), 150, -640, 1) + d.put(d.cloud(1.4), 1060, -650, 1) + d.blast(260, -690, 300, 1, 3) + d.storm('qj1', -330, 1.5, '#c4d5bd', -80, 1280, 4) + d.turn(d.ship(), 560, -270, -10, 1.62) + d.storm('qj2', -160, 1.6, d.SEA, -80, 1280, 5) + d.turn(d.dove(), 1010, -190, 60, 1.5) + d.storm('qj3', -40, 1.5, '#8fb5a6', -80, 1280, 6))
+    b += d.R(-60, 12, 1320, 1500, d.PAPER) + d.chart(-60, 1260, 12, 1510, 6) + d.rhumbs(600, 640, 32, 1500, .05, .2)
+    b += d.pane(1504, 2240, d.R(-60, 1504, 1320, 740, d.DEEP) + d.rippled(-60, 1260, 1520, 2110, 7, 130, .5) + d.turn(d.great_fish(), 610, 1826, -8, 1.96) + d.storm('qj6', 2090, 1.5, d.SEA, -80, 1280, 9, low=2300))
+    b += d.border(1488, 30, -60, 1260, 60) + d.border(2, 30, -60, 1260, 60)
+    t = f'stroke="{d.PAPER}" stroke-width="10" paint-order="stroke"'
+    return card('jonah', b, d.R(140, 184, 920, 920, d.INK) + d.R(147, 191, 906, 906, d.OCHRE) + d.R(158, 202, 884, 884, d.INK) + d.R(163, 207, 874, 874, '#fbf4e0'), '#2b190d', '#8f2d18', ('IM Fell DW Pica SC', 400, 168, '#8f2d18', t), ('IM Fell DW Pica', 400, 66, d.INK, t), ('IM Fell DW Pica SC', 400, 134, '#8f2d18', t), y=(154, 1166, 1304, 1440))
+
+
+def crucifixion():
+    import tract_crucifixion as d
+    b = d.pats() + d.cloth(d.NIGHT, -60, 1260, -760, 2240)
+    c = d.curtain('qxc', -760, 20, -60, 1260, (-60,), 1.16, 580).replace('translate(300 ', 'translate(300 ')
+    b += d.pane(-760, 16, d.cloth(d.VIOLET, -60, 1260, -760, 20) + f'<defs><g id="qxc">{d.cherub()}</g></defs>' + ''.join(f'<use href="#qxc" transform="translate({x} -64) scale(1.16)"/>' for x in (286, 914, -250, 1450)) + d.turn(d.stripes(0, -60, 1260), 0, -718, 0, 1) + d.turn(d.stripes(0, -60, 1260), 0, -34, 0, 1) + d.R(-60, -760, 1320, 780, 'url(#xf)') + d.split('qx1', -770, 24, 60, 130, 4, 600, 15))
+    b += d.R(-60, 12, 1320, 1500, d.DARK) + d.R(-60, 12, 1320, 1500, 'url(#xw)')
+    b += d.pane(1504, 2240, d.cloth('#3a3346', -60, 1260, 1504, 2240) + d.P('#ffe7a6', 'M470 2060H730L860 2240H340Z') + d.cloth(d.VIOLET, -60, 1260, 1504, 2060) + ''.join(f'<use href="#qxc" transform="translate({x} 1956) scale(1.02)"/>' for x in (286, 914, -250, 1450)) + d.turn(d.stripes(0, -60, 1260), 0, 1512, 0, 1) + d.band(1976, 40, 'xG', -60, 1260) + d.stripes(2022, -60, 1260) + d.R(-60, 1504, 1320, 556, 'url(#xf)') + ''.join(d.L(''.join(f'M{x} 2060v{44+(x*7)%13}' for x in range(-60 + 11 * j, 1260, 44)), k, 5) for j, k in enumerate(('#4a48b4', '#c32a3e', '#8a3f94', '#e8dcc0'))) + d.split('qx2', 1496, 2108, 150, 210, 9, 600, 15))
+    return card('crucifixion', b, d.R(140, 184, 920, 920, 'url(#xG)') + d.R(152, 196, 896, 896, d.SCARLET) + d.R(163, 207, 874, 874, '#faf3e3'), '#2a1030', '#8c1526', ('Cormorant SC', 700, 172, '#ffe7a6'), ('EB Garamond', 700, 62, '#f1e6cf'), ('Cormorant SC', 700, 136, '#ffe7a6'), y=(150, 1170, 1312, 1450))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent, 'jericho': jericho, 'sunstill': sunstill, 'samson': samson, 'assyria': assyria, 'furnace': furnace, 'bones': bones}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent, 'jericho': jericho, 'sunstill': sunstill, 'samson': samson, 'assyria': assyria, 'furnace': furnace, 'bones': bones, 'jonah': jonah, 'crucifixion': crucifixion}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
