@@ -33,7 +33,7 @@ Q(darwin('Romans', 1, 26, 27))
 P('"Do not be deceived. Neither sexually immoral ones, nor idolaters, nor adulterers, nor soft ones, nor men who lie with males ... will inherit God\'s kingdom" (' + r('1 Corinthians', 6, 9, '1 Corinthians 6:9-10') + '). God does change men from this: "And these things some of you were. But you were washed" (' + r('1 Corinthians', 6, 11) + '). And an overseer must be "a one-woman man" (quoted at the top), so a man who lies with males is no pastor of God\'s. See ' + HOMO + '.')
 
 H('IV', '"If We Accept Christ Back Into Our Hearts"')
-P('Asked whether a man can overcome his fallen state, Thomas says, ' + fq('It is possible to overcome that fallen state if we accept Christ back into our hearts.') + ' But Christ was never in the heart of a fallen man to be accepted back, and no man comes by his own accepting:')
+P('Asked whether a man can overcome his fallen state, Thomas says, ' + fq('It is possible to overcome that fallen state if we accept Christ back into our hearts.') + ' But a man who was never saved is ' + sq('without Christ', 'Ephesians', 2, 12) + ', so he has no Christ to accept back,' + fn('A saved man may wander from the truth and be turned back: ' + sq('Brethren, if anyone among you wanders from the truth, and someone turns him back', 'James', 5, 19, 20) + '. That is different from ' + sq('sinning willfully after receiving the full knowledge of the truth', 'Hebrews', 10, 26) + '.') + ' and no man comes by his own accepting:')
 Q(S('John', 6, 44))
 
 H('V', 'Conclusion')
