@@ -265,7 +265,7 @@ P('GodLogic has seen this. In December 2024 he was arguing with someone who hold
 Q(gq('the flesh did not come down from heaven, right? Okay. So the I who came down from heaven is not in flesh yet. Yet he says he\'s gonna do, not his own will, but the will of him who sent him.', 'own-will-before-flesh'))
 P('He is wrong that the Son was not yet a Man (section I above), but the rest is right, and it takes away his human will and his divine will together. The One who came down out of heaven already had His own will, and already came to do Another\'s. '
   'So "not my will" needs no second will and no second mind. There is one Son, who says "I," and there is His Father, who is greater than He is. ' + sq('I do not seek my will, but the will of the father who sent me', 'John', 5, 30) + '.')
-P('The teaching of two wills in Christ is nowhere in the apostles\' writings. It was decreed by a council at Constantinople in 681, and GodLogic himself speaks of how such things were settled in "the councils."')
+P('The teaching of two wills in Christ is nowhere in the apostles\' writings. It was decreed by a council at Constantinople in 681, and when GodLogic explains Christ\'s two minds, he himself looks to how the word was used "in the councils."')
 Q(S('Colossians', 2, 8))
 
 H('X', 'The Father Worships No One')
