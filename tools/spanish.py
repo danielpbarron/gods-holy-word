@@ -43,7 +43,7 @@ NAMES = {
     'joshua': 'Josué', 'judges': 'Jueces', 'ruth': 'Rut', '1-samuel': '1 Samuel', '2-samuel': '2 Samuel', '1-kings': '1 Reyes',
     '2-kings': '2 Reyes', '1-chronicles': '1 Crónicas', '2-chronicles': '2 Crónicas', 'ezra': 'Esdras', 'nehemiah': 'Nehemías',
     'esther': 'Ester', 'job': 'Job', 'psalms': 'Salmos', 'proverbs': 'Proverbios', 'ecclesiastes': 'Eclesiastés',
-    'song-of-songs': 'Cantares', 'isaiah': 'Isaías', 'jeremiah': 'Jeremías', 'lamentations': 'Lamentaciones', 'ezekiel': 'Ezequiel',
+    'song-of-songs': 'Cantar de los Cantares', 'isaiah': 'Isaías', 'jeremiah': 'Jeremías', 'lamentations': 'Lamentaciones', 'ezekiel': 'Ezequiel',
     'daniel': 'Daniel', 'hosea': 'Oseas', 'joel': 'Joel', 'amos': 'Amós', 'obadiah': 'Abdías', 'jonah': 'Jonás', 'micah': 'Miqueas',
     'nahum': 'Nahúm', 'habakkuk': 'Habacuc', 'zephaniah': 'Sofonías', 'haggai': 'Hageo', 'zechariah': 'Zacarías',
     'malachi': 'Malaquías', 'matthew': 'Mateo', 'mark': 'Marcos', 'luke': 'Lucas', 'john': 'Juan', 'acts': 'Hechos',
@@ -61,13 +61,13 @@ OURS = {s for s, *_ in BOOKS}
 LIST_SUB = {
     'judges': 'Los que juzgaron', 'ruth': 'En los días del juzgar de los jueces', '1-samuel': 'Reinos, primero', '2-samuel': 'Reinos, segundo',
     '1-kings': 'Reinos, tercero', '2-kings': 'Reinos, cuarto', '1-chronicles': 'Asuntos de los días', '2-chronicles': 'Asuntos de los días',
-    'ezra': 'En el año uno de Ciro', 'nehemiah': 'Palabras de Nehemías', 'esther': 'En los días de Asuero',
-    'job': 'Hubo un hombre en la tierra de Uz', 'psalms': 'Alabanzas', 'proverbs': 'Proverbios de Salomón',
+    'ezra': 'En el primer año de Ciro', 'nehemiah': 'Palabras de Nehemías', 'esther': 'En los días de Asuero',
+    'job': 'Había un hombre en la tierra de Uz', 'psalms': 'Alabanzas', 'proverbs': 'Proverbios de Salomón',
     'ecclesiastes': 'Palabras del Predicador', 'song-of-songs': 'Que es de Salomón', 'isaiah': 'La visión de Isaías',
-    'jeremiah': 'Palabras de Jeremías', 'lamentations': 'Cómo', 'ezekiel': 'Visiones de Dioses', 'daniel': 'En Babilonia',
-    'hosea': 'Toma una mujer de fornicaciones', 'joel': 'Oíd esto, ancianos', 'amos': 'Entre los pastores de Tecoa',
+    'jeremiah': 'Palabras de Jeremías', 'lamentations': 'Cómo', 'ezekiel': 'Visiones de Dioses', 'daniel': 'En Babel',
+    'hosea': 'Toma una mujer de fornicaciones', 'joel': 'Oíd esto, ancianos', 'amos': 'Entre los criadores de ovejas de Tecoa',
     'obadiah': 'La visión de Abdías', 'jonah': 'Levántate, ve a Nínive', 'micah': 'Oíd, pueblos todos', 'nahum': 'La carga de Nínive',
-    'habakkuk': 'La carga que vio Habacuc', 'zephaniah': 'Cercano está el día de Yehvah', 'haggai': 'Edificad la casa',
+    'habakkuk': 'La carga que vio Habacuc', 'zephaniah': 'El día de Yehvah está cerca', 'haggai': 'Edificad la casa',
     'zechariah': 'Volveos a mí', 'malachi': 'Mi mensajero', 'romans': 'A Romanos', '1-corinthians': 'A Corintios, primera',
     '2-corinthians': 'A Corintios, segunda', 'galatians': 'A Gálatas', 'ephesians': 'A Efesios', 'philippians': 'A Filipenses',
     'colossians': 'A Colosenses', '1-thessalonians': 'A Tesalonicenses, primera', '2-thessalonians': 'A Tesalonicenses, segunda',
@@ -83,7 +83,7 @@ def slug(name):
     return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', name).encode('ascii', 'ignore').decode().lower()).strip('-')
 
 
-SLUG = {s: slug(es) for s, es in NAMES.items()}
+SLUG = {s: slug(es) for s, es in NAMES.items()} | {'song-of-songs': 'cantares'}      # cited as «Cantares 5:2»
 esc = pages.esc
 
 LABEL = ('<div class="claude-label">Traducción al español hecha por Claude, que sigue la traducción al inglés de Darwin Fish, '
