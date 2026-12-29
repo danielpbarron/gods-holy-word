@@ -216,6 +216,15 @@ can play the clip, and follows the link when a clip doesn't start. So nobody see
 - `tools/play_clips.py` (run by `tools/cachebust.py`) marks the links. Links to a clip itself (`href="audio/..."`) are marked as they
   are. Links to the show are looked up in `tools/claude_articles/play_clips.json` by address and by the words quoted, so **a changed or
   new quote needs a line there and a clip in the article's `audio/` folder**; until then it keeps its plain link, and the tool prints it.
+- **What a clip holds** (Daniel 2026-12-28: "some of the audio clips don't prove our point because they lack the context to
+  understand what the speaker means. but i don't want the clips to repeat what other clips have already said"). A quote that is
+  clear by itself has a clip of its own words only. Otherwise the clip ("...-context.mp3") starts at the question he was answering, or
+  where his thought begins, and ends where the thought ends. When it has other quotes of the article in it, only the first of them
+  has the button: no two clips of an article have the same talk in them. In `play_clips.json` the longer clip's line has `len`
+  (seconds) and `at` (where the quote is in it), and a covered quote's line has `in` (the clip it is heard in) and `at`, no `clip`.
+  The button then says "0:48, 3 quotes", each quote lights up while it is said, and a covered quote in a block or in another
+  section says where its clip is. How they were chosen and cut: project folder `website-changes/play-buttons/context/`. The clips of
+  only the quoted words are kept in `quote-check/clips-tight/`; the checking list still plays them.
 - `sound` in `worker/index.js` serves the clips in parts, which iPhones and Safari need to play them.
 
 ## Block timelines in the articles

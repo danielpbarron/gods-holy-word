@@ -32,7 +32,7 @@ P('The assembly is built on the apostles and prophets, and Peter is one of them.
 
 H('II', '"Sacred Scripture And Sacred Tradition"')
 P('She says,')
-Q(fs('We believe that the sources of sacred scripture are the sources of our belief, our sacred scripture and sacred tradition, which is held by the teaching authority of the Pope given to the Pope through St. Peter by Jesus, and that has been carried through.', 'Rose Pacatte'))
+Q(fs('We believe that the sources of sacred scripture are.. the sources of our belief are sacred scripture and sacred tradition, which is held by the teaching authority of the Pope given to the Pope through St. Peter by Jesus, and that has been carried through.', 'Rose Pacatte', words='We believe that the sources of sacred scripture are the sources of our belief, our sacred scripture and sacred tradition, which is held by the teaching authority of the Pope given to the Pope through St. Peter by Jesus, and that has been carried through.'))
 P('and of the pope, ' + fq('when it comes to faith and morals, the pope cannot make a mistake') + '. But Jesus said to the men who held to their tradition, "nullifying the word of God with your tradition which you handed down" (' + r('Mark', 7, 13) + '). And Peter himself, the first "pope," made a mistake in the faith, and Paul said so: "Now when Peter came to Antioch, I opposed him to his face, because he was condemned" (' + r('Galatians', 2, 11) + '). See ' + A('catholicism', 'Roman Catholicism Leads to Hell') + '.')
 
 H('III', '"If I Say You Are Forgiven"')
@@ -48,7 +48,7 @@ Q(fs('Well, every Christian, every Christian believes in the Apostles\' Creed an
 P('and, ' + fq('So it\'s the creed that makes us all Christians.') + ' But no creed makes a Christian. The creeds were written by men centuries after the apostles, and the Scripture never names them. A man is saved by believing on Christ (' + r('Acts', 16, 31) + '), and those who believe are ' + sq('born not of blood, nor of the will of the flesh, nor of the will of man, but of God', 'John', 1, 13) + '. She adds, ' + fq('Christians believe in the Trinity, God the Father, the Son, and the Holy Spirit. That\'s what makes us Christians.') + ' The father, the son and the holy spirit are God. But the creed\'s own formula is not found in the Scripture. See <a href="../../atc/heisholygods/">He Is Holy Gods, section V, "An Unholy Creed"</a>.')
 
 H('V', '"The Grace Of The Sacraments"')
-P('Asked whether she has perfect peace, Pacatte says she has ' + fq('the grace of the sacraments of the Holy Eucharist and and reconciliation and and and being confirmed in the spirit') + ', and then, ' + fq('It\'s not God\'s job to give me peace.') + ' But grace does not come through rites worked by a priest:')
+P('Asked whether she has perfect peace, Pacatte says she has ' + fq('the grace of the sacraments of the Holy Eucharist and and reconciliation and and and being confirmed in the spirit') + ', and then, ' + fq('It\'s not God\'s job to give me peace.') + ' It is her own job to seek it, she goes on, and God grants it by working with her and with others. But grace does not come through rites worked by a priest:')
 Q(S('Ephesians', 2, 8, 9))
 P('And peace is exactly what Christ gives His own: ' + sq('Peace I leave to you. my peace I give to you', 'John', 14, 27) + '.')
 

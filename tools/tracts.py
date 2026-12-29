@@ -2093,6 +2093,186 @@ footer{background:#0b141b;color:#dfe7ed;--b:#f9d868}
 
 
 
+# ---- The designs of events in Scripture (Daniel 2026-12-28: "make a list of events in Scripture that might make for good tract themes", then "please make all of these").
+# Each has its own look; what they share is only the way the page is put together, here, and the drawing tools in tract_kit.py.
+def event(n,fonts,hf,bf,strips,cuts,front,c,size=(25,14.5,11.5,19),h2=(26,7.2,34),bw=(60,18,170),lh=.98,css='',end='',scheme='only light'):
+    """strips: the four that lead the panels, 340 high; cuts: the two before "Christmas is a lie" and "He is holy Gods", 180 high; hf: weight and family of the headings; c: the colors."""
+    global LIB
+    LIB={}; h=lambda s,q:dstrip(s,q)
+    layers=bands([h(s,340) for s in strips],{'christmas-is-a-lie':h(cuts[0],180),'he-is-holy-gods':h(cuts[1],180)})
+    lays=''.join(f'.l{i}{{background:{b};color:{k};--h:{t};--b:{s}}}' for i,(b,k,t,s) in enumerate(c['l']))
+    page(n,fonts+'&family=Frank+Ruhl+Libre:wght@700',FILM+f'''
+body{{background:{c['page']};color:{c['l'][0][1]};font:400 19px/1.42 {bf}}}
+header{{background:{c['head']};padding-top:3.2svh}}
+h1{{font:{hf[0]} min({size[0]}vw,{size[1]}svh)/{lh} {hf[1]};{c['h1']}}}
+.say{{margin-top:2.2svh;{c['say']}}}
+{lays}
+h2{{font:{hf[0]} clamp({h2[0]}px,{h2[1]}vw,{h2[2]}px)/1.12 {hf[1]}}}
+.plain{{position:relative;{c['plain']}}}
+#beware{{{c['beware']}}}#beware h2{{font-size:clamp({bw[0]}px,{bw[1]}vw,{bw[2]}px);color:{c['bh']}}}
+footer{{{c['foot']}}}
+@media(min-width:860px){{body{{font-size:21px}}h1{{font-size:min({size[2]}vw,{size[3]}svh)}}}}
+{css}''',f'<header>{H1}<div class="say">{"".join(cover)}</div><svg class="scene" viewBox="0 0 900 640" aria-hidden="true">{front}</svg></header><main>{layers}{f"""<div style="overflow-x:clip">{h(end,340)}</div>""" if end else ""}</main>{foot}',scheme)
+
+# ---- 60. The Red Sea (Exodus 14): layers of clear blue water, a path between two walls of it. Drawings in tract_redsea.py.
+import tract_redsea as rs
+event('redsea','family=Yeseva+One&family=Mulish:ital,wght@0,400;0,800;1,400',('400','"Yeseva One",Georgia,serif'),'"Mulish",sans-serif',[rs.one(),rs.two(),rs.three(),rs.four()],[rs.crests(),rs.between()],rs.cover(),{
+ 'page':'#0a2f4d','head':'linear-gradient(#06172b,#0d3352 45%,#1d5a74)','h1':'color:#f1fffb;text-shadow:0 .03em 0 #12788a,0 .06em .2em #06172b','say':'background:#f1fffb;color:#0a2f4d;--b:#b5301c;border-radius:4px;box-shadow:0 0 0 4px #35aeb4',
+ 'l':[('#0a2f4d','#e8fbf7','#ffd27a','#fff'),('linear-gradient(#d9f3ee,#f1fbf6 30%,#e6f6ef)','#0b2a40','#0b6273','#a62f1b'),('linear-gradient(#f3dcae,#f8e9c9)','#33200f','#0b5566','#a62f1b'),('linear-gradient(#0a2f4d,#06172b)','#e8fbf7','#ffd27a','#fff')],
+ 'plain':'background:#0d4f6e;color:#f1fffb;--b:#ffd27a;border-radius:6px;box-shadow:0 0 0 4px #35aeb4','beware':'background:#a62f1b;color:#fff;--b:#ffd98f;border-radius:6px;box-shadow:0 0 0 5px #ffd27a','bh':'#ffe3a6','foot':'background:#06172b;color:#dff6f0;--b:#ffd27a'},
+ size=(22.5,13,10.5,17.5),bw=(50,15.5,150),end=rs.morning())
+
+# ---- 61. The writing on the wall (Daniel 5): lamplight on plaster, the words burnt into it. The hand is only "the fingers of a man's hand". Drawings in tract_writing.py.
+import tract_writing as ww
+event('writing','family=Marcellus+SC&family=Crimson+Text:ital,wght@0,400;0,700;1,400',('400','"Marcellus SC",Georgia,serif'),'"Crimson Text",Georgia,serif',[ww.one(),ww.two(),ww.three(),ww.four()],[ww.frieze(),ww.band()],ww.cover(),{
+ 'page':'#120805','head':'#120805','h1':'color:#ffe3a0;text-shadow:0 .03em 0 #6d420c,0 0 .5em #120805,0 0 .3em #120805','say':'background:#1d0d08;color:#f8e6c2;--b:#ffc65a;border:2px solid #ecb640;outline:4px solid #1d0d08',
+ 'l':[('linear-gradient(#3a1a0e,#2a120a)','#f8e6c2','#ffc65a','#fff4d2'),('linear-gradient(#f0d3a0,#f8e6c4 30%,#edcf9a)','#2a120a','#7a1c10','#7a1c10'),('linear-gradient(#17375e,#0c2140)','#eaf2f8','#ffd98a','#ffe9b8'),('linear-gradient(#2a120a,#120805)','#f8e6c2','#ffc65a','#fff4d2')],
+ 'plain':'background:#17375e;color:#f3f6f8;--b:#ffd98a;border:4px solid #ecb640;outline:3px solid #0c2140','beware':'background:#5c1424;color:#fdeedd;--b:#ffd98a;border:4px solid #ecb640;outline:4px solid #2a0810','bh':'#ffd98a','foot':'background:#0b0403;color:#f0dcb6;--b:#ffc65a'},
+ size=(23,13.5,10.5,17.5),bw=(54,16.5,150))
+
+# ---- 62. Mount Carmel (1 Kings 18): a lino cut in black, orange, yellow and blue. Drawings in tract_carmel.py.
+import tract_carmel as cm
+event('carmel','family=Passion+One:wght@700;900&family=Asap:ital,wght@0,400;0,800;1,400',('900','"Passion One",Impact,sans-serif'),'"Asap",sans-serif',[cm.one(),cm.two(),cm.three(),cm.four()],[cm.ring(),cm.cloud()],cm.cover(),{
+ 'page':'#f5ead2','head':'#15110f','h1':'color:#f5ead2;-webkit-text-stroke:.05em #15110f;paint-order:stroke fill;text-transform:uppercase','say':'background:#ee5a1c;color:#15110f;--b:#15110f;border:5px solid #15110f;outline:4px solid #fbb934',
+ 'l':[('#f5ead2','#15110f','#b8280f','#b8280f'),('#15110f','#f5ead2','#ff7a3c','#fbb934'),('#fbb934','#15110f','#8e1c08','#8e1c08'),('#1f5b7c','#fdf5e2','#ffd06a','#ffd06a')],
+ 'plain':'background:#ee5a1c;color:#15110f;--b:#15110f;border:5px solid #15110f;outline:4px solid #fbb934','beware':'background:#15110f;color:#f5ead2;--b:#fbb934;border:6px solid #ee5a1c;outline:4px solid #15110f','bh':'#ff7a3c','foot':'background:#15110f;color:#f5ead2;--b:#fbb934'},
+ size=(32,16.5,14.5,22),h2=(30,8.2,40),bw=(60,20,180),lh=.86)
+
+# ---- 63. The plagues of Egypt (Exodus 7-12): painted like the walls of an Egyptian tomb, the ten in their order, none of Egypt's gods drawn. Drawings in tract_plagues.py.
+import tract_plagues as pg
+event('plagues','family=Metamorphous&family=Gelasio:ital,wght@0,400;0,700;1,400',('400','"Metamorphous",Georgia,serif'),'"Gelasio",Georgia,serif',[pg.one(),pg.two(),pg.three(),pg.four()],[pg.dead(),pg.swarm()],pg.cover(),{
+ 'page':'#ecd6a0','head':'#12294a','h1':'color:#f4c654;-webkit-text-stroke:.09em #12294a;paint-order:stroke fill','say':'background:#fbf2dc;color:#1d1511;--b:#a8321c;border:4px solid #1d1511;outline:4px solid #e9b43c',
+ 'l':[('#ecd6a0','#24140c','#a8321c','#8e2412'),('#fbf2dc','#24140c','#17607d','#a8321c'),('#a8321c','#fdf3df','#ffd66a','#ffe39a'),('#12294a','#f3ecd9','#f4c654','#ffe39a')],
+ 'plain':'background:#17607d;color:#fbf2dc;--b:#ffe08a;border:4px solid #1d1511;outline:4px solid #e9b43c','beware':'background:#1d1511;color:#fbf2dc;--b:#f4c654;border:5px solid #a8321c;outline:4px solid #e9b43c','bh':'#f4c654','foot':'background:#0b1a30;color:#f3ecd9;--b:#f4c654'},
+ size=(20.5,12,9.5,15.5),h2=(22,6.2,30),bw=(42,13,120),end=pg.five())
+
+# ---- 64. The Passover (Exodus 12): indigo cloth with the pattern kept white; red only for the blood on the lintel and the doorposts. The lamb is not drawn. Drawings in tract_passover.py.
+import tract_passover as po
+event('passover','family=Chonburi&family=Nunito+Sans:ital,wght@0,400;0,800;1,400',('400','"Chonburi",Georgia,serif'),'"Nunito Sans",sans-serif',[po.one(),po.two(),po.three(),po.four()],[po.bread(),po.bound()],po.cover(),{
+ 'page':'#1d2f6f','head':'#1d2f6f','h1':'color:#f3f7ff;-webkit-text-stroke:.1em #1d2f6f;paint-order:stroke fill','say':'background:#101b47;color:#f3f7ff;--b:#fff;border:3px solid #f3f7ff;outline:4px dotted #f3f7ff;outline-offset:4px',
+ 'l':[('#f3f7ff','#16214f','#1d2f6f','#b00d27'),('#1d2f6f','#f3f7ff','#ffffff','#c9dbff'),('#dfe8fa','#16214f','#1d2f6f','#b00d27'),('#101b47','#f3f7ff','#ffffff','#c9dbff')],
+ 'plain':'background:#1d2f6f;color:#f3f7ff;--b:#fff;border:3px solid #f3f7ff;outline:4px dotted #a9c0e6;outline-offset:5px','beware':'background:#c8102e;color:#fff;--b:#fff;border:4px solid #f3f7ff;outline:4px solid #101b47','bh':'#fff','foot':'background:#0a1130;color:#f3f7ff;--b:#a9c0e6'},
+ size=(21,12.5,10,16),h2=(23,6.4,31),bw=(46,14,130))
+
+# ---- 65. The burning bush (Exodus 3:1-6): windows of colored glass in lead; in the fire there is only light. Drawings in tract_bush.py.
+import tract_bush as bu
+event('bush','family=Almendra:wght@700&family=Lora:ital,wght@0,400;0,700;1,400',('700','"Almendra",Georgia,serif'),'"Lora",Georgia,serif',[bu.one(),bu.two(),bu.three(),bu.four()],[bu.flames(),bu.border()],bu.cover(),{
+ 'page':'#130d0c','head':'#130d0c','h1':'color:#ffe27a;-webkit-text-stroke:.17em #130d0c;paint-order:stroke fill','say':'background:#fdf3dc;color:#1c1210;--b:#a5161b;border:6px solid #130d0c;outline:5px solid #f5a21c;outline-offset:0;box-shadow:0 0 0 10px #130d0c',
+ 'l':[('#fdf3dc','#1c1210','#a5161b','#a5161b'),('#16296a','#f6f0e2','#ffd84d','#ffe58a'),('#fff0bf','#1c1210','#8a3208','#a5161b'),('#4a0f24','#fbeee2','#ffc83d','#ffe08a')],
+ 'plain':'background:#128046;color:#fff;--b:#ffe680;border:6px solid #130d0c;outline:5px solid #f5a21c;box-shadow:0 0 0 10px #130d0c','beware':'background:#8f1218;color:#fff3dc;--b:#ffd84d;border:7px solid #130d0c;outline:6px solid #f5a21c;box-shadow:0 0 0 12px #130d0c','bh':'#ffd84d','foot':'background:#130d0c;color:#f3e6cc;--b:#ffc83d'},
+ size=(26,14.5,11.5,19),h2=(26,7.2,34),bw=(60,18,160))
+
+# ---- 66. Mount Sinai (Exodus 19-20): white and amber scratched out of black. Drawings in tract_sinai.py.
+import tract_sinai as sn
+event('sinai','family=League+Gothic&family=PT+Serif:ital,wght@0,400;0,700;1,400',('400','"League Gothic",Impact,sans-serif'),'"PT Serif",Georgia,serif',[sn.one(),sn.two(),sn.three(),sn.four()],[sn.sound(),sn.teeth()],sn.cover(),{
+ 'page':'#0b0a0a','head':'#0b0a0a','h1':'color:#f4efe4;letter-spacing:.012em;-webkit-text-stroke:.12em #0b0a0a;paint-order:stroke fill','say':'background:#0b0a0a;color:#f4efe4;--b:#ffb347;border:2px solid #f4efe4;outline:2px solid #f0941f;outline-offset:4px;box-shadow:0 0 0 9px #0b0a0a',
+ 'l':[('#0b0a0a','#efe9dc','#ffb347','#ffd27a'),('#f4efe4','#171412','#171412','#a85a06'),('#171412','#efe9dc','#f4efe4','#ffb347'),('#ece4d3','#171412','#8f4a04','#8f4a04')],
+ 'plain':'background:#f0941f;color:#120d08;--b:#120d08;border:3px solid #0b0a0a;outline:2px solid #f0941f','beware':'background:#0b0a0a;color:#efe9dc;--b:#ffb347;border:3px solid #f0941f;outline:2px solid #f4efe4;outline-offset:5px','bh':'#ffb347','foot':'background:#0b0a0a;color:#d9d2c4;--b:#ffb347'},
+ size=(36,20,16,26),h2=(37,9.8,48),bw=(90,27,250),lh=.88,css='h2{letter-spacing:.02em}')
+
+# ---- 67. Korah's rebellion (Numbers 16): the earth cut open, deeper with every picture; the page's own colors go down with it. Drawings in tract_korah.py.
+import tract_korah as kr
+event('korah','family=Sigmar+One&family=Hind:wght@400;700',('400','"Sigmar One",Impact,sans-serif'),'"Hind",sans-serif',[kr.one(),kr.two(),kr.three(),kr.four()],[kr.pans(),kr.plates()],kr.cover(),{
+ 'page':'#180a0d','head':'#5b2418','h1':'color:#fdf0d6;-webkit-text-stroke:.16em #2a120c;paint-order:stroke fill;text-transform:uppercase','say':'background:#fdf0d6;color:#2a120c;--b:#a8281a;border:5px solid #2a120c',
+ 'l':[('#dfa253','#2a120c','#6d1610','#7d1a10'),('#91422a','#fdf0d6','#ffd98a','#ffd98a'),('#4c2220','#fbe9cf','#ffb35a','#ffc77a'),('#180a0d','#f3dfc6','#ff8a4a','#ffb35a')],
+ 'plain':'background:#fdf0d6;color:#2a120c;--b:#a8281a;border:5px solid #2a120c;outline:4px solid #dfa253','beware':'background:#a8281a;color:#fff3dc;--b:#ffd98a;border:5px solid #2a120c;outline:4px solid #dfa253','bh':'#ffd98a','foot':'background:#0e0507;color:#f3dfc6;--b:#ffb35a'},
+ size=(20,11.5,9,15),h2=(22,6,30),bw=(42,13,120),end=kr.closed())
+
+# ---- 68. The bronze serpent (Numbers 21:5-9; John 3:14-15): a tent rug, every picture woven on a grid; the pole is a plain pole. Drawings in tract_serpent.py.
+import tract_serpent as sp
+event('serpent','family=Kumar+One&family=Mukta:wght@400;800',('400','"Kumar One",Georgia,serif'),'"Mukta",sans-serif',[sp.one(),sp.two(),sp.three(),sp.four()],[sp.border(),sp.coils()],sp.cover(),{
+ 'page':'#9c2420','head':'#9c2420','h1':'color:#f7cf73;-webkit-text-stroke:.16em #231312;paint-order:stroke fill','say':'background:#f1e2c0;color:#231312;--b:#9c2420;border:5px solid #231312;outline:5px solid #dd9f35',
+ 'l':[('#f1e2c0','#231312','#9c2420','#9c2420'),('#1f4a66','#f7ecd2','#f7cf73','#f7cf73'),('#dd9f35','#231312','#231312','#7d1512'),('#231312','#f1e2c0','#e8a33a','#f7cf73')],
+ 'plain':'background:#5c6f3a;color:#fdf5df;--b:#ffe39a;border:5px solid #231312;outline:5px solid #dd9f35','beware':'background:#9c2420;color:#fdf0d6;--b:#f7cf73;border:5px solid #231312;outline:5px solid #dd9f35','bh':'#f7cf73','foot':'background:#231312;color:#f1e2c0;--b:#e8a33a'},
+ size=(21,12,9.5,16),h2=(22,6.2,30),bw=(44,13.5,125),lh=1.05)
+
+# ---- 69. The walls of Jericho (Joshua 6): seen from above at a slant and built brick by brick; it stands at the top of the page and falls further down. Drawings in tract_jericho.py.
+import tract_jericho as jr
+event('jericho','family=Bevan&family=Cabin:ital,wght@0,400;0,700;1,400',('400','"Bevan",Georgia,serif'),'"Cabin",sans-serif',[jr.one(),jr.two(),jr.three(),jr.four()],[jr.band(),jr.rubble()],jr.cover(),{
+ 'page':'#e9c78e','head':'#53396b','h1':'color:#fbe3b4;text-shadow:.02em .02em 0 #b5342a,.04em .04em 0 #b5342a,.06em .06em 0 #3a1f2b,.08em .08em 0 #3a1f2b','say':'background:#fbf0d9;color:#3a1f2b;--b:#b5342a;border:4px solid #3a1f2b;box-shadow:6px 6px 0 #3a1f2b',
+ 'l':[('#f6dfb4','#3a1f2b','#8f2a20','#9c2a20'),('#7c3f63','#fdf0dc','#fbd079','#fbd79c'),('#e4b874','#32161f','#5a1c18','#7d1c14'),('#53396b','#fbeedd','#ffc27a','#fbd79c')],
+ 'plain':'background:#2c7a78;color:#fdf6e6;--b:#ffe0a0;border:4px solid #3a1f2b;box-shadow:7px 7px 0 #3a1f2b','beware':'background:#b5342a;color:#fff3e0;--b:#ffd98a;border:4px solid #3a1f2b;box-shadow:9px 9px 0 #3a1f2b','bh':'#ffd98a','foot':'background:#3a1f2b;color:#f7e6cc;--b:#fbd079'},
+ size=(21.5,12.5,10,16.5),h2=(23,6.4,31),bw=(46,14,130))
+
+# ---- 70. The day the sun stood still (Joshua 10:9-14): nothing but circles, squares, triangles and straight lines. Drawings in tract_sunstill.py.
+import tract_sunstill as ss
+event('sunstill','family=Poppins:ital,wght@0,400;0,600;0,800;1,400',('800','"Poppins",Arial,sans-serif'),'"Poppins",Arial,sans-serif',[ss.one(),ss.two(),ss.three(),ss.four()],[ss.hours('sun'),ss.hours('moon')],ss.cover(),{
+ 'page':'#f6f0e4','head':'#1d55b5','h1':'color:#f6f0e4;letter-spacing:-.03em','say':'background:#ffc60b;color:#141414;--b:#141414','l':[('#f6f0e4','#141414','#e2301c','#c4230f'),('#ffc60b','#141414','#141414','#141414'),('#1d55b5','#ffffff','#ffc60b','#ffd84d'),('#141414','#f6f0e4','#ff7a1a','#ffc60b')],
+ 'plain':'background:#e2301c;color:#fff;--b:#fff;border-radius:0','beware':'background:#141414;color:#f6f0e4;--b:#ffc60b;border-left:16px solid #e2301c','bh':'#ffc60b','foot':'background:#12244f;color:#f6f0e4;--b:#ffc60b'},
+ size=(23,13,10.5,17.5),h2=(22,6.2,30),bw=(46,14,135),lh=.98,css='h2{letter-spacing:-.015em}')
+
+# ---- 71. Samson and Dagon's house (Judges 16:21-30): black figures on red clay, as on old jars; Dagon is not drawn. Drawings in tract_samson.py.
+import tract_samson as sm
+event('samson','family=Caesar+Dressing&family=Cardo:ital,wght@0,400;0,700;1,400',('400','"Caesar Dressing",Georgia,serif'),'"Cardo",Georgia,serif',[sm.one(),sm.two(),sm.three(),sm.four()],[sm.ring(),sm.locks()],sm.cover(),{
+ 'page':'#190e0a','head':'#d8742f','h1':'color:#190e0a','say':'background:#190e0a;color:#f4e2c4;--b:#f0995a;border:3px solid #d8742f;outline:4px solid #190e0a',
+ 'l':[('#d8742f','#190e0a','#190e0a','#5c0f0a'),('#190e0a','#f4e2c4','#ef8f4c','#ffb37c'),('#f4e2c4','#2a130a','#7e1c14','#7e1c14'),('#7e1c14','#fbecd2','#ffb37c','#ffcf9e')],
+ 'plain':'background:#190e0a;color:#f4e2c4;--b:#ffb37c;border:4px solid #d8742f;outline:4px solid #190e0a','beware':'background:#190e0a;color:#f4e2c4;--b:#ffb37c;border:4px double #d8742f;outline:5px solid #190e0a','bh':'#ef8f4c','foot':'background:#100805;color:#f4e2c4;--b:#ef8f4c'},
+ size=(27.5,15.5,12.5,20),h2=(28,7.8,36),bw=(62,19,175))
+
+# ---- 72. 185,000 dead in one night (2 Kings 19): carved in stone like the wall panels of Assyria's kings; the messenger is only light. Drawings in tract_assyria.py.
+import tract_assyria as ay
+event('assyria','family=Forum&family=Sorts+Mill+Goudy:ital@0;1',('400','"Forum",Georgia,serif'),'"Sorts Mill Goudy",Georgia,serif',[ay.one(),ay.two(),ay.three(),ay.four()],[ay.arrows(),ay.helms()],ay.cover(),{
+ 'page':'#cdbfa9','head':'#76809a','h1':'color:#cdd7ea;text-shadow:-.018em -.022em 0 #dbe3f4,.022em .028em 0 #2b3142,.04em .05em .05em #2b314299','say':'background:#76809a;color:#fff;--b:#fff;border:0;box-shadow:inset 3px 4px 0 #3f475c,inset -2px -2px 0 #b9c4dc',
+ 'l':[('#d8ccb8','#33291d','#6d4a2a','#6e2f18'),('#39415a','#edf0f7','#c6d2ea','#ffffff'),('#cdbfa9','#33291d','#5f3f22','#6e2f18'),('#e6c6a8','#38241a','#7a3a22','#7a2a14')],
+ 'plain':'background:#76809a;color:#fff;--b:#fff;box-shadow:inset 4px 5px 0 #3f475c,inset -3px -3px 0 #b9c4dc','beware':'background:#2d3346;color:#eef1f8;--b:#fff;box-shadow:inset 4px 5px 0 #171b28,inset -3px -3px 0 #76809a','bh':'#dbe3f4','foot':'background:#2b3142;color:#e3e8f3;--b:#fff'},
+ size=(24.5,14,11,18),h2=(27,7.4,36),bw=(58,17,165),end=ay.home(),css='h2{letter-spacing:.02em}.b p{font-size:1.06em}')
+
+# ---- 73. The fiery furnace (Daniel 3): as a heat camera would show it; the fourth is only white light. Drawings in tract_furnace.py.
+import tract_furnace as fu
+event('furnace','family=Oxanium:wght@700;800&family=Exo+2:ital,wght@0,400;0,700;1,400',('800','"Oxanium",Arial,sans-serif'),'"Exo 2",Arial,sans-serif',[fu.one(),fu.two(),fu.three(),fu.four()],[fu.music(),fu.ropes()],fu.cover(),{
+ 'page':'#07031f','head':'#170a52','h1':'color:#ffe35c;text-shadow:0 0 .05em #e8402f,0 0 .12em #c21d7a','say':'background:#07031f;color:#fffdf0;--b:#ffb31f;border:3px solid #fb7a1c',
+ 'l':[('#ffb31f','#170a52','#8a0f3f','#7a0c52'),('#170a52','#eee8ff','#ffb31f','#ffe35c'),('#ffdf7a','#1b0b45','#a3123f','#7d1070'),('#4a1080','#f6ecff','#ffc53d','#ffe35c')],
+ 'plain':'background:#07031f;color:#fffdf0;--b:#ffb31f;border:4px solid #e8402f;outline:4px solid #7d17a0','beware':'background:#07031f;color:#fffdf0;--b:#ffb31f;border:4px solid #ffb31f;outline:5px solid #e8402f','bh':'#ffe35c','foot':'background:#07031f;color:#eee8ff;--b:#ffb31f'},
+ size=(23.5,13.4,10.6,18),h2=(24,6.8,32),bw=(54,16,152))
+
+# ---- 74. The valley of dry bones (Ezekiel 37): X-ray films. Drawings in tract_bones.py.
+import tract_bones as bo
+event('bones','family=Oswald:wght@600;700&family=Roboto+Condensed:ital,wght@0,400;0,700;1,400',('700','"Oswald",Arial,sans-serif'),'"Roboto Condensed",Arial,sans-serif',[bo.one(),bo.two(),bo.three(),bo.four()],[bo.spine(),bo.winds()],bo.cover(),{
+ 'page':'#050c14','head':'#0a1a29','h1':'color:#f1fafd;text-shadow:0 0 .06em #7fb4d0,0 0 .3em #2f6079','say':'background:#dcecf3;color:#0a1a29;--b:#0a1a29;border:4px solid #f1fafd;box-shadow:0 0 22px #7fb4d0aa',
+ 'l':[('#dcecf3','#0a1a29','#0f4260','#0b3650'),('#0a1a29','#dcecf3','#f1fafd','#ffffff'),('#c3dbe6','#0a1a29','#0f4260','#0b3650'),('#050c14','#cfe2eb','#a9d3e6','#ffffff')],
+ 'plain':'background:#dcecf3;color:#0a1a29;--b:#0b3650;border:5px solid #f1fafd;box-shadow:0 0 26px #7fb4d0aa','beware':'background:#dcecf3;color:#0a1a29;--b:#0b3650;border:5px solid #f1fafd;box-shadow:0 0 30px #7fb4d0cc','bh':'#0f4260','foot':'background:#050c14;color:#cfe2eb;--b:#fff'},
+ size=(28,16.5,13,20.5),h2=(25,7,33),bw=(68,20,190))
+
+# ---- 75. Jonah and Nineveh: an old sea chart in ink and wash. Drawings in tract_jonah.py.
+import tract_jonah as jo
+event('jonah','family=IM+Fell+DW+Pica+SC&family=IM+Fell+DW+Pica:ital@0;1',('400','"IM Fell DW Pica SC",Georgia,serif'),'"IM Fell DW Pica",Georgia,serif',[jo.one(),jo.two(),jo.three(),jo.four()],[jo.cargo(),jo.days()],jo.cover(),{
+ 'page':'#3f2817','head':'#efdfb8','h1':'color:#8f2d18;text-shadow:.02em .025em 0 #efdfb8,.04em .045em 0 #3f281799','say':'background:#f8efd4;color:#3f2817;--b:#8f2d18;border:2px solid #3f2817;outline:2px solid #3f2817;outline-offset:3px',
+ 'l':[('#efdfb8','#33200f','#8f2d18','#7e2417'),('#2f5a54','#f6ecd2','#f0c860','#ffe19a'),('#e6cf98','#33200f','#8f2d18','#7e2417'),('#4a2f1c','#f3e5c2','#eab655','#ffd88a')],
+ 'plain':'background:#f8efd4;color:#33200f;--b:#7e2417;border:3px solid #3f2817;outline:2px solid #3f2817;outline-offset:4px','beware':'background:#f8efd4;color:#33200f;--b:#7e2417;border:4px double #8f2d18;outline:2px solid #3f2817;outline-offset:4px','bh':'#8f2d18','foot':'background:#2b190d;color:#f3e5c2;--b:#eab655'},
+ size=(27.5,16.2,12.8,20),h2=(29,8,38),bw=(56,16.4,164),css='.b p{font-size:1.07em}')
+
+# ---- 76. The crucifixion (Matthew 27; John 19): the curtain of the temple in needlework, split from above until below. The Lord and the cross are not drawn. Drawings in tract_crucifixion.py.
+import tract_crucifixion as xi
+event('crucifixion','family=Cormorant+SC:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,700;1,400',('700','"Cormorant SC",Georgia,serif'),'"EB Garamond",Georgia,serif',[xi.one(),xi.two(),xi.three(),xi.four()],[xi.tear(),xi.colors()],xi.cover(),{
+ 'page':'#1c0a24','head':'#120a26','h1':'color:#ffe7a6;text-shadow:0 .02em 0 #a5162a,0 .045em 0 #1c0a24','say':'background:#f1e6cf;color:#2a1030;--b:#8c1526;border:3px dashed #8c1526;outline:4px solid #f1e6cf',
+ 'l':[('#f1e6cf','#2a1030','#8c1526','#5c1f62'),('#2c2a78','#f6eedd','#f3d483','#ffe7a6'),('#7d1222','#fbeedd','#ffd98a','#ffe7a6'),('#4d1a54','#f8ecdf','#f3d483','#ffe7a6')],
+ 'plain':'background:#f1e6cf;color:#2a1030;--b:#8c1526;border:3px dashed #5c1f62;outline:5px solid #f1e6cf','beware':'background:#f1e6cf;color:#2a1030;--b:#8c1526;border:4px dashed #8c1526;outline:5px solid #f1e6cf','bh':'#8c1526','foot':'background:#120a26;color:#f1e6cf;--b:#f3d483'},
+ size=(26,14.6,11.6,19.5),h2=(28,7.8,37),bw=(62,18,176),end=xi.hem(),css='.b p{font-size:1.06em}')
+
+# ---- 77. The empty tomb (Matthew 28; John 20): soft chalks at dawn. The Lord and the messenger are not drawn. Drawings in tract_tomb.py.
+import tract_tomb as et
+event('tomb','family=Philosopher:ital,wght@0,400;0,700;1,400',('700','"Philosopher",Georgia,serif'),'"Philosopher",Georgia,serif',[et.one(),et.two(),et.three(),et.four()],[et.spices(),et.garden()],et.cover(),{
+ 'page':'#47477f','head':'#4b4f8f','h1':'color:#fff3cf;text-shadow:0 0 .12em #4b4f8f,.02em .03em 0 #7a4f86','say':'background:#fff6e2;color:#3a2a4a;--b:#8a3a6a;border-radius:14px;box-shadow:0 0 0 5px #f3b8a888',
+ 'l':[('#fbe3cf','#3a2a4a','#8a3a6a','#7a2f5c'),('#47477f','#fbf1ea','#fdd9a4','#ffe9c0'),('#e6dcf0','#33284a','#5a3f93','#7a2f5c'),('#fdf3d2','#3a2a4a','#96521e','#7a2f5c')],
+ 'plain':'background:#fff6e2;color:#3a2a4a;--b:#8a3a6a;border-radius:18px;box-shadow:0 0 0 6px #dca3b888','beware':'background:#fff6e2;color:#3a2a4a;--b:#8a3a6a;border-radius:18px;box-shadow:0 0 0 7px #f3b8a8','bh':'#8a3a6a','foot':'background:#33335f;color:#fbf1ea;--b:#fdd9a4'},
+ size=(25,14.4,11.3,18.6),h2=(25,7.1,33),bw=(58,17,164))
+
+# ---- 78. Ananias and Sapphira (Acts 5): engraved like an old bank note; no words or marks of money added. Drawings in tract_ananias.py.
+import tract_ananias as an
+event('ananias','family=Playfair+Display+SC:wght@700;900&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400',('900','"Playfair Display SC",Georgia,serif'),'"Libre Caslon Text",Georgia,serif',[an.one(),an.two(),an.three(),an.four()],[an.coins(),an.lathe()],an.cover(),{
+ 'page':'#1d3b32','head':'#dfe7cf','h1':'color:#1d3b32;text-shadow:.018em .018em 0 #eef0dc,.034em .034em 0 #8a3420','say':'background:#1d3b32;color:#eef0dc;--b:#f3cfae;border:2px solid #eef0dc;outline:3px solid #1d3b32',
+ 'l':[('#eef0dc','#1d2f28','#1d5a45','#8a3420'),('#1d3b32','#eaf0dd','#c9e0b4','#f3cfae'),('#f3dcc6','#33201a','#8a3420','#7a2a18'),('#cddfdc','#1a2f2b','#1d5a45','#8a3420')],
+ 'plain':'background:#eef0dc;color:#1d2f28;--b:#8a3420;border:2px solid #1d3b32;outline:2px solid #1d3b32;outline-offset:4px','beware':'background:#f6f4e2;color:#1d2f28;--b:#8a3420;border:5px double #8a3420;outline:2px solid #1d3b32;outline-offset:4px','bh':'#8a3420','foot':'background:#142a23;color:#eaf0dd;--b:#f3cfae'},
+ size=(23.5,13.4,10.4,17.4),h2=(24,6.6,31),bw=(54,15.4,150),css='.b p{font-size:.95em}.say{font-size:clamp(12px,3.6vw,23px)}')
+
+# ---- 79. The great white throne (Revelation 20:11-15): only light, greys, and the lake of the fire as the one color. Drawings in tract_whitethrone.py.
+import tract_whitethrone as wt
+event('whitethrone','family=Bodoni+Moda:opsz,wght@6..96,700;6..96,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;1,6..72,400',('900','"Bodoni Moda",Georgia,serif'),'"Newsreader",Georgia,serif',[wt.one(),wt.two(),wt.three(),wt.four()],[wt.great(),wt.cast()],wt.cover(),{
+ 'page':'#eef2f5','head':'#c9d3dc','h1':'color:#15191e;text-shadow:0 .03em .14em #fff','say':'background:#fff;color:#22272d;--b:#000;box-shadow:0 2px 22px rgba(86,97,109,.4)',
+ 'l':[('#ffffff','#262b31','#000000','#000000'),('#e6ebf0','#22272d','#000000','#000000'),('#ffffff','#262b31','#000000','#000000'),('#8f1a08','#fff1e4','#ffc97a','#ffd98f')],
+ 'plain':'background:#fff;color:#22272d;--b:#000;box-shadow:0 2px 22px rgba(60,20,10,.4)','beware':'background:#fff;color:#22272d;--b:#a81f0a;box-shadow:0 2px 22px rgba(60,20,10,.4)','bh':'#c4260e','foot':'background:#2c0502;color:#ffe9d9;--b:#ffb066'},
+ size=(24,13.8,10.8,17.8),h2=(25,6.9,32),bw=(54,15.4,152),css='h1{font-variation-settings:"opsz" 11}h2{font-variation-settings:"opsz" 11}#beware h2{font-variation-settings:"opsz" 14}body{font-size:20px}@media(min-width:860px){body{font-size:22px}}')
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
