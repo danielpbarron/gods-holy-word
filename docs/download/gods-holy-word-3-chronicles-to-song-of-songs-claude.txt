@@ -816,7 +816,7 @@ Web page: https://holygods.org/1-chronicles/6/
 1 Chronicles 6:47 [1] son of Mahli, son of Mushi, son of Merari, son of Levi.
 1 Chronicles 6:48 [1] And their brothers the Levites were given for all the work of the dwelling of the house of the Gods.[44]
 
-1 Chronicles 6:49 [1] And Aaron and his sons caused to burn as incense upon the altar of the burnt offering and upon the altar of the incense, for all the work of the most holy,[45] and to make atonement for Israel, according to all that Moses the servant of the Gods commanded.
+1 Chronicles 6:49 [1] And Aaron and his sons caused to burn as incense upon the altar of the burnt offering and upon the altar of the incense, for all the work of the holy of holies,[45] and to make atonement for Israel, according to all that Moses the servant of the Gods commanded.
 1 Chronicles 6:50 [1] And these are the sons of Aaron: Eleazar his son, Phinehas his son, Abishua his son,
 1 Chronicles 6:51 [1] Bukki his son, Uzzi his son, Zerahiah his son,
 1 Chronicles 6:52 [1] Meraioth his son, Amariah his son, Ahitub his son,
@@ -896,7 +896,7 @@ Footnotes to 1 Chronicles 6 (Claude's rendering, not Darwin Fish's):
 [42] (1 Chronicles 6:45) חֲשַׁבְיָה (chashavyâh) “Hashabiah” (= Yah has reckoned) - found also in 1 Chronicles 9:14; 25:3, 19; 26:30; 27:17; 2 Chronicles 35:9; Ezra 8:19, 24; Nehemiah 3:17; 10:11(H12); 11:15, 22; 12:21, 24.
 [43] (1 Chronicles 6:46) אַמְצִי ('amtsiy) “Amzi” - found also in Nehemiah 11:12.
 [44] (1 Chronicles 6:48) “given” (KJV “appointed”; YLT “put”) - נְתוּנִים (netuniym), as in Numbers 3:9; 8:16, 19; 18:6.
-[45] (1 Chronicles 6:49) “the most holy” (KJV “the place most holy”; YLT “the holy of holies”) - קֹדֶשׁ הַקֳּדָשִׁים (qodesh haqqodâshiym) “holy of the holies.” See Exodus 26:33-34; 30:10; Leviticus 16:1-34.
+[45] (1 Chronicles 6:49) קֹדֶשׁ הַקֳּדָשִׁים (qodesh haqqodâshiym) “the holy of holies” (so YLT; KJV “the place most holy”), as Darwin has it in 1 Kings 8:6. His footnote at Exodus 29:37 names this verse. See Exodus 26:33-34; 30:10; Leviticus 16:1-34.
 [46] (1 Chronicles 6:54) 1 Chronicles 6:54-81 follows Joshua 21:4-39 with some differences in the names of the cities.
 [47] (1 Chronicles 6:56) “And the field of the city and her villages they gave to Caleb, son of Jephunneh, in his possession.” (Joshua 21:12, Darwin Fish)
 [48] (1 Chronicles 6:57) עָרֵי הַמִּקְלָט (`ârêy hammiqlât) “the cities of refuge” (KJV “the cities of Judah, namely, Hebron, the city of refuge”). Joshua 21:13 has “the city of refuge of the killer” (Darwin), and only Hebron was a city of refuge (Joshua 20:7). Shechem (verse 67), Kedesh (verse 76), Bezer (verse 78), Heights in the Gilead (verse 80) and Golan (verse 71) were also cities of refuge (Joshua 20:7-8).
@@ -1422,7 +1422,7 @@ Web page: https://holygods.org/1-chronicles/12/
 1 Chronicles 12:17 [6] And David went out before them, and answered and said to them, “If you have come to me for peace, to help me, my heart shall be united with you.[25] But if to betray me to my adversaries, though there is no violence in my hands,[26] may the Gods of our fathers see and judge.”
 1 Chronicles 12:18 [6] And the Spirit clothed Amasai,[27] head of the captains,[28] and he said, “We are yours, David, and with you, son of Jesse! Peace, peace to you, and peace to your helper, for your Gods helps you.”[29] And David received them and set them among the heads of the band.
 
-1 Chronicles 12:19 [6] And some from Manasseh fell to David when he came with Philistines against Saul to battle. But they did not help them, for the lords of Philistines sent him away with counsel, saying, “With our heads he will fall to his lord Saul.”[30]
+1 Chronicles 12:19 [6] And some from Manasseh fell to David when he came with Philistines against Saul to battle. But they did not help them, for the lords of Philistines sent him away with counsel, saying, “With our heads he will fall to his lords Saul.”[30]
 1 Chronicles 12:20 [6] As he went to Ziklag, there fell to him from Manasseh Adnah[31], and Jozabad, and Jediael, and Michael, and Jozabad, and Elihu, and Zillethai, heads of the thousands who were Manasseh's.
 1 Chronicles 12:21 [6] And they helped David against the band,[32] for all of them were mighty men of valor, and they were captains in the army.
 1 Chronicles 12:22 [6] For at that time, day by day, they came to David to help him, until it was a great camp, like a camp of Gods.[33]
@@ -1476,7 +1476,7 @@ Footnotes to 1 Chronicles 12 (Claude's rendering, not Darwin Fish's):
 [27] (1 Chronicles 12:18) “the Spirit clothed” (KJV, NAS “the spirit came upon”; YLT “the Spirit hath clothed”) - וְרוּחַ לָבְשָׁה (veruach lâveshâh) “and Spirit clothed,” as in Judges 6:34 (Gideon) and 2 Chronicles 24:20 (Zechariah). See also Luke 24:49 (“you are clothed with power out of high”).
 [28] (1 Chronicles 12:18) Written השלושים; read הַשָּׁלִישִׁים (hasshâliyshiym).
 [29] (1 Chronicles 12:18) עֲזָרְךָ אֱלֹהֶיךָ (`azârekhâ 'elohêykhâ) “your Gods, he helps you,” with the singular verb.
-[30] (1 Chronicles 12:19) See 1 Samuel 29:1-11.
+[30] (1 Chronicles 12:19) אֲדֹנָיו ('adonâyv) “his lords” (KJV, YLT “his master”), plural, as Darwin has it in Genesis 24:9, where his footnote names this verse. See 1 Samuel 29:1-11.
 [31] (1 Chronicles 12:20) עַדְנַח (`adnach) “Adnah” - only here. “Adnah” in 2 Chronicles 17:14 is spelled עַדְנָה (`adnâh).
 [32] (1 Chronicles 12:21) The band of the Amalekites who raided Ziklag (1 Samuel 30:1-20).
 [33] (1 Chronicles 12:22) כְּמַחֲנֵה אֱלֹהִים (kemachanêh 'elohiym) “like a camp of Gods” (KJV “like the host of God”; YLT “like a camp of God”). See Genesis 32:2(H3), “This is Gods' camp!” (מַחֲנֵה אֱלֹהִים (machanê 'elohiym)), where Jacob named the place “Two Camps” (Mahanaim).
@@ -1709,7 +1709,7 @@ Footnotes to 1 Chronicles 16 (Claude's rendering, not Darwin Fish's):
 [7] (1 Chronicles 16:16) See Genesis 15:18; 17:2-8; 22:16-18; 26:3-5.
 [8] (1 Chronicles 16:17) See Genesis 28:13-15; 35:11-12.
 [9] (1 Chronicles 16:18) “the cord of your inheritance” (KJV “the lot of your inheritance”; NAS, YLT “The portion of your inheritance”) - חֶבֶל נַחֲלַתְכֶם (chevel nachalatkhem), the measuring line of the portion. See Deuteronomy 32:9 (“Jacob is the region of his inheritance”).
-[10] (1 Chronicles 16:19) בִּהְיוֹתְכֶם (bihyotkhem) “when you were.” Psalm 105:12 has “when they were.”
+[10] (1 Chronicles 16:19) בִּהְיוֹתְכֶם (bihyotkhem) “when you were.” Psalm 105:12 has “when they were.” “Few in number” is מְתֵי מִסְפָּר (metêy mispâr), as Darwin has it in Genesis 34:30. His footnote there has, more literally, “males of number” or “men of number,” and names this verse.
 [11] (1 Chronicles 16:21) See Genesis 12:17; 20:3-7; Psalm 105:14.
 [12] (1 Chronicles 16:22) “my anointed ones” - בִּמְשִׁיחָי (bimshiychây), plural of מָשִׁיחַ (mâshiyach) “anointed,” the word from which comes “Messiah” (see John 1:41; 4:25). Here the patriarchs are called anointed ones and prophets. See Genesis 20:7 (“he is a prophet”).
 [13] (1 Chronicles 16:26) אֱלִילִים ('eliyliym) “worthless idols” (= nothings; NKJV, KJV, NAS “idols”; YLT “nought”), as in Leviticus 19:4; 26:1; Psalm 96:5; 97:7; Isaiah 2:8, 18, 20; Habakkuk 2:18. See 1 Corinthians 8:4; 10:19-20.
@@ -1963,7 +1963,7 @@ Web page: https://holygods.org/1-chronicles/23/
 1 Chronicles 23:11 And Jahath was the head, and Zizah the second. But Jeush and Beriah did not have many sons, and so they became one father's house, one appointment.
 
 1 Chronicles 23:12 The sons of Kehath: Amram, Izhar, Hebron, and Uzziel, four.
-1 Chronicles 23:13 The sons of Amram: Aaron and Moses. And Aaron was separated for his sanctifying the most holy things,[10] he and his sons forever, to burn incense before Yehvah, to minister to him, and to bless in his name forever.[11]
+1 Chronicles 23:13 The sons of Amram: Aaron and Moses. And Aaron was separated for his sanctifying the holy of holies,[10] he and his sons forever, to burn incense before Yehvah, to minister to him, and to bless in his name forever.[11]
 1 Chronicles 23:14 And Moses, the man of the Gods, his sons were called among the tribe of Levi.
 1 Chronicles 23:15 The sons of Moses: Gershom and Eliezer.[12]
 1 Chronicles 23:16 The sons of Gershom: Shebuel[13] the head.
@@ -1995,7 +1995,7 @@ Footnotes to 1 Chronicles 23 (Claude's rendering, not Darwin Fish's):
 [7] (1 Chronicles 23:9) Written שלמות; read שְׁלוֹמִית (shelomiyt).
 [8] (1 Chronicles 23:9) חֲזִיאֵל (chaziy'êl) “Haziel” (= seen of God) - only here.
 [9] (1 Chronicles 23:10) זִינָא (ziynâ') “Zina,” called זִיזָה (ziyzâh) “Zizah” in verse 11.
-[10] (1 Chronicles 23:13) קֹדֶשׁ קָדָשִׁים (qodesh qodâshiym) “holy of holies” (so YLT; KJV “the most holy things”), as in Exodus 29:37; 30:10, 29, 36; Leviticus 2:3, 10; 6:17(H10), 25(H18), 29(H22). “For his sanctifying” (so YLT; KJV “that he should sanctify”) may also be “to sanctify him” as most holy.
+[10] (1 Chronicles 23:13) קֹדֶשׁ קָדָשִׁים (qodesh qodâshiym) “holy of holies” (YLT “the holy of holies”; KJV “the most holy things”), as Darwin has it in Exodus 29:37, where his footnote names this verse. So also 30:10, 29, 36; Leviticus 2:3, 10; 6:17(H10), 25(H18), 29(H22). “For his sanctifying” (so YLT; KJV “that he should sanctify”) may also be “to sanctify him” as most holy.
 [11] (1 Chronicles 23:13) See Numbers 6:22-27; Deuteronomy 10:8; 21:5.
 [12] (1 Chronicles 23:15) See Exodus 2:22; 18:3-4.
 [13] (1 Chronicles 23:16) שְׁבוּאֵל (shevu'êl) “Shebuel” - found also in 1 Chronicles 24:20(2x); 25:4, 20; 26:24.
@@ -2912,36 +2912,37 @@ Web page: https://holygods.org/2-chronicles/13/
 
 2 Chronicles 13:4 And Abijah stood up from upon mount Zemaraim, which is in the hill country of Ephraim, and said, “Hear me, Jeroboam and all Israel.
 2 Chronicles 13:5 Is it not for you to know that Yehvah Gods of Israel gave the kingdom over Israel to David forever, to him and to his sons, by a covenant of salt?[3]
-2 Chronicles 13:6 Yet Jeroboam son of Nebat, the servant of Solomon son of David, rose up and rebelled against his lord.
-2 Chronicles 13:7 And empty men, sons of Belial,[4] gathered to him and strengthened themselves against Rehoboam son of Solomon, when Rehoboam was young and tender of heart and could not stand strong before them.
+2 Chronicles 13:6 Yet Jeroboam son of Nebat, the servant of Solomon son of David, rose up and rebelled against his lords.[4]
+2 Chronicles 13:7 And empty men, sons of Belial,[5] gathered to him and strengthened themselves against Rehoboam son of Solomon, when Rehoboam was young and tender of heart and could not stand strong before them.
 2 Chronicles 13:8 And now you say that you will stand strong before the kingdom of Yehvah in the hand of David's sons. And you are a great multitude, and with you are the golden calves which Jeroboam made for you for gods.
-2 Chronicles 13:9 Have you not driven out Yehvah's priests, the sons of Aaron, and the Levites, and made for yourselves priests like the peoples of the lands? Whoever comes to fill his hand with a young bull and seven rams becomes a priest of what are not gods.[5]
+2 Chronicles 13:9 Have you not driven out Yehvah's priests, the sons of Aaron, and the Levites, and made for yourselves priests like the peoples of the lands? Whoever comes to fill his hand with a young bull and seven rams becomes a priest of what are not gods.[6]
 2 Chronicles 13:10 But as for us, Yehvah is our Gods, and we have not forsaken him. And the priests who minister to Yehvah are the sons of Aaron, and the Levites are in the work.
 2 Chronicles 13:11 And they burn to Yehvah burnt offerings every morning and every evening, and incense of spices, and the arrangement of bread is upon the pure table, and the golden lampstand and its lamps to burn every evening. For we keep the charge of Yehvah our Gods, but you have forsaken him.
-2 Chronicles 13:12 And see, with us at the head is the Gods, and his priests with the trumpets of shouting to sound the alarm against you.[6] Israel's sons, do not fight against Yehvah Gods of your fathers, for you will not prosper.”
+2 Chronicles 13:12 And see, with us at the head is the Gods, and his priests with the trumpets of shouting to sound the alarm against you.[7] Israel's sons, do not fight against Yehvah Gods of your fathers, for you will not prosper.”
 
 2 Chronicles 13:13 But Jeroboam turned the ambush around to come behind them. So they were before Judah, and the ambush was behind them.
-2 Chronicles 13:14 And Judah turned, and see, the battle was before and behind them. And they cried out to Yehvah, and the priests were sounding[7] with the trumpets.
+2 Chronicles 13:14 And Judah turned, and see, the battle was before and behind them. And they cried out to Yehvah, and the priests were sounding[8] with the trumpets.
 2 Chronicles 13:15 And Judah's men shouted. And it was, when Judah's men shouted, that the Gods struck Jeroboam and all Israel before Abijah and Judah.
 2 Chronicles 13:16 And Israel's sons fled from before Judah, and Gods gave them into their hand.
 2 Chronicles 13:17 And Abijah and his people struck them with a great slaughter, and there fell slain of Israel five hundred thousand chosen men.
 2 Chronicles 13:18 And Israel's sons were humbled at that time, and Judah's sons prevailed, because they leaned upon Yehvah Gods of their fathers.
-2 Chronicles 13:19 And Abijah pursued after Jeroboam and captured cities from him: House of God and its daughters, and Jeshanah[8] and its daughters, and Ephrain[9] and its daughters.
+2 Chronicles 13:19 And Abijah pursued after Jeroboam and captured cities from him: House of God and its daughters, and Jeshanah[9] and its daughters, and Ephrain[10] and its daughters.
 2 Chronicles 13:20 And Jeroboam did not retain strength again in the days of Abijahu. And Yehvah struck him, and he died.
 2 Chronicles 13:21 But Abijahu strengthened himself, and took for himself fourteen women, and begot twenty-two sons and sixteen daughters.
-2 Chronicles 13:22 And the rest of the matters of Abijah, and his ways, and his words, are written in the commentary[10] of the prophet Iddo.
+2 Chronicles 13:22 And the rest of the matters of Abijah, and his ways, and his words, are written in the commentary[11] of the prophet Iddo.
 
 Footnotes to 2 Chronicles 13 (Claude's rendering, not Darwin Fish's):
 [1] (2 Chronicles 13:2) מִיכָיָהוּ (miykhâyâhu) “Michaiahu” (= who is like Yah?) - found also in 2 Chronicles 17:7.
 [2] (2 Chronicles 13:2) 1 Kings 15:2 (Darwin) has “Maachah, daughter of Abishalom.” See 11:20. The LXX here has Μααχα.
 [3] (2 Chronicles 13:5) See Numbers 18:19 (Darwin): “It is a covenant of salt forever before Yehvah”; Leviticus 2:13.
-[4] (2 Chronicles 13:7) בְּנֵי בְלִיַּעַל (benêy veliyya`al) “sons of Belial” (KJV “the children of Belial”; NAS “scoundrels”; YLT “sons of worthlessness”), as Darwin has it in Deuteronomy 13:13(H14).
-[5] (2 Chronicles 13:9) See 1 Kings 12:31; 13:33.
-[6] (2 Chronicles 13:12) See Numbers 10:9.
-[7] (2 Chronicles 13:14) Written מחצצרים; read מַחְצְרִים (machtseriym).
-[8] (2 Chronicles 13:19) יְשָׁנָה (yeshânâh) “Jeshanah” (= old) - found also in Nehemiah 3:6; 12:39.
-[9] (2 Chronicles 13:19) Written עפרון; read עֶפְרַיִן (`ephrayin). The written form is “Ephron.”
-[10] (2 Chronicles 13:22) בְּמִדְרַשׁ (bemidrash) “in the commentary” (midrash; KJV “in the story”; NAS “in the treatise”; YLT “in the 'Inquiry'”), found also in 24:27 only.
+[4] (2 Chronicles 13:6) אֲדֹנָיו ('adonâyv) “his lords” (KJV, YLT “his lord”), plural, as Darwin has it in Genesis 24:9, where his footnote names this verse.
+[5] (2 Chronicles 13:7) בְּנֵי בְלִיַּעַל (benêy veliyya`al) “sons of Belial” (KJV “the children of Belial”; NAS “scoundrels”; YLT “sons of worthlessness”), as Darwin has it in Deuteronomy 13:13(H14). His footnote there has the whole, אֲנָשִׁים רֵקִים בְּנֵי בְלִיַּעַל ('anâshiym rêqiym benêy veliyya`al), “more literally, ‘vain men, sons of Belial.’” “Empty men” is as in his Judges 11:3 (compare Judges 9:4; 2 Samuel 6:20).
+[6] (2 Chronicles 13:9) See 1 Kings 12:31; 13:33.
+[7] (2 Chronicles 13:12) See Numbers 10:9.
+[8] (2 Chronicles 13:14) Written מחצצרים; read מַחְצְרִים (machtseriym).
+[9] (2 Chronicles 13:19) יְשָׁנָה (yeshânâh) “Jeshanah” (= old) - found also in Nehemiah 3:6; 12:39.
+[10] (2 Chronicles 13:19) Written עפרון; read עֶפְרַיִן (`ephrayin). The written form is “Ephron.”
+[11] (2 Chronicles 13:22) בְּמִדְרַשׁ (bemidrash) “in the commentary” (midrash; KJV “in the story”; NAS “in the treatise”; YLT “in the 'Inquiry'”), found also in 24:27 only.
 
 === 2 Chronicles 14 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/2-chronicles/14/
@@ -3406,7 +3407,7 @@ Footnotes to 2 Chronicles 25 (Claude's rendering, not Darwin Fish's):
 [3] (2 Chronicles 25:11) Compare 2 Kings 14:7 (Darwin): “He struck Edom in the valley of salt, ten thousand, and seized the Rock in the battle.”
 [4] (2 Chronicles 25:12) הַסָּלַע (hassâla`) “the Rock,” as Darwin has it in 2 Kings 14:7. Some think it is Sela, later Petra.
 [5] (2 Chronicles 25:17) Written לך; read לְכָה (lekhâh).
-[6] (2 Chronicles 25:18) “And Jehoash, king of Israel, sent to Amaziahu, king of Judah, saying, “The thicket that was in the Lebanon sent to the cedar that was in the Lebanon, saying, 'Give your daughter to my son for a woman.' And an animal of the field that was in the Lebanon passed by and trampled the thicket.” (2 Kings 14:9, Darwin Fish)
+[6] (2 Chronicles 25:18) “And Jehoash, king of Israel, sent to Amaziahu, king of Judah, saying, “The thicket that was in the Lebanon sent to the cedar that was in the Lebanon, saying, 'Give your daughter to my son for a woman.' And an animal of the field that was in the Lebanon passed by and trampled the thicket.” (2 Kings 14:9, Darwin Fish) “An animal of the field” is, more literally, “life of the field,” as Darwin says in his footnote at Genesis 37:20, which names this verse.
 [7] (2 Chronicles 25:23) שַׁעַר הַפּוֹנֶה (sha`ar happoneh) “the corner gate,” word for word “the gate that turns.” 26:9 and 2 Kings 14:13 have שַׁעַר הַפִּנָּה (sha`ar happinnâh), the usual word for “corner.”
 [8] (2 Chronicles 25:23) בֶּן יְהוֹאָחָז (ben yehow'âchâz) “son of Jehoahaz,” that is, Ahaziahu. See 21:17 and footnote. 2 Kings 14:13 (Darwin) has “son of Ahaziahu.”
 [9] (2 Chronicles 25:24) “He took” is supplied (so KJV). 2 Kings 14:14 has it in the Hebrew. “the sons of pledges” (hostages; KJV, NAS “the hostages”; YLT “the sons of the pledges”), as Darwin has it in 2 Kings 14:14. “with Obed-Edom”: the gatekeeper family over the storehouses (1 Chronicles 26:15).
@@ -3708,7 +3709,7 @@ Footnotes to 2 Chronicles 32 (Claude's rendering, not Darwin Fish's):
 [6] (2 Chronicles 32:12) “And when you say to me, 'To Yehvah our Gods we have trusted.' Is not Hezekiahu he who took away his high places and his altars and said to Judah and to Jerusalem, 'Before this altar you shall worship in Jerusalem.'”” (2 Kings 18:22, Darwin Fish)
 [7] (2 Chronicles 32:13) Darwin writes lowercase “gods” for the gods of the nations, “Have the gods of the nations surely delivered each his land from the hand of Assyria's king?” (2 Kings 18:33).
 [8] (2 Chronicles 32:15) אֱלוֹהַּ (eloahh) “god,” the singular, “any god of any nation or kingdom.”
-[9] (2 Chronicles 32:15) יַצִּילוּ (yatsiylu) “they will deliver,” a plural verb with אֱלֹהֵיכֶם (elohey-chem) “your Gods.” Compare 2 Kings 19:10 (Darwin), “Do not let your Gods in whom you trust deceive you.”
+[9] (2 Chronicles 32:15) יַצִּילוּ (yatsiylu) “they will deliver,” a plural verb with אֱלֹהֵיכֶם (elohey-chem) “your Gods.” Compare 2 Kings 19:10 (Darwin), “Do not let your Gods in whom you trust deceive you.” Darwin has this sentence, more literally, “Indeed for your Gods will not deliver you from my hand,” in He Is Holy Gods <https://holygods.org/atc/heisholygods/#n-12>, endnote 12. “How much less” (אַף כִּי, 'aph kiy) is as he has it in 1 Kings 8:27, “How much less this house that I built.”
 [10] (2 Chronicles 32:17) 2 Kings 19:14-16; Darwin, “hear the words of Sennacherib, which he sent to reproach living Gods” (2 Kings 19:16).
 [11] (2 Chronicles 32:18) Darwin, “in Judean” (KJV “in the Jews' speech”) (2 Kings 18:28), where they would not “speak … Aramaic” (2 Kings 18:26).
 [12] (2 Chronicles 32:19) Darwin, “for they are not gods, but the work of man's hands, wood and stone” (2 Kings 19:18).
@@ -3741,17 +3742,17 @@ Web page: https://holygods.org/2-chronicles/33/
 2 Chronicles 33:12 And when he was in distress, he entreated the face of Yehvah his Gods and humbled himself greatly before the Gods of his fathers.
 2 Chronicles 33:13 And he prayed to him, and he was entreated by him and heard his supplication, and brought him back to Jerusalem to his kingdom. Then Manasseh knew that Yehvah, he is the Gods.[7]
 2 Chronicles 33:14 And after this he built an outer wall for David's city, west of Gihon in the valley, and to the entrance at the Fish Gate, and around the Ophel,[8] and raised it very high. And he put rulers of the army in all the fortified cities in Judah.
-2 Chronicles 33:15 And he removed the foreign gods and the figure from Yehvah's house, and all the altars that he had built in the mountain of Yehvah's house and in Jerusalem, and threw them outside the city.
-2 Chronicles 33:16 And he built[9] Yehvah's altar and sacrificed upon it sacrifices of peace offerings and thanksgiving, and said to Judah to serve Yehvah Gods of Israel.
+2 Chronicles 33:15 And he removed the gods of the foreigner[9] and the figure from Yehvah's house, and all the altars that he had built in the mountain of Yehvah's house and in Jerusalem, and threw them outside the city.
+2 Chronicles 33:16 And he built[10] Yehvah's altar and sacrificed upon it sacrifices of peace offerings and thanksgiving, and said to Judah to serve Yehvah Gods of Israel.
 2 Chronicles 33:17 But the people still sacrificed on the high places, only to Yehvah their Gods.
 2 Chronicles 33:18 And the rest of the matters of Manasseh, and his prayer to his Gods, and the words of the seers who spoke to him in the name of Yehvah Gods of Israel, see, they are upon the matters of Israel's kings.
-2 Chronicles 33:19 And his prayer, and how he was entreated by him, and all his sin and his unfaithfulness, and the places in which he built high places and stood up the Ashers and the carved images before he humbled himself, see, they are written upon the matters of Hozai.[10]
-2 Chronicles 33:20 And Manasseh lay down with his fathers, and they buried him in his house. And Amon his son reigned in his place.[11]
+2 Chronicles 33:19 And his prayer, and how he was entreated by him, and all his sin and his unfaithfulness, and the places in which he built high places and stood up the Ashers and the carved images before he humbled himself, see, they are written upon the matters of Hozai.[11]
+2 Chronicles 33:20 And Manasseh lay down with his fathers, and they buried him in his house. And Amon his son reigned in his place.[12]
 2 Chronicles 33:21 Amon was a son of twenty-two years when he began to reign, and he reigned two years in Jerusalem.
 2 Chronicles 33:22 And he did the bad in Yehvah's eyes, as Manasseh his father had done. And Amon sacrificed to all the carved images that Manasseh his father had made, and served them.
 2 Chronicles 33:23 And he did not humble himself before Yehvah as Manasseh his father had humbled himself, for he, Amon, increased guilt.
 2 Chronicles 33:24 And his servants conspired against him and killed him in his house.
-2 Chronicles 33:25 But the people of the land struck all those who conspired against King Amon, and the people of the land made Josiahu his son reign in his place.[12]
+2 Chronicles 33:25 But the people of the land struck all those who conspired against King Amon, and the people of the land made Josiahu his son reign in his place.[13]
 
 Footnotes to 2 Chronicles 33 (Claude's rendering, not Darwin Fish's):
 [1] (2 Chronicles 33:1) 2 Kings 21:1 adds, “And the name of his mother was Hephzi-bah” (Darwin).
@@ -3762,10 +3763,11 @@ Footnotes to 2 Chronicles 33 (Claude's rendering, not Darwin Fish's):
 [6] (2 Chronicles 33:11) בַּחֹחִים (bachochiym) “with hooks” (so NAS; or thorns; KJV “among the thorns”; ASV “in chains”). Compare 2 Kings 19:28, where Yehvah says to Sennacherib, “I will put a hook in your nose” (Darwin), there a different word, חַח (chach).
 [7] (2 Chronicles 33:13) Compare 1 Kings 18:39 (Darwin), “Yehvah, he is the Gods. Yehvah, he is the Gods.”
 [8] (2 Chronicles 33:14) See 27:3, “the Ophel.”
-[9] (2 Chronicles 33:16) Written ויכן; read וַיִּבֶן (vayyiven).
-[10] (2 Chronicles 33:19) חוֹזָי (chozây) “Hozai” (so NAS, YLT; KJV “the seers”), perhaps “my seers.” The LXX has τῶν ὁρώντων (tôn horôntôn) “of the seers.”
-[11] (2 Chronicles 33:20) 2 Kings 21:18 (Darwin), “and was buried in the garden of his house, Uzza's garden.”
-[12] (2 Chronicles 33:25) “And the people of the land struck all those who conspired against Amon the king, and the people of the land made Josiahu his son reign in his place.” (2 Kings 21:24, Darwin Fish)
+[9] (2 Chronicles 33:15) אֱלֹהֵי הַנֵּכָר ('elohêy hannêkhâr) “the gods of the foreigner” (KJV “the strange gods”; YLT “the gods of the stranger”), as Darwin has it in Judges 10:16, where his footnote names this verse.
+[10] (2 Chronicles 33:16) Written ויכן; read וַיִּבֶן (vayyiven).
+[11] (2 Chronicles 33:19) חוֹזָי (chozây) “Hozai” (so NAS, YLT; KJV “the seers”), perhaps “my seers.” The LXX has τῶν ὁρώντων (tôn horôntôn) “of the seers.”
+[12] (2 Chronicles 33:20) 2 Kings 21:18 (Darwin), “and was buried in the garden of his house, Uzza's garden.”
+[13] (2 Chronicles 33:25) “And the people of the land struck all those who conspired against Amon the king, and the people of the land made Josiahu his son reign in his place.” (2 Kings 21:24, Darwin Fish)
 
 === 2 Chronicles 34 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/2-chronicles/34/
@@ -3806,7 +3808,7 @@ Web page: https://holygods.org/2-chronicles/34/
 
 Footnotes to 2 Chronicles 34 (Claude's rendering, not Darwin Fish's):
 [1] (2 Chronicles 34:1) 2 Kings 22:1 adds, “And his mother's name was Jedidah, daughter of Adaiah from Bozkath” (Darwin).
-[2] (2 Chronicles 34:2) “And he did the right in Yehvah's eyes and walked in all the way of David his father and did not turn aside right or left.” (2 Kings 22:2, Darwin Fish)
+[2] (2 Chronicles 34:2) “And he did the right in Yehvah's eyes and walked in all the way of David his father and did not turn aside right or left.” (2 Kings 22:2, Darwin Fish) “Right or left” is, more literally, “right and left,” as Darwin says in his footnote at Deuteronomy 5:32, which names this verse.
 [3] (2 Chronicles 34:4) Compare 2 Kings 23:6 (Darwin), “and ground to ash and cast her dust upon the grave of the sons of the people.”
 [4] (2 Chronicles 34:5) Written מזבחותים; read מִזְבְּחוֹתָם (mizbechotâm). This fulfilled the word of the man of the Gods from Judah against the altar at House of God (1 Kings 13:2); see 2 Kings 23:16, Darwin, “and took the bones from the graves and burned upon the altar, and defiled it, according to Yehvah's word that the man of Gods proclaimed.”
 [5] (2 Chronicles 34:6) Written בהר; read בְּחַרְבֹתֵיהֶם (becharvotêhem). The written form, בהר בתיהם (vhr vtyhm), can be read “in the mountain of their houses.” The read form, בְּחַרְבֹתֵיהֶם (becharvoteyhem) “in their ruins” (or “with their swords”; KJV “with their mattocks”; NAS “in their surrounding ruins”; YLT “with their tools”).
@@ -4762,7 +4764,7 @@ Nehemiah 5:18 And what was prepared for one day was one ox, six choice sheep, an
 Nehemiah 5:19 Remember for me, my Gods, for good, all that I have done for this people.[7]
 
 Footnotes to Nehemiah 5 (Claude's rendering, not Darwin Fish's):
-[1] (Nehemiah 5:5) וְאֵין לְאֵל יָדֵנוּ (ve'êyn le'êl yâdênu) “and there is no power to our hand” (KJV “neither is it in our power to redeem them”), as Deuteronomy 28:32 (Darwin), “And your hand will have no power.”
+[1] (Nehemiah 5:5) וְאֵין לְאֵל יָדֵנוּ (ve'êyn le'êl yâdênu) “and there is no power to our hand” (KJV “neither is it in our power to redeem them”), as Deuteronomy 28:32 (Darwin), “And your hand will have no power.” The idiom is, more literally, “there is to God,” as Darwin says in his footnote at Genesis 31:29, which names this verse. אֵל ('êl), a word for God, is used in it “in the sense of ‘power.’”
 [2] (Nehemiah 5:7) Written נשאים; read נֹשִׁים (noshiym). מַשָּׁא (mashshâ') “a loan on interest,” from נָשָׁה (nâshâh) “lend.”
 [3] (Nehemiah 5:9) Written ויאמר; read וָאוֹמַר (vâ'omar). The written form is “and he said.”
 [4] (Nehemiah 5:11) “The hundredth” (KJV “the hundredth part”), that is, one in a hundred each month. The law forbade it: Leviticus 25:36 (Darwin), “You shall not take from him interest and increase, and you shall fear from your Gods, and your brother shall live with you.”
@@ -5678,14 +5680,14 @@ How this rendering was made
 === Job 1 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/job/1/
 
-Job 1:1 There was a man in the land of Uz,[2] Job[3] was his name. And that man was perfect and upright, and fearing Gods and turning from bad.[4]
+Job 1:1 There was a man in the land of Uz,[2] Job[3] was his name. And that man was of integrity and upright, and fearing Gods and turning from bad.[4]
 Job 1:2 And seven sons and three daughters were born to him.
 Job 1:3 And his livestock was seven thousand sheep, and three thousand camels, and five hundred yoke of cattle, and five hundred female donkeys, and very many servants. And that man was greater than all the sons of the East.[5]
 Job 1:4 And his sons would go and make a feast in the house of each one on his day. And they would send and call for their three sisters to eat and to drink with them.[6]
 Job 1:5 And it was, when the days of the feast had gone around, that Job would send and sanctify them, and rise early in the morning and offer up burnt offerings according to the number of them all. For Job said, “Perhaps my sons have sinned and blessed Gods in their heart.” Thus Job did all the days.[7]
 Job 1:6 And it was the day, and the sons of the Gods came to present themselves before Yehvah. And the Satan also came among them.[8]
 Job 1:7 And Yehvah said to the Satan, “From where do you come?” And the Satan answered Yehvah and said, “From roaming in the earth and from walking about in it.”[9]
-Job 1:8 And Yehvah said to the Satan, “Have you set your heart upon my servant Job, that there is none like him in the earth, a man perfect and upright, fearing Gods and turning from bad?”
+Job 1:8 And Yehvah said to the Satan, “Have you set your heart upon my servant Job, that there is none like him in the earth, a man of integrity and upright, fearing Gods and turning from bad?”
 Job 1:9 And the Satan answered Yehvah and said, “Is it for nothing that Job fears Gods?
 Job 1:10 Have you not put a hedge around him, and around his house, and around all that he has on every side?[10] The work of his hands you have blessed, and his livestock has broken out in the land.
 Job 1:11 But now, send your hand, please, and touch all that he has, if he will not bless you to your face.”[11]
@@ -5710,11 +5712,11 @@ Job 1:22 In all this Job did not sin, nor give foolishness to Gods.[16]
 Footnotes to Job 1 (Claude's rendering, not Darwin Fish's):
 [2] (Job 1:1) Uz is a son of Aram (Genesis 10:23) and of Nahor (Genesis 22:21), and Edom's land is linked with Uz in Lamentations 4:21.
 [3] (Job 1:1) אִיּוֹב ('iyyov) “Job” - found 58 times, e.g. Job 1:5(3x), 8-9, 14, 20, 22.
-[4] (Job 1:1) תָּם וְיָשָׁר (tâm veyâshâr) “perfect and upright” (so KJV; NAS “blameless, upright”; BSB “blameless and upright”). Darwin renders the related תָּמִים (tâmiym) “perfect” in Genesis 17:1, “Walk before me and be perfect.”
+[4] (Job 1:1) תָּם וְיָשָׁר (tâm veyâshâr) “of integrity and upright” (KJV “perfect and upright”; NAS “blameless, upright”; BSB “blameless and upright”). Darwin has אִישׁ תָּם ('iysh tâm) as “a man of integrity” in Genesis 25:27, and his footnote there names this verse; 1:8 and 2:3. The word is “perfect” in 8:20 and 9:20-22. Darwin renders the related תָּמִים (tâmiym) “perfect” in Genesis 17:1, “Walk before me and be perfect.”
 [5] (Job 1:3) Darwin, “And Jacob lifted up his feet and went to the land of the sons of the East” (Genesis 29:1).
 [6] (Job 1:4) Written אחיתיהם; read אַחְיוֹתֵיהֶם ('achyotêhem). The Kethiv and Qere differ only in spelling.
 [7] (Job 1:5) וּבֵרֲכוּ (uvêrachu) “and blessed” (so YLT; KJV, NAS “cursed”), used here, as in verse 11 and 2:5, 9, in a bad sense. Darwin keeps “blessed” in 1 Kings 21:10, “You blessed Gods and king!” and says in his footnote that “here and in 1 Kings 21:13; Job 1:5, 11; 2:5, 9, the context dictates it being used in a bad sense.”
-[8] (Job 1:6) בְּנֵי הָאֱלֹהִים (benêy hâ'elohiym) “the sons of the Gods” (KJV, NAS “the sons of God”), as Darwin renders it in Genesis 6:2. Here they are the messengers of heaven (compare 38:7). הַשָּׂטָן (hassâtân) “the Satan” (= the adversary). Darwin renders שָׂטָן (sâtân) “adversary” in Numbers 22:22 and 1 Kings 11:14, and Σατανᾶς (Satanas) “Satan” in the New Testament (e.g. Matthew 4:10, “Get behind me, Satan!”).
+[8] (Job 1:6) בְּנֵי הָאֱלֹהִים (benêy hâ'elohiym) “the sons of the Gods” (KJV, NAS “the sons of God”), as Darwin renders it in Genesis 6:2. Here they are the messengers of heaven (compare 38:7). הַשָּׂטָן (hassâtân) “the Satan” (= the adversary), as Darwin has it in MacArthur Wars Against The Truth <https://holygods.org/atc/macwars/#n-3>, endnote 3; his footnote at Numbers 22:22 has, “more literally ‘the adversary.’” He renders שָׂטָן (sâtân) “adversary” in Numbers 22:22 and 1 Kings 11:14, and Σατανᾶς (Satanas) “Satan” in the New Testament (e.g. Matthew 4:10, “Get behind me, Satan!”).
 [9] (Job 1:7) Compare 1 Peter 5:8, “Your adversary the devil walks around as a roaring lion, seeking whom he may swallow up.”
 [10] (Job 1:10) Written את; read אַתָּה ('attâh). The Kethiv אַתְּ (at) and Qere אַתָּה (attâh) are both “you.”
 [11] (Job 1:11) “Bless” (KJV, NAS “curse”) in a bad sense, as in verse 5. “If he will not” is the form of an oath: “surely he will.”
@@ -5729,20 +5731,20 @@ Web page: https://holygods.org/job/2/
 
 Job 2:1 And it was the day, and the sons of the Gods came to present themselves before Yehvah. And the Satan also came among them to present himself before Yehvah.
 Job 2:2 And Yehvah said to the Satan, “From where do you come?” And the Satan answered Yehvah and said, “From roaming in the earth and from walking about in it.”
-Job 2:3 And Yehvah said to the Satan, “Have you set your heart on my servant Job, that there is none like him in the earth, a man perfect and upright, fearing Gods and turning from bad? And he still holds fast his perfection, though you incited me against him to swallow him up for nothing.”[1]
+Job 2:3 And Yehvah said to the Satan, “Have you set your heart on my servant Job, that there is none like him in the earth, a man of integrity and upright, fearing Gods and turning from bad? And he still holds fast his integrity, though you incited me against him to swallow him up for nothing.”[1]
 Job 2:4 And the Satan answered Yehvah and said, “Skin for skin! And all that a man has he will give for his soul.
 Job 2:5 But now, send your hand, please, and touch his bone and his flesh, if he will not bless you to your face.”[2]
 Job 2:6 And Yehvah said to the Satan, “Look, he is in your hand. Only keep his soul.”
 Job 2:7 So the Satan went out from the presence of Yehvah, and struck Job with bad boils from the sole of his foot to his crown.[3]
 Job 2:8 And he took for himself a potsherd to scrape himself with it, and he was sitting in the midst of the ashes.
-Job 2:9 Then his woman said to him, “Are you still holding fast your perfection? Bless Gods and die!”[4]
+Job 2:9 Then his woman said to him, “Are you still holding fast your integrity? Bless Gods and die!”[4]
 Job 2:10 But he said to her, “As one of the foolish women speaks, you speak. Shall we indeed accept the good from the Gods, and shall we not accept the bad?” In all this Job did not sin with his lips.[5]
 Job 2:11 And Job's three friends heard of all this bad that had come upon him, and they came each man from his place, Eliphaz the Temanite, and Bildad[6] the Shuhite, and Zophar[7] the Naamathite. And they met together to come to show him sympathy and to comfort him.[8]
 Job 2:12 And they lifted up their eyes from far away and did not recognize him. And they lifted up their voice and wept, and tore each man his robe and threw dust upon their heads toward the heavens.
 Job 2:13 And they sat with him on the ground seven days and seven nights, and none spoke a word to him, for they saw that the pain was very great.
 
 Footnotes to Job 2 (Claude's rendering, not Darwin Fish's):
-[1] (Job 2:3) תֻּמָּתוֹ (tummâtô) “his perfection” (integrity; KJV, NAS, YLT “his integrity”), from the root of “perfect” (1:1). Also in verse 9; 27:5; 31:6.
+[1] (Job 2:3) תֻּמָּתוֹ (tummâtô) “his integrity” (so KJV, NAS, YLT), from the root of “of integrity” (1:1). Also in verse 9; 27:5; 31:6.
 [2] (Job 2:5) “Bless” (KJV, NAS “curse”) in a bad sense, as in 1:5, 11.
 [3] (Job 2:7) Written עד; read וְעַד (ve`ad). The Qere adds “and.” Darwin, “Yehvah will strike you with bad boils … from the sole of your foot and unto your crown” (Deuteronomy 28:35).
 [4] (Job 2:9) “Bless” (so YLT; KJV, NAS “curse”) in a bad sense (1:5). The LXX adds a long speech of Job's woman here.
@@ -5836,7 +5838,7 @@ Job 4:4 Your words have raised up the one who stumbled,
 Job 4:5 But now it comes to you, and you are weary.
     It touches you, and you are terrified.
 Job 4:6 Is not your fear your confidence,
-    and the perfection of your ways your hope?[1]
+    and the integrity of your ways your hope?[1]
 
 Job 4:7 Remember, please, who ever perished being innocent?
     And where were the upright cut off?
@@ -5873,7 +5875,7 @@ Job 4:21 Is not their tent cord pulled up within them?
     They die, and not in wisdom.’
 
 Footnotes to Job 4 (Claude's rendering, not Darwin Fish's):
-[1] (Job 4:6) וְתֹם דְּרָכֶיךָ (vetom derâkeykâ) “and the perfection of your ways” (KJV “the uprightness of thy ways”; NAS “the integrity of your ways”; YLT “the perfection of thy ways”), from the root of “perfect” (1:1).
+[1] (Job 4:6) וְתֹם דְּרָכֶיךָ (vetom derâkeykâ) “and the integrity of your ways” (so NAS; KJV “the uprightness of thy ways”; YLT “the perfection of thy ways”), from the root of “of integrity” (1:1).
 [2] (Job 4:8) Compare Galatians 6:7, “for whatever a man sows, this he will also reap.”
 [3] (Job 4:9) So Darwin words this verse in Man's Breath is God's Breath is God <https://holygods.org/atc/breath/#n-8>, endnote 8 (KJV “By the blast of God they perish, and by the breath of his nostrils are they consumed”). Compare Exodus 15:8 (Darwin), “And by the breath of your nostrils the waters piled up.”
 [4] (Job 4:11) Five words for “lion” are in verses 10-11.
@@ -7281,7 +7283,7 @@ Job 27:3 for all the while my breath is in me,
 Job 27:4 my lips will not speak injustice,
     nor my tongue utter deceit.
 Job 27:5 Far be it from me that I should declare you right.
-    Until I expire, I will not put away my perfection from me.[4]
+    Until I expire, I will not put away my integrity from me.[4]
 Job 27:6 My righteousness I hold fast and will not let it go.
     My heart does not reproach me for any of my days.
 
@@ -7324,8 +7326,8 @@ Job 27:23 It claps its hands at him,
 Footnotes to Job 27 (Claude's rendering, not Darwin Fish's):
 [1] (Job 27:1) מְשָׁלוֹ (meshâlô) “his discourse” (proverb, parable; KJV “his parable”; YLT “his simile”), as Darwin renders it of Balaam, “And he took up his proverb and said” (Numbers 23:7). Also in 29:1.
 [2] (Job 27:2) חַי־אֵל (chay-'êl) “God lives” is Darwin's wording for this verse in his footnote at Judges 8:19 (KJV “As God liveth”). It is the form of an oath, as “Yehvah lives” in 1 Samuel 26:10 (Darwin). Compare Ruth 1:20 (Darwin), “for the Almighty has dealt very bitterly with me.”
-[3] (Job 27:3) Darwin, “and breathed in his nostrils the breath of life” (Genesis 2:7). See Man's Breath is God's Breath is God <https://holygods.org/atc/breath/>.
-[4] (Job 27:5) חָלִילָה לִּי (châliylâh liy) “Far be it from me” (so NAS; KJV “God forbid”; YLT “Pollution to me”), as Darwin renders it in Genesis 18:25, “Far be it for you to do such a thing as this.” תֻּמָּתִי (tummâtiy) “my perfection,” as in 2:3, 9.
+[3] (Job 27:3) Darwin, “and breathed in his nostrils the breath of life” (Genesis 2:7). See Man's Breath is God's Breath is God <https://holygods.org/atc/breath/>. “In my nostrils” is, more literally, “in my nostril,” singular, as Darwin says there in endnote 21.
+[4] (Job 27:5) חָלִילָה לִּי (châliylâh liy) “Far be it from me” (so NAS; KJV “God forbid”; YLT “Pollution to me”), as Darwin renders it in Genesis 18:25, “Far be it for you to do such a thing as this.” תֻּמָּתִי (tummâtiy) “my integrity” (KJV “mine integrity”), as in 2:3, 9.
 [5] (Job 27:13) Job takes up Zophar's words of 20:29.
 [6] (Job 27:15) Written שרידו; read שְׂרִידָיו (seriydâyv). The Kethiv reads “his survivor,” the Qere “his survivors.”
 
@@ -7387,19 +7389,20 @@ Job 28:24 For he looks to the ends of the earth,
 Job 28:25 to make a weight for the wind,
     and he measures out the waters by measure.
 Job 28:26 When he made a statute for the rain,
-    and a way for the thunderbolt,
+    and a way for the lightning of sounds,[5]
 Job 28:27 then he saw it and declared it.
     He established it, and searched it out.
 Job 28:28 And he said to man,
     ‘Look, the fear of my Lords, that is wisdom,
-    and to turn from bad is understanding.’”[5]
+    and to turn from bad is understanding.’”[6]
 
 Footnotes to Job 28 (Claude's rendering, not Darwin Fish's):
 [1] (Job 28:6) סַפִּיר (sappiyr) “sapphire,” as Darwin has it in Exodus 28:18.
 [2] (Job 28:16) שֹׁהַם (shoham) “onyx,” as Darwin has it, “The Bdellium and the onyx stone are there” (Genesis 2:12).
 [3] (Job 28:18) Compare Proverbs 3:15; 8:11.
 [4] (Job 28:19) פִּטְדָה (pitdâh) “topaz,” as Darwin has it in Exodus 28:17.
-[5] (Job 28:28) אֲדֹנָי ('adonây) “my Lords,” as Darwin renders it (e.g. Genesis 18:27, “I have undertaken to speak to my Lords”). The only use of this name in Job. Compare 1:1, “fearing Gods and turning from bad,” and Proverbs 1:7; 9:10. See The True Fear of God <https://holygods.org/atc/fearofgod/>.
+[5] (Job 28:26) חֲזִיז קֹלוֹת (chaziyz qolot) “the lightning of sounds” (KJV “the lightning of the thunder”; YLT “the brightness of the voices”). Darwin has קֹלֹת (qolot) as “sounds” in Exodus 19:16, where his footnote has, more literally, “voices” or “sounds,” and names this verse and 38:25.
+[6] (Job 28:28) אֲדֹנָי ('adonây) “my Lords,” as Darwin renders it (e.g. Genesis 18:27, “I have undertaken to speak to my Lords”). The only use of this name in Job. Compare 1:1, “fearing Gods and turning from bad,” and Proverbs 1:7; 9:10. See The True Fear of God <https://holygods.org/atc/fearofgod/>.
 
 === Job 29 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/job/29/
@@ -7558,7 +7561,7 @@ Job 31:4 Does he not see my ways,
 Job 31:5 If I have walked with vanity,
     and my foot has hurried upon deceit,
 Job 31:6 let him weigh me in just balances,
-    and let God know my perfection.
+    and let God know my integrity.
 Job 31:7 If my step has turned out of the way,
     and my heart has walked after my eyes,
     and any blemish has clung to my hands,
@@ -8130,7 +8133,7 @@ Job 38:23 which I have reserved for the time of distress,
 Job 38:24 Where is the way that the light is divided,
     or the east wind scattered over the earth?
 Job 38:25 Who has divided a channel for the overflowing water,
-    and a way for the thunderbolt,
+    and a way for the lightning of sounds,[5]
 Job 38:26 to cause it to rain upon a land where no man is,
     a wilderness in which there is no man,
 Job 38:27 to satisfy the desolate and waste ground,
@@ -8143,9 +8146,9 @@ Job 38:30 The waters hide themselves like a stone,
     and the face of the deep is frozen.
 
 Job 38:31 Can you bind the bands of the Pleiades,
-    or loosen the cords of Orion?[5]
+    or loosen the cords of Orion?[6]
 Job 38:32 Can you bring out the Mazzaroth in its season,
-    or lead the Bear with her sons?[6]
+    or lead the Bear with her sons?[7]
 Job 38:33 Do you know the statutes of the heavens?
     Can you set its rule over the earth?
 Job 38:34 Can you lift up your voice to the clouds,
@@ -8164,7 +8167,7 @@ Job 38:39 Can you hunt the prey for the lioness,
 Job 38:40 when they crouch in their dens,
     and lie in wait in the thicket?
 Job 38:41 Who provides for the raven his food,
-    when his young cry to God,[7]
+    when his young cry to God,[8]
     and wander about for lack of food?
 
 Footnotes to Job 38 (Claude's rendering, not Darwin Fish's):
@@ -8172,9 +8175,10 @@ Footnotes to Job 38 (Claude's rendering, not Darwin Fish's):
 [2] (Job 38:7) בְּנֵי אֱלֹהִים (benêy 'elohiym) “sons of Gods,” as in 1:6; 2:1 and Genesis 6:2 (Darwin).
 [3] (Job 38:12) Written ידעתה שחר; read יִדַּעְתָּה (yidda`tâh). The Kethiv and Qere differ only in spelling.
 [4] (Job 38:23) Compare Exodus 9:18 (Darwin), “I will cause a very heavy hail to rain down,” and Joshua 10:11.
-[5] (Job 38:31) כִּימָה (kiymâh) “the Pleiades” (so KJV; YLT “Kimah”) and כְסִיל (kesiyl) “Orion,” as in 9:9 and Amos 5:8. The names are uncertain.
-[6] (Job 38:32) מַזָּרוֹת (mazzârôt) “Mazzaroth,” found only here, perhaps the constellations of the zodiac. עַיִשׁ (`ayish) “the Bear,” as עָשׁ (`âsh) in 9:9.
-[7] (Job 38:41) Written ילדו; read יְלָדָיו (yelâdâyv). The Kethiv and Qere differ only in spelling. Compare Luke 12:24 (Darwin), “Observe the ravens, that they do not sow nor reap … and God feeds them.”
+[5] (Job 38:25) חֲזִיז קֹלוֹת (chaziyz qolot) “the lightning of sounds” (KJV “the lightning of thunder”; YLT “the lightning of the voices”), as in 28:26; see the footnote there.
+[6] (Job 38:31) כִּימָה (kiymâh) “the Pleiades” (so KJV; YLT “Kimah”) and כְסִיל (kesiyl) “Orion,” as in 9:9 and Amos 5:8. The names are uncertain.
+[7] (Job 38:32) מַזָּרוֹת (mazzârôt) “Mazzaroth,” found only here, perhaps the constellations of the zodiac. עַיִשׁ (`ayish) “the Bear,” as עָשׁ (`âsh) in 9:9.
+[8] (Job 38:41) Written ילדו; read יְלָדָיו (yelâdâyv). The Kethiv and Qere differ only in spelling. Compare Luke 12:24 (Darwin), “Observe the ravens, that they do not sow nor reap … and God feeds them.”
 
 === Job 39 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/job/39/
@@ -8211,7 +8215,7 @@ Job 39:13 The wing of the ostriches flaps joyfully,[3]
 Job 39:14 For she leaves her eggs on the earth,
     and warms them upon the dust,
 Job 39:15 and forgets that a foot may crush them,
-    or that the beast of the field may trample them.
+    or that the beast of the field may trample them.[4]
 Job 39:16 She is hard toward her young, as though they were not hers.
     Her labor is in vain, without dread,
 Job 39:17 because God has made her forget wisdom,
@@ -8223,7 +8227,7 @@ Job 39:19 Have you given the horse his might?
     Have you clothed his neck with a mane?
 Job 39:20 Do you make him leap like the locust?
     The majesty of his snorting is terrible.
-Job 39:21 They paw in the valley, and he rejoices in strength.[4]
+Job 39:21 They paw in the valley, and he rejoices in strength.[5]
     He goes out to meet the weapons.
 Job 39:22 He laughs at dread and is not dismayed,
     and does not turn back from the sword.
@@ -8236,24 +8240,25 @@ Job 39:25 As often as the horn sounds, he says, ‘Aha!’
     the thunder of the princes and the shouting.
 
 Job 39:26 Does the hawk fly by your understanding,
-    and spread his wings toward the south?[5]
+    and spread his wings toward the south?[6]
 Job 39:27 Does the eagle mount up at your command,
     and make his nest on high?
 Job 39:28 On the rock he dwells and lodges,
     upon the crag of the rock and the stronghold.
 Job 39:29 From there he searches for food.
     His eyes see it from afar.
-Job 39:30 And his young ones suck up blood,[6]
-    and where the slain are, there he is.”[7]
+Job 39:30 And his young ones suck up blood,[7]
+    and where the slain are, there he is.”[8]
 
 Footnotes to Job 39 (Claude's rendering, not Darwin Fish's):
 [1] (Job 39:9) רְאֵם (re'êm) “rhino” (NKJV “wild ox”; KJV “the unicorn”; NAS “the wild ox”; YLT “a Reem”), as Darwin renders it, “He has as an eminence of a rhino” (Numbers 23:22); “and horns of a rhino” (Deuteronomy 33:17). See Unicorns? <https://holygods.org/atc/unicorns/>
 [2] (Job 39:12) Written ישוב; read יָשִׁיב (yâshiyv). The Kethiv reads “that he will return,” the Qere “that he will bring back.”
 [3] (Job 39:13) “The ostriches” (NAS “The ostriches' wings”; KJV “the peacocks”) is רְנָנִים (renâniym), found only here.
-[4] (Job 39:21) “They paw” is plural in the Hebrew (KJV “He paweth”; YLT “They dig in a valley, and he rejoiceth in power”).
-[5] (Job 39:26) Written כנפו; read כְּנָפָיו (kenâphâyv). The Kethiv reads “his wing,” the Qere “his wings.”
-[6] (Job 39:30) Written ואפרחו; read וְאֶפְרֹחָיו (ve'ephrochâyv). The Kethiv and Qere differ only in spelling.
-[7] (Job 39:30) Compare Matthew 24:28 (Darwin), “For wherever the corpse is, there shall the eagles be gathered together.”
+[4] (Job 39:15) חַיַּת הַשָּׂדֶה (chayyat hasâdeh) “the beast of the field” (KJV “the wild beast”) is, more literally, “life of the field,” as Darwin says in his footnote at Genesis 37:20, which names this verse.
+[5] (Job 39:21) “They paw” is plural in the Hebrew (KJV “He paweth”; YLT “They dig in a valley, and he rejoiceth in power”).
+[6] (Job 39:26) Written כנפו; read כְּנָפָיו (kenâphâyv). The Kethiv reads “his wing,” the Qere “his wings.”
+[7] (Job 39:30) Written ואפרחו; read וְאֶפְרֹחָיו (ve'ephrochâyv). The Kethiv and Qere differ only in spelling.
+[8] (Job 39:30) Compare Matthew 24:28 (Darwin), “For wherever the corpse is, there shall the eagles be gathered together.”
 
 === Job 40 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/job/40/
@@ -9110,7 +9115,7 @@ Psalms 18:14 [1] And he sent his arrows and scattered them,
 Psalms 18:15 [1] And channels of waters were seen,
     and foundations of the world were uncovered
     at your rebuke, Yehvah,
-    from the breath of the wind of your nostril.
+    from the breath of the wind of your nostril.[4]
 Psalms 18:16 [1] He sent from the heights and took me
     and drew me out from many waters.
 Psalms 18:17 [1] He delivered me from my strong enemy,
@@ -9144,7 +9149,7 @@ Psalms 18:30 [1] The God, his way is blameless.
     The speech of Yehvah is refined.
     He is a shield to all who seek refuge in him.
 Psalms 18:31 [1] For who is God except Yehvah?
-    And who is a rock except our Gods?[4]
+    And who is a rock except our Gods?[5]
 Psalms 18:32 [1] The God who girds me with strength,
     and makes my way blameless,
 Psalms 18:33 [1] making my feet as deer,
@@ -9184,18 +9189,19 @@ Psalms 18:48 [1] delivering me from my enemies.
     Also you lift me up above those who rise against me.
     From the violent man you deliver me.
 Psalms 18:49 [1] Therefore I will thank you, Yehvah, in the nations,
-    and to your name I will sing praise.[5]
+    and to your name I will sing praise.[6]
 Psalms 18:50 [1] Magnifying salvations of his king,
     and working kindness towards his anointed,
-    to David and to his seed forever.[6]
+    to David and to his seed forever.[7]
 
 Footnotes to Psalms 18 (Claude's rendering, not Darwin Fish's):
 [1] (title, Psalms 18:1-50) The Hebrew text numbers this psalm differently: the title is verse 1, and verses 1-50 are verses 2-51.
 [2] (title) This psalm is also found, with small differences, in 2 Samuel 22, and Darwin's wording there is followed here wherever the Hebrew is the same.
 [3] (Psalms 18:2) Darwin, “Yehvah is my rock and my stronghold and my deliverer for me. Gods of my rock, I will seek refuge in him, my shield and horn of my salvation, my fortress and my refuge” (2 Samuel 22:2-3).
-[4] (Psalms 18:31) אֱלוֹהַּ ('elôah) “God,” singular, where 2 Samuel 22:32 has אֵל ('êl), Darwin's “For who is God except Yehvah.”
-[5] (Psalms 18:49) Quoted in Romans 15:9 (Darwin), “Because of this, I will confess to you among nations, and to your name I will sing praise.”
-[6] (Psalms 18:50) Written מגדל; read מַגְדִּיל (magdiyl). The Kethiv and Qere differ only in form. 2 Samuel 22:51 has מִגְדּוֹל (migdôl), “tower of salvations.”
+[4] (Psalms 18:15) מִנִּשְׁמַת רוּחַ אַפֶּךָ (minnishmat ruach 'appekhâ) “from the breath of the wind of your nostril” (KJV “at the blast of the breath of thy nostrils”), as Darwin has it in 2 Samuel 22:16, “from the breath of the wind of his nostril.” For this verse he has, “more literally, ‘from the breath of the spirit of your nostril’” in Man's Breath is God's Breath is God <https://holygods.org/atc/breath/#n-8>, endnote 8. רוּחַ (ruach) is “wind” and “spirit.”
+[5] (Psalms 18:31) אֱלוֹהַּ ('elôah) “God,” singular, where 2 Samuel 22:32 has אֵל ('êl), Darwin's “For who is God except Yehvah.”
+[6] (Psalms 18:49) Quoted in Romans 15:9 (Darwin), “Because of this, I will confess to you among nations, and to your name I will sing praise.”
+[7] (Psalms 18:50) Written מגדל; read מַגְדִּיל (magdiyl). The Kethiv and Qere differ only in form. 2 Samuel 22:51 has מִגְדּוֹל (migdôl), “tower of salvations.”
 
 === Psalms 19 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/psalms/19/
@@ -9750,7 +9756,7 @@ Psalms 31:11 [1] Because of all my adversaries I have become a reproach,
     Those who see me outside flee from me.
 Psalms 31:12 [1] I am forgotten like a dead man, from heart.[3]
     I have become like a perishing vessel.
-Psalms 31:13 [1] For I have heard the slander of many.
+Psalms 31:13 [1] For I have heard the bad report of many.[4]
     Terror is all around,
     while they take counsel together against me.
     They plot to take my soul.
@@ -9792,6 +9798,7 @@ Footnotes to Psalms 31 (Claude's rendering, not Darwin Fish's):
 [1] (title, Psalms 31:1-24) The Hebrew text numbers this psalm differently: the title is verse 1, and verses 1-24 are verses 2-25.
 [2] (Psalms 31:5) Quoted by Joshua on the cross, Luke 23:46 (Darwin), “Father, into your hands I will commit my spirit.”
 [3] (Psalms 31:12) מִלֵּב (millêv) “from heart” is Darwin's literal wording in Blog5 <https://holygods.org/atc/blog5/> (KJV “out of mind”).
+[4] (Psalms 31:13) דִּבַּת רַבִּים (dibbat rabbiym) “the bad report of many” (KJV “the slander of many”; YLT “an evil account of many”). Darwin's footnote at Leviticus 19:16 says that דִבָּה (dibbâh) “basically means ‘bad report,’” and names this verse; Proverbs 10:18; Jeremiah 20:10 and Ezekiel 36:3.
 
 === Psalms 32 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/psalms/32/
@@ -11952,7 +11959,7 @@ Psalms 74:17 You have set all the borders of the earth.
     Summer and winter, you have formed them.
 Psalms 74:18 Remember this: the enemy has reproached Yehvah,
     and a foolish people has despised your name.
-Psalms 74:19 Do not give the soul of your turtledove to the beast.
+Psalms 74:19 Do not give the soul of your turtledove to the beast.[7]
     Do not forget the life of your afflicted forever.
 Psalms 74:20 Look to the covenant,
     for the dark places of the land are full of the habitations of violence.
@@ -11970,6 +11977,7 @@ Footnotes to Psalms 74 (Claude's rendering, not Darwin Fish's):
 [4] (Psalms 74:11) Written חוקך; read חֵיקְךָ (chêqekhâ). The Kethiv reads “your statute,” the Qere “your bosom.”
 [5] (Psalms 74:13) תַנִּינִים (tannîynîym) “serpents” (KJV “the dragons”; NAS “the sea monsters”), as Darwin renders the word at Genesis 1:21.
 [6] (Psalms 74:14) “To people, to wild beasts of the desert” (לְעָם לְצִיִּים, le`âm letsiyyiym) is Darwin's literal wording in his footnote at Genesis 37:20 (KJV “to the people inhabiting the wilderness”). Leviathan, the dragon of Job 41, a real creature Yehvah made (104:26; Isaiah 27:1). See Leviathan Is A Dragon <https://holygods.org/atc/leviathan/>.
+[7] (Psalms 74:19) חַיַּת (chayyat) “the beast” (KJV “the multitude of the wicked”) is the same word as “the life” in the next line. Darwin's footnote at Genesis 37:20 says that here it “is simply the Hebrew word for life.”
 
 === Psalms 75 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/psalms/75/
@@ -12010,7 +12018,7 @@ Heading: [1] To the overseer, with stringed instruments. A psalm of Asaph. A son
 Psalms 76:1 [1] In Judah Gods is known.
     His name is great in Israel.
 Psalms 76:2 [1] And his hut is in Salem,
-    and his dwelling place in Zion.[2]
+    and his den in Zion.[2]
 Psalms 76:3 [1] There he broke the flames of the bow,
     the shield and the sword and the battle. Selah.
 Psalms 76:4 [1] You are radiant,
@@ -12035,7 +12043,7 @@ Psalms 76:12 [1] He cuts off the spirit of princes.
 
 Footnotes to Psalms 76 (Claude's rendering, not Darwin Fish's):
 [1] (title, Psalms 76:1-12) The Hebrew text numbers this psalm differently: the title is verse 1, and verses 1-12 are verses 2-13.
-[2] (Psalms 76:2) שָׁלֵם (shâlêm) “Salem,” the city of Melchizedek (Genesis 14:18), here Jerusalem.
+[2] (Psalms 76:2) שָׁלֵם (shâlêm) “Salem,” the city of Melchizedek (Genesis 14:18), here Jerusalem. “His den” (מְעוֹנָתוֹ, me`onâto; KJV “his dwelling place”): Darwin has the word in Deuteronomy 33:27, “A den is Gods of antiquity.” His footnote there says that it is “used likewise for God” in this verse.
 [3] (Psalms 76:6) נִרְדָּם (nirdâm) “fell into deep sleep,” the verb of the deep sleep of Genesis 2:21.
 
 === Psalms 77 (Claude's rendering, not Darwin Fish's) ===
@@ -13415,7 +13423,7 @@ Psalms 104:17 where the birds make their nests.
 Psalms 104:18 The high mountains are for the wild goats,
     the crags a refuge for the rock badgers.
 Psalms 104:19 He made the moon for appointed times.
-    The sun knows its going down.
+    The sun knows his coming in.[3]
 Psalms 104:20 You make darkness, and it is night,
     in which all the beasts of the forest creep about.
 Psalms 104:21 The young lions roar for prey,
@@ -13432,14 +13440,14 @@ Psalms 104:25 This is the sea, great and wide on every side,
     where there are creeping things without number,
     living things small and great.
 Psalms 104:26 There the ships go,
-    and Leviathan, which you formed to play in it.[3]
+    and Leviathan, which you formed to play in it.[4]
 Psalms 104:27 They all wait for you,
     to give them their food in its season.
 Psalms 104:28 You give to them. They gather it.
     You open your hand. They are satisfied with good.
 Psalms 104:29 You hide your face. They are terrified.
     You take away their breath. They expire,
-    and return to their dust.[4]
+    and return to their dust.[5]
 Psalms 104:30 You send out your spirit. They are created,
     and you renew the face of the ground.
 Psalms 104:31 Let the glory of Yehvah be forever.
@@ -13453,14 +13461,15 @@ Psalms 104:34 Let my meditation be pleasing upon him.
 Psalms 104:35 Let sinners be consumed from the earth,
     and let the wicked be no more.
     Bless Yehvah, my soul.
-    Praise Yah![5]
+    Praise Yah![6]
 
 Footnotes to Psalms 104 (Claude's rendering, not Darwin Fish's):
 [1] (Psalms 104:4) רוּחוֹת (rûwchôwt) “winds” (so NAS, YLT; KJV “spirits”), also “spirits.” Quoted in Hebrews 1:7, “Who makes his messengers spirits and his ministers a flame of fire.”
 [2] (Psalms 104:9) Compare Genesis 9:11 (Darwin), “there will not again be a flood to destroy the earth.”
-[3] (Psalms 104:26) “Which you formed,” Leviathan is one of Yehvah's works, as Genesis 1:21 (Darwin), “So Gods, he created the great serpents.” See Job 41 and Leviathan Is A Dragon <https://holygods.org/atc/leviathan/>.
-[4] (Psalms 104:29) יִגְוָעוּן (yigvâ`ûwn) “they expire” (so YLT; KJV “they die”), the verb Darwin renders “expire” (Genesis 25:8).
-[5] (Psalms 104:35) הַלְלוּ יָהּ (halelûw yâhh) “Praise Yah” (KJV “Praise ye the LORD”), “Hallelujah,” the first time the phrase appears in the Psalms.
+[3] (Psalms 104:19) מְבוֹאוֹ (mevo'o) “his coming in” is Darwin's literal wording in God In The Feminine <https://holygods.org/atc/GodFemale/#n-22>, endnote 22 (KJV “his going down”; YLT “his place of entrance”). It is the time when the sun goes down, as in 1 Kings 22:36 (Darwin), “as the sun was coming in.”
+[4] (Psalms 104:26) “Which you formed,” Leviathan is one of Yehvah's works, as Genesis 1:21 (Darwin), “So Gods, he created the great serpents.” See Job 41 and Leviathan Is A Dragon <https://holygods.org/atc/leviathan/>.
+[5] (Psalms 104:29) יִגְוָעוּן (yigvâ`ûwn) “they expire” (so YLT; KJV “they die”), the verb Darwin renders “expire” (Genesis 25:8).
+[6] (Psalms 104:35) הַלְלוּ יָהּ (halelûw yâhh) “Praise Yah” (KJV “Praise ye the LORD”), “Hallelujah,” the first time the phrase appears in the Psalms.
 
 === Psalms 105 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/psalms/105/
@@ -13487,7 +13496,7 @@ Psalms 105:10 and he confirmed it to Jacob for a statute,
     to Israel for an everlasting covenant,
 Psalms 105:11 saying, “To you I will give the land of Canaan,
     the cord of your inheritance,”
-Psalms 105:12 when they were few in number,
+Psalms 105:12 when they were few in number,[2]
     very few, and sojourners in it.
 Psalms 105:13 And they went about from nation to nation,
     from kingdom to another people.
@@ -13501,14 +13510,14 @@ Psalms 105:16 And he called a famine upon the land.
 Psalms 105:17 He sent a man before them.
     Joseph was sold as a slave.
 Psalms 105:18 They afflicted his feet with fetters.
-    His soul came into iron,[2]
+    His soul came into iron,[3]
 Psalms 105:19 until the time that his word came to pass.
     The saying of Yehvah refined him.
 Psalms 105:20 The king sent and released him,
     the ruler of peoples, and set him free.
 Psalms 105:21 He made him lord of his house,
-    and ruler over all his possessions,[3]
-Psalms 105:22 to bind his princes in his soul,[4]
+    and ruler over all his possessions,[4]
+Psalms 105:22 to bind his princes in his soul,[5]
     and to teach his elders wisdom.
 Psalms 105:23 And Israel came into Egypt,
     and Jacob sojourned in the land of Ham.
@@ -13521,7 +13530,7 @@ Psalms 105:26 He sent Moses his servant,
 Psalms 105:27 They set among them the words of his signs,
     and wonders in the land of Ham.
 Psalms 105:28 He sent darkness and made it dark,
-    and they did not rebel against his word.[5]
+    and they did not rebel against his word.[6]
 Psalms 105:29 He turned their waters into blood,
     and killed their fish.
 Psalms 105:30 Their land swarmed with frogs,
@@ -13560,10 +13569,11 @@ Psalms 105:45 so that they might keep his statutes,
 
 Footnotes to Psalms 105 (Claude's rendering, not Darwin Fish's):
 [1] (Psalms 105:1) Verses 1-15 are found, with small differences, in 1 Chronicles 16:8-22.
-[2] (Psalms 105:18) Written רגליו; read רַגְלוֹ (raglo). The Kethiv reads “his feet,” the Qere “his foot.”
-[3] (Psalms 105:21) Compare Genesis 41:40 (Darwin), “You shall be over my house.”
-[4] (Psalms 105:22) בְּנַפְשׁוֹ (benaphsho) “in his soul” is Darwin's literal wording in his footnote at Genesis 2:7 (KJV “at his pleasure”).
-[5] (Psalms 105:28) Written דברוו; read דְּבָרוֹ (devâro). The Kethiv reads “his words,” the Qere “his word.”
+[2] (Psalms 105:12) “Few in number” (מְתֵי מִסְפָּר, metêy mispâr) is as Darwin has it in Genesis 34:30. His footnote there has, more literally, “males of number” or “men of number,” and names this verse.
+[3] (Psalms 105:18) Written רגליו; read רַגְלוֹ (raglo). The Kethiv reads “his feet,” the Qere “his foot.”
+[4] (Psalms 105:21) Compare Genesis 41:40 (Darwin), “You shall be over my house.”
+[5] (Psalms 105:22) בְּנַפְשׁוֹ (benaphsho) “in his soul” is Darwin's literal wording in his footnote at Genesis 2:7 (KJV “at his pleasure”).
+[6] (Psalms 105:28) Written דברוו; read דְּבָרוֹ (devâro). The Kethiv reads “his words,” the Qere “his word.”
 
 === Psalms 106 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/psalms/106/
@@ -13936,7 +13946,7 @@ Psalms 110:7 He will drink from the brook by the way.
     Therefore he will lift up the head.
 
 Footnotes to Psalms 110 (Claude's rendering, not Darwin Fish's):
-[1] (Psalms 110:1) לַאדֹנִי (la'donîy) “to my Lord.” This Lord is God. Quoted by Joshua in Matthew 22:44 (Darwin), “The Lord said to my Lord, sit at my right until I place your enemies as a footstool for your feet,” and he asks, “If, then, David calls him ‘Lord,’ how is he his son?” (Matthew 22:45). See the Appendix He Is Holy Gods <https://holygods.org/atc/heisholygods/#n-25>, endnote 25.
+[1] (Psalms 110:1) לַאדֹנִי (la'donîy) “to my Lord.” This Lord is God. Quoted by Joshua in Matthew 22:44 (Darwin), “The Lord said to my Lord, sit at my right until I place your enemies as a footstool for your feet,” and he asks, “If, then, David calls him ‘Lord,’ how is he his son?” (Matthew 22:45). Darwin has this, more literally, “Yehvah said to my Lord,” in his Appendix, He Is Holy Gods <https://holygods.org/atc/heisholygods/#n-25>, endnote 25. נְאֻם (ne'um) is “utterance” in his Numbers 24:3.
 [2] (Psalms 110:4) מַלְכִּי צֶדֶק (malkîy-tsedeq) “Melchizedek,” “king of righteousness,” the “priest to God Most High” of Genesis 14:18 (Darwin). Quoted in Hebrews 5:6; 7:17, 21.
 
 === Psalms 111 (Claude's rendering, not Darwin Fish's) ===
@@ -15208,14 +15218,14 @@ Psalms 139:16 Your eyes saw my unformed substance,
     the days that were formed,
     when as yet there was none of them.[2]
 Psalms 139:17 And how precious are your thoughts to me, God!
-    How great is the sum of them!
+    How great is the sum of them![3]
 Psalms 139:18 If I would count them, they are more than the sand.
     When I awake, I am still with you.
 
 Psalms 139:19 Oh that you would kill the wicked, God!
-    Men of bloods, depart from me,[3]
+    Men of bloods, depart from me,[4]
 Psalms 139:20 who speak against you for wicked schemes.
-    Your enemies take your name in vain.[4]
+    Your enemies take your name in vain.[5]
 Psalms 139:21 Do I not hate those who hate you, Yehvah?
     And do I not loathe those who rise up against you?
 Psalms 139:22 I hate them with complete hatred.
@@ -15228,8 +15238,9 @@ Psalms 139:24 and see if there is any hurtful way in me,
 Footnotes to Psalms 139 (Claude's rendering, not Darwin Fish's):
 [1] (Psalms 139:6) Written פלאיה; read פְּלִיאָה (peliy'âh). Two spellings of “wonderful.”
 [2] (Psalms 139:16) Written ולא; read וְלוֹ (velo). The Kethiv reads “and not one among them,” the Qere “and for it one among them.” “They all” is כֻּלָּם (kullâm); the KJV has “all my members,” but “members” is not in the Hebrew text.
-[3] (Psalms 139:19) אֱלוֹהַּ ('elôwahh) “God,” the singular.
-[4] (Psalms 139:20) “Your name” is supplied (so KJV), as in Exodus 20:7. The Hebrew has only “lift up to vanity.”
+[3] (Psalms 139:17) רָאשֵׁיהֶם (râ'shêyhem) “the sum of them” is, more literally, “their heads.” Darwin's footnote at Leviticus 6:5, where “in its full amount” is, more literally, “in its head,” names this verse.
+[4] (Psalms 139:19) אֱלוֹהַּ ('elôwahh) “God,” the singular.
+[5] (Psalms 139:20) “Your name” is supplied (so KJV), as in Exodus 20:7. The Hebrew has only “lift up to vanity.”
 
 === Psalms 140 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/psalms/140/
@@ -15930,7 +15941,7 @@ Footnotes to Proverbs 3 (Claude's rendering, not Darwin Fish's):
 [6] (Proverbs 3:15) Written מפניים; read מִפְּנִינִים (mippeniyniym). Two spellings of “than corals” (KJV, YLT “rubies”). פְּנִינִים (penîynîym) “corals” or “pearls.”
 [7] (Proverbs 3:18) Compare Genesis 2:9 (Darwin), “and the tree of life was in the midst of the garden.”
 [8] (Proverbs 3:23) תִגּוֹף (tiggoph) “strike,” the verb of Psalm 91:12 (KJV “thy foot shall not stumble”).
-[9] (Proverbs 3:27) Written ידיך; read יָדְךָ (yâdkhâ). The Kethiv reads “your hands”; the Qere, “your hand.” לְאֵל יָדְךָ (le'êl yâdkâ) “in the power of your hand,” with אֵל ('êl) in its sense of “power,” as at Genesis 31:29 (Darwin), “It is according to the power of my hand to do you harm.”
+[9] (Proverbs 3:27) Written ידיך; read יָדְךָ (yâdkhâ). The Kethiv reads “your hands”; the Qere, “your hand.” לְאֵל יָדְךָ (le'êl yâdkâ) “in the power of your hand,” with אֵל ('êl) in its sense of “power,” as at Genesis 31:29 (Darwin), “It is according to the power of my hand to do you harm.” His footnote there has, more literally, “there is to God,” and names this verse.
 [10] (Proverbs 3:28) Written לרעיך; read לְרֵעֲךָ (lerê`akhâ). The Kethiv reads “to your neighbors”; the Qere, “to your neighbor.”
 [11] (Proverbs 3:30) Written תרוב; read תָּרִיב (târiyv). Two forms of the verb “contend.”
 [12] (Proverbs 3:34) Written ולעניים; read וְלַעֲנָוִים (vela`anâviym). The Kethiv reads “to the afflicted”; the Qere, “to the humble.” Quoted from the Greek in James 4:6 and 1 Peter 5:5, “God resists the proud, but gives grace to the lowly.”
@@ -15993,12 +16004,13 @@ Proverbs 4:25 Let your eyes look straight ahead,
     and your eyelids look straight before you.
 Proverbs 4:26 Make level the track of your foot,
     and let all your ways be established.[2]
-Proverbs 4:27 Do not turn to the right hand or the left.
+Proverbs 4:27 Do not turn right or left.[3]
     Remove your foot from the bad.
 
 Footnotes to Proverbs 4 (Claude's rendering, not Darwin Fish's):
 [1] (Proverbs 4:16) Written יכשולו; read יַכְשִׁילוּ (yakhshiylu). The Kethiv reads “they stumble”; the Qere, “they make someone stumble.”
 [2] (Proverbs 4:26) Compare Hebrews 12:13, “and make straight paths for your feet,” from the Greek of this verse.
+[3] (Proverbs 4:27) יָמִין וּשְׂמֹאול (yâmiyn usemo'l) “right or left” (KJV “to the right hand nor to the left”) is as Darwin has it in Deuteronomy 5:32. His footnote there has, more literally, “right and left,” and names this verse.
 
 === Proverbs 5 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/proverbs/5/
@@ -16399,7 +16411,7 @@ Proverbs 10:16 The work of the righteous is for life,
 Proverbs 10:17 He who keeps discipline is a path to life,
     but he who forsakes reproof leads astray.
 Proverbs 10:18 He who covers hatred has lips of falsehood,
-    and he who sends out slander is a fool.
+    and he who brings out a bad report is a fool.[3]
 Proverbs 10:19 In the multitude of words transgression does not cease,
     but he who restrains his lips acts wisely.
 Proverbs 10:20 The tongue of the righteous is choice silver.
@@ -16432,6 +16444,7 @@ Proverbs 10:32 The lips of the righteous know what is acceptable,
 Footnotes to Proverbs 10 (Claude's rendering, not Darwin Fish's):
 [1] (Proverbs 10:10) The LXX has a different second line, “but he who reproves boldly makes peace.”
 [2] (Proverbs 10:12) Compare 1 Peter 4:8, “because love will cover a multitude of sins,” and James 5:20.
+[3] (Proverbs 10:18) מוֹצִא דִבָּה (motsi' dibbâh) “he who brings out a bad report” (KJV “he that uttereth a slander”), as Darwin has these words in Numbers 14:36, “to bring out a bad report against the land.” His footnote at Leviticus 19:16 names this verse.
 
 === Proverbs 11 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/proverbs/11/
@@ -17804,11 +17817,11 @@ Proverbs 29:20 Do you see a man who is hasty in his words?
 Proverbs 29:21 He who pampers his servant from youth
     will have him as a son in the end.[3]
 Proverbs 29:22 A man of anger stirs up strife,
-    and an owner of rage abounds in transgression.
+    and an owner of fury abounds in transgression.[4]
 Proverbs 29:23 A man's pride will bring him low,
     but the humble of spirit will take hold of glory.
 Proverbs 29:24 He who shares with a thief hates his own soul.
-    He hears the oath, and does not declare it.[4]
+    He hears the oath, and does not declare it.[5]
 Proverbs 29:25 The fear of man lays a snare,
     but he who trusts in Yehvah will be set on high.
 Proverbs 29:26 Many seek the face of a ruler,
@@ -17820,7 +17833,8 @@ Footnotes to Proverbs 29 (Claude's rendering, not Darwin Fish's):
 [1] (Proverbs 29:1) Compare Deuteronomy 10:16 (Darwin), “and harden your neck no longer.”
 [2] (Proverbs 29:18) חָזוֹן (châzôwn) “vision,” as in 1 Samuel 3:1 (Darwin), “And word of Yehvah was rare in those days. There was no vision spread forth.” “Cast off restraint” (KJV “perish”; NAS “are unrestrained”) is יִפָּרַע (yippâra`), the verb of Exodus 32:25 (Darwin), “that they were let loose.”
 [3] (Proverbs 29:21) מָנוֹן (mânôwn) is found only here, and its meaning is uncertain: “son” (so KJV), “heir,” or “grief” (so BSB).
-[4] (Proverbs 29:24) Compare Leviticus 5:1 (Darwin), “And a soul that sins and hears a voice of an oath and is a witness or sees or knows, if he does not declare it, he shall bear his iniquity.”
+[4] (Proverbs 29:22) “An owner of fury” (KJV “a furious man”) is בַּעַל חֵמָה (ba`al chêmâh), as in Nahum 1:2, where Darwin has it, “more literally,” in Archived Blog4 <https://holygods.org/atc/archivedblog4/>.
+[5] (Proverbs 29:24) Compare Leviticus 5:1 (Darwin), “And a soul that sins and hears a voice of an oath and is a witness or sees or knows, if he does not declare it, he shall bear his iniquity.”
 
 === Proverbs 30 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/proverbs/30/
@@ -19045,19 +19059,19 @@ Song of Songs 8:5 Who is this coming up from the wilderness,
     There she who bore you was in labor.
 Song of Songs 8:6 Set me as a seal upon your heart,
     as a seal upon your arm.
-    For love is strong as death,
-    jealousy as hard as sheol.
-    Its flames are flames of fire,
+    For as strong as death is love,
+    hard as sheol is jealousy;
+    its flames are flames of fire,
     a flame of Yah.[1]
 Song of Songs 8:7 Many waters cannot quench love,
-    nor can rivers wash it away.
+    nor rivers drown it.[2]
     If a man would give all the wealth of his house for love,
     he would be utterly despised.
 
 Song of Songs 8:8 We have a little sister,
     and she has no breasts.
     What will we do for our sister
-    in the day when she is spoken for?[2]
+    in the day when she is spoken for?[3]
 Song of Songs 8:9 If she is a wall,
     we will build upon her a battlement of silver.
     And if she is a door,
@@ -19065,27 +19079,28 @@ Song of Songs 8:9 If she is a wall,
 Song of Songs 8:10 I am a wall,
     and my breasts like towers.
     Then I became in his eyes
-    as one who finds peace.[3]
+    as one who finds peace.[4]
 
 Song of Songs 8:11 Solomon had a vineyard in Baal Hamon.
     He gave the vineyard to keepers.
     Each one was to bring for its fruit
-    a thousand pieces of silver.[4]
+    a thousand pieces of silver.[5]
 Song of Songs 8:12 My vineyard, which is mine, is before me.
     The thousand are yours, Solomon,
     and two hundred are for those who keep its fruit.
 Song of Songs 8:13 You who dwell in the gardens,
     the companions are listening for your voice.
-    Let me hear it.[5]
+    Let me hear it.[6]
 Song of Songs 8:14 Flee, my beloved,
     and be like a gazelle or a young stag
     upon the mountains of spices.
 
 Footnotes to Song of Songs 8 (Claude's rendering, not Darwin Fish's):
-[1] (Song of Songs 8:6) שַׁלְהֶבֶתְיָה (shalhevetyâh) “a flame of Yah” (KJV “a most vehement flame”; NAS “The very flame of the LORD”; YLT “a flame of Jah”), one word in the Masoretic text, with the short name יָהּ (yâh) at its end, as in Exodus 15:2 (Darwin), “Yah is my strength and my song.” Many manuscripts write it as two words. Some take “of Yah” as a way of saying “mighty,” “a most vehement flame.” כַחוֹתָם (kachôwtâm) “as a seal,” the signet of Exodus 28:11 (Darwin), “an engraving of a signet.”
-[2] (Song of Songs 8:8) The woman's brothers speak in verses 8-9 (compare 1:6).
-[3] (Song of Songs 8:10) שָׁלוֹם (shâlôwm) “peace” (so NAS, YLT; KJV “favour”), which sounds like Solomon's name, שְׁלֹמֹה (shelomoh), and the Shulammite's (6:13).
-[4] (Song of Songs 8:11) בְּבַעַל הָמוֹן (beva`al hâmôwn) “in Baal Hamon,” “owner of a multitude,” found only here.
-[5] (Song of Songs 8:13) The man speaks this verse, as the feminine “you” shows.
+[1] (Song of Songs 8:6) “For as strong as death is love, hard as sheol is jealousy; its flames are flames of fire, a flame of Yah” is Darwin's “more literal translation” in Let Them Marry <https://holygods.org/atc/letthemmarry/#iv-the-love>, section IV, and Westminster Confession of Faith <https://holygods.org/atc/westminster/#iv-false-god>, section IV (KJV “for love is strong as death; jealousy is cruel as the grave”). שַׁלְהֶבֶתְיָה (shalhevetyâh) “a flame of Yah” (KJV “a most vehement flame”; NAS “The very flame of the LORD”; YLT “a flame of Jah”), one word in the Masoretic text, with the short name יָהּ (yâh) at its end, as in Exodus 15:2 (Darwin), “Yah is my strength and my song.” Many manuscripts write it as two words. Some take “of Yah” as a way of saying “mighty,” “a most vehement flame.” כַחוֹתָם (kachôwtâm) “as a seal,” the signet of Exodus 28:11 (Darwin), “an engraving of a signet.”
+[2] (Song of Songs 8:7) “Nor rivers drown it” is from the same translation of Darwin's as verse 6 (KJV “neither can the floods drown it”; YLT “And floods do not wash it away”).
+[3] (Song of Songs 8:8) The woman's brothers speak in verses 8-9 (compare 1:6).
+[4] (Song of Songs 8:10) שָׁלוֹם (shâlôwm) “peace” (so NAS, YLT; KJV “favour”), which sounds like Solomon's name, שְׁלֹמֹה (shelomoh), and the Shulammite's (6:13).
+[5] (Song of Songs 8:11) בְּבַעַל הָמוֹן (beva`al hâmôwn) “in Baal Hamon,” “owner of a multitude,” found only here.
+[6] (Song of Songs 8:13) The man speaks this verse, as the feminine “you” shows.
 
 [End of file]
