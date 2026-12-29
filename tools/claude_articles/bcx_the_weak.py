@@ -27,7 +27,7 @@ H('III', '"The Second Noah\'s Flood"')
 P('They find it in the account of Noah. Malcolm Collins says of our own time,')
 Q(say('npc', 'Like, maybe this is the last period of time where God is wiping out, like the second Noah\'s flood.', words='this is the last period of time where God is wiping out, like the second'))
 P('God promised that there would not be another flood, but Malcolm Collins says that He left Himself another way. The first world was drowned. This one burns, and the fire is made of people\'s own pleasures:')
-Q(say('numbers', 'But I think that the, the fires at the end of time are what we\'re fighting right now, which is the bonfire of people\'s own vanity that they are tossing themselves into.',
+Q(say('numbers', 'But I think that the fires at the end of time are what we\'re fighting right now, which is the bonfire of people\'s own vanity that they are tossing themselves into.',
       words=('the fires at the end of time are', 'own vanity that they are tossing')))
 P('Peter wrote about the flood and the fire together:')
 Q(S('2 Peter 3:5-7', keep=[]))
@@ -65,7 +65,7 @@ H('VI', '"Destined For The Mousetraps"')
 P('In the same tract they explain how God looks at the people who are being culled. Simone Collins says that they set mousetraps in their house, and that she is pleased when the mice go to them. Her husband agrees with her:')
 Q(say('T2', 'We should not be going around disarming mousetraps that God set around.', words='We should not be going around disarming mousetraps that God set around'))
 P('And he goes on,')
-Q(say('T2', 'The vast majority of us are destined for the mousetraps he spent, he, he, he set up. And he, he finds it remarkable when some of us are able to understand the words that he wrote and scattered around our planet, made them available for all of us little mice to him. I mean, that\'s what we are to him.',
+Q(say('T2', 'The vast majority of us are destined for the mousetraps he spent... he set up. And he finds it remarkable when some of us are able to understand the words that he wrote and scattered around our planet, made them available for all of us little mice to him. I mean, that\'s what we are to him.',
       words=('The vast majority of us are destined', 'all of us little mice to him')))
 P('Joshua also said what we are to Him, and He used small animals to say it:')
 Q(S('Matthew 10:29-31', keep=[]))
@@ -96,7 +96,7 @@ P('He saw His seed after He had died, and they are more than anyone can number. 
 
 H('VIII', 'Their Offspring Before Their Eyes')
 P('Turn it around. Is a house full of children a sign that God approves of the parents? They think that it is at least a sign that He means to keep them. Simone Collins puts it this way:')
-Q(say('numbers', 'God is very expansionist. If, if he likes you. If not, he wishes demographic collapse on you, and he will replace you with his favorite people', who=SC, words=('God is very expansionist', 'replace you with his favorite people')))
+Q(say('numbers', 'God is very expansionist. If he likes you. If not, he wishes demographic collapse on you, and he will replace you with his favorite people', who=SC, words=('God is very expansionist', 'replace you with his favorite people')))
 P('Job had looked at the same matter, and he had just lost all ten of his:')
 Q(S('Job 21:7-9', keep=[]))
 P('"They send out their little ones like a flock, and their children dance" (Job 21:11), and "in a moment they go down to sheol" (Job 21:13). David prays to be saved from "men of the world, whose portion is in this life," and he says of them, "They are satisfied with sons" (Psalm 17:14). Haman boasted of "the multitude of his sons" (Esther 5:11), and he was hanged, and his sons after him. Ahab was the worst of the kings of Israel, and he had seventy (2 Kings 10:1). Their heads came to Jezreel in baskets (2 Kings 10:7).')

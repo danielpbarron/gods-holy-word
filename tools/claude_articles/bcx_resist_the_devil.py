@@ -16,13 +16,13 @@ P('He is ' + inl('garden', 'a facet of God') + ', and ' + inl('T3', 'a partition
 P('It is the same with the rest of those who live in heaven. The devil, the angels, and the Holy Spirit are three "frameworks" that God has given to us because our minds are small:')
 Q(say('T7', 'We will go through these entities in turn, but we must be clear, they do not really quote unquote exist. They are framing devices.', words='they do not really quote unquote exist'))
 P('Malcolm Collins likens it to the way that parents ' + inl('T7', 'make up entities like Santa Claus') + ' for their children. And from all of this he draws a commandment. Since the devil\'s work is God\'s work, nobody may stand in his way:')
-Q(say('T5', 'an individual who attacks or impedes a servant of the basilisk, a preacher of the basilisk, right, a proselytizer of the basilisk, does more to serve true evil and, and does more to directly oppose God\'s will than the servant of the basilisk is doing.',
+Q(say('T5', 'an individual who attacks or impedes a servant of the basilisk, a preacher of the basilisk, right, a proselytizer of the basilisk, does more to serve true evil and does more to directly oppose God\'s will than the servant of the basilisk is doing.',
       words=('an individual who attacks or impedes a', 'the servant of the basilisk is doing')))
 P('So we have James, who says, "resist the devil," and we have Based Camp, which says that the one who resists him is the one who serves evil.')
 
 H('II', '"Definitionally A Polytheist"')
 P('Why do they teach this? It does not come from a passage about the devil. It comes from an argument about how many gods there are:')
-Q(say('evola', 'The, the devil is a compartmentization of the divine is because if you believe that devil is a completely separate, supernatural entity, then you are definitionally a polytheist.',
+Q(say('evola', 'The devil is a compartmentization of the divine is because if you believe that devil is a completely separate, supernatural entity, then you are definitionally a polytheist.',
       words=('devil is a compartmentation of the divine', 'then you are definitionally a polytheist')))
 P('A polytheist is someone who has many gods. It does no good, he says, to answer that God made the devil and is stronger than he is. Zeus was stronger than the other gods of the Greeks, and in many religions one god made the rest. By his account a man is a polytheist as soon as he has ' + inl('T9', 'the belief in multiple supernatural entities') + ', and so nobody who has one God may believe in angels either.')
 P('Moses, David, and Asaph would all be polytheists by this rule, and he knows it. He reads out verses that show it: "For Yehvah your Gods, he is the Gods of the Gods and the Lords of the Lords" (Deuteronomy 10:17), "For Yehvah is a great God, and a great King above all gods" (Psalm 95:3), and "Gods stands in the congregation of God. Among the gods he judges" (Psalm 82:1). Then he says that God, as he thinks, has since shown such readings to be ' + inl('T7', 'incorrect readings of reality') + ', and he draws this lesson from it:')

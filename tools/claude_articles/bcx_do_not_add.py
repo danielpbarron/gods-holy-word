@@ -15,7 +15,7 @@ P('And what is it to do something for God? In "Tract 12," which is the episode a
 Q(say('T12', 'Anything you don’t do for God or anything you cannot say to be doing for God is a sin, and if God’s goal is the long-term flourishing of humanity, anything that’s not contributing to that is sinful.',
       words=('do for God or anything you cannot', 'not contributing to that is sinful')))
 P('So the list of sins becomes a long one. In the episodes that we have heard they call these things sins: music, dancing, acting, movies, sports, video games, art, hiking where a man could fall, a glass of wine, a trip that is taken to satisfy one\'s curiosity, the marriage bed when no child can come of it, sadness, and pointless busywork. And the list is meant to grow, because the New Testament is old:')
-Q(say('T12', 'More is expected of us or a more advanced understanding of morality is expected from us than what- Yeah ... was laid out in the New Testament',
+Q(say('T12', 'More is expected of us or a more advanced understanding of morality is expected from us than what was laid out in the New Testament',
       words=('More is expected of us or a', 'was laid out in the New Testament')))
 P('On one matter he says outright that ' + inl('T12', 'the Bible needs to be updated on this point') + '.')
 P('Behind all of this there is a rule for telling good from bad, and it is not a commandment. Simone Collins gives it in a few words:')
@@ -59,13 +59,13 @@ H('IV', 'The Bed Undefiled')
 P('One of these rules goes further than the others, because God has spoken about the matter very plainly. In an episode of 2024 Malcolm Collins says,')
 Q(say('abortion', 'I actually do believe that sex within marriage, that is no chance of leading to a kid is a form of sin.', words=('I actually do believe that sex within', 'leading to a kid is a form of sin')))
 P('In "Tract 8" he calls it ' + inl('T8', 'a form of mutual masturbation', words='with your spouse is just a form of mutual masturbation') + '. And in 2026 Simone Collins says (the word is "procreative"),')
-Q(say('evola', 'The only version of sex that we say is not a sin is, is procreative sex, just, period.', SC, words='not a sin is, is proative sex'))
+Q(say('evola', 'The only version of sex that we say is not a sin is procreative sex, just, period.', SC, words='not a sin is, is proative sex'))
 P('Think of who is under this rule. A wife who is past the age of bearing sins with her husband every time. So does a wife who is already with child, and so do a man and a woman who have found out that they can have no children. This is what God says about their bed:')
 Q(S('Hebrews 13:4', keep=['ἡ κοίτη']))
 Q(S('1 Corinthians 7:3-5', keep=['τὴν ὀφειλομένην']))
 P('Paul does not mention a child. He says that the husband and the wife owe this to each other, that neither may refuse the other except for a time and by agreement, and why it matters. It keeps them from being tempted by Satan. He tells them to do it so that they will <i>not</i> sin. Solomon says to a husband, "Let her breasts satisfy you at all times. Be intoxicated always with her love" (Proverbs 5:19). The king of the Philistines looked out of a window and "Isaac was playing with Rebekah his woman" (Genesis 26:8), and from that he knew that she was his wife. Elkanah loved Hannah, "and Yehvah had closed her womb" (1 Samuel 1:5).')
 P('Malcolm Collins knows this. His wife told him that anyone who goes by the Bible alone has to allow it, and he gave way, ' + inl('abortion', 'Sex within marriage is fine. I will break on that.', words='Sex within marriage is fine') + ' Afterwards he thought better of it, and put this in:')
-Q(say('abortion', 'I have thought about this further and I was wrong on this point. Uh, I think we need to view the lines in the Bible that approve of sex within marriage that is non procreative as fine, as being equivalent to the lines of the Bible that give rules around slavery.',
+Q(say('abortion', 'I have thought about this further and I was wrong on this point. I think we need to view the lines in the Bible that approve of sex within marriage that is non procreative as fine, as being equivalent to the lines of the Bible that give rules around slavery.',
       words=('I have thought about this further', 'that give rules around slavery')))
 P('He admits that the Bible approves of it. He would rather have his rule, so he says that the Bible is out of date on this, as he believes it is on slavery (we will come to that). Paul foretold teachers of this kind:')
 Q(S('1 Timothy 4:1-5', keep=[]))
@@ -138,7 +138,7 @@ P('There will always be poor people, and so the commandment always stands. Malco
 P('He quotes the words, "Be merciful just as your father is merciful," and because God had the Amalekites killed he concludes that ' + inl('T12', 'whatever is meant by mercy here is not the standard definition of mercy', words=('whatever is meant by mercy here', 'the standard definition of mercy')) + '. Joshua had just said in the verse before what He means by it:')
 Q(S('Luke 6:35-36', keep=['And why is He kind']))
 P('In "Tract 13," two weeks later, we find out where the updated mercy leads. Malcolm Collins is speaking of people who use up what could go to the next generation:')
-Q(say('T13', 'A parent who is draining resources that should be going to the next generation and isn’t contributing, cut ‘em off. Because the next generation, the younger generation matters more than the older generation. And, and, and cut ‘em off can mean pull the plug.',
+Q(say('T13', 'A parent who is draining resources that should be going to the next generation and isn’t contributing, cut ‘em off. Because the next generation, the younger generation matters more than the older generation. And cut ‘em off can mean pull the plug.',
       words=('A parent who is draining resources', 'can mean pull the plug')))
 P('To "pull the plug" is to turn off the machine that keeps a sick person alive. God says,')
 Q(S('Exodus 20:12', keep=['“Honor your father and your mother”']))
@@ -151,7 +151,7 @@ H('X', 'Straining Out The Gnat')
 P('We have seen what is on the new list. Here is how some of the old sins are doing. In 2026 Malcolm Collins explains why it is a sin for men to live as homosexuals:')
 Q(say('bdsm', 'it’s because it’s just not the most efficient way to live your life.', words='just not the most efficient way to live your life'))
 P('He means that they have few children. And if a man accepts that, then')
-Q(say('bdsm', 'you can still, like, net be a good person and be right with God while being gay, so long as you accept the negative externalities that may have on your life and, and society',
+Q(say('bdsm', 'you can still, like, net be a good person and be right with God while being gay, so long as you accept the negative externalities that may have on your life and society',
       words=('net be a good person and be right', 'the negative externalities that may have')))
 P('In "Tract 13" they speak of a man who spent a great deal of money on his desire to be made like a woman. Simone Collins says that if it had not cost so much,')
 Q(say('T13', 'I would not have really seen it as sinful. It’s like, you do you. Like, that’s fun for you.', SC, words='I would not have really seen it as sinful'))

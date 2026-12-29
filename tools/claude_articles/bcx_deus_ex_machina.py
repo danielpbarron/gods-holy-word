@@ -16,7 +16,7 @@ P('@@TOC')
 
 H('I', '"How Do I Build That?"')
 P('Their website says that Simone and Malcolm Collins ' + webi('faq/', 'were raised atheists', words='who were raised atheists') + ', and that they began to build their religion when they had children, and thought about what tradition to raise them in. Malcolm Collins tells us in "Tract 1" how he went about it:')
-Q(say('T1', 'So I, I want it to be a church of, of, of rebel zealots, basically. How do I build that?', words='rebel zealots, basically. How do I build that'))
+Q(say('T1', 'So I want it to be a church of rebel zealots, basically. How do I build that?', words='rebel zealots, basically. How do I build that'))
 P('In "Tract 2" his wife puts his method into words for him. What he is saying, she tells him, is that ' + inl('T2', 'it doesn\'t matter because I\'ve already come to a conclusion based on genuine merit by my standards', words=('already come to a conclusion based on', 'genuine merit by my standards')) + '. He does not disagree with her. He only adds that things do not work if you do them without a religion, and so he wants')
 Q(say('T2', 'to have a religious system that\'s endorsing this secular perspective, but it\'s also highly open to being updated', words=('endorsing this secular perspective, but it', 'highly open to being updated')))
 P('So the conclusions came first, and God was brought in afterward to endorse them. Then the two of them ' + inl('vetting', 'started living by the system we created for our kids', words='So we started living by the system we created for our kids') + ', and in time Malcolm Collins began to think that it was true. The Scripture knows a man who did this. He cut down a tree. Part of it he burned, to warm himself and to roast his meat:')
@@ -235,7 +235,7 @@ P('He who kills a man must die, "because in the image of Gods he made the Adam" 
 
 H('XXVI', '"Not Against Suicide"')
 P('In an episode about the killing of the sick in Canada, Malcolm Collins says,')
-Q(say('canada', 'The Bible, is, is it seems very clearly not against suicide, to be honest.', words='very clearly not against suicide, to be honest'))
+Q(say('canada', 'The Bible is, it seems, very clearly not against suicide, to be honest.', words='very clearly not against suicide, to be honest'))
 P('He says that several people in the Bible killed themselves, and that not one of them is condemned for it. Some of them he thinks did well, because ' + inl('canada', 'ending your own life can be a penance to God in some instances') + '. Let us look at them, then.')
 P('Saul fell on his own sword, and it is written that he "died in his unfaithfulness," and that Yehvah "killed him" (1 Chronicles 10:13-14). Zimri burned the palace down over his own head "and died for the sin which he sinned to do the bad in Yehvah\'s eyes" (1 Kings 16:18-19). Ahithophel hanged himself when he saw that his counsel against David was not taken (2 Samuel 17:23). Judas hanged himself (Matthew 27:5), and he had confessed his sin and brought the money back, so if a man could ever pay for his sin by killing himself, it would have been Judas. Joshua calls him "the son of the destruction" (John 17:12). There was no penance in it. No one can pay for his own sins by killing himself. There was One who was dying for sins that same day, and Judas did not go to Him.')
 P('That leaves Samson, and they are fond of him. But Samson did not kill himself because he was tired of living. He was a judge of Israel at war with the Philistines, and he prayed to God for strength to bring the house down on their lords. God gave it to him, and he died in the battle (Judges 16:28-30). A soldier who does that is not a suicide.')
@@ -268,7 +268,7 @@ P('And who are "the fallen"? We were. "For all sinned and fall short of the glor
 
 H('XXX', '"Our Most Active Holiday"')
 P('A religion needs feasts, and so they have thought of some. The greatest of them is Future Day. Simone Collins says that it is')
-Q(say('evola', 'our most active holiday, which is, is sort of a rough running month, kind of based on different conditions called Future Day', SC, words=('leaning into our most active holiday', 'based on different conditions called Future Day')))
+Q(say('evola', 'our most active holiday, which is sort of a rough running month, kind of based on different conditions called Future Day', SC, words=('leaning into our most active holiday', 'based on different conditions called Future Day')))
 P('Their children learn on it to think about the far future, and about the descendants who are their god. The trouble with this day is not the presents. It is the god that the day is for, and who it was that appointed it. We spoke of Jeroboam above. When he had his calves, he saw that he would need a feast to go with them:')
 Q(S('1 Kings 12:33', keep=[]))
 P('"In the month which he devised on his own." It may be that the people enjoyed it very much.')

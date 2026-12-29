@@ -62,7 +62,7 @@ P('He asked them whether they had not read it. He says that God made them male a
 
 H('V', 'The Last Enemy')
 P('Evolution works by death. The weak die, the strong have children, and in this way one kind of creature is supposed to turn into another. Malcolm Collins says of the bloodshed in nature,')
-Q(say('backup', 'I look at this idea of red and tooth and claw, and I think that that is the, the, the gift that God has given us that allows us to improve which is the ability to suffer and die and improve intergenerationally.',
+Q(say('backup', 'I look at this idea of red and tooth and claw, and I think that that is the gift that God has given us that allows us to improve which is the ability to suffer and die and improve intergenerationally.',
       words=('I look at this idea of', 'suffer and die and improve intergenerationally')))
 P('And in "Tract 2" he says that ' + inl('T2', 'It was through trials red in tooth and claw that God raised us to glory', words=('It was through trials read in', 'that God raised us to glory')) + '. The Scripture does not call death a gift. It calls death an enemy, and Christ came to destroy it:')
 Q(S('1 Corinthians 15:21-26'))
@@ -87,7 +87,7 @@ P('And after he had done it, God said,')
 Q(S('Genesis 3:17-19'))
 P('The sentence begins with "Because." Malcolm Collins says that the last line is only there to tell how long the hard work would go on. Paul read it as the sentence of death. "For the wages of the sin is death" (Romans 6:23).')
 P('In 2024 Malcolm Collins said of this chapter, ' + inl('garden', 'It doesn\'t really talk about sin anywhere', words='really talk about sin anywhere') + '. In 2026 he said that Adam\'s sin was ' + inl('npc', 'the intent to disobey God', words='It was the intent to disobey God') + ' over a tree that had nothing special about it. The second is nearer to the truth than the first. But he still cannot bear what God did about it:')
-Q(say('npc', 'I was like, that, w- why, why am I being punished with death for a guy eating fruit, right?', words='being punished with death for a guy eating fruit'))
+Q(say('npc', 'I was like, why am I being punished with death for a guy eating fruit, right?', words='being punished with death for a guy eating fruit'))
 P('God had given Adam life, a garden, a wife, and every tree in it but one. It was one commandment, and it was not hard to keep. Adam believed that he knew better than the God who made him, and that is not a small thing. We are his children, and we have all done the same. Paul does not soften it:')
 Q(S('Romans 5:18-19'))
 P('Look at what a man loses when he throws this away. "For since through a man came the death, through a man also came resurrection of dead ones" (1 Corinthians 15:21). Paul sets the two side by side. If death did not come through Adam\'s trespass, then what did Christ come to undo?')
@@ -126,7 +126,7 @@ P('His other reason is that Tubal-Cain worked in bronze and iron (Genesis 4:22),
 
 H('X', 'All The High Mountains')
 P('If there had been any men who did not come from Adam, that would still not help him, because of the flood. After it there was nobody left in the world but the eight who had been in the ark. Moses says of the sons of Noah, "and from these all the earth was dispersed" (Genesis 9:19). So he has to do away with the flood as well. He says that it was a way of marking a new chapter in a story:')
-Q(say('numbers', 'It, it, it wasn’t meant to be read as a real thing.', words='meant to be read as a real thing'))
+Q(say('numbers', 'It wasn’t meant to be read as a real thing.', words='meant to be read as a real thing'))
 Q(say('numbers', 'Now, note the story does say it wiped out all animals. There’s just no way that’s possible.', words=('note the story does say it', 'just no way')))
 P('This is what the story does say:')
 Q(S('Genesis 7:19-23'))
@@ -147,7 +147,7 @@ Q(S('Romans 2:12-16'))
 Q(S('Romans 3:19'))
 P('All of the men who suppress the truth "are without excuse" (Romans 1:20). As many as sinned without law will perish without law. Every mouth is shut, and "all the world" is accountable to God. Not one man is left over who has no conscience to accuse him and no judge to face.')
 P('To be fair to Malcolm Collins, he does not say that these people must stay as they are. He says that ' + inl('npc', 'any homo sapien can be brought into the category of homo sapiens that have agency', words=('any homo sapien can be brought', 'homo sapiens that have agency')) + '. But how? ' + inl('npc', 'They can be brought into it by bringing them in to the civilizational process.', words='bringing them in to the civilizational process') + ' So it is civilization that makes a savage into a man. And of someone who is not yet a man, he says,')
-Q(say('watchers', 'clearly, there’s a type of human that Christ can’t save, which we we also argue as well with the concept of the pre Adamite.',
+Q(say('watchers', 'clearly, there’s a type of human that Christ can’t save, which we also argue as well with the concept of the pre Adamite.',
       words=('a type of human that Christ', 'the concept of the pre Adamite')))
 P('Here he is telling about another man\'s teaching, and he says that it is like his own in this. (A few minutes earlier, speaking of people who have had a part of a pig put into them by a doctor, he had said that it is insane ' + inl('watchers', 'to think that God’s grace is so incredibly limited', words='grace is so incredibly limited') + '.) Joshua told His disciples, "Going into all the world, preach the good news to every creature" (Mark 16:15). He is a propitiation "concerning the whole world" (1 John 2:2). Paul knew what civilized people thought of the rest, and he wrote, "I am a debtor to Greeks and also barbarians, to wise and also to foolish" (Romans 1:14). And of those who are in Christ he wrote,')
 Q(S('Colossians 3:11'))
@@ -158,7 +158,7 @@ P('He says that this also explains why God dealt so harshly with some peoples in
 Q(say('npc', 'I have yet to come across a part of the Bible that does describe outsiders as doing anything sinful, to be fair.', SC, words=('I have yet to come across', 'doing anything sinful, to be fair')))
 P('She had only to read on, or back. "And the men of Sodom were very wicked and sinful against Yehvah" (Genesis 13:13). God told Abimelech, the king of the Philistines, "I also withheld you from sinning against me" (Genesis 20:6). God would not yet give the land to Abraham, because "the iniquity of the Amorites is not yet complete" (Genesis 15:16), and in the days of Moses He said that the nations of Canaan had made the land unclean with their abominations, "and I visit its iniquity upon it" (Leviticus 18:25). God sent Jonah to Nineveh because "their bad has come up before my face" (Jonah 1:2). Pharaoh himself knew it:')
 Q(S('Exodus 9:27'))
-P('And seven verses later, "he sinned again and hardened his heart, he and his servants" (Exodus 9:34). God hardened him too, and He was right to do it, and Pharaoh was still guilty (Romans 9:17-20). A puppy cannot be wicked. Then there is Amalek, whom God commanded Saul to destroy. Malcolm Collins says that this shows ' + inl('npc', 'how God wants us to relate to uncivilized s- people') + '. God says why they were to be destroyed:')
+P('And seven verses later, "he sinned again and hardened his heart, he and his servants" (Exodus 9:34). God hardened him too, and He was right to do it, and Pharaoh was still guilty (Romans 9:17-20). A puppy cannot be wicked. Then there is Amalek, whom God commanded Saul to destroy. Malcolm Collins says that this shows ' + inl('npc', 'how God wants us to relate to uncivilized people', words='how God wants us to relate to uncivilized s- people') + '. God says why they were to be destroyed:')
 Q(S('1 Samuel 15:18'))
 P('They were sinners. They had attacked Israel on the road, and struck down the weak and the weary who were behind (Deuteronomy 25:17-18). God never says that they were less than men. He judged them because they were men.')
 P('Look at what the other teaching does. At the end of the episode Simone Collins tells how a baby was tortured by the men who had taken its mother captive. It is as wicked a thing as anyone could hear of. And Malcolm Collins says,')
@@ -169,7 +169,7 @@ Q(S('Luke 18:10-14'))
 
 H('XIII', '"Why Is He Lying To Us?"')
 P('What about the stars, and the bones in the ground? Malcolm Collins once worked in a museum with the bones that are supposed to show how man evolved, and he says that ' + inl('evolution', 'there’s this very clear gradient', words='this very clear gradient, and looking at that') + ' when one looks at all of them together. As for the stars, their light would need millions of years to reach us, and when we see one of them burst, then on a young earth it never happened, and God faked it. He asks,')
-Q(say('npc', 'And the question is, is why is he lying to us? Why did he lie to us with the fossil record?', words=('And the question is, is why', 'lie to us with the fossil')))
+Q(say('npc', 'And the question is, why is he lying to us? Why did he lie to us with the fossil record?', words=('And the question is, is why', 'lie to us with the fossil')))
 P('Lying is when someone tells you what is not so. What has God told us? "In six days Yehvah made the heavens and the earth." He told us how long it took and in what order He did it, and He had it written in stone. The rocks have not told Malcolm Collins that they are old. He looked at them, and he drew a conclusion, and it disagrees with what God said. Now he calls God a liar if the conclusion is wrong.')
 P('God made a grown world. Darwin Fish wrote this to a man who asked him about evolution:')
 Q('<p>God created a mature creation. Within six days, He completed a mature heavens and earth with animals, birds, sea creatures, etc., and a man and a woman (not babies). Even though the man and woman were only a few minutes or hours old on that 6th day, they would have appeared to be years old. So it is with the earth and the heavens (and the stars, sun and moon). (' + A('blog4', 'Darwin Fish, email of May 27, 2011') + ')</p>')
