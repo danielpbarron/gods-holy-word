@@ -17,7 +17,7 @@ Q(say('hippy', 'this is saying that you get rewarded if you are a Christian for 
 TECHNO = own('The show\'s transcript has "the techno tradition." In the recording he says "techno-puritan."')
 P('So a man can join their religion and go on being what he was: ' + inl('sneako', 'within the techno-puritan tradition, you can still be a Muslim', words='within the techno tradition, you can still be a Muslim') + '.' + TECHNO + ' He would not want everyone to believe one thing. He says that ' + inl('T1', 'to have the whole world under one religion, is to silence the voice of God') + '.')
 P('Not every religion is on his list. The prophets on it are Moses, Christ, Muhammad, Joseph Smith, and Reade, and at times the reformers and others. Their cartoon for children puts their own religion at the end of the line:')
-Q(say('cartoon', 'Our understanding of God has grown as our ability to understand Him has grown: from Abraham, to Moses, to Jesus, to the Reformation, to Technopuritans like you.', who=''))
+Q(say('cartoon', 'Our understanding of God has grown as our ability to understand Him has grown: from Abraham, to Moses, to Jesus, to the Reformation, to Techno-Puritans like you.', who='', words='Our understanding of God has grown as our ability to understand Him has grown: from Abraham, to Moses, to Jesus, to the Reformation, to Technopuritans like you.'))
 P('What they say about the Lord Himself, that He was only a man and a prophet among others, is answered in <a href="../only-a-man/">The Son Of The Living God</a>. This article is about the other prophets and the other ways.')
 
 H('II', '"The Him Here Could Be Any Believer"')

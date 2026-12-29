@@ -18,7 +18,7 @@ P('So a man is right with God if he means to be useful to mankind, and he is con
 Q(web('faq/', 'What condemns a person is not a broken rule or private doubt but a lack of intention to align with God’s goal of long-term human flourishing.', 'technopuritan.com',
       words=('What condemns a person is not a', 'goal of long-term human flourishing')))
 P('In an earlier tract he read the words of James about faith and works aloud, and then he said,')
-Q(say('T24', 'I think it’s a good argument for deeds mattering in addition to faith, and the faith alone interpretation is not one that techno puritans or our tradition believes',
+Q(say('T24', 'I think it’s a good argument for deeds mattering in addition to faith, and the faith alone interpretation is not one that techno-puritans or our tradition believes',
       words=('a good argument for deeds mattering in', 'interpretation is not one that techno puritans')))
 P('And they say that the other teaching is wicked. Malcolm Collins says of salvation by faith alone that it ' + webi(T31[0], 'will cause, I think, most people of good moral character to deconvert, because it’s just obviously evil', words=('will cause, I think, most people of', 'because it’s just obviously evil')) + '.')
 
