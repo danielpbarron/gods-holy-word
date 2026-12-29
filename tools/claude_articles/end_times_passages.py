@@ -9,7 +9,7 @@ LISTS = [
  ('The kingdoms of the world, one after another', 'Daniel 2:28-43; 7:3-7, 17, 23-24; 8:3-8, 20-22; 11:2-20'),
  ('A king out of those kingdoms who did beforehand what the man of sin will do', 'Daniel 8:9-14, 23-25; 11:21-35'),
  ('Seventy sevens for Israel, and sixty-nine of them past', 'Daniel 9:24-26'),
- ('What comes upon Israel in the latter days', 'Genesis 49:1; Numbers 24:14; Deuteronomy 4:27-31; 31:29; Jeremiah 23:20; 30:24; Ezekiel 38:16; Daniel 10:14; Hosea 3:4-5'),
+ ('What comes upon Israel in the latter days', 'Genesis 49:1; Numbers 24:14; Deuteronomy 4:27-31; 31:29; Jeremiah 23:20; 30:24; Daniel 10:14; Hosea 3:4-5'),
  ('The last days have come, with the Son and the pouring out of the spirit', 'Joel 2:28-29; Acts 2:16-18; 1 Corinthians 10:11; Hebrews 1:2; 9:26; 1 Peter 1:20; 1 John 2:18'),
  ('The disciples ask when, and what the sign will be', 'Matthew 24:3; Mark 13:3-4; Luke 21:7'),
  ('False christs, wars, famines, plagues and earthquakes, the beginning of birth pains', 'Matthew 24:4-8; Mark 13:5-8; Luke 21:8-11'),
@@ -112,7 +112,6 @@ LISTS = [
   'Isaiah 27:1; 35:4; 42:13-17; 59:15-20; 61:2; 64:1-3; 66:5-6; Jeremiah 23:19-20; 25:30-33; 30:23-24; Obadiah 15-21; Habakkuk 3:3-16; Malachi 4:1-3'),
  ('The vengeance His people cry out for', 'Psalms 94; Luke 18:7-8; Revelation 6:9-11; 18:20; 19:2'),
  ('The seventy sevens end, and what they were for is done', 'Daniel 9:24'),
- ('Gog, of the land of Magog, here or at the final battle', 'Ezekiel 38; 39'),
 ]),
 ('cleanup', 'The Cleanup', [
  ('The beast and the false prophet thrown into the lake of fire', 'Daniel 7:11; Revelation 19:20'),
@@ -128,7 +127,6 @@ LISTS = [
   'Micah 2:12-13; 4:6-7; 7:11-17; Zephaniah 3:18-20; Zechariah 8:7-8; 10:6-12; Romans 11:26-27'),
  ('Jerusalem washed, and the idols and false prophets put away', 'Isaiah 4:3-4; Ezekiel 36:25; 37:23; Micah 5:10-14; Zechariah 13:1-6'),
  ('Days counted past the 1,260', 'Daniel 12:11-13'),
- ('Weapons burned for seven years and the dead buried for seven months, after Gog falls', 'Ezekiel 39:9-16'),
 ]),
 ('thousand-years', 'The Thousand Years', [
  ('How long it is', 'Revelation 20:2-7'),
@@ -146,6 +144,7 @@ LISTS = [
  ('Nations once judged brought back', 'Isaiah 19:21-25; Jeremiah 12:14-17; 48:47; 49:6, 39'),
  ('Lands laid waste', 'Isaiah 13:19-22; 34:9-17; Jeremiah 50:39-40; 51:26, 43, 62; Ezekiel 35:9, 14-15; Joel 3:19'),
  ('War ends', 'Psalms 46:9; 72:7; Isaiah 2:4; 9:5-7; 32:16-18; Hosea 2:18; Micah 4:3-4; Zechariah 3:10; 9:8, 10'),
+ ('Israel dwells securely', 'Isaiah 32:18; 33:20; 54:14-17; 60:18; Jeremiah 23:6; 30:10; 32:37; 33:16; 46:27; Ezekiel 28:26; 34:25-28; 38:8, 11, 14; 39:26; Hosea 2:18; Micah 4:4; Zephaniah 3:13; Zechariah 2:4-5; 14:11'),
  ('The animals at peace', 'Isaiah 11:6-9; 65:25; Ezekiel 34:25, 28; Hosea 2:18'),
  ('The earth full of the knowledge of Yehvah', 'Isaiah 11:9; 25:7; 29:18-24; 32:3-5; 65:16; Jeremiah 31:33-34; Habakkuk 2:14'),
  ('The land fruitful and the desert in flower', 'Psalms 67:6; 72:16; 85:9-13; Isaiah 29:17; 30:23-26; 32:15; 35; 41:17-20; 51:3; 55:12-13; Ezekiel 34:26-27; 36:8-12, 29-30, 35; Joel 2:18-27; Amos 9:13; '
@@ -166,9 +165,13 @@ LISTS = [
 ('final-battle', 'The Final Battle', [
  ('Satan let out of his prison for a little time', 'Revelation 20:3, 7'),
  ('He deceives the nations, and they surround the beloved city', 'Revelation 20:8-9'),
- ('Fire from God devours them', 'Revelation 20:9'),
+ ('God brings Gog, of the land of Magog, against His people', 'Ezekiel 38:1-9, 14-17; 39:1-2'),
+ ('Israel dwells securely, and Gog devises a bad plan', 'Ezekiel 38:8, 10-14'),
+ ('Fire from God devours them', 'Ezekiel 38:18-23; 39:3-6; Revelation 20:9'),
+ ('The birds and the beasts eat the slain', 'Ezekiel 39:4, 17-20'),
+ ('Weapons burned for seven years, and the dead buried for seven months', 'Ezekiel 39:9-16'),
+ ('The nations know that He is Yehvah', 'Ezekiel 38:16, 23; 39:6-8, 21-24'),
  ('Satan thrown into the lake of fire', 'Genesis 3:15; Matthew 25:41; Romans 16:20; Revelation 20:10'),
- ('Gog, of the land of Magog, here or at the end of the seven years', 'Ezekiel 38; 39'),
 ]),
 ('throne', 'The Burning, And The Great White Throne', [
  ('The heavens and the earth pass away', 'Job 14:12; Psalms 102:25-27; Isaiah 51:6; Matthew 5:18; 24:35; Mark 13:31; Luke 21:33; Hebrews 1:10-12; 2 Peter 3:7, 10-12; 1 John 2:17; Revelation 20:11; 21:1'),

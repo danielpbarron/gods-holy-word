@@ -3,6 +3,7 @@
 # the final battle and eternity, "a list of all passages of Scripture pertaining to these events and time periods", and links to
 # and quotes from Darwin's articles.
 # The order is Darwin's (Statement of Faith, VIII. The End; Blog7). What is Claude's own reading is marked so in the text.
+# On December 29, 2026 Darwin answered what was still open (the seals, the cleanup, Daniel's 1,290 and 1,335 days, Ezekiel 38-39, Elijah): answer().
 # The passages of section XV are in end_times_passages.py, the graphic is timeline.py, Darwin's words come from the mirror (darwin_quote.py).
 import ast, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -13,11 +14,10 @@ from darwin_quote import D, DI, cite, NAMES
 from end_times_passages import LISTS, html as refs
 
 SLUG = 'end-times'
-UPDATED = 'December 27, 2026'
+UPDATED = 'December 29, 2026'
 # a link to one of Darwin's articles has the short name it has on the Articles list (Daniel), not the long title of its page
 NAMES.update({k.removesuffix('.html'): v for k, v in ast.literal_eval(re.search(
     r'^LIST_TITLE = (\{.*?\})', open(f'{common.ROOT}/../tools/articles_index.py', encoding='utf-8').read(), re.M).group(1)).items()})
-OPEN = True   # the three points put to Darwin (the cleanup, Ezekiel 38-39, Elijah and the two witnesses) are still open
 
 COLOR = {'before': 'blue', 'first-half': 'orange', 'middle': '', 'coming': '', 'last-half': 'red', 'battle': '', 'cleanup': 'gray',
          'thousand-years': 'yellow', 'final-battle': 'gray', 'throne': '', 'eternity': 'aqua'}
@@ -29,9 +29,12 @@ def how(key, text):
     """Under a period's heading: its square in the graphic, how long it is, and the way to its list of passages."""
     sq_ = f'<span class="sw tl-{COLOR[key]}"></span>' if COLOR[key] else '<span class="sw ln"></span>'
     Q(f'<p class="how">{sq_}<b>How long:</b> {text} <a href="#passages-{key}">The passages on it</a>.</p>')
-def waiting(html):
-    """A point that waits for Darwin's answer."""
-    if OPEN: Q(f'<div class="open"><p><b>Waiting for Darwin\'s answer.</b> {html}</p></div>')
+def answer(words):
+    """What Darwin answered to a question asked for this article, word for word. It stands in none of his articles, so there is nothing to link."""
+    Q(f'<blockquote class="df"><p>{words} (Darwin Fish, answering a question for this article)</p></blockquote>')
+def fnote(book, ch, v):
+    """"footnote on Luke 12:56": the word goes to that verse's footnotes, the reference to the verse."""
+    return f'<a class="ref" href="{common.site(book, ch, v)}~fn">footnote</a> on ' + r(book, ch, v)
 def rev(spec):
     """A reference to Revelation written without the book's name: '6:1-2'."""
     c, v = re.match(r'(\d+):(\d+)', spec).groups(); return r('Revelation', int(c), int(v), spec)
@@ -63,10 +66,12 @@ Q(timeline.strip([
     timeline.P('The Cleanup', 7, 'gray', 'length not given', '#' + SECTION['cleanup'], tops='32', kind='hollow'),
     timeline.F(),   # a phone goes on in a second row here
     timeline.M('New heavens and a new earth', href='#new-heavens-and-a-new-earth'),
-    timeline.P('The Thousand Years', 13, 'yellow', '1000 years', '#' + SECTION['thousand-years'], tops='32', gap=True),
-    timeline.P('A Little Time', 7, 'gray', 'length not given', '#' + SECTION['final-battle'], tops='43', kind='hollow'),
-    timeline.M('Final battle, the burning, the great white throne', href='#' + SECTION['throne']),
-    timeline.P('Eternity', 8, 'aqua', 'no end, with new heavens and a new earth again', '#' + SECTION['eternity'], tops='45', on=True)],
+    timeline.P('The Thousand Years', 9, 'yellow', '1000 years', '#' + SECTION['thousand-years'], tops='32', gap=True),
+    timeline.P('A Little Time', 6, 'gray', 'length not given', '#' + SECTION['final-battle'], tops='43', kind='hollow'),
+    timeline.M('Final battle', href='#' + SECTION['final-battle']),
+    timeline.P('The Land Cleansed', 7, 'gray', 'at least 7 years', '#the-land-cleansed', tops='23', kind='hollow'),
+    timeline.M('The burning, the great white throne', href='#' + SECTION['throne']),
+    timeline.P('Eternity', 7, 'aqua', 'no end, with new heavens and a new earth again', '#' + SECTION['eternity'], tops='45', on=True)],
     'The timeline of the end', "Filled squares are a time whose length Scripture gives, hollow squares a time whose length it doesn't. "
     'Nothing is to scale, and the height of the columns means nothing. Each name leads to its section.'))
 P('Some say that all of this has already happened, and some say that it never will, because it is only a picture of something else. Paul already knew men of the first kind, '
@@ -80,7 +85,7 @@ P('It is the generation that sees "all these things," which are the abomination 
 Q(D('archivedblog', None, 'Matthew 24:34, kept in its context, is referring to the generation, the "you", of the prior verse that sees "all these things." Even though Jesus says, "you" in Matthew 24, '
     'and the "you" there are the disciples, Peter is a good example of, at least in his case, the "you" did not apply to him. Jesus told him he would die before His return. See John 21:18-23.'))
 P('This article takes the Scripture for what it says. Where Scripture does not settle something, the article says so. And where the placing of a passage is Claude\'s own reading, and not the plain word of '
-  'Scripture or something Darwin has written, the article says that too.')
+  'Scripture or something Darwin has written, the article says that too. In December 2026 Darwin also answered some questions for this article, and what he answered is given where it belongs.')
 
 # ---------------------------------------------------------------------------------------------------------------- I
 H('I', 'The Seven Years')
@@ -91,7 +96,8 @@ P('The sevens are sevens of years. Darwin writes,')
 Q(D('blog7', None, 'The "weeks" in Daniel 9 are literally "sevens" in the Hebrew and the context dictates they are speaking of years, as the chapter begins with Daniel\'s concern about God\'s promise of '
     'blessing Israel after "70 years" (Daniel 9:2). God responds to Daniel\'s prayer by telling Daniel about God\'s overall plan for Israel which entails "Seventy weeks" (Daniel 9:24-27) or more literally, '
     '"seventy sevens" or, that is, 70 x 7 which equals 490 years (years is the context, Daniel 9:2).'))
-P('They are determined upon Daniel\'s people and Daniel\'s city, Israel and Jerusalem. The first sixty-nine sevens, 483 years, run ' + sq('until Messiah the Prince', 'Daniel', 9, 25) + '. After them '
+P('They are determined upon Daniel\'s people and Daniel\'s city, Israel and Jerusalem. The first sixty-nine sevens, 483 years, run '
+  + sq('from the going out of the word to restore and to build Jerusalem until Messiah the Prince', 'Daniel', 9, 25) + '. That word is the one Artaxerxes gave to Nehemiah (Nehemiah 2:1-8), as Darwin says in his ' + fnote('Luke', 12, 56) + '. After the sixty-nine sevens '
   + sq('Messiah shall be cut off', 'Daniel', 9, 26) + ', and the city and its temple are destroyed, as the Lord also told His disciples (Luke 21:6, 20-24). That leaves one seven, and in its middle '
   'someone puts an end to sacrifice (Daniel 9:27).')
 P('That last seven has not been fulfilled. The Lord ties its abomination to a tribulation worse than any before it or after it (Matthew 24:15, 21), and He says that '
@@ -254,8 +260,11 @@ sevens([
     ('The seven bowls', [
         ('Sores on those with the mark', '16:2'), ('The sea turned to blood, everything in it dead', '16:3'), ('The rivers and springs turned to blood', '16:4-7'), ('The sun scorches men', '16:8-9'),
         ('The beast\'s kingdom darkened', '16:10-11'), ('The Euphrates dried up, the kings gathered', '16:12-16'), ('The greatest earthquake, the cities fall', '16:17-21')])])
-P('Darwin puts all of Revelation 6-19 in this half, and in the note quoted above he ties the sixth seal to the coming at its beginning. (His footnote on Matthew 24:30, in <a href="#vii-the-battle-at-the-end-of-the-seven-years">section VII</a>, '
-  'points to the sixth seal for the coming at the end as well.) If the sixth seal is opened at the beginning, so are the five before it, and what they bring runs on through these years. That last step is Claude\'s own reading.')
+P('Darwin puts all of Revelation 6-19 in this half. Asked when in it the first six seals are opened, he answered,')
+answer('The six seals are opened at some point near the beginning, because they are in succession; and the seventh seal kicks in the coming of the trumpets (' + r('Revelation', 8, 1) + ').')
+P('His note under <a href="#two-comings">Two Comings</a> above ties the sixth seal to the day the Lord comes for His own. (His ' + fnote('Matthew', 24, 30) + ', quoted in <a href="#vii-the-battle-at-the-end-of-the-seven-years">section VII</a>, names it beside the coming at '
+  'the end as well. The signs are alike, for the sun is darkened and the stars fall both times: Revelation 6:12-13; Matthew 24:29.) What a seal brings does not have to end when the next one is opened. Under the fifth, those who have been slaughtered are told to rest until '
+  'those who are still to be killed have been killed as they were (Revelation 6:11).')
 SUB('A', 'The Beast And His Mark')
 P('The beast has his authority forty-two months, ' + sq('over every tribe and people and tongue and nation', 'Revelation', 13, 7) + '. A second beast, the false prophet, does great signs before him, has an image made of him, '
   'and has those killed who will not worship it (Revelation 13:11-15; 19:20). Then comes the mark:')
@@ -284,7 +293,7 @@ SUB('D', 'Israel Turns')
 P('The 144,000 are men of Israel, twelve thousand ' + sq('out of every tribe of the sons of Israel', 'Revelation', 7, 4) + ', sealed on their foreheads before the earth is harmed. In this time the hardness is taken from Israel, '
   'and they look on the one they pierced:')
 Q(S('Zechariah 12:10'))
-P('It is not without loss. In all the land ' + sq('two parts in it shall be cut off and die, but the third shall be left in it', 'Zechariah', 13, 8) + ', and that third says, '
+P('It is not without loss. In all the land ' + sq('two parts in it shall be cut off, they shall expire, but the third shall be left in it', 'Zechariah', 13, 8) + ', and that third says, '
   + sq('Yehvah is my Gods', 'Zechariah', 13, 9) + '. Darwin writes against a man who says that Israel is the great prostitute of Revelation 17,')
 Q(D('hank', 'sdfootnote15', 'By Revelation 17 Israel is depicted as just the opposite, not apostate, but rather saved. See Romans 11:25-27; Zechariah 12:10; Revelation 1:7; 7:4-9; 12:1, 5-6 ("fled"), 13-16; '
     'Zechariah 14:1-5 ("flee").'))
@@ -293,8 +302,8 @@ P('For 1,260 days two witnesses prophesy in sackcloth in the city ' + sq('where 
   'not rain, turn water to blood, and strike the earth with every plague as often as they want (Revelation 11:3-6). When they have finished, the beast kills them, and those who dwell upon the earth are merry and send each other gifts. '
   'After three and a half days they stand up, and they go up into the heaven while their enemies watch (Revelation 11:7-12). Darwin writes,')
 Q(D('breese', 'ii-lies-revelation-21-8-22-15', 'In fact, Revelation 11 explicitly reveals that at least two more prophets are coming and they will prophesy (Revelation 11:3-10).'))
-P('Scripture does not name them.')
-waiting('Is one of the two Elijah? He is to be sent before the day of Yehvah (Malachi 4:5), and he shut the heaven once before, for ' + sq('three years and six months', 'James', 5, 17) + '. This article does not say until Darwin has.')
+P('Scripture does not name them. Is one of them Elijah? He is still to come (Matthew 17:11), and at his prayer once before it did not rain for ' + sq('three years and six months', 'James', 5, 17) + '. Asked whether he takes Elijah to be one of the two, Darwin answered, "No." '
+  'Claude notes that Elijah is sent before the great day of Yehvah comes (Malachi 4:5), and that these two prophesy in it.')
 SUB('F', 'Babylon')
 P('The great city that rules over the kings of the earth falls in this time (Revelation 17:18). The beast and his ten kings hate her and burn her with fire, ' + sq('For the God gave into their hearts to do his mind',
   'Revelation', 17, 17) + '. Those who grew rich from her stand far off and say, ' + sq('in one hour your judgment has come', 'Revelation', 18, 10) + '. Before it comes, God calls His own out of her: '
@@ -325,8 +334,9 @@ P('Zechariah 14 goes through these years from the one coming to the other and on
 
 # ---------------------------------------------------------------------------------------------------------------- VIII
 H('VIII', 'The Cleanup')
-how('cleanup', 'Scripture does not say plainly.')
-P('When the battle is over there is a world to set in order before the thousand years. Several things are done, and Scripture tells them in this order or near it.')
+how('cleanup', 'Scripture does not say.')
+P('When the battle is over there is a world to set in order. Several things are done, and Scripture tells them in this order or near it. Whether they fill a time of their own before the thousand years begin, or run on into them, it does not tell. '
+  'Asked whether there is such a time, Darwin answered, "Scripture doesn\'t say."')
 P('The beast and the false prophet are already in the lake of fire, alive, and the birds eat the armies (Revelation 19:20-21). Satan is shut away:')
 Q(S('Revelation 20:1-3'))
 Q(D('churchofchrist', 'viii-lies-about-the-devil', 'Being bound in a bottomless pit (abyss) with the lid shut and sealed renders Satan totally powerless to do anything upon this earth.'))
@@ -347,15 +357,18 @@ P('Those who were beheaded for the testimony of Joshua and would not worship the
   + sq('the first resurrection', 'Revelation', 20, 5) + '. That it comes in more than one part is Claude\'s own reading of the two passages together.')
 P('And Daniel was given two numbers that reach past the end of the 1,260 days:')
 Q(S('Daniel 12:11-12'))
-P('The first is thirty days more than the 1,260, and the second is forty-five days more than that. The text does not say what is done in them, only that the one who reaches the last of them is happy.')
-waiting('Two things. Are Daniel\'s seventy-five days this cleanup? And do the seven months of burying and the seven years of burning weapons after Gog falls (Ezekiel 39:9-16) belong here, or after the thousand years?')
+P('The first is thirty days more than the 1,260, and the second is forty-five days more than that. Darwin answered about both numbers,')
+answer('These days are the 3 1/2 years of tribulation and following')
+P('So the count goes on for seventy-five days after the tribulation. The text does not say what is done in them, only that the one who reaches the last of them is happy.')
 SUB('A', 'New Heavens And A New Earth')
 P('By this time the earth is not the earth that anyone knew. A third of it has been burned, and all the green grass with it (Revelation 8:7). The sea has become blood and everything in it has died, and the rivers and the springs have become blood too '
   '(Revelation 16:3-4). At the last bowl ' + sq('every island fled, and mountains were not found', 'Revelation', 16, 20) + '. Isaiah says that Yehvah ' + sq('distorts its face', 'Isaiah', 24, 1) + ', and further on,')
 Q(S('Isaiah 24:19-20'))
 P('The heavens are broken along with it. The stars fall (Matthew 24:29), and the heaven departs like a book that is rolled up (Revelation 6:14; see also Isaiah 34:4). Then God makes both of them new:')
 Q(S('Isaiah 65:17-25'))
-P('This is the earth of the thousand years, and not yet eternity. Men still die on it, and a sinner a hundred years old is accursed (Isaiah 65:20). The prophets tell much about it. Yehvah makes the wilderness of Zion ' + sq('like Eden', 'Isaiah', 51, 3)
+P('Of the time when the thousand years begin Darwin answered,')
+answer('There is a new heaven and new earth at that time, ' + r('Isaiah', 65, 17, 'Isaiah 65:17-20') + '.')
+P('So this is the earth of the thousand years, and not yet eternity. Men still die on it, and a sinner a hundred years old is accursed (Isaiah 65:20). The prophets tell much about it. Yehvah makes the wilderness of Zion ' + sq('like Eden', 'Isaiah', 51, 3)
   + '. The dry land blossoms (Isaiah 35:1-2), the land around Jerusalem becomes a plain (Zechariah 14:10), a river goes out from the temple and heals the waters it comes to (Ezekiel 47:1-12), and '
   + sq('the light of the moon will be like the light of the sun', 'Isaiah', 30, 26) + '.')
 P('After the thousand years there is another new heaven and another new earth, when everything has been burned up. <a href="#xii-eternity">Section XII</a> sets the two side by side.')
@@ -389,33 +402,46 @@ P('This is not yet eternity. Those who have been raised ' + sq('neither marry no
 
 # ---------------------------------------------------------------------------------------------------------------- X
 H('X', 'The Final Battle')
-how('final-battle', 'Satan is loose "a little time" (Revelation 20:3). Scripture does not say how long that is.')
+how('final-battle', 'Satan is loose "a little time" (Revelation 20:3), and Scripture does not say how long that is. After the battle weapons are burned for seven years (Ezekiel 39:9).')
 Q(S('Revelation 20:7-10'))
 P('After a thousand years under the best King there could be, with no devil to blame, men without number follow Satan as soon as he comes to them. There is no real fight. Fire comes down and devours them. And the beast and the false prophet are still in the '
   'lake of fire, where they were thrown alive a thousand years before. They have not been burned up, and they never will be. In the words of the Statement of Faith,')
 Q(D('statement', 'viii-the-end', 'After a thousand year reign on the earth, a rebellion will break out against Christ, the then ruling King, but the rebels will not prevail (Revelation 20:7-10).'))
-P('John calls those nations ' + sq('the Gog and the Magog', 'Revelation', 20, 8) + ', and Ezekiel 38 and 39 are a prophecy against ' + sq('Gog, of the land of Magog', 'Ezekiel', 38, 2) + '. Is it the same battle? Scripture can be laid on both sides:')
-table('two', ['', 'For this battle, after the thousand years', 'For the battle at the end of the seven years'], [
-    ('<b>The names</b>', 'Gog and Magog are named here and nowhere else in Revelation (Revelation 20:8)', ''),
-    ('<b>Israel</b>', 'At rest in open villages without walls, dwelling securely (Ezekiel 38:8, 11, 14)', 'Knows Yehvah "from that day and onward" (Ezekiel 39:22), as if it had not before'),
-    ('<b>How they fall</b>', 'Fire and brimstone from heaven (Ezekiel 38:22; 39:6; Revelation 20:9)', 'Birds and beasts are called to eat the slain (Ezekiel 39:4, 17-20; Revelation 19:17-18), and the mountains are thrown down (Ezekiel 38:20; Revelation 16:20)'),
-    ('<b>Afterward</b>', '', 'Seven years of burning weapons and seven months of burying (Ezekiel 39:9, 12), when after this battle the earth itself flees away (Revelation 20:11)')])
-waiting('Which of the two is Ezekiel 38-39? Darwin has not written on it that Claude could find.')
+P('John calls those nations ' + sq('the Gog and the Magog', 'Revelation', 20, 8) + ', and Ezekiel 38 and 39 are a prophecy against ' + sq('Gog, of the land of Magog', 'Ezekiel', 38, 2) + '. Asked when the burying of the dead in Ezekiel 39 takes place, '
+  'Darwin answered that it "appears to be after the thousand years, because of the context of Gog and Magog," and he named Ezekiel 38 and Revelation 20:8. So Ezekiel tells more of this same battle.')
+P('What he tells fits this time, and not the end of the seven years. Gog comes against a people already ' + sq('gathered from many peoples', 'Ezekiel', 38, 8) + '. They are at rest in open villages, ' + sq('all of them dwelling without walls', 'Ezekiel', 38, 11)
+  + ', and that is how Israel lives in the thousand years (Ezekiel 34:28; Zechariah 2:4-5; 14:11). It is God who brings Gog against them, ' + sq('so that the nations may know me', 'Ezekiel', 38, 16) + '. And God rains fire and brimstone on him and on all who are with him (Ezekiel 38:22). '
+  'This comparison is Claude\'s own.')
+P('So there are two battles, with a thousand years between them:')
+table('two', ['', 'At the end of the seven years', 'After the thousand years'], [
+    ('<b>Who gathers them</b>', 'God, by three unclean spirits (Zephaniah 3:8; Revelation 16:13-16)', 'God, by Satan (Ezekiel 38:4; 39:2; Revelation 20:7-8)'),
+    ('<b>Who comes</b>', 'The beast and the kings of the earth with their armies (Revelation 19:19)', 'Gog and the many peoples with him, as the sand of the sea (Ezekiel 38:2-6; Revelation 20:8)'),
+    ('<b>Israel</b>', 'In "the time of Jacob\'s distress," and saved out of it (Jeremiah 30:7)', 'Dwelling securely, without walls (Ezekiel 38:8, 11)'),
+    ('<b>How they fall</b>', 'By the sword that comes out of the Lord\'s mouth (Revelation 19:21)', 'By fire from God out of heaven (Ezekiel 38:22; Revelation 20:9)'),
+    ('<b>Into the lake of fire</b>', 'The beast and the false prophet (Revelation 19:20)', 'Satan (Revelation 20:10)'),
+    ('<b>What follows</b>', 'Satan is bound, and the thousand years begin (Revelation 20:1-4)', 'The land is cleansed (Ezekiel 39:12), and the earth and the heaven flee away (Revelation 20:11)')])
+P('At both of them the birds are called to eat the slain (Revelation 19:17-18; Ezekiel 39:17-20). That does not make them one battle.')
+SUB('A', 'The Land Cleansed')
+P('When Gog has fallen his weapons and his dead lie all over the land:')
+Q(S('Ezekiel 39:9-12'))
+P('The fire that devours them leaves bodies to bury. It was the same with Nadab and Abihu. Fire from Yehvah ' + sq('consumed them and they died before Yehvah', 'Leviticus', 10, 2) + ', and their bodies were carried out of the camp in their tunics (Leviticus 10:4-5).')
+P('If the weapons are burned for seven years after this battle, then the earth stands for at least seven years more before it is burned up itself. And what Ezekiel tells last, that God brings Israel back out of the lands of their enemies (Ezekiel 39:25-29), happens long before Gog comes, '
+  'for he finds them already gathered (Ezekiel 38:8, 12). Both of these steps are Claude\'s own reading.')
 
 # ---------------------------------------------------------------------------------------------------------------- XI
 H('XI', 'The Burning, And The Great White Throne')
 how('throne', 'Scripture does not say.')
 Q(S('2 Peter 3:10'))
 P('Peter says that this happens in the day of the Lord, which comes as a thief. Claude\'s own reading is that the day begins as a thief at the middle of the seven years (1 Thessalonians 5:2), and that the heavens pass away at its other end, after the thousand years. '
-  'Darwin uses the name for both. He writes that the great tribulation is the day of the Lord (' + cite('blog7', None, 'Jesus is describing the "great tribulation" which equals the "Day of the Lord"') + '), and his footnote on Luke 12:49 '
-  'gives this passage for the day of the Lord. '
+  'Darwin uses the name for both. He writes that the great tribulation is the day of the Lord (' + cite('blog7', None, 'Jesus is describing the "great tribulation" which equals the "Day of the Lord"') + '), and his ' + fnote('Luke', 12, 49)
+  + ' gives this passage for the day of the Lord. '
   'Two verses before, Peter writes that ' + sq('one day with lord is as a thousand years', '2 Peter', 3, 8) + '. However that is, the Statement of Faith and Revelation 20 both put the burning here:')
 Q(D('statement', 'viii-the-end', 'After this, the Lord will burn up the entire universe (2 Peter 3:7,10) and execute a final judgment on mankind (Revelation 20:11-15; 21:1).'))
 Q(S('Revelation 20:11-15'))
 P('This is more than the breaking of the earth in the tribulation. Then the mountains were not found (Revelation 16:20). Now no place is found for the earth and the heaven themselves. The Douay-Rheims, a Catholic Bible, has a note on Revelation 21:1 '
   'that they are gone by "being changed, not as to their substance, but in their qualities," and Darwin answers,')
 Q(D('drb', None, ['The Bible says “gone.” The footnote says “changed.”', 'There “was no place found for them.” In other words, they were “gone.” They no longer exist. See 2 Peter 3:10-13.']))
-P('Do not confuse this throne with the one in Matthew 25:')
+P('Do not confuse this throne with the one in ' + r('Matthew', 25) + ':')
 Q(D('harrybethel', 'iii-miscellaneous', 'The great white throne judgment happens after the 1000 years of Christ\'s reign on the earth. See Revelation 20:1-11. The judgment found in Matthew 25:31-46 takes place at the beginning of the 1000 years, '
     '"When the Son of Man comes in His glory" (Matthew 25:31), which is "Immediately after the tribulation" (Matthew 24:29).'))
 P('There the living nations are judged. Here it is ' + sq('the dead, the great and the small', 'Revelation', 20, 12) + ', all who did not live again when the thousand years began (Revelation 20:5). The Lord spoke of both resurrections together, and Revelation 20 shows that a thousand years lie between them:')
@@ -459,8 +485,9 @@ Q('<ul>' + ''.join(f'<li>{x}</li>' for x in (
     'His name. Scripture gives its number, six hundred sixty-six, and says, ' + sq('He who has understanding, let him calculate the number of the beast', 'Revelation', 13, 18) + '. Darwin adds, ' +
     DI('hank', None, 'Who gives understanding? God (Job 38:36)') + '.',
     'What the seven thunders said, which John was told not to write (Revelation 10:4).',
-    'What happens on the 1,290th day and the 1,335th (Daniel 12:11-12).',
-    'How long Satan is loose at the end (Revelation 20:3).')) + '</ul>')
+    'Who the two witnesses are (Revelation 11:3).',
+    'How long it is from the battle to the thousand years, and what happens on the 1,290th day and the 1,335th (Daniel 12:11-12).',
+    'How long Satan is loose at the end (Revelation 20:3), and how long the earth stands after that.')) + '</ul>')
 P('Daniel himself did not understand all that he wrote down, and he was told, ' + sq('the words are shut up and sealed till the time of the end', 'Daniel', 12, 9) + ', and that when the time comes '
   + sq('those who understand shall understand', 'Daniel', 12, 10) + '. Until then, "The secret things are Yehvah our Gods\', and the uncovered things are ours and our sons forever to do all the words of this law" (' + r('Deuteronomy', 29, 29) + ').')
 
@@ -469,7 +496,7 @@ H('XIV', 'Be Ready')
 P('God did not tell us these things so that we would have a chart. He told us so that we would live as people who know what is coming:')
 Q(S('Luke 21:34-36'))
 P('Do not look forward to that day if you are not right with God. ' + sq('Woe to you who desire the day of Yehvah! Why would you have the day of Yehvah? It is darkness, and not light', 'Amos', 5, 18) + '. Most who call themselves Christians will be left, like the five '
-  'virgins who came to a door already shut and heard, ' + sq('Truly I say to you, I do not know you', 'Matthew', 25, 12)[:-1] + '; see also Matthew 7:21-23). See ' + A('savednot', 'You Think You\'re Saved, But You\'re Not!') + ' and ' + A('whatmustido', 'What Must I Do To Be Saved?') + '.')
+  'virgins who came to a door already shut and heard, ' + sq('Truly I say to you, I do not know you', 'Matthew', 25, 12)[:-1] + '; see also Matthew 7:21-23). See ' + A('savednot', 'You Think You\'re Saved, But You\'re Not!') + ' and ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 P('His own do not know the hour either. But they are awake when He comes (Luke 12:37-40), and so that day is no thief to them:')
 Q(S('1 Thessalonians 5:4-10'))
 P('And Peter, having told how the heavens and the earth will burn, asks what kind of people that ought to make us:')
@@ -504,7 +531,6 @@ STYLE = '''<style>
 .how,.sevens,.places,.places+p{-webkit-hyphens:manual;hyphens:manual}.places+p{text-align:left}
 .how{font-family:var(--ui);color:var(--mute);text-align:center;margin-top:-6px}
 .sw{display:inline-block;width:12px;height:12px;margin-right:8px;background:var(--c)}.sw.ln{width:2px;height:16px;background:var(--ink);vertical-align:-3px}
-.open{border:2px dashed var(--mute);border-radius:var(--r);padding:12px 16px;margin:18px 0}.art .body .open p{margin:0}
 .sevens{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0;text-align:left}
 .sevens>div{background:var(--paper);border-radius:var(--r);padding:12px 14px;font-size:16px;line-height:1.4}
 .sevens .t{font:600 16px var(--ui);margin:0 0 6px;text-align:center}.sevens ol{margin:0;padding-left:20px}.sevens li{margin:0 0 6px}.sevens a,.places a{white-space:nowrap}
@@ -514,6 +540,12 @@ STYLE = '''<style>
 .art .body table.two td:first-child{width:17%}
 .places{padding-left:20px}.places li{margin:0 0 9px;font-size:16px;line-height:1.5;text-align:left}
 </style>'''
+# Claude's footnote at Daniel 9:25 still leaves open which word it was. The correction of the book is on its way (2026-12-29, with Darwin's answers);
+# once it is live this finds nothing and can go.
+common.ALL_NOTES[:] = [re.sub(r'The word to restore may be the decree of Cyrus .*?Ezra 7</a>; (<a [^>]*>Nehemiah 2:1-8</a>)\)\.',
+                              lambda m: f'The word to restore is the one that Artaxerxes gave Nehemiah ({m.group(1)}). Darwin says so in his footnote on <a class="ref" href="../../#luke-12-56">Luke 12:56</a>: '
+                                        '“Nehemiah deals with the rebuilding of Jerusalem, which is the decree spoken of in <a class="ref" href="../../#daniel-9-25">Daniel 9:25</a>.”', x)
+                       for x in common.ALL_NOTES]
 common.write(SLUG, 'The Timeline Of The End', f"by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · {UPDATED}",
              'The Timeline Of The End',
              "Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists, otherwise Claude's rendering; "

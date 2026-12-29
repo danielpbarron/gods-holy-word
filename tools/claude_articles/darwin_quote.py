@@ -1,5 +1,6 @@
 # Quoting Darwin's own articles (the mirror in docs/atc/) in one of Claude's. The words are taken from the mirrored page
-# itself, so they are exactly his: his bold and italics and his Scripture links stay, his footnote numbers are left out.
+# itself, so they are exactly his: his bold, italics and underlining and his Scripture links stay, his footnote numbers are left out,
+# and the place after the words says "italics in original" and the like (source_marks.py).
 #   D('statement', 'viii-the-end', 'There is yet to occur ...')      a block quotation, linked to that section
 #   D('blog7', None, 'There is no such thing ...')                   his blogs have no sections: the link goes to the words
 #   D('hell', 'i-the-place', ['first piece', 'second piece'])        pieces with " ... " between them
@@ -8,10 +9,11 @@
 import html as _h, os, re
 from urllib.parse import quote as _enc
 from bs4 import BeautifulSoup
+from source_marks import label
 
 ATC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'docs', 'atc')
 NAMES = {'archivedblog': 'Archived Blog'}   # where the page's own title is only a file name
-_KEEP = {'b', 'strong', 'i', 'em', 'a'}
+_KEEP = {'b', 'strong', 'i', 'em', 'u', 'a'}
 _pages = {}
 
 
@@ -68,7 +70,7 @@ def _words(slug, piece, notes=False):
             x.attrs = {'class': 'ref', 'href': href} if 'ref' in x.get('class', []) else {'href': href}
         else: x.attrs = {}
     out = re.sub(r'\s+', ' ', str(soup)).strip()
-    return re.sub(r'<(b|i)>\s*</\1>', '', out)
+    return re.sub(r'<(b|i|u)>([^\w<>]*)</\1>', r'\2', out)   # not where only a space or a parenthesis is bold
 
 
 def _hl(words):
@@ -91,13 +93,19 @@ def cite(slug, sec=None, words=None, name=None):
     return f'<a href="../../atc/{slug}/{at}">{_h.escape(title, quote=False)}</a>'
 
 
+def _said(words):
+    said = label(words)
+    return f', {said}' if said else ''
+
+
 def D(slug, sec, words, name=None):
     """A block quotation of one of Darwin's articles."""
     pieces = [words] if isinstance(words, str) else words
     body = ' ... '.join(_words(slug, x, bool(sec and re.match(r'(sdfootnote|n-)\d+$', sec))) for x in pieces)
-    return f'<blockquote class="df"><p>{body} (Darwin Fish, {cite(slug, sec, pieces[0], name)})</p></blockquote>'
+    return f'<blockquote class="df"><p>{body} (Darwin Fish, {cite(slug, sec, pieces[0], name)}{_said(body)})</p></blockquote>'
 
 
 def DI(slug, sec, words, name=None):
     """His words inside a sentence, with their place after them: "..." (Statement of Faith, VIII. The End)"""
-    return f'"{_words(slug, words)}" ({cite(slug, sec, words, name)})'
+    his = _words(slug, words)
+    return f'"{his}" ({cite(slug, sec, words, name)}{_said(his)})'
