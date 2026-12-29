@@ -93,7 +93,7 @@ P('And it is the way of the Pharisees, whom the Lord answered from Isaiah:')
 Q(darwin('Matthew', 15, 8, 9))
 
 H('III', '"Our Sister Churches"')
-P('In 1054 Rome and Constantinople excommunicated each other. In 1965 Pope Paul VI and Patriarch Athenagoras lifted those excommunications, and in November 2025 Pope Leo XIV and Bartholomew met at Nicaea and signed a joint declaration. '
+P('In 1054 Rome and Constantinople excommunicated each other. In 1965 Pope Paul VI and Patriarch Athenagoras lifted those excommunications, and in November 2025 Pope Leo XIV and Bartholomew met at Nicaea and, the next day in Istanbul, signed a joint declaration. '
   'In it they look ahead')
 Q(oq('towards the hoped-for restoration of full communion between our sister Churches', JD, JDL, 'towards the hoped-for restoration of full communion'))
 P('and they say,')

@@ -110,7 +110,7 @@ P('Seven months later they sent it back, because the hand of God was heavy on th
   '(1 Samuel 7:1-2):')
 Q(S('1 Samuel 7:3'))
 P('They did, and the Philistines were subdued (1 Samuel 7:4, 13). God had called him as a boy, when the word of Yehvah was rare (1 Samuel 3:1-10), and he judged Israel all the days of his life (1 Samuel 7:15). Darwin calls him ' +
-  DI('believers', 'vi-the-time-of-the-judges', 'the last judge') + '. With him the prophets begin, as Peter counts them: ' + sq('all the prophets from Samuel and those afterward', 'Acts', 3, 24) + '.')
+  DI('believers', 'vi-the-time-of-the-judges', 'the last judge') + '. Peter names him first after Moses: ' + sq('all the prophets from Samuel and those afterward', 'Acts', 3, 24) + '.')
 
 # ------------------------------------------------------------------------------------------------------------ II
 H('II', 'Saul, David And Solomon')
@@ -428,7 +428,7 @@ P('Daniel was also shown the kingdoms that would rule in those years. Scripture 
   ' Its first king would break the Medes and Persians, and then his kingdom would be broken into four (Daniel 8:5-8, 20-22; 11:3-4). After that come wars between the kings of the south and of the north (Daniel 11:5-20).')
 P('Among these kings Daniel saw one who comes with cunning and flatteries, takes away the daily sacrifice and profanes the holy place (Daniel 8:9-14, 23-25; 11:21-35). He comes out of one of the four kingdoms, ' + sq('in the latter time of their kingdom', 'Daniel', 8, 23)
   + ', and Scripture does not name him. Darwin counts the people who knew God in his days (Daniel 11:32-35) among the believers of this time, as <a href="#the-years-no-book-tells-of">part C</a> below shows. But Gabriel said that the vision was ' + sq('for the time of the end', 'Daniel', 8, 17)
-  + ', and what this king did shows what the man of sin will do. ' + part('end-times', 'The Timeline Of The End', 'a-king-before-him') + ' tells the two apart.')
+  + ', and the Lord spoke of the abomination in Daniel as still to come (Matthew 24:15). Claude\'s own reading is that what this king did shows what the man of sin will do. ' + part('end-times', 'The Timeline Of The End', 'a-king-before-him') + ' tells the two apart.')
 P('Daniel saw a fourth kingdom too, strong as iron (Daniel 2:40; 7:23). Scripture does not name it. When Christ was born, a decree went out from Caesar Augustus to register all the inhabited world (Luke 2:1).')
 SUB('C', 'The Years No Book Tells Of')
 P('After Nehemiah no book of Scripture tells what happened until the days of Herod (Luke 1:5). One thing that the books on the return do not tell, the Lord told the scribes and Pharisees:')

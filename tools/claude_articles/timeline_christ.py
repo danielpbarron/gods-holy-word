@@ -255,7 +255,7 @@ P('John was on Patmos because of the word of God (Revelation 1:9). The Lord appe
 Q(S('Revelation 1:19', keep=[]))
 P('He also gave him a letter for each of seven assemblies in Asia (Revelation 1:11; 2:1-3:22).')
 Q(D('believers', 'xiii-what-should-we-expect-to-find', 'When we come near to the end of that first century, what do we find in those seven churches mentioned in the book of Revelation? Only two out of the seven, Smyrna and Philadelphia, do not get rebuked.'))
-P('It had begun long before that. Paul marveled at the Galatians, ' + sq('that you are so quickly turning away', 'Galatians', 1, 6) + '. When his departure was near he wrote, ' + sq('all those in Asia turned away from me', '2 Timothy', 1, 15) + '. John wrote, ' +
+P('It had begun before that. Paul marveled at the Galatians, ' + sq('that you are so quickly turning away', 'Galatians', 1, 6) + '. When his departure was near he wrote, ' + sq('all those in Asia turned away from me', '2 Timothy', 1, 15) + '. John wrote, ' +
   sq('even now many antichrists have come', '1 John', 2, 18) + '. He was speaking of those who ' + sq('went out from us', '1 John', 2, 19) + '.')
 
 # ------------------------------------------------------------------------------------------------------------ V
@@ -304,7 +304,7 @@ P('Those who die in the Lord are with Him. To the robber on the cross He said, '
   '. In the heavenly Jerusalem are the ' + sq('spirits of righteous men made perfect', 'Hebrews', 12, 23, ref='Hebrews 12:22-23') + '.')
 P('The hour when all who are in graves hear His voice and come forth is still to come (John 5:28-29), and so is the judgment. For both, see ' + END() + '.')
 SUB('G', 'How Long')
-P('On the last day that they saw Him, His disciples asked Him whether He would restore the kingdom to Israel at that time (Acts 1:6):')
+P('On the day He was taken up, His disciples asked Him whether He would restore the kingdom to Israel at that time (Acts 1:6):')
 Q(S('Acts 1:7', keep=[]))
 P('Scoffers ask where the promise of His coming is, since everything goes on as it always has (2 Peter 3:3-4). To those who wait for it Peter writes:')
 Q(S('2 Peter 3:8-9', keep=[]))

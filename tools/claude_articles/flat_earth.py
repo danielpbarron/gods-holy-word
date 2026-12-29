@@ -25,9 +25,9 @@ P('The verb is ' + H_('רָקַע') + ' (raqa`), used also of beating gold into 
   'formed "to be inhabited" (Isaiah 45:18). A wide land may lie on a ball.')
 
 H('III', 'Pillars, Foundations, And An Earth Not Moved')
-P('Hannah sings of the "fixtures" of the earth, which others translate "pillars":')
+P('Hannah speaks of the "fixtures" of the earth in her prayer, which others translate "pillars":')
 Q(darwin('1 Samuel', 2, 8))
-P('Her song is about the Lord raising the poor and bringing down the proud. Psalm 75 is the same:')
+P('Her prayer is about the Lord raising the poor and bringing down the proud. Psalm 75 is the same:')
 Q(rendering('', 'Psalms', 75, 2, ref='Psalms 75:2-3'))
 P('When the Lord judges, the earth and all its inhabitants melt, and He holds it up. The heavens have pillars too, and they "tremble, and are astonished at his rebuke" '
   '(Job 26:11). This is the speech of a song, not of a builder\'s plan.')
@@ -44,8 +44,8 @@ H('IV', 'The Ends, Corners, And Edges Of The Earth')
 P('Isaiah\'s "four corners of the earth" (Isaiah 11:12) are ' + H_('כַּנְפוֹת') + ' (kanphot), "wings" or "edges." Ezekiel says the same '
   'of the land of Israel:')
 Q(rendering('', 'Ezekiel', 7, 2))
-P('The land of Israel is not a square. "The four corners" are the four quarters, the four directions, and that is why the messengers of Revelation 7:1 hold '
-  '"the four winds of the earth," just as the Lord gathers His elect "out of the four winds" (Matthew 24:31). And a flat disk has no corners either. '
+P('The land of Israel is not a square. "The four corners" are the four quarters, the four directions. The messengers who stand on them in Revelation 7:1 hold '
+  '"the four winds of the earth," and the Lord gathers His elect "out of the four winds" (Matthew 24:31). And a flat disk has no corners either. '
   'If "four corners" must be taken as a builder\'s corners, it condemns the flat circle as much as the ball.')
 P('They say that an earth with "ends" (Job 28:24; Proverbs 30:4) must be flat. But the Lord tells of someone who came from there:')
 Q(darwin('Matthew', 12, 42))
@@ -62,8 +62,8 @@ P('The tree is the king, and its being seen to the end of the earth is his domin
 P('When the Devil showed the Lord all the kingdoms of the world from a very high mountain (Matthew 4:8), Luke tells how:')
 Q(darwin('Luke', 4, 5))
 P('All the kingdoms "in a moment of time." No mountain shows that by sight alone. As Darwin\'s own note says, it "was obviously a supernatural event."')
-P('And "every eye will see him, and those who pierced him" (Revelation 1:7). Those who pierced Him have been dead for centuries. They will see Him because the Lord '
-  'raises them, not because the earth is flat. His coming is seen by every eye by the power of God, like the lightning from east to west (Matthew 24:27).')
+P('And "every eye will see him, and those who pierced him" (Revelation 1:7). The verse does not say how every eye will see Him, and it does not say the earth is flat. '
+  'His coming is seen by every eye by the power of God, like the lightning from east to west (Matthew 24:27).')
 
 H('VI', 'The Extended Surface Above')
 Q(darwin('Genesis', 1, 6, 8))
@@ -76,7 +76,7 @@ H('VII', 'The Sun Rises And Stands Still')
 P('"The sun rises, and the sun goes down" (Ecclesiastes 1:5). It has "its circuit" in the heavens (Psalm 19:6). When Joshua said, "Sun, in Gibeon be still," the sun was still (Joshua 10:12-13). '
   'They say this proves that the sun goes around an earth that never moves, since God does not lie (Numbers 23:19). He does not. But it is no lie to say the sun rises. '
   'Men who know the earth turns say it every day, because that is what the sun does as seen from where we stand. The Scripture speaks to men on the earth, and it is true as spoken.')
-P('As for how the Lord held the sun still, Darwin\'s own note points to the sign of Hezekiah:')
+P('Darwin\'s own note on that verse points to another miracle with the sun, the sign of Hezekiah:')
 Q(darwin('2 Kings', 20, 10, 11))
 P('The shadow went back. The Scripture does not say how the Lord did it, and neither passage is a lesson on the earth\'s shape.')
 
