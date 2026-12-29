@@ -10,6 +10,7 @@
 # (README, "Publishing"). Drawing needs node, Playwright and the network (for the fonts). What each kind of page looks like:
 #   chapters    an open Bible turned to the chapter (Daniel 2026-12-28)               tools/chapter_previews.js
 #   articles    the front page of a newspaper, the title its headline (the same day)  tools/article_previews.js
+#   books       an open Bible at the start of the book (Daniel 2026-12-29)            tools/book_previews.js
 #   book lists  a closed Bible, for english/ and espanol/ (Daniel 2026-12-29)           tools/cover_previews.js
 #   tracts      the design itself                                                     tools/tract_previews.js
 #   the rest    a printed sheet on a desk                                             tools/link_previews_shoot.js
@@ -31,10 +32,12 @@ OUT = os.path.join(D, 'img', 'previews')
 SHOOT = os.path.join(HERE, 'link_previews_shoot.js')
 SHOOT_TRACTS = os.path.join(HERE, 'tract_previews.js')
 SHOOT_CHAPTERS = os.path.join(HERE, 'chapter_previews.js')
+SHOOT_BOOKS = os.path.join(HERE, 'book_previews.js')
+OPEN = os.path.join(HERE, 'open_bible.js')      # the open Bible of the chapters and books
 SHOOT_ARTICLES = os.path.join(HERE, 'article_previews.js')
 SHOOT_COVERS = os.path.join(HERE, 'cover_previews.js')
 COVER = os.path.join(HERE, 'note_card.html')    # the Bible it draws
-SHARED = os.path.join(HERE, 'preview_run.js')   # used by the last three scripts
+SHARED = os.path.join(HERE, 'preview_run.js')   # used by these scripts
 SITE = 'https://holygods.org/'
 W, H = 1200, 630
 ARTICLES = 'atc/articles/index.html'
@@ -129,10 +132,13 @@ def page_hash(page):
     h = hashlib.md5(s.encode())
     script = script_for(page)
     h.update(file_hash(script).encode())   # the drawing's own style
-    if script in (SHOOT_CHAPTERS, SHOOT_ARTICLES, SHOOT_COVERS): h.update(file_hash(SHARED).encode())
+    if script in (SHOOT_CHAPTERS, SHOOT_BOOKS, SHOOT_ARTICLES, SHOOT_COVERS): h.update(file_hash(SHARED).encode())
     if script == SHOOT_COVERS: h.update(file_hash(COVER).encode())
+    if script in (SHOOT_CHAPTERS, SHOOT_BOOKS): h.update((file_hash(OPEN) + str(how_far(page))).encode())
     if script == SHOOT_CHAPTERS:
         for p in then(page): h.update(verses(p).encode())
+    if script == SHOOT_BOOKS and not os.path.isfile(os.path.join(D, os.path.dirname(page), '2', 'index.html')):
+        h.update(verses(os.path.dirname(page) + '/1/index.html').encode())   # a book of one chapter shows its verses
     here = os.path.dirname(os.path.join(D, page))
     refs = re.findall(r'<link[^>]*href="([^"]+\.css)"', s) + re.findall(r'<img[^>]*src="([^"]+)"', s)
     deps = [os.path.normpath(os.path.join(here, urllib.parse.unquote(html.unescape(u)).split('?')[0])) for u in refs
@@ -246,6 +252,7 @@ def is_tract(page):
 
 
 CHAPTER = re.compile(r'(espanol/)?([^/]+)/(\d+)/index\.html$')
+BOOK = re.compile(r'(espanol/)?([^/]+)/index\.html$')
 ORDER = [(b, n) for b, last in addresses.CHAPTERS.items() for n in range(1, last + 1)]   # every chapter, Genesis 1 to Revelation 22
 
 
@@ -254,15 +261,25 @@ def script_for(page):
     if is_tract(page): return SHOOT_TRACTS
     if page in ('english/index.html', 'espanol/index.html'): return SHOOT_COVERS
     if CHAPTER.match(page): return SHOOT_CHAPTERS
+    if is_book(page): return SHOOT_BOOKS
     if page.startswith(('atc/', 'claude/')): return SHOOT_ARTICLES
     return SHOOT
 
 
+def is_book(page):
+    m = BOOK.match(page)
+    return bool(m) and (m.group(2) in addresses.CHAPTERS if not m.group(1) else 'data-page="spanish/' in read(page))
+
+
+# How far into the Bible each chapter begins, 0 to 1, by the length of the text before it, so that the Bible of the picture has
+# the right number of pages turned (Daniel 2026-12-29). Written down once, so that a changed word doesn't move every chapter.
+FAR = json.load(open(os.path.join(HERE, 'how_far.json'), encoding='utf-8'))
+
 def how_far(page):
-    """How far into the Bible a chapter is, 0 to 1: the preview's Bible is open there."""
-    es, book, n = CHAPTER.match(page).groups()
-    if es: book = re.search(r'data-page="spanish/([a-z0-9-]+)-\d+"', read(page)).group(1)
-    return round(ORDER.index((book, int(n))) / (len(ORDER) - 1), 4)
+    """The place of a chapter, or of a book's first chapter."""
+    m = CHAPTER.match(page); es, book, n = m.groups() if m else (*BOOK.match(page).groups(), 1)
+    if es: book = re.search(r'data-page="spanish/([a-z0-9-]+?)(?:-\d+)?"', read(page)).group(1)
+    return FAR[book][int(n) - 1]
 
 
 _verses = {}
@@ -284,6 +301,7 @@ def then(page):
 
 def job(page, was):
     j = {'path': '/' + urllib.parse.quote(page), 'out': os.path.join(OUT, image(page)), 'was': was}
+    if script_for(page) == SHOOT_BOOKS: j['at'] = how_far(page)
     if script_for(page) == SHOOT_CHAPTERS: j |= {'at': how_far(page), 'then': ['/' + p for p in then(page)]}
     return j
 
@@ -302,7 +320,7 @@ def build(redraw=False, only=None):
     # a page whose tags don't name today's hash gets its picture drawn again
     draw = [p for p in chosen if redraw or not have(p) or read(p) != with_tags(p)]
     print(f'{len(public)} pages with a preview, {len(draw)} images to draw')
-    for script in (SHOOT, SHOOT_TRACTS, SHOOT_ARTICLES, SHOOT_COVERS, SHOOT_CHAPTERS):
+    for script in (SHOOT, SHOOT_TRACTS, SHOOT_ARTICLES, SHOOT_COVERS, SHOOT_BOOKS, SHOOT_CHAPTERS):
         shoot(script, [job(p, have(p)) for p in draw if script_for(p) == script])
     for p in chosen:
         t = with_tags(p)
