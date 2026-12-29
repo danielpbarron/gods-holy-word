@@ -45,7 +45,7 @@ P('Jesus answered them by showing that He is God and has that authority (' + r('
 H('IV', '"It\'s The Creed That Makes Us All Christians"')
 P('Pacatte says,')
 Q(fs('Well, every Christian, every Christian believes in the Apostles\' Creed and in the Nicene Creed, which is a little bit slightly more elaborated version.', 'Rose Pacatte'))
-P('and, ' + fq('So it\'s the creed that makes us all Christians.') + ' But no creed makes a Christian. The creeds were written by men centuries after the apostles, and the Scripture never names them. A man is saved by believing on Christ (' + r('Acts', 16, 31) + '), and those who believe are ' + sq('born not of blood, nor of the will of the flesh, nor of the will of man, but of God', 'John', 1, 13) + '. She adds, ' + fq('Christians believe in the Trinity, God the Father, the Son, and the Holy Spirit. That\'s what makes us Christians.') + ' The father, the son and the holy spirit are God. But the creed\'s own formula is not found in the Scripture. See <a href="../../atc/heisholygods/">He Is Holy Gods, section V, "An Unholy Creed"</a>.')
+P('and, ' + fq('So it\'s the creed that makes us all Christians.') + ' But no creed makes a Christian. The creeds were written by men, and the Scripture never names them. A man is saved by believing on Christ (' + r('Acts', 16, 31) + '), and those who believe are ' + sq('born not of blood, nor of the will of the flesh, nor of the will of man, but of God', 'John', 1, 13) + '. She adds, ' + fq('Christians believe in the Trinity, God the Father, the Son, and the Holy Spirit. That\'s what makes us Christians.') + ' The father, the son and the holy spirit are God. But the creed\'s own formula is not found in the Scripture. See <a href="../../atc/heisholygods/">He Is Holy Gods, section V, "An Unholy Creed"</a>.')
 
 H('V', '"The Grace Of The Sacraments"')
 P('Asked whether she has perfect peace, Pacatte says she has ' + fq('the grace of the sacraments of the Holy Eucharist and and reconciliation and and and being confirmed in the spirit') + ', and then, ' + fq('It\'s not God\'s job to give me peace.') + ' It is her own job to seek it, she goes on, and God grants it by working with her and with others. But grace does not come through rites worked by a priest:')
@@ -71,7 +71,7 @@ Q(S('1 Timothy', 2, 12, 13))
 P('Adam was formed first in every century. ' + sq('head of a woman is the man', '1 Corinthians', 11, 3) + ', and ' + sq('For man is not out of woman, but woman out of man', '1 Corinthians', 11, 8) + '. See ' + FS('john-west', 'Neither Is The Head Of The Other') + '.')
 
 H('VIII', 'Conclusion')
-P('Sister Pacatte is kind and sincere, but her church rests on popes instead of on the apostles and prophets with Christ the chief cornerstone, on tradition beside the Scripture, on creeds and sacraments, and on a pope who "cannot make a mistake," while the apostle Paul, she says, could. "No one is able to lay another foundation besides the one which is laid."')
+P('Sister Pacatte speaks kindly, but her church rests on popes instead of on the apostles and prophets with Christ the chief cornerstone, on tradition beside the Scripture, on creeds and sacraments, and on a pope who "cannot make a mistake," while the apostle Paul, she says, could. "No one is able to lay another foundation besides the one which is laid."')
 
 finish('catholic-nun', 'Another Foundation Is Laid: Sister Rose Pacatte On The Fallen State', 'Another Foundation Is Laid',
        'The Errors Of Sister Rose Pacatte')

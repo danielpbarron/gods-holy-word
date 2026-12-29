@@ -22,7 +22,7 @@ P('and later,')
 Q(fs('We cannot say that he did or did not say it, but the scriptures, the scriptures, the way that we understand them in the Greek Orthodox faith, and in the way that it was basically taught to me, I believe it that way.', 'Theo Kousouli', words='We cannot say that he did or did not say it, but the scriptures, the scriptures, the way that we understand them in the Greek Orthodox faith, and the way that it was basically taught to me, I believe it that way.'))
 P('He excuses himself by the centuries: ' + fq('Different translations in different Bibles are different.') + ' But we can say. Jesus said "before Abraham was, I am" (quoted at the top), and the men who heard Him took up stones. He said, "I and the father are one" (' + r('John', 10, 30) + '), and they took up stones again:')
 Q(darwin('John', 10, 33))
-P('When Thomas said to Him, ' + sq('My Lord and My God!', 'John', 20, 28) + ', Jesus did not correct him. A man who believes the right thing only because his church taught it has not believed God. He has believed his church, and he will believe it as readily when it is wrong. And the words have not been lost in the centuries: ' + sq('my words will by no means pass away', 'Matthew', 24, 35) + '.')
+P('When Thomas said to Him, ' + sq('My Lord and My God!', 'John', 20, 28) + ', Jesus did not correct him. A man who believes the right thing only because his church taught it has not believed God. He has believed his church, and a church can teach ' + sq('commandments of men', 'Matthew', 15, 9) + '. And the words have not been lost in the centuries: ' + sq('my words will by no means pass away', 'Matthew', 24, 35) + '.')
 
 H('II', '"Ice, Water, Vapor"')
 P('Asked whether Jesus is God or the Son of God, Kousouli says,')
@@ -34,7 +34,7 @@ P('The Son is God, and the Father is God, and the Son has a God: "the God, your 
 H('III', '"The Church Predates The Bible"')
 P('Kousouli says, ' + fq('I believe in the Eastern Orthodoxy religion that was the first Catholic and Apostolic religion of the apostles', words='I believe in the Eastern Ortholaxi religion that was the first Catholic and Apostolic religion of the apostles') + ', and')
 Q(fs('So whatever\'s written there, We even predate the Bible. The church predates the Bible.', 'Theo Kousouli'))
-P('But the first believers were built "upon the foundation of the apostles and prophets, Joshua Christ himself being the chief cornerstone" (' + r('Ephesians', 2, 20) + '). The prophets wrote long before any church, and the apostles preached from their writings. The Bereans did not trust even Paul without them: they were ' + sq('daily examining the writings, if they have these things so', 'Acts', 17, 11) + '. A church that sets its own age above the Scripture has it backward. See ' + FS('jay-dyer', 'One Mediator, And Many More') + '.')
+P('But the first believers were built "upon the foundation of the apostles and prophets, Joshua Christ himself being the chief cornerstone" (' + r('Ephesians', 2, 20) + '). The prophets wrote long before the church Kousouli speaks of, and the apostles preached from their writings. The Bereans did not trust even Paul without them: they were ' + sq('daily examining the writings, if they have these things so', 'Acts', 17, 11) + '. A church that sets its own age above the Scripture has it backward. See ' + FS('jay-dyer', 'One Mediator, And Many More') + '.')
 
 H('IV', '"The Godhead Inside Of Us"')
 P('Kousouli says,')
@@ -44,7 +44,7 @@ P('He says, ' + fq('I like to see the God in all people as much as I can.') + ' 
 H('V', '"The Law Of Attraction Is Basically The Bible"')
 P('Kousouli says,')
 Q(fs('The law of attraction is basically the Bible, but you water it down.', 'Theo Kousouli'))
-P('The "law of attraction" says a man draws to himself what he thinks on. The Bible says the opposite: ' + sq('The heart of man plans his way, but Yehvah establishes his steps', 'Proverbs', 16, 9) + '. A man is to say, ' + sq('If the lord wills, we may both live and do this or that', 'James', 4, 15) + '. Kousouli reasons, ' + fq("If I'm made in the image and likeness of my creator, then he has deemed me a creator.") + ' But the image is not the maker. ' + sq('the way of man is not in himself', 'Jeremiah', 10, 23) + '.')
+P('The "law of attraction" says a man draws to himself what he thinks on. The Bible says the opposite: ' + sq('The heart of man plans his way, but Yehvah establishes his steps', 'Proverbs', 16, 9) + '. A man is to say, ' + sq('If the lord wills, we may both live and do this or that', 'James', 4, 15) + '. Kousouli reasons, ' + fq("If I'm made in the image and likeness of my creator, then he has deemed me a creator.", 'If I made an image and likeness of my creator, then he has deemed me a creator.') + ' But the image is not the maker. ' + sq('the way of man is not in himself', 'Jeremiah', 10, 23) + '.')
 
 H('VI', '"I\'m With God. I See Jesus"')
 P('Of his patients under hypnosis Kousouli says,')

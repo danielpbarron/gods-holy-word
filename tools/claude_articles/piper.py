@@ -43,7 +43,7 @@ Q(rendering('', '1 John', 3, 15))
 P('The Scripture records six who killed themselves: Abimelech, Saul and his equipment bearer, Ahithophel, Zimri, and Judas '
   '(see ' + A('suicide', 'Suicide', '#ii-suicides-in-the-bible') + ', which also shows why Samson\'s death in battle is not a suicide of despair). It calls not one of them a believer at his death, and of Abimelech, Saul, Zimri and Judas it says they died for their evil (' + r('Judges', 9, 56) + '; ' + r('1 Chronicles', 10, 13, '1 Chronicles 10:13-14') + '; ' + r('1 Kings', 16, 18, '1 Kings 16:18-19') + '; ' + r('John', 17, 12) + '). Of Judas the Lord said,')
 Q(darwin('Matthew', 26, 24))
-P('Piper comforts those who would follow that road. The Lord warns them: "All who hate me love death" '
+P('Such words are a comfort to those who would follow that road. The Lord warns them: "All who hate me love death" '
   '(' + r('Proverbs', 8, 36) + ').')
 
 H('II', 'Limited Atonement')

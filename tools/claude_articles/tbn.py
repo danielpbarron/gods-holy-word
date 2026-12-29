@@ -28,7 +28,7 @@ V('2 Corinthians', 8, 9)
 P('The man who wrote it was not materially rich, and neither were the churches he was boasting of, whose giving came out of deep poverty (' + r('2 Corinthians', 8, 2) + '). A few pages earlier he says in what way the poor are rich:')
 V('2 Corinthians', 6, 10)
 V('1 Corinthians', 4, 11)
-P('If Christ died to make His people rich in goods, He failed with His own apostles. He said to a poor assembly, ' + sq('I know your works and the tribulation and the poverty, but you are rich', 'Revelation', 2, 9) + '. And,')
+P('If Christ became poor to make His people rich in goods, He failed with His own apostles. He said to a poor assembly, ' + sq('I know your works and the tribulation and the poverty, but you are rich', 'Revelation', 2, 9) + '. And,')
 V('James', 2, 5)
 V('Luke', 6, 24)
 
@@ -42,7 +42,7 @@ V('2 Corinthians', 11, 7, 9)
 V('2 Corinthians', 12, 13)
 P('He is mocking the charge. In the same breath he says that he will go on doing it, and he says why:')
 V('2 Corinthians', 11, 12, 13)
-P('He would not take their money so that no one could mistake him for the false apostles who did. Preaching without charge was not his sin. It was his boast and his wage:')
+P('He would not take their money, so as to cut off the occasion from the false apostles, who wanted to be found just as he was. Preaching without charge was not his sin. It was his boast and his wage:')
 V('1 Corinthians', 9, 18)
 V('Acts', 20, 33, 35)
 P('An apostle\'s answer to men who preach for money has been turned into an apology for not having preached for money, and sent out before a "Praise-a-thon." Peter wrote of men who ' +
@@ -89,7 +89,7 @@ P('In the same newsletter Crouch pleaded for the churches to be one, and said th
 tq('Jesus never rebuked the sinners — but had much to say to the religious leaders', 'July 2004')
 P('He rebuked whole cities of them:')
 V('Matthew', 11, 20, 21)
-P('To crowds who asked about others He said, ' + sq('unless you repent, you will all likewise perish', 'Luke', 13, 3) + '. To the woman at the well He named her five husbands and the man who was not her husband (' + r('John', 4, 18) + '). '
+P('To those who told Him of the Galileans Pilate had killed He said, ' + sq('unless you repent, you will all likewise perish', 'Luke', 13, 3) + '. To the woman at the well He named her five husbands and the man who was not her husband (' + r('John', 4, 18) + '). '
   'To a man He had healed He said, ' + sq('No longer sin, lest a worse thing happen to you', 'John', 5, 14) + '. '
   'It is a saying that suits a network that has something to lose by rebuking its viewers. A preacher who never rebukes sinners is not like Christ, and he is no friend to them:')
 V('Luke', 24, 46, 47)
@@ -99,7 +99,7 @@ P('In July 2012 the lesson was spiritual warfare:')
 tq('The trouble with most Christians\' warfare is that they don\'t do enough talking to the devil!', 'July 2012')
 P('He asked whether his readers had ever been taught to ' + il('take authority over him, repossess what he had stolen from you, make him pay back double for all his thievery', nl('July 2012')) + ', and he told them what to say: ' +
   il('<b><i>I bind you, satan, in the name of Jesus Christ, Son of the living God!</i></b>', nl('July 2012')) + ' The apostles did cast out demons in His name (' + r('Acts', 16, 18) + '). '
-  'But they did not take the devil to task, and Scripture says who does not dare to:')
+  'But they are nowhere shown taking the devil to task, and Scripture says who does not dare to:')
 V('Jude', 1, 9)
 P('Even Yehvah, when He rebuked Satan, spoke this way (' + r('Zechariah', 3, 2) + '). Peter says that those who are bolder than the messengers of God are false teachers:')
 V('2 Peter', 2, 10, 12)

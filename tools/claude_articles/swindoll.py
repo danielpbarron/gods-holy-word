@@ -83,7 +83,7 @@ V('Proverbs', 27, 5)
 V('1 Timothy', 5, 20)
 
 H('V', '"Grace Killers"')
-P('Swindoll has a name for those who correct others. He calls them "grace killers," and says what marks them:')
+P('Swindoll has a name for those he counts legalists. He calls them "grace killers," and says what marks them:')
 said('Grace killers are notorious for a judgmental attitude. It is perhaps the single most un-Christlike characteristic in evangelical circles today.', ALT, 'Chuck Swindoll, "Alternatives to Grace"')
 P('There is a judging that Scripture forbids, the judging of a hypocrite (' + r('Matthew', 7, 1) + '-5) and the judging of a brother over food or days (' + r('Romans', 14, 3) + '-5). But judging is not unlike Christ. The Father ' +
   sq('has given all judgment to the son', 'John', 5, 22) + ', and the son commands it:')
@@ -91,7 +91,7 @@ V('John', 7, 24)
 V('1 Corinthians', 5, 12, 13)
 P('Swindoll himself judges, and harshly, when it comes to those who judge:')
 said('Grace killers cannot be mildly ignored or kindly tolerated. You can no more allow legalism to continue than you could permit a rattlesnake to slip into your house and hide.', FOUR, 'Chuck Swindoll, "Four Antilegalistic Strategies"')
-P('So the sinner is to be embraced and the one who rebukes him is a rattlesnake. He also writes,')
+P('So the sinner is to be embraced, and the one Swindoll counts a legalist is a rattlesnake. He also writes,')
 said('I am of the firm conviction that where grace exists, so must various areas of gray.', ALT, 'Chuck Swindoll, "Alternatives to Grace"')
 P('Paul does leave each man to be convinced in his own mind about days and foods. He does not leave the teaching of Christ gray. He told the Corinthians to ' +
   sq('all say the same thing', '1 Corinthians', 1, 10) + ', and he told the Romans to turn away from those who teach otherwise. See Darwin Fish\'s ' + A('judging', 'Judging Is Believing') + '.')
@@ -113,7 +113,7 @@ H('VII', '"No Longer Doing Something Due To Fear"')
 P('Swindoll describes the liberty that grace brings as')
 said('a freedom from the fear of condemnation before God as well as from an accusing conscience. Freedom from the demands of other people, from all the shoulds and oughts of the general public. Such freedom is <i>motivated</i>—motivated by unconditional love. '
      'When the grace of Christ is fully awake in your life, you find you\'re no longer doing something due to fear or out of shame or because of guilt, but you\'re doing it through love.', LIBERTY, 'Chuck Swindoll, "Defining Liberty," from <i>The Grace Awakening Devotional</i>')
-P('There is no condemnation for those in Christ (' + r('Romans', 8, 1) + '), and perfect love casts out the fear that has punishment (' + r('1 John', 4, 18) + '). But the fear of God is not cast out of those He saves. It is commanded them, and by the same apostles who preached the grace:')
+P('There is no condemnation for those in Christ (' + r('Romans', 8, 1) + '), and perfect love casts out the fear that has punishment (' + r('1 John', 4, 18) + '). But the fear of God is not cast out of those He saves. It is commanded them, and in the same letters that preach the grace:')
 V('Philippians', 2, 12)
 V('1 Peter', 1, 17)
 V('Hebrews', 12, 28, 29)
@@ -124,7 +124,7 @@ P('See Darwin Fish\'s ' + A('fearofgod', 'The True Fear of God', '#iii-why-fear-
 H('VIII', '"To Be Expected And Even Valued"')
 P('A reader wrote to Swindoll\'s ministry that there must be a hundred churches in his small city, each claiming to teach the correct way, and asked which one is right. The ministry\'s Biblical Counseling Ministry answered:')
 said('Often the reasons for various denominations are the differences in style, purpose, and personality. Such distinctions are to be expected and even valued in the body of Christ.', DENOM, 'Insight for Living, "Why Are There So Many Denominations?"')
-P('It offers Paul and Barnabas as men who formed ' + il("their own 'denominations'", DENOM) + '. They did not. They disagreed over whether to take Mark along, and went to different places preaching the same good news (' + r('Acts', 15, 37) + '-41). '
+P('It offers Paul and Barnabas as men who formed ' + il("their own 'denominations'", DENOM) + '. They did not. They disagreed over whether to take Mark along, and went to different places (' + r('Acts', 15, 37) + '-41). Nothing is said of a different teaching or a different name. '
   'Denominations teach different things about God and how He saves, and take different names. That is what Paul would not have:')
 V('1 Corinthians', 1, 10)
 V('1 Corinthians', 3, 3, 4)
