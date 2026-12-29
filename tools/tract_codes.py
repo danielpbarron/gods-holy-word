@@ -128,7 +128,9 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'jericho': 'Bevan&family=Cabin:wght@700',
         'sunstill': 'Poppins:wght@600;800',
         'samson': 'Caesar+Dressing&family=Cardo:wght@700',
-        'assyria': 'Forum&family=Sorts+Mill+Goudy'}
+        'assyria': 'Forum&family=Sorts+Mill+Goudy',
+        'furnace': 'Oxanium:wght@800&family=Exo+2:wght@400;700',
+        'bones': 'Oswald:wght@700&family=Roboto+Condensed:wght@400;700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1285,9 +1287,27 @@ def assyria():
     return card('assyria', b, d.R(150, 194, 900, 900, '#a4b0cb') + d.R(158, 202, 900, 900, '#363d50') + d.R(170, 214, 860, 860, '#faf5ea'), '#262c3c', '#6e2f18', ('Forum', 400, 172, '#e6ecf8', t), ('Sorts Mill Goudy', 400, 62, '#ffffff'), ('Forum', 400, 136, '#e6ecf8', t), y=(152, 1172, 1314, 1452))
 
 
+def furnace():
+    import tract_furnace as d
+    T = d.T; b = d.R(-60, -760, 1320, 3000, T[0]) + ''.join(d.B(c, d.arch(600, 1700, w, t)) for w, t, c in ((900, -1560, '#0c0533'), (840, -1300, T[1]), (740, -1050, T[2]), (650, -880, T[3])))
+    b += d.pane(-760, 14, d.mouth(600, 60, 440, -640, 90, 21) + d.clip('qfu', d.arch(600, 60, 440, -640), d.B('#ffa21f', d.flames(40, 620, 130, 3, 120, 1080)) + d.B('#ffc02c', d.flames(40, 480, 116, 4, 120, 1080)) + d.B('#ffd84a', d.flames(40, 330, 100, 5, 120, 1080)) + d.light(660, 10, 540, 84) + d.put(d.walking(k=1), 286, -20, 1.72) + d.put(d.walking(k=0), 466, -14, 1.86) + d.turn(d.walking(k=2), 868, -18, 0, 1.78, -1) + d.B(T[6], d.flames(30, 190, 100, 6, 120, 1080)) + d.B(T[7], d.flames(34, 136, 86, 7, 120, 1080)) + d.B(T[8], d.flames(38, 84, 70, 8, 120, 1080))))
+    b += d.R(-60, 12, 1320, 1500, T[1]) + d.R(-60, 1180, 1320, 330, T[0]) + d.pane(1500, 2240, d.R(-60, 1500, 1320, 740, T[0]) + ''.join(d.B(c, d.flames(y, h, s, 20 + i, -60, 1260, 2260)) for i, (y, h, s, c) in enumerate(((1800, 250, 200, T[2]), (1850, 250, 180, T[3]), (1900, 240, 164, T[4]), (1950, 220, 146, T[5]), (2000, 200, 128, T[6]), (2050, 170, 110, T[7]), (2100, 130, 92, T[8])))))
+    b += d.scale(56, 230, 1060, 34) + d.scale(1096, 230, 1060, 34).replace('h10', 'h8').replace('h18', 'h14') + d.grid(-60, 1260, -760, 2240)
+    return card('furnace', b, d.R(150, 194, 900, 900, T[5]) + d.R(158, 202, 884, 884, T[7]) + d.R(170, 214, 860, 860, '#fff8dc'), T[1], '#a3123f', ('Oxanium', 800, 150, T[8], 'style="text-shadow:0 0 8px #e8402f"'), ("'Exo 2'", 700, 58, '#fffdf0'), ('Oxanium', 800, 118, T[8]), y=(146, 1166, 1306, 1440))
+
+
+def bones():
+    import tract_bones as d
+    b = d.film(-60, 1260, -760, 2240, 3) + d.glow('qbo', 600, -420, 620, '#2f6079', .9); e, fs = d.loose('qbl'); s, S_ = d.used('qbs', d.standing(.95)); b += e + s
+    b += d.pane(-760, 14, d.dim(''.join(S_(x, -30, 1.3) for x in (70, 1130)), .55) + d.dim(''.join(S_(x, 0, 1.7) for x in (262, 938)), .8) + d.put(d.standing(1, (-24, 24)), 600, 10, 2.02))
+    b += d.pane(1500, 2240, d.R(-60, 1500, 1320, 740, d.FILM) + d.dim(d.strewn(fs, 5, -40, 1260, ((1556, 1.2, 130), (1640, 1.4, 150))), .7) + d.strewn(fs, 6, -40, 1270, ((1750, 1.9, 200), (1890, 2.2, 230), (2050, 2.5, 260))))
+    b += d.R(84, 176, 1032, 936, '#eaf5f9', x_='opacity=".16"') + d.clips(-60, 1260, 178, 330, 330)
+    return card('bones', b, d.R(140, 184, 920, 920, '#b9d6e4') + d.R(154, 198, 892, 892, '#f4fbfd'), d.DEEP, '#0f4260', ('Oswald', 700, 158, d.WHITE), ('Roboto Condensed', 700, 62, d.WHITE), ('Oswald', 700, 124, d.WHITE), y=(144, 1172, 1312, 1448))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent, 'jericho': jericho, 'sunstill': sunstill, 'samson': samson, 'assyria': assyria}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent, 'jericho': jericho, 'sunstill': sunstill, 'samson': samson, 'assyria': assyria, 'furnace': furnace, 'bones': bones}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

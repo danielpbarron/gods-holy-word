@@ -2217,6 +2217,22 @@ event('assyria','family=Forum&family=Sorts+Mill+Goudy:ital@0;1',('400','"Forum",
  'plain':'background:#76809a;color:#fff;--b:#fff;box-shadow:inset 4px 5px 0 #3f475c,inset -3px -3px 0 #b9c4dc','beware':'background:#2d3346;color:#eef1f8;--b:#fff;box-shadow:inset 4px 5px 0 #171b28,inset -3px -3px 0 #76809a','bh':'#dbe3f4','foot':'background:#2b3142;color:#e3e8f3;--b:#fff'},
  size=(24.5,14,11,18),h2=(27,7.4,36),bw=(58,17,165),end=ay.home(),css='h2{letter-spacing:.02em}.b p{font-size:1.06em}')
 
+# ---- 73. The fiery furnace (Daniel 3): as a heat camera would show it; the fourth is only white light. Drawings in tract_furnace.py.
+import tract_furnace as fu
+event('furnace','family=Oxanium:wght@700;800&family=Exo+2:ital,wght@0,400;0,700;1,400',('800','"Oxanium",Arial,sans-serif'),'"Exo 2",Arial,sans-serif',[fu.one(),fu.two(),fu.three(),fu.four()],[fu.music(),fu.ropes()],fu.cover(),{
+ 'page':'#07031f','head':'#170a52','h1':'color:#ffe35c;text-shadow:0 0 .05em #e8402f,0 0 .12em #c21d7a','say':'background:#07031f;color:#fffdf0;--b:#ffb31f;border:3px solid #fb7a1c',
+ 'l':[('#ffb31f','#170a52','#8a0f3f','#7a0c52'),('#170a52','#eee8ff','#ffb31f','#ffe35c'),('#ffdf7a','#1b0b45','#a3123f','#7d1070'),('#4a1080','#f6ecff','#ffc53d','#ffe35c')],
+ 'plain':'background:#07031f;color:#fffdf0;--b:#ffb31f;border:4px solid #e8402f;outline:4px solid #7d17a0','beware':'background:#07031f;color:#fffdf0;--b:#ffb31f;border:4px solid #ffb31f;outline:5px solid #e8402f','bh':'#ffe35c','foot':'background:#07031f;color:#eee8ff;--b:#ffb31f'},
+ size=(23.5,13.4,10.6,18),h2=(24,6.8,32),bw=(54,16,152))
+
+# ---- 74. The valley of dry bones (Ezekiel 37): X-ray films. Drawings in tract_bones.py.
+import tract_bones as bo
+event('bones','family=Oswald:wght@600;700&family=Roboto+Condensed:ital,wght@0,400;0,700;1,400',('700','"Oswald",Arial,sans-serif'),'"Roboto Condensed",Arial,sans-serif',[bo.one(),bo.two(),bo.three(),bo.four()],[bo.spine(),bo.winds()],bo.cover(),{
+ 'page':'#050c14','head':'#0a1a29','h1':'color:#f1fafd;text-shadow:0 0 .06em #7fb4d0,0 0 .3em #2f6079','say':'background:#dcecf3;color:#0a1a29;--b:#0a1a29;border:4px solid #f1fafd;box-shadow:0 0 22px #7fb4d0aa',
+ 'l':[('#dcecf3','#0a1a29','#0f4260','#0b3650'),('#0a1a29','#dcecf3','#f1fafd','#ffffff'),('#c3dbe6','#0a1a29','#0f4260','#0b3650'),('#050c14','#cfe2eb','#a9d3e6','#ffffff')],
+ 'plain':'background:#dcecf3;color:#0a1a29;--b:#0b3650;border:5px solid #f1fafd;box-shadow:0 0 26px #7fb4d0aa','beware':'background:#dcecf3;color:#0a1a29;--b:#0b3650;border:5px solid #f1fafd;box-shadow:0 0 30px #7fb4d0cc','bh':'#0f4260','foot':'background:#050c14;color:#cfe2eb;--b:#fff'},
+ size=(28,16.5,13,20.5),h2=(25,7,33),bw=(68,20,190))
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
