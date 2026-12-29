@@ -118,7 +118,9 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'daniel2': 'Cinzel:wght@900&family=Spectral:wght@700',
         'redsea': 'Yeseva+One&family=Mulish:wght@800',
         'writing': 'Marcellus+SC&family=Crimson+Text:wght@700',
-        'carmel': 'Passion+One:wght@900&family=Asap:wght@800'}
+        'carmel': 'Passion+One:wght@900&family=Asap:wght@800',
+        'plagues': 'Metamorphous&family=Gelasio:wght@700',
+        'passover': 'Chonburi&family=Nunito+Sans:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1193,9 +1195,25 @@ def carmel():
     return card('carmel', b + d.R(-60, 6, 1320, 12, d.YEL) + d.R(-60, 1496, 1320, 12, d.YEL) + d.grain(-60, 140, 200, 1100, d.ORANGE, 50, 21, 1.57, (40, 110), 4) + d.grain(1060, 1260, 200, 1100, d.ORANGE, 50, 22, 1.57, (40, 110), 4), d.P(d.ORANGE, d.jag([(150, 194), (1050, 194), (1050, 1094), (150, 1094)], 5, 4)) + d.R(170, 214, 860, 860, '#fdf6e6'), d.INK, '#8e1c08', ('Passion One', 900, 190, d.PAPER), ('Asap', 800, 54, d.PAPER), ('Passion One', 900, 150, d.YEL), y=(150, 1168, 1312, 1452))
 
 
+def plagues():
+    import tract_plagues as d
+    b = d.heaven(-760, 20, -60, 1260, 110, 26) + d.pane(-380, 12, d.wall(-380, 400, d.PLASTER, 3, -60, 1260) + d.blocks(-372, 30, -60, 1260) + ''.join(d.put(d.locust(('#c8922e', '#8f8a34')[i % 2]), x, y, 1.5) for i, (x, y) in enumerate(((150, -230), (430, -210), (710, -236), (990, -214), (1230, -236)))) + ''.join(d.put(d.frog(c), x, -22, 1.75, g) for x, c, g in ((70, d.GREEN, 1), (290, '#7f9a3c', 1), (500, d.GREEN, 1), (740, '#7f9a3c', -1), (950, d.GREEN, -1), (1160, '#7f9a3c', -1))))
+    b += d.R(-60, 20, 1320, 1490, d.NIGHT) + d.blocks(-4, 28, -60, 1260)
+    b += d.pane(1500, 2240, d.R(-60, 1500, 1320, 760, d.RED) + d.ripple(1580, 2260, -60, 1260, '#8f2616', 44, 30, 8) + ''.join(d.turn(d.fish(c), x, y, a, k, g) for x, y, a, k, g, c in ((200, 1690, 174, 2.1, 1, '#9fb4a6'), (640, 1650, 186, 1.9, -1, '#c9a35a'), (1040, 1740, 170, 2.1, 1, '#9fb4a6'), (420, 1860, 188, 2.1, -1, '#c9a35a'), (860, 1920, 176, 2.1, 1, '#9fb4a6'), (150, 2030, 172, 2, 1, '#c9a35a'), (600, 2110, 184, 2.1, -1, '#9fb4a6'), (1080, 2120, 176, 2, 1, '#c9a35a')))) + d.blocks(1496, 28, -60, 1260)
+    return card('plagues', b, d.R(146, 190, 908, 908, d.GOLD) + d.R(156, 200, 888, 888, d.RED) + d.R(170, 214, 860, 860, '#fdf6e4'), d.BLACK, '#8e2412', ('Metamorphous', 400, 132, '#f4c654'), ('Gelasio', 700, 56, d.WHITE), ('Metamorphous', 400, 104, '#f4c654'))
+
+
+def passover():
+    import tract_passover as d
+    b = d.cloth(-60, 1260, -760, 2240, 5, n=150) + d.pane(-760, 10, d.moon(190, -540, 66) + ''.join(d.star(x, y, q) for x, y, q in ((420, -600, 26), (760, -650, 22), (980, -500, 30), (1130, -640, 24), (90, -300, 24), (330, -380, 20), (1140, -330, 24), (620, -540, 18))) + d.put(d.house(1000, 700, 560, 300, wins=False, seed=2), 600, 60, 1))
+    b += d.pane(1500, 2240, d.hem(1520, -60, 1260) + d.put(d.basin(170), 580, 2084, 1.5) + d.turn(d.hyssop(320, 3, True), 620, 1996, 12, 1.05) + ''.join(d.flower(x, y, q) for x, y, q in ((170, 1720, 74), (1040, 1700, 80), (150, 1960, 54), (1070, 1960, 60), (330, 1660, 34), (880, 1880, 34), (250, 2140, 44), (1000, 2150, 44))))
+    b += d.R(-60, 20, 1320, 1484, d.DYE) + d.L('M-60 20H1260M-60 1502H1260', d.WHITE, 8) + d.DOT('M-60 42H1260M-60 1482H1260', 10, 22) + d.DOT('M40 230V1070M1160 230V1070', 12, 28) + d.DOT('M90 230V1070M1110 230V1070', 8, 28, d.PALE)
+    return card('passover', b, d.R(142, 186, 916, 916, d.WHITE) + d.R(152, 196, 896, 896, d.RED) + d.R(170, 214, 860, 860, '#ffffff'), d.DEEP, '#a50c24', ('Chonburi', 400, 136, d.WHITE), ('Nunito Sans', 800, 54, d.WHITE), ('Chonburi', 400, 108, d.WHITE), y=(148, 1166, 1310, 1448))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

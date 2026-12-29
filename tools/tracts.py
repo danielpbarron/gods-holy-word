@@ -2138,6 +2138,22 @@ event('carmel','family=Passion+One:wght@700;900&family=Asap:ital,wght@0,400;0,80
  'plain':'background:#ee5a1c;color:#15110f;--b:#15110f;border:5px solid #15110f;outline:4px solid #fbb934','beware':'background:#15110f;color:#f5ead2;--b:#fbb934;border:6px solid #ee5a1c;outline:4px solid #15110f','bh':'#ff7a3c','foot':'background:#15110f;color:#f5ead2;--b:#fbb934'},
  size=(32,16.5,14.5,22),h2=(30,8.2,40),bw=(60,20,180),lh=.86)
 
+# ---- 63. The plagues of Egypt (Exodus 7-12): painted like the walls of an Egyptian tomb, the ten in their order, none of Egypt's gods drawn. Drawings in tract_plagues.py.
+import tract_plagues as pg
+event('plagues','family=Metamorphous&family=Gelasio:ital,wght@0,400;0,700;1,400',('400','"Metamorphous",Georgia,serif'),'"Gelasio",Georgia,serif',[pg.one(),pg.two(),pg.three(),pg.four()],[pg.dead(),pg.swarm()],pg.cover(),{
+ 'page':'#ecd6a0','head':'#12294a','h1':'color:#f4c654;-webkit-text-stroke:.09em #12294a;paint-order:stroke fill','say':'background:#fbf2dc;color:#1d1511;--b:#a8321c;border:4px solid #1d1511;outline:4px solid #e9b43c',
+ 'l':[('#ecd6a0','#24140c','#a8321c','#8e2412'),('#fbf2dc','#24140c','#17607d','#a8321c'),('#a8321c','#fdf3df','#ffd66a','#ffe39a'),('#12294a','#f3ecd9','#f4c654','#ffe39a')],
+ 'plain':'background:#17607d;color:#fbf2dc;--b:#ffe08a;border:4px solid #1d1511;outline:4px solid #e9b43c','beware':'background:#1d1511;color:#fbf2dc;--b:#f4c654;border:5px solid #a8321c;outline:4px solid #e9b43c','bh':'#f4c654','foot':'background:#0b1a30;color:#f3ecd9;--b:#f4c654'},
+ size=(20.5,12,9.5,15.5),h2=(22,6.2,30),bw=(42,13,120),end=pg.five())
+
+# ---- 64. The Passover (Exodus 12): indigo cloth with the pattern kept white; red only for the blood on the lintel and the doorposts. The lamb is not drawn. Drawings in tract_passover.py.
+import tract_passover as po
+event('passover','family=Chonburi&family=Nunito+Sans:ital,wght@0,400;0,800;1,400',('400','"Chonburi",Georgia,serif'),'"Nunito Sans",sans-serif',[po.one(),po.two(),po.three(),po.four()],[po.bread(),po.bound()],po.cover(),{
+ 'page':'#1d2f6f','head':'#1d2f6f','h1':'color:#f3f7ff;-webkit-text-stroke:.1em #1d2f6f;paint-order:stroke fill','say':'background:#101b47;color:#f3f7ff;--b:#fff;border:3px solid #f3f7ff;outline:4px dotted #f3f7ff;outline-offset:4px',
+ 'l':[('#f3f7ff','#16214f','#1d2f6f','#b00d27'),('#1d2f6f','#f3f7ff','#ffffff','#c9dbff'),('#dfe8fa','#16214f','#1d2f6f','#b00d27'),('#101b47','#f3f7ff','#ffffff','#c9dbff')],
+ 'plain':'background:#1d2f6f;color:#f3f7ff;--b:#fff;border:3px solid #f3f7ff;outline:4px dotted #a9c0e6;outline-offset:5px','beware':'background:#c8102e;color:#fff;--b:#fff;border:4px solid #f3f7ff;outline:4px solid #101b47','bh':'#fff','foot':'background:#0a1130;color:#f3f7ff;--b:#a9c0e6'},
+ size=(21,12.5,10,16),h2=(23,6.4,31),bw=(46,14,130))
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
