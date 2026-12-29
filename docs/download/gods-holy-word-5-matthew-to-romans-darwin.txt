@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-26 from https://holygods.org
+Generated 2026-12-29 from https://holygods.org
 File 5 of 6: Matthew to Romans, Darwin Fish's translation
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -189,7 +189,7 @@ Footnotes to Matthew 1 (Darwin Fish):
 [5] (Matthew 1:1) Ἰησοῦ (iêsou) – genitive form - “Joshua” - typically translated “Jesus” - The nominative form is Ἰησοῦς (iêsous, e.g. 1 Corinthians 3:11). This is the name Joshua in the Greek. This is evident in Acts 7:45 in the Greek text where it is clearly speaking of Joshua, the son of Nun, and the same exact name, Ἰησοῦ (iêsou), is used. See also Hebrews 4:8, Ἰησοῦς (iêsous). The LXX likewise testifies to ιησους (iêsous) = Joshua. See e.g. Exodus 33:11 in LXX, ιησους υιος Ναυη (iêsous uios Nauê), which is “Joshua son of Nun.” See also e.g. in LXX Numbers 11:28; 14:6, 30, 38; 26:65; 27:18; 32:12, 28; 34:17; Deuteronomy 1:38; 31:23; 32:44; 34:9; Joshua 1:1; etc.. Joshua's name in Hebrew is יְהוֹשֻׁעַ (Yehoshu`a). See more on Joshua's name in the footnote for Exodus 17:9.
     It appears "Jesus" is an old transliteration of the Greek name ιησους (iêsous) and "Joshua" is an old transliteration of the Hebrew name יְהוֹשֻׁעַ (Yehoshu`a). In the John Wyclif (1320-1384) Bible ιησους was transliterated "Jhesu." In the William Tyndale (1490-1536), Geneva Bible (1557-1560), and 1611 KJV it was transliterated "Iesus." Evidently, this morphed into "Jesus."
 [6] (Matthew 1:1) χριστου (christou) - “Christ” = “anointed” or “anointed one” - see footnote for Matthew 24:5.
-[7] (Matthew 1:2) Ἰούδαν (ioudan) - “Judah” - see next verse Ἰούδας (ioudas) “Judah” - This is the same exact name as what is translated “Judas,” the one who betrayed Christ (e.g. Matthew 26:25, ιουδας [ioudas]), the other disciple of Christ named “Judas” the son of James (e.g. Luke 6:16; John 14:22; Acts 1:13, ιουδας), “Judas” Christ's brother (Matthew 13:55, ιουδας), “Judas” of Galilee (Acts 5:37, ιουδας), “Judas” in Acts 9:11 (ιουδα), “Judas” who was also called Barsabas (Acts 15:22, ιουδαν), and “Jude” (Jude 1, ιουδας). “Judas” is the Greek to English form. “Judah” is the Hebrew (יְהוּדָה [yehudâh]) to English form. LXX has Ιουδας (ioudas) “Judah” e.g. Genesis 35:23; 37:26; 38:1-2, 6-8, 11-12 (2x, Ιουδα [iouda] gentive form, Ιουδας [ioudas] nominative form), etc..
+[7] (Matthew 1:2) Ἰούδαν (ioudan) - “Judah” - see next verse Ἰούδας (ioudas) “Judah” - This is the same exact name as what is translated “Judas,” the one who betrayed Christ (e.g. Matthew 26:25, ιουδας [ioudas]), the other disciple of Christ named “Judas” the son of James (e.g. Luke 6:16; John 14:22; Acts 1:13, ιουδας), “Judas” Christ's brother (Matthew 13:55, ιουδας), “Judas” of Galilee (Acts 5:37, ιουδας), “Judas” in Acts 9:11 (ιουδα), “Judas” who was also called Barsabas (Acts 15:22, ιουδαν), and “Jude” (Jude 1, ιουδας). “Judas” is the Greek to English form. “Judah” is the Hebrew (יְהוּדָה [yehudâh]) to English form. LXX has Ιουδας (ioudas) “Judah” e.g. Genesis 35:23; 37:26; 38:1-2, 6-8, 11-12 (2x, Ιουδα [iouda] genitive form, Ιουδας [ioudas] nominative form), etc..
 [8] (Matthew 1:3) Ἰούδας (ioudas) - “Judah”
 [9] (Matthew 1:3) See Genesis 38
 [10] (Matthew 1:3) εσρωμ (esrôm) - “Hezron” is mentioned as the son of Perez in Genesis 46:12.
@@ -309,7 +309,7 @@ Footnotes to Matthew 3 (Darwin Fish):
 [1] (Matthew 3:1) ιωαννης (iôannas) - “John”
 [2] (Matthew 3:1) See footnote for Luke 3:3.
 [3] (Matthew 3:2) ουρανων (ouranôn) - “heavens” - plural - Although it is typically translated in the singular (“heaven”), every time this is mentioned, it is in the Greek plural (i.e. “kingdom of the heavens”) and found only in Matthew (except for about 7 manuscripts that have this in John 3:5, “kingdom of the heavens” rather than “kingdom of God,” MT, RT, CT). See Matthew 4:17; 5:3, 10, 19, 20; 7:21; 8:11; 10:7; 11:11-12; 13:11, 24, 31, 33, 44-45, 47, 52; 16:19; 18:1, 3-4, 23; 19:12, 14, 23; 20:1; 22:2; 23:14; 25:1, 14 (NKJV in italics, not in Greek).
-[4] (Matthew 3:2) ηγγικεν (êngiken) - “has come near” - This verb is in the perfect form and is used elsewhere for drawing near (Matthew 21:1, 34; Luke 7:12; Luke 12:33; 15:1, 25; 19:37, 41; 21:8, 20, 28; 22:1, 47; Acts 7:17; Philippians 2:30; 7:19; 10:25; James 4:8), to be at hand (Matthew 26:45-46; Romans 13:12; James 5:8; 1 Peter 4:7). See also Luke 10:9 for usage of this word similar to here.
+[4] (Matthew 3:2) ηγγικεν (êngiken) - “has come near” - This verb is in the perfect form and is used elsewhere for drawing near (Matthew 21:1, 34; Luke 7:12; Luke 12:33; 15:1, 25; 19:37, 41; 21:8, 20, 28; 22:1, 47; Acts 7:17; Philippians 2:30; Hebrews 7:19; 10:25; James 4:8), to be at hand (Matthew 26:45-46; Romans 13:12; James 5:8; 1 Peter 4:7). See also Luke 10:9 for usage of this word similar to here.
 [5] (Matthew 3:3) Isaiah 40:3; see also footnotes for Luke 3:4.
 [6] (Matthew 3:4) καμηλου (kamêlou)
 [7] (Matthew 3:4) ὀσφὺν (osphun) “waist” – see footnote for Acts 2:30.
@@ -330,7 +330,7 @@ Footnotes to Matthew 3 (Darwin Fish):
 === Matthew 4 (Darwin Fish) ===
 Web page: https://holygods.org/matthew/4/
 
-Matthew 4:1 Then Joshua was lead by the Spirit into the wilderness to be[1] tempted[2] by the Devil.[3]
+Matthew 4:1 Then Joshua was led by the Spirit into the wilderness to be[1] tempted[2] by the Devil.[3]
 Matthew 4:2 And when he fasted 40 days and 40 nights, afterwards he was hungry.
 Matthew 4:3 And coming to him, the tempter said, “If you are son of God,[4] tell these stones to become bread.”
 Matthew 4:4 But he answered saying, “It is written, ‘Not by bread alone shall man live, but by every word[5] going out through[6] the mouth of God.’”[7]
@@ -529,7 +529,7 @@ Footnotes to Matthew 5 (Darwin Fish):
 [60] (Matthew 5:44) Remember Titus 3:3.
 [61] (Matthew 5:45) Ecclesiastes 8:15; Acts 14:15-17; Job 38:12-13 (e.g. Genesis 19:23-24)
 [62] (Matthew 5:46) τελῶναι (telônai) - “tax collectors” - an obviously hated class of people. See Matthew 18:17. See also Matthew 9:9-11 [Mark 2:16; Luke 7:33-34 “drinking”]; 10:3; 11:19 [Hebrews 7:26]; 21:31-32; Luke 7:29; 18:10; 19:2.
-[63] (Matthew 5:47) There's a time to greet and a time not too (Eccesiastes 3), e.g. 2 Kings 4:29; Matthew 10:12; Luke 10:4; 2 John 10-11. Friends may be greeted (e.g. 3 John 14).
+[63] (Matthew 5:47) There's a time to greet and a time not too (Ecclesiastes 3), e.g. 2 Kings 4:29; Matthew 10:12; Luke 10:4; 2 John 10-11. Friends may be greeted (e.g. 3 John 14).
 [64] (Matthew 5:47) φιλους (philous) - "friends" - Received Text and Critical Text have αδελφους (adelphous) - "brothers."
 [65] (Matthew 5:48) τέλειοι (teleioi) “be perfect” - The standard is perfection, thus, there is a continual need for mercy (Hebrews 7:25; 1 John 1:7-9).
 
@@ -615,7 +615,7 @@ Footnotes to Matthew 6 (Darwin Fish):
 [33] (Matthew 6:22) Proverbs 11:23
 [34] (Matthew 6:23) πονηρος (ponêros) - "bad" - this is the typical word for evil (e.g. Matthew 5:11; 6:13; 12:35 [3x]) and is also used for physically bad (e.g. Revelation 16:2 NKJV "loathsome"). For an evil eye, see e.g. Proverbs 28:22; 30:17; Matthew 20:15; Mark 7:22; 2 Peter 2:14.
 [35] (Matthew 6:23) = no light
-[36] (Matthew 6:23) So great they do not know where they are going (John 12:35b; 1 John 2:11). They are mad (Eccesiastes 9:3), blind (2 Corinthians 4:4), and darkened while they live (Proverbs 4:19; Ecclesiastes 5:1 (10:15?); Romans 1:21; Ephesians 4:17-18), even blind to their end (e.g. Proverbs 7:23; 9:18; Psalm 49:10-11; Luke 16:27-28).So, Joshua speaks of the focus of one's life. See Luke 11:34-36/Proverbs 3:21; 4:21, 25; Hebrews 12:2 (bad e.g. Psalm 36:1; Proverbs 23:5 "set your eyes" i.e. focus on).
+[36] (Matthew 6:23) So great they do not know where they are going (John 12:35b; 1 John 2:11). They are mad (Ecclesiastes 9:3), blind (2 Corinthians 4:4), and darkened while they live (Proverbs 4:19; Ecclesiastes 5:1 (10:15?); Romans 1:21; Ephesians 4:17-18), even blind to their end (e.g. Proverbs 7:23; 9:18; Psalm 49:10-11; Luke 16:27-28).So, Joshua speaks of the focus of one's life. See Luke 11:34-36/Proverbs 3:21; 4:21, 25; Hebrews 12:2 (bad e.g. Psalm 36:1; Proverbs 23:5 "set your eyes" i.e. focus on).
 [37] (Matthew 6:24) κυριοις (kuriois)
 [38] (Matthew 6:24) ανθεξεται (anthexetai) - "hold" - found also in Luke 16:13; 1 Thessalonians 5:14 (NKJV "uphold") and Titus 1:9 (NKJV "holding fast").
 [39] (Matthew 6:24) μαμωνα (mamôna) - "mammon" - Received Text μαμμωνα (mammôna) This is the scary thing about the deceitfulness of riches (Mark 4:19). If riches are desired, God is not (see 1 Timothy 6:9-11). Yet, men think they can desire both (e.g. 1 Timothy 6:5).
@@ -765,7 +765,7 @@ Matthew 8:31 And the demons entreated him, saying, "If you cast us out, permit u
 
 Matthew 8:32 And he said to them, "Go." And going out, they departed into the herd of pigs. And behold, the whole herd of pigs rushed down the steep bank into the sea and died in the water.
 Matthew 8:33 And the ones feeding fled, and went to the city reporting everything, even the things about the demoniacs.
-Matthew 8:34 And behold, the whole city came to met Joshua. And when they saw him, they entreated that he might depart from their region.
+Matthew 8:34 And behold, the whole city came to meet Joshua. And when they saw him, they entreated that he might depart from their region.
 
 Footnotes to Matthew 8 (Darwin Fish):
 [1] (Matthew 8:3) ηψατο (hêpsato) - “touched” - from απτω (aptô) - found also only in Matthew 8:15 (“touched”); 9:20-21 (“touched”; “touch”), 29 (“touched”); 14:36 (“touch”; “touched”); 17:7 (“touched”); 20:34 (“touched”); Mark 1:41 (“touched”); 3:10 (“touch”); 5:27-28 (“touch”; “touched”), 30-31 (“touched”); 6:56 (“touch”; “touched”); 7:33 (“touched”); 8:22 (“touch”); 10:13 (“touch”); Luke 5:13 (“touched”); 6:19 (“touch”); 7:14 (“touched”), 39 (“touching”); 8:16 (“lit” a lamp), 44-47 (“touch”; “touched”); 11:33 (“lit” a lamp); 15:8 (“light” a lamp); 18:15 (“touch”); 22:51 (“touched”); John 20:17 (NKJV “cling”); Acts 28:2 (“kindled”); 1 Corinthians 7:1 (“touch”); 2 Corinthians 6:17 (“touch”); Colossians 2:21 (“touch”); 1 John 5:18 (“touch”).
@@ -774,7 +774,7 @@ Footnotes to Matthew 8 (Darwin Fish):
 [4] (Matthew 8:8) Majority Text has λογω (logô) - "with a word" or by, to, a word. Critical Text has λογου (logou) - "of a word." Received Text λογον (logon) - "a word."
 [5] (Matthew 8:12) "sons of the kingdom" - see Romans 9:4-5. Same phrase used for believers in Matthew 13:38.
 [6] (Matthew 8:12) "outer darkness" - mentioned also only in Matthew 22:13; 25:30. "Outer" has to do with the idea of both "outside" and "extreme." See also 2 Peter 2:17; Jude 13.
-[7] (Matthew 8:12) βρυγμος (brugmos) - “gnashing” - See Matthew 13:42, 50; 22:13; 24:51; 25:30; Luke 13:28; Psalm 112:10 all describe those in hell. See also Job 16:9; Psalm 35:16; 37:12; Lamatations 2:16; Acts 7:54 depict hatred towards someone. Mark 9:18 is someone demon possessed.
+[7] (Matthew 8:12) βρυγμος (brugmos) - “gnashing” - See Matthew 13:42, 50; 22:13; 24:51; 25:30; Luke 13:28; Psalm 112:10 all describe those in hell. See also Job 16:9; Psalm 35:16; 37:12; Lamentations 2:16; Acts 7:54 depict hatred towards someone. Mark 9:18 is someone demon possessed.
 [8] (Matthew 8:14) βεβλημενην (beblêmenên) - "lying sick" - from βαλλω, throw or cast.
 [9] (Matthew 8:15) Received Text has "them."
 [10] (Matthew 8:17) Isaiah 53:4
@@ -854,7 +854,7 @@ Footnotes to Matthew 9 (Darwin Fish):
 [5] (Matthew 9:7) εγερθεις (egertheis) - "being raised" - same exact Greek word as in verse 6 "being raised."
 [6] (Matthew 9:8) Critical Text has "they were afraid."
 [7] (Matthew 9:8) εξουσιαν (exousian) - "authority" - same exact word as in verse 6. See Luke 9:1 for an example of the two words used side by side, "power and authority" (δυναμιν [power] και [and] εξουσιαν [authority]). For "authority to men," see John 20:23 (e.g. Acts 5:1-11).
-[8] (Matthew 9:10) ανακειμενου (anakeimenou) - “reclining” - NKJV “sat at the table”; KJV “sat at meat” - this word is also only found in Matthew 22:10-11 (“guests”); 26:7 (NKJV “as He sat *at the table*”; KJV “as he sat *at meat*”), 20 (NKJV; KJV “he sat down”); Majority and Received Texts, **Mark 5:40** (NKJV; KJV “was lying”); Critical text Mark 6:26 (NAS “dinner guests” w/ft. “Lit., *those reclining at the table*”); 14:18 (NKJV; KJV “as they sat”); 16:14 (NKJV “as they sat at the table”; KJV “as they sat at meat”); Luke 22:27 (NKJV “who sits at the table”; KJV “that sittith at meat”); John 6:11 (NKJV “sitting down”; KJV “that were set down”); 12:2 (NKJV; KJV “sat at the table”); **13:23** (NKJV; KJV “leaning”; NKJV w/ft. “*reclining*”), 28 (NKJV; KJV “at the table”). Mark 5:40 and John 13:23 reveal the basic idea of the word – recline.
+[8] (Matthew 9:10) ανακειμενου (anakeimenou) - “reclining” - NKJV “sat at the table”; KJV “sat at meat” - this word is also only found in Matthew 22:10-11 (“guests”); 26:7 (NKJV “as He sat *at the table*”; KJV “as he sat *at meat*”), 20 (NKJV; KJV “he sat down”); Majority and Received Texts, **Mark 5:40** (NKJV; KJV “was lying”); Critical text Mark 6:26 (NAS “dinner guests” w/ft. “Lit., *those reclining at the table*”); 14:18 (NKJV; KJV “as they sat”); 16:14 (NKJV “as they sat at the table”; KJV “as they sat at meat”); Luke 22:27 (NKJV “who sits at the table”; KJV “that sitteth at meat”); John 6:11 (NKJV “sitting down”; KJV “that were set down”); 12:2 (NKJV; KJV “sat at the table”); **13:23** (NKJV; KJV “leaning”; NKJV w/ft. “*reclining*”), 28 (NKJV; KJV “at the table”). Mark 5:40 and John 13:23 reveal the basic idea of the word – recline.
 [9] (Matthew 9:11) See the false accusation in Matthew 11:19 and note Hebrews 7:26.
 [10] (Matthew 9:13) See Hosea 6:6; Psalm 51:16-17. For an explanatory context, see Matthew 12:1-**7**.
 [11] (Matthew 9:15) οι υιοι του νυμφωνος (oi uioi tou numphonos) - “sons of the wedding hall” - NKJV footnotes, “Lit. *sons of the bridechamber.*” Luke 5:34. A few manuscripts use this word in Matthew 22:10 instead of γαμος (gamos), the word for marriage or wedding (see footnote in Critical Text).
@@ -871,7 +871,7 @@ Web page: https://holygods.org/matthew/10/
 Matthew 10:1 And when he had called together his twelve disciples, he gave them authority over unclean spirits, in order to cast them out, and to heal every disease and every malady.
 
 Matthew 10:2 And the names of the twelve apostles[1] are these: first, Simon, who is called Peter, and Andrew his brother, and James that of Zebedee, and John his brother,
-Matthew 10:3 Philip[2] and Bartholomew,[3] Thomas,[4] and Matthew[5] the tax collector, James[6] that of Aphaeus,[7] and Lebbaeus[8] who was named Thaddaeus,[9]
+Matthew 10:3 Philip[2] and Bartholomew,[3] Thomas,[4] and Matthew[5] the tax collector, James[6] that of Alphaeus,[7] and Lebbaeus[8] who was named Thaddaeus,[9]
 Matthew 10:4 Simon[10] the Cananite,[11] and Judah[12] Iscariot,[13] who also betrayed[14] him.[15]
 
 Matthew 10:5 These twelve Joshua sent out instructing them saying, "Do not depart into the way of the nations, nor enter into the city of the Samaritans.[16]
@@ -1027,7 +1027,7 @@ Footnotes to Matthew 11 (Darwin Fish):
 [17] (Matthew 11:21) σακκω (sakkô) - from σακκος (sakkos) "sackcloth." See Esther 4:1, 3; Daniel 9:3.
 [18] (Matthew 11:22) Prophecies against Tyre and Sidon, e.g. Isaiah 23:8-9; Jeremiah 47:4; Ezekiel 29:18-20; 26:2-7 (see also 29:18-20); Amos 1:9; Joel 3:4-6; Zechariah 9.
 [19] (Matthew 11:23) υψωθεισα (upsôtheisa) - "were exalted" - Critical Text has υψωθηση (upsôthêsê) - "will be exalted" with the negative particle μη (mê), thus NAS reads, "will not be exalted to heaven, will you?"
-[20] (Matthew 11:23) καταβιβασθηση (katabibasthêsê) - "will be brought down" - Crtical Text has καταβηση (katabêsê) - "will descend."
+[20] (Matthew 11:23) καταβιβασθηση (katabibasthêsê) - "will be brought down" - Critical Text has καταβηση (katabêsê) - "will descend."
 [21] (Matthew 11:25) εξομολογουμαι (exomologoumai) - "confess" - found also in Matthew 3:6; Mark 1:5; Luke 10:21 (NKJV "thank"); 22:6 (NKJV "promised"); Acts 19:18; Romans 14:11; 15:9; Philippians 2:11; James 5:16.
 [22] (Matthew 11:25) See also 1 Corinthians 1:18-29; Psalm 33:4-11.
 [23] (Matthew 11:27) Here, before the crucifixion and resurrection, all things are in His, as in Matthew 28:18. See also John 3:35; 13:3; 16:15.
@@ -1117,7 +1117,7 @@ Footnotes to Matthew 12 (Darwin Fish):
 [9] (Matthew 12:8) Received Text adds και (kai) so that it reads, "The son of the man is Lord even of the Sabbath." Also, “sabbath,” σαββατου (sabbatou) is in the singular form.
 [10] (Matthew 12:10) See footnote for Luke 6:6.
 [11] (Matthew 12:10) σαββασιν (sabbasin) – “sabbaths” plural form, same as in verse 1, 5 & 11.
-[12] (Matthew 12:11) σαββασιν (sabbasin) – “sabbaths” plural form, same as in verse 1, 5 & 10. Here is a good example of the use of the word sabbath where the context is indeed an event on a singular sabbath day, but conceptually and/or in it's usage is yet plural. See also Mark 3:2.
+[12] (Matthew 12:11) σαββασιν (sabbasin) – “sabbaths” plural form, same as in verse 1, 5 & 10. Here is a good example of the use of the word sabbath where the context is indeed an event on a singular sabbath day, but conceptually and/or in its usage is yet plural. See also Mark 3:2.
 [13] (Matthew 12:12) διαφερει (diapherei) - "different" - present active indicative third person singular - the basic idea of the word is to "carry through," "carry" from φερω (pheô) and "through," δια (dia). This word is found also in Matthew 6:26; 10:31 (value); Mark 11:16 ("to carry"); Luke 12:7, 24 ("value"); Acts 13:49 ("being spread"); 27:27 ("driven up and down"); Romans 2:18 ("excellent"); 1 Corinthians 15:41 ("differs"); Galatians 2:6 ("difference"); 4:1 ("differ"); Philippians 1:10 ("excellent"); all NKJV. Also, there is no "more" (μαλλον, mallon) here as in Matthew 6:26 & Luke 12:24. How does man differ? See Psalm 8:5-8; Ecclesiastes 3:21;
 [14] (Matthew 12:12) σαββασιν (sabbasin) – “sabbaths” plural form, same as in verse 1, 5, 10-11.
 [15] (Matthew 12:18) παις (pais) - "child" - found also in e.g. Matthew 2:8-9, 11, 13-14, 20-21; 1 John 2:12, 18; 3:7.
@@ -1150,7 +1150,7 @@ Footnotes to Matthew 12 (Darwin Fish):
 [42] (Matthew 12:40) “three days and three nights” - Jonah 1:17; For other three days and/or nights see Genesis 42:17-18; 1 Samuel 30:12-13; 2 Chronicles 10:5 (more literally, “until a third day” עוֹד שְׁלֹשֶׁת יָמִים [`od sheloshet yâmiym]), 12; Esther 4:16-5:1.
 [43] (Matthew 12:40) “three days and three nights” mandates a Thursday crucifixion. In a Friday crucifixion/Sunday resurrection there are only two nights, not three (Friday night & Saturday night). In a Wednesday crucifixion/Sunday resurrection there are four nights. Thus, a simple look at the nights demands a Thursday crucifixion/Sunday resurrection.
     Moreover, Mark 16:9 reads, “*He* rose early on the first *day* of the week” (NKJV) which clearly declares a Sunday resurrection, Sunday being the first day of the week. Mark 16:9 more literally reads, “And rising early, first from sabbath” αναστας δε πρωι πρωτη σαββατου (anastas de prôi prôtê sabbatou). Mark 16:9 declares a Sunday resurrection. Yet, a Sunday resurrection can also be proven via the fact that there were two sabbaths. There was a sabbath immediately after the day Christ was crucified (Mark 15:42; Luke 23:54), and there was a Sabbath immediately before He was risen from the dead (see Matthew 28:1 and footnote). There was the Passover sabbath of the fifteenth day of the month of Abib in which “no customary work” was to be done (Leviticus 23:5-7). Joshua and the disciples celebrated the Passover of the 14th of Abib the night before (Wednesday night/Thursday morning, Luke 22:7-15). Then, as Leviticus 23:5-7 describes, the following day (the fifteenth) is the beginning of the feast of unleavened bread and it is a sabbath rest. The second sabbath was the normal weekly sabbath, Saturday, after which Christ was risen (Matthew 28:1). Note also, Matthew 28:1 more literally reads, “And after sabbaths . . . ” οψε δε σαββατων (opse de sabbatôn). See footnote for Matthew 28:1.
-    Therefore, Joshua was placed in the grave before sunset on the Preparation day just before the Passover Sabbath of the 15th (Mark 15:42-43; Luke 23:52-54). Thus, the first day in the grave was the last part of Thursday before sunset. Thursday night was the first night in the grave, which was also a sabbath day. In Scripture, the evening is the beginning of the day (e.g. Leviticus 23:32). Therefore, this Passover sabbath of the 15th began on Thursday night. This first night (Thursday night/Friday morning) and second day (Friday) in the grave was not the Saturday sabbath, but it was the Passover sabbath (Leviticus 23:5-7 “no customary work”) of the 15th day of the month of Abib (Exodus 12:2; Deuteronomy 16:1). This can be seen via the fact that Joshua and the disciples already celebrated the Passover of the 14th day of the month of Abib the night before (Leviticus 23:5; Numbers 9:2-3; Matthew 26:17-20; **Luke 22:7-15**), which was the first day of unleavened bread when they killed the Passover (Mark 14:12), which was also a sabbath (Exodus 12:16). Nonetheless, there was a Passover and sabbath yet to be kept on the following day as well (John 13:1; 18:28, 39; John 19:14). That second Passover (on the 15th) was a sabbath (Leviticus 23:6-7), and not the regular weekly Saturday sabbath. Therefore, the first day Joshua was in the grave was Thursday. The first night was Thursday night/Friday morning. The second day was Friday. The second night was Friday night/Saturday morning. The third day was Saturday. The third night was Saturday night/Sunday morning. Joshua rose from the dead early in the morning (Mark 16:9 see footnote) while it was still dark (John 20:1) during that third night (darkness). Thus, there was no forth daytime in which He was in the grave. He was crucified on the 14th of the month of Abib (also known as the month of Nisan, Esther 3:7), and rose from the dead on the 17th. For more, see “A Thursday Crucifixion and A Friday Lie <https://holygods.org/atc/thursday/>.”
+    Therefore, Joshua was placed in the grave before sunset on the Preparation day just before the Passover Sabbath of the 15th (Mark 15:42-43; Luke 23:52-54). Thus, the first day in the grave was the last part of Thursday before sunset. Thursday night was the first night in the grave, which was also a sabbath day. In Scripture, the evening is the beginning of the day (e.g. Leviticus 23:32). Therefore, this Passover sabbath of the 15th began on Thursday night. This first night (Thursday night/Friday morning) and second day (Friday) in the grave was not the Saturday sabbath, but it was the Passover sabbath (Leviticus 23:5-7 “no customary work”) of the 15th day of the month of Abib (Exodus 12:2; Deuteronomy 16:1). This can be seen via the fact that Joshua and the disciples already celebrated the Passover of the 14th day of the month of Abib the night before (Leviticus 23:5; Numbers 9:2-3; Matthew 26:17-20; **Luke 22:7-15**), which was the first day of unleavened bread when they killed the Passover (Mark 14:12), which was also a sabbath (Exodus 12:16). Nonetheless, there was a Passover and sabbath yet to be kept on the following day as well (John 13:1; 18:28, 39; John 19:14). That second Passover (on the 15th) was a sabbath (Leviticus 23:6-7), and not the regular weekly Saturday sabbath. Therefore, the first day Joshua was in the grave was Thursday. The first night was Thursday night/Friday morning. The second day was Friday. The second night was Friday night/Saturday morning. The third day was Saturday. The third night was Saturday night/Sunday morning. Joshua rose from the dead early in the morning (Mark 16:9 see footnote) while it was still dark (John 20:1) during that third night (darkness). Thus, there was no fourth daytime in which He was in the grave. He was crucified on the 14th of the month of Abib (also known as the month of Nisan, Esther 3:7), and rose from the dead on the 17th. For more, see “A Thursday Crucifixion and A Friday Lie <https://holygods.org/atc/thursday/>.”
 [44] (Matthew 12:41) Νινευιται (nineuitai) - "Ninevites" - plural
 [45] (Matthew 12:41) "the preaching of Jonah" - Jonah 3:4
 [46] (Matthew 12:42) "queen of the south" - 1 Kings 10:1-10, 13 (2 Chronicles 9:1-9, 12)
@@ -1199,7 +1199,7 @@ Matthew 13:30 Let both grow together until the harvest, and in the time of the h
 Matthew 13:31 He put before them another parable saying, "The kingdom of the heavens is like a mustard grain,[14] which taking a man sowed in his field,
 Matthew 13:32 which indeed is the smallest of all the seeds, but when it is grown, is larger than the herbs and becomes a tree; so that the birds of the heaven come and dwell in its branches."
 
-Matthew 13:33 He spoke another parable to them, "The kingdom of the heavens is like leaven, which taking a woman hide in three measures of flour until it was wholly leavened."
+Matthew 13:33 He spoke another parable to them, "The kingdom of the heavens is like leaven, which taking a woman hid in three measures of flour until it was wholly leavened."
 
 Matthew 13:34 Joshua spoke all these things in parables to the crowds, and without a parable he was not speaking to them,
 Matthew 13:35 in order that what was spoken by the prophet might be fulfilled saying, "I will open my mouth in parables. I will utter things hidden from the foundation of the world."[15]
@@ -1317,7 +1317,7 @@ Matthew 14:36 and they were entreating him, that they might touch only the edge 
 
 Footnotes to Matthew 14 (Darwin Fish):
 [1] (Matthew 14:1) The wife of Herod's steward supported Christ. See Luke 8:3.
-[2] (Matthew 14:1) τετραρχης (tetrarchês) - basic idea of the word is a ruler of the forth, or ruler four. Herod is called a king in verse 9.
+[2] (Matthew 14:1) τετραρχης (tetrarchês) - basic idea of the word is a ruler of the fourth, or ruler four. Herod is called a king in verse 9.
 [3] (Matthew 14:2) παισιν (paosin) - "servants" - also with this meaning, e.g. Luke 12:45; 15:26 - can also be translated "children" (e.g. Matthew 2:16).
 [4] (Matthew 14:3) Ηρωδιαδα (hêrôdiada) - Herodias
 [5] (Matthew 14:4) Proverbs 9:7?
@@ -1398,7 +1398,7 @@ Footnotes to Matthew 15 (Darwin Fish):
 [10] (Matthew 15:22) See footnote for Mark 7:26.
 [11] (Matthew 15:25) Joshua puts her off, yet she worships Him and keeps asking (Matthew 7:7).
 [12] (Matthew 15:26) κυναριοις (kunariois) - "little dogs" - κυων (kuôn) is "dog."
-[13] (Matthew 15:28) ω (ô) - “Oh” - found also only in Matthew 17:17; Mark 9:19; Luke 9:41; Acts 1:1; 13:10; 18:14; 27:21; Romans 2:1, 3; 9:20; 11:33; Galatians 3:1; Timothy 6:11, 20; James 2:20.
+[13] (Matthew 15:28) ω (ô) - “Oh” - found also only in Matthew 17:17; Mark 9:19; Luke 9:41; Acts 1:1; 13:10; 18:14; 27:21; Romans 2:1, 3; 9:20; 11:33; Galatians 3:1; 1 Timothy 6:11, 20; James 2:20.
 [14] (Matthew 15:28) Great insight into great faith here. She is not diverted by either non-attention or even "insult" by Christ, but continues to believe and hope in God's mercy!
 [15] (Matthew 15:30) κωφους (kôphous) - "mute"
 [16] (Matthew 15:31) κωφους (kôphous) - "mute" - can also be translated "deaf" (e.g. Mark 7:32).
@@ -1421,7 +1421,7 @@ Matthew 16:8 But Joshua knowing said to them, "Why do you reason among yourselve
 Matthew 16:9 Do you not yet understand, nor remember the five loaves of the five thousand and how many baskets you took up?
 Matthew 16:10 Nor the seven loaves of the four thousand and how many large baskets you took up?
 Matthew 16:11 How do you not perceive that I did not speak to you about bread, but[4] to beware of the leaven of the Pharisees and Sadducees?"
-Matthew 16:12 Then they perceived that he did not say to beware of the leaven of bread, but of the teaching of the Pharisees and Sadducess.
+Matthew 16:12 Then they perceived that he did not say to beware of the leaven of bread, but of the teaching of the Pharisees and Sadducees.
 
 Matthew 16:13 And when Joshua came into the region of Caesarea of the Philip[5] he asked his disciples, saying, "Who do men say I,[6] the son of the man, am?"
 Matthew 16:14 And they said, "Some John the immerser, but others Elijah, but others Jeremiah or one of the prophets."
@@ -1461,7 +1461,7 @@ Footnotes to Matthew 16 (Darwin Fish):
 [14] (Matthew 16:19) See Matthew 18:15-18; John 20:23; Acts 5:1-11; Galatians 2:1-9.
 [15] (Matthew 16:20) Critical Text leaves out "Joshua."
 [16] (Matthew 16:21) Opposition from those who are suppose to be in the truth (Psalm 118:22).
-[17] (Matthew 16:21) This warning is noted also in Matthew 17:21-23; 20:18-19; Mark 8:31; 9:31-32; 10:32-34; Luke 9:44-45; 18:31-34.
+[17] (Matthew 16:21) This warning is noted also in Matthew 17:22-23; 20:18-19; Mark 8:31; 9:31-32; 10:32-34; Luke 9:44-45; 18:31-34.
 [18] (Matthew 16:22) ιλεως (ileôs) - "Mercy" - found only one other place in the NT, Hebrews 8:12.
 [19] (Matthew 16:23) Joshua reveals His zeal here. He adamantly opposes Peter and any temptation to avoid His God ordained suffering.
 [20] (Matthew 16:23) Σατανα (satana) - "Satan" - from Hebrew שָׂטָן (satan) meaning "adversary" (e.g. Numbers 22:22, 32; 1 Kings 11:14).
@@ -1513,7 +1513,7 @@ Matthew 17:23 and they will kill him, and the third day he will be raised up. An
 Matthew 17:24 And when they went into Capernaum, those receiving the drachmas[14] came to Peter and said, "Does your teacher not pay the drachmas?"
 Matthew 17:25 He says, "Yes." And when he came into the house, Joshua anticipated him, saying, "What do you think, Simon? The kings of the earth, from whom do they receive customs or tax, from their sons or from strangers?"
 Matthew 17:26 Peter says to him, "From strangers." Joshua said to him, "So indeed, the sons are free."
-Matthew 17:27 But, so that we do not offend them, go to the sea, throw a fishhook, and take the first fish that comes up. And opening it's mouth you will find a stater.[15] Taking that, give it to them for me and you."
+Matthew 17:27 But, so that we do not offend them, go to the sea, throw a fishhook, and take the first fish that comes up. And opening its mouth you will find a stater.[15] Taking that, give it to them for me and you."
 
 Footnotes to Matthew 17 (Darwin Fish):
 [1] (Matthew 17:2) μετεμορφωθη (metemorphôthê) - "transformed"
@@ -1615,7 +1615,7 @@ Footnotes to Matthew 18 (Darwin Fish):
 === Matthew 19 (Darwin Fish) ===
 Web page: https://holygods.org/matthew/19/
 
-Matthew 19:1 And it came to pass, when Joshua finished these words, he went away from Galiliee and went into the areas of Judea, on the other side of the Jordan.
+Matthew 19:1 And it came to pass, when Joshua finished these words, he went away from Galilee and went into the areas of Judea, on the other side of the Jordan.
 Matthew 19:2 And many crowds followed him, and he healed them there.
 
 Matthew 19:3 And Pharisees came to him testing him, and saying to him, "Is it lawful for a man to divorce his wife for any reason?"
@@ -1818,7 +1818,7 @@ Matthew 21:38 But when the farmers saw the son they said in themselves, 'This on
 Matthew 21:39 And receiving him, they cast him outside the vineyard and killed him.
 Matthew 21:40 When, therefore, the Lord of the vineyard comes, what will he do to those farmers?”
 
-Matthew 21:41 They say to him, “He will badly destroy those bad ones, and lease the vineyard to other farmers, who will give him the fruit in it's time.”
+Matthew 21:41 They say to him, “He will badly destroy those bad ones, and lease the vineyard to other farmers, who will give him the fruit in its time.”
 
 Matthew 21:42 Joshua says to them, “Have you never read in the writings,[31] 'The stone which the builders rejected, this one became into the head of the corner.[32] This is from[33] the Lord and it is marvelous in our eyes.'?”
 
@@ -2153,7 +2153,7 @@ Footnotes to Matthew 24 (Darwin Fish):
 [21] (Matthew 24:22) εκολοβωθησαν (ekolobôthêsan) - “shortened” - only found in this verse and in Mark 13:20(2x).
 [22] (Matthew 24:22) Isaiah 13:6-12; 24:1-6
 [23] (Matthew 24:23) ωδε (ôde) – same word as “here” in “Behold, here is the Christ!”
-[24] (Matthew 24:24) 2 Thesslonians 2:7-9
+[24] (Matthew 24:24) 2 Thessalonians 2:7-9
 [25] (Matthew 24:27) Luke 17:24
 [26] (Matthew 24:28) πτωμα (ptôma) - “corpse” - found also only in Matthew 14:12; Mark 6:29; 15:45; Revelation 11:8-9(2x). Every case is one killed by violence and is a corpse of a righteous man.
 [27] (Matthew 24:28) αετοι (aetoi) - “eagles” - found also only in Luke 17:37; Revelation 4:7; 8:13; 12:14. Also LXX Isaiah 40:31 (αετοι).
@@ -2161,7 +2161,7 @@ Footnotes to Matthew 24 (Darwin Fish):
 [29] (Matthew 24:29) Isaiah 24:17-23
 [30] (Matthew 24:30) κοψονται (kopsontai) - “mourn” - found also only in Matthew 11:17; 21:8 (cut down); Mark 11:8 (cut down); Luke 8:52; 23:27; Revelation 1:7; 18:9 (lament) NKJV.
 [31] (Matthew 24:30) Revelation 6:12-17 (note also Revelation 19:19); Isaiah 2:12, 19-21 (22)
-[32] (Matthew 24:31) σαλπιγγος (salpingos) - “trumpet” - found also only in 1 Corinthians 14:8; 15:52; 1 Thessalonians 4:16; Hebrews 12:19 (see also Exodus 19:13, 16, 19; 20:18); Revelation 1:10; 4:1; 8:2, 6, 13; 9:14. See also Psalm 47:5-8; **Isaiah 27:12-13** (26:19-27:13). This trumpet is not in the same context of the trumpet of 1 Thessalonians 4:16 (see also 1 Corinthians 15:52 “last trumpet”). The context of 1 Thessonlians 4:16 is found in 1 Thessalonians 5:1-3 (see also Luke 17:26-30). The context of this trumpet in Matthew 24:31 is Matthew 24:15-30 (as in Luke 21:25-27). Note also “the seventh trumpet” of Revelation 11:15.
+[32] (Matthew 24:31) σαλπιγγος (salpingos) - “trumpet” - found also only in 1 Corinthians 14:8; 15:52; 1 Thessalonians 4:16; Hebrews 12:19 (see also Exodus 19:13, 16, 19; 20:18); Revelation 1:10; 4:1; 8:2, 6, 13; 9:14. See also Psalm 47:5-8; **Isaiah 27:12-13** (26:19-27:13). This trumpet is not in the same context of the trumpet of 1 Thessalonians 4:16 (see also 1 Corinthians 15:52 “last trumpet”). The context of 1 Thessalonians 4:16 is found in 1 Thessalonians 5:1-3 (see also Luke 17:26-30). The context of this trumpet in Matthew 24:31 is Matthew 24:15-30 (as in Luke 21:25-27). Note also “the seventh trumpet” of Revelation 11:15.
 [33] (Matthew 24:31) φωνης μεγαλης (phônês megalês) - “of great sound” - Critical text does not have φωνης (phônês), “sound” or “voice,” thus NAS has “great trumpet,” KJV, NKJV “great sound of a trumpet.”
 [34] (Matthew 24:32) Luke 21:29 adds “and all the trees.”
 [35] (Matthew 24:34) η γενεα αυτη (hê genea hautê) - “this generation” - context is, “you [who] see all these things” (verse 33). In other words, the generation that sees all these things will by no means pass away until all these things happen. The timing of “these things” is from verse 15 (abomination of desolation) and following. Verse 21 reveals when the abomination of desolation is set up, this marks the beginning of “great tribulation,” θλιψις μεγαλη (thlipsis megalê), which Joshua describes as “such as has not been from the beginning of the world until the now, no, nor shall ever be.” The book of Revelation well details this from chapters 6-19 and uses the term for this time, της θλιψεως της μεγαλης (tês thlipseôs tês megalês), “the great tribulation” in Revelation 7:14. See also footnote for John 21:19.
@@ -2346,7 +2346,7 @@ Matthew 26:54 How then might the writings be fulfilled, that thus it is necessar
 Matthew 26:55 In that hour Joshua said to the crowds, “As upon a robber you came out with swords and clubs[33] to arrest me? I was sitting daily to you, teaching in the temple and you did not seize me.[34]
 Matthew 26:56 And this all happened that the writings of the prophets might be fulfilled.” Then all the disciples leaving him, fled.
 
-Matthew 26:57 And those who seized Joshua lead to Caiaphas the chief priest, where the scribes and the elders were gathered.
+Matthew 26:57 And those who seized Joshua led to Caiaphas the chief priest, where the scribes and the elders were gathered.
 Matthew 26:58 And Peter followed him from a distance until the courtyard of the chief priest. And entering inside he sat with the officers[35] to see the end.
 Matthew 26:59 And the chief priest and the elders and the whole council were seeking false testimony against Joshua so that they might put him to death,
 Matthew 26:60 but found none. And many false witnesses coming forward, they found none. But finally, two false witnesses came forward
@@ -2390,7 +2390,7 @@ Footnotes to Matthew 26 (Darwin Fish):
 [17] (Matthew 26:34) Matthew, Luke (22:34), and John (13:38) all record Joshua telling Peter a rooster will not make a noise until he denies the Lord three times. Mark 14:30 reveals Christ **also** told Peter, “**this night before which twice a rooster makes a noise, three times you will deny me**” (TT). The first was fulfilled (Matthew, Luke, John) and the second (Mark), which dictates a total of six denials on Peter's part, and a total of three rooster crows (recorded) all on that same night. Some might argue that there could have been a total of five denials on Peter's part if the first rooster crow in Matthew, Luke, and John was the first of the two in Mark. Yet, if that is mixed, so are the denials, and the two rooster crows in Mark would be after five denials. The events are two, as Peter was told by Christ both would happen. Note also, in the rooster crow in Matthew (26:74), Luke (22:60), and John (18:27), the rooster immediately makes a noise. In the first denial in Mark (14:68), Peter denies, then goes outside, and then a rooster makes a noise. Also, in Matthew 26:75 & Luke 22:61 Peter remembers the explicit words of Christ, “**in this night, before a rooster makes noise, three times you will deny me**” (TT). Then Peter goes out and weeps (Matthew 26:75; Luke 22:62). In Mark (14:72) at the second crow (= 3rd crow of the night), Peter remembers the explicit words of Christ, “**Before a rooster is to make a noise twice, you will deny me three times**” (TT). And Mark records, “**And thinking upon it, he wept**” (TT). Peter thought upon an additional three denials, with two more rooster crows, and wept a second time.
     See also footnote for Matthew 26:69.
 [18] (Matthew 26:36) χωριον (chôrion) - “place” - see footnote for John 4:5.
-[19] (Matthew 26:36) Γεθσημανη (Gethsêmanê) - “Gethsemane” - apparently from גַּת שְׁמָנֵי (gat shemânêy). גַּת (gat) is "wine press" (e.g. Judge 6:11) and שְׁמָנֵי (shemânêy) is the plural construct of "oil", שֶׁמֶן (shemen), thus, apparently "oils press of". גַּת (gat) is also the name of the Philistine city of "Gath" (e.g. 1 Samuel 6:17).
+[19] (Matthew 26:36) Γεθσημανη (Gethsêmanê) - “Gethsemane” - apparently from גַּת שְׁמָנֵי (gat shemânêy). גַּת (gat) is "wine press" (e.g. Judges 6:11) and שְׁמָנֵי (shemânêy) is the plural construct of "oil", שֶׁמֶן (shemen), thus, apparently "oils press of". גַּת (gat) is also the name of the Philistine city of "Gath" (e.g. 1 Samuel 6:17).
 [20] (Matthew 26:37) αδημονειν (adêmonein) - “distressed” NAS - KJV “very heavy;” NKJV “deeply distressed” - only also found in Mark 14:33 (NKJV “deeply distressed”) & Philippians 2:26 (NKJV “distressed”).
 [21] (Matthew 26:38) ο ιησους (ho iêsous) - “Joshua” - not found in the Received or Critical Texts. See footnote for Matthew 1:1.
 [22] (Matthew 26:38) γρηγορειτε (grêgoreite) - “be awake” - see footnote for Luke 12:37.
@@ -2419,7 +2419,7 @@ Footnotes to Matthew 26 (Darwin Fish):
 Web page: https://holygods.org/matthew/27/
 
 Matthew 27:1 And being morning, all the chief priests and the elders of the people took counsel against Joshua, that they might put him to death.
-Matthew 27:2 And binding him, they lead and delivered him to Pontius[1] Pilate the governor.
+Matthew 27:2 And binding him, they led and delivered him to Pontius[1] Pilate the governor.
 
 Matthew 27:3 Then Judah,[2] the one who betrayed him, seeing that he was condemned, being remorseful, returned the thirty pieces of silver to the chief priests and the elders,
 Matthew 27:4 saying, “I sinned betraying innocent blood.” And they said, “What to us?[3] You see!”[4]
@@ -2456,7 +2456,7 @@ Matthew 27:27 Then the soldiers of the governor, receiving Joshua into the Praet
 Matthew 27:28 And stripping[18] him, they put a scarlet cloak[19] on him.
 Matthew 27:29 And twisting a crown out of thorns, they put it upon his head and a reed onto his right, and kneeling down before him, they were mocking him, saying, “Rejoice, the king of the Jews!”
 Matthew 27:30 And spitting upon him, they were taking the reed and striking onto his head.
-Matthew 27:31 And when they mocked him, they stripped him of the scarlet and clothed him with his own garments, and lead him away to be crucified.
+Matthew 27:31 And when they mocked him, they stripped him of the scarlet and clothed him with his own garments, and led him away to be crucified.
 
 Matthew 27:32 And going out, they found a man, a Cyrenian[20] named Simon. This one they compelled that he might bear his cross.
 Matthew 27:33 And coming unto a place called Golgotha,[21] which is saying, “Place of a Skull,”
@@ -2542,7 +2542,7 @@ Footnotes to Matthew 27 (Darwin Fish):
 [36] (Matthew 27:51) εσχισθησαν (eschisthêsan) - “split” - from the same root word as “split” for the curtain.
 [37] (Matthew 27:52) κεκοιμημένων (kekoimêmenôn) - “had fallen asleep” - at times, Scripture calls death sleep. See Job 3:13; 14:12; Psalm 13:3; 76:5-7; Isaiah 14:18; Jeremiah 51:39, 57; Daniel 12:2; John 11:11-14; Acts 13:36; 1 Corinthians 11:30; 15:6, 17-20, 51-53; Ephesians 5:14; 1 Thessalonians 4:13-15; 5:9-10; 2 Peter 3:4. Interesting, Christ says, “the girl is not dead, but sleeping” in Matthew 9:18-19, 23-25 (see also Mark 5:22-24, 35-43; Luke 8:41-42, 49-56 [note vs 55 “her spirit returned” - James 2:26 “the body without the spirit is dead”). In light of these, Christ, being God, “cannot lie” (Titus 1:2). See also “never die” in John 11:26.
 [38] (Matthew 27:54) σεισμον (seismon) - “earthquake”
-[39] (Matthew 27:56) η μαγδαληνη (hê magdalênê) – "the Magdalene" – See Luke 8:2 “Mary, the one called Magdalene” (μαρια η καλουμενη μαγδαληνη [maria hê kaloumenê magdalênê]) - found also only in Matthew 27:61; 28:1; Mark 15:40, 47; 16:1, 9; 24:10; Luke 24:10; John 19:25; 20:1, 18, always as η μαγδαληνη (hê magdalênê) "the Magdalene," except in Luke 8:2. See Matthew 15:39, μαγδαλα (magdala) "Magdala".
+[39] (Matthew 27:56) η μαγδαληνη (hê magdalênê) – "the Magdalene" – See Luke 8:2 “Mary, the one called Magdalene” (μαρια η καλουμενη μαγδαληνη [maria hê kaloumenê magdalênê]) - found also only in Matthew 27:61; 28:1; Mark 15:40, 47; 16:1, 9; Luke 24:10; John 19:25; 20:1, 18, always as η μαγδαληνη (hê magdalênê) "the Magdalene," except in Luke 8:2. See Matthew 15:39, μαγδαλα (magdala) "Magdala".
 [40] (Matthew 27:56) ιωση (iôsê) – Joses – Critical Text has ιωσηφ (iôsêph) “Joseph.”
 [41] (Matthew 27:57) οψιας (opsias) - “late” or “evening” - found also only in Matthew 8:16 (“late”); 14:15, 23; 16:2; 20:8; 26:20; Mark 1:32; 4:35; 6:47 (“evening”); 11:11 (“late”); 14:17; 15:42; John 6:16; 20:19 (“evening”).
 [42] (Matthew 27:57) See John 19:38 and footnote.
@@ -2682,7 +2682,7 @@ Footnotes to Mark 1 (Darwin Fish):
 [7] (Mark 1:4) See footnote for Luke 3:3.
 [8] (Mark 1:4) See footnotes for Luke 3:3.
 [9] (Mark 1:5) Critical Text does not have “all,” and the word order is a little different. Critical Text reads, “and were being immersed by him” (και εβαπτιζοντο υπ αυτου, kai ebaptizonto up autou).
-[10] (Mark 1:5) “confessing their sins” - See also Leviticus 5:5; 16:21; 26:40-41; Numbers 5:6-7a; Proverbs 28:13; Nehmiah 9:1-3; Acts 19:18
+[10] (Mark 1:5) “confessing their sins” - See also Leviticus 5:5; 16:21; 26:40-41; Numbers 5:6-7a; Proverbs 28:13; Nehemiah 9:1-3; Acts 19:18
 [11] (Mark 1:7) See footnotes for Luke 3:16.
 [12] (Mark 1:13) σατανα (satana) - “Satan” - this name is also found in 1 Chronicles 21:1 (שָׂטָן, satan); Job 1 & 2; Zechariah 3:1-2; Matthew 4:10; 12:26; 16:23; Mark 3:23, 26; 4:15; 8:33; Luke 10:18; 11:18; 13:16; 22:3, 31; John 13:27; Acts 5:3; 26:18; Romans 16:20; 1 Corinthians 5:5; 7:5; 2 Corinthians 2:11; 11:14; 12:7; 1 Thessalonians 2:18; 2 Thessalonians 2:9; 1 Timothy 1:20; 5:15; Revelation 2:9, 13, 24; 3:9; 12:9; 20:2, 7. The Hebrew term (שָׂטָן, satan) is used as a descriptive noun (“adversary”) as well (Numbers 22:22, 32; 1 Samuel 29:4; 2 Samuel 19:22; 1 Kings 5:4 [Hebrew vs. 18]; 11:14, 23, 25; Psalm 109:6).
 [13] (Mark 1:15) Romans 5:6
@@ -2710,7 +2710,7 @@ Web page: https://holygods.org/mark/2/
 Mark 2:1 And he entered again Capernaum after some days and it was heard that he was in the house.
 Mark 2:2 And immediately many gathered together, so that there was no longer room, not even at the door. And he spoke the word[1] to them.
 Mark 2:3 And they came to him bringing a paralytic, carried by four.[2]
-Mark 2:4 And not being able to come near to him because of the crowd, they unroofed the roof where he was, and when they had tore through, they let down the bed upon which the paralytic was lying.
+Mark 2:4 And not being able to come near to him because of the crowd, they unroofed the roof where he was, and when they had torn through, they let down the bed upon which the paralytic was lying.
 Mark 2:5 And when Joshua saw their faith, he said to the paralytic, “Child,[3] your sins are forgiven you.”
 
 Mark 2:6 And there were some scribes sitting there and reasoning in their hearts,
@@ -2763,7 +2763,7 @@ Footnotes to Mark 2 (Darwin Fish):
 [15] (Mark 2:23, Mark 2:24) σαββασιν (sabbasin) – “sabbaths” plural form
 [16] (Mark 2:23) οδον ποιειν (odon poiein) - “make way”
 [17] (Mark 2:26) ἐπὶ (epi) “in the time of” NAS; “in the days of” NKJV, KJV; “at” YLT - ἐπὶ (epi) used in the same sense as here in e.g. Luke 4:27.
-[18] (Mark 2:26) Interesting, Joshua mentions Ahimelech's son, Abithar, as the reference, even though David went to Ahimelech (1 Samuel 21:1). Abithar is the one who escaped the slaughter in 1 Samuel 22:20.
+[18] (Mark 2:26) Interesting, Joshua mentions Ahimelech's son, Abiathar, as the reference, even though David went to Ahimelech (1 Samuel 21:1). Abiathar is the one who escaped the slaughter in 1 Samuel 22:20.
 [19] (Mark 2:26) αρχιερεως (archiereôs) - "chief priest" - See footnote for John 11:49.
 [20] (Mark 2:26) αρτους (artous) - "loaves" - plural
 [21] (Mark 2:26) See footnote for Matthew 12:4.
@@ -2821,7 +2821,7 @@ Mark 3:34 And looking around at those sitting around him he said, “Look, my mo
 Mark 3:35 For whoever does the will of God, this one is my brother and my sister and my mother.”
 
 Footnotes to Mark 3 (Darwin Fish):
-[1] (Mark 3:2) σαββασιν (sabbasin) – “sabbaths” plural form – Here is a good example of the use of the word sabbath where the context is indeed an event on a singular sabbath day, but conceptually and/or in it's usage it is yet plural. See also Matthew 12:11.
+[1] (Mark 3:2) σαββασιν (sabbasin) – “sabbaths” plural form – Here is a good example of the use of the word sabbath where the context is indeed an event on a singular sabbath day, but conceptually and/or in its usage it is yet plural. See also Matthew 12:11.
 [2] (Mark 3:3) εγειραι εις το μεσον (egeirai eis to meson) - “Arise into the midst” - NKJV footnotes this as a literal translation.
 [3] (Mark 3:4) σαββασιν (sabbasin) – “sabbaths” plural form
 [4] (Mark 3:5) The is the only place in the gospels where Joshua's anger is explicitly stated, although it *is* seen elsewhere (e.g. Matthew 11:21; 15:7; 22:18; 23:13-29; Mark 11:15-17; Luke 11:42-52; 12:49; John 2:13-17).
@@ -2837,7 +2837,7 @@ Footnotes to Mark 3 (Darwin Fish):
 [14] (Mark 3:21) εξεστη (exestê) - “He lost his senses.” - This word is found also in Matthew 12:23; Mark 2:12; 5:42; 6:51; Luke 8:56; 24:22; Acts 2:7; 8:9, 11, 13; all with the idea of being amazed or astonished. The only other place it is used as here is in 2 Corinthians 5:13 (NKJV “beside ourselves”). Joshua was also called “mad” in John 10:20, and Paul in Acts 26:24.
 [15] (Mark 3:22) βεελζεβουλ (beelzeboul) - “Beelzebul” - usually translated, "Beelzebub." Beelzebub in the Hebrew, בַּעַל זְבוּב (ba`al zebub), is literally “lord of a fly,” or perhaps “lord of flies.” Baal בַּעַל (ba`al) means "Lord," and זְבוּב (zebub) is "fly." βεελζεβουλ (beelzeboul) in the Hebrew, בַּעַל זְבֻל (ba`al zebul), is literally "Lord of loftiness" or something like that. Here, the context clearly is a reference to Satan, the “ruler of the demons” (Matthew 12:24; Luke 11:15; Revelation 12:4).
 [16] (Mark 3:27) διαρπαση (diarpasê) - “may plunder” - The Majority Text (though not by the large majority) has it in the subjunctive form. The Critical and Received Texts have it in the future form (διαρπασει, diarpasei).
-[17] (Mark 3:30) Notice Nicoemus’ words in John 3:2.
+[17] (Mark 3:30) Notice Nicodemus’ words in John 3:2.
 [18] (Mark 3:32) Majority Text has “and your sisters.” The Received Text does not, and the Critical Text brackets these words. Joshua's sisters are also mentioned in Matthew 13:56 and Mark 6:3.
 
 === Mark 4 (Darwin Fish) ===
@@ -2904,7 +2904,7 @@ Footnotes to Mark 4 (Darwin Fish):
 [6] (Mark 4:14) λογον (logon) - "word"
 [7] (Mark 4:19) επιθυμιαι (epithumiai) - “desires” - This noun is used for good desires (Philippians 1:23; 1 Thessalonians 2:17), bad desires (Romans 7:7 “covetousness,” 8 “desire;” Galatians 5:16; Colossians 3:5; 1 Thessalonians 4:4 “lust;” 2 Timothy 2:22; 2 Peter 1:4; 2:18 “lust;” 1 John 2:16-17 “lust;” James 1:14-15).
 [8] (Mark 4:21) μητι (mêti) - "not" - question is asked in the negative, and "is it" is added at the end to express the idea.
-[9] (Mark 4:21) Mattthew 5:14-16; Ephesians 5:8
+[9] (Mark 4:21) Matthew 5:14-16; Ephesians 5:8
 [10] (Mark 4:22) Ecclesiastes 12:14
 [11] (Mark 4:23) From God, Deuteronomy 29:4
 [12] (Mark 4:24) βλεπετε (blepete) - "See" or "take heed"
@@ -2975,7 +2975,7 @@ Footnotes to Mark 5 (Darwin Fish):
 [1] (Mark 5:1) γαδαρηνων (gadarênôn) - "Gadarenes" - Critical Text has γερασηνων (gerasênôn) "Gerasenes." Matthew 8:28f has a similar event, but different location.
 [2] (Mark 5:5) κατακοπτων (katakoptôn) - "cutting" - may also be translated "beat." Found only here in the NT, in the LXX, 2 Chronicles 15:16; 34:7; Isaiah 27:9.
 [3] (Mark 5:7) Τί ἐμοὶ καὶ σοί (ti emoi kai soi) - “What's to me and you” - NKJV “What have I to do with you” - see footnote for Matthew 27:4.
-[4] (Mark 5:7) Ὁρκίζω (Horkizô) “I charge” - NKJVNAS “I implore”; KJV “I adjure”; “Swear” CEB, GW; “I make you swear” DLNT; “I beg” CSB – found also in Acts 19:13 (“exorcise”); 1 Thessalonians 5:27 (“charge”).
+[4] (Mark 5:7) Ὁρκίζω (Horkizô) “I charge” - NKJV, NAS “I implore”; KJV “I adjure”; “Swear” CEB, GW; “I make you swear” DLNT; “I beg” CSB – found also in Acts 19:13 (“exorcise”); 1 Thessalonians 5:27 (“charge”).
 [5] (Mark 5:13) επνιγοντο (epnigonto) - imperfect, third person plural passive, "choking" - could also be translated "drowning" - used also in Matthew 18:28. See also footnote for Luke 8:33.
 [6] (Mark 5:13) Luke 11:24-26
 [7] (Mark 5:23) εσχατως (eschatôs) - "at her last moment" - more literally, "last she is having," εσχατως εχει (eschatôs echei).
@@ -3400,7 +3400,7 @@ Footnotes to Mark 10 (Darwin Fish):
 [7] (Mark 10:14) ηγανακτησε (êganaktêse) - "indignant" - found only here and in Matthew 20:24; 21:15; 26:8; Mark 10:41; 14:4; Luke 13:14. The noun αγανακτησιν (aganaktêsin) is found only in 2 Corinthians 7:11.
 [8] (Mark 10:19) αποστερησης (aposterêsês) - "defraud" - found also in 1 Corinthians 6:7-8; 7:5; 1 Timothy 6:5 ("destitute" NKJV); James 5:4;
 [9] (Mark 10:23) χρηματα (chrêmata) - "riches" - found only here and in verse 24, Luke 18:24; Acts 4:37; 8:18, 20; 24:26, translated in Acts as "money."
-[10] (Mark 10:24) πεποιθοτας (pepoithotas) - "have confidence" - this is a common word, used e.g. in Act 18:4 (persuaded), Matthew 27:43 (trusted), Philippians 1:6 (being confident), Hebrews 13:17 (obey). Critical Text leaves out "have confidence in riches."
+[10] (Mark 10:24) πεποιθοτας (pepoithotas) - "have confidence" - this is a common word, used e.g. in Acts 18:4 (persuaded), Matthew 27:43 (trusted), Philippians 1:6 (being confident), Hebrews 13:17 (obey). Critical Text leaves out "have confidence in riches."
 [11] (Mark 10:25) τρυμαλιας (trumalias) - "hole" - found also only in Luke 18:25 (Majority and Received Text), and in the LXX, e.g. Jeremiah 13:4; 16:16.
 [12] (Mark 10:28) Received Text adds και (kai), "and."
 [13] (Mark 10:29) Critical Text leaves out "or wife."
@@ -3600,7 +3600,7 @@ Mark 13:16 And he who is in the field, let him not return to the things behind t
 Mark 13:17 But woe to those who have in the womb and to those nursing in those days!
 Mark 13:18 And pray that your flight be not in winter.
 Mark 13:19 For those days shall be tribulation such as has not been the like from the beginning of creation which God created until the now, nor shall ever be.
-Mark 13:20 And if the Lord did not shorten the days, all flesh would not be saved. But, because of the elect which he choose, he shortened[9] the days.
+Mark 13:20 And if the Lord did not shorten the days, all flesh would not be saved. But, because of the elect which he chose, he shortened[9] the days.
 Mark 13:21 And then if someone says to you, 'Behold, here is the Christ!' or 'Behold, there!' do not believe.
 Mark 13:22 For false Christs and false prophets will arise and give signs and wonders to mislead,[10] if possible, even the elect.
 Mark 13:23 But you see, behold, I have told you all things beforehand.”
@@ -3709,7 +3709,7 @@ Mark 14:50 And leaving him, they all fled.
 Mark 14:51 And a certain one, a youth, followed him having a linen cloth[26] thrown around the naked one.[27] And the young men seized him,
 Mark 14:52 but leaving the linen cloth, the naked one fled from them.
 
-Mark 14:53 And they lead Joshua to the chief priest, and all the chief priests and the elders and the scribes came together to him.
+Mark 14:53 And they led Joshua to the chief priest, and all the chief priests and the elders and the scribes came together to him.
 Mark 14:54 And Peter followed him from a distance until inside into the courtyard of the chief priest, and he was sitting together with the officers[28] and warming himself at the light.[29]
 Mark 14:55 And the chief priests and the whole council were seeking testimony against Joshua to put him to death, and were finding none.
 Mark 14:56 For many testified falsely against him, and the witnesses were not consistent.[30]
@@ -3773,7 +3773,7 @@ Footnotes to Mark 14 (Darwin Fish):
 [34] (Mark 14:68) προαυλιον (proaulion) - “forecourt” - this is basically the same word translated “courtyard” in verse 66 with the preposition “before” προ (pro) added to it.
 [35] (Mark 14:68) και αλεκτωρ εφωνησε (kai alektôr ephônêse) - “and a rooster made a noise” - found in the Majority and Received Texts. In the Critical Text it is in brackets. NAS leaves it out and footnotes, “Later mss. add *and a cock crowed*.”
 [36] (Mark 14:70) ομοιαζει (homoiazei) - “like it” - only found here. Critical Text does not have “and your speech is like it.”
-[37] (Mark 14:71) αναθεματιζειν (anathematizein) - “to curse” - found also only in Acts 23:12, 14, 21 (bound under an oath). In the LXX it is found e.g. in Numbers 21:2 (αναθεματιζιω αυτον και τας πολεις αυτου “I will devote it and its cities” [i.e. to destruction]), 3 (ανεθεματισεν αυτον, και τας πολεις αυτου και επεκαλεσαν το ονομα του τοπου εκεινου, Αναθεμα “he devoted him, and his cities [i.e. to destruction] and they called the name of that place, Anathama.” Here the LXX translates the Hebrew word חָרְמָה [chârmâh, see footnotes for Numbers 21:2-3; 14:45 & Exodus 22:20] as Αναθεμα [anathema] “Anathama.”). The noun akin to αναθεματιζειν is αναθεμα (anathema) “accursed” found in the NT in Acts 23:14 (“great oath” see Acts 23:14 and footnotes); Romans 9:3 (“accursed”); 1 Corinthians 12:3 (“accursed”); 16:22 (“accursed”); Galatians 1:8-9 (“accursed”). See also footnote for Matthew 26:74.
+[37] (Mark 14:71) αναθεματιζειν (anathematizein) - “to curse” - found also only in Acts 23:12, 14, 21 (bound under an oath). In the LXX it is found e.g. in Numbers 21:2 (αναθεματιζιω αυτον και τας πολεις αυτου “I will devote it and its cities” [i.e. to destruction]), 3 (ανεθεματισεν αυτον, και τας πολεις αυτου και επεκαλεσαν το ονομα του τοπου εκεινου, Αναθεμα “he devoted him, and his cities [i.e. to destruction] and they called the name of that place, Anathema.” Here the LXX translates the Hebrew word חָרְמָה [chârmâh, see footnotes for Numbers 21:2-3; 14:45 & Exodus 22:20] as Αναθεμα [anathema] “Anathema.”). The noun akin to αναθεματιζειν is αναθεμα (anathema) “accursed” found in the NT in Acts 23:14 (“great oath” see Acts 23:14 and footnotes); Romans 9:3 (“accursed”); 1 Corinthians 12:3 (“accursed”); 16:22 (“accursed”); Galatians 1:8-9 (“accursed”). See also footnote for Matthew 26:74.
 [38] (Mark 14:71) ομνυναι (omnunai) - “to swear” - found also only in Matthew 5:34, 36; 23:16, 18, 20-22; 26:74; Mark 6:23; Luke 1:73; Acts 2:30; Hebrews 3:11, 18; 4:3; 6:13, 16; 7:21; James 5:12; Revelation 10:6.
 [39] (Mark 14:72) δευτερου (deuterou) - “a **second** time” - found also in Matthew 21:30 (RT); 22:26, 39; 26:42; Mark 12:21, 31; Luke 12:38; 19:18; 20:30; John 3:4; 4:54; 9:24 (“again”); 21:16; Acts 7:13; 10:15; 11:9 (“again”); 12:10; 13:33; 1 Corinthians 12:28; 15:47; 2 Corinthians 1:15; 13:2; Titus 3:10; Hebrews 8:7; 9:3, 7, 28; 10:9; 2 Peter 3:1; Jude 5; Revelation 2:11; 4:7; 6:3 (2x); 8:8; 11:14; 14:8; 16:3; 19:3 (“again”); 20:6, 14; 21:8, 19. All translated “second” in NKJV unless otherwise noted.
 
@@ -3799,7 +3799,7 @@ Mark 15:13 And again they cried out, “Crucify Him!”
 Mark 15:14 And Pilate was saying to them, “For what bad did he do?” And they cried out even more, “Crucify him!”
 Mark 15:15 And Pilate, wanting to satisfy the crowd, released to them Barabbas, and delivered Joshua over, after flogging, to be crucified.
 
-Mark 15:16 And the soldiers lead him away into the courtyard, which is the Praetorium, and they called together the whole cohort.[5]
+Mark 15:16 And the soldiers led him away into the courtyard, which is the Praetorium, and they called together the whole cohort.[5]
 Mark 15:17 And they clothed him in purple, and twisting a thorny crown, they put it on him,
 Mark 15:18 and began to greet him, “Rejoice, king of the Jews!”
 Mark 15:19 And they were striking him on the head with a reed and spitting on him, and bowing the knee, they were worshiping him.
@@ -3815,7 +3815,7 @@ Mark 15:26 And the inscription of his written accusation was: THE KING OF THE JE
 Mark 15:27 And with him they crucify two robbers, one on the right and one on his left.
 Mark 15:28 And the writing was fulfilled which said, “And he was numbered with lawless ones.”[6]
 
-Mark 15:29 And those passing by were blaspheming him shaking their heads and saying, “Aha, he who destroying the temple and in three days build it,
+Mark 15:29 And those passing by were blaspheming him shaking their heads and saying, “Aha, he who is destroying the temple and in three days building it,
 Mark 15:30 save yourself and come down from the cross!”
 Mark 15:31 Likewise also, the chief priests ridiculing to one another with the scribes were saying, “Others he saved. Himself he is not able to save.
 Mark 15:32 The Christ the king of Israel, let him come down now from the cross, so that we might see and believe in him.” And those crucified with him were reviling him.
@@ -3933,7 +3933,7 @@ Web page: https://holygods.org/luke/1/
 
 Luke 1:1 Inasmuch as many have endeavored[3] to set in order a narrative concerning the things which have been fulfilled among us,[4]
 Luke 1:2 just as those who from the beginning were eyewitnesses and servants of the word[5] delivered them to us,
-Luke 1:3 it seemed good to me also, having accurately followed all from the beginning, to write to you an orderly account, most excellent Theophius,[6]
+Luke 1:3 it seemed good to me also, having accurately followed all from the beginning, to write to you an orderly account, most excellent Theophilus,[6]
 Luke 1:4 that you may know the certainty[7] of the words[8] you were taught.
 
 Luke 1:5 There was in the days of Herod,[9] the king of Judea, a certain priest with the name of Zacharias, of the division of Abijah.[10] And his wife was of the daughters of Aaron, and her name was Elizabeth.
@@ -4302,7 +4302,7 @@ Footnotes to Luke 3 (Darwin Fish):
 [35] (Luke 3:10) Even though John’s words were “harsh,” they responded very appropriately.
 [36] (Luke 3:11) χιτωνας (chitonas) - This word is also found, for example, in Matthew 10:10; Mark 6:9; Luke 9:3; John 19:23; Jude 23.
 [37] (Luke 3:11) John details practical godly living (see also Isaiah 58:7-9).
-[38] (Luke 3:12) Tax-collecters were seen as evil people (Matthew 5:46-47; 18:17). Yet, they are not beyond the salvation of God (e.g. Matthew 21:31-32; Luke 18:9-14; 19:1-9).
+[38] (Luke 3:12) Tax-collectors were seen as evil people (Matthew 5:46-47; 18:17). Yet, they are not beyond the salvation of God (e.g. Matthew 21:31-32; Luke 18:9-14; 19:1-9).
 [39] (Luke 3:12) ειπον (eipon) - 1st singular, RT and MT; CT has 3rd plural ειπαν (eipan). Because of the context here, CT appears to be the correct reading.
 [40] (Luke 3:14) διασεισητε (diaseisate) - used only here. KJV “violence;” NKJV “intimidate” with footnote, “Lit., *shake down* for money;” NAS “take money . . . by force;” NIV “extort money.”
 [41] (Luke 3:14) Hebrews 13:5
@@ -4339,7 +4339,7 @@ Footnotes to Luke 3 (Darwin Fish):
 === Luke 4 (Darwin Fish) ===
 Web page: https://holygods.org/luke/4/
 
-Luke 4:1 And Joshua, full of the Holy Spirit, returned from the Jordan and was lead by the Spirit into the wilderness
+Luke 4:1 And Joshua, full of the Holy Spirit, returned from the Jordan and was led by the Spirit into the wilderness
 Luke 4:2 for 40 days being tempted by the Devil.[1] And he did not eat anything during those 40 days, and when they were over, afterwards he was hungry.
 Luke 4:3 And the Devil said to him, “If you are son of the God, speak to this stone to become bread.”
 Luke 4:4 And Joshua answered him saying, “It is written, ‘Not by bread alone shall man live, but by every word[2] of God.’”
@@ -4349,7 +4349,7 @@ Luke 4:6 And the Devil said to him, “To you I will give all this authority and
 Luke 4:7 If you, therefore, worship[7] before me, all shall be yours.”
 Luke 4:8 Joshua answered him saying, “Get[8] behind me, Satan![9] It is written, ‘You shall worship the Lord your God, and him only shall you serve.’”[10]
 
-Luke 4:9 And he lead him into Jerusalem and set him upon the pinnacle of the temple and said to him, “If you are son[11] of God, throw yourself down from here.
+Luke 4:9 And he led him into Jerusalem and set him upon the pinnacle of the temple and said to him, “If you are son[11] of God, throw yourself down from here.
 Luke 4:10 For it is written that, ‘His messengers he shall command concerning you, to guard you,’
 Luke 4:11 and, ‘Upon their hands they shall carry you, lest you strike your foot against a stone.’”
 Luke 4:12 And Joshua answered saying to him, “It has been said, ‘You shall not test the Lord your God.’”
@@ -4522,7 +4522,7 @@ Luke 6:10 And looking around at all of them[8] he said to him, "Stretch out your
 Luke 6:11 But they were filled with folly,[9] and discussed with each other what they might do to Joshua.
 
 Luke 6:12 And it came to pass in those days that he went out to the mountain to pray, and he was through the night in the prayer of God.[10]
-Luke 6:13 And when day came, he called his disciples, and choose from them twelve, whom he also named apostles,
+Luke 6:13 And when day came, he called his disciples, and chose from them twelve, whom he also named apostles,
 Luke 6:14 Simon whom he also named Peter, Andrew his brother, James and John, Philip and Bartholomew,
 Luke 6:15 Matthew and Thomas, James that of Alphaeus, and Simon called Zealot,[11]
 Luke 6:16 Judah[12] of James, and Judah Iscariot, who also became a traitor.
@@ -4990,7 +4990,7 @@ Luke 10:39 And to this one[35] was a sister called Mary who also was sitting by 
 Luke 10:40 And Martha was distracted with much serving. And approaching she said, "Lord, is it no concern to you[36] that my sister was leaving behind only me to serve?[37] Therefore, speak to her that she might help me!"
 
 Luke 10:41 But answering Joshua said to her, "Martha, Martha, you are worried[38] and troubled about many things.
-Luke 10:42 But one is a need, and Mary choose the good part, which will not be taken from her."
+Luke 10:42 But one is a need, and Mary chose the good part, which will not be taken from her."
 
 Footnotes to Luke 10 (Darwin Fish):
 [1] (Luke 10:1) Critical Text adds [two].
@@ -5277,7 +5277,7 @@ Footnotes to Luke 12 (Darwin Fish):
 [15] (Luke 12:7) φοβεισθε (phobeisthe) - "do . . . be afraid" - present middle imperative - Be afraid of what? Being forgotten by God. God doesn't forget about the sparrows. He most certainly won't forget about you. He *is* a rewarder of those who diligently seek Him (Hebrews 11:6; Psalm 145:18-21).
 [16] (Luke 12:7) διαφερετε (diapherete) - "differ" - present active indicative second person plural - the basic idea of the word is to "carry through," "carry" from φερω (pheô) and "through," δια (dia). This word is found also in Matthew 6:26; 10:31; 12:12 ("value"); Mark 11:16 ("to carry"); Luke 12:24 ("value"); Acts 13:49 ("being spread"); 27:27 ("driven up and down"); Romans 2:18 ("excellent" NKJV, "essential" NAS); 1 Corinthians 15:41 ("differs"); Galatians 2:6 ("difference"); 4:1 ("differ"); Philippians 1:10 ("excellent" NKJV, NAS) NKJV. How does man differ? See Psalm 8:5-8; Ecclesiastes 3:21; Matthew 12:12 (see this translation).
 [17] (Luke 12:9) Like Matthew 7:23
-[18] (Luke 12:10) Authomatically? See Matthew 12:**31**-32 (e.g. Matthew 6:15).
+[18] (Luke 12:10) Automatically? See Matthew 12:**31**-32 (e.g. Matthew 6:15).
 [19] (Luke 12:11) μεριμνατε (merimnate) - "be concerned" - see footnote for Matthew 6:25.
 [20] (Luke 12:11) απολογησησθε (apologêsêsthe) - "you might answer" - found also in Luke 21:14; Acts 19:33; 24:10 ("answer" at end of verse); 25:8; 26:1-2 (answer), 24 (defense); Romans 2:15 (excusing); 2 Corinthians 12:19 (excuse). As can be seen from its usage, it is a word used in the context and sense of making a defense for oneself.
 [21] (Luke 12:12) e.g. Acts 4:1-20; 5:27-32
@@ -5327,7 +5327,7 @@ Footnotes to Luke 12 (Darwin Fish):
 [65] (Luke 12:36) Titus 2:13; 1 Corinthians 1:7; James 5:7-8
 [66] (Luke 12:36) γάμων (gamôn) “weddings” (plural) WYC; “marriage-feasts” YLT – see footnote for Matthew 22:2.
 [67] (Luke 12:37, Luke 12:38) δουλοι (douloi) - "slaves"
-[68] (Luke 12:37) γρηγορουντας (grêgorountas) - "awake" - found also in Matthew 24:42-43 (watch); 25:13 (watch); 26:38, 40-41 (watch); Mark 13:34-35 (watch), 37 (watch); 14:34 (watch), 37-38 (watch); Luke 12:39 (watched); Acts 20:31 (watch); 1 Corinthians 16:13 (watch); Colossians 4:2 (being vigilent); 1 Thessalonians 5:6 (watch), 10 (we wake); 1 Peter 5:8 (be vigilent); Revelation 3:2-3 (Be watchful); 16:15 (watches) NKJV. See also Mark 13:33-35 & footnotes.
+[68] (Luke 12:37) γρηγορουντας (grêgorountas) - "awake" - found also in Matthew 24:42-43 (watch); 25:13 (watch); 26:38, 40-41 (watch); Mark 13:34-35 (watch), 37 (watch); 14:34 (watch), 37-38 (watch); Luke 12:39 (watched); Acts 20:31 (watch); 1 Corinthians 16:13 (watch); Colossians 4:2 (being vigilant); 1 Thessalonians 5:6 (watch), 10 (we wake); 1 Peter 5:8 (be vigilant); Revelation 3:2-3 (Be watchful); 16:15 (watches) NKJV. See also Mark 13:33-35 & footnotes.
 [69] (Luke 12:37) αμην (amên) - "Truly"
 [70] (Luke 12:37) Even though - Luke 17:5-10 - yet, here we see God's graciousness.
 [71] (Luke 12:38) φυλακη (phulakê) - "watch" - this is a term used for a guard (e.g. Acts 12:10), for "prison" (e.g. Matthew 5:25; 14:3, 10; 18:30; 25:36, 39, 43-44), and for watches (times, hours) of the night (e.g. Matthew 14:25; 24:43 "hour" NKJV; Mark 6:48).
@@ -5347,7 +5347,7 @@ Footnotes to Luke 12 (Darwin Fish):
 [85] (Luke 12:45) Matthew 24:48 identifies the servant who says this as evil.
 [86] (Luke 12:45) παιδας (paidas) - "servants"
 [87] (Luke 12:46) See also Psalm 50:22; Proverbs 10:31-32; and Matthew 24:51.
-[88] (Luke 12:46) θησει (thêsei) - "make" - from τιθημι (tithêmi) - a verb variously translated depending on the context. It's basic idea is to put or place.
+[88] (Luke 12:46) θησει (thêsei) - "make" - from τιθημι (tithêmi) - a verb variously translated depending on the context. Its basic idea is to put or place.
 [89] (Luke 12:46) Revelation 21:8; same kind of warning found also in Matthew 24:45-51, except there with the hypocrites.
 [90] (Luke 12:48) There is a measure of ignorance in the wicked (see Romans 1:21; Ephesians 4:17-18), and will be judged accordingly (see also Romans 2:6-**12**-16).
 [91] (Luke 12:48) With much privilege comes much responsibility.
@@ -5425,7 +5425,7 @@ Footnotes to Luke 13 (Darwin Fish):
 [2] (Luke 13:4) οφειλεται (opheiletai) - "debtors" - plural noun - found also in Matthew 6:12 (debtors); 18:24 (who owed); Romans 1:14 (debtor); 8:12 (debtors); 15:27 (debtors); Galatians 5:3 (debtor) NKJV.
 [3] (Luke 13:6) αμπελωνι (ampelôni) - "vineyard"
 [4] (Luke 13:7) αμπελουργον (ampelourgon) - "vineyard worker" - only found here
-[5] (Luke 13:7) καταργει (katargei) - "waste" - found also in Romans 3:3 (without effect), 31 (make void); 4:14 (of no effect); 6:6 (done away with); 7:2 (released), 6 (delivered); 1 Corinthians 1:28 (to bring to nothing); 2:6 (are coming to nothing); 6:13 (destroy); 13:8 (2x, will fail, will vanish away); 10 (will be done away) -11 (put away); 15:24 (puts an end), 26 (destoyed); 2 Corinthians 3:7 (passing away), 11 (passing away), 13 (passing away) -14 (taken away); Galatians 3:17 (of no effect); 5:4 (estranged), 11 (ceased); Ephesians 2:15 (abolished); 2 Thessalonians 2:8 (destroy); 2 Timothy 1:10 (abolished); Hebrews 2:14 (destroy).
+[5] (Luke 13:7) καταργει (katargei) - "waste" - found also in Romans 3:3 (without effect), 31 (make void); 4:14 (of no effect); 6:6 (done away with); 7:2 (released), 6 (delivered); 1 Corinthians 1:28 (to bring to nothing); 2:6 (are coming to nothing); 6:13 (destroy); 13:8 (2x, will fail, will vanish away); 10 (will be done away) -11 (put away); 15:24 (puts an end), 26 (destroyed); 2 Corinthians 3:7 (passing away), 11 (passing away), 13 (passing away) -14 (taken away); Galatians 3:17 (of no effect); 5:4 (estranged), 11 (ceased); Ephesians 2:15 (abolished); 2 Thessalonians 2:8 (destroy); 2 Timothy 1:10 (abolished); Hebrews 2:14 (destroy).
 [6] (Luke 13:8) βαλω (balô) - throw - future active indicative
 [7] (Luke 13:8) κοπρια (kopria) – "manure" – found in the NT only here and in Luke 14:35. Found also in LXX in 2 Kings 9:37 & Jeremiah 25:33. See also footnotes for Philippians 3:8 and Leviticus 4:11.
 [8] (Luke 13:9) εκκοψεις (ekkopseis) - "cut it down" - aorist active imperative, may also be future active indicative "you shall cut it down." The Lord warns similarly in Luke 8:18; Hebrews 6:7-8; James 1:21-25.
@@ -5569,7 +5569,7 @@ Footnotes to Luke 15 (Darwin Fish):
 [8] (Luke 15:13) ζων ασωτως (zôn asôtôs) - "living loosely" - participle ζων (zôn) with the adverb ασωτως (asôtôs).
 [9] (Luke 15:16) κερατιων (keratiôn) - "pods" - only found here - KJV "husks" - According to BGAD (in extrabiblical Greek literature), and NKJV & NAS footnotes, this is "carob pods."
 [10] (Luke 15:17) μισθιοι (misthioi) - "employees" - This is the word for someone who is hired to be paid for work. μισθος (misthos) is "wage." μισθιος (misthios) is wage earner (i.e. an employee).
-[11] (Luke 15:17) λιμω (limô) - "famine" - same word as in verse 14, there spelled, λιμος (limos). It can also be translated "hunger" (e.g. 2 Corinthians 11:27). It's predominate context and usage in the NT is in the sense of "famine." See remaining passages, Matthew 24:7; Mark 13:8; Luke 4:25; 21:11; Acts 7:11; 11:28; Romans 8:35; Revelation 6:8; 18:8.
+[11] (Luke 15:17) λιμω (limô) - "famine" - same word as in verse 14, there spelled, λιμος (limos). It can also be translated "hunger" (e.g. 2 Corinthians 11:27). Its predominate context and usage in the NT is in the sense of "famine." See remaining passages, Matthew 24:7; Mark 13:8; Luke 4:25; 21:11; Acts 7:11; 11:28; Romans 8:35; Revelation 6:8; 18:8.
 [12] (Luke 15:20) κατεφιλησεν (katephilêsen) - "kissed" - found also only in Matthew 26:49; Mark 14:45; Luke 7:38, 45; Acts 20:37.
 [13] (Luke 15:25) συμφωνιας (sumphônias) - "music"
 [14] (Luke 15:27) υγιαινοντα (ugiainonta) - "healthy" - found also in Luke 5:31; 7:10; 1 Timothy 1:10; 6:3; 2 Timothy 1:13; 4:3; Titus 1:9, 13; 2:1-2; 3 John 2.
@@ -5854,7 +5854,7 @@ Footnotes to Luke 18 (Darwin Fish):
 [20] (Luke 18:14) Revelation 22:3-5
 [21] (Luke 18:15) βρεφη (brephê) - "infants" - found also in Luke 1:41, 44; 2:12, 16; Acts 7:19; 2 Timothy 3:15; 1 Peter 2:2.
 [22] (Luke 18:16) αυτα (auta) - "them" - neuter plural, matching τα βρεφη (ta brephê), "the infants," thus this refers to the infants. Joshua was calling the infants to himself.
-[23] (Luke 18:19) "No one is good" - Eccesiastes 7:20; 8:12-13
+[23] (Luke 18:19) "No one is good" - Ecclesiastes 7:20; 8:12-13
 [24] (Luke 18:24) Matthew 13:44-46; Hebrews 10:34; Mark 6:24
 [25] (Luke 18:24) Proverbs 13:8
 [26] (Luke 18:25) τρυμαλιας (trumalias) - "hole" - found also only in Mark 10:25, and in the LXX, e.g. Jeremiah 13:4; 16:16.
@@ -6228,7 +6228,7 @@ Luke 22:51 And Joshua answering said, “Permit even this.” And touching his e
 Luke 22:52 And Joshua said to those who came upon him, chief priests and captains of the temple and elders, “As upon a robber you have come out with swords and clubs?[22]
 Luke 22:53 When I was with you daily in the temple, you did not lay the hands upon me. But this is your hour and the authority[23] of the darkness.”[24]
 
-Luke 22:54 And arresting him, they lead away and brought him into the house of the chief priest. And Peter followed from a distance.
+Luke 22:54 And arresting him, they led away and brought him into the house of the chief priest. And Peter followed from a distance.
 Luke 22:55 And a fire being lit in the midst of the courtyard, they sat down together, and Peter was sitting in the midst of them.
 
 Luke 22:56 And a certain servant girl seeing him sitting at the light and looking intently at him, said, “This one was also with him.”
@@ -6244,7 +6244,7 @@ Luke 22:63 And the men who held Joshua mocked and beat him.
 Luke 22:64 And covering him, they were striking his face and asking him, saying, “Prophesy! Who is the one who struck you?”
 Luke 22:65 And many other things blaspheming they were saying unto him.
 
-Luke 22:66 And as it was day, the council of elders of the people, chief priest, and scribes, came together and lead him into their council, saying,
+Luke 22:66 And as it was day, the council of elders of the people, chief priest, and scribes, came together and led him into their council, saying,
 Luke 22:67 “If you are the Christ, tell us.” And he said to them, “If I tell you, you will by no means believe.
 Luke 22:68 And if I also ask, you will by no means answer or let me go.
 Luke 22:69 From the now, the son of the man will be sitting at the right of the power of God.”
@@ -6282,7 +6282,7 @@ Footnotes to Luke 22 (Darwin Fish):
 === Luke 23 (Darwin Fish) ===
 Web page: https://holygods.org/luke/23/
 
-Luke 23:1 And the whole multitude of them arising, lead him unto Pilate.
+Luke 23:1 And the whole multitude of them arising, led him unto Pilate.
 Luke 23:2 And they began to accuse him, saying, “We found this one misleading the[1] nation and forbidding to give taxes to Caesar, saying he himself is Christ, a king.”
 
 Luke 23:3 And Pilate asked him, saying, “Are you the king of the Jews?” And he answering him said, “You say.”
@@ -6313,7 +6313,7 @@ Luke 23:23 But they were insisting with loud voices, demanding he be crucified. 
 Luke 23:24 And Pilate determined it to be their request.
 Luke 23:25 And he released the one who for rebellion and murder had been thrown into the prison, whom they were requesting, and delivered Joshua to their will.
 
-Luke 23:26 And as they lead him away, taking hold of a certain Simon of Cyrene, coming from a field, they put upon him the cross to bear behind Joshua.
+Luke 23:26 And as they led him away, taking hold of a certain Simon of Cyrene, coming from a field, they put upon him the cross to bear behind Joshua.
 Luke 23:27 And a great multitude of the people followed him, and women who were also mourning and lamenting him.
 Luke 23:28 But Joshua turning to them said, “Daughters of Jerusalem, do not weep for me, but weep for yourselves and for your children.[7]
 Luke 23:29 For behold, the days are coming in which they will say, 'Blessed are the sterile[8] and wombs that never bore and breasts[9] that never nursed.'[10]
@@ -6442,7 +6442,7 @@ Luke 24:47 and upon his name repentance and forgiveness of sins might be preache
 Luke 24:48 And you are witnesses of these things.
 Luke 24:49 And behold, I send the promise of my father upon you, and you shall stay in the city of Jerusalem[28] until which you are clothed with power out of high.”[29]
 
-Luke 24:50 And he lead them outside until unto Bethany, and lifting up his hands, he blessed them.
+Luke 24:50 And he led them outside until unto Bethany, and lifting up his hands, he blessed them.
 Luke 24:51 And it happened, when he blessed them, he parted from and carried up into the heaven.
 Luke 24:52 And worshipping him, they returned unto Jerusalem with great joy,
 Luke 24:53 and were through all[30] in the temple praising and blessing God. Amen.
@@ -6633,7 +6633,7 @@ John 2:3 And when they ran out of wine, Joshua’s mother said to him, “They h
 John 2:4 Joshua said to her, “What is it to me and you, woman?[1] My hour has not yet come.”
 John 2:5 His mother said to the servants, “Do whatever he says to you.”
 
-John 2:6 Now there were there six stone waterpots set according to the purification of the Jews, containing between two or three metratas.[2]
+John 2:6 Now there were there six stone waterpots set according to the purification of the Jews, containing between two or three metretas.[2]
 John 2:7 Joshua said to them, “Fill the waterpots with water.” And they filled them to the brim.
 John 2:8 And he said to them, “Draw some out now, and bring it to the head waiter.” And they brought it.
 
@@ -6645,7 +6645,7 @@ John 2:12 After this, he went down to Capernaum,[4] he and his mother and his br
 
 John 2:13 And the passover of the Jews drew near, and Joshua went up to Jerusalem.
 John 2:14 And he found in the temple those who sold oxen and sheep and doves, and money-changers sitting.[5]
-John 2:15 And he made a whip out of ropes,[6] and drove all out of the temple, with the sheep and the oxen, and he poured out the money-changers money, and overturned the tables.[7]
+John 2:15 And he made a whip out of ropes,[6] and drove all out of the temple, with the sheep and the oxen, and he poured out the money-changers’ money, and overturned the tables.[7]
 John 2:16 And to those selling the doves he said, “Take these things away from here! Do not make my father’s house a house of merchandise!”
 John 2:17 And his disciples remembered that it is written, “The zeal[8] for your house will consume[9] me.”
 
@@ -6662,7 +6662,7 @@ John 2:25 and because he had no need that anyone should testify concerning the m
 Footnotes to John 2 (Darwin Fish):
 [1] (John 2:4) τι εμοι και σοι γυναι (ti emoi kai soi gunai) - more literally, “What to me and to you, woman.” See footnote for Matthew 27:4.
 [2] (John 2:6) μετρητας (metrêtas) - a liquid measure equivalent to about 9 gallons (according to Bauer, p. 514). Thus, two or three is 18 or 27 gallons. KJV translates “firkins” which, according to Webster, a firkin is about 1/4 barrel.
-[3] (John 2:10) μεθυσθωσιν (methusthôsin) - “have become drunk” (from μεθυσκομαι, *to become intoxicated*) - KJV translates “have drunk well,” NKJV “have well drunk,” NAS “have drunk freely” with footnote, “Or, *have become drunk*,” NIV “have had too much to drink.” The Greek word used here means to become intoxicated. It is found also in Luke 12:45 (“be drunk”); Ephesians 5:18; 1 Thessalonians 5:7 (“get drunk”); Revelation 17:2. Some (e.g. Moulton, *Concordance To The Greek New Testament*, p. 622) claim this word is from μεθυω (methuo) “be drunk,” which is also found in Matthew 24:49 (“the drunkards”); Acts 2:15; 1 Corinthians 11:21; 1 Thessalonians 5:7 (“are drunk”); Revelation 17:2 (according to Mounton) and Revelation 17:6. The Greek noun for “drunkard” is μεθυσος (methusos) and it is found in 1 Corinthians 5:11 and 6:10. The Greek word for simply drinking (not getting drunk necessarily) is πινω (pino). It is used, for example, in Matthew 6:25-26 for simply drinking, and Romans 14:21 for drinking wine, but there the context is not intoxication. In Matthew 24:49 it *is* used in the context of drinking with drunkards (i.e. getting drunk). It looks like Joshua was applying Proverbs 31:6-7.
+[3] (John 2:10) μεθυσθωσιν (methusthôsin) - “have become drunk” (from μεθυσκομαι, *to become intoxicated*) - KJV translates “have drunk well,” NKJV “have well drunk,” NAS “have drunk freely” with footnote, “Or, *have become drunk*,” NIV “have had too much to drink.” The Greek word used here means to become intoxicated. It is found also in Luke 12:45 (“be drunk”); Ephesians 5:18; 1 Thessalonians 5:7 (“get drunk”); Revelation 17:2. Some (e.g. Moulton, *Concordance To The Greek New Testament*, p. 622) claim this word is from μεθυω (methuo) “be drunk,” which is also found in Matthew 24:49 (“the drunkards”); Acts 2:15; 1 Corinthians 11:21; 1 Thessalonians 5:7 (“are drunk”); Revelation 17:2 (according to Moulton) and Revelation 17:6. The Greek noun for “drunkard” is μεθυσος (methusos) and it is found in 1 Corinthians 5:11 and 6:10. The Greek word for simply drinking (not getting drunk necessarily) is πινω (pino). It is used, for example, in Matthew 6:25-26 for simply drinking, and Romans 14:21 for drinking wine, but there the context is not intoxication. In Matthew 24:49 it *is* used in the context of drinking with drunkards (i.e. getting drunk). It looks like Joshua was applying Proverbs 31:6-7.
 [4] (John 2:12) A city in Galilee (Luke 4:31)
 [5] (John 2:14) καθημενους (kathêmenous) - “sitting” (KJV) - NKJV “doing business” with footnote, “Lit. sitting.”
 [6] (John 2:15) σχοινιων (schoinion) - “ropes” (or “cords” NKJV) - found one other place, Acts 27:32. With the making of the whip, this was obviously premeditated.
@@ -6807,7 +6807,7 @@ John 4:17 The woman answered and said, “I have no husband.” Joshua said to h
 John 4:18 for you have had five husbands, and the one you have now is not your husband. This you have spoken truly.”
 
 John 4:19 The woman said to him, “Sir, I perceive that you are a prophet.
-John 4:20 Our fathers worship on this mountain, and you[20] say that in Jerusalm is the place where one must worship.”[21]
+John 4:20 Our fathers worshiped on this mountain, and you[20] say that in Jerusalem is the place where one must worship.”[21]
 
 John 4:21 Joshua said to her, “Woman, believe me that the hour is coming when neither on this mountain nor in Jerusalem you will worship[22] the father.
 John 4:22 You worship what you do not know.[23] We worship what we know, for the salvation is from the Jews.[24]
@@ -6873,7 +6873,7 @@ Footnotes to John 4 (Darwin Fish):
 [18] (John 4:14) ου μη διψηση εις τον αιωνα (ou mê dipsêsê eis ton aiôna) - “will not thirst forever”
 [19] (John 4:14) αλλομενου (allomenou) - “springing up” - can also be translated “bubbling up” or “welling up.” This word is found also in Acts 3:8 and 14:10. For the concept Christ is speaking of, see also John 7:37-39.
 [20] (John 4:20) υμεις (umeis) - “you” plural
-[21] (John 4:20) According to the law, Jerusalem was the place one ought to worship (that is, sacrifice inparticular). See Deuteronomy 12:2-14; 14:22-26; 16:5-6. See also Joshua 22:10-29.
+[21] (John 4:20) According to the law, Jerusalem was the place one ought to worship (that is, sacrifice in particular). See Deuteronomy 12:2-14; 14:22-26; 16:5-6. See also Joshua 22:10-29.
 [22] (John 4:21) προσκυνησετε (proskunêsete) - “you [plural] will worship”
 [23] (John 4:22) Speaking in the plural “you,” Joshua here indicates the Samaritans did not know God.
 [24] (John 4:22) The salvation is from the Jews. See Psalm 147:19-20; Romans 11; Ephesians 2:11-13. See also Philippians 3:2-3 (“we are the circumcision”). What matters is being a true Jew (Romans 2:28-29; Galatians 3:6-9). See also 2 Corinthians 1:20, “all the promises of God in Him are yes.”
@@ -6916,7 +6916,7 @@ John 5:11 He answered them, “The one who made me well, he said to me, ‘Take 
 John 5:12 They therefore asked him, “Who is the man who said to you, ‘Take up your bed and walk?’”
 John 5:13 But the one who was cured did not know who he was, for Joshua withdrew, a crowd being in the place.
 
-John 5:14 After these thing Joshua found him in the temple and said to him, “Look, you have been made well. No longer sin,[4] lest a worse thing[5] happen to you.”[6]
+John 5:14 After these things Joshua found him in the temple and said to him, “Look, you have been made well. No longer sin,[4] lest a worse thing[5] happen to you.”[6]
 John 5:15 The man departed and told the Jews that Joshua is the one who made him well.
 John 5:16 And because of this, the Jews were persecuting Joshua, and sought to kill him, because he did these things on the Sabbath.
 
@@ -7102,7 +7102,7 @@ Footnotes to John 6 (Darwin Fish):
 [24] (John 6:63) See footnote for John 6:35.
 [25] (John 6:70) John 12:6, yet, Matthew 10:1-4!
 [26] (John 6:71) Ἰούδαν (ioudan) - “Judah” - typically translated “Judas” - see footnote for Matthew 1:2.
-[27] (John 6:71) ισκαριωτην (iskariôtên) - “Iscariot” - Critical Text has ισκαριωτου (iskariôtou), which would make it, “of Simon of Iscariot.” Some manuscripts (א [Sinaiticus], Θ [Tiflis: Koridethi], f13 [a family of manuscipts, 13, 69, 124, 174, 230, 346, 543, 788, 826, 828, 983, 1689]) have απο καρυωτου (apo karuôtou) apparently meaning “from Kerioth.” Thus, “Iscariot” looks as if it is from אִישׁ קְרִיּוֹת ('iysh qeriyyot) “man of Kerioth.” אִישׁ ('iysh) is “man” in Hebrew and קְרִיּוֹת (qeriyyot) literally means “cities” and is translated that way e.g. in Amos 2:2, πολεων (poleôn), in the LXX. Moreover, in the Septuagint (LXX), Jeremiah 48:24, 41 (LXX 31:24, 41) has καρυωθ (karuôth) for “Kerioth” (NKJV), which is similar to the “Iscariot,” ισκαριωθ (iskariôth), found in the Critical Text in Mark 3:19; 14:10; and Luke 6:16. See also footnote for John 13:26.
+[27] (John 6:71) ισκαριωτην (iskariôtên) - “Iscariot” - Critical Text has ισκαριωτου (iskariôtou), which would make it, “of Simon of Iscariot.” Some manuscripts (א [Sinaiticus], Θ [Tiflis: Koridethi], f13 [a family of manuscripts, 13, 69, 124, 174, 230, 346, 543, 788, 826, 828, 983, 1689]) have απο καρυωτου (apo karuôtou) apparently meaning “from Kerioth.” Thus, “Iscariot” looks as if it is from אִישׁ קְרִיּוֹת ('iysh qeriyyot) “man of Kerioth.” אִישׁ ('iysh) is “man” in Hebrew and קְרִיּוֹת (qeriyyot) literally means “cities” and is translated that way e.g. in Amos 2:2, πολεων (poleôn), in the LXX. Moreover, in the Septuagint (LXX), Jeremiah 48:24, 41 (LXX 31:24, 41) has καρυωθ (karuôth) for “Kerioth” (NKJV), which is similar to the “Iscariot,” ισκαριωθ (iskariôth), found in the Critical Text in Mark 3:19; 14:10; and Luke 6:16. See also footnote for John 13:26.
 
 === John 7 (Darwin Fish) ===
 Web page: https://holygods.org/john/7/
@@ -7115,15 +7115,15 @@ John 7:5 For not even his brothers were believing in him.
 
 John 7:6 Therefore, Joshua said to them, “My time is not present, but your time is always ready.[3]
 John 7:7 The world is not able[4] to hate you,[5] but it hates me; because I testify about it that its works are evil.[6]
-John 7:8 You go down to this feast. I am not yet[7] going down to this feast, because my time has not yet been fulfilled.”
+John 7:8 You go up to this feast. I am not yet[7] going up to this feast, because my time has not yet been fulfilled.”
 John 7:9 After he said these things to them, he remained in Galilee.
 
-John 7:10 But when his brothers went down, then he also went down to the feast, not publicly, but as in secret.[8]
+John 7:10 But when his brothers went up, then he also went up to the feast, not publicly, but as in secret.[8]
 John 7:11 Then the Jews were seeking him at the feast and were saying, “Where is he?”
 John 7:12 And there was much complaining about him in the crowds. Some were saying, “He is good.” Others were saying, “No, but he deceives the crowd.”[9]
 John 7:13 Yet, no one spoke openly about him because of the fear of the Jews.
 
-John 7:14 Now in the middle of the feast, Joshua went down to the feast and taught.
+John 7:14 Now in the middle of the feast, Joshua went up into the temple and taught.
 John 7:15 And the Jews were amazed saying, “How does he know letters, not having been educated?”[10]
 
 John 7:16 Therefore, Joshua answered them and said, “My doctrine is not mine but the one who sent me.[11]
@@ -7156,7 +7156,7 @@ John 7:36 What is this word which he said, “You shall seek me and not find,[22
 
 John 7:37 And on the last day of the great feast Joshua stood and cried out saying, “If anyone thirsts,[23] let him come to me and drink.
 John 7:38 He who believes in me, as the writing said, out of his belly[24] shall flow rivers of living water.”
-John 7:39 And this he said about the Spirit, which those who believing in him would receive, for the Holy Spirit was not yet,[25] because Joshua was not yet glorified.[26]
+John 7:39 And this he said about the Spirit, which those believing in him would receive, for the Holy Spirit was not yet,[25] because Joshua was not yet glorified.[26]
 
 John 7:40 Therefore, many out of the crowd when they heard the word[27] were saying, “This is truly the prophet.”
 John 7:41 Others were saying, “ This is the Christ.” Others were saying,[28] “For the Christ does not[29] come out of Galilee, does he?[30]
@@ -7607,7 +7607,7 @@ John 11:51 And this he did not say from himself,[38] but being chief priest that
 John 11:52 and not for the nation only, but so that the children of God who are scattered might be gathered into one.[40]
 John 11:53 Therefore, from that day they plotted so that they might kill him.
 
-John 11:54 Therefore, Joshua no longer walked publicly among the Jews, but went from there into the area[41] near the wilderness, into a city called Ephriam. And there he was staying with his disciples.
+John 11:54 Therefore, Joshua no longer walked publicly among the Jews, but went from there into the area[41] near the wilderness, into a city called Ephraim. And there he was staying with his disciples.
 
 John 11:55 And it was near the Passover of the Jews, and many out of the area[42] went up into Jerusalem before the Passover, in order to purify[43] themselves.
 John 11:56 Then they were seeking Joshua and speaking with one another standing in the temple, "What do you think - that he will by no means come to the feast?"
@@ -7670,7 +7670,7 @@ John 12:5 “Why was this fragrant oil not sold for three hundred denarii and gi
 John 12:6 And this he said not because he cared about the poor, but because he was a thief; and he had the money box[5] and was taking the things put in.
 
 John 12:7 Then Joshua said, “Leave her. For the day of my burial she has kept this.
-John 12:8 For the poor you you always have with you, but me you do not always have.”
+John 12:8 For the poor you always have with you, but me you do not always have.”
 
 John 12:9 Then, a crowd, many of the Jews, that were there, came also, not because of Joshua only, but in order to see Lazarus also, whom he raised from the dead.
 John 12:10 But the chief priests plotted to also kill Lazarus,
@@ -7693,7 +7693,7 @@ John 12:22 Philip goes and speaks to Andrew, and in turn, Andrew and Philip spea
 
 John 12:23 And Joshua answered them, saying, “The hour has come that the son of the man might be glorified.
 John 12:24 Truly, truly, I say to you, if the grain of wheat does not, falling into the ground, die, it remains alone. But if it dies, it bears much fruit.
-John 12:25 He who loves his soul shall loose it, and he who hates his soul in this world will keep it unto eternal life.
+John 12:25 He who loves his soul shall lose it, and he who hates his soul in this world will keep it unto eternal life.
 John 12:26 If someone serves me, let him follow me, and where I am, there my servant shall be. And if someone serves me, the father will honor him.”
 
 John 12:27 Now my soul has been troubled,[14] and what should I say? 'Father, save me from this hour?' But because of this I came into this hour.
@@ -7774,10 +7774,10 @@ Footnotes to John 12 (Darwin Fish):
 Web page: https://holygods.org/john/13/
 
 John 13:1 And before the feast of the Passover,[1] Joshua knowing that his hour had come, that he should pass[2] out of this world to the father, loving his own who are in the world, unto the end he loved them.
-John 13:2 And supper being over, the devil[3] already having thrown into the heart of Judah, of Simon, Iscarot, that he might betray him,
+John 13:2 And supper being over, the devil[3] already having thrown into the heart of Judah, of Simon, Iscariot, that he might betray him,
 John 13:3 Joshua knowing that the father had given all things to him, into the hands, and that he came from God and is going to God,
 John 13:4 arose from the supper and setting aside the garments, and taking a towel, girded himself.
-John 13:5 Then he throws water into the wash basin[4] and began to wash[5] the disciples feet and to wipe with the towel with which he was girded.
+John 13:5 Then he throws water into the wash basin[4] and began to wash[5] the disciples' feet and to wipe with the towel with which he was girded.
 
 John 13:6 Then he comes to Simon Peter, and that one says to him, “Lord, you wash my feet?”
 John 13:7 Joshua answered and said to him, “What I do you do not know now, but you shall know after these things.”
@@ -7792,7 +7792,7 @@ John 13:14 If therefore, I washed your feet, the Lord and the teacher, you also 
 John 13:15 For I have given you an example,[12] so that just as I did to you, so you should do.[13]
 John 13:16 Truly truly I say to you, the slave is not greater than his lord, nor is the one sent greater than the one who sent him.
 John 13:17 If you know these things, blessed are you if you do them.
-John 13:18 I do not speak concerning all of you. I know whom I choose, but so that the writings might be fulfilled, 'The one who eats bread with me, lifted his heel[14] against me.'
+John 13:18 I do not speak concerning all of you. I know whom I chose, but so that the writings might be fulfilled, 'The one who eats bread with me, lifted his heel[14] against me.'
 John 13:19 For now I speak to you before it is to be, so that when it is, you might believe that I am.[15]
 John 13:20 Truly truly I say to you, the one who receives whomever I sent, receives me.[16] And the one who receives me, receives the one who sent me.”
 
@@ -7915,7 +7915,7 @@ Web page: https://holygods.org/john/15/
 
 John 15:1 “I am the true vine, and my father is the farmer.[1]
 John 15:2 Every branch in me not bearing fruit, he takes it away. And everyone bearing the fruit, he prunes[2] it that it might bear more fruit.
-John 15:3 Already you are clean[3] because of the word which I have spoke to you.
+John 15:3 Already you are clean[3] because of the word which I have spoken to you.
 John 15:4 Remain in me, and I in you. Just as the branch is not able to bear fruit from itself, if it does not remain in the vine, so neither are you if you do not remain in me.
 John 15:5 I am the vine. You are the branches. He who remains in me and I in him, this one bears much fruit, for apart from me, you are not able to do anything.
 John 15:6 If someone does not remain in me, he is thrown outside as the branch and dried up,[4] and they gather them and throw them into the fire, and they are being burned.[5]
@@ -7933,7 +7933,7 @@ John 15:16 You did not choose me, but I chose you and appointed you that you mig
 John 15:17 These things I command you, that you love one another.”
 
 John 15:18 “If the world hates you, you know that it has hated me before[9] you.
-John 15:19 If you were out of the world, the world would love it's own. But because you are not out of the world, but I chose you out of the world, because of this the world hates you.
+John 15:19 If you were out of the world, the world would love its own. But because you are not out of the world, but I chose you out of the world, because of this the world hates you.
 John 15:20 Remember the word which I said to you, 'The slave is not greater than his lord.' If they persecuted me, they will also persecute you. If they kept my word, they will also keep yours.[10]
 John 15:21 But all these things they do to you because of my name, for they do not know the one who sent me.
 John 15:22 If I did not come and speak to them, they would not have sin,[11] but now an excuse they do not have for their sin.
@@ -8073,7 +8073,7 @@ John 18:10 Simon Peter, therefore, having a sword, drew it and struck the slave 
 John 18:11 Joshua said, therefore, to Peter, “Throw your sword into the sheath. The cup which my father has given me, might I by no means drink it?”
 
 John 18:12 Therefore, the cohort and the commander of a thousand[8] and the officers of the Jews arrested Joshua and bound him.
-John 18:13 And they lead him away to Annas first, for he was father-in-law of Caiaphas who was chief priest that year.
+John 18:13 And they led him away to Annas first, for he was father-in-law of Caiaphas who was chief priest that year.
 John 18:14 And Caiaphas was the one who advised the Jews that it was advantageous for one man to perish for the people.
 
 John 18:15 And Simon Peter followed Joshua, and the other disciple. And that disciple was known to the chief priest and went with Joshua into the courtyard of the chief priest.
@@ -8158,7 +8158,7 @@ John 19:12 (continued) But the Jews cried out saying, “If you release this one
 John 19:13 Therefore, Pilate hearing this word, brought out Joshua and sat upon the judgment seat[2] in a place called pavement, but in Hebrew, Gabbatha.[3]
 John 19:14 And it was the preparation of the Passover, and about the sixth hour.[4] And he says to the Jews, “Behold, your king!”
 John 19:15 And they cried out, “Away, away! Crucify him!” Pilate says to them, “Shall I crucify your king?” The chief priests answered, “We do not have a king except Caesar!”
-John 19:16 Then, therefore, he delivered him to them, that he might be crucified. And they took Joshua and lead away.
+John 19:16 Then, therefore, he delivered him to them, that he might be crucified. And they took Joshua and led away.
 
 John 19:17 And bearing his cross, he went out unto a place[5] called, “Place of a Skull,” which is called in Hebrew, “Golgotha,”
 John 19:18 where they crucified him, and with him two others, from here and from here,[6] and Joshua in the middle.
@@ -8249,7 +8249,7 @@ John 20:16 (continued) That one, turning, says to him, “Rabboni!” (which is 
 John 20:17 Joshua says to her, “Do not touch[5] me, for I have not yet ascended to my father, but go to my brethren and say to them, 'I ascend to my father and your father, and my God and your God.'”
 John 20:18 Mary the Magdalene comes announcing to the disciples that she saw the Lord, and he said these things to her.
 
-John 20:19 Then being late, on that day on the one from the sabbaths, and the doors being closed where the disciples were gathered together because of the fear of the Jews, Joshua came and stood into the midst and says to the them, “Peace to you.”
+John 20:19 Then being late, on that day on the one from the sabbaths, and the doors being closed where the disciples were gathered together because of the fear of the Jews, Joshua came and stood into the midst and says to them, “Peace to you.”
 John 20:20 And this one speaking showed to them his hands and side. Then the disciples rejoiced seeing the Lord.
 John 20:21 Then Joshua said to them again, “Peace to you. Just as my father sent me, so I send you.”
 John 20:22 And this one speaking breathed on[6] and says to them, “Receive the holy spirit.
@@ -8401,7 +8401,7 @@ Acts 1:21 “Therefore, it is necessary, of those who came with us of the men in
 Acts 1:22 beginning from the immersion of John until the day when he was taken up from us, one of these to be a witness of his resurrection with us.”
 Acts 1:23 And they presented two, Joseph the one called Barsabas,[40] who was surnamed Justus,[41] and Matthias.[42]
 
-Acts 1:24 And praying they said, “You Lord, heart knower[43] of all, appoint[44] one whom you choose out of these two
+Acts 1:24 And praying they said, “You Lord, heart knower[43] of all, appoint[44] one whom you chose out of these two
 Acts 1:25 to take the lot[45] of this service and apostleship[46] from which Judah transgressed to go unto his own place.”
 Acts 1:26 And they gave their lots, and the lot fell upon Matthias, and he was numbered with the eleven apostles.
 
@@ -8621,7 +8621,7 @@ Acts 3:12 (continued) Men, Israelis,[4] why do you marvel at this? Or, why do yo
 Acts 3:12 (continued) if by our own power or godliness made this one to walk?
 Acts 3:13 The God of
 
-Acts 3:13 (continued) Abraham and Issac and Jacob, the God of our fathers, glorified his servant
+Acts 3:13 (continued) Abraham and Isaac and Jacob, the God of our fathers, glorified his servant
 
 Acts 3:13 (continued) Joshua, whom you indeed[5] delivered up and denied him[6] in the face of Pilate
 
@@ -8844,7 +8844,7 @@ Footnotes to Acts 5 (Darwin Fish):
 [24] (Acts 5:32) ἔδωκεν (edôken) - “gave” - aorist indicative
 [25] (Acts 5:32) John 7:39 says, “those believing in him would receive” the Holy Spirit.
 [26] (Acts 5:33) διεπρίοντο (dieprionto) - “cut through” - KJV “cut to the heart”; NAS “cut to the quick”; NKJV “furious” - more literally, “cut through” - a compound verb, first part “διε” (die) from διὰ (dia) = “through” and “πρίοντο” (prionto) from πρίζω (prizô) “cut” or “saw” (i.e. in two) e.g. Hebrews 11:37 (ἐπρίσθησαν [epristhêsan] “sawn in two” NKJV, NAS; “sawn asunder” KJV). Found also only in Acts 7:54 διεπρίοντο ταῖς καρδίαις αὐτῶν (diepriovto tais kardiais autôn) “cut to the heart.” In Acts 7:54 NAS has “cut to the quick,” but “heart” (καρδίαις [kardiais]) is indeed there in the Greek. In Acts 5:33 there is no “heart” in the Greek.
-[27] (Acts 5:34) See also Act 22:3; Numbers 10:23.
+[27] (Acts 5:34) See also Acts 22:3; Numbers 10:23.
 [28] (Acts 5:35) Ανδρες (andres) - “Men” - vocative case
 [29] (Acts 5:35) Ἰσραηλῖται (Israêlitai) - “Israelis” - vocative case – see footnote for John 1:47.
 [30] (Acts 5:36) Πρὸ γὰρ τούτων τῶν ἡμερῶν (Pro gar toutôn tôn hêmerôn) - “For before these days” (KJV); “For some time ago” (NKJV, NAS). It is more literally, “For before these days.”
@@ -8998,7 +8998,7 @@ Footnotes to Acts 7 (Darwin Fish):
 [22] (Acts 7:28) Μὴ (Mê) - “don't” - the question is asked in the negative, e.g. see NAS.
 [23] (Acts 7:29) Μαδιάμ (Madiam) – “Midian” - only here.
 [24] (Acts 7:30) See Exodus 3.
-[25] (Acts 7:31) ὅραμα (horama) - “vision” - NKJV, KJV, NAS “sight” - everywhere else in NKJV “vision.” See Matthew 17:9; 7:31; 9:10, 12; 10:3, 17, 19; 11:5; 12:9; 16:9-10; 18:9.
+[25] (Acts 7:31) ὅραμα (horama) - “vision” - NKJV, KJV, NAS “sight” - everywhere else in NKJV “vision.” See Matthew 17:9; Acts 7:31; 9:10, 12; 10:3, 17, 19; 11:5; 12:9; 16:9-10; 18:9.
 [26] (Acts 7:32) Joshua revealed that this statement reveals these men were all physically resurrected already. See Matthew 22:23-34; Mark 12:18-27; Luke 20:27-38.
 [27] (Acts 7:32) See Exodus 3:6. Some of the ancients understood there was danger in seeing God. See Genesis 32:30; Exodus 33:20; Deuteronomy 4:32-33; Judges 6:22-23; 13:19-22; Isaiah 6:5.
 [28] (Acts 7:33) This same statement is found in Joshua 5:13-15.
@@ -9054,7 +9054,7 @@ Acts 8:15 Who, going down, prayed for them, that they might receive the holy spi
 Acts 8:16 For it had not yet fallen upon any of them, but they had only been immersed into the name of the Lord Joshua.
 Acts 8:17 Then they laid the hands upon them and were receiving holy spirit.[8]
 
-Acts 8:18 And Simon seeing that through the laying on of the apostles hands the holy spirit was given, offered them money,[9]
+Acts 8:18 And Simon seeing that through the laying on of the apostles' hands the holy spirit was given, offered them money,[9]
 Acts 8:19 saying, “Give me also this authority, so that to whom I lay hands upon might receive holy spirit.”
 Acts 8:20 And Peter said to him, “Your silver[10] be with you unto destruction,[11] because you thought the gift of God was to be obtained through money.
 Acts 8:21 You have no part nor portion in this matter, for your heart is not right before the God.
@@ -9069,7 +9069,7 @@ Acts 8:28 and was returning. And sitting upon his chariot, and[14] he was readin
 Acts 8:29 And the spirit said to Philip, “Go and join this chariot.”
 Acts 8:30 And Philip running, heard him reading the prophet Isaiah, and said, “Do you indeed know what you are reading?”
 Acts 8:31 And he said, “For how can I, since there is not someone leading me?” And he urged Philip coming up to sit with him.
-Acts 8:32 And the passage of the writing that he was reading was this: “As a sheep lead to slaughter and as a lamb before his shearer is silent, so he did not open his mouth.[15]
+Acts 8:32 And the passage of the writing that he was reading was this: “As a sheep led to slaughter and as a lamb before his shearer is silent, so he did not open his mouth.[15]
 Acts 8:33 In his humiliation his justice was taken away,[16] and who will declare his generation? For his life is taken away[17] from the earth.”[18]
 Acts 8:34 And the eunuch answering said to Philip, “I ask you, about whom is the prophet saying this? About himself, or about some other?”
 Acts 8:35 And Philip opening his mouth and beginning from this writing, preached good news to him, the Joshua.
@@ -9114,7 +9114,7 @@ Acts 9:4 And falling upon the ground, he heard a voice saying to him, “Saul, S
 Acts 9:5 And he said, “Who are you, Lord?” And the Lord said, “I am Joshua, whom you are persecuting, hard for you to kick at goads.[4]
 Acts 9:6 But, arise and go into the city, and it will be told you what you must do.”[5]
 Acts 9:7 And the men who were traveling with him stood speechless, hearing indeed the voice[6] and seeing[7] no one.
-Acts 9:8 And the Saul arose from the ground, and opening his eyes he saw nothing. And being lead by the hand, they brought him into Damascus.
+Acts 9:8 And the Saul arose from the ground, and opening his eyes he saw nothing. And being led by the hand, they brought him into Damascus.
 
 Acts 9:9 And he was three days not seeing, and he did not eat nor drink.
 Acts 9:10 And there was a certain disciple in Damascus named Ananias,[8] and the Lord said to him in a vision, “Ananias.” And he said, “Behold I, Lord.”
@@ -9151,7 +9151,7 @@ Acts 9:35 And all who dwelt in Lydda and the Sharon[26] saw him and turned to th
 Acts 9:36 And in Joppa[27] there was a certain disciple named Tabitha,[28] which being translated[29] says Dorcas.[30] This one was full of good works and charitable deeds which she did.
 Acts 9:37 And it was in those days, being sick, she died. And washing, they put her in an upper room.
 Acts 9:38 And Lydda being near the Joppa, the disciples hearing that Peter is in there, sent for him, urging not to delay to come through unto them.
-Acts 9:39 And Peter arising, went together with them, whom arriving they lead into the upper room. And all the widows stood by him weeping and showing shirts and garments as many as she made while the Dorcas was with them.
+Acts 9:39 And Peter arising, went together with them, whom arriving they led into the upper room. And all the widows stood by him weeping and showing shirts and garments as many as she made while the Dorcas was with them.
 Acts 9:40 And the Peter sending them all out, placing the knee, prayed. And turning to the body, he said, “Tabitha, arise.” And her eyes opened, and seeing the Peter, she sat up.
 Acts 9:41 And giving her a hand, he raised her up. And calling the saints and the widows, he presented her alive.
 Acts 9:42 And it became known throughout all of the Joppa, and many believed upon the Lord.
@@ -9291,7 +9291,7 @@ Acts 11:18 And hearing this, they were silent; and glorified the God, saying, �
 Acts 11:19 So then, those who were scattered from the tribulation that happened over Stephen went through as far as Phoenicia[9] and Cyprus[10] and Antioch[11] speaking the word to no one except only Jews.
 Acts 11:20 And there were some of them, Cyprian and Cyrenian[12] men, who going into Antioch, were speaking to the Hellenists, preaching good news, the Lord Joshua.
 Acts 11:21 And the hand of the Lord was with them, and a large number believing turned to the Lord.
-Acts 11:22 And the word was heard in the ears of the assembly, those in Jerusalem, about them. And they sent out Barnabus to go through unto Antioch.
+Acts 11:22 And the word was heard in the ears of the assembly, those in Jerusalem, about them. And they sent out Barnabas to go through unto Antioch.
 Acts 11:23 Whom arriving and seeing the grace of the God, rejoiced, and urged all in purpose of the heart to continue with the Lord.
 Acts 11:24 For he was a good man[13] and full of the holy spirit and faith. And a considerable crowd was added to the Lord.
 
@@ -9315,9 +9315,9 @@ Footnotes to Acts 11 (Darwin Fish):
 [10] (Acts 11:19) Κύπρου (Kuprou) “Cyprus” - found also in Acts 13:4; 15:39; 21:3; 27:4.
 [11] (Acts 11:19) Ἀντιοχείας (Antiocheias) “Antioch” - found also in Acts 11:20, 22, 26(2x); 13:1, 14; 14:19, 21, 26; 15:22-23, 30, 35; 18:22; Galatians 2:11; 2 Timothy 3:11. Location is southern Turkey near northwest border of Syria. Today the city is called Antakya .
 [12] (Acts 11:20) Κυρηναῖοι (Kurênaioi) “Cyrenian” = a person from Cyrene, Greek city in North Africa, west of Egypt.
-[13] (Acts 11:24) Barnabus was an apostle, see Acts 14:14.
+[13] (Acts 11:24) Barnabas was an apostle, see Acts 14:14.
 [14] (Acts 11:26) Χριστιανούς (Christianous) “Christians” - also found in Acts 26:28; 1 Peter 4:16.
-[15] (Acts 11:28) Ἄγαβος (Agabos) “Ababus” - found also in Acts 21:10.
+[15] (Acts 11:28) Ἄγαβος (Agabos) “Agabus” - found also in Acts 21:10.
 [16] (Acts 11:28) Κλαυδίου (Klaudiou) “Claudius” - found also in Acts 18:2; 23:26. According to history, Claudius lived from 10 BC to 54 AD and ruled from 41 AD to 54 AD.
 [17] (Acts 11:29) διακονίαν (diakonian) “service” - same word e.g. for “service” in Acts 6:4.
 
@@ -9373,14 +9373,14 @@ Footnotes to Acts 12 (Darwin Fish):
 Web page: https://holygods.org/acts/13/
 
 Acts 13:1 And some were in Antioch there in the assembly, prophets[1] and teachers,[2] both the Barnabas and Sumeon,[3] the one called Niger,[4] and Lucius[5] the Cyrenian, and Manaen,[6] brought up with Herod the tetrarch,[7] and Saul.
-Acts 13:2 And as they were ministering[8] to the Lord and fasting,[9] the Holy Spirit said, “Now separate to me the Barnabus and the Saul for the work to which I have called them.
+Acts 13:2 And as they were ministering[8] to the Lord and fasting,[9] the Holy Spirit said, “Now separate to me the Barnabas and the Saul for the work to which I have called them.
 Acts 13:3 Then fasting and praying and laying the hands[10] on them, they sent away.
 
 Acts 13:4 These indeed then being sent out by the Holy Spirit, went down unto the Seleucia,[11] and from there sailed away unto the Cyprus.[12]
 Acts 13:5 And being in Salamis,[13] they were proclaiming the word of the God in the synagogues[14] of the Jews. And they also had John,[15] an assistant.
 
 Acts 13:6 And going through the island unto Paphos,[16] they found a certain magician,[17] a false prophet, a Jew, whose name was Son of Joshua,[18]
-Acts 13:7 who was with the proconsul,[19] Sergius[20] Paul,[21] a prudent[22] man. This one calling for Barnabus and Saul, he sought to hear the word of the God.
+Acts 13:7 who was with the proconsul,[19] Sergius[20] Paul,[21] a prudent[22] man. This one calling for Barnabas and Saul, he sought to hear the word of the God.
 Acts 13:8 And Elumas[23] the magician (for so his name is translated) opposed them, seeking to pervert[24] the proconsul from the faith.
 Acts 13:9 And Saul, also the Paul, full of Holy Spirit and looking intently at him
 Acts 13:10 said, “O full of all deceit and all fraud,[25] son of devil,[26] enemy of all righteousness, will you not cease perverting the straight ways of Lord?
@@ -9393,7 +9393,7 @@ Acts 13:15 And after the reading of the law and the prophets, the rulers of the 
 
 Acts 13:16 And Paul standing up and motioning with the hand[31] said, “Men, Israelis,[32] and those who fear the God, listen.
 Acts 13:17 The God of this people chose our fathers and exalted the people in the sojourn in land of Egypt, and with an uplifted arm led them out of it.
-Acts 13:18 And about forty years time he put up with them in the wilderness.[33]
+Acts 13:18 And about forty years' time he put up with them in the wilderness.[33]
 Acts 13:19 And taking down seven nations in land of Canaan, he apportioned by lot to them their land.
 Acts 13:20 And after this, for about four hundred and fifty years he gave judges until Samuel the prophet.
 Acts 13:21 And afterward, they asked for a king,[34] and the God gave them the Saul, son of Kish, a man out of tribe of Benjamin, forty years.”[35]
@@ -9423,16 +9423,16 @@ Acts 13:39 and from all things which you were not able in the law of Moses to be
 Acts 13:40 “See[63] therefore, the thing spoken in the prophets not come upon you.
 Acts 13:41 'Look, the despisers,[64] and marvel and perish. For a work I am working in your days, which you will by no means believe, though someone described it to you.'”[65]
 Acts 13:42 And departing out of the synagogue of the Jews, the nations exhorted for the next sabbath to speak to them the word.[66]
-Acts 13:43 And the synagogue being broken up, many of the Jews and devout proselytes followed the Paul and the Barnabus, whom speaking, were persuading them to continue in the grace of the God.
+Acts 13:43 And the synagogue being broken up, many of the Jews and devout proselytes followed the Paul and the Barnabas, whom speaking, were persuading them to continue in the grace of the God.
 
 Acts 13:44 And coming on the sabbath, almost all the city gathered to hear the word of the God.
 Acts 13:45 And the Jews, seeing the crowds, were filled with envy.[67] And they spoke against the things spoken by the Paul – speaking against and blaspheming.
-Acts 13:46 And the Paul and the Barnabus speaking boldly said, “It was necessary to speak to you first[68] the word of the God. And since you reject it, and judge yourselves unworthy of eternal life, behold we turn to the nations.
+Acts 13:46 And the Paul and the Barnabas speaking boldly said, “It was necessary to speak to you first[68] the word of the God. And since you reject it, and judge yourselves unworthy of eternal life, behold we turn to the nations.
 Acts 13:47 So the Lord has commanded us, 'I have set you for a light of nations, that you be for salvation unto last[69] of the earth.'”[70]
 Acts 13:48 And when the nations heard, they rejoiced and glorified the word of the Lord. And they believed, as many as were appointed unto eternal life.
 Acts 13:49 And the word of the Lord spread through all the country.
 
-Acts 13:50 But the Jews stirred up the devout and prominent women and the foremost of the city and raised up persecution against the Paul and the Barnabus and cast them out from their districts.[71]
+Acts 13:50 But the Jews stirred up the devout and prominent women and the foremost of the city and raised up persecution against the Paul and the Barnabas and cast them out from their districts.[71]
 Acts 13:51 But they shook off the dust of their feet against them,[72] and came to Iconium.
 Acts 13:52 And the disciples were full of joy and holy spirit.
 
@@ -9526,16 +9526,16 @@ Acts 14:8 And a certain man in Lystra was sitting, without strength in the feet,
 Acts 14:9 This one heard the Paul speaking, whom looking intently at him and seeing he has faith to be saved,[8]
 Acts 14:10 said in the loud voice, “Arise upon your feet upright.” And he was leaping and walking.[9]
 Acts 14:11 And the crowds, seeing what the Paul did, lifted up their voice in Lycaonian[10] saying, “The Gods became like men. They came down to us!”
-Acts 14:12 And they called the Barnabus, Zeus,[11] and the Paul, Hermes,[12] since he was the ruler of the word.[13]
+Acts 14:12 And they called the Barnabas, Zeus,[11] and the Paul, Hermes,[12] since he was the ruler of the word.[13]
 Acts 14:13 And the priest of the Zeus, the one being before their city,[14] bringing oxen and garlands to the gates with the crowds, came to sacrifice.
 
-Acts 14:14 And the apostles, Barnabus and Paul, hearing, tearing their clothes, rushed into the crowd, cried out
+Acts 14:14 And the apostles, Barnabas and Paul, hearing, tearing their clothes, rushed into the crowd, cried out
 Acts 14:15 and said, “Men, why are you doing these things? We also are like nature to you, men, bringing you good news, to turn from these worthless[15] things to the living God, who made the heaven and the earth and the sea and all things in them,
 Acts 14:16 who in the past generations allowed all the nations to go their own ways.
 Acts 14:17 Although, he did not leave himself without witness, doing good from heaven to you, giving rain and fruitful seasons filling our hearts with food and gladness.”
 Acts 14:18 And saying these things, they scarcely caused the crowds to rest,[16] to not sacrifice to them.
 Acts 14:19 And Jews came from Antioch and Iconium. And persuading the crowds and stoning the Paul, they dragged him outside the city supposing him to be dead.
-Acts 14:20 And the disciples gathering around him, arising, he went into the city. And the next day, he went out with the Barnabus unto Derbe.
+Acts 14:20 And the disciples gathering around him, arising, he went into the city. And the next day, he went out with the Barnabas unto Derbe.
 
 Acts 14:21 And preaching the good news to that city, and making many disciples, they returned unto the Lystra and Iconium[17] and Antioch,
 Acts 14:22 strengthening the souls of the disciples, exhorting to remain in the faith, and that[18] through many tribulations we must come into the kingdom of the God.
@@ -9572,19 +9572,19 @@ Footnotes to Acts 14 (Darwin Fish):
 Web page: https://holygods.org/acts/15/
 
 Acts 15:1 And some coming down from the Judea, taught the brethren that, if you are not circumcised according to the custom of Moses, you cannot be saved.
-Acts 15:2 Then, the Paul and the Barnabus, having no small dissension and debate with them, they appointed Paul and Barnabus and some others from them to go down to the apostles and elders in Jerusalem about this question.[1]
+Acts 15:2 Then, the Paul and the Barnabas, having no small dissension and debate with them, they appointed Paul and Barnabas and some others from them to go up to the apostles and elders in Jerusalem about this question.[1]
 Acts 15:3 So, being sent forth by the assembly, they went through the Phoenicia and Samaria describing the conversion of the nations. And they were causing great joy to all the brethren.
 
 Acts 15:4 And arriving into Jerusalem, they were welcomed by the assembly and the apostles and the elders. And they reported how much the God did with them.
 Acts 15:5 And some rose up who were from the sect of the Pharisees who had believed, saying that it was necessary to circumcise them and to command to keep the law of Moses.
 Acts 15:6 And the apostles and the elders were gathered together to see about this word.
 
-Acts 15:7 And being of much dispute, Peter standing said, “Men, brethren, you understand that from the days of old[2] the God choose among us, through my mouth, the nations to hear the word of the good news and to believe.
+Acts 15:7 And being of much dispute, Peter standing said, “Men, brethren, you understand that from the days of old[2] the God chose among us, through my mouth, the nations to hear the word of the good news and to believe.
 Acts 15:8 And the heart knower God testified about them, giving to them the holy spirit, just as also to us.
 Acts 15:9 And he did not discriminate between us and them, by the faith cleansing their hearts.
 Acts 15:10 Now therefore, why do you test the God,[3] to lay a yoke upon the neck of the disciples, which neither our fathers nor we were able to bear?
 Acts 15:11 But, through the grace of the Lord Joshua we believe to be saved,[4] in the same way as they.”
-Acts 15:12 And all the multitude were silent, and heard Barnabus and Paul explain how the God did signs and wonders among the nations through them.
+Acts 15:12 And all the multitude were silent, and heard Barnabas and Paul explain how the God did signs and wonders among the nations through them.
 
 Acts 15:13 And after they became silent, James answered saying, “Men, brethren, hear me.
 Acts 15:14 Sumeon[5] explained how the God first visited to take from nations a people for his name.
@@ -9596,7 +9596,7 @@ Acts 15:19 Therefore, I judge not to trouble those turning to the God from the n
 Acts 15:20 But, to write to them to abstain from the pollutions[9] of the idols and the sexual immorality and the strangled[10] and the blood.[11]
 Acts 15:21 For Moses has from ancient generations in each city those who preach him, being read in the synagogues on every sabbath.”
 
-Acts 15:22 Then, it seemed good[12] to the apostles and the elders with the whole assembly to send to Antioch chosen men from them with Paul and Barnabus, Judah[13] the one called Barsabas,[14] and Silas,[15] leading men among the brethren,
+Acts 15:22 Then, it seemed good[12] to the apostles and the elders with the whole assembly to send to Antioch chosen men from them with Paul and Barnabas, Judah[13] the one called Barsabas,[14] and Silas,[15] leading men among the brethren,
 Acts 15:23 writing these things by their hand.
 
 Acts 15:23 (continued) The apostles and the elders and the brethren: To the brethren, those from nations
@@ -9609,7 +9609,7 @@ Acts 15:24 (continued) some from us went out troubling you with words, unsettlin
 Acts 15:24 (continued) be circumcised and to keep the law, which we did not order,
 Acts 15:25 it seemed good
 
-Acts 15:25 (continued) to us, being of one accord, to send to you chosen men with our beloved Barnabus
+Acts 15:25 (continued) to us, being of one accord, to send to you chosen men with our beloved Barnabas
 
 Acts 15:25 (continued) and Paul,
 Acts 15:26 men who have given up[17] their souls[18] for the name of our Lord
@@ -9637,7 +9637,7 @@ Acts 15:35 And Paul and Barnabas also continued in Antioch, teaching and preachi
 Acts 15:36 And after some days, Paul said to Barnabas, “Let us now return and visit our brethren in every city in which we proclaimed the word of the Lord, how they are holding on.”[26]
 Acts 15:37 And Barnabas counseled[27] to take along the John, the one called Mark.[28]
 Acts 15:38 And Paul was insisting, the one who departed from them from Pamphylia[29] and did not go with them to the work, not to take along this one.
-Acts 15:39 Then, being a provocation,[30] so that they separated from one another, the Barnabus taking the Mark, sailed away unto Cyprus.
+Acts 15:39 Then, being a provocation,[30] so that they separated from one another, the Barnabas taking the Mark, sailed away unto Cyprus.
 Acts 15:40 And Paul, choosing Silas, departed, being delivered to the grace of the God[31] by the brethren.
 Acts 15:41 And he went through the Syria and Cilicia strengthening the assemblies.
 
@@ -9698,7 +9698,7 @@ Acts 16:15 And when she was immersed, and her house, she urged saying, “If you
 Acts 16:16 And it was, as we were going to prayer, a certain slave girl having a spirit of Python[17] met us, who, practicing divination,[18] brought much profit to her lords.
 Acts 16:17 This one following the Paul and us, cried out saying, “These men are servants of the most high God, who are proclaiming to us a way[19] of salvation.”
 Acts 16:18 And this she did for many days. But the Paul, being disturbed and turning to the spirit said, “I command you in the name of Joshua Christ to come out from her.” And it[20] came out that hour.
-Acts 16:19 And her lords, seeing that the hope of their profit was gone, seizing the Paul and the Barnabus, dragged them into the marketplace to the rulers.
+Acts 16:19 And her lords, seeing that the hope of their profit was gone, seizing the Paul and the Silas, dragged them into the marketplace to the rulers.
 Acts 16:20 And bringing them to the captains, they said, “These men are disturbing[21] our city, being Jews,
 Acts 16:21 and proclaiming customs that are not lawful for us to receive nor to do, being Romans.”
 Acts 16:22 And the crowd stood together against them, and the captains tearing off their clothes, ordered to beat them with rods.[22]
@@ -9747,7 +9747,7 @@ Footnotes to Acts 16 (Darwin Fish):
 [20] (Acts 16:18) “it” YLT, NAS; “he” NKJV, KJV - “spirit” πνεύματι (pneumati) is neuter, thus “it.”
 [21] (Acts 16:20) ἐκταράσσουσιν (ektapassousin) “disturbing” ESV, MOUNCE, NABRE, RSV, OJB; “seriously disturbing” CSB; “exceedingly trouble” NKJV, KJV; “throwing . . . into confusion” NAS – only found here. Related term, ταράσσω (tarassô) “trouble” in e.g. Matthew 2:3; 14:26; John 14:1; etc..
 [22] (Acts 16:22) ῥαβδίζειν (hrabdizein) “to beat . . . with rods” YLT, ASV, DLNT, etc.; “to be beaten with rods” NKJV, NAS; “to beat” KJV, etc. - found also only in 2 Corinthians 11:25.
-[23] (Acts 16:24) ξύλον (xulon) “wood” DNLT; “a tree” WYC; “stocks” NKJV, KJV, NAS, etc.; “heavy blocks of wood” CJB, CEV, GNT; “leg irons” GW, ISV, NOG; “a stake” NABRE – this word = “wood” or “tree” or “club.” See Luke 22:52 footnote.
+[23] (Acts 16:24) ξύλον (xulon) “wood” DLNT; “a tree” WYC; “stocks” NKJV, KJV, NAS, etc.; “heavy blocks of wood” CJB, CEV, GNT; “leg irons” GW, ISV, NOG; “a stake” NABRE – this word = “wood” or “tree” or “club.” See Luke 22:52 footnote.
 [24] (Acts 16:27) Acts 12:19
 [25] (Acts 16:34) τράπεζαν (trapezan) “table” DLNT, DRA, NTE, DARBY – same word for table e.g. Acts 6:2 (“tables”)
 [26] (Acts 16:38) Acts 22:25-29
@@ -9857,7 +9857,7 @@ Footnotes to Acts 17 (Darwin Fish):
 [30] (Acts 17:26) ἑνὸς αἵματος (henos haimatos) “one blood” - This one blood = Adam (Genesis 2:7 “man” = הָאָדָם [hâ'âdâm] “the Adam”). The woman was “built” (TT) from Adam (Genesis 2:22). Even the children born to the sons of God in Genesis 6 were from Adam via the women. Even Christ was from Adam via Mary. This verse is a good one against the false gap theory of Genesis 1:1-2, which claims there was a human race *before* the creation of Adam. See also 1 Corinthians 15:45 (vs 22).
 [31] (Acts 17:28) ποιητῶν (poiêtôn) “poets” NKJV, KJV, NAS, YLT, Green, etc. - used in other literature as “poet.” In NT always elsewhere “doers” or “doer” (Romans 2:13; James 1:22-23, 25; 4:11).
 [32] (Acts 17:28) τινες τῶν καθ᾽ ὑμᾶς ποιητῶν (tives tôn kath humas poiêtôn) “some of the poets among you” Green
-[33] (Acts 17:28) γένος (genos) “offspring” - found also in Matthew 13:47 (“kind”); 17:21 (“kind”); Mark 7:26 (“birth”); 9:29 (“kind”); Acts 4:6 (“family”), 36 (“country” NKJV, “birth” NAS); 7:13 (“family”), 19 (“people”); 13:26 (“family”); 17:29 (“offspring”); 18:2 (“born”), 24 (“born”); 1 Corinthians 12:10 (“kinds”), 28 (“varieties”); 14:10 (“kinds”); 2 Corinthians 11:26 (“countrymen”); Galations 1:14 (“nation”); Philippians 3:5 (“stock”); 1 Peter 2:9 (“generation”); Revelation 22:16 (“offspring”). See also Acts 13:26 and footnote for “race” (TT).
+[33] (Acts 17:28) γένος (genos) “offspring” - found also in Matthew 13:47 (“kind”); 17:21 (“kind”); Mark 7:26 (“birth”); 9:29 (“kind”); Acts 4:6 (“family”), 36 (“country” NKJV, “birth” NAS); 7:13 (“family”), 19 (“people”); 13:26 (“family”); 17:29 (“offspring”); 18:2 (“born”), 24 (“born”); 1 Corinthians 12:10 (“kinds”), 28 (“varieties”); 14:10 (“kinds”); 2 Corinthians 11:26 (“countrymen”); Galatians 1:14 (“nation”); Philippians 3:5 (“stock”); 1 Peter 2:9 (“generation”); Revelation 22:16 (“offspring”). See also Acts 13:26 and footnote for “race” (TT).
 [34] (Acts 17:29) θεῖον (theion) “divine” (adjective); “divinity” DRA, NABRE, NTE; “Divine Nature” NKJV, NAS, etc.; “Godhead” KJV, YLT, Green. Found also in 2 Peter 1:3 (“divine” power [δυνάμεως])-4 (“divine” nature [φύσεως]).
 [35] (Acts 17:29) χαράγματι (charagmati) “an image” - “an image formed” NAS, EHV, etc.; “something shaped” NKJV – elsewhere for the “mark” of the beast (Revelation 13:16-17; 14:9-11; 16:2; 19:20; 20:4).
 [36] (Acts 17:29) τέχνης (technês) “craft” DLNT, NMB, WYC; “art” NKJV, KJV, NAS, YLT, Green – found also in Acts 18:3 (“occupation”); Revelation 18:22 (“craft”).
@@ -10108,7 +10108,7 @@ Acts 21:12 And when we heard these things, both we and the locals[8] pleaded wit
 Acts 21:13 And the Paul answered, “What are you doing weeping and breaking my heart? For I am not only ready to be bound, but also to die in Jerusalem for the name of the Lord Joshua.”[9]
 Acts 21:14 And he not being persuaded, we got silent, saying, “Let the will of the Lord be.”[10]
 
-Acts 21:15 And after those days, we packed and went down to Jerusalem.
+Acts 21:15 And after those days, we packed and went up to Jerusalem.
 Acts 21:16 And also some of the disciples from Caesarea came with us, bringing along with whom we were to lodge, a certain Mnason,[11] a Cyprian, an ancient[12] disciple.
 Acts 21:17 And we being in Jerusalem, the brethren gladly received us.
 Acts 21:18 And the following day, the Paul went in with us to James, and all the elders were present.
@@ -10136,7 +10136,7 @@ Acts 21:35 And when he was upon the stairs, it happened that he was carried by t
 Acts 21:36 For the multitude of the people was following crying out, “Take him away!”
 
 Acts 21:37 And when the Paul was about to be brought into the barrack, he says to the commander of the thousand, “Is it lawful for me to speak to you?” And he said, “You know Greek?
-Acts 21:38 Are you not the Egyptian who before these days made an uprising and lead out into the wilderness the four thousand men of the assassins?”
+Acts 21:38 Are you not the Egyptian who before these days made an uprising and led out into the wilderness the four thousand men of the assassins?”
 Acts 21:39 And the Paul said, “I am indeed a Jewish man, a Tarsian[21] of the Cilicia, a citizen of no insignificant city. And I beg you, permit me to speak to the people.”
 Acts 21:40 And permitting him, the Paul, standing upon the stairs, motioned with the hand to the people. And when there was much silence, he called out in the Hebrew[22] language,[23] saying,
 
@@ -10531,12 +10531,12 @@ Footnotes to Acts 27 (Darwin Fish):
 [11] (Acts 27:8) Λασαία (Lasaia) “Lasea” - only here.
 [12] (Acts 27:12) This is ironic. Good Harbors was not good for harboring in winter.
 [13] (Acts 27:12) Φοίνικα (Phoinika) “Palm Tree”; NKJV, NAS “Phoenix”; NAS, YLT “Phenice” KJV, YLT – same word in John 12:13 (plural “palm trees”) and Revelation 7:9 (plural “Palm branches”) - only here as a location.
-[14] (Acts 27:13) ἄραντες (arantes) “taking up” i.e. achor, YLT “having lifted anchor”
+[14] (Acts 27:13) ἄραντες (arantes) “taking up” i.e. anchor, YLT “having lifted anchor”
 [15] (Acts 27:14) τυφωνικός (tuphônikos) “tempestuous” NKJV, YLT, KJV; “violent” NAS – only here.
 [16] (Acts 27:14) MT & RT Εὐροκλύδων (Eurokludôn) “Euroclydon”; CT Εὐρακύλων (Eurakulôn) NAS “Euraquilo” - only here. MW for “gregale” - “a strong cold northeast wind of the central Mediterranean - called also Euroclydon”.
 [17] (Acts 27:16) Κλαύδην (Klaudên) “Clauda” - only here.
 [18] (Acts 27:16) σκάφης (“skaphês) “skiff” NKJV; “*ship's* boat”; “boat” KJV, YLT; “lifeboat” CEB, CJB, CEV – found also in Acts 27:30, 32.
-[19] (Acts 27:17) Σύρτην (Surtên) “Syrtis” NKJV, NAS; “quicksands” KJV; “quicksand” YLT - “name of two gulfs along the Lybian coast which, because of their shallowness and shifting sand-banks, were greatly feared by mariners” A&G – only here.
+[19] (Acts 27:17) Σύρτην (Surtên) “Syrtis” NKJV, NAS; “quicksands” KJV; “quicksand” YLT - “name of two gulfs along the Libyan coast which, because of their shallowness and shifting sand-banks, were greatly feared by mariners” A&G – only here.
 [20] (Acts 27:17) σκεῦος (skeuos) “gear” ASV, DARBY, DLNT, ESV; “sail” NKJV, KJV; “sea anchor” NAS; “mast” YLT – not a specific term, used elsewhere, for example, in Acts 11:5 for “object.”
 [21] (Acts 27:18) ἐκβολὴν (ekbolên) “jettison” = “a voluntary sacrifice of cargo to lighten a ship's load in time of distress” MW
 [22] (Acts 27:19) σκευὴν (skeuên) “tackle” NKJV, NAS, Green; “tackling” KJV, YLT; “gear” CEB; “sailing equipment” CJB; “furniture” DARBY – only here.
@@ -11163,7 +11163,7 @@ Romans 10:21 But to the Israel he says, “All day long I stretched out my hands
 
 Footnotes to Romans 10 (Darwin Fish):
 [1] (Romans 10:4) Τέλος (Telos) “end” - used for the “end” of something (e.g. Matthew 10:22; 24:6, 13-14; 26:58; etc.) and “custom” (i.e. tax, e.g. Matthew 17:25; Romans 13:7).
-[2] (Romans 10:4) Christ brought the new covenant (Jeremiah 31:31//Hebrews 8:8, 13; 9:15; 12:14; Matthew 26:28//Mark 14:24//Luke 22:20//1 Corinthians 11:5), likewise apostles (2 Corinthians 3:6), which is “not according to the” old covenant (Hebrews 8:7-9) with “the priesthood being changed,” and thus the new covenant came with “a change of law” (Hebrews 7:12), wherein “I will put My laws in their mind and write them on their hearts” (Hebrews 8:10). Man's flesh could not keep the old covenant, “Because, the thinking of the flesh is hostile toward God, for it does not submit to the law of the God, for it also is unable” (Romans 8:7 TT). It took faith to truly keep the old covenant (Deuteronomy 6:5-6; 30:10-14/Romans 10:5-8), which the flesh does not have (Romans 8:7). Faith is a gift which comes with salvation (Ephesians 2:8-9).
+[2] (Romans 10:4) Christ brought the new covenant (Jeremiah 31:31//Hebrews 8:8, 13; 9:15; 12:24; Matthew 26:28//Mark 14:24//Luke 22:20//1 Corinthians 11:25), likewise apostles (2 Corinthians 3:6), which is “not according to the” old covenant (Hebrews 8:7-9) with “the priesthood being changed,” and thus the new covenant came with “a change of law” (Hebrews 7:12), wherein “I will put My laws in their mind and write them on their hearts” (Hebrews 8:10). Man's flesh could not keep the old covenant, “Because, the thinking of the flesh is hostile toward God, for it does not submit to the law of the God, for it also is unable” (Romans 8:7 TT). It took faith to truly keep the old covenant (Deuteronomy 6:5-6; 30:10-14/Romans 10:5-8), which the flesh does not have (Romans 8:7). Faith is a gift which comes with salvation (Ephesians 2:8-9).
 [3] (Romans 10:5) αὐτὰ (auta) “them” YLT (אֹתָם ['otâm] "them" Leviticus 18:5); “those things” (NKJV).
 [4] (Romans 10:5) MT, RT αὐτοῖς (autois) “them”; CT αὐτῇ (autê) “her”
 [5] (Romans 10:7) ἄβυσσον (abusson) “abyss” - found also in Luke 8:31; Revelation 9:1-2, 11; 11:7; 17:8; 20:1, 3.
@@ -11453,7 +11453,7 @@ Romans 16:8 Greet Amplias,[8] my beloved in lord.
 Romans 16:9 Greet Urbanus,[9] our fellow worker in Christ, and Stachys,[10] my beloved.
 
 Romans 16:10 Greet Apelles,[11] the approved in Christ. Greet those of the Aristobulus.[12]
-Romans 16:11 Greet Herodian,[13] my kinsman. Greet those of the Narcissus,[14] those who are in lord.
+Romans 16:11 Greet Herodion,[13] my kinsman. Greet those of the Narcissus,[14] those who are in lord.
 Romans 16:12 Greet Tryphena[15] and Tryphosa,[16] the laborers in lord. Greet Persis,[17] the beloved, who labored much in lord.
 Romans 16:13 Greet Rufus, the elect in lord, and his mother and mine.[18]
 Romans 16:14 Greet Asyncritus,[19] Phlegon,[20] Hermas,[21] Patrobas,[22] Hermes, and those brethren with them.
@@ -11488,7 +11488,7 @@ Footnotes to Romans 16 (Darwin Fish):
 [10] (Romans 16:9) Στάχυν (Stachun) “Stachys” - only here for a name, found also in Matthew 12:1; Mark 2:23; 4:28; Luke 6:1 for a head of grain.
 [11] (Romans 16:10) Ἀπελλῆν (Apellên) “Apelles” - only here.
 [12] (Romans 16:10) Ἀριστοβούλου (Aristoboulou) “ Aristobulus” - only here.
-[13] (Romans 16:11) Ἡρῳδίωνα (hêrôdiôna) “Herodian” - only here.
+[13] (Romans 16:11) Ἡρῳδίωνα (hêrôdiôna) “Herodion” - only here.
 [14] (Romans 16:11) Ναρκίσσου (Narkissou) “Narcissus” - only here.
 [15] (Romans 16:12) Τρύφαιναν (Truphainan) “Tryphena” NKJV; “Tryphaena” NAS – only here.
 [16] (Romans 16:12) Τρυφῶσαν (Truphôsan) “Tryphosa” - only here.
@@ -11497,7 +11497,7 @@ Footnotes to Romans 16 (Darwin Fish):
 [19] (Romans 16:14) Ἀσύγκριτον (Asugkriton) “Asyncritus” - only here.
 [20] (Romans 16:14) Φλέγοντα (Phlegonta) “Phlegon” - only here.
 [21] (Romans 16:14) Ἑρμᾶν (Herman) “Hermas” - only here.
-[22] (Romans 16:14) Πατρόβαν (Patroban) “Patrobus” - only here.
+[22] (Romans 16:14) Πατρόβαν (Patroban) “Patrobas” - only here.
 [23] (Romans 16:15) Φιλόλογον (Philologon) “Philologus” - only here.
 [24] (Romans 16:15) Ἰουλίαν (Ioulian) “Julia” - only here.
 [25] (Romans 16:15) Νηρέα (Nêrea) “Nereus” - only here.

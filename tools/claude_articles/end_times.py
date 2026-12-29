@@ -545,12 +545,6 @@ STYLE = '''<style>
 .art .body table.two td:first-child{width:17%}
 .places{padding-left:20px}.places li{margin:0 0 9px;font-size:16px;line-height:1.5;text-align:left}
 </style>'''
-# Claude's footnote at Daniel 9:25 still leaves open which word it was. The correction of the book is on its way (2026-12-29, with Darwin's answers);
-# once it is live this finds nothing and can go.
-common.ALL_NOTES[:] = [re.sub(r'The word to restore may be the decree of Cyrus .*?Ezra 7</a>; (<a [^>]*>Nehemiah 2:1-8</a>)\)\.',
-                              lambda m: f'The word to restore is the one that Artaxerxes gave Nehemiah ({m.group(1)}). Darwin says so in his footnote on <a class="ref" href="../../#luke-12-56">Luke 12:56</a>: '
-                                        '“Nehemiah deals with the rebuilding of Jerusalem, which is the decree spoken of in <a class="ref" href="../../#daniel-9-25">Daniel 9:25</a>.”', x)
-                       for x in common.ALL_NOTES]
 common.write(SLUG, 'The Timeline Of The End', f"by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · {UPDATED}",
              'The Timeline Of The End',
              "Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists, otherwise Claude's rendering; "

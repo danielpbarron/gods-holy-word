@@ -15,9 +15,10 @@ def body_html(tokens, chn):
 
 # Darwin's own corrections to his printed PDF (tools/author_corrections.json). A verse: "from" and "to" ({12} = the mark of
 # footnote 12), "new" (a verse that is missing), "renumber", or "split" (the words where the verse "as" begins). A footnote:
-# "note" with "from" and "to" as they are read.
+# "note" with "from" and "to" as they are read, or "removed" (a "verse" entry takes out its mark; the other footnotes keep their numbers).
 CORR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'author_corrections.json'), encoding='utf-8'))
 MARK = lambda n: f'<span class="v" id="v{n}">{n}</span>'
+REMOVED = {(c['book'], c['note']) for c in CORR if c.get('removed')}
 
 def apply_corrections(sl, chapters):
     for c in CORR:
@@ -43,7 +44,7 @@ def apply_corrections(sl, chapters):
 
 def apply_note_corrections(sl, n, h):
     for c in CORR:
-        if c['book'] == sl and c.get('note') == n:
+        if c['book'] == sl and c.get('note') == n and 'from' in c:
             gap = r'(?:<[^>]+>)*'      # the words can stand in several pieces
             m = re.findall(gap.join(re.escape(html.escape(x, quote=False)) for x in c['from']), h)
             assert len(m) == 1, ('author correction not found once', c)
@@ -75,7 +76,7 @@ for name, b in D.items():
         notes = []
         for n in c['refs']:
             toks = b['notes'].get(n)
-            if toks is None: continue
+            if toks is None or (sl, n) in REMOVED: continue
             h = join_runs(toks)
             h = re.sub(r'\x00(\d+)\x00', r'<sup>\1</sup>', h)
             h = refs.link(apply_note_corrections(sl, n, h), name, c['n'])

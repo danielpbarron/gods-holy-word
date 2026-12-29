@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-26 from https://holygods.org
+Generated 2026-12-29 from https://holygods.org
 File 2 of 6: Joshua to 2 Kings, Darwin Fish's translation
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -231,7 +231,7 @@ Web page: https://holygods.org/joshua/3/
 
 Joshua 3:1 And Joshua arose early in the morning, and set out from the Acacias and came unto the Jordan, he and all sons of Israel. And they lodged there before they crossed over.
 Joshua 3:2 And it was, at the end of three days, the officers went through in the midst of the camp.
-Joshua 3:3 And they commanded the people saying, “When you see the ark of the covenant of Yehvah your Gods and the priests and the Levities carrying it, so you shall set out from your place and go after it.
+Joshua 3:3 And they commanded the people saying, “When you see the ark of the covenant of Yehvah your Gods and the priests and the Levites carrying it, so you shall set out from your place and go after it.
 Joshua 3:4 Yet, there shall be a distance between you and it about two thousand cubits in the measure. Do not come near to it, so that you will know your way which you will walk in it; for you have not passed in the way in time past.”[1]
 
 Joshua 3:5 And Joshua said to the people, “Sanctify yourselves, for tomorrow Yehvah will do wonders in your midst.”
@@ -262,7 +262,7 @@ Footnotes to Joshua 3 (Darwin Fish):
 [8] (Joshua 3:10) אֱמֹרִי ('emoriy) “Amorites” - see footnote for Genesis 10:16.
 [9] (Joshua 3:10) יְבוּסִי (yevusiy) “Jebusite” - see footnote for Genesis 10:16.
 [10] (Joshua 3:10) Same list of seven nations, but in different order, as in Deuteronomy 7:1.
-[11] (Joshua 3:16) Distance is roughly 50 miles away, as Zarethan is noted “below Jezreek” in 1 Kings 4:12. See footnote below.
+[11] (Joshua 3:16) Distance is roughly 50 miles away, as Zarethan is noted “below Jezreel” in 1 Kings 4:12. See footnote below.
 [12] (Joshua 3:16) אָדָם ('âdâm) “Adam” NKJV, KJV, NAS – for location see footnote for “Zarethan.” Only used here for a location.
 [13] (Joshua 3:16) צָרְתָן (tsârtân) “Zaretan” NKJV, KJV; “Zarethan” NAS – noted as “below Jezreel” in 1 Kings 4:12 and in “the plain of Jordan” in 1 Kings 7:46 (also called “Zeredah” צְרֵדָתָה [tserêdâtâh] in 2 Chronicles 4:17//1 Kings 7:26).
 [14] (Joshua 3:17) גּוֹי (goy) “nation” NAS, YLT - “people” NKJV, KJV
@@ -275,7 +275,7 @@ Joshua 4:2 “Take for yourselves from the people twelve men, one man, one man f
 Joshua 4:3 and command them saying, 'Take up for yourselves from this midst of the Jordan from the firm standing place of the feet of the priests twelve stones and carry them with you. And give them rest in the lodging place where you lodge at tonight.'”
 
 Joshua 4:4 And Joshua called to the twelve men who he appointed from sons of Israel, one man, one man from a tribe,
-Joshua 4:5 and Joshua said to them, “Cross over before the ark of Yehvah your Gods to the midst of the Jordan, and raise for yourselves each one a stone upon his shoulder to the number of tribes of sons Israel.
+Joshua 4:5 and Joshua said to them, “Cross over before the ark of Yehvah your Gods to the midst of the Jordan, and raise for yourselves each one a stone upon his shoulder to the number of tribes of sons of Israel.
 Joshua 4:6 So that, this will be a sign in your midst when your sons ask tomorrow saying, 'What are these stones to you?'
 Joshua 4:7 And you shall say to them that the waters of the Jordan were cut off from before the ark of the covenant of Yehvah in his crossing in the Jordan. The waters of the Jordan were cut off. And these stones are for a memorial for sons of Israel forever.”
 
@@ -435,7 +435,7 @@ Footnotes to Joshua 7 (Darwin Fish):
 [2] (Joshua 7:1) זַבְדִּי (zavddiy) “Zabdi” - found also in Joshua 7:17-18; 1 Chronicles 8:19 (a Benjamite); 27:27 (a Shiphmite); Nehemiah 11:17 (son of Asaph).
 [3] (Joshua 7:1) Why the whole country, when only one man has sinned? See Numbers 16:22; 2 Samuel 24:17. Other men died because of Achan's sin, Joshua 7:5f. Yet, God faults the whole country, “Israel has sinned . . . they” (Joshua 7:11).
 [4] (Joshua 7:2) בֵּית אָוֶן (bêyt 'âven) “House of Iniquity” - sounds similar to “Sin City” (Las Vegas) – NKJV “Beth Aven” - the word “iniquity,” אָוֶן ('âven), is the same word e.g. in 1 Samuel 15:23.
-[5] (Joshua 7:2) בֵית־אֵל (vêyt-'êl) “House of God” - NKJV “Bethal” - see Genesis 35:7 and footnotes
+[5] (Joshua 7:2) בֵית־אֵל (vêyt-'êl) “House of God” - NKJV “Bethel” - see Genesis 35:7 and footnotes
 [6] (Joshua 7:3) מְעַט (me`at) “few” - Joshua 8:25 - about 12,000 men and women.
 [7] (Joshua 7:5) שְּׁבָרִים (shevâriym) “quarries” CSB, ERV, GNT, HCSB, TLB -“stone quarries” CEV, NIV, NOG; “Shebarim” NKJV, KJV, NAS; etc. - same plural noun in Job 41:25(H17, “crashings”); Psalm 60:2(H4, “breaches”). This noun, שֶׁבֶר (shever), is also used for something “broken” (Leviticus 21:19[2x]) or “fractured” (Leviticus 24:20) and also “grain” (e.g. Genesis 42:1-2, 19; Nehemiah 10:31)
 [8] (Joshua 7:7) אֲהָהּ ('ahâh) “Ahah” - NKJV, KJV, NAS, etc. “Alas”; YLT, LEB, NRSV “Ah”; CSB, HCSB, NLT “Oh”; TLB, NET “O”; MSG “Oh, oh, oh” - found also in Judges 6:22; 11:35; 2 Kings 3:10; 6:5, 15; Jeremiah1:6; 4:10; 14:13; 32:17; Ezekiel 4:14; 9:8; 11:13; 20:49(H21:5); Joel 1:15
@@ -491,7 +491,7 @@ Joshua 8:29 And he hung the king of the Ai upon the tree until the time of the e
 Joshua 8:30 Then, Joshua built an altar to Yehvah, Gods of Israel, on mount Ebal,
 Joshua 8:31 just as Moses, servant of Yehvah, commanded sons of Israel according to the writing in the book of the law of Moses,[14] an altar of complete stones that have not had iron swung upon them.[15] And they offered upon it burnt offerings to Yehvah and sacrificed peace offerings.
 Joshua 8:32 And he wrote there upon the stones a copy of the law of Moses which he wrote before sons of Israel.
-Joshua 8:33 And all Israel, and his elders, and officers, and his judges stood from this and from this to the ark in front of the priests, the Levities carrying the ark of the covenant of Yehvah, as the sojourner, as the native, his half to the front of mount Gerizim and his half to the front of mount Ebal, just as Moses, servant of Yehvah, commanded in the first to bless the people of Israel.[16]
+Joshua 8:33 And all Israel, and his elders, and officers, and his judges stood from this and from this to the ark in front of the priests, the Levites carrying the ark of the covenant of Yehvah, as the sojourner, as the native, his half to the front of mount Gerizim and his half to the front of mount Ebal, just as Moses, servant of Yehvah, commanded in the first to bless the people of Israel.[16]
 
 Joshua 8:34 And afterwards, he read all the words of the law, the blessing and the cursing, according to all that is written in the book of the law.
 Joshua 8:35 And there was not a word from all that Moses commanded that Joshua did not read in front of all the assembly of Israel, and the women, and the children, and the sojourner who was walking among them.
@@ -584,7 +584,7 @@ Joshua 10:13 And the Sun was still, and the moon stood, until the nation[16] ave
 Joshua 10:14 And there has not been as that day before it and after it, where Yehvah listened to a voice of a man; for Yehvah fought for Israel.
 Joshua 10:15 And Joshua returned, and all Israel with him, to the Gilgal camp.
 
-Joshua 10:16 And these five kings fled and hide in the cave[19] in Makkedah.
+Joshua 10:16 And these five kings fled and hid in the cave[19] in Makkedah.
 Joshua 10:17 And it was told to Joshua, saying, “The five kings have been found hidden in the cave[20] in Makkedah.
 Joshua 10:18 And Joshua said, “Roll great stones to the mouth of the cave and appoint upon her men to guard them.
 Joshua 10:19 And you, do not stand. Pursue after your enemies and attack them. Do not let them go into their cities, for Yehvah your Gods has given them into your hand.”
@@ -710,7 +710,7 @@ Joshua 12:1 And these are the kings of the land that sons of Israel struck and t
 Joshua 12:2 Sihon, king of the Amorites, who dwelt in Heshbon ruling from Aroer, which is upon edge of brook of Arnon and middle of the brook and half of the Gilead and unto the brook of Jabbok, border of sons of Ammon,
 Joshua 12:3 and the plain unto sea of Chinneroth to sunrise and unto the sea of the plain, the Salt Sea, to sunrise, the way of the House of Jeshimoth and from south under the slopes of the Pisgah,
 Joshua 12:4 and border of Og, king of the Bashan, from the remnant of the Rephaim,[1] who dwelt in Ashtaroth in Edrei,
-Joshua 12:5 and ruling in mount Hermon and in Salcah and in all of the Bashan unto the border of the Gershurites and the Maachathites and half of the Gilead, border of Sihon, king of Heshbon.
+Joshua 12:5 and ruling in mount Hermon and in Salcah and in all of the Bashan unto the border of the Geshurites and the Maachathites and half of the Gilead, border of Sihon, king of Heshbon.
 
 Joshua 12:6 Moses, servant of Yehvah, and sons of Israel, struck them, and Moses, servant of Yehvah, gave her, a possession, to the Reubenites and to the Gadites and to the half tribe of the Manasseh.
 Joshua 12:7 And these kings of the land that Joshua struck (and sons of Israel) beyond the Jordan to the sea from Baal Gad in the valley of the Lebanon and unto the smooth mountain that goes up to Seir, so Joshua gave her to tribes of Israel, a possession according to their divisions,
@@ -746,7 +746,7 @@ Footnotes to Joshua 12 (Darwin Fish):
 [11] (Joshua 12:21) מְגִדּוֹ (megiddo) “Megiddo” NKJV, etc. - found also in Joshua 17:11; Judges 1:27; 5:19; 1 Kings 4:12; 9:15; 2 Kings 9:27 (where king Ahaziah met his death by Jehu); 23:29-30 (where Josiah met his death by king Necho); 1 Chronicles 7:29; 2 Chronicles 35:22 (Josiah); Zechariah 12:11. This is where the final battle will be fought, Revelation 16:12-16 “Armageddon,” Ἁρμαγεδών (Harmegedôn) = “mountain of Megiddo”
 [12] (Joshua 12:22) קֶדֶשׁ (qedesh) “Kedesh” NKJV, etc. - found also in Joshua 15:23; 19:37; 20:7; 21:32; Judges 4:6, 9-11; 2 Kings 15:29; 1 Chronicles 6:72(H57), 76(H61). This is from the same root as “Kadesh.” See footnote for Genesis 14:7.
 [13] (Joshua 12:22) יָקְנֳעָם (yâqnâ`âm) “Jokneam” NKJV, etc. - found also in Joshua 19:11; 21:34
-[14] (Joshua 12:22) כַּרְמֶל (karmel) “Carmel” NKJV, etc. - found also for this mountain in in the North in Joshua 19:26; 1 Kings 18:19-20, 42; 2 Kings 2:25; 4:25; 2 Chronicles 26:10; Song of Songs 7:5(H6); Isaiah 33:9; 35:2; Jeremiah 46:18; 50:19; Amos 1:2; 9:3; Micah 7:14; Nahum 1:4. Also the name of a city in the South in Joshua 15:55; 1 Samuel 15:12; 25:2, 5, 7, 40. This same exact word is used for “new growth” or a “fruitful field.” See footnote for Leviticus 2:14.
+[14] (Joshua 12:22) כַּרְמֶל (karmel) “Carmel” NKJV, etc. - found also for this mountain in the North in Joshua 19:26; 1 Kings 18:19-20, 42; 2 Kings 2:25; 4:25; 2 Chronicles 26:10; Song of Songs 7:5(H6); Isaiah 33:9; 35:2; Jeremiah 46:18; 50:19; Amos 1:2; 9:3; Micah 7:14; Nahum 1:4. Also the name of a city in the South in Joshua 15:55; 1 Samuel 15:12; 25:2, 5, 7, 40. This same exact word is used for “new growth” or a “fruitful field.” See footnote for Leviticus 2:14.
 [15] (Joshua 12:23) נָפַת (nâphat) “height” ASV, WEB - “elevation” YLT; “heights” NKJV, NAS, etc.; “coast” KJV – in Joshua 11:2 this word with Dor is plural. Here it is singular.
 [16] (Joshua 12:23) גּוֹיִם (goyim) “Nations” KJV, BRG, DRA, GNV - “people” MEV, NKJV (“king of the people of Gilgal”); “Goiim” NAS; “Goyim” YLT
 
@@ -836,8 +836,8 @@ Web page: https://holygods.org/joshua/14/
 
 Joshua 14:1 These are what sons of Israel inherited in land of Canaan which Eleazar the priest and Joshua, son of Nun, and the heads of the fathers of the tribes to sons of Israel allotted them.
 Joshua 14:2 Their inheritance was by lot,[1] just as Yehvah commanded by hand of Moses for the nine tribes and the half tribe.
-Joshua 14:3 And Moses gave the inheritance of the two tribes and the half tribe from beyond to the Jordan, and to the Levities he did not give an inheritance in their midst.
-Joshua 14:4 For sons of Joseph were two tribes, Manasseh and Ephraim, and they did not give a portion to the Levities in the land, except cities to dwell in and their open lands for their livestock and their property.
+Joshua 14:3 And Moses gave the inheritance of the two tribes and the half tribe from beyond to the Jordan, and to the Levites he did not give an inheritance in their midst.
+Joshua 14:4 For sons of Joseph were two tribes, Manasseh and Ephraim, and they did not give a portion to the Levites in the land, except cities to dwell in and their open lands for their livestock and their property.
 Joshua 14:5 Just as Yehvah commanded Moses, so sons of Israel did; and they divided the land.
 
 Joshua 14:6 And sons of Judah drew near to Joshua in the Gilgal. And Caleb, son of Jephunneh the Kenizzite, said to him, “You know the word that Yehvah spoke to Moses, the man of the Gods, concerning me and concerning you[2] in Kadesh Barnea.
@@ -854,7 +854,7 @@ Joshua 14:14 Therefore, Hebron was to Caleb, son of Jephunneh the Kenizzite for 
 Joshua 14:15 And the name of Hebron was formerly Town of Four[5] (he was the great man[6] in the Anakim). And the land was quiet from war.
 
 Footnotes to Joshua 14 (Darwin Fish):
-[1] (Joshua 14:2) גוֹרַל (goral) “lot” - Proverbs 16:33; Jonah 1:7; Acts 1:26. Also, see e.g. Psalm 16:5, “lot” is used for the idea of what falls to you (e.g. Isaiah 57:6; Jeremiah 13:25). In the future, the land will again be divided by lot, see Ezeliel 47:21-23.
+[1] (Joshua 14:2) גוֹרַל (goral) “lot” - Proverbs 16:33; Jonah 1:7; Acts 1:26. Also, see e.g. Psalm 16:5, “lot” is used for the idea of what falls to you (e.g. Isaiah 57:6; Jeremiah 13:25). In the future, the land will again be divided by lot, see Ezekiel 47:21-23.
 [2] (Joshua 14:6) אֹדוֹתַי וְעַל אֹדוֹתֶיךָ ('odotay ve`al 'odoteykhâ) “concerning me and concerning you” YLT; “concerning me and thee” KJV; “concerning you and me” NKJV, NAS
 [3] (Joshua 14:8) “fully after Yehvah” - this is who He is looking for – 2 Chronicles 16:9
 [4] (Joshua 14:12) Remember, at this point Joshua had already eradicated the Anakim from much of the land. See Joshua 11:21-22.
@@ -1007,7 +1007,7 @@ Footnotes to Joshua 15 (Darwin Fish):
 [70] (Joshua 15:36) עֲדִיתַיִם (`adiytayim) “Adithaim” NKJV, etc. - only here.
 [71] (Joshua 15:36) גְּדֵרָה (gidêrâh) “Wall” (e.g. plural, Jeremiah 49:3 “walls”) - NKJV, etc. “Gederah” - found also in 1 Chronicles 4:23.
 [72] (Joshua 15:36) גְדֵרֹתָיִם (gedêrotâyim) “Gederothaim” NKJV, etc. - only here.
-[73] (Joshua 15:37) צְנָן (tsenân) “Zenon” NKJV, etc. - only here.
+[73] (Joshua 15:37) צְנָן (tsenân) “Zenan” NKJV, etc. - only here.
 [74] (Joshua 15:37) חֲדָשָׁה (chadâshâh) “New” (e.g. Leviticus 23:16 “new”) - NKJV, etc. “Hadashah” - only here.
 [75] (Joshua 15:37) מִגְדַּל־גָּד (migddal-gâd) “Tower of Gad” (e.g. Judges 8:17 “tower”) - NKJV, etc. “Migdal Gad” - only here.
 [76] (Joshua 15:38) דִלְעָן (dil`ân) “Dilean” NKJV, etc. - only here.
@@ -1020,7 +1020,7 @@ Footnotes to Joshua 15 (Darwin Fish):
 [83] (Joshua 15:41) גְדֵרוֹת (gedêrot) “Walls” - NKJV, etc. “Gederoth” - this is the plural of “Wall” in Joshua 15:36 (see footnote) – this location also found in 2 Chronicles 28:18.
 [84] (Joshua 15:41) דָּגוֹן (dâgon) “Dagon” NKJV, etc. - also for a location in Asher, Joshua 19:27. Elsewhere for “Dagon” the idol (Judges 16:23; 1 Samuel 5:2-5, 7; 1 Chronicles 10:10).
 [85] (Joshua 15:42) עֶתֶר (`eter) “Ether” NKJV, etc. - found also in Joshua 19:7.
-[86] (Joshua 15:42) עָשָׁן (`âshân) “Smoke” (e.g. Isaiah 4:5 “smoke”) - NKJV, etc. “Ashan” - for a location also found in Joshua 15:419:7; 1 Chronicles 4:32; 6:59(H44).
+[86] (Joshua 15:42) עָשָׁן (`âshân) “Smoke” (e.g. Isaiah 4:5 “smoke”) - NKJV, etc. “Ashan” - for a location also found in Joshua 15:42; 19:7; 1 Chronicles 4:32; 6:59(H44).
 [87] (Joshua 15:43) יִפְתָּח (yiphttâh) “Jephthah” (means “he opens”) only here for a location - NKJV “Jiphtah” yet same name as “Jephthah” in Judges 11:1-3, 5-15, 28-30, 32, 34, 40; 12:1-2, 4, 7, 11.
 [88] (Joshua 15:43) נְצִיב (netsiyv) “Nezib” - only here for a location – same word as in Genesis 19:26 where Lot's wife became a “pillar” of salt. See also footnote for 1 Kings 4:19 (“garrison”).
 [89] (Joshua 15:44) קְעִילָה (qe`iylâh) “Keilah” NKJV, etc. - found also in 1 Samuel 23:1-8, 10-13; Nehemiah 3:17-18. Also, name of a Garmite in 1 Chronicles 4:19.
@@ -1067,7 +1067,7 @@ Web page: https://holygods.org/joshua/16/
 Joshua 16:1 And the lot went out to sons of Joseph from Jordan, Jericho, to waters of Jericho eastward, the wilderness going up from Jericho in the mountain of House of God.
 Joshua 16:2 And it went out from House of God to Luz, and passed over to the border of the Archite[1] Crown.[2]
 Joshua 16:3 And it went down to the sea to the border of the Japhletite[3] unto border of lower House of Horon, and unto Gezer. And its outgoings were to the sea.
-Joshua 16:4 So, sons of Joseph, Ephraim and Manessah, inherited.
+Joshua 16:4 So, sons of Joseph, Ephraim and Manasseh, inherited.
 
 Joshua 16:5 And border of sons of Ephraim to their families was: and border of their inheritance was east of Crown of Addar unto House of upper Horon.
 Joshua 16:6 And the border went out to the sea from north of the Michmethath.[4] And the border went around east of Taanath[5] Shiloh,[6] and passed over it east of Janohah.[7]
@@ -1102,7 +1102,7 @@ Joshua 17:7 And border of Manasseh was from Asher, the Michmethath which is upon
 Joshua 17:8 To Manasseh was land of Apple, and Apple to border of Manasseh to sons of Ephraim.
 Joshua 17:9 And the border went down brook of Kanah, southward to the brook. These cities are to Ephraim among cities of Manasseh. And border of Manasseh was from north to the brook, and its outgoings was to the sea,
 Joshua 17:10 southward to Ephraim, and northward to Manasseh. And the sea was its border, and in Asher they met from north, and Issachar from east.
-Joshua 17:11 And in Issachar and in Asher, Manasseh had House of Shean[4] and her daughters, and Ibleam[5] and her daughters, and inhabitants of Dor and her daughters, and inhabitants of Eye of Dor and her daughters, and inhabitants of Taanach and her daughters, and inhabitants of Meggido and her daughters, three of the Napheth.[6]
+Joshua 17:11 And in Issachar and in Asher, Manasseh had House of Shean[4] and her daughters, and Ibleam[5] and her daughters, and inhabitants of Dor and her daughters, and inhabitants of Eye of Dor and her daughters, and inhabitants of Taanach and her daughters, and inhabitants of Megiddo and her daughters, three of the Napheth.[6]
 Joshua 17:12 And sons of Manasseh were unable to dispossess these cities. And the Canaanite was determined to dwell in that land.
 Joshua 17:13 And it was, when sons of Israel were strong, so they gave the Canaanite to forced labor, and dispossessing, he did not dispossess him.
 
@@ -1242,7 +1242,7 @@ Joshua 19:48 This was inheritance of tribe of sons of Dan to their families, the
 Joshua 19:49 And they finished according to inheritance of the land and to its borders. And sons of Israel gave an inheritance to Joshua, son of Nun, in their midst.
 Joshua 19:50 Upon mouth of Yehvah they gave to him the city for which he asked, Timnath Serah[83] in mountain of Ephraim. And he built the city and dwelt in her.
 
-Joshua 19:51 These were the inheritances that Eleazer the priest, and Joshua, son of Nun, and the heads of the fathers according to tribes of sons of Israel allotted in a lot in Shiloh before Yehvah at the door of the tent of meeting. And they finished from dividing the land.
+Joshua 19:51 These were the inheritances that Eleazar the priest, and Joshua, son of Nun, and the heads of the fathers according to tribes of sons of Israel allotted in a lot in Shiloh before Yehvah at the door of the tent of meeting. And they finished from dividing the land.
 
 Footnotes to Joshua 19 (Darwin Fish):
 [1] (Joshua 19:2) שֶׁבַע (sheva`) “Seven”; NKJV, etc. “Sheba” - see footnote for 2 Samuel 20:1.
@@ -1355,15 +1355,15 @@ Footnotes to Joshua 20 (Darwin Fish):
 === Joshua 21 (Darwin Fish) ===
 Web page: https://holygods.org/joshua/21/
 
-Joshua 21:1 And the heads of the fathers of the Levites drew near to Eleazer the priest, and to Joshua, son of Nun, and to the heads of the fathers of the tribes to sons of Israel.
+Joshua 21:1 And the heads of the fathers of the Levites drew near to Eleazar the priest, and to Joshua, son of Nun, and to the heads of the fathers of the tribes to sons of Israel.
 Joshua 21:2 And they spoke to them in Shiloh in land of Canaan saying, “Yehvah commanded in hand of Moses to give to us cities to dwell in and their open lands[1] for our beasts.”
-Joshua 21:3 So, sons of Israel gave to the Levities from their inheritance according to mouth of Yehvah these cities and their open lands.
+Joshua 21:3 So, sons of Israel gave to the Levites from their inheritance according to mouth of Yehvah these cities and their open lands.
 
-Joshua 21:4 And the lot went out for the families of the Kehathite.[2] And it was to sons of Aaron the priest from the Levities, from tribe of Judah, and from the tribe of the Simeonite,[3] and from tribe of Benjamin, in the lot, thirteen cities.
+Joshua 21:4 And the lot went out for the families of the Kehathite.[2] And it was to sons of Aaron the priest from the Levites, from tribe of Judah, and from the tribe of the Simeonite,[3] and from tribe of Benjamin, in the lot, thirteen cities.
 Joshua 21:5 And to sons of Kehath, those remaining from families of tribe of Ephraim, and from tribe of Dan, and from half tribe of Manasseh, in the lot, ten cities;
 Joshua 21:6 and to sons of Gershon, from families of tribe of Issachar, and from tribe of Asher, and from tribe of Naphtali, and from half tribe of Manasseh in the Bashan, in the lot, thirteen cities;
 Joshua 21:7 and to sons of Merari to their families, from tribe of Reuben, and from tribe of Gad, and from tribe of Zebulun, twelve cities.
-Joshua 21:8 So, sons of Israel gave to the Levities these cities and their open lands, just as Yehvah commanded in hand of Moses in the lot.
+Joshua 21:8 So, sons of Israel gave to the Levites these cities and their open lands, just as Yehvah commanded in hand of Moses in the lot.
 
 Joshua 21:9 And they gave from tribe of sons of Judah, and from tribe of sons of Simeon, these cities which he called them in name.
 Joshua 21:10 And it was to sons of Aaron from the families of the Kohathite, from sons of Levi, for to them was the first lot.
@@ -1387,7 +1387,7 @@ Joshua 21:24 Aijalon and her open lands, and Winepress of a Pomegranate and her 
 Joshua 21:25 And from half tribe of Manasseh were, Taanach and her open lands, and Winepress of a Pomegranate and her open lands, two cities.
 Joshua 21:26 All ten cities and their open lands were to families of those remaining of the sons of Kehath.
 
-Joshua 21:27 And to sons of Gershon[10] from the families of the Levities from half tribe of Manasseh the city of refuge of the killer were, Galon[11] in the Bashan and her open lands, and Beeshterah[12] and her open lands, two cities.
+Joshua 21:27 And to sons of Gershon[10] from the families of the Levites from half tribe of Manasseh the city of refuge of the killer were, Galon[11] in the Bashan and her open lands, and Beeshterah[12] and her open lands, two cities.
 Joshua 21:28 And from tribe of Issachar were, Kishion and her open lands, Daberath and her open lands,
 Joshua 21:29 Jarmuth and her open lands, Eye Gannim and her open lands, four cities.
 
@@ -1404,9 +1404,9 @@ Joshua 21:37 Kedemoth and her open lands, and Mephaath and her open lands, four 
 
 Joshua 21:38 And from tribe of Gad the city of refuge of the killer were, Heights[19] in the Gilead and her open lands, and Two Camps[20] and her open lands,
 Joshua 21:39 Heshbon and her open lands, Jazer and her open lands, all four cities.
-Joshua 21:40 All the cities to sons of Merari to their families those remaining from the families of the Levities, and their lot was twelve cities.
+Joshua 21:40 All the cities to sons of Merari to their families those remaining from the families of the Levites, and their lot was twelve cities.
 
-Joshua 21:41 All the cities of the Levities among possession of sons of Israel were forty eight cities and their open lands.
+Joshua 21:41 All the cities of the Levites among possession of sons of Israel were forty eight cities and their open lands.
 Joshua 21:42 These cities were city, city, and her open lands and around her, thus to all these cities.[21]
 
 Joshua 21:43 And Yehvah gave to Israel all the land he swore to give to their fathers, and they possessed her and dwelt in her.
@@ -1422,7 +1422,7 @@ Footnotes to Joshua 21 (Darwin Fish):
 [6] (Joshua 21:14) אֶשְׁתְּמֹעַ ('eshttemo`a) “Eshtemoa” NKJV, etc. - found also in 1 Samuel 30:28; 1 Chronicles 6:57(H42) - also the name of a man in 1 Chronicles 4:17, 19.
 [7] (Joshua 21:17) גֶּבַע (geva`) “Geba” NKJV, etc. - found also in Judges 20:33; 1 Samuel 13:3; 2 Samuel 5:25; 1 Kings 15:22; 2 Kings 23:8; 1 Chronicles 6:60; 8:6; 2 Chronicles 16:6; Ezra 2:26; Nehemiah 7:30; 11:31; 12:29; Isaiah 10:29; Zechariah 14:10
 [8] (Joshua 21:18) עֲנָתוֹת (`anâtot) “Anathoth” NKJV, etc. - found also in 1 Kings 2:26; 1 Chronicles 6:60; Ezra 2:23; Nehemiah 7:27; 11:32; Isaiah 10:30; Jeremiah 1:1; 11:21, 23; 29:27; 32:7-9. Also, name of a man in 1 Chronicles 7:8; Nehemiah 10:19.
-[9] (Joshua 21:22) קִבְצַיִם (qivtsaiym) “Kibzaim” NKJV, etc. also found in 1 Chronicles 6:68(H53) by the name of “Jokmean” (NKJV, etc.) יָקְמְעָם (yâqme`âm).
+[9] (Joshua 21:22) קִבְצַיִם (qivtsaiym) “Kibzaim” NKJV, etc. also found in 1 Chronicles 6:68(H53) by the name of “Jokmeam” (NKJV, etc.) יָקְמְעָם (yâqme`âm).
 [10] (Joshua 21:27) גֵרְשׁוֹן (gêreshon) “Gershon” son of Levi, Genesis 46:11
 [11] (Joshua 21:27) גָּלוֹן (gâlon) “Galon” (written) - NKJV, etc. “Golan” (read, גּוֹלָן [golân])
 [12] (Joshua 21:27) בְּעֶשְׁתְּרָה (be`eshterâh) “Beeshterah” KJV - “Be Eshterah” NKJV – named עַשְׁתָּרוֹת (`ashtârot) “Ashtaroth” in 1 Chronicles 6:71(H56)
@@ -1486,7 +1486,7 @@ Footnotes to Joshua 22 (Darwin Fish):
 [1] (Joshua 22:16) מַּעַל (ma`al) “unfaithfulness” - NAS “unfaithful act”; KJV, YLT “trespass”; NKJV “treachery” - same word is “unfaithfulness” e.g. in NKJV in Leviticus 26:40 (NAS “unfaithfulness”; KJV “trespass”); Numbers 5:6 (NAS “unfaithfully”; KJV “trespass”); 1 Chronicles 9:1 (NAS “unfaithfulness”; KJV “transgression”); 10:13 (NAS “trespass”; KJV “transgression”); Ezekiel 14:13 (NAS “unfaithfulness”; KJV trespassing”); 15:8 (NAS “unfaithfully”; KJV “trespass”); 18:24 (NAS treachery”; KJV “trespass”); 39:26 (NAS treachery”; KJV “trespasses”); Daniel 9:7 (NAS “unfaithful deeds”; KJV “trespass”). KJV also translates פֶּשַׁע (pesha`) as “trespass” (e.g. Genesis 31:36; 50:17[2x]; etc.), which is more technically a word for “trespass” or “transgression.”
 [2] (Joshua 22:16) See Deuteronomy 12:11-14
 [3] (Joshua 22:17) Not cleansed? Deuteronomy 4:3
-[4] (Joshua 22:20) Others perished for Achan's iniquity, his family, his animals, some of the sons of Israel (Joshua 7). God will do this, bring judgment even upon those who have not been directly involved (who did not do that particular sin). E.g. Ezekiel 21:3-4, He kills both righteous and wicked. Jesus said, your time is always ready (John 7:6; Ecclesiastes 9:12). We can effect others, even bring death upon them, with our sin (e.g. David, 2 Samuel 12:10-12/18:32-33).
+[4] (Joshua 22:20) Others perished for Achan's iniquity, his family, his animals, some of the sons of Israel (Joshua 7). God will do this, bring judgment even upon those who have not been directly involved (who did not do that particular sin). E.g. Ezekiel 21:3-4, He kills both righteous and wicked. Jesus said, your time is always ready (John 7:6; Ecclesiastes 9:12). We can affect others, even bring death upon them, with our sin (e.g. David, 2 Samuel 12:10-12/18:32-33).
 [5] (Joshua 22:22) אֵל אֱלֹהִים ('êl 'elohiym) “God of Gods” or “God, Gods” - NKJV, KJV, etc. “God of gods”; NAS, CSB, etc. “The Mighty One, God”; YLT “The God of gods” - this same exact phrase is only found here again in Joshua 22:22 and in Psalm 50:1 (NKJV, NAS “The Mighty One, God”; KJV “the mighty God”; YLT “The God of gods”). See also footnote for Deuteronomy 10:17.
 [6] (Joshua 22:24) דְּאָגָה (de'âgâh) “anxiety” CJB, LEB - “concern” NAS; “fear” NKJV, KJV, YLT – found also in Proverbs 12:25 (“anxiety” NAS, NKJV); Jeremiah 49:23 (“anxiety” NAS); Ezekiel 4:16 (“anxiety” NAS, NKJV); 12:18-19 (“anxiety” NAS, NKJV).
 
@@ -1561,7 +1561,7 @@ Joshua 24:30 And they buried him in a border of his inheritance in Timnath Serah
 Joshua 24:31 And Israel served Yehvah all days of Joshua and all the days of the elders who prolonged days after Joshua and who knew all works of Yehvah which he did for Israel.
 
 Joshua 24:32 And bones of Joseph which sons of Israel brought up from Egypt they buried in Shechem in the portion of the field that Jacob bought from sons of Donkey, father of Shechem, for one hundred pieces. And they were for sons of Joseph for an inheritance.
-Joshua 24:33 And Eleazar, son of Aaron, died. And they buried him in a hill of Phinehas his son which he gave to him in mountain of Ephriam.
+Joshua 24:33 And Eleazar, son of Aaron, died. And they buried him in a hill of Phinehas his son which he gave to him in mountain of Ephraim.
 
 Footnotes to Joshua 24 (Darwin Fish):
 [1] (Joshua 24:2) “across the river” - “across” עֵבֶר (`êver) from same root word as “Hebrew” עִבְרִי (`ivriy) = “one from beyond” (BDB).
@@ -1629,7 +1629,7 @@ Judges 1:24 And those watching saw a man coming out from the city, and said to h
 Judges 1:25 And he showed them the entrance of the city, and they struck the city by a sword's mouth. And the man and all his family they sent out.
 Judges 1:26 And the man went to the land of the Hittites, and built a city, and called her name Luz, which is her name unto this day.
 
-Judges 1:27 And Manasseh did not dispossess House of Shean and her daughters, and Taanah and her daughters, and inhabitant of Dor and her daughters, and inhabitants of Ibleam and her daughters, and inhabitants of Meggido and her daughters. And the Canaanite was determined to dwell in that land.
+Judges 1:27 And Manasseh did not dispossess House of Shean and her daughters, and Taanach and her daughters, and inhabitant of Dor and her daughters, and inhabitants of Ibleam and her daughters, and inhabitants of Megiddo and her daughters. And the Canaanite was determined to dwell in that land.
 Judges 1:28 And it was, when Israel was strong, so he put the Canaanite to forced labor,[19] and dispossessing, he did not dispossess.[20]
 
 Judges 1:29 And Ephraim did not dispossess the Canaanite who dwelt in Gezer, and the Canaanite dwelt in his midst in Gezer.
@@ -1684,7 +1684,7 @@ Judges 2:6 And Joshua sent the people away, and sons of Israel went, each to his
 
 Judges 2:7 And the people served Yehvah all days of Joshua and all the days of the elders who prolonged days after Joshua, who saw all the great work that Yehvah did for Israel.
 Judges 2:8 And Joshua, son of Nun, servant of Yehvah, died, a son of one hundred and ten years.
-Judges 2:9 And they buried him in border of his inheritance in Timnath Heres[6] in mountain of Ephriam north of mount Gaash.
+Judges 2:9 And they buried him in border of his inheritance in Timnath Heres[6] in mountain of Ephraim north of mount Gaash.
 Judges 2:10 And also, all that generation was gathered to their fathers, and a new generation arose after them who did not know Yehvah nor the work which he did for Israel.
 
 Judges 2:11 And sons of Israel did the bad in eyes of Yehvah, and served the Baals.[7]
@@ -1717,7 +1717,7 @@ Footnotes to Judges 2 (Darwin Fish):
 [9] (Judges 2:15) יֵּצֶר (yêtser) “he was distressing” - NKJV, KJV, NAS “they were . . . distressed” - this is literally “he was distressed” or “distressing,” but “to them” לָהֶם (lâhem) indicates possession; thus “they were . . . distressed” or “it was distressing to them.”
 [10] (Judges 2:18) דֹחֲקֵיהֶם (dochaqêyhem) “their afflictors” - NAS “those who . . . afflicted them”; NKJV “those who . . . harassed them”; “them that . . . vexed them”; “those thrusting them away” YLT - found also only in Joel 2:8 “push” NKJV, “crowd” NAS; “thrust” KJV; “press” YLT
 [11] (Judges 2:19) הִפִּילוּ (hipiylu) “cease” - more literally, “cause to fall”
-[12] (Judges 2:19) קָּשָׁה (qâshâh) “stubborn” = hard, e.g. in Exodus 1:13 “hard” bondage, or related verb in Exodus 7:3 “I will harden Pharoah's heart.” God makes the heart hard, stubborn (Romans 9:18).
+[12] (Judges 2:19) קָּשָׁה (qâshâh) “stubborn” = hard, e.g. in Exodus 1:13 “hard” bondage, or related verb in Exodus 7:3 “I will harden Pharaoh's heart.” God makes the heart hard, stubborn (Romans 9:18).
 [13] (Judges 2:21) וַיָּמֹת (vayyâmot) “and died” literally – in other words, “when he died” NKJV, KJV, NAS, YLT, etc.
 [14] (Judges 2:23) יַּנַּח (yannach) “gave . . . rest” - NKJV, KJV “left”; NAS “allowed . . . to remain” - from the same root as Noach's name, rest (see footnote for Genesis 5:29).
 
@@ -2109,7 +2109,7 @@ Judges 7:17 And he said to them, “Look from me and do so. And behold, I will g
 Judges 7:18 When I blow in the horn, I and all who are with me, so you shall blow in the horns. So, you also shall blow in the horns around all the camp. And you shall say, 'To Yehvah and to Gideon!'”
 
 Judges 7:19 And Gideon went, and a hundred men who were with him, at the edge of the camp at the beginning of the middle night watch setting up, just as they were setting up the guards. And they blew in the horns, and shattered the jars that were in their hand.
-Judges 7:20 And the three companies[7] blew in the trumpets and broke the jars. And they held onto the torches with their left hand and in their right hand the horns to blow. And they cried out, “Yehvah's and Gidion's sword!”
+Judges 7:20 And the three companies[7] blew in the trumpets and broke the jars. And they held onto the torches with their left hand and in their right hand the horns to blow. And they cried out, “Yehvah's and Gideon's sword!”
 Judges 7:21 And they stood each in his place around the camp. And all the camp ran. And they shouted and fled.
 
 Judges 7:22 And the three hundred blew the horns, and Yehvah set a sword each against his friend[8] and against all the camp. And the camp fled unto House of the Acacia[9] toward Zererah[10] as far as edge of Abel Meholah[11] by Tabbath.[12]
@@ -2121,7 +2121,7 @@ Footnotes to Judges 7 (Darwin Fish):
 [1] (Judges 7:1) Here the narrative, God, calls him by the same name given to him by his father, which means, “Let Baal contend.”
 [2] (Judges 7:1) חֲרֹד (charod) “Harod” - only here.
 [3] (Judges 7:1) מּוֹרֶה (moreh) “Moreh” - see footnote for Genesis 12:6.
-[4] (Judges 7:3) This was according the law found in Deuteronomy 20:8.
+[4] (Judges 7:3) This was according to the law found in Deuteronomy 20:8.
 [5] (Judges 7:4) אֶצְרְפֶנּוּ ('etsrephennu) “I will refine him” - pronominal suffix is singular masculine, thus “him” referring to the people הָעָם (hâ`âm), which is singular masculine as well. The verb here, “test', is the same word used for “refine” e.g. in Jeremiah 9:7 (H6); Daniel 11:35; Zechariah 13:9 (NKJV “refine”), all similar context, refining (testing) people. This is also the same root word for refining silver (e.g. Zechariah 13:9).
 [6] (Judges 7:10) פֻרָה (Purâh) “Purah” - only also in Judges 7:11.
 [7] (Judges 7:16, Judges 7:20) רָאשִׁים (râ'shiym) “companies” - more literally, “heads”
@@ -2168,23 +2168,23 @@ Judges 8:22 And men of Israel said to Gideon, “Rule over us, both you, also yo
 Judges 8:23 And Gideon said to them, “I will not rule over you, and my son will not rule over you. Yehvah shall rule over you.”
 Judges 8:24 And Gideon said to them, “Let me ask from you a request. So, give to me each a ring of his spoil.” For they had rings of gold, because they were Ishmaelites.
 Judges 8:25 And they said, “Giving, we will give.” And they spread out the garment and threw there each a ring of his spoil.
-Judges 8:26 And the weight of the gold rings which he requested was one thousand seven hundred of gold, apart from the crescent ornaments, and the pendants, and the purple robes that were on kings of Midian, and apart from the necklaces which were on their camels necks.
+Judges 8:26 And the weight of the gold rings which he requested was one thousand seven hundred of gold, apart from the crescent ornaments, and the pendants, and the purple robes that were on kings of Midian, and apart from the necklaces which were on their camels' necks.
 Judges 8:27 And Gideon made it into an ephod and placed it in his city in Ophrah. And all Israel played the prostitute after it there. And it was to Gideon and to his house for a snare.[24]
 Judges 8:28 So, Midian was subdued before sons of Israel, and they did not again lift their head. And the land was quiet forty years in Gideon's days.
 
-Judges 8:29 And Jerubaal, son of Joash, went and dwelt in his house.
+Judges 8:29 And Jerubbaal, son of Joash, went and dwelt in his house.
 Judges 8:30 And Gideon had seventy[25] sons going out his loins, for he had many women.[26]
 Judges 8:31 And his concubine who was in Shechem also bore to him a son, and he made his name Abimelech.[27]
 Judges 8:32 And Gideon, son of Joash, died in a good old age. And he was buried in tomb of Joash his father in Ophrah of the Abi-Ezrite.
 Judges 8:33 And it was, just as Gideon died, so sons of Israel turned and played the prostitute after the Baals. And they set up for themselves Covenant Baal[28] for Gods.[29]
 Judges 8:34 And sons of Israel did not remember Yehvah their Gods who delivered them from hand of all their enemies roundabout.
-Judges 8:35 And they did not deal kindly with house of Jerubaal, Gideon, for all the good which he did with Israel.
+Judges 8:35 And they did not deal kindly with house of Jerubbaal, Gideon, for all the good which he did with Israel.
 
 Footnotes to Judges 8 (Darwin Fish):
 [1] (Judges 8:1) In other words, they strongly contended with him.
 [2] (Judges 8:2) עֹלְלוֹת (`ollot) “gleaning” = “going over a second time” BDB – e.g. Leviticus 19:10; Deuteronomy 24:21; Ruth 2:2.
 [3] (Judges 8:2) בָּצִיר (bâtsiyr) “vintage” as used here = “a season's yield of grapes or wine from a vineyard “ MW
-[4] (Judges 8:2) See Judges 6:34. Abiezer was called up to war, whereas Ephriam was not, and that's their beef with Gideon.
+[4] (Judges 8:2) See Judges 6:34. Abiezer was called up to war, whereas Ephraim was not, and that's their beef with Gideon.
 [5] (Judges 8:3) רוּחָם (ruchâm) “their spirit” Green, DARBY, DRA; “their anger” NKJV, KJV, NAS; “anger” is not in the Hebrew.
 [6] (Judges 8:3) רָפְתָה (râphtâh) “relaxed” (BDB “sink, relax”); “subsided” NKJV, NAS; “abated” KJV
 [7] (Judges 8:3) מֵעָלָיו (mê`âlâyv) “toward him” - more literally, “from upon him”
@@ -2202,7 +2202,7 @@ Footnotes to Judges 8 (Darwin Fish):
 [19] (Judges 8:16) יֹּדַע (yoda`) “taught” NKJV, KJV, Green, etc.; “disciplined” NAS
 [20] (Judges 8:18) אֵיפֹה ('êyphoh) “Where” ESV, RSV, LXX (ποῦ [pou]); “How” YLT; “What kind of” NKJV, NAS; “What manner of” KJV – this is a peculiar use. Elsewhere, always “where” (Genesis 37:16; Ruth 2:19; 1 Samuel 19:22; 2 Samuel 9:4; Job 4:7; 38:4; Isaiah 49:21; Jeremiah 3:2; 36:19; ).
 [21] (Judges 8:18) בְּנֵי (benêy) “sons” (plural noun) YLT, CJB, etc.; “son” NKJV, NAS; “children” KJV
-[22] (Judges 8:19) חַי־יְהוָה (chay-yehvâh) “Yehvah lives” - YLT “Jehovah liveth”; Green “As Jehovah lives”; NKJV, etc. “*As *the LORD lives” - same exact words as in Psalm 18:46(H47) “The LORD lives!” (NKJV). Used when taking an oath (e.g. 1 Samuel 20:3; 1 Kings 1:29). This exact phrase can also be found in Ruth 3:13; 1 Samuel 14:39, 45; 19:6; 20:21; 25:26, 34; 26:10, 16; 28:10; 29:6; 2 Samuel 4:9; 12:5; 14:11; 15:21; 22:47; 1 Kings 2:24; 17:1, 12; 18:10, 15; 22:14; 2 Kings 2:2, 4, 6; 3:14; 4:30; 5:16, 20; 2 Chronicles 18:13; Jeremiah 4:2; 5:2; 12:16; 16:14-15; 23:7-8; 38:16; Hosea 4:15. There is also חַי־אֵל (chay-'êl) “God lives” in Job 27:2; חַי הָאֱלֹהִים (chay hâ'elohym, singular adjective, plural noun) “the Gods, He lives” in 2 Samuel 2:27; חַי־אֲדֹנָי יְהוִה (chay-'adonây yehvih) “Yehvih Lords, He lives” in Jeremiah 44:26; חַי יְהוָה צְבָאוֹת (chay yehvâh tsevâot) "Yehvah of armies lives" in Kings 18:15; 2 Kings 3:14; חֵי הָעוֹלָם (chay hâ`olâm) “the eternal lives” in Daniel 12:7; by God Himself, חַי־אָנִי (chay-'âniy) “I live” in Numbers 14:21, 28; Isaiah 49:18; Jeremiah 22:24; 46:18; Ezekiel 5:11; 14:16, 18, 20; 16:48; 17:16, 19; 18:3; 20:3, 31, 33; 33:11, 27; 34:8; 35:6, 11; Zephaniah 2:9; and חַי אָנֹכִי לְעֹלָם (chay 'ânokiy le`olâm) “I live forever” in Deuteronomy 32:40.
+[22] (Judges 8:19) חַי־יְהוָה (chay-yehvâh) “Yehvah lives” - YLT “Jehovah liveth”; Green “As Jehovah lives”; NKJV, etc. “*As *the LORD lives” - same exact words as in Psalm 18:46(H47) “The LORD lives!” (NKJV). Used when taking an oath (e.g. 1 Samuel 20:3; 1 Kings 1:29). This exact phrase can also be found in Ruth 3:13; 1 Samuel 14:39, 45; 19:6; 20:21; 25:26, 34; 26:10, 16; 28:10; 29:6; 2 Samuel 4:9; 12:5; 14:11; 15:21; 22:47; 1 Kings 2:24; 17:1, 12; 18:10, 15; 22:14; 2 Kings 2:2, 4, 6; 3:14; 4:30; 5:16, 20; 2 Chronicles 18:13; Jeremiah 4:2; 5:2; 12:16; 16:14-15; 23:7-8; 38:16; Hosea 4:15. There is also חַי־אֵל (chay-'êl) “God lives” in Job 27:2; חַי הָאֱלֹהִים (chay hâ'elohym, singular adjective, plural noun) “the Gods, He lives” in 2 Samuel 2:27; חַי־אֲדֹנָי יְהוִה (chay-'adonây yehvih) “Yehvih Lords, He lives” in Jeremiah 44:26; חַי יְהוָה צְבָאוֹת (chay yehvâh tsevâot) "Yehvah of armies lives" in 1 Kings 18:15; 2 Kings 3:14; חֵי הָעוֹלָם (chay hâ`olâm) “the eternal lives” in Daniel 12:7; by God Himself, חַי־אָנִי (chay-'âniy) “I live” in Numbers 14:21, 28; Isaiah 49:18; Jeremiah 22:24; 46:18; Ezekiel 5:11; 14:16, 18, 20; 16:48; 17:16, 19; 18:3; 20:3, 31, 33; 33:11, 27; 34:8; 35:6, 11; Zephaniah 2:9; and חַי אָנֹכִי לְעֹלָם (chay 'ânokiy le`olâm) “I live forever” in Deuteronomy 32:40.
 [23] (Judges 8:21) פְגַע (phega`) “come against” - “attack” ISV, MEV; “kill” NKJV; “fall” YLT, KJV, NAS – not technically a word for “kill” or “fall” - basic idea of the construction here (with the preposition בְּ [be]) is to “meet” in a hostile way (e.g. Numbers 35:19, 21), thus here “come against” or “attack.”
 [24] (Judges 8:27) מוֹקֵשׁ (moqêsh) “snare” - same word used in Psalm 106:36 for the snare of idolatry.
 [25] (Judges 8:30) Gideon actually had a total of 72 sons (recorded). The concubine's son in verse 31 is an additional (“also”) son, and the youngest, Jotham, mentioned in Judges 9:5, is an additional son, since Abimelech killed seventy, but Jotham escaped.
@@ -2214,12 +2214,12 @@ Footnotes to Judges 8 (Darwin Fish):
 === Judges 9 (Darwin Fish) ===
 Web page: https://holygods.org/judges/9/
 
-Judges 9:1 And Abimelech, son of Jerubaal, went to Shechem to his mother's brothers and spoke to them and to all family of house of his mother's father saying,
-Judges 9:2 “Please speak in the ears of all lords[1] of Shechem, 'What is good for you, the one who rules among you, seventy men, all sons of Jerubaal, or one man rule among you? And remember that I am your bone and your flesh.'”
+Judges 9:1 And Abimelech, son of Jerubbaal, went to Shechem to his mother's brothers and spoke to them and to all family of house of his mother's father saying,
+Judges 9:2 “Please speak in the ears of all lords[1] of Shechem, 'What is good for you, the one who rules among you, seventy men, all sons of Jerubbaal, or one man rule among you? And remember that I am your bone and your flesh.'”
 Judges 9:3 And his mother's brothers spoke for him in the ears of all lords of Shechem all these words. And their heart was inclined after Abimelech, for they said, “He is our brother.”
 Judges 9:4 And they gave to him seventy of silver from house[2] of Covenant Baal. And Abimelech hired with them empty[3] and reckless men, and they went after him.[4]
 
-Judges 9:5 And he went to his father's house to Ophrah and killed his brothers, sons of Jerubaal, seventy men, upon one stone. And Jotham,[5] son of Jerubaal, the youngest, remained, for he was hidden.[6]
+Judges 9:5 And he went to his father's house to Ophrah and killed his brothers, sons of Jerubbaal, seventy men, upon one stone. And Jotham,[5] son of Jerubbaal, the youngest, remained, for he was hidden.[6]
 Judges 9:6 And all lords of Shechem gathered together and all House of Millo.[7] And they went and made Abimelech king beside terebinth at the standing[8] that was in Shechem.
 
 Judges 9:7 And they told Jotham, and he went and stood on top of mount Gerizim. And he lifted up his voice and cried out. And he said to them, “Listen to me, lords of Shechem. And Gods, may he listen to you.
@@ -2232,21 +2232,21 @@ Judges 9:13 And the vine said to them, 'Shall I cease my new wine which cheers G
 Judges 9:14 And all the trees said to the bramble,[11] 'You come reign over us.'
 Judges 9:15 And the bramble said to the trees, 'If in truth you anoint me to be king over you, come seek refuge in my shadow. And if not, let fire come out from the bramble and consume the cedars of Lebanon.'”
 
-Judges 9:16 “And now, if in truth and perfection you have made and caused Abimelech to reign, and you have done good with Jerubaal and with his sons, and if you have done to him as his hands deserve,
+Judges 9:16 “And now, if in truth and perfection you have made and caused Abimelech to reign, and you have done good with Jerubbaal and with his sons, and if you have done to him as his hands deserve,
 Judges 9:17 wherewith my father waged war for you, and cast his soul aside,[12] and delivered you from hand of Midian.
 Judges 9:18 And you, you have risen up against my father's house today, and killed his sons, seventy men upon one stone. And you have made Abimelech, son of his female slave, to reign over lords of Shechem, because he is your brother.
-Judges 9:19 And if in truth and in perfection you have done with Jerubaal and with his house this day, rejoice in Abimelech, and let him also rejoice in you.
+Judges 9:19 And if in truth and in perfection you have done with Jerubbaal and with his house this day, rejoice in Abimelech, and let him also rejoice in you.
 Judges 9:20 And if not, may fire go out from Abimelech and consume lords of Shechem and House of Millo, and may fire go out from lords of Shechem and from House of Millo and consume Abimelech.”
 Judges 9:21 And Jotham fled and hurried and went to Well[13] and dwelt there from the face of[14] Abimelech his brother.
 
 Judges 9:22 And Abimelech ruled over Israel for three years.
 Judges 9:23 And Gods, he sent a bad spirit[15] between Abimelech and lords of Shechem. And lords of Shechem dealt treacherously with Abimelech,
-Judges 9:24 to bring the violence of the seventy sons of Jerubaal and their blood to be set upon Abimelech their brother, who killed them, and upon lords of Shechem, who strengthened his hands to kill his brothers.
+Judges 9:24 to bring the violence of the seventy sons of Jerubbaal and their blood to be set upon Abimelech their brother, who killed them, and upon lords of Shechem, who strengthened his hands to kill his brothers.
 Judges 9:25 And lords of Shechem set ambushes against him on the tops of the mountains, and they robbed all who passed by them on the way. And it was told to Abimelech.
 Judges 9:26 And Gaal,[16] son of Servant,[17] and his brothers, came and crossed over into Shechem, and lords of Shechem trusted in him.
 
 Judges 9:27 And they went out into the field and harvested their vineyards and trod and made merry. And they went into house of their gods[18] and ate and drank and cursed Abimelech.
-Judges 9:28 And Gaal, son of Servant, said, “Who is Abimelech and who is Shechem that we should serve him? Is he not son of Jerubaal, and Zebul[19] his officer? Serve men of Donkey, father of Shechem. So, why should we serve him?
+Judges 9:28 And Gaal, son of Servant, said, “Who is Abimelech and who is Shechem that we should serve him? Is he not son of Jerubbaal, and Zebul[19] his officer? Serve men of Donkey, father of Shechem. So, why should we serve him?
 Judges 9:29 And who gives this people into my hand? So, I would remove Abimelech.” And he said to Abimelech, “Increase your army and come out.”
 
 Judges 9:30 And Zebul, leader of the city, heard the words of Gaal, son of Servant, and his anger burned.
@@ -2281,14 +2281,14 @@ Judges 9:53 And one woman cast an upper millstone upon Abimelech's head, and it 
 Judges 9:54 And he quickly called to the young man carrying his things and said to him, “Draw your sword and kill me, lest they say about me, 'A woman killed him.'”[31] And his young man pierced him, and he died.
 Judges 9:55 And men of Israel saw that Abimelech died, and they went each to his place.
 Judges 9:56 So Gods, he brought back the bad of Abimelech which he did to his father for killing his seventy brothers.
-Judges 9:57 And Gods, he brought back all the bad of men of Shechem on their heads. And curse[32] of Jotham, son of Jerubaal, came to them.
+Judges 9:57 And Gods, he brought back all the bad of men of Shechem on their heads. And curse[32] of Jotham, son of Jerubbaal, came to them.
 
 Footnotes to Judges 9 (Darwin Fish):
 [1] (Judges 9:2) בַּעֲלֵי (ba`alêy) “lords of” HCSB, ISV, LEB; “men of” NKJV, KJV; “leaders” NAS
 [2] (Judges 9:4) בֵּית (bêyt) “house” KJV, NAS, YLT; “temple” NKJV
 [3] (Judges 9:4) רֵיקִים (rêyqiym) “empty” - OJB “morally empty”; NKJV, NAS, etc. “worthless”; KJV, YLT “vain” - this is the same word for the “empty” jars in Judges 7:16.
 [4] (Judges 9:4) i.e. they followed him.
-[5] (Judges 9:5) יוֹתָם (yotâm) “Jotham” - found also in Judges 9:7, 21; 57. There is also by this name Azariah's son in 2 Kings 15:5, 7, 30, 32, 36, 38; 16:1; 3:12; 5:17; 2 Chronicles 26:21, 23; 27:1, 6-7, 9; Isaiah 1:1; 7:1; Hosea 1:1; Micah 1:1. There is also the son of Jahdai in 1 Chronicles 2:47.
+[5] (Judges 9:5) יוֹתָם (yotâm) “Jotham” - found also in Judges 9:7, 21; 57. There is also by this name Azariah's son in 2 Kings 15:5, 7, 30, 32, 36, 38; 16:1; 1 Chronicles 3:12; 5:17; 2 Chronicles 26:21, 23; 27:1, 6-7, 9; Isaiah 1:1; 7:1; Hosea 1:1; Micah 1:1. There is also the son of Jahdai in 1 Chronicles 2:47.
 [6] (Judges 9:5) נֶחְבָּא (nechbâ') “he was hidden” YLT, NABRE; “he hid himself” NKJV, KJV, NAS; “he had hidden” Green – Niphal (passive) verb.
 [7] (Judges 9:6) מִלּוֹא (millo') “Millo” - also found in Judges 9:20 for this location. There is also “House of Millo” (מִלֹּא [millo']) in 2 Kings 12:21(H20). There is also “the Millo” (הַמִּלּוֹא ([hammillo'] “citadel” BDB) in 2 Samuel 5:9; 1 Kings 9:15, 24; 11:27; 1 Chronicles 11:8; 2 Chronicles 32:5 – exact meaning unknown.
 [8] (Judges 9:6) מֻצָּב (mutstsâv) “the standing” - exact meaning unknown, basic idea is something fixed and standing - variously translated, NKJV, KJV, NAS, etc. “pillar”; YLT “the camp”; Green “the outpost”; DRA, WYC that “stood”; GW, NOG “still standing”; TLB “the garrison”; NLV that “had been set up”
@@ -2352,7 +2352,7 @@ Footnotes to Judges 10 (Darwin Fish):
 [7] (Judges 10:8) יְרֹצְצוּ (yerotstsu) “crushed” CSB, NAS; “oppressed” NKJV, KJV – same word for “crushed” NKJV in Judges 9:53.
 [8] (Judges 10:16) אֱלֹהֵי הַנֵּכָר ('elohay hannêkâr) “gods of the foreigner” - Green “the gods of the alien”; YLT “the gods of the stranger”; “foreign gods” NKJV, NAS; “strange gods” KJV. This phrase is also found in Genesis 35:2, 4; Joshua 24:23; 1 Samuel 7:3; 2 Chronicles 33:15.
 [9] (Judges 10:16) תִּקְצַר (tiqtsar) “was short” - NKJV “could no longer endure”; NAS “could bear” NAS; KJV “was grieved” - same word e.g. in Numbers 11:23 “been shortened” (NKJV), translated “impatient” (NKJV, NAS) in Job 21:4.
-[10] (Judges 10:17) יִּצָּעֲקוּ (yitsâ`aqu) “were called together” Green; “are called together” YLT; “gathered together” NKJV, KJV, NAS – same root word (but here passive, Niphil) in Judges 10:12 for “cried out.”
+[10] (Judges 10:17) יִּצָּעֲקוּ (yitsâ`aqu) “were called together” Green; “are called together” YLT; “gathered together” NKJV, KJV, NAS – same root word (but here passive, Niphal) in Judges 10:12 for “cried out.”
 [11] (Judges 10:17) מִּצְפָּה (mitspâh) “Lookout”; NKJV, etc. “Mizpah” - see Genesis 31:49 and footnote.
 
 === Judges 11 (Darwin Fish) ===
@@ -2453,7 +2453,7 @@ Judges 12:15 And Abdon son of Hillel the Pirathonite died and was buried in Pira
 Footnotes to Judges 12 (Darwin Fish):
 [1] (Judges 12:1) צָפוֹנָה (tsâphon) “to North” - Green “northward”; NKJV “toward Zaphon” - see footnote for Joshua 13:27.
 [2] (Judges 12:3) מוֹשִׁיעַ (moshiy`a) “savior”; YLT “saviour”; “would deliver” NKJV, NAS
-[3] (Judges 12:5) אֶפְרָתִי ('ephrâtiy) “Ephraimite” NKJV, etc.; Ephrathite JUB - Ephraimite = Ephrathite – see e.g. 1 Samuel 12:17.
+[3] (Judges 12:5) אֶפְרָתִי ('ephrâtiy) “Ephraimite” NKJV, etc.; Ephrathite JUB - Ephraimite = Ephrathite – see e.g. 1 Samuel 17:12.
 [4] (Judges 12:6) שִׁבֹּלֶת (shibbolet) “Shibboleth” = either “grain” (e.g. Job 24:24) or “channel” (NKJV) of water or “flowing stream” NAS (e.g. Isaiah 27:12).
 [5] (Judges 12:8) אִבְצָן ('ivtsân) “Ibzan” - found also in Judges 12:10.
 [6] (Judges 12:9) הַחוּץ (hachuts) “the outside”; NAS, ESV “outside”; KJV “abroad”; NKJV “elsewhere”
@@ -2675,7 +2675,7 @@ Footnotes to Judges 17 (Darwin Fish):
 [6] (Judges 17:5) תְרָפִים (terâphiym) “teraphim” (= idols) - see footnote for Genesis 31:19.
 [7] (Judges 17:8) לַעֲשׂוֹת (la`asot) "to do" MEV; "as" NKJV, etc.; "as he made" NAS; "to work" YLT.
 [8] (Judges 17:8) דַּרְכּוֹ (darko) “his journey” NAS; LEB; “he journeyed” NKJV; “his way” YLT.
-[9] (Judges 17:10) לַיָּמִים (layyâmiym) “for the days” YLT; “per year” NKJV – “days” sometimes = a “year” e.g. Exodus 13:10 (see footnote); Leviticus 25:29; Number 9:22; 1 Samuel 1:21; 2:19; 20:6; 27:7; 2 Samuel 14:26.
+[9] (Judges 17:10) לַיָּמִים (layyâmiym) “for the days” YLT; “per year” NKJV – “days” sometimes = a “year” e.g. Exodus 13:10 (see footnote); Leviticus 25:29; Numbers 9:22; 1 Samuel 1:21; 2:19; 20:6; 27:7; 2 Samuel 14:26.
 
 === Judges 18 (Darwin Fish) ===
 Web page: https://holygods.org/judges/18/
@@ -2688,7 +2688,7 @@ Judges 18:4 And he said to them, “Like this and like this Micah did for me. An
 Judges 18:5 And they said to him, “Please ask of Gods, so we may know if we will prosper, our way on which we are going.”
 Judges 18:6 And the priest said to them, “Go in peace before Yehvah, your way that you go in it.”
 
-Judges 18:7 And the five men went and came to Lion.[2] And they saw the people who were in it's midst dwelling securely as judgment of Sidonians, quiet and secure. And there was none humiliating a thing in the land, possessing restraint. And they were far from Sidonians, and they had not a thing with man.
+Judges 18:7 And the five men went and came to Lion.[2] And they saw the people who were in its midst dwelling securely as judgment of Sidonians, quiet and secure. And there was none humiliating a thing in the land, possessing restraint. And they were far from Sidonians, and they had not a thing with man.
 Judges 18:8 And they came to their brethren at Zorah and Eshtaol, and their brethren said to them, “How are you?”[3]
 
 Judges 18:9 And they said, “Arise and let us go up against them, for we have seen the land, and behold, very good. And you are hesitating?[4] Do not be sluggish to go, to enter to possess the land.
@@ -2960,7 +2960,7 @@ Ruth 1:19 And the two of them went until coming to the House of Bread. And it wa
 Ruth 1:20 And she said to them, “Do not call me Naomi. Call me Bitter, for the Almighty has dealt very bitterly with me.
 Ruth 1:21 I went full and Yehvah brought me back empty. Why do you call me Naomi, and Yehvah has answered against me; and the Almighty has done bad to me?”
 
-Ruth 1:22 And Naomi returned and Ruth the Moabitess her daughter-in-law with her, who returned from the fields of Moab. And they came to the House of Bread at beginning of barely harvest.
+Ruth 1:22 And Naomi returned and Ruth the Moabitess her daughter-in-law with her, who returned from the fields of Moab. And they came to the House of Bread at beginning of barley harvest.
 
 Footnotes to Ruth 1 (Darwin Fish):
 [2] (Ruth 1:1) שְׁפֹט (shephot) “judging” YLT, CJB; “judged” Green, ASV, WEB; “ruled” NKJV, KJV, etc.; “governed” NAS.
@@ -2968,7 +2968,7 @@ Footnotes to Ruth 1 (Darwin Fish):
 [4] (Ruth 1:2) נָעֳמִי (nâ'âmiy) “Naomi” - found also in Ruth 1:3, 8, 11, 19-22, 2:1-2, 6, 20, 22; 3:1; 4:3, 5, 9, 14, 16-17.
 [5] (Ruth 1:2) מַחְלוֹן (machlon) “Mahlon” - found also in Ruth 1:5; 4:9-10.
 [6] (Ruth 1:2) כִלְיוֹן (khilon) “Chilion” - found also in Ruth 1:5; 4:9.
-[7] (Ruth 1:4) Moabites are descendents of Lot (Genesis 19:37 see footnote). The Israelites committed sexual immorality and idolatry with Moabite women in Numbers 25:1-5. The Moabites are *not *in the list of forbidden marriages in Deuteronomy 7. Yet, Nehemiah condemns the Jews for marrying Moabite women in Nehemiah 13. Why? The concern given is their pagan faith. See Nehemiah 13:23-27. This concern is along the lines of Proverbs 12:26; 13:20; 1 Corinthians 15:33; 2 Corinthians 6:14-7:1. Likewise, Ezra 9:1 (“Moabites”) reveals it was “concerning their abominations,” כְּתוֹעֲבֹתֵיהֶם (keto`avotêyhem), of the people to whom Israel had made marital unions (Ezra 9:2). Ezra 9:14 reiterates, “the peoples of these abominations.” Ezra 10 records their repentance of their marital unions in which they divorced their pagan wives, sending both their pagan spouses, and the children born to them, away (Ezra 10:3, 10-11 [“do His will”], 19). Moreover, the word for “pagan” wives in Nehemiah and Ezra is a plural word meaning female “foreigners,” נָכְרִיּוֹת (nâkriyyot), e.g. Geneis 31:15 (NAS). This same word in the singular is used in Proverbs for the “seductress” (NKJV, i.e. “pagan woman”) in 2:16; 5:20; 6:24; 7:5; 23:27; 27:13.
+[7] (Ruth 1:4) Moabites are descendents of Lot (Genesis 19:37 see footnote). The Israelites committed sexual immorality and idolatry with Moabite women in Numbers 25:1-5. The Moabites are *not *in the list of forbidden marriages in Deuteronomy 7. Yet, Nehemiah condemns the Jews for marrying Moabite women in Nehemiah 13. Why? The concern given is their pagan faith. See Nehemiah 13:23-27. This concern is along the lines of Proverbs 12:26; 13:20; 1 Corinthians 15:33; 2 Corinthians 6:14-7:1. Likewise, Ezra 9:1 (“Moabites”) reveals it was “concerning their abominations,” כְּתוֹעֲבֹתֵיהֶם (keto`avotêyhem), of the people to whom Israel had made marital unions (Ezra 9:2). Ezra 9:14 reiterates, “the peoples of these abominations.” Ezra 10 records their repentance of their marital unions in which they divorced their pagan wives, sending both their pagan spouses, and the children born to them, away (Ezra 10:3, 10-11 [“do His will”], 19). Moreover, the word for “pagan” wives in Nehemiah and Ezra is a plural word meaning female “foreigners,” נָכְרִיּוֹת (nâkriyyot), e.g. Genesis 31:15 (NAS). This same word in the singular is used in Proverbs for the “seductress” (NKJV, i.e. “pagan woman”) in 2:16; 5:20; 6:24; 7:5; 23:27; 27:13.
 [8] (Ruth 1:4) רוּת (rut) “Ruth” - found also in Ruth 1:14, 16, 22; 2:2, 8, 21-22; 3:9; 4:5,10, 13.
 [9] (Ruth 1:6) לָהֶם לָחֶם (lâhem lâhem) “bread to them” - same words here – “bread” is one word, and “to them” is the other.
 [10] (Ruth 1:17) With Ruth saying she will be buried where Naomi is buried, she declares death won't even separate them!
@@ -3111,7 +3111,7 @@ Footnotes to the title of 1 Samuel (Darwin Fish):
 === 1 Samuel 1 (Darwin Fish) ===
 Web page: https://holygods.org/1-samuel/1/
 
-1 Samuel 1:1 And there was one man from the Heights of Watchmen[2] from mount Ephraim, and his name was Elkanah, son of Jeroham,[3] son of Elihu,[4] son of Tohu,[5] son of Zuph,[6] an Ephramite.
+1 Samuel 1:1 And there was one man from the Heights of Watchmen[2] from mount Ephraim, and his name was Elkanah, son of Jeroham,[3] son of Elihu,[4] son of Tohu,[5] son of Zuph,[6] an Ephraimite.
 1 Samuel 1:2 And he had two women, name of one Hannah,[7] and the name of the second, Peninnah.[8] And Peninnah had children, and Hannah had no children.
 
 1 Samuel 1:3 And this man went up from his city from days to days[9] to worship[10] and to sacrifice to Yehvah of hosts[11] in Shiloh. And there were two sons of Eli,[12] Hophni[13] and Phinehas, priests to Yehvah.
@@ -3131,7 +3131,7 @@ Web page: https://holygods.org/1-samuel/1/
 1 Samuel 1:13 And Hannah, she was speaking in her heart, only her lips were quivering,[20] and her voice was not heard. And Eli thought she was drunk.
 1 Samuel 1:14 And Eli said to her, “How long will you be drunk? Put your wine away from you.”
 
-1 Samuel 1:15 And Hannah answered and said, “No my lord, I am a woman of difficult spirit, and wine and strong drink I have not drank. And I have poured out my soul before Yehvah.
+1 Samuel 1:15 And Hannah answered and said, “No my lord, I am a woman of difficult spirit, and wine and strong drink I have not drunk. And I have poured out my soul before Yehvah.
 1 Samuel 1:16 Do not put your maidservant with a daughter of Belial, for from the abundance of my complaint and my grief I have spoken unto here.”
 1 Samuel 1:17 And Eli answered and said, “Go in peace, and Gods of Israel give your request that you have asked from him.”
 1 Samuel 1:18 And she said, “Let your maidservant find grace in your eyes.” And the woman went her way and ate, and her face was no longer sad.[21]
@@ -3164,7 +3164,7 @@ Footnotes to 1 Samuel 1 (Darwin Fish):
 [13] (1 Samuel 1:3) חָפְנִי (châphniy) “Chophni”; NKJV, etc. “Hophni” - found also in 1 Samuel 2:34; 4:4, 11, 17.
 [14] (1 Samuel 1:5) אַפָּיִם ('appâyim) “double portion” - this word is usually used for “nostrils,” e.g. Genesis 2:7, or “temper” [anger] e.g. Proverbs 14:17. See also footnote for “Appaim” in 1 Chronicles 2:30.
 [15] (1 Samuel 1:6) צָרָתָהּ (tsârâtâh) “her rival” - this concept of a rival wife can also be found in Leviticus 18:18 & Genesis 30.
-[16] (1 Samuel 1:6) הַרְּעִמָהּ (harr`imâh) “to cause her to thunder” Hiphal (causal form) infinitive w/suffix – YLT, Green “to make her tremble”; NKJV “to make her miserable”; NAS “to irritate her”; KJV “to make her fret” - this is the verb for “thunder” in 1 Samuel 2:10; 7:10; 2 Samuel 22:14; Job 37:4-5; 40:9; Psalm 18:13(H14); 29:3; 81:7(H8), used also for the roaring (or thundering) of the sea in 1 Chronicles 16:32; Psalm 96:11; 98:7, used one other time for human reaction in Ezekiel 27:35 for more literally, “faces will thunder” (context dictates great fear). The related noun (“thunder”) is found in Job 26:14; 39:25; Psalm 77:18(H19); 104:7; Isaiah 29:6.
+[16] (1 Samuel 1:6) הַרְּעִמָהּ (harr`imâh) “to cause her to thunder” Hiphil (causal form) infinitive w/suffix – YLT, Green “to make her tremble”; NKJV “to make her miserable”; NAS “to irritate her”; KJV “to make her fret” - this is the verb for “thunder” in 1 Samuel 2:10; 7:10; 2 Samuel 22:14; Job 37:4-5; 40:9; Psalm 18:13(H14); 29:3; 81:7(H8), used also for the roaring (or thundering) of the sea in 1 Chronicles 16:32; Psalm 96:11; 98:7, used one other time for human reaction in Ezekiel 27:35 for more literally, “faces will thunder” (context dictates great fear). The related noun (“thunder”) is found in Job 26:14; 39:25; Psalm 77:18(H19); 104:7; Isaiah 29:6.
 [17] (1 Samuel 1:7) יַעֲשֶׂה (ya`aseh) “he did” KJV, Green, ASV, CJB, etc.; “he doth” YLT; “it was” NKJV; “it happened” NAS.
 [18] (1 Samuel 1:9) Looks like a very submissive woman. Though distressed, she ate and drank after her husband talked to her about it. Yet, she is still distressed, as the story shows.
 [19] (1 Samuel 1:9) הֵיכַל (hêykhal) “temple” KJV, NAS, Green, YLT; “tabernacle” NKJV – same word for Solomon's “temple” (e.g. 1 Kings 6:5). Yet, here in Shiloh the house of God was still in “tent” form (e.g. Joshua 19:51).
@@ -3275,7 +3275,7 @@ Web page: https://holygods.org/1-samuel/3/
 Footnotes to 1 Samuel 3 (Darwin Fish):
 [1] (1 Samuel 3:3) Exodus 27:20; 30:8
 [2] (1 Samuel 3:11) תְּצִלֶּינָה (tetsilleynâh) “tingle” NKJV, etc. - i.e. in fear – used this same way in 2 Kings 21:12; Jeremiah 19:3, and in Habakkuk 3:16 for lips “quivered.”
-[3] (1 Samuel 3:13) כִהָה (kihâh) “restrain” NKJV, YLT; “restained” KJV; “rebuke” NAS – Piel form, used only here in this way. Elsewhere, same root used for “faint” e.g. Ezekiel 21:7(H12, Piel); or “dim” e.g. Genesis 27:1 (Qal).
+[3] (1 Samuel 3:13) כִהָה (kihâh) “restrain” NKJV, YLT; “restrained” KJV; “rebuke” NAS – Piel form, used only here in this way. Elsewhere, same root used for “faint” e.g. Ezekiel 21:7(H12, Piel); or “dim” e.g. Genesis 27:1 (Qal).
 
 === 1 Samuel 4 (Darwin Fish) ===
 Web page: https://holygods.org/1-samuel/4/
@@ -3396,7 +3396,7 @@ Footnotes to 1 Samuel 6 (Darwin Fish):
 === 1 Samuel 7 (Darwin Fish) ===
 Web page: https://holygods.org/1-samuel/7/
 
-1 Samuel 7:1 And the men of Town of Forests came and brought up the ark of Yehvah. And they brought him to the house of Abinadab[1] on the hill. And Eleazer his son they set apart[2] to keep the ark of Yehvah.
+1 Samuel 7:1 And the men of Town of Forests came and brought up the ark of Yehvah. And they brought him to the house of Abinadab[1] on the hill. And Eleazar his son they set apart[2] to keep the ark of Yehvah.
 1 Samuel 7:2 And it was, from the day of the sitting of the ark in Town of Forests, so the days were many. And they were twenty years. And all the house of Israel lamented after Yehvah.
 
 1 Samuel 7:3 And Samuel spoke to all the house of Israel, saying, “If in all your heart you return to Yehvah and put away the gods of the foreigner from your midst, and the Ashtaroths,[3] and prepare your heart to Yehvah and serve him only, so he will deliver you from the hand of Philistines.”
@@ -3598,7 +3598,7 @@ Web page: https://holygods.org/1-samuel/11/
 
 1 Samuel 11:12 And the people said to Samuel, “Who is the one who said, 'Saul shall reign over us?'[4] Give up the men and we will kill them.”
 1 Samuel 11:13 And Saul said, “A man shall not be put to death this day, for today Yehvah did salvation in Israel.”
-1 Samuel 11:14 And Samuel said to the people, “Come, and lets go to the Gilgal and renew there the kingship.”
+1 Samuel 11:14 And Samuel said to the people, “Come, and let us go to the Gilgal and renew there the kingship.”
 1 Samuel 11:15 And all the people went to the Gilgal, and they made Saul king there before Yehvah in the Gilgal. And they sacrificed there sacrifices of peace before Yehvah, and Saul rejoiced there and all men of Israel greatly.
 
 Footnotes to 1 Samuel 11 (Darwin Fish):
@@ -3620,7 +3620,7 @@ Web page: https://holygods.org/1-samuel/12/
 1 Samuel 12:7 and now, stand, and let me judge you before Yehvah with all the righteousnesses of Yehvah that he did with you and your fathers.
 1 Samuel 12:8 When Jacob came in to Egypt and your fathers cried out to Yehvah, so Yehvah sent Moses and Aaron, and they brought your fathers out from Egypt and caused them to dwell in this place.
 1 Samuel 12:9 And they forgot Yehvah their Gods, and he sold them into Sisera's hand, leader of Hazor's army, and into Philistines' hand, and into king of Moab's hand; and they fought against them.
-1 Samuel 12:10 And they cried out to Yehvah and said, 'We have sinned, for we have forsaken Yehvah and served the Baals and the Ashtoreths. And now, deliver us from our enemies hand, and we will serve you.'
+1 Samuel 12:10 And they cried out to Yehvah and said, 'We have sinned, for we have forsaken Yehvah and served the Baals and the Ashtoreths. And now, deliver us from our enemies' hand, and we will serve you.'
 1 Samuel 12:11 And Yehvah sent Jerubbaal, and Bedan,[8] and Jephthah, and Samuel, and delivered you from your enemies' hand roundabout. And you dwelt safely.”
 
 1 Samuel 12:12 “And you saw when Serpent, king of sons of Ammon, came upon you, so you said to me, 'No, a king shall reign over us.' And Yehvah your Gods was your king.[9]
@@ -3649,7 +3649,7 @@ Footnotes to 1 Samuel 12 (Darwin Fish):
 [6] (1 Samuel 12:5) יֹּאמֶר (yo'met) “they said,” more literally, “he said” - “people” sometimes are referred to in the third masculine singular (e.g. footnote Judges 7:4).
 [7] (1 Samuel 12:6) אֲשֶׁר עָשָׂה ('asher) “who made” YLT
 [8] (1 Samuel 12:11) בְּדָן (bedân) “Bedan”; LXX Βαρακ (Barak) “Barak” - Order of names in this verse is Jerubbaal (Gideon, Judges 6); Bedan (Barak?, Barak is Judges 4); Jephthah (Judges 11); Samuel (1 Samuel 1).
-[9] (1 Samuel 12:12) ? Numbers 23:21; Deuteronomy 33:4-5; 1 Samuel 2:10; Yehvah IS King, Isaiah 6:5; 33:14-17, 22 (Lawgiver, James 4:12; 43:15; Jeremiah10:7, 10; Zechariah 14:1-9 (Matthew 25:31) – 12-16-17; Malachi 1:14; Matthew 27:37 (true!); John 18:33-38; John 19:6-12a, 14-15 (“Shall I crucify your King!”); 1 Timothy 1:17; 6:14-15; Revelation 17:14; 19:16.
+[9] (1 Samuel 12:12) ? Numbers 23:21; Deuteronomy 33:4-5; 1 Samuel 2:10; Yehvah IS King, Isaiah 6:5; 33:14-17, 22 (Lawgiver, James 4:12); Isaiah 43:15; Jeremiah10:7, 10; Zechariah 14:1-9 (Matthew 25:31) – 12-16-17; Malachi 1:14; Matthew 27:37 (true!); John 18:33-38; John 19:6-12a, 14-15 (“Shall I crucify your King!”); 1 Timothy 1:17; 6:14-15; Revelation 17:14; 19:16.
 [10] (1 Samuel 12:15) וּבַאֲבֹתֵיכֶם (uva'avotêykhem) “as against your fathers” DARBY; “and against your fathers” YLT; “as *it was *against your fathers” NKJV, KJV, NAS.
 [11] (1 Samuel 12:17) קֹלוֹת (qolot) “sounds” (see footnote for Genesis 3:8); YLT “voices”; NKJV, KJV, NAS “thunder” - the word for “thunder” is רַעַם (ra`am) e.g. Job 26:14; Psalm 104:7.
 
@@ -3670,14 +3670,14 @@ Web page: https://holygods.org/1-samuel/13/
 1 Samuel 13:9 And Saul said, “Bring to me the burnt offering and the peace offerings.” And he offered up the burnt offering.
 1 Samuel 13:10 And it was, as he finished offering the burnt offering, so behold, Samuel came; and Saul went out to meet him to bless him.
 1 Samuel 13:11 And Samuel said, “What have you done?” And Saul said, “Because I saw that the people were scattering from me, and you had not come according to the appointed time of the days; and Philistines were gathering at Michmas.
-1 Samuel 13:12 And I said, 'Now, Philistines will come down to me at the Giglal, and the face of Yehvah I did not entreat.' So, I forced myself, and I offered the burnt offering.”
+1 Samuel 13:12 And I said, 'Now, Philistines will come down to me at the Gilgal, and the face of Yehvah I did not entreat.' So, I forced myself, and I offered the burnt offering.”
 
 1 Samuel 13:13 And Samuel said to Saul, “You have done foolishly. You did not keep Yehvah your Gods' commandment that he commanded you.[5] For now Yehvah would have established your kingdom to Israel forever.
 1 Samuel 13:14 And now, your kingdom shall not arise.[6] Yehvah has sought for himself a man as his heart. And Yehvah has commanded him for a leader over his people, because you did not keep what Yehvah commanded you.”
 
 1 Samuel 13:15 And Samuel arose, and went up from the Gilgal to the Hill of Benjamin. And Saul numbered the people, those found with him, about six hundred men.
 1 Samuel 13:16 And Saul and Jonathan his son and the people found with them were dwelling in Geba[7] of Benjamin, and Philistines were camped in Michmas.
-1 Samuel 13:17 And the destroyer[8] went out from Philistines camp, three companies, the one company turned to the way of Ophrah to land of Fox.[9]
+1 Samuel 13:17 And the destroyer[8] went out from Philistines' camp, three companies, the one company turned to the way of Ophrah to land of Fox.[9]
 1 Samuel 13:18 And the one company turned to the way of House of Horon, and the one company turned to the way of the border that looks down upon the valley of Zeboim[10] toward the wilderness.
 
 1 Samuel 13:19 And a blacksmith was not found in all Israel's land, for Philistines said, “Lest the Hebrews make a sword or a spear.”
@@ -3888,7 +3888,7 @@ Web page: https://holygods.org/1-samuel/16/
 1 Samuel 16:7 And Yehvah said to Samuel, “Do not look to his appearance and to his exalted height, for I have rejected him. For it is not what man sees, for man sees to the eyes, and Yehvah sees to the heart.”
 
 1 Samuel 16:8 And Jesse called to Abinadab, and he caused him to pass by Samuel, and he said, “Also, in this Yehvah has not chosen.”
-1 Samuel 16:9 And Jesse caused Sammah to pass by, and he said, “Also, in this Yehvah has not chosen.”
+1 Samuel 16:9 And Jesse caused Shammah to pass by, and he said, “Also, in this Yehvah has not chosen.”
 1 Samuel 16:10 And Jesse caused seven of his sons to pass by before Samuel, and Samuel said to Jesse, “Yehvah has not chosen in these.”
 
 1 Samuel 16:11 And Samuel said to Jesse, “Are the young men finished?” And he said, “The youngest yet remains, and behold, he is tending the flock.” And Samuel said to Jesse, “Send and get him, for we will not turn around[7] until he comes here.”
@@ -3982,7 +3982,7 @@ Web page: https://holygods.org/1-samuel/17/
 
 1 Samuel 17:43 And the Philistine said to David, “Am I a dog that you come to me with the staff?” And the Philistine cursed David in his gods.
 1 Samuel 17:44 And the Philistine said to David, “Come to me and I will give your flesh to the birds of the heavens and to the beasts of the field.”
-1 Samuel 17:45 And David said to the Philistine, “You come to me in a sword and in a spear and in a javelin. And I come to you in Yehvah of hosts name, Gods of battle lines of Israel, whom you have reproached.
+1 Samuel 17:45 And David said to the Philistine, “You come to me in a sword and in a spear and in a javelin. And I come to you in Yehvah of hosts' name, Gods of battle lines of Israel, whom you have reproached.
 1 Samuel 17:46 This day Yehvah will deliver you into my hand and will strike you and take away your head from upon you and give a corpse of Philistines' camp this day to the birds of the heavens and to the life of the earth. And all the earth shall know that there are Gods to Israel.
 1 Samuel 17:47 And this whole assembly will know that not in a sword nor in a spear does Yehvah save, for the battle is Yehvah's; and he will give you into our hand.”[35]
 
@@ -4002,7 +4002,7 @@ Web page: https://holygods.org/1-samuel/17/
 
 Footnotes to 1 Samuel 17 (Darwin Fish):
 [1] (1 Samuel 17:1) אֶפֶס דַּמִּים ('ephes dammiym) “Ephes Dammim” - only here.
-[2] (1 Samuel 17:2) עֵמֶק הָאֵלָה (`êmeq hâ'êlâh) “the Valley of the Terebineth”; DRA, WYC “the valley of Terebinth”; DARBY “the valley of Terebinths”; NKJV “the Valley of Elah” - found also in 1 Samuel 17:19; 21:9(H10).
+[2] (1 Samuel 17:2) עֵמֶק הָאֵלָה (`êmeq hâ'êlâh) “the Valley of the Terebinth”; DRA, WYC “the valley of Terebinth”; DARBY “the valley of Terebinths”; NKJV “the Valley of Elah” - found also in 1 Samuel 17:19; 21:9(H10).
 [3] (1 Samuel 17:3) אֶל־הָהָר ('el-hâhâr) “toward the mountain”; NKJV, etc. “on the mountain” - same phrase also found in Exodus 24:15, 18 (“into the mountain” NKJV); 2 Kings 4:27 (“at the hill” NKJV); Isaiah 22:5 (“to the mountain” NKJV). “On the mountain” בָּהָר (bâhâr) is found e.g. in Genesis 31:54(2x); Exodus 24:18; 25:40, etc..
 [4] (1 Samuel 17:4) בֵּנַיִם (bênayim) “duelists” (= “a person who fights a duel or duels” Oxford); YLT “duellists”; NKJV, etc. “champion”; CEV “hero” - dual plural form of the word for “between” בֵּין (bêyn) e.g. 1 Samuel 17:1. Found also only in 1 Samuel 17:23 (1 Samuel 17:51 “champion” is גִּבּוֹר [gibbor] “mighty man”).
 [5] (1 Samuel 17:4) גָּלְיָת (gâlyât) “Goliath” - found also in 1 Samuel 17:23; 21:9(H10); 22:10; 2 Samuel 21:19; 1 Chronicles 20:5
@@ -4048,7 +4048,7 @@ Web page: https://holygods.org/1-samuel/18/
 1 Samuel 18:4 And Jonathan stripped himself of the robe that was upon him and gave it to David, and his garments,[2] and unto his sword, and unto his bow and unto his belt.
 
 1 Samuel 18:5 And David went out in all that Saul sent him acting prudently. And Saul set him over the men of war, and he did good in the eyes of all the people and also in the eyes of Saul's servants.
-1 Samuel 18:6 And in was, in their coming in, in David's return from striking the Philistine, the women went out from all of Israel's cities to sing and dance to meet Saul the king with tambourines, with joy, and with musical instruments.
+1 Samuel 18:6 And it was, in their coming in, in David's return from striking the Philistine, the women went out from all of Israel's cities to sing and dance to meet Saul the king with tambourines, with joy, and with musical instruments.
 1 Samuel 18:7 And the women who were celebrating[3] sang and said, “Saul has struck his thousands[4] and David his tens of thousands.”[5]
 1 Samuel 18:8 And Saul was very angry, and this thing was bad in his eyes. And he said, “They give to David tens of thousands and to me they give the thousands. And yet to him is only the kingship.”
 1 Samuel 18:9 And Saul was guilty[6] with David from that day and onward.
@@ -4229,7 +4229,7 @@ Web page: https://holygods.org/1-samuel/21/
 Footnotes to 1 Samuel 21 (Darwin Fish):
 [1] (1 Samuel 21:1-15) The Hebrew text numbers 20:42 through 21:15 differently: the last sentence of 20:42 is 21:1, and 21:1-15 are 21:2-16. The numbers agree again at 22:1. (Note by Claude, from the Hebrew numbers printed in Darwin's book.)
 [2] (1 Samuel 21:1) נֹב (nov) “Nob” - found also in 1 Samuel 22:9, 11, 19; Nehemiah 11:32; Isaiah 10:32.
-[3] (1 Samuel 21:1) אֲחִימֶלֶךְ ('achiymelek) “Ahimelech” = my brother is king; LXX Αβιμελεχ (Abimelech) Hebrew = “my father is king” – found also in 1 Samuel 21:2, 8, 22:9, 11, 14, 16, 20; 23:6; 26:6 “the Hitite” LXX Αχιμελεχ (Achimelech); 2 Samuel 8:17 LXX Αχιμελεχ; 1 Chronicles 24:3 LXX Αχιμελεχ “of the sons of Ithamar,” 6 LXX Αχιμελεχ “son of Abiathar,” 31 LXX Αχιμελεχ; Psalm 52:1. See also Mark 2:26 and footnotes.
+[3] (1 Samuel 21:1) אֲחִימֶלֶךְ ('achiymelek) “Ahimelech” = my brother is king; LXX Αβιμελεχ (Abimelech) Hebrew = “my father is king” – found also in 1 Samuel 21:2, 8, 22:9, 11, 14, 16, 20; 23:6; 26:6 “the Hittite” LXX Αχιμελεχ (Achimelech); 2 Samuel 8:17 LXX Αχιμελεχ; 1 Chronicles 24:3 LXX Αχιμελεχ “of the sons of Ithamar,” 6 LXX Αχιμελεχ “son of Abiathar,” 31 LXX Αχιμελεχ; Psalm 52:1. See also Mark 2:26 and footnotes.
 [4] (1 Samuel 21:1) אִישׁ ('iysh) “men” LEB; “man” YLT, KJV; “one” NKJV, NAS – this is more literally “man” (singular), but this same exact word is used to mean “men” often (e.g. 1 Samuel 17:24 “men” of Israel, אִישׁ יִשְׂרָאֵל ['iysh yisrâ'êl]). And context dictates this is plural in meaning, since David was a captain (1 Samuel 18:13) and commonly coming and going with an army (1 Samuel 18:16). And, there were also some “young men,” נְּעָרִים (ne`âriym), here with David (vs. 4-5). So, context (greater and immediate) does not dictate he was absolutely by himself, but abnormally “alone” (i.e. no army).
 [5] (1 Samuel 21:4) Kept from a woman? See Exodus 19:15 and footnote.
 [6] (1 Samuel 21:5) “Three days” is the same amount of time given in Exodus 19:11, 15-16 (“third day”).
@@ -4301,7 +4301,7 @@ Web page: https://holygods.org/1-samuel/23/
 1 Samuel 23:4 And David once again asked in Yehvah, and Yehvah answered him and said, “Arise, go down to Keilah, for I will give Philistines in your hand.”
 1 Samuel 23:5 And David and his men went to Keilah and fought against the Philistines and drove their cattle and struck them, a great slaughter. And David saved Keilah's inhabitants.
 
-1 Samuel 23:6 And it was, when Abiathar, son of Ahimelech, fled to David to Keilah, he came down with a ephod in his hand.
+1 Samuel 23:6 And it was, when Abiathar, son of Ahimelech, fled to David to Keilah, he came down with an ephod in his hand.
 1 Samuel 23:7 And it was told to Saul that David had come to Keilah. And Saul said, “Gods, he has regarded[1] him in my hand, for he has been shut in by going in a city of doors and bar.”[2]
 1 Samuel 23:8 And Saul summoned all the people for war to go down to Keilah to besiege against David and against his men.
 
@@ -4421,7 +4421,7 @@ Web page: https://holygods.org/1-samuel/25/
 1 Samuel 25:26 And now, my lord, Yehvah lives, and your soul lives, where Yehvah has withheld you from coming in blood and your hand saving you for yourself. And now, let your enemies be as Fool and those who seek bad for my lord.
 1 Samuel 25:27 And now, this blessing that your maidservant has brought[21] to my lord, so let it be given to the young men who walk at my lord's feet.
 1 Samuel 25:28 Please, forgive your maidservant's transgression, for surely Yehvah will make for my lord a faithful[22] house, for the battles of Yehvah my lord fights; and bad will not be found in you from your days.
-1 Samuel 25:29 And a man has arisen to pursue you and to seek your soul, and my lord's soul is bound in the bundle of the living with Yehvah your Gods. And your enemies soul he shall sling out in the palm of the sling.
+1 Samuel 25:29 And a man has arisen to pursue you and to seek your soul, and my lord's soul is bound in the bundle of the living with Yehvah your Gods. And your enemies' soul he shall sling out in the palm of the sling.
 1 Samuel 25:30 And it shall be, when Yehvah does for my lord according to all the good that he has spoken over you and commanded you to be a ruler over Israel.
 1 Samuel 25:31 And this shall not be to you for a staggering[23] and for a stumbling[24] of heart for my lord, so to shed blood for nothing and my lord to save for himself. And Yehvah has done good to my lord, so remember your maidservant.”
 
@@ -4430,7 +4430,7 @@ Web page: https://holygods.org/1-samuel/25/
 1 Samuel 25:34 And indeed, Yehvah, Gods of Israel, lives, who has withheld me from doing you harm. For if you had not hastened and come to meet me, surely there would not have been left to Fool one who urinates on a wall[26] by the morning light.”
 1 Samuel 25:35 And David received from her hand that which she brought to him. And to her he said, “Go up in peace to your house. See, I have listened to your voice and lifted up your face.”[27]
 
-1 Samuel 25:36 And Abigail went to Fool, and behold, to him a feast in his house, like the feast of the king. And Fool's heart was good upon him, and he was very drunk. And she did not tell him a thing, small or great, til the morning light.
+1 Samuel 25:36 And Abigail went to Fool, and behold, to him a feast in his house, like the feast of the king. And Fool's heart was good upon him, and he was very drunk. And she did not tell him a thing, small or great, till the morning light.
 1 Samuel 25:37 And it was, in the morning when the wine was gone out from Fool, so his woman told him these things. And his heart died within him, and he was like a stone.
 1 Samuel 25:38 And it was, after ten days, so Yehvah struck Fool, and he died.
 
@@ -4629,14 +4629,14 @@ Footnotes to 1 Samuel 29 (Darwin Fish):
 Web page: https://holygods.org/1-samuel/30/
 
 1 Samuel 30:1 And it was, in David and his men coming in to Ziklag on the third day, so Amalekites had raided the South and Ziklag, and struck Ziklag, and burnt her in the fire.
-1 Samuel 30:2 And they took captive the women who were in her, from small unto great, they did not kill any. And they lead away and went on their way.
+1 Samuel 30:2 And they took captive the women who were in her, from small unto great, they did not kill any. And they led away and went on their way.
 
 1 Samuel 30:3 And David and his men came in to the city, and behold, burned in the fire. And their women and their sons and their daughters were taken captive.
 1 Samuel 30:4 And David and the people who were with him lifted up their voice and wept until there was no strength in them to weep.
 1 Samuel 30:5 And David's two women were taken captive, Ahinoam the Jezreelite, and Abigail, woman of Fool, the Carmelite.[1]
 
 1 Samuel 30:6 And David was very distressed, for the people said to stone him; because the soul of all the people was bitter, each over his sons and over his daughters. And David strengthened himself in Yehvah his Gods.
-1 Samuel 30:7 And he said to Abiathar the priest, son of Ahimelek, “Please bring near to me the Ephod.” And Abiathar brought near the Ephod to David.
+1 Samuel 30:7 And he said to Abiathar the priest, son of Ahimelech, “Please bring near to me the Ephod.” And Abiathar brought near the Ephod to David.
 1 Samuel 30:8 And David asked in Yehvah, saying, “Shall I pursue after this troop? Shall I overtake him?”[2] And he said to him, “Pursue, for you shall surely overtake and surely deliver.”
 
 1 Samuel 30:9 And David went, he and six hundred men who were with him. And they came to the brook Besor, and those left behind stayed.
@@ -4652,7 +4652,7 @@ Web page: https://holygods.org/1-samuel/30/
 1 Samuel 30:17 And David struck them from the twilight and unto the evening to their next day. And not a man escaped from them, except four hundred young men who were riding upon the camels; and they fled.
 1 Samuel 30:18 And David recovered all that the Amalekites took, and David recovered his two women.
 1 Samuel 30:19 And there was not lacking to them, from the small and unto the great, and unto sons and unto daughters, and from spoil and from all that they took for them, David brought back everything.
-1 Samuel 30:20 And David took all the flocks and the herds. They lead before that livestock and said, “This is David's spoil.”
+1 Samuel 30:20 And David took all the flocks and the herds. They led before that livestock and said, “This is David's spoil.”
 
 1 Samuel 30:21 And David came to the two hundred men who were too faint to go after David, and they dwelt there at the brook Besor. And they went out to meet David and to meet the people who were with him, and David drew near the people and asked them for peace.[5]
 1 Samuel 30:22 And all the bad men and of Belial[6] from the men who went with David, answered and said, “On account that they did not go with me,[7] we will not give to them from the spoil that we have obtained. Except, each his woman and his sons, and they shall lead away and go.”
@@ -4746,7 +4746,7 @@ Web page: https://holygods.org/2-samuel/1/
 2 Samuel 1:18 and he said to teach Judah's sons, “Bow.”[7] Behold, it is written upon the book of the Upright.[8]
 
 2 Samuel 1:19 “The gazelle[9] of Israel is slain upon your high places. How mighty ones have fallen!
-2 Samuel 1:20 Tell not in Winepress. Proclaim no news[10] in Asheklon's streets, lest Philistine's daughters rejoice; lest the daughters of the foreskinned triumph.
+2 Samuel 1:20 Tell not in Winepress. Proclaim no news[10] in Ashkelon's streets, lest Philistine's daughters rejoice; lest the daughters of the foreskinned triumph.
 2 Samuel 1:21 The mountains at Gilboa, no dew and no rain upon you, nor fields of offerings. For there mighty ones' shields were cast away, Saul's shield not anointed in the oil.
 2 Samuel 1:22 From blood of slain ones, from fat of mighty ones, Jonathan's bow did not turn back, and Saul's sword did not return empty.
 2 Samuel 1:23 Saul and Jonathan were the beloved ones and the pleasant ones in their lives, and in their deaths they were not divided. They were swifter than eagles, mightier than lions.
@@ -4849,7 +4849,7 @@ Web page: https://holygods.org/2-samuel/3/
 2 Samuel 3:16 And her man went with her, walking and weeping after her unto Young Men.[17] And Abner said to him, “Go, return.” And he returned.
 
 2 Samuel 3:17 And Abner's word was with elders of Israel, saying, “Even yesterday, even three days ago,[18] you were seeking David for king over you.
-2 Samuel 3:18 So now, do it, for Yehvah has said to David, saying, 'In David my servant's hand, saving my people Israel from Philistines' hand and from all their enemies hand.'”
+2 Samuel 3:18 So now, do it, for Yehvah has said to David, saying, 'In David my servant's hand, saving my people Israel from Philistines' hand and from all their enemies' hand.'”
 2 Samuel 3:19 And Abner also spoke in Benjamin's ears, and Abner also went to speak in David's ears in Hebron all that was good in Israel's eyes and eyes of all Benjamin's house.
 
 2 Samuel 3:20 And Abner came to David at Hebron, and with him were twenty men. And David made a feast for Abner and for the men who were with him.
@@ -4890,7 +4890,7 @@ Footnotes to 2 Samuel 3 (Darwin Fish):
 [9] (2 Samuel 3:4) אֲבִיטָל ('aviytâl) “Abital” (= “my father is dew” - Dew is seen as a good thing, e.g. Genesis 27:28) - found also in 1 Chronicles 3:3.
 [10] (2 Samuel 3:5) יִתְרְעָם (yitre`âm) “Ithream” - found also in 1 Chronicles 3:3.
 [11] (2 Samuel 3:5) עֶגְלָה (`egklâh) “Heifer” (same exact word as in 1 Samuel 16:2 “heifer” NKJV); “Eglah” NKJV, etc. - as a name found also in 1 Chronicles 3:3.
-[12] (2 Samuel 3:7) רִצְפָּה (ritspâh) “Rizpah” (= “burning coal” e.g. Isaiah 6:6 NKJV) – found also as a name in 2 Samuekl 21:8, 10-11.
+[12] (2 Samuel 3:7) רִצְפָּה (ritspâh) “Rizpah” (= “burning coal” e.g. Isaiah 6:6 NKJV) – found also as a name in 2 Samuel 21:8, 10-11.
 [13] (2 Samuel 3:7) אַיָּה ('ayyâh) “Ajah” (= “kite” TT or “falcon” NKJV e.g. Leviticus 11:14 [see footnote]) – see footnote for Genesis 36:24
 [14] (2 Samuel 3:8) מֵרֵעֵהוּ (mêrê`êhu) “his friends” - “friend” is singular, but translated plural due to meaning is not limited to a single friend. This same word is used in this same way in Proverbs 19:7 with the singular noun “friend” and a plural verb.
 [15] (2 Samuel 3:15) פַּלְטִיאֵל (paltiy'êl) “Paltiel” - named “Palti” פַלְטִי (palti) in 1 Samuel 25:44.
@@ -4907,7 +4907,7 @@ Web page: https://holygods.org/2-samuel/4/
 
 2 Samuel 4:1 And Saul's son heard that Abner had died in Hebron, and his hands became feeble and all of Israel were dismayed.[1]
 2 Samuel 4:2 And there were of Saul's son two men, leaders of troops. The name of the one was Baanah,[2] and the name of the second, Rechab,[3] sons of Pomegranate the Beerothite[4] from sons of Benjamin (for Beeroth was also considered in Benjamin,
-2 Samuel 4:3 and the Beerothites fled to Gattaim;[5] and they have been there sojourning until this day).
+2 Samuel 4:3 and the Beerothites fled to Gittaim;[5] and they have been there sojourning until this day).
 2 Samuel 4:4 And Jonathan, Saul's son, had a son with crippled feet. He was a son of five years when the news of Saul and Jonathan came from Jezreel, and his nurse took him up and fled. And it was, in her haste to flee, so he fell and became lame. And his name was Mephibosheth.[6]
 
 2 Samuel 4:5 And sons of Pomegranate the Beerothite, Rechab and Baanah, went and came during the heat of the day to Man of Shame's house, and he was lying down, the lying down of noon.
@@ -5028,7 +5028,7 @@ Footnotes to 2 Samuel 6 (Darwin Fish):
 [8] (2 Samuel 6:8) פֶּרֶץ (perets) “Outbreak”
 [9] (2 Samuel 6:10) עֹבֵד־אֱדוֹם (`ovêd-'edom) “Obed-Edom” - found also in 2 Samuel 6:11-12; 1 Chronicles 13:13-14; 15:18, 21, 24-25; 16:5, 38; 26:4, 8, 15; 2 Chronicles 25:24.
 [10] (2 Samuel 6:13) שׁוֹר וּמְרִיא (shor umeriy') “oxen and fatlings” KJV; “ox and a fatling” YLT – although both words are singular, the collective (plural) is likely the meaning, see e.g. same words in 1 Kings 1:9, 19, 25 (19 & 25 add “in abundance”).
-[11] (2 Samuel 6:19) אֶשְׁפָּר ('eshpâr) “eshpar” YLT; “piece of meat” NKLV; “dates” NAS – unknown word only also found in 1 Chronicles 16:3.
+[11] (2 Samuel 6:19) אֶשְׁפָּר ('eshpâr) “eshpar” YLT; “piece of meat” NKJV; “dates” NAS – unknown word only also found in 1 Chronicles 16:3.
 [12] (2 Samuel 6:20) רֵקִים (rêqiym) “empty” = morally empty, see footnote for Judges 9:4.
 [13] (2 Samuel 6:23) See footnote for Adriel in 1 Samuel 18:19. See also 2 Samuel 21:8 and footnote.
 
@@ -5067,7 +5067,7 @@ Web page: https://holygods.org/2-samuel/7/
 
 2 Samuel 7:25 “And now, Yehvah Gods, the word that you spoke about your servant and about his house, raise up forever, and do just as you have spoken.
 2 Samuel 7:26 And may your name be great forever, saying, 'Yehvah of hosts, Gods over Israel.' And may your servant David's house be established before you.
-2 Samuel 7:27 For you, Yehvah of hosts, Gods of Israel, have uncovered your servants ear, saying, 'I will build for you a house.' Therefore, your servant has found with his heart to pray to you this prayer.
+2 Samuel 7:27 For you, Yehvah of hosts, Gods of Israel, have uncovered your servant's ear, saying, 'I will build for you a house.' Therefore, your servant has found with his heart to pray to you this prayer.
 2 Samuel 7:28 And now, Lords Yehvih, you are the Gods, and your words are truth, and you have spoken to your servant this good.”
 
 2 Samuel 7:29 “And now, be willing and bless your servant's house to be forever before you, for you, Lords Yehvih, have spoken and from your blessing, your servant's house will be blessed forever.”
@@ -5116,14 +5116,14 @@ Footnotes to 2 Samuel 8 (Darwin Fish):
 [6] (2 Samuel 8:8) בֶּטַח (betach) “Betach”; NKJV “Betah” - same word as found in Genesis 34:25 (see footnote) – only here for a name.
 [7] (2 Samuel 8:8) בֵּרֹתַי (bêrotay) “Berothai” - only here.
 [8] (2 Samuel 8:9) תֹּעִי (to`iy) “Toi” - found also in 2 Samuel 8:10 & “Tou” תֹּעוּ (to`u) in 1 Chronicles 18:9-10.
-[9] (2 Samuel 8:10) יוֹרָם (yorâm) “Joram” - named “Hadoram” הֲדוֹרָם (hadorâm) in 1 Chronicles 18:10. There is also the king of Judah in 2 Kings 8:21, 23-24; 11:2; 1 Chronicles 3:11, also named “Jehoram” יְהוֹרָם (yehorâm) in 1 Kings 22:50(H51); 2 Kings 1:17; 8:16, 25, 29; 12:19; 2 Chronicles 21:1, 3-5, 9, 16; 22:1, 6, 11. There is also the king of Israel in 2 Kings 8:16, 25, 28-29; 9:14, 16, 29; 2 Chronicles 22:5, 7, also named “Jerhoram” in 2 Kings 1:17; 3:1, 6; 9:15, 17, 21-23; 2 Chronicles 22:5-7. There is also a Levite in 1 Chronicles 26:25, and “Jerhoram” a priest in 2 Chronicles 17:8.
+[9] (2 Samuel 8:10) יוֹרָם (yorâm) “Joram” - named “Hadoram” הֲדוֹרָם (hadorâm) in 1 Chronicles 18:10. There is also the king of Judah in 2 Kings 8:21, 23-24; 11:2; 1 Chronicles 3:11, also named “Jehoram” יְהוֹרָם (yehorâm) in 1 Kings 22:50(H51); 2 Kings 1:17; 8:16, 25, 29; 12:19; 2 Chronicles 21:1, 3-5, 9, 16; 22:1, 6, 11. There is also the king of Israel in 2 Kings 8:16, 25, 28-29; 9:14, 16, 29; 2 Chronicles 22:5, 7, also named “Jehoram” in 2 Kings 1:17; 3:1, 6; 9:15, 17, 21-23; 2 Chronicles 22:5-7. There is also a Levite in 1 Chronicles 26:25, and “Jehoram” a priest in 2 Chronicles 17:8.
 [10] (2 Samuel 8:13) Valley of Salt was in the northern part of Edom just south of the Dead Sea.
 [11] (2 Samuel 8:16) יְהוֹשָׁפָט (yehoshâphât) “Jehoshaphat” (= Yah has judged) – found also in 2 Samuel 20:24; 1 Kings 4:3; 1 Chronicles 18:15, also king Jehoshaphat in 1 Kings 15:24, etc., and also father of king Jehu in 2 Kings 9:2, 14, and one of 12 governors of Solomon in 1 Kings 4:17, and one of David's mighty men in 1 Chronicles 11:43 “Joshaphat” יוֹשָׁפָט (yoshâphât), and a priest “Joshaphat” in 1 Chronicles 15:24, and the valley of Jehoshaphat in Joel 2:29(H3:2); 3:12(H4:12).
 [12] (2 Samuel 8:16) אֲחִילוּד ('achiylud) “Ahilud” - found also in 2 Samuel 20:24; 1 Kings 4:3; 1 Chronicles 18:15, and father of Baana in 1 Kings 4:12.
 [13] (2 Samuel 8:16) מַזְכִּיר (mazkiyr) “recorder” NKJV; “historian” Green; YLT “remembrancer” - noun from the root verb to remember.
 [14] (2 Samuel 8:17) צָדוֹק (tsâdoq) “Zadok” - found also in 2 Samuel 15:24-25, 27, 29, 35; 17:15; 18:19, 22, 27; 19:11; 20:25; 1 Kings 1:8, 26, 32, 34, 38-39, 44-45; 2:35; 4:2, 4; 2 Kings 15:33; 1 Chronicles 6:8, 12, 53; 9:11; 12:28; 15:11; 16:39; 18:16; 24:3, 6, 31; 27:17; 29:22; 2 Chronicles 27:1; 31:10; Ezra 7:2; Nehemiah 3:4, 29; 10:21; 11:11; 13:13; Ezekiel 40:46; 43:19; 44:15; 48:11
 [15] (2 Samuel 8:17) שְׂרָיָה (serâyâh) “Seraiah” - found also in 2 Kings 25:18, 23; 1 Chronicles 4:13-14, 35; 6:14(H5:40); Ezra 2:2; 7:1; Nehemiah 10:2(H3); 11:11; 12:1, 12; Jeremiah 40:8; 51:59, 61; 52:24, and also as שְׂרָיָהוּ (serâyâhu) in Jeremiah 36:26.
-[16] (2 Samuel 8:18) בְנָיָהוּ (benâyâhu) “Benayahu” (= Yehvah has built) - found also in 2 Samuel 8:23:20, 22, 30; 1 Kings 1:8, 10, 26, 32, 36, 38, 44; 2:25, 29-30, 34-35, 46; 4:4; 1 Chronicles 11:24; 15:18, 20, 24; 16:5-6; 18:17; 27:5-6, 34; 2 Chronicles 31:13; Ezekiel 11:1, and בְנָיָה (benâyâh) “Benaiah” (=Yah has built) in 2 Samuel 20:23; 1 Chronicles 4:36; 11:22, 31; 27:14; 2 Chronicles 20:14; Ezra 10:25, 30, 35, 43; Ezekiel 11:13.
+[16] (2 Samuel 8:18) בְנָיָהוּ (benâyâhu) “Benayahu” (= Yehvah has built) - found also in 2 Samuel 23:20, 22, 30; 1 Kings 1:8, 10, 26, 32, 36, 38, 44; 2:25, 29-30, 34-35, 46; 4:4; 1 Chronicles 11:24; 15:18, 20, 24; 16:5-6; 18:17; 27:5-6, 34; 2 Chronicles 31:13; Ezekiel 11:1, and בְנָיָה (benâyâh) “Benaiah” (=Yah has built) in 2 Samuel 20:23; 1 Chronicles 4:36; 11:22, 31; 27:14; 2 Chronicles 20:14; Ezra 10:25, 30, 35, 43; Ezekiel 11:13.
 [17] (2 Samuel 8:18) יְהוֹיָדָע (yehoyâsdâ`) “Jehoiada” - found also in 2 Samuel 20:23; 23:20, 22; 1 Kings 1:8, 26, 32, 36, 38, 44; 2:25, 29, 34-35, 46; 4:4; 2 Kings 11:4, 9, 15, 17; 12:2(H3), 8-9(H10); 1 Chronicles 11:22, 24; 12:27(H28); 18:17; 27:5; 34; 2 Chronicles 22:11; 23:1, 8-9, 11, 14, 16, 18; 24:2-3, 6, 12, 14, 15, 17, 20, 22, 25; Jeremiah 29:26, and יוֹיָדָע (yoyâdâ`) in Nehemiah 3:6; 12:10-11, 22; 13:28.
 [18] (2 Samuel 8:18) פְּלֵתִי (pelêtiy) “Pelethite” - found also in 2 Samuel 15:18; 20:7, 23; 1 Kings 1:38, 44; 1 Chronicles 18:17.
 [19] (2 Samuel 8:18) כֹּהֲנִים (kohaniym) “priests” Green, CEB, CEV, EXB, JUB, etc; “chief ministers” NKJV; “ministers” YLT. See also 1 Chronicles 18:17 הָרִאשֹׁנִים לְיַד (hâri'shoniym leyad) “the chiefs to the hand” of the king.
@@ -5166,7 +5166,7 @@ Web page: https://holygods.org/2-samuel/10/
 2 Samuel 10:6 And sons of Ammon saw that they were repulsive to David, and sons of Ammon sent and hired Aram, house of Rechob, and Aram of Zobah, twenty thousand footmen, and king of Maachah, a thousand men, and Good Man,[3] twelve thousand men.
 2 Samuel 10:7 And David heard and sent Joab and all the army of the mighty men.
 2 Samuel 10:8 And sons of Ammon went out and set in order for battle at the entrance of the gate, and Aram of Zobah, and Rechob, and Good Man, and Maachah by themselves in the field.
-2 Samuel 10:9 And Joab saw that the face of the battle was to him from front and from behind, and he choose from all Israel's chosen ones, and set in order to meet Aram.
+2 Samuel 10:9 And Joab saw that the face of the battle was to him from front and from behind, and he chose from all Israel's chosen ones, and set in order to meet Aram.
 2 Samuel 10:10 And the rest of the people he put in Abishai, his brother's hand, and set in order to meet sons of Ammon.
 
 2 Samuel 10:11 And he said, “If Aram is stronger than I, so you will be for me for salvation. And if sons of Ammon are stronger than you, so I will come to save you.
@@ -5176,7 +5176,7 @@ Web page: https://holygods.org/2-samuel/10/
 
 2 Samuel 10:15 And Aram saw that he was stricken before Israel, and they gathered together.
 2 Samuel 10:16 And Hadadezer sent and brought Aram who was beyond the river, and they came to Helam.[4] And Shobach,[5] ruler of Hadadezer's army, was in front of them.
-2 Samuel 10:17 And it was told to David, and he gathered all Israel, and crossed over the Jordan, and came to Halem. And Aram set in order to meet David, and they fought with him.
+2 Samuel 10:17 And it was told to David, and he gathered all Israel, and crossed over the Jordan, and came to Helam. And Aram set in order to meet David, and they fought with him.
 
 2 Samuel 10:18 And Aram fled from before Israel, and David killed from Aram seven hundred charioteers and forty thousand horsemen. And Shobach, ruler of his army, he struck and killed there.
 2 Samuel 10:19 And all the kings, servants of Hadadezer, saw that they were stricken before Israel, and they made peace with Israel. And they served them. And Aram was afraid to save sons of Ammon again.
@@ -5193,11 +5193,11 @@ Web page: https://holygods.org/2-samuel/11/
 
 2 Samuel 11:1 And it was, at the return of the year at the time of the going out of the kings, so David sent Joab and his servants with him and all Israel. And they destroyed sons of Ammon, and besieged Rabbah. And David stayed in Jerusalem.
 2 Samuel 11:2 And it was, at the evening time, so David arose from upon his bed and walked upon the roof of the king's house. And he saw a woman bathing from upon the roof. And the woman was very good looking.
-2 Samuel 11:3 And David sent and inquired about the woman. And he said, “Is this not Bathsheba,[1] daughter of Eliam,[2] woman of Uriah[3] the Hititte?”[4]
+2 Samuel 11:3 And David sent and inquired about the woman. And he said, “Is this not Bathsheba,[1] daughter of Eliam,[2] woman of Uriah[3] the Hittite?”[4]
 2 Samuel 11:4 And David sent messengers, and he took her and went in to her and lay with her, and she was sanctified from her uncleanness. And she returned to her house.
 2 Samuel 11:5 And the woman conceived and sent and told David, and said, “I am pregnant.”
 
-2 Samuel 11:6 And David sent to Joab, “Send me Uriah the Hititte.” And Joab sent Uriah to David.
+2 Samuel 11:6 And David sent to Joab, “Send me Uriah the Hittite.” And Joab sent Uriah to David.
 2 Samuel 11:7 And Uriah came to him. And David asked how Joab was and the people were and how the battle was.[5]
 2 Samuel 11:8 And David said to Uriah, “Go down to your house and wash your feet.” And Uriah went out from the king's house, and a portion[6] from the king went out after him.
 2 Samuel 11:9 And Uriah laid down at the door of the king's house with all his servants of his lords', and did not go down to his house.
@@ -5333,7 +5333,7 @@ Web page: https://holygods.org/2-samuel/13/
 2 Samuel 13:27 And Absalom urged him, and he sent Amnon with him and all the king's sons.
 
 2 Samuel 13:28 And Absalom commanded his young men, saying, “Please see, when Amnon is good of heart in the wine, so I will say to you, 'Strike Amnon.' And you shall kill him. Do not fear. For have I not commanded you? Be strong and be sons of valor.”
-2 Samuel 13:29 And Absalom's young men did to Amnon just as Absalom commanded. And all the kings sons arose and rode each on his mule and fled.
+2 Samuel 13:29 And Absalom's young men did to Amnon just as Absalom commanded. And all the king's sons arose and rode each on his mule and fled.
 
 2 Samuel 13:30 And it was, while these were on the way, so the report came to David, saying, “Absalom struck all the king's sons, and not one remains from them.”
 2 Samuel 13:31 And the king arose and tore his garments and lay to earth. And all his servants stood with garments torn.
@@ -5603,7 +5603,7 @@ Web page: https://holygods.org/2-samuel/18/
 2 Samuel 18:22 And Ahimaaz, son of Zadok, added yet again and said to Joab, “And whatever will be, please let me run, me also, after the Ethiopian.” And Joab said, “Why is this, you running, my son, and you have found no news?”
 2 Samuel 18:23 “So, whatever will be, let me run.” And he said to him, “Run.” And Ahimaaz ran the way around and passed ahead of the Ethiopian.
 
-2 Samuel 18:24 And David was sitting between the two gates, and the watchmen went to the roof of the gate to the wall and lifted his eyes and looked and behold, a man running by himself.
+2 Samuel 18:24 And David was sitting between the two gates, and the watchman went to the roof of the gate to the wall and lifted his eyes and looked and behold, a man running by himself.
 2 Samuel 18:25 And the watchman called out and told the king. And the king said, “If he is by himself there is news in his mouth.” And he continued coming and drew near.
 2 Samuel 18:26 And the watchman saw another man running. And the watchman called out to the gatekeeper and said, “Behold, a man running by himself.” And the king said, “Also, this one brings news.”
 
@@ -5642,10 +5642,10 @@ Web page: https://holygods.org/2-samuel/19/
 
 2 Samuel 19:8 [1] And the king arose and sat in the gate. And they told all the people, saying, “Behold, the king is sitting in the gate.” And all the people came before the king. And Israel fled each to his tent.
 
-2 Samuel 19:9 [1] And it was, all the people disputed among all Israel's tribes, saying, “The king delivered us from our enemies palm, and he delivered us from Philistines' palm. And now, he fled the land because of Absalom.
+2 Samuel 19:9 [1] And it was, all the people disputed among all Israel's tribes, saying, “The king delivered us from our enemies' palm, and he delivered us from Philistines' palm. And now, he fled the land because of Absalom.
 2 Samuel 19:10 [1] And Absalom whom we anointed over us has died in the battle. And now, why are you silent to bring back the king?”
 
-2 Samuel 19:11 [1] And David the king sent to Zadok and to Abithar the priests, saying, “Speak to Judah's elders, saying, 'Why are you behind to bring back the king to his house, and all of Israel's word has come to the king to his house?
+2 Samuel 19:11 [1] And David the king sent to Zadok and to Abiathar the priests, saying, “Speak to Judah's elders, saying, 'Why are you behind to bring back the king to his house, and all of Israel's word has come to the king to his house?
 2 Samuel 19:12 [1] You are my brethren. You are my bone and my flesh. So, why are you behind to bring back the king?'
 2 Samuel 19:13 [1] And to Amasa you shall say, 'Are you not my bone and my flesh. Thus Gods do to me, and thus may he add, if you shall not be army leader before all the days instead of Joab.'”
 2 Samuel 19:14 [1] And he swayed every man's heart of Judah as one man, and they sent for the king, “You, return and all your servants.”
@@ -5655,13 +5655,13 @@ Web page: https://holygods.org/2-samuel/19/
 2 Samuel 19:17 [1] A thousand men from Benjamin were with him, and Ziba, a young man of Saul's house, and fifteen of his sons, and twenty of his servants with him. And they rushed[3] the Jordan before the king.
 2 Samuel 19:18 [1] And the ferry boat crossed over to bring over the house of the king and to do the good in his eyes.
 
-2 Samuel 19:18 (continued) And Shemei, son of Gera, fell before the king when he crossed over the Jordan.
+2 Samuel 19:18 (continued) And Shimei, son of Gera, fell before the king when he crossed over the Jordan.
 2 Samuel 19:19 [1] And he said to the king, “Do not consider to me, my lord, iniquity, and do not remember, the king to put to his heart, with what your servant committed iniquity on the day when my lord the king went out from Jerusalem.
 2 Samuel 19:20 [1] For your servant knows that I sinned. And behold, I have come today first to all Joseph's house to come down to meet my lord the king.”
 
-2 Samuel 19:21 [1] And Abishai, son of Zeruiah, answered and said, “Shall not Shemei be put to death for this? For he cursed Yehvah's anointed.”
+2 Samuel 19:21 [1] And Abishai, son of Zeruiah, answered and said, “Shall not Shimei be put to death for this? For he cursed Yehvah's anointed.”
 2 Samuel 19:22 [1] And David said, “What is it to me and to you, sons of Zeruiah, that you should be for me today for an adversary?[4] Shall a man be put to death today? For do I not know that I am king today over Israel?”
-2 Samuel 19:23 [1] And the king said to Shemei, “You shall not die.” And the king swore to him.
+2 Samuel 19:23 [1] And the king said to Shimei, “You shall not die.” And the king swore to him.
 
 2 Samuel 19:24 [1] And Mephibosheth, Saul's son, went down to meet the king. And he had not done his feet, and had not done his mustache, and had not washed his garments, from the day the king went until the day in which he came in peace.
 2 Samuel 19:25 [1] And it was, when he came in Jerusalem to meet the king, so the king said to him, “Why did you not go with me, Mephibosheth?”
@@ -5715,7 +5715,7 @@ Web page: https://holygods.org/2-samuel/20/
 
 2 Samuel 20:11 And a man stood by him from Joab's young men, and he said, “Whoever delights in Joab and whoever is David's, after Joab.”
 2 Samuel 20:12 And Amasa wallowed in his blood in the middle of the highway. And the man saw that all the people stood. And he turned Amasa aside from the highway to the field and threw over him a garment, when he saw everyone who came upon him stood still.
-2 Samuel 20:13 When he was removed from the highway, every man passed on after Joab to pursue after Seven, son of Birchi.
+2 Samuel 20:13 When he was removed from the highway, every man passed on after Joab to pursue after Seven, son of Bichri.
 
 2 Samuel 20:14 And he passed through all Israel's tribes to Mourning[4] and House of Maachah and all the Berites.[5] So, they were assembled[6] and also went after him.
 2 Samuel 20:15 And they came and besieged him at Mourning,[7] House of Maachah. And they poured out a siege mound to the city, and it stood at the rampart. And all the people who were with Joab battered the wall to cause it to fall.
@@ -5754,7 +5754,7 @@ Footnotes to 2 Samuel 20 (Darwin Fish):
 Web page: https://holygods.org/2-samuel/21/
 
 2 Samuel 21:1 And there was a famine in David's days, three years, year after year. And David sought Yehvah's face. And Yehvah said, “For Saul and for the house of blood by which he killed the Gibeonites.”
-2 Samuel 21:2 And the king called for the Gibeonites and spoke to the them. And the Gibeonites were not from Israel's sons. But, they were the remnant of the Amorites, and Israel's sons had swore to them; and Saul sought to strike them in his zeal for Israel's and Judah's sons.
+2 Samuel 21:2 And the king called for the Gibeonites and spoke to them. And the Gibeonites were not from Israel's sons. But, they were the remnant of the Amorites, and Israel's sons had sworn to them; and Saul sought to strike them in his zeal for Israel's and Judah's sons.
 
 2 Samuel 21:3 And David said to the Gibeonites, “What should I do for you and in what might I atone? So, bless Yehvah's inheritance.”
 2 Samuel 21:4 And the Gibeonites said to him, “No silver or gold for me[1] with Saul and with his house, and no man is to be put to death for us in Israel.”[2] And he said, “What are you saying I should do for you?”[3]
@@ -5775,7 +5775,7 @@ Web page: https://holygods.org/2-samuel/21/
 2 Samuel 21:16 And Ishbo-Benob[8] who was among those born of the giant,[9] and the weight of his spear was three hundred by weight of bronze, and he was girded with a new one. And he spoke of striking David.
 2 Samuel 21:17 And Abishai, son of Zeruiah, helped him and struck the Philistine and killed him. Then, David's men swore to him saying, “You are not going out again with us to the battle, so you do not extinguish Israel's lamp.”
 
-2 Samuel 21:18 And it was after this, there was the war again in Gob[10] with Philistines. Then, Shibbechai[11] the Hushathite[12] struck Saph[13] who was among those born of the giant.[14]
+2 Samuel 21:18 And it was after this, there was the war again in Gob[10] with Philistines. Then, Sibbechai[11] the Hushathite[12] struck Saph[13] who was among those born of the giant.[14]
 2 Samuel 21:19 And there was the war again in Gob with Philistines, and Elhanan,[15] son of Jaare-Oregim[16] the Bethlehemite, struck Goliath the Gittite,[17] and the wood of his spear was like a weavers' beam.
 2 Samuel 21:20 And there was again war in Wine Press, and there was a tall man. And the fingers of his hands and the toes of his feet were six and six, twenty four in number. And he also was born to the giant.[14]
 2 Samuel 21:21 And he reproached Israel. And Jonathan son of Shimei,[18] David's brother,[19] struck him.
@@ -5794,7 +5794,7 @@ Footnotes to 2 Samuel 21 (Darwin Fish):
 [8] (2 Samuel 21:16) Written יִשְׁבּוֹ בְּנֹב (yishbo benob) “Ishbo-Benob”; read יִשְׁבִּי בְּנֹב (yishbiy benob) “Ishbi benob”
 [9] (2 Samuel 21:16) רָפָה (râphâh) “giant” NKJV, etc.; LXX “Ραφα” (Rapha) – found also in 2 Samuel 21:18, 20, 22. See also footnote for “Rephaim” in Genesis 14:5.
 [10] (2 Samuel 21:18) גוֹב (gov) “Gob”; LXX Γεθ (geth) “Gath” - found also in vs 19. See 1 Chronicles 20:4 “Gezer.”
-[11] (2 Samuel 21:18) סִבְּכַי (sibbechay) “Shibbechai”; LXX Σεβοχα (Sebocha) - found also in 1 Chronicles 11:29; 20:4; 27:11.
+[11] (2 Samuel 21:18) סִבְּכַי (sibbechay) “Sibbechai”; LXX Σεβοχα (Sebocha) - found also in 1 Chronicles 11:29; 20:4; 27:11.
 [12] (2 Samuel 21:18) חֻשָׁתִי (hushâtiy) “Hushathite” - found also in 2 Samuel 23:27; 1 Chronicles 11:29; 20:4; 27:11. A Hushathite is someone from Hushah (1 Chronicles 4:4).
 [13] (2 Samuel 21:18) סַף (saph) “Saph” - only here. See also 1 Chronicles 20:4 “Sippai” סִפַּי (sippay).
 [14] (2 Samuel 21:18, 2 Samuel 21:20, 2 Samuel 21:22) רָפָה (râphâh) “giant” - see footnote for vs 16.
@@ -5807,7 +5807,7 @@ Footnotes to 2 Samuel 21 (Darwin Fish):
 === 2 Samuel 22 (Darwin Fish) ===
 Web page: https://holygods.org/2-samuel/22/
 
-2 Samuel 22:1 And David spoke to Yehvah the words of this song[1] on the day Yehvah delivered him from all his enemies palm and from Saul's palm.
+2 Samuel 22:1 And David spoke to Yehvah the words of this song[1] on the day Yehvah delivered him from all his enemies' palm and from Saul's palm.
 2 Samuel 22:2 And he said, “Yehvah is my rock[2] and my stronghold[3] and my deliverer for me.[4]
 2 Samuel 22:3 Gods of my rock, I will seek refuge in him, my shield and horn of my salvation, my fortress and my refuge, my savior. You save me from violence.
 2 Samuel 22:4 I call upon Yehvah, who is to be praised, and I am saved from my enemies.
@@ -5862,7 +5862,7 @@ Web page: https://holygods.org/2-samuel/22/
 Footnotes to 2 Samuel 22 (Darwin Fish):
 [1] (2 Samuel 22:1) // Psalm 18
 [2] (2 Samuel 22:2) סַלְעִי (sal`iy) “my rock”
-[3] (2 Samuel 22:2) מְצֻדָתִי (metsudâtiy) “stronghold” - same word as “stronghold” in 1 Samuel 22:4-5; 24:23; 2 Samuel 5:7, 9; 17.
+[3] (2 Samuel 22:2) מְצֻדָתִי (metsudâtiy) “stronghold” - same word as “stronghold” in 1 Samuel 22:4-5; 24:22(H23); 2 Samuel 5:7, 9; 17.
 [4] (2 Samuel 22:2) Psalm 18 starts differently.
 [5] (2 Samuel 22:9) בְּאַפּוֹ (be'apho) “in his nostril” - nostril is singular here.
 [6] (2 Samuel 22:9) מִמֶּנּוּ (mimenu) “from him” ERV; ESV; LEB, etc.; “by it” NKJV, NAS, YLT, KJV, etc.
@@ -6067,7 +6067,7 @@ Web page: https://holygods.org/1-kings/1/
 1 Kings 1:10 And Nathan the prophet, and Benaiah, and the mighty men, and Solomon his brother, he did not call.
 
 1 Kings 1:11 And Nathan spoke to Bathsheba, Solomon's mother, saying, “Have you not heard that Adonijah, son of Haggith, has become king, and our lord David does not know?
-1 Kings 1:12 And now, come, let me give you advice, please, and deliver your soul and and your son's soul, Solomon.
+1 Kings 1:12 And now, come, let me give you advice, please, and deliver your soul and your son's soul, Solomon.
 1 Kings 1:13 Go and come in to the king, David, and say to him, 'My lord the king, did you not swear to your maidservant saying that Solomon your son will be king after me, and he shall sit upon my throne? So, why has Adonijah become king?'
 1 Kings 1:14 Behold, while you are still speaking there with the king, so I will come in after you and confirm your words.”
 
@@ -6223,7 +6223,7 @@ Web page: https://holygods.org/1-kings/3/
 1 Kings 3:9 So, give to your servant a hearing[3] heart to judge your people, to understand between good to bad, for who is able to judge this your massive[4] people?”
 
 1 Kings 3:10 And the matter was good in my lords'[5] eyes, that Solomon asked this thing.
-1 Kings 3:11 And Gods, he said to him, “Because you asked this thing, and did not ask for yourself many days, nor did you ask for yourself wealth, nor did you ask for your enemies soul. But, you asked for yourself for understanding to hear judgment.
+1 Kings 3:11 And Gods, he said to him, “Because you asked this thing, and did not ask for yourself many days, nor did you ask for yourself wealth, nor did you ask for your enemies' soul. But, you asked for yourself for understanding to hear judgment.
 1 Kings 3:12 Behold, I have done according to your words. Behold, I have given to you a wise and discerning heart, which like you there was none before you, and after you shall none arise like you.
 1 Kings 3:13 And also, what you did not ask for, I have given to you, also wealth, also honor, which no man will be like you among the kings all your days.
 1 Kings 3:14 And if you walk in my ways, to heed my statutes and my commandments, just as David your father walked, so I will prolong your days.”
@@ -6273,7 +6273,7 @@ Web page: https://holygods.org/1-kings/4/
 1 Kings 4:15 Ahimaaz in Naphtali (he also took Basemath, Solomon's daughter, for a woman),
 1 Kings 4:16 Baana, son of Hushai, in Asher and Bealoth,[24]
 1 Kings 4:17 Jehoshaphat, son of Paruah,[25] in Issachar,
-1 Kings 4:18 Shemei, son of Ela,[26] in Benjamin,
+1 Kings 4:18 Shimei, son of Ela,[26] in Benjamin,
 1 Kings 4:19 Man,[27] son of Uri, in Gilead's land, land of Sihon king of the Amorite and Og king of the Bashan, and one garrison[28] that was in the land.
 
 1 Kings 4:20 Judah and Israel were many, as numerous as the sand that is by the sea for multitude, eating and drinking and rejoicing.[29]
@@ -6297,7 +6297,7 @@ Web page: https://holygods.org/1-kings/4/
 1 Kings 4:34 [30] And they came from all the peoples to hear Solomon's wisdom, from all the kingdoms of the earth that heard of his wisdom.[42]
 
 Footnotes to 1 Kings 4 (Darwin Fish):
-[1] (1 Kings 4:2) עֲזַרְיָהוּ (`azaryâhu) “Azaryahu” (= “Yahvah has helped”); NKJV, etc. “Azariah” - yet, this same exact name in NKJV & NAS is “Azaryahu” in 2 Chronicles 21:2 where there is also “Azariah” עֲזַרְיָה (`azaryâh) which = “Yah is help” or “Yah has helped.” “Azaryahu” is also found in 1 Kings 4:5; 2 Kings 15:6, 8; 2 Chronicles 15:1; 22:6; 23:1; 26:17, 20; 28:12; 29:12; 31:10, 13. For “Azariah” see 2 Kings 14:21 and footnote.
+[1] (1 Kings 4:2) עֲזַרְיָהוּ (`azaryâhu) “Azaryahu” (= “Yehvah has helped”); NKJV, etc. “Azariah” - yet, this same exact name in NKJV & NAS is “Azaryahu” in 2 Chronicles 21:2 where there is also “Azariah” עֲזַרְיָה (`azaryâh) which = “Yah is help” or “Yah has helped.” “Azaryahu” is also found in 1 Kings 4:5; 2 Kings 15:6, 8; 2 Chronicles 15:1; 22:6; 23:1; 26:17, 20; 28:12; 29:12; 31:10, 13. For “Azariah” see 2 Kings 14:21 and footnote.
 [2] (1 Kings 4:3) אֱלִיחֹרֶף ('eliychoreph) “Elihoreph” - only here.
 [3] (1 Kings 4:3) שִׁישָׁא (shishâ') “Shisha” - only here.
 [4] (1 Kings 4:4) בְנָיָהוּ (benâyâhu) “Benayahu”; NKJV, etc. “Benaiah” - see footnote for 2 Samuel 8:18.
@@ -6310,7 +6310,7 @@ Footnotes to 1 Kings 4 (Darwin Fish):
 [11] (1 Kings 4:7) In other words, the twelve, each in their turn, provided for one month in the year.
 [12] (1 Kings 4:8) בֶּן־חוּר (ben-chur) “Son of Hur”; “son of Hur” CJB, etc.; “Ben-Hur” NKJV, etc.. For “Hur” see Exodus 17:10.
 [13] (1 Kings 4:9) מָקַץ (mâqats) “Makaz”; LXX Μαχεμας (Machemas) - only here.
-[14] (1 Kings 4:9) חָנָן (chânân) “Hanan” - found also in 1 Chronicles 8:23, 38; 9:44; 11:43; Ezra 2:46; Nehemiah 7:49; 8:7; 10:10, 22, 26; 13:13; Jerermiah 35:4.
+[14] (1 Kings 4:9) חָנָן (chânân) “Hanan” - found also in 1 Chronicles 8:23, 38; 9:44; 11:43; Ezra 2:46; Nehemiah 7:49; 8:7; 10:10, 22, 26; 13:13; Jeremiah 35:4.
 [15] (1 Kings 4:10) חֶסֶד (chesed) “Kindness” - e.g. same word as in 1 Kings 3:6(2x, TT).
 [16] (1 Kings 4:10) אֲרֻבּוֹת ('arubbot) “Arubboth” - only here.
 [17] (1 Kings 4:11) טָפַת (tâphat) “Taphath” - only here.
@@ -6336,7 +6336,7 @@ Footnotes to 1 Kings 4 (Darwin Fish):
 [37] (1 Kings 4:31) אֶזְרָחִי ('ezrâchiy) “Ezrahite” - found also in Psalm 88:1; 89:1. אֶזְרָח ('ezrâch) = “native” e.g. Exodus 12:19.
 [38] (1 Kings 4:31) הֵימָן (hêymân) “Heman” - found also in 1 Chronicles 2:6; 6:33(H18); 15:17, 19; 16:41-42; 25:1, 4-6; 2 Chronicles 5:12; 29:14; 35:15; Psalm 88:1.
 [39] (1 Kings 4:31) כַלְכֹּל (khalkol) “Chalcol” - found also in 1 Chronicles 2:6 (NKJV “Calcol,” Hebrew is the same).
-[40] (1 Kings 4:31) דַרְדַּע (darda`) “Darda” - only here. This list of names (Ethan, Heman, Chalcol) are also found in this same order in 1 Chronicles 2:6 with a fourth name of “Dara” דָרַע (dâra`). But, here they are sons of Mahol. In 1 Chronicles 2:6 they are sons of Zerah (Tamar's son via Judah) with an additional son, Zimri. 1 Chronicles 2:6 is also in an different time (earlier).
+[40] (1 Kings 4:31) דַרְדַּע (darda`) “Darda” - only here. This list of names (Ethan, Heman, Chalcol) are also found in this same order in 1 Chronicles 2:6 with a fourth name of “Dara” דָרַע (dâra`). But, here they are sons of Mahol. In 1 Chronicles 2:6 they are sons of Zerah (Tamar's son via Judah) with an additional son, Zimri. 1 Chronicles 2:6 is also in a different time (earlier).
 [41] (1 Kings 4:31) מָחוֹל (mâchol) “Mahol” - only here.
 [42] (1 Kings 4:34) See, for example, 1 Kings 10:1-10, 13, and Luke 11:31.
 
@@ -6478,7 +6478,7 @@ Web page: https://holygods.org/1-kings/7/
 1 Kings 7:25 standing upon twelve cattle, three facing to North, and three facing to sea,[12] and three facing to South, and three facing to East. And the sea was upon them above, and all their hind quarters were to house.[13]
 1 Kings 7:26 And its thickness was a handbreadth, and its lip as a work of a lip of a cup, a lily blossom. It contained a thousand baths.[14]
 
-1 Kings 7:27 And he made the ten bases[15] of bronze, the one base four in the cubit long, and four in the cubit her width, and four in the cubit her height.
+1 Kings 7:27 And he made the ten bases[15] of bronze, the one base four in the cubit long, and four in the cubit her width, and three in the cubit her height.
 1 Kings 7:28 And this is the work of the base: they had borders,[16] and borders were between the joinings.[17]
 1 Kings 7:29 And upon the borders that were between the joinings were lions, cattle, and cherubs. And upon the joinings was a pedestal above, and underneath to the lions, and to the cattle were wreaths,[18] a work of descent.[19]
 1 Kings 7:30 And four wheels of bronze were to the one base, and axles of bronze, and its four feet[20] had supports. Under the basin were the molten supports beside each of the wreaths.
@@ -6487,7 +6487,7 @@ Web page: https://holygods.org/1-kings/7/
 1 Kings 7:32 And the four wheels were under the borders, and the hands[24] of the wheels were in the bases. And the height of the one wheel was a cubit and a half.
 
 1 Kings 7:33 And the work of the wheels was like the work of the chariot wheel, their hands, and their rims, and their spokes,[25] and their hubs, were all cast.
-1 Kings 7:34 And there was four supports to the four corners of the one base. It's supports were from the base.
+1 Kings 7:34 And there was four supports to the four corners of the one base. Its supports were from the base.
 1 Kings 7:35 And on top of the base its height was a half a cubit round roundabout, and upon the top of the base its hands and its borders were from it.[26]
 
 1 Kings 7:36 And he engraved upon the plates of its hands and upon its borders, cherubs, lions, and palm trees, according to each clear space, and wreaths roundabout.
@@ -6566,7 +6566,7 @@ Web page: https://holygods.org/1-kings/8/
 1 Kings 8:13 I have surely built an exalted house for you, a fixed place for your dwelling forever.”
 1 Kings 8:14 And the king turned with his face and blessed all Israel's assembly, and all Israel's assembly was standing.
 1 Kings 8:15 And he said, “Blessed be Yehvah, Gods of Israel, who spoke by his mouth with David my father, and by his hand fulfilled, saying,
-1 Kings 8:16 'From the day that I brought my people Israel from Egypt I did not choose in a city from all Israel's tribes to build a house to have my name there. And I choose David to be over my people Israel.'
+1 Kings 8:16 'From the day that I brought my people Israel from Egypt I did not choose in a city from all Israel's tribes to build a house to have my name there. And I chose David to be over my people Israel.'
 1 Kings 8:17 And it was with David my father's heart to build a house for the name of Yehvah, Gods of Israel.
 1 Kings 8:18 And Yehvah said to David my father, 'Because that was with your heart to build a house for my name, you did good that it was with your heart.
 1 Kings 8:19 Only, you shall not build the house, but your son who goes out from your loins, he will build the house for my name.'”
@@ -6593,7 +6593,7 @@ Web page: https://holygods.org/1-kings/8/
 1 Kings 8:34 so may you hear in the heavens and forgive your people Israel's sin, and bring them back to the ground that you gave to their fathers.”
 
 1 Kings 8:35 “When heavens are restrained, and there is no rain, because they sinned against you, and they pray toward this place and confess your name and turn from their sin, because you afflicted them,
-1 Kings 8:36 so hear in the heavens and forgive your servants sin, and your people Israel, that you might teach them the good way that they should walk in, and give them rain upon your land that you have given to your people for an inheritance.”
+1 Kings 8:36 so hear in the heavens and forgive your servants' sin, and your people Israel, that you might teach them the good way that they should walk in, and give them rain upon your land that you have given to your people for an inheritance.”
 
 1 Kings 8:37 “When a famine is in the land, a pestilence, when there is blight, mildew, locust, stripping locust,[6] when it is, when his enemy besieges him in a land of his gates, any plague, any disease,
 1 Kings 8:38 any prayer, any supplication that is by any of the Adam, by any of your people Israel, when they know each a plague of his heart, and he spreads out his palms toward this house,
@@ -6665,14 +6665,14 @@ Web page: https://holygods.org/1-kings/9/
 1 Kings 9:8 “And this house was most high.[3] Everyone who passes by shall be astonished and hiss and say, 'Why did Yehvah do so to this land and to this house?'
 1 Kings 9:9 And they will say, 'Because they forsook Yehvah their Gods who brought their fathers from Egypt's land and seized onto other gods and bowed down to them and served them. Therefore, Yehvah has brought upon them all this bad.'”
 
-1 Kings 9:10 And it was, at the end of ten years when Solomon had built the two houses, Yehvah's house and the kings house,
+1 Kings 9:10 And it was, at the end of twenty years when Solomon had built the two houses, Yehvah's house and the king's house,
 1 Kings 9:11 (Hiram, king of Tyre, had supplied Solomon with trees of cedar, and with trees of fir, and with gold, according to all his desire), Solomon the king at that time gave to Hiram twenty cities in the land of Galilee.
 1 Kings 9:12 And Hiram went out from Tyre to see the cities that Solomon gave to him, and they were not right in his eyes.
 1 Kings 9:13 And he said, “What are these cities that you gave to me, my brother?” And he called them land of Cabul[4] unto this day.
 1 Kings 9:14 And Hiram sent to the king a hundred and twenty talents of gold.
 
 1 Kings 9:15 And this is the matter of the forced labor that Solomon the king brought up to build Yehvah's house, and his house, and the Millo, and Jerusalem's wall, and Hazor, and Megiddo, and Gezer
-1 Kings 9:16 (Pharoah, king of Egypt, went up and captured Gezer and burned her in the fire and killed the Canaanite dwelling in the city and gave her, a parting gift, to his daughter, Solomon's woman).
+1 Kings 9:16 (Pharaoh, king of Egypt, went up and captured Gezer and burned her in the fire and killed the Canaanite dwelling in the city and gave her, a parting gift, to his daughter, Solomon's woman).
 1 Kings 9:17 And Solomon built Gezer, and lower house of Horon,
 1 Kings 9:18 and Baalath, and Tamar[5] in the wilderness in the land,
 1 Kings 9:19 and all the storage cities that were Solomon's, and the chariot cities, and the horsemen cities, and Solomon's desire that he desired to build in Jerusalem, and in the Lebanon, and in all the land of his dominion.[6]
@@ -6681,7 +6681,7 @@ Web page: https://holygods.org/1-kings/9/
 1 Kings 9:21 their sons whom they had left after them in the land, whom Israel's sons were not able to utterly destroy them, and Solomon brought them up for forced labor unto this day.
 1 Kings 9:22 And from Israel's sons Solomon did not make a slave, for they were the men of war, and his servants, and his rulers, and his officers, and his chariot rulers, and his horsemen.
 1 Kings 9:23 These are the rulers of the officers who were over the work for Solomon, five hundred and fifty were the ones ruling among the people, the ones doing the work.
-1 Kings 9:24 But, Pharoah's daughter went up from David's city to her house that he built for her. At that time, he built the Millo.
+1 Kings 9:24 But, Pharaoh's daughter went up from David's city to her house that he built for her. At that time, he built the Millo.
 
 1 Kings 9:25 And three times in the year Solomon offered up burnt offerings and peace offerings upon the altar that he built to Yehvah, and he burned incense with it, that before Yehvah. So, he completed the house.
 
@@ -6716,7 +6716,7 @@ Web page: https://holygods.org/1-kings/10/
 1 Kings 10:10 And she gave to the king a hundred and twenty talents of gold, and very many spices, and costly stones. There did not come again as that spice for abundance what Sheba's queen gave to Solomon the king.
 
 1 Kings 10:11 And also, ships of Hiram that carried gold from Ophir brought from Ophir very much almug wood[4] and costly stones.
-1 Kings 10:12 And the king made with the almug wood a support[5] for Yehvah's house and for the kings house, and lyres, and harps for the singers. There never came such almug wood, nor has it been seen unto this day.
+1 Kings 10:12 And the king made with the almug wood a support[5] for Yehvah's house and for the king's house, and lyres, and harps for the singers. There never came such almug wood, nor has it been seen unto this day.
 
 1 Kings 10:13 And Solomon the king gave to Sheba's queen all her desire, whatever she asked, apart from what he gave to her according to the hand of Solomon the king. And she turned and went to her land, her and her servants.
 
@@ -6740,7 +6740,7 @@ Web page: https://holygods.org/1-kings/10/
 1 Kings 10:26 And Solomon gathered chariots and horsemen, and he had a thousand and four hundred chariots, and twelve thousand horsemen. And he stationed them in the chariot cities and with the king in Jerusalem.
 1 Kings 10:27 And the king made the silver in Jerusalem as stones, and he made the cedars as the sycamores that are in the lowland for abundance.
 
-1 Kings 10:28 The horses that Solomon had were imported from Egypt and from Keveh.[15] The kings merchants took from Keveh at a price.
+1 Kings 10:28 The horses that Solomon had were imported from Egypt and from Keveh.[15] The king's merchants took from Keveh at a price.
 1 Kings 10:29 And a chariot was brought up and imported from Egypt at six hundred of silver, and a horse a hundred and fifty. And so to all the kings of the Hittites and to kings of Aram they exported by their hand.
 
 Footnotes to 1 Kings 10 (Darwin Fish):
@@ -6763,12 +6763,12 @@ Footnotes to 1 Kings 10 (Darwin Fish):
 === 1 Kings 11 (Darwin Fish) ===
 Web page: https://holygods.org/1-kings/11/
 
-1 Kings 11:1 And Solomon the king loved many foreign women, and Pharoah's daughter, Moabites, Ammonites, Edomites, Sidonians, Hittites,[1]
+1 Kings 11:1 And Solomon the king loved many foreign women, and Pharaoh's daughter, Moabites, Ammonites, Edomites, Sidonians, Hittites,[1]
 1 Kings 11:2 from the nations that Yehvah said to Israel's sons, “You shall not go in them, and they shall not go in you.[2] Surely, they will turn your[3] heart after their gods.”[4] In them Solomon clung[5] to love.
 1 Kings 11:3 And Solomon had seven hundred women princesses,[6] and three hundred concubines. And his women turned his heart away.
 
 1 Kings 11:4 And it was, at the time of Solomon's old age, his women turned his heart away after other gods, and his heart was not at peace[7] with Yehvah his Gods as his father David's heart.
-1 Kings 11:5 And Solomon went after Ashtoreth[8] gods of Sidonians, and after Milcolm,[9] Ammonites' detestation.[10]
+1 Kings 11:5 And Solomon went after Ashtoreth[8] gods of Sidonians, and after Milcom,[9] Ammonites' detestation.[10]
 1 Kings 11:6 Solomon did the bad in Yehvah's eyes and did not fully follow after Yehvah, as his father David.
 
 1 Kings 11:7 Then Solomon built a high place for Chemosh, a Moabite detestation, on the mountain that was upon Jerusalem's face,[11] and for Molech, sons of Ammon detestation.
@@ -6804,7 +6804,7 @@ Web page: https://holygods.org/1-kings/11/
 1 Kings 11:30 And Ahijah grabbed onto the new garment that was upon him and tore it into twelve pieces.
 1 Kings 11:31 And he said to Jeroboam, “Take for yourself ten pieces, for thus Yehvah Gods of Israel said, 'Behold, I am tearing the kingdom away from Solomon's hand, and I have given to you ten of the tribes.
 1 Kings 11:32 And the one tribe will be for him, because of my servant David, and because of Jerusalem, the city that I have chosen on it from all Israel's tribes.
-1 Kings 11:33 Because they have forsaken me and bowed down to Ashtoreth gods of Sidonians, to Chemosh gods of Moab, and to Milcolm gods of sons of Ammon. And they have not walked in my ways to do the right in my eyes, and my statutes, and my judgments, as David his father.”[28]
+1 Kings 11:33 Because they have forsaken me and bowed down to Ashtoreth gods of Sidonians, to Chemosh gods of Moab, and to Milcom gods of sons of Ammon. And they have not walked in my ways to do the right in my eyes, and my statutes, and my judgments, as David his father.”[28]
 
 1 Kings 11:34 “And, I will not take all of the kingdom from his hand, for I have made him ruler all the days of his life, because of David my servant whom I have chosen him, who kept my commandments and my statutes.
 1 Kings 11:35 And I will take the kingdom from his son's hand and give it to you, ten of the tribes.
@@ -6905,7 +6905,7 @@ Footnotes to 1 Kings 12 (Darwin Fish):
 [4] (1 Kings 12:22) שְׁמַעְיָה (shema`yâh) “Shemaiah” = “Yah hears” - several different men by this name. For this man, see also 2 Chronicles 12:5, 7, 15; 11:2 שְׁמַעְיָהוּ (shema`yâhu). There is also a false prophet by this same name in Jeremiah 29:24 שְׁמַעְיָהוּ (shema`yâhu), 31-32.
 [5] (1 Kings 12:27) אֲדֹנֵיהֶם ('adonêyhem) "their lords" – plural used even though singular subject. See footnote for Genesis 24:9.
 [6] (1 Kings 12:28) הֶעֱלוּךָ (he`elukhâ) plural verb = “they brought you up”
-[7] (1 Kings 12:28) “your Gods, Israel, they who brought you up from the land of Egypt” - this is the same exact phrase in the Hebrew as in Exodus 32:4, 8. Jereboam is repeating the same sin as in Exodus 32 wherein Israel worshiped Yah (“Tomorrow is a feast to Yehvah” Exodus 32:5), but in the wrong way, directly against Deuteronomy 4:15-17.
+[7] (1 Kings 12:28) “your Gods, Israel, they who brought you up from the land of Egypt” - this is the same exact phrase in the Hebrew as in Exodus 32:4, 8. Jeroboam is repeating the same sin as in Exodus 32 wherein Israel worshiped Yah (“Tomorrow is a feast to Yehvah” Exodus 32:5), but in the wrong way, directly against Deuteronomy 4:15-17.
 [8] (1 Kings 12:31) קְצוֹת (qetsot) “extremities” YLT; “every class” NKJV; “among” NAS; “lowest” KJV
 [9] (1 Kings 12:32) “as a feast that was in Judah” - more evidence that Jeroboam was attempting to mimic the worship of Yehvah.
 [10] (1 Kings 12:33) Written מִלְּבַד (millvad) “on his own”; read מִלִּבּוֹ (millbo) “from his heart”
@@ -6961,7 +6961,7 @@ Web page: https://holygods.org/1-kings/13/
 1 Kings 13:34 And this thing was for a sin of Jeroboam's house, and to annihilate and to exterminate from upon the face of the ground.
 
 Footnotes to 1 Kings 13 (Darwin Fish):
-[1] (1 Kings 13:2) יֹאשִׁיָּהוּ (yoshiyyâhu) “Josiahu” (son of Amon, 2 Kings 21:24) - found also in 2 Kings chapters 21-23; 1 Chronicles 3:14-15; 2 Chronicles 33:25; 34:1, 33; chapter 35; 36:1; Jeremiah 1:2-3; 3:6; 22:11, 18; 25:1, 3; 26:1; 27:1; 35:1; 36:1-2, 9; 37:1; 45:1; 46:2; Zephaniah 1:1. There is also “Josiah” (NKJV) in Zachariah 6:10 (son of Zephaniah), but spelled יֹאשִׁיָּה (yoshiyyâh).
+[1] (1 Kings 13:2) יֹאשִׁיָּהוּ (yoshiyyâhu) “Josiahu” (son of Amon, 2 Kings 21:24) - found also in 2 Kings chapters 21-23; 1 Chronicles 3:14-15; 2 Chronicles 33:25; 34:1, 33; chapter 35; 36:1; Jeremiah 1:2-3; 3:6; 22:11, 18; 25:1, 3; 26:1; 27:1; 35:1; 36:1-2, 9; 37:1; 45:1; 46:2; Zephaniah 1:1. There is also “Josiah” (NKJV) in Zechariah 6:10 (son of Zephaniah), but spelled יֹאשִׁיָּה (yoshiyyâh).
 [2] (1 Kings 13:2) By counting the years reigned of each of Judah's kings, it can be seen that this prophecy in 1 Kings 13 about Josiah was about 315 years *before* Josiah was born: 3 yrs, Abijam (1 Kings 15:1-2) + 41 years, Asa (1 Kings 15:9-10) + 25 yrs, Jehoshaphat (1 Kings 22:42) + 8 yrs, Jehoram (2 Kings 8:16-17) + 1 yr, Ahaziah (2 Kings 8:26) + 6 yrs, Queen Athaliah (2 Kings 11:3) + 40 yrs, Joash/Jehoash (2 Kings 11:2; 12:1) + 29 yrs, Amaziah (2 Kings 14:1-2) + 52 yrs, Azariah/Uzziah (2 Kings 15:1-2, 13) + 16 yrs, Jotham (2 Kings 15:32-33) + 16 yrs, Ahaz (2 Kings 16:1-2) + 29 yrs, Hezekiah (2 Kings 18:1-2) + 49 yrs, Manasseh, to Josiah's birth (55 yrs Manasseh's reign, 2 Kings 21:1-2, 2 yrs Amon's reign, 2 Kings 21:18-19, 23-24; Josiah 8 yrs old when he became king 2 Kings 22:1) = 315 yrs.
 [3] (1 Kings 13:11) בְנוֹ (veno) “his son” YLT; “his sons” NKJV – It is “his son,” but the end of the verse is indeed plural.
 [4] (1 Kings 13:22) When God says something, He means it! See e.g. likewise in Numbers 23:19 (context, 22:12-32 “perverse”).
@@ -7037,7 +7037,7 @@ Web page: https://holygods.org/1-kings/15/
 1 Kings 15:2 He reigned three years in Jerusalem, and his mother's name was Maachah,[1] daughter[2] of Abishalom.[3]
 1 Kings 15:3 And he walked in all the sins of his father which he did before him, and his heart was not at peace with Yehvah[4] his Gods as was his father David's heart.
 1 Kings 15:4 But for David, Yehvah his Gods gave to him a lamp in Jerusalem to cause his son to arise after him and to establish Jerusalem.
-1 Kings 15:5 Because, David did the right in Yehvah's eyes and did not turn aside from all that he commanded him all the days of his life,[5] except in the matter of Uriah the Hititte.
+1 Kings 15:5 Because, David did the right in Yehvah's eyes and did not turn aside from all that he commanded him all the days of his life,[5] except in the matter of Uriah the Hittite.
 1 Kings 15:6 And there was war between Rehoboam and Jeroboam all the days of his life.
 
 1 Kings 15:7 And the rest of the matters of Abijam and all that he did, are they not written in the book of the matters of the days to Judah's kings? And there was war between Abijam and Jeroboam.
@@ -7054,7 +7054,7 @@ Web page: https://holygods.org/1-kings/15/
 1 Kings 15:16 And there was war between Asa and Baasha,[13] king of Israel, all their days.
 
 1 Kings 15:17 And Baasha, king of Israel, went up against Judah and built the Height to not allow for a way out or a way in for Asa, king of Judah.
-1 Kings 15:18 And Asa took all the silver and the remaining gold in the treasuries of Yehvah's house and treasuries of the king's house and put them in his servants hand, and Asa the king sent them to Ben-Hadad,[14] son of Tabrimmon,[15] son of Hezion,[16] king of Aram, who dwelt in Damascus, saying,
+1 Kings 15:18 And Asa took all the silver and the remaining gold in the treasuries of Yehvah's house and treasuries of the king's house and put them in his servants' hand, and Asa the king sent them to Ben-Hadad,[14] son of Tabrimmon,[15] son of Hezion,[16] king of Aram, who dwelt in Damascus, saying,
 1 Kings 15:19 “A covenant between me and you, between my father and your father, behold, I have sent you a present[17] of silver and gold. Go, break your covenant with Baasha, king of Israel, and he will go up from upon me.”
 
 1 Kings 15:20 And Ben-Hadad listened to Asa the king, and sent captains of the army, which were his, against cities of Israel. And he struck Ijon,[18] and Dan, and Mourning[19] House of Maachah, and all of Chinneroth,[20] upon all Naphtali's land.
@@ -7091,7 +7091,7 @@ Footnotes to 1 Kings 15 (Darwin Fish):
 [11] (1 Kings 15:14) שָׁלֵם (shâlêm) "at peace" – see footnote for 1 Kings 8:61.
 [12] (1 Kings 15:15) Written קָדְשׁוֹ (qâdsho) “holy thing”; read קָדְשֵׁי (qâdshêy) "holy things" (in construct)
 [13] (1 Kings 15:16) בַּעְשָׁא (ba`eshâ') “Baasha” - found also in 1 Kings 15:17, 19, 21-22, 27-28, 32-33; 16:1, 3-8, 11-13; 21:22; 2 Kings 9:9; 2 Chronicles 16:1, 3, 5-6; Jeremiah 41:9.
-[14] (1 Kings 15:18) בֶּן־הֲדַד (ben-hadad) “Ben-Hadad” - found also in 1 Kings 15:20; 20:1, 3, 5, 9-10, 16-17, 20, 26, 30, 32-33; 2 Kings 6:24; 8:7, 9; 13:3, 24-25; 2 Chronicles 16:2, 4; Jerermiah 49:27; Amos 1:4.
+[14] (1 Kings 15:18) בֶּן־הֲדַד (ben-hadad) “Ben-Hadad” - found also in 1 Kings 15:20; 20:1, 3, 5, 9-10, 16-17, 20, 26, 30, 32-33; 2 Kings 6:24; 8:7, 9; 13:3, 24-25; 2 Chronicles 16:2, 4; Jeremiah 49:27; Amos 1:4.
 [15] (1 Kings 15:18) טַבְרִמֹּן (tavrimmon) “Tabrimmon” (= Rimmon is good) – only here. Rimmon, רִמּוֹן (rimmon), is a false god, e.g. 2 Kings 5:18.
 [16] (1 Kings 15:18) חֶזְיוֹן (chezyon) “Hezion” (= vision, e.g. Job 20:8; 33:15) - only here.
 [17] (1 Kings 15:19) שֹׁחַד (shochad) “present” - also used for a bribe, e.g. Exodus 23:8; Deuteronomy 10:17; 16:19(2x); 27:25.
@@ -7271,7 +7271,7 @@ Web page: https://holygods.org/1-kings/18/
 1 Kings 18:33 And he set in order the wood, and cut in pieces the bull and set upon the wood.
 1 Kings 18:34 And he said, “Fill four jars of water, and pour upon the offering and upon the wood.” And he said, “Do again.” And they did again. And he said, “Do a third.” And they did a third.
 1 Kings 18:35 And the water went around the altar, and also the trench was full of water.
-1 Kings 18:36 And it was, at the going up of the offering,[14] so Elijahu the prophet drew near. And he said, “Yehvah, Gods of Abraham, Issac, and Israel, let it be known today that you[15] are Gods in Israel, and I am your servant; and by your words[16] I have done all these things.
+1 Kings 18:36 And it was, at the going up of the offering,[14] so Elijahu the prophet drew near. And he said, “Yehvah, Gods of Abraham, Isaac, and Israel, let it be known today that you[15] are Gods in Israel, and I am your servant; and by your words[16] I have done all these things.
 1 Kings 18:37 Answer me, Yehvah, answer me. And let this people know that you are Yehvah, the Gods, and you have turned their heart back.”
 
 1 Kings 18:38 And Yehvah's fire fell and consumed the offering and the wood and the stones and the dust, and licked up the water that was in the trench.
@@ -7287,7 +7287,7 @@ Web page: https://holygods.org/1-kings/18/
 1 Kings 18:46 And Yehvah's hand was to Elijahu, and he girded up his loins and ran ahead of Ahab until you enter[18] to Jezreel.
 
 Footnotes to 1 Kings 18 (Darwin Fish):
-[1] (1 Kings 18:3) עֹבַדְיָהוּ (`ovadyâhu) “Obadiahu” (= servant of Yah); LXX Αβδιου (Abdiou) – found also in 1 King 18:4-7, 16; 1 Chronicles 27:19 (under king David); 2 Chronicles 34:12 (under king Josiah). There is also “Obadiah” spelled עֹבַדְיָה (`ovadyâh); LXX Αβδια (Abdia) - found in 1 Chronicles 3:21; 7:3; 8:38; 9:16, 44; 12:9(H10); 2 Chronicles 17:7; Ezra 8:9; Nehemiah 10:5(H6); 12:25; Obadiah 1:1.
+[1] (1 Kings 18:3) עֹבַדְיָהוּ (`ovadyâhu) “Obadiahu” (= servant of Yah); LXX Αβδιου (Abdiou) – found also in 1 Kings 18:4-7, 16; 1 Chronicles 27:19 (under king David); 2 Chronicles 34:12 (under king Josiah). There is also “Obadiah” spelled עֹבַדְיָה (`ovadyâh); LXX Αβδια (Abdia) - found in 1 Chronicles 3:21; 7:3; 8:38; 9:16, 44; 12:9(H10); 2 Chronicles 17:7; Ezra 8:9; Nehemiah 10:5(H6); 12:25; Obadiah 1:1.
 [2] (1 Kings 18:4) “cut off” = killed – see e.g. Genesis 9:11
 [3] (1 Kings 18:5) “cut off” = kill
 [4] (1 Kings 18:8) לַאדֹנֶיךָ (la'doneykhâ) “to your lords”
@@ -7384,7 +7384,7 @@ Web page: https://holygods.org/1-kings/20/
 
 1 Kings 20:22 And the prophet drew near to Israel's king and said to him, “Go, be strong, and know, and see what you should do. For at the return of the year, Aram's king will come up against you.”
 
-1 Kings 20:23 And servants of Aram's king said to him, “Their Gods are Gods of the mountains. Therefore, they were stronger than us. But indeed, let us fight them on the level. Then, will we not be stronger then they?[3]
+1 Kings 20:23 And servants of Aram's king said to him, “Their Gods are Gods of the mountains. Therefore, they were stronger than us. But indeed, let us fight them on the level. Then, will we not be stronger than they?[3]
 1 Kings 20:24 So, do this thing. Remove the kings, each from his place, and put captains in their place.
 1 Kings 20:25 And you shall number for yourself an army, as the army of the fallen from you, and horse for horse, and chariot for chariot, and let us fight with them in the level place. Will we not be stronger than they?” And he listened to their voice and did so.
 
@@ -7561,7 +7561,7 @@ Footnotes to 1 Kings 22 (Darwin Fish):
 [9] (1 Kings 22:20) More literally, “this one spoke in thus, and this one was speaking in thus.”
 [10] (1 Kings 22:21) הָרוּחַ (hâruach) “the spirit”
 [11] (1 Kings 22:24) צִדְקִיָּהוּ (tsidqiyyâhu) “Zedekiahu” - found also in 2 Kings 24:17-18, 20; 25:2, 7; 1 Chronicles 3:15; 2 Chronicles 18:10, 23; 36:10-11; Jeremiah 1:3; 21:1, 3, 7; 24:8; 27:3; 29:21-22; 32:1, 3-5; 34:2, 4, 6, 8, 21; 36:12; 37:1, 3, 17-18, 21; 38:5, 14-17, 19, 24; 39:1-2, 4-7; 44:30; 51:59; 52:1, 3, 5, 8, 10-11.
-[12] (1 Kings 22:26) אָמֹן ('âmon) “Amon” - found also in for the same man in 2 Chronicles 18:25; king of Judah in 2 Kings 18:19, 23-25; 1 Chronicles 3:14; 33:20-23, 25; Jeremiah 1:2; 25:3; one in Solomon's line in Nehemiah 7:59//Ezra 2:57 (Ami).
+[12] (1 Kings 22:26) אָמֹן ('âmon) “Amon” - found also in for the same man in 2 Chronicles 18:25; king of Judah in 2 Kings 18:19, 23-25; 1 Chronicles 3:14; 2 Chronicles 33:20-23, 25; Jeremiah 1:2; 25:3; one in Solomon's line in Nehemiah 7:59//Ezra 2:57 (Ami).
 [13] (1 Kings 22:28) כֻּלָּם (kullâm) “all of them” YLT; “all you” NKJV
 [14] (1 Kings 22:30) הִתְחַפֵּשׂ (hitchapês) "he would disguise himself" – infinitive; YLT "to disguise himself"; NAS "I will disguise myself"
 [15] (1 Kings 22:34) לְתֻמּוֹ (letummo) “perfectly” - more literally, “to his perfection” - construction similar to 2 Samuel 15:11 לְתֻמָּם (letummâm) where they went along with their “integrity” (i.e. innocently) and did know anything, thus, NKJV here “at random.” LXX gives the opposite with εὐστόχως (eustochôs) “with a good aim.” This word is also used in the sense of “complete” as in Job 21:23 “full” strength. Thus, ERV “pulled back as far as he could;” GNV “drew a bow mightily;” JUB “shooting his bow in perfection;” LEB “drew his bow fully.”
@@ -7875,7 +7875,7 @@ Web page: https://holygods.org/2-kings/6/
 2 Kings 6:23 And they made a great feast for them, and they ate and drank; and he sent them away. And they came to their lords, and raiders of Aram did not again enter into Israel's land.[2]
 
 2 Kings 6:24 And it was, after this, so Ben Hadad, Aram's king, gathered all his camp, and went up and besieged Samaria.
-2 Kings 6:25 And there was a great famine in Samaria. And behold, they were besieging against her until a donkey's head was at eight silver, and the quarter of the kab[3] of dove droppings[4] at five silver.
+2 Kings 6:25 And there was a great famine in Samaria. And behold, they were besieging against her until a donkey's head was at eighty silver, and the quarter of the kab[3] of dove droppings[4] at five silver.
 2 Kings 6:26 And it was, Israel's king was passing by on the wall, and a woman cried out to him, saying, “Save, my lord the king.”
 2 Kings 6:27 And he said, “If Yehvah does not save you, from where will I save you? Out of the threshing floor or from the wine vat?”
 2 Kings 6:28 And the king said to her, “What is to you?” And she said, “This woman said to me, 'Give your son, and we will eat him today, and my son we will eat tomorrow.'[5]
@@ -7905,7 +7905,7 @@ Web page: https://holygods.org/2-kings/7/
 2 Kings 7:4 If we said, 'We shall go in the city,' so the famine is in the city, and we will die there. And if we sit here, so we will die. So now, come, and let us fall into Aram's camp. If they keep us alive, we will live. And if they kill us, so we die.”
 
 2 Kings 7:5 And they arose at the twilight to go to Aram's camp. And they came unto Aram's camp outskirts, and behold, not a man there.
-2 Kings 7:6 And my Lords[1] had caused Aram's camp to hear a sound of chariots, a sound of horses, a sound of a great force. And they said each to his brother, “Behold, Israel's king has hired against us the kings of the Hitittes and the kings of Egypt to come against us.”
+2 Kings 7:6 And my Lords[1] had caused Aram's camp to hear a sound of chariots, a sound of horses, a sound of a great force. And they said each to his brother, “Behold, Israel's king has hired against us the kings of the Hittites and the kings of Egypt to come against us.”
 2 Kings 7:7 And they arose and fled at the twilight, and they left their tents, and their horses, and their donkeys. The camp was just as it was, and they fled for their souls.
 
 2 Kings 7:8 And these lepers came unto the outskirts of the camp. And they came in to one tent, and ate and drank, and carried from there silver, and gold, and clothes. And they went and hid. And they returned and came in to another tent, and carried from there, and went and hid.
@@ -8022,7 +8022,7 @@ Web page: https://holygods.org/2-kings/9/
 2 Kings 9:27 And Ahaziah, king of Judah, saw and fled on the way of the Garden House.[7] And Jehu pursued after him and said, “Also him, strike him in the chariot” on the ascent of Gur,[8] which is Ibleam. And he fled to Megiddo and died there.
 2 Kings 9:28 And his servants made him ride to Jerusalem, and they buried him in his grave with his fathers in David's city.
 
-2 Kings 9:29 And in the twelfth year of Joram, son of Ahab, Ahaziah reigned over Judah.
+2 Kings 9:29 And in the eleventh year of Joram, son of Ahab, Ahaziah reigned over Judah.
 2 Kings 9:30 And Jehu came to Jezreel, and Jezebel had heard. And she put on her eyes the antimony,[9] and made her head good, and looked down through the window.
 2 Kings 9:31 And Jehu came in to the gate, and she said, “Is it peace, Zimri, killer of his lords?”
 2 Kings 9:32 And he lifted up his face toward the window and said, “Who is with me? Who?” And two, three, eunuchs looked down at him.
@@ -8257,7 +8257,7 @@ Web page: https://holygods.org/2-kings/14/
 
 2 Kings 14:11 And Amaziahu did not listen. And Jehoash, king of Israel, went up, and they faced each other, he and Amaziahu, king of Judah, at House of Sun which was Judah's.
 2 Kings 14:12 And Judah was smitten before Israel, and they fled each to his tent.
-2 Kings 14:13 And Jehoash, king of Israel, captured Amaziahu, king of Judah, son of Jehoash, son of Ahaziahu, at House of Sun. And they came into Jerusalem, and he broke in the wall of Jerusalem at the gate of Ephriam unto the corner gate, four hundred cubits.
+2 Kings 14:13 And Jehoash, king of Israel, captured Amaziahu, king of Judah, son of Jehoash, son of Ahaziahu, at House of Sun. And they came into Jerusalem, and he broke in the wall of Jerusalem at the gate of Ephraim unto the corner gate, four hundred cubits.
 2 Kings 14:14 And he took all the gold and the silver, and all the vessels that were found of Yehvah's house, and in the treasuries of the king's house, and the sons of pledges,[6] and returned to Samaria.
 
 2 Kings 14:15 And the remainder of the matters of Jehoash that he did, and his might, and how he fought with Amaziahu, king of Judah, are they not written upon the book of the matters of the days to Israel's kings?
@@ -8415,11 +8415,11 @@ Web page: https://holygods.org/2-kings/17/
 
 2 Kings 17:1 In the twelfth year to Ahaz king of Judah, Hoshea,[1] son of Elah, reigned in Samaria over Israel nine years.
 2 Kings 17:2 And he did the bad in Yehvah's eyes, yet not as Israel's kings who were before him.
-2 Kings 17:3 Shalmaneser,[2] king of Assyria, came up against him. And Hosea became his servant and paid him tribute.
+2 Kings 17:3 Shalmaneser,[2] king of Assyria, came up against him. And Hoshea became his servant and paid him tribute.
 
 2 Kings 17:4 And Assyria's king found in Hoshea a conspiracy, where he sent messengers to So,[3] king of Egypt, and did not bring tribute to Assyria's king as year by year. And Assyria's king restrained him and bound him in a prison house.
 2 Kings 17:5 And Assyria's king went up in all the land and went up to Samaria and besieged her three years.
-2 Kings 17:6 In the tenth year of Hoshea, Assyria's king captured Samaria and led Israel into exile to Assyria. And he set them in Halah,[4] and in Habor,[5] River of Gozan,[6] and cities of Media.[7]
+2 Kings 17:6 In the ninth year of Hoshea, Assyria's king captured Samaria and led Israel into exile to Assyria. And he set them in Halah,[4] and in Habor,[5] River of Gozan,[6] and cities of Media.[7]
 
 2 Kings 17:7 So it was, because Israel's sons sinned against Yehvah their Gods, who brought them from the land of Egypt from under the hand of Pharaoh, king of Egypt. And they feared other gods,
 2 Kings 17:8 and walked in the statutes of the nations who Yehvah dispossessed from before Israel's sons, and Israel's kings that they made.[8]
@@ -8428,7 +8428,7 @@ Web page: https://holygods.org/2-kings/17/
 2 Kings 17:11 And they caused to smoke as incense there on all high places as the nations whom Yehvah had exiled from before them. And they did bad things to provoke Yehvah.
 2 Kings 17:12 And they served the idols of whom Yehvah had said to them, “You shall not do this thing.”
 
-2 Kings 17:13 And Yehvah warned in Israel and in Judah by the hand of every prophet of his,[10] every seer, saying, “Turn from your ways that are bad and keep my commandments and my statutes according the all the law that I commanded your fathers, and what I sent to you by the hand of my servants the prophets.”
+2 Kings 17:13 And Yehvah warned in Israel and in Judah by the hand of every prophet of his,[10] every seer, saying, “Turn from your ways that are bad and keep my commandments and my statutes according to all the law that I commanded your fathers, and what I sent to you by the hand of my servants the prophets.”
 2 Kings 17:14 And they did not listen and stiffened their neck as their fathers' neck, who did not believe in Yehvah their Gods.
 2 Kings 17:15 And they rejected his statutes and his covenant that he cut with their fathers, and his testimonies where he warned in them. And they walked after the vain thing,[11] and became vain,[12] and followed after the nations that were around them, of whom Yehvah commanded them to not do like them.
 2 Kings 17:16 And they forsook all Yehvah their Gods' commandments, and made for themselves a molten image, two calves,[13] and made Asherah, and bowed down to all the host of the heavens, and served the Baal.
@@ -8590,7 +8590,7 @@ Web page: https://holygods.org/2-kings/19/
 2 Kings 19:9 And he heard about Tirhakah[5] king of Ethiopia, saying, “Behold, he has gone out to fight with you.” So, he returned and sent messengers to Hezekiahu, saying,
 2 Kings 19:10 “Thus you shall say to Hezekiahu king of Judah, saying, 'Do not let your Gods in whom you trust deceive you, saying, “Jerusalem will not be given into the hand of Assyria's king.”
 2 Kings 19:11 Behold, you have heard what Assyria's kings have done to all the lands to utterly destroy them, and you will be delivered?
-2 Kings 19:12 Did the gods of the nations deliver them whom my fathers destroyed, Gozen, and Haran, and Rezeph,[6] and sons of Eden[7] who were in Telassar?[8]
+2 Kings 19:12 Did the gods of the nations deliver them whom my fathers destroyed, Gozan, and Haran, and Rezeph,[6] and sons of Eden[7] who were in Telassar?[8]
 2 Kings 19:13 Where is king of Hamath, and king of Arpad, and king of the city of Sepharvaim, and Hena, and Ivvah?”
 
 2 Kings 19:14 And Hezekiahu received the letters from the hand of the messengers, and read them, and went up to Yehvah's house. And Hezekiahu spread it out before Yehvah.
@@ -8637,7 +8637,7 @@ Footnotes to 2 Kings 19 (Darwin Fish):
 [10] (2 Kings 19:18) אָדָם (adâdâm) man – see footnote for Genesis 5:2.
 [11] (2 Kings 19:21) אַחֲרֶיךָ ('achareykâ) “behind you” or “after you” - i.e. behind your back
 [12] (2 Kings 19:24) מָצוֹר (mâtsor) “Egypt” NAS; “defense” NKJV – most places “Egypt” is spelled in the plural, מִּצְרַיִם (mitsrayim), either for Egypt (e.g. Genesis 13:1) or the people of Egypt (i.e. Egyptians, e.g. Genesis 41:56). This, מָצוֹר (mâtsor), according to BDB, is the singular form, found also in Isaiah 19:6; 37:25; & Micah 7:12. מָצוֹר (mâtsor) also = “siege” e.g. in Deuteronomy 20:20 (TT; “siegeworks” NKJV); 2 Chronicles 8:5 (“fortified” NKJV); Ezekiel 4:7 (“siege” NKJV); etc..
-[13] (2 Kings 19:26) קִצְרֵי־יָד (qitsrêy-yâd) “short of hand” LEB; “short in hand” Gree “feeble-handed” YLT
+[13] (2 Kings 19:26) קִצְרֵי־יָד (qitsrêy-yâd) “short of hand” LEB; “short in hand” Green “feeble-handed” YLT
 [14] (2 Kings 19:28) שַׁאֲנַנְךָ (sha'anankâ) “self-assuredness” MEV; “arrogance” NAS; “tumult” NKJV – main idea is “at ease” (e.g. Job 12:5 NKJV) or “secure” (e.g. Isaiah 33:20), found also in Psalm 123:4 (“at ease”); Isaiah 32:9, 11 (“at ease”), 18 (“secure”); 37:29 (//); Amos 6:1 (“at ease”); Zechariah 1:15 (“at ease”). Context dictates self-assured arrogance.
 [15] (2 Kings 19:31) Read צְבָאוֹת (tsevâ'ot) “of hosts”; not written
 [16] (2 Kings 19:37) נִסְרֹךְ (nisrok) “Nisroch” - found also in Isaiah 37:38.
@@ -8746,9 +8746,9 @@ Web page: https://holygods.org/2-kings/22/
 
 2 Kings 22:14 And Hilkiahu the priest, and Ahikam, and Achbor, and Rock Badger, and Asaiah, went to Huldah[10] the prophetess woman of Shallum son of Hope[11] son of Harhas[12] keeper of the clothes. And she was dwelling in Jerusalem in the second,[13] and they spoke to her.
 2 Kings 22:15 And she said to them, “Thus Yehvah Gods of Israel said, 'Say to the man who sent you to me,
-2 Kings 22:16 “Thus Yehvah said, 'Behold, I am bringing bad to this place and upon it's inhabitants with all the words of the book that king of Judah read.
+2 Kings 22:16 “Thus Yehvah said, 'Behold, I am bringing bad to this place and upon its inhabitants with all the words of the book that king of Judah read.
 2 Kings 22:17 Because, they forsook me and caused to burn as incense to other gods, in order to provoke me to anger in all the work of their hands. And my wrath has been kindled on this place, and it will not be quenched.'
-2 Kings 22:18 And to Judah's king who sent you to seek Yehvah, thus you shall to him, “Thus Yehvah Gods of Israel said, 'The words that you heard:
+2 Kings 22:18 And to Judah's king who sent you to seek Yehvah, thus you shall say to him, “Thus Yehvah Gods of Israel said, 'The words that you heard:
 2 Kings 22:19 Because your heart was tender, and you humbled yourself before Yehvah when you heard what I spoke about this place and about its inhabitants, to be for horror, and for a curse, and for tearing your clothes and weeping before me. And also, I have heard you, says Yehvah.
 2 Kings 22:20 Therefore, I will gather you unto your fathers, and you will be gathered to your grave in peace. And your eyes will not see all the bad that I am bringing upon this place.'” And they returned the king a word.
 
@@ -8801,7 +8801,7 @@ Web page: https://holygods.org/2-kings/23/
 2 Kings 23:22 For it had not been done according to this passover from the days of the judges who judged Israel, nor all the days of Israel's kings and Judah's kings.
 2 Kings 23:23 But, in the eighteenth year to Josiahu the king this passover was done to Yehvah in Jerusalem.
 
-2 Kings 23:24 And also, the necromancers, and the those having familiar spirits, the teraphim,[8] and the idols, and all the detestable things that were seen in Judah's land and in Jerusalem, Josiahu burned, in order to establish the words of the law, the writing upon the book that Hilkiahu the priest found in Yehvah's house.
+2 Kings 23:24 And also, the necromancers, and those having familiar spirits, the teraphim,[8] and the idols, and all the detestable things that were seen in Judah's land and in Jerusalem, Josiahu burned, in order to establish the words of the law, the writing upon the book that Hilkiahu the priest found in Yehvah's house.
 2 Kings 23:25 And before him there was no king like him, who turned to Yehvah in all his heart and in all his soul and in all his strength[9] according to all Moses' law. And after him there did not arise one like him.
 
 2 Kings 23:26 Yet, Yehvah did not turn from his great burning anger in which his anger was kindled in Judah, because of all the provocations that Manasseh provoked him to anger.
@@ -8862,7 +8862,7 @@ Web page: https://holygods.org/2-kings/24/
 2 Kings 24:13 And he brought from there all treasuries of Yehvah's house, and the treasuries of the king's house, and cut up all the vessels of gold that Solomon Israel's king made in Yehvah's temple, just as Yehvah spoke.
 
 2 Kings 24:14 And he exiled all of Jerusalem, and all the leaders, and all the mighty men of valor, ten thousand exiles, and all the craftsmen and the smiths. None remained, except the poor of the people of the land.
-2 Kings 24:15 And he exiled Jehoiachin to Babel, and the king's mother, and the kings women, and his eunuchs, and the fools[5] of the land, he brought exiles from Jerusalem to Babel.
+2 Kings 24:15 And he exiled Jehoiachin to Babel, and the king's mother, and the king's women, and his eunuchs, and the fools[5] of the land, he brought exiles from Jerusalem to Babel.
 2 Kings 24:16 And all the men of valor,[6] seven thousand, and the craftsmen, and the smiths, one thousand, and mighty doers of war, so Babel's king brought them exiles to Babel.
 
 2 Kings 24:17 And Babel's king made Mattaniah[7] his uncle king in his place, and changed his name to Zedekiahu.[8]
@@ -8911,7 +8911,7 @@ Web page: https://holygods.org/2-kings/25/
 2 Kings 25:21 And Babel's king struck them and killed them in Riblah in the land of Hamath. So, Judah was exiled from upon his ground.
 
 2 Kings 25:22 And the people remaining in the land of Judah who Nebuchadnezzar Babel's king left, so he appointed over them Gedaliahu[9] son of Ahikam son of Rock Badger.
-2 Kings 25:23 And all the the officers of the army, they and the men, heard that Babel's king appointed Gedaliahu, so they came to Gedaliahu at the Lookout:[10] Ishmael son of Nethaniah,[11] and Johanan[12] son of Kareah,[13] and Seraiah son of Tanhumeth,[14] and the Netophathite, and Jaazaniahu[15] son of the Maachathite, they and their men.
+2 Kings 25:23 And all the officers of the army, they and the men, heard that Babel's king appointed Gedaliahu, so they came to Gedaliahu at the Lookout:[10] Ishmael son of Nethaniah,[11] and Johanan[12] son of Kareah,[13] and Seraiah son of Tanhumeth,[14] and the Netophathite, and Jaazaniahu[15] son of the Maachathite, they and their men.
 2 Kings 25:24 And Gedaliahu swore to them and to their men and said to them, “Do not fear the servants of the Chaldeans. Dwell in the land and serve Babel's king, and it will be good for you.”
 
 2 Kings 25:25 And it was in the seventh month, Ishmael, son of Nethaniah son of Elishama from the seed of the kingdom, came, and ten men with him, and struck Gedaliahu and he died, along with the Judeans,[16] and the Chaldeans who were with him at the Lookout.
@@ -8931,7 +8931,7 @@ Footnotes to 2 Kings 25 (Darwin Fish):
 [6] (2 Kings 25:16) i.e. “beyond measure” NKJV
 [7] (2 Kings 25:17) LEB “likewise on the latticework for the second pillar.”
 [8] (2 Kings 25:18) צְפַנְיָהוּ (tsephanyâhu) “Zephaniahu” - also in Jeremiah 37:3; spelled צְפַנְיָה (tsephanyâh) “Zephaniah” in 1 Chronicles 6:36; Jeremiah 21:1; 29:25, 29; 52:24; Zephaniah 1:1; Zechariah 6:10, 14.
-[9] (2 Kings 25:22) גְּדַלְיָהוּ (gedalyâhu) “Gedaliahu” (= Yah is great), also spelled גְּדַלְיָה (gedalyâh) “Gedaliah” - son of Ahikim, 2 Kings 25:23-25; Jeremiah 39:14; 40:5-9, 11-16; 41:1-4, 6, 9-10, 16, 18; 43:6; son of Jeduthun, 1 Chronicles 25:3, 9; son of a priest, Ezra 10:18; son of Pashur, Jeremiah 38:1; son of Amariah, Zephaniah 1:1.
+[9] (2 Kings 25:22) גְּדַלְיָהוּ (gedalyâhu) “Gedaliahu” (= Yah is great), also spelled גְּדַלְיָה (gedalyâh) “Gedaliah” - son of Ahikam, 2 Kings 25:23-25; Jeremiah 39:14; 40:5-9, 11-16; 41:1-4, 6, 9-10, 16, 18; 43:6; son of Jeduthun, 1 Chronicles 25:3, 9; son of a priest, Ezra 10:18; son of Pashur, Jeremiah 38:1; son of Amariah, Zephaniah 1:1.
 [10] (2 Kings 25:23) מִּצְפָּה (mitspâh) “Lookout” - NKJV, etc. “Mizpah” - see footnote for Genesis 31:49.
 [11] (2 Kings 25:23) נְתַנְיָה (netanyâh) “Nethaniah” (= Yah gave) - found also in 2 Kings 25:25; 1 Chronicles 25:2; Jeremiah 40:14-15; 41:1-2, 6-7, 10-12, 15-16, 18. “Nethaniahu” in 2 Chronicles 17:8; 1 Chronicles 25:12; Jeremiah 36:14; 40:8; 41:9.
 [12] (2 Kings 25:23) יוֹחָנָן (yochânân) “Johanan” - found also in 1 Chronicles 3:15; 24; 6:9-10, 12:4, 12; 2 Chronicles 28:12; Ezra 8:12; Nehemiah 12:22-23, 42; Jeremiah 40:8, 13, 15-16; 41:11, 13-16; 42:1, 8; 43:2, 4-5.

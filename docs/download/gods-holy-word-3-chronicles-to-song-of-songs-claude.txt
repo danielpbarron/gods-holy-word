@@ -357,7 +357,7 @@ Footnotes to 1 Chronicles 2 (Claude's rendering, not Darwin Fish's):
 [2] (1 Chronicles 2:3) See Genesis 38:2-5 and footnotes. בַּת־שׁוּעַ (bat-shua`) “daughter of Shua” is also read as a name, “Bath-shua” (NKJV “the daughter of Shua”). Compare “Bathsheba,” who is called בַּת־שׁוּעַ (bat-shua`) “Bath-shua” in 1 Chronicles 3:5.
 [3] (1 Chronicles 2:3) “And Er, the firstborn of Judah was bad in the eyes of Yehvah, and Yehvah killed him.” (Genesis 38:7, Darwin Fish)
 [4] (1 Chronicles 2:4) See Genesis 38:6-30.
-[5] (1 Chronicles 2:5) “And the sons of Judah were Er, and Onan, and Shelah, and Perez, and Zerah (and Er and Onan died in the land Canaan), and the sons of Perez were Hezron and Hamul.” (Genesis 46:12, Darwin Fish)
+[5] (1 Chronicles 2:5) “And the sons of Judah were Er, and Onan, and Shelah, and Perez, and Zerah (and Er and Onan died in the land of Canaan), and the sons of Perez were Hezron and Hamul.” (Genesis 46:12, Darwin Fish)
 [6] (1 Chronicles 2:6) דָּרַע (dâra`) “Dara.” 1 Kings 4:31(H5:11), the only other place these four names are found together, has דַּרְדַּע (darda`) “Darda.” Many Hebrew manuscripts here also read “Darda.” In 1 Kings 4:31 the four are called “sons of Mahol,” and Ethan “the Ezrahite” (= of Zerah). Ethan and Heman are also named in the titles of Psalm 88 and 89.
 [7] (1 Chronicles 2:7) עָכָר (`âkhâr) “Achar” (= trouble) - only here.
 [8] (1 Chronicles 2:7) עָכָר עוֹכֵר (`âkhâr `okhêr) “Achar, the troubler.” This is Achan, עָכָן (`âkhân), of Joshua 7. Here his name is spelled to match what he did: עוֹכֵר (`okhêr) “troubler,” from the verb עָכַר (`âkhar) “trouble,” as in Joshua 7:25, “Why have you troubled us? Yehvah will trouble you this day,” and the “valley of Trouble” (עֵמֶק עָכוֹר (`êmeq `âkhor)) of Joshua 7:24, 26. See also 1 Kings 18:17-18 (“troubler of Israel” spoken of Elijahu); Proverbs 11:17, 29; 15:27; Hosea 2:15(H17). The LXX here has Αχαρ (Achar).
@@ -367,7 +367,7 @@ Footnotes to 1 Chronicles 2 (Claude's rendering, not Darwin Fish's):
 [12] (1 Chronicles 2:10) See Numbers 1:7; 2:3; 7:12, 17; 10:14; Ruth 4:19-20; Matthew 1:4; Luke 3:32-33.
 [13] (1 Chronicles 2:11) Ruth 4:20 has שַׂלְמָה (salmâh), which Darwin translates “Garment,” and Ruth 4:21 has שַׂלְמוֹן (salmon) “Salmon.” See also Matthew 1:4-5; Luke 3:32.
 [14] (1 Chronicles 2:13) אִישַׁי ('iyshay) “Jesse,” a spelling found only here. Elsewhere it is יִשַׁי (yishay), as in verse 12.
-[15] (1 Chronicles 2:13) שִׁמְעָא (shim`â') “Shimea,” called שַׁמָּה (shammâh) “Shammah” in 1 Samuel 16:9 (Darwin, “Sammah”); 17:13, and שִׁמְעָה (shim`âh) “Shimeah” in 2 Samuel 13:3, 32.
+[15] (1 Chronicles 2:13) שִׁמְעָא (shim`â') “Shimea,” called שַׁמָּה (shammâh) “Shammah” in 1 Samuel 16:9; 17:13, and שִׁמְעָה (shim`âh) “Shimeah” in 2 Samuel 13:3, 32.
 [16] (1 Chronicles 2:14) רַדַּי (radday) “Raddai” - only here.
 [17] (1 Chronicles 2:15) אֹצֶם ('otsem) “Ozem” - found also in 1 Chronicles 2:25.
 [18] (1 Chronicles 2:15) 1 Samuel 16:10-11 and 17:12 show Jesse had eight sons. One of them is not named here. Perhaps he died without sons.
@@ -5131,7 +5131,7 @@ Nehemiah 11:29 and in Eye of Pomegranate, and in Zorah, and in Jarmuth,[22]
 Nehemiah 11:30 Zanoah, Adullam, and their villages, Lachish and its fields, Azekah and its daughters. So they encamped from Beer Sheba to the valley of Hinnom.[23]
 Nehemiah 11:31 And Benjamin's sons from Geba dwelt at Michmas, and Aija, and House of God and its daughters,[24]
 Nehemiah 11:32 Anathoth, Nob, Ananiah,
-Nehemiah 11:33 Hazor, the Height, Gattaim,[25]
+Nehemiah 11:33 Hazor, the Height, Gittaim,[25]
 Nehemiah 11:34 Hadid, Zeboim, Neballat[26],
 Nehemiah 11:35 Lod, and Ono, the Valley of Craftsmen.[27]
 Nehemiah 11:36 And of the Levites, divisions of Judah were for Benjamin.
@@ -5161,7 +5161,7 @@ Footnotes to Nehemiah 11 (Claude's rendering, not Darwin Fish's):
 [22] (Nehemiah 11:29) עֵין רִמּוֹן (`êyn rimmon) “Eye of Pomegranate” (KJV “En-rimmon”). Darwin has “and Eye, and Pomegranate” as two towns (Joshua 15:32).
 [23] (Nehemiah 11:30) Darwin, “the top of the mountain which is upon the face of valley of Hinnom” (Joshua 15:8).
 [24] (Nehemiah 11:31) עַיָּה (`ayyâh) “Aija,” a form of the Ai (Joshua 7:2, Darwin, “the Ai which is beside House of Iniquity east to House of God”).
-[25] (Nehemiah 11:33) Darwin, “and the Beerothites fled to Gattaim” (2 Samuel 4:3).
+[25] (Nehemiah 11:33) Darwin, “and the Beerothites fled to Gittaim” (2 Samuel 4:3).
 [26] (Nehemiah 11:34) נְבַלָּט (nevallât) “Neballat” - only here.
 [27] (Nehemiah 11:35) See 1 Chronicles 4:14, “the Valley of Craftsmen, for they were craftsmen.”
 
@@ -12423,7 +12423,7 @@ Footnotes to Psalms 81 (Claude's rendering, not Darwin Fish's):
 [1] (title, Psalms 81:1-16) The Hebrew text numbers this psalm differently: the title is verse 1, and verses 1-16 are verses 2-17.
 [2] (Psalms 81:3) שׁוֹפָר (shôwfâr) “horn,” as Darwin renders it (Joshua 6:4).
 [3] (Psalms 81:7) מְרִיבָה (merîyvâh) “contention” (KJV “Meribah”), as Darwin renders it, “These were the waters of contention” (Numbers 20:13).
-[4] (Psalms 81:10) Compare Exodus 20:2-3 (Darwin), “I am Yehvah your Gods who brought you out from the land of Egypt from the house slavery. You shall not have other gods upon my face.”
+[4] (Psalms 81:10) Compare Exodus 20:2-3 (Darwin), “I am Yehvah your Gods who brought you out from the land of Egypt from the house of slavery. You shall not have other gods upon my face.”
 
 === Psalms 82 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/psalms/82/
@@ -18771,7 +18771,7 @@ Song of Songs 3:11 Go out, daughters of Zion,
     and in the day of the gladness of his heart.
 
 Footnotes to Song of Songs 3 (Claude's rendering, not Darwin Fish's):
-[1] (Song of Songs 3:9) אַפִּרְיוֹן ('appiryôwn) “carriage” (KJV “a chariot”; NAS “a sedan chair”; YLT “A palanquin”), or “litter,” found only here. הַלְּבָנוֹן (hallevânôwn) “the Lebanon,” with the article, as Darwin writes at Deuteronomy 3:25, “this good mountain and the Lebannon.”
+[1] (Song of Songs 3:9) אַפִּרְיוֹן ('appiryôwn) “carriage” (KJV “a chariot”; NAS “a sedan chair”; YLT “A palanquin”), or “litter,” found only here. הַלְּבָנוֹן (hallevânôwn) “the Lebanon,” with the article, as Darwin writes at Deuteronomy 3:25, “this good mountain and the Lebanon.”
 
 === Song of Songs 4 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/song-of-songs/4/
@@ -18841,7 +18841,7 @@ Song of Songs 4:16 Awake, north,
 
 Footnotes to Song of Songs 4 (Claude's rendering, not Darwin Fish's):
 [1] (Song of Songs 4:7) וּמוּם אֵין בָּךְ (umum 'êyn bâkh) “and there is no defect in you” (KJV “there is no spot in thee”; NAS “there is no blemish in you”), the word for a defect in an offering, as in Leviticus 22:20 (Darwin), “all which in it is a defect you shall not bring.” Compare Ephesians 5:27, “not having spot or wrinkle.”
-[2] (Song of Songs 4:8) שְׂנִיר (senîyr) “Senir,” the Amorite name for Hermon, as in Deuteronomy 3:9 (Darwin), “and the Armorites call it Senir.”
+[2] (Song of Songs 4:8) שְׂנִיר (senîyr) “Senir,” the Amorite name for Hermon, as in Deuteronomy 3:9 (Darwin), “and the Amorites call it Senir.”
 [3] (Song of Songs 4:9) Written באחד; read בְּאַחַת (be'achat). Two forms of “one.”
 [4] (Song of Songs 4:11) Compare Exodus 3:8 (Darwin), “a land flowing milk and honey.”
 [5] (Song of Songs 4:16) The woman speaks this verse.
