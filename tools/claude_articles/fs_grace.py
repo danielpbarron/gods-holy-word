@@ -71,7 +71,7 @@ Q(S('1 Timothy', 2, 12, 14))
 P('It is not wrong for a woman to proclaim the truth. But Grace is a minister who teaches the Scriptures to men and women alike, and what God says of that is, ' + sq('I do not permit a woman to teach, nor to have authority over a man', '1 Timothy', 2, 12) + '. See <a href="../../atc/women/#ii-authority">Scriptural View Of Women, section II</a>.')
 
 H('V', 'Conclusion')
-P('Grace says the Lord shows her things to come, and what she says He showed her is an election in Genesis 37 and a city in the days of Noah that Scripture does not put there. She says the Lord cannot override the will of man, that He allows what He says He does, and that a man receives the spirit by asking. She is a woman who ministers and teaches, and she answers the commandment with Deborah and Esther. ' + sq('I did not send these prophets, yet they ran. I did not speak to them, yet they prophesied', 'Jeremiah', 23, 21) + '.')
+P('Grace says the Lord shows her things to come, and what she says He showed her is an election in Genesis 37 and a city in the days of Noah that Scripture does not put there. She says the Lord cannot override the will of man, that He allows what He says He does, and that a man receives the spirit by asking. She is a woman who ministers and teaches, and she answers the commandment with Deborah and Esther. ' + sq('I did not send the prophets, yet they ran. I did not speak to them, yet they prophesied', 'Jeremiah', 23, 21) + '.')
 
 finish('amanda-grace', 'As The Days Of Ai: Amanda Grace On The Fallen State', 'As The Days Of Ai',
        'The False Prophecy Of Amanda Grace')

@@ -32,7 +32,7 @@ Q(S('Luke 16:17'))
 P('They struck out the verse that says that not one tittle may be struck out. They cut Mark too. They end it at Mark 16:8, and leave out the twelve verses where the risen Joshua appears to Mary the Magdalene and to the eleven, and is received up into heaven.')
 P('There was a king who read the Scripture this way. Yehvah had told Jeremiah to write His words on a scroll, and it was read to Jehoiakim, king of Judah, beside a fire:')
 Q(S('Jeremiah 36:23-24'))
-P('God had it written again, all of it, "And besides them, many similar words were added to them" (Jeremiah 36:32). The knife did nothing to the word of God. It only showed what the king was.')
+P('God had it written again, all of it, "And yet many words like them were added to them" (Jeremiah 36:32). The knife did nothing to the word of God. It only showed what the king was.')
 
 H('III', 'They Do Not Believe Mark Either')
 P('They say that Matthew is the one who makes things up, and that Mark tells it plainly. But they do not believe Mark. In Mark a man with an unclean spirit meets Joshua, and Malcolm Collins reads it out and says,')
