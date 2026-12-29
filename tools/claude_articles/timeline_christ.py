@@ -1,13 +1,13 @@
 # Builds docs/claude/christ-until-now/index.html: "From Christ Until Now", the fourth part of the timeline from creation to eternity
-# (Daniel 2026-12-26). It starts at the year 4258, where the sum in Darwin's footnote on Genesis 47:11 ends. After that Scripture gives no
-# number that leads to our time, so the periods are only as long as their own verses say, and most of them are hollow in the strip.
+# (Daniel 2026-12-26). It starts some years after 4260, where the sum in Darwin's footnote on Genesis 47:11 ends (the years between Cyrus and
+# Nehemiah are not in it, see timeline_kings.py). After that Scripture gives no number that leads to our time, so the periods are only as long as their own verses say, and most of them are hollow in the strip.
 # The passages of the last section are in timeline_passages/christ-until-now.txt.
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from timeline_article import *
 
 SLUG = 'christ-until-now'
-UPDATED = 'December 26, 2026'
+UPDATED = 'December 29, 2026'
 COMING, WORK, DEATH, APOSTLES, NOW = ('#' + x for x in (
     'i-the-coming-of-the-christ', 'ii-his-work', 'iii-his-death-and-his-rising', 'iv-the-apostles', 'v-from-the-revelation-until-now'))
 points = lambda *items: Q('<ul>' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>')
@@ -21,10 +21,10 @@ P('This article goes through the time from the coming of Christ until now. Scrip
 Q(D('believers', 'x-from-john-the-baptist-to-the-death-of-christ', 'The New Testament covers the history of mankind from the time just prior to the birth of Christ (e.g. Luke 1) to eternity (Revelation 21-22).'))
 P('This is the fourth part of ' + part(MAIN, 'the timeline from creation to eternity') + ', after ' + part('judges-to-christ', 'From The Judges To Christ') + '. It goes through that time in order: the coming of the Christ, His work, His death and His rising, the '
   'apostles, and the time from the Revelation until now. It ends with <a href="#viii-the-passages-on-each-part">a list of the passages of Scripture on each part</a>.')
-P('Up to Christ the years could be counted. By the sum that Darwin Fish gives in his footnote on ' + r('Genesis', 47, 11) + ', He came 4258 years after creation. After that the counting stops. Scripture still tells how long some things took, such as the forty days after He '
+P('Up to Christ nearly all the years could be counted. The sum that Darwin Fish gives in his footnote on ' + r('Genesis', 47, 11) + ' comes to 4260 years, and to these must be added the years between Cyrus and Nehemiah, which Scripture does not give (' + part('judges-to-christ', 'From The Judges To Christ', 'sixty-nine-sevens') + '). After His coming the counting stops. Scripture still tells how long some things took, such as the forty days after He '
   'rose, but it gives no number that leads from Him to our own time.')
 Q(timeline.strip([
-    Mark('Christ', 'year 4258', COMING),
+    Mark('Christ', 'after 4260', COMING),
     Period('The Coming Of The Christ', 13, 'blue', 'about thirty years', COMING, tops='3232343323432'),
     Mark('John immerses Him', '', WORK, lane=2),
     Period('His Work', 11, 'blue', 'length not given', WORK, tops='34454345434', kind='hollow'),
@@ -46,11 +46,11 @@ Q(timeline.strip([
 H('I', 'The Coming Of The Christ')
 how('blue', 'about thirty years, until John immersed Him (Luke 3:21-23).', 'The Coming Of The Christ')
 SUB('A', 'The Fullness Of The Time')
-P('God had told Daniel how long it would be: sixty-nine sevens, which are 483 years, ' + sq('until Messiah the Prince', 'Daniel', 9, 25) + '. "Messiah" is translated "Christ" (John 1:41). When He began to preach, He said, ' +
+P('God had told Daniel how long it would be: sixty-nine sevens, which are 483 years, ' + sq('until Messiah the Prince', 'Daniel', 9, 25) + '. They began with the letter that Artaxerxes gave to Nehemiah (Nehemiah 2:1-8). "Messiah" is translated "Christ" (John 1:41). When He began to preach, He said, ' +
   sq('The time is fulfilled and the kingdom of God is near', 'Mark', 1, 15) + '.')
 P('Some knew of His birth. Magicians from the East came to Jerusalem and asked, ' + sq('Where is he who was born king of the Jews?', 'Matthew', 2, 2) + '. In his footnote on that verse Darwin asks, "How would they know this information?! A hint is found in Daniel 9:24-25."')
-P('Scripture does not say on which day of His life the 483 years ended. It could be the day He was born, or the day the Holy Spirit came down upon Him, or a later one. It was before He was cut off, because Daniel puts that after them (Daniel 9:26). This timeline puts the year 4258 at His coming, '
-  'and so it cannot say in which year He died.')
+P('Scripture does not say on which day of His life the 483 years ended. It could be the day He was born, or the day the Holy Spirit came down upon Him, or a later one. It was before He was cut off, because Daniel puts that after them (Daniel 9:26). '
+  'So this timeline cannot say in which year He was born, or in which year He died.')
 SUB('B', 'The Word Became Flesh')
 P('He did not begin when He was born. All things were made through Him (John 1:1-3). Micah said of the one who would come out of Bethlehem that His ' + sq('goings forth are from of old, from the days of eternity', 'Micah', 5, 2) + '.')
 Q(S('John 1:14', keep=['Zechariah 6:12-13; 13:7; John 3:13']))
@@ -164,7 +164,7 @@ P('Lawless hands crucified Him, and He was delivered to them by the determined c
 SUB('C', 'The New Covenant')
 P('On the evening of that day He had given them the cup and said, ' + sq('This cup is the new covenant in my blood, shed for you', 'Luke', 22, 20) + '. That is the covenant that God had promised through Jeremiah (Jeremiah 31:31-34), and His death put it in force:')
 Q(S('Hebrews 9:15-17', keep=[]))
-P('The first covenant was made at Sinai, in 2798 by this timeline. So it had stood for nearly fifteen hundred years. When He died, the curtain of the temple was split in two ' + sq('from above until below', 'Mark', 15, 38) + ', and now His own have ' +
+P('The first covenant was made at Sinai, in 2798 by this timeline. So it had stood for some fifteen hundred years. When He died, the curtain of the temple was split in two ' + sq('from above until below', 'Mark', 15, 38) + ', and now His own have ' +
   sq('boldness for the entrance into the holy places by the blood of Joshua', 'Hebrews', 10, 19) + '.')
 Q(D('lawofgod', 'ii-once-saved-what-is-a-believer-s-relationship-to-the-law', 'But, when the Lord Jesus came, He established a new covenant (Matthew 26:28; Mark 14:24; Luke 22:20; Romans 10:4; 1 Corinthians 11:25; Hebrews 12:24).'))
 SUB('D', 'Forty Days')

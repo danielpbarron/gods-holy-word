@@ -1,15 +1,16 @@
 # Builds docs/claude/judges-to-christ/index.html: "From The Judges To Christ", the third part of the timeline from creation to eternity
 # (Daniel 2026-12-26). The years go by the sum in Darwin's footnote on Genesis 47:11: 480 from Egypt to the fourth year of Solomon
-# (1 Kings 6:1), 427 for the kings after that, seventy for Babylon and 483 to Christ. The passages of the last section are in
-# timeline_passages/judges-to-christ.txt.
+# (1 Kings 6:1), 429 for the kings after that and seventy for Babylon. The 483 to Christ begin with the letter given to Nehemiah, as Darwin
+# answered on December 29, 2026, and the years between Cyrus and that letter are not given: a hollow stretch in the strip.
+# The passages of the last section are in timeline_passages/judges-to-christ.txt.
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from timeline_article import *
 
 SLUG = 'judges-to-christ'
-UPDATED = 'December 26, 2026'
+UPDATED = 'December 29, 2026'
 JUDGES, THREE, TORN, PROPHETS, BABYLON, RETURN, CHRIST = ('#' + x for x in (
-    'i-the-judges', 'ii-saul-david-and-solomon', 'iii-the-kingdom-torn-in-two', 'iv-what-the-prophets-told-them', 'v-babylon', 'vi-the-return', 'vii-from-the-return-to-christ'))
+    'i-the-judges', 'ii-saul-david-and-solomon', 'iii-the-kingdom-torn-in-two', 'iv-what-the-prophets-told-them', 'v-babylon', 'vi-the-return', 'vii-from-nehemiah-to-christ'))
 points = lambda *items: Q('<ul>' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>')
 ref = passages.html
 YEARS = ['Year', 'What happened', 'Where']
@@ -21,29 +22,31 @@ Q(S('Acts 13:20-24', keep=['Hebrew OT does not say how long Saul reigned', 'Reje
 P('Paul said this in a synagogue, where the law and the prophets had just been read (Acts 13:14-16). He goes from the judges to Saul, from Saul to David, and from David straight to Christ, because Christ was what God had promised. This article goes the same way, '
   'with the years.')
 P('It is the third part of ' + part(MAIN, 'the timeline from creation to eternity') + ', after ' + part('abram-to-joshua', 'From Abram To Joshua') + '. It goes through that time in order: the judges, the three kings of all Israel, the two kingdoms, the prophets, '
-  'Babylon, the return, and the years from the return to Christ. It ends with <a href="#x-the-passages-on-each-part">a list of the passages of Scripture on each part</a>.')
+  'Babylon, the return, and the years from Nehemiah to Christ. It ends with <a href="#x-the-passages-on-each-part">a list of the passages of Scripture on each part</a>.')
 P('The years are counted from creation, by the sum that Darwin Fish gives in his footnote on ' + r('Genesis', 47, 11) + '.' + own(
-  'Israel went out of Egypt in 2798. From there the sum has the 480 years of ' + r('1 Kings', 6, 1) + ' to the fourth year of Solomon, 3278; 427 years for the kings after that, to the end of ' + r('2 Chronicles', 36) + ', 3705; the seventy years of '
-  + ref('2 Chronicles 36:20-23') + ', to 3775; and the 483 of ' + r('Daniel', 9, 25) + ', to 4258. The years of Saul, David and Solomon are counted back from 3278 by the forty years that each of them was king (' + ref('2 Samuel 5:4; 1 Kings 11:42; Acts 13:21') + ').') +
-  ' Where a year could be off by a few, "about" stands before it.')
+  'Israel went out of Egypt in 2798. From there the sum has the 480 years of ' + r('1 Kings', 6, 1) + ' to the fourth year of Solomon, 3278; 429 years for the kings after that, to the end of ' + r('2 Chronicles', 36) + ', 3707; and the seventy years of '
+  + ref('2 Chronicles 36:20-23') + ', to 3777. The years of Saul, David and Solomon are counted back from 3278 by the forty years that each of them was king (' + ref('2 Samuel 5:4; 1 Kings 11:42; Acts 13:21') + ').') +
+  ' Where a year could be off by a few, "about" stands before it. The count from creation stops at the first year of Cyrus. After it comes a time whose years Scripture does not give, and then the 483 years to Christ (Daniel 9:25), which <a href="' + CHRIST + '">section VII</a> goes through.')
 Q(timeline.strip([
-    Mark('The Jordan', 'year 2838', JUDGES),
+    Mark('The Jordan', 'year 2838', JUDGES, lane=1),
     Period('The Judges', 14, 'green', '356 years, with Joshua', JUDGES, tops='32323423'),
     Mark('Saul', 'year 3194', THREE, lane=2),
     Mark('The house of Yehvah', 'year 3278', THREE, off=8.4, left=True),
     Period('Saul, David And Solomon', 12, 'violet', '120 years', THREE, tops='344345545443'),
     Fold(),
     Mark('Torn in two', 'about 3314', TORN),
-    Period('The Kingdom Torn In Two', 16, 'violet', 'about 391 years', TORN, tops='4343343433434332'),
-    Mark('Samaria falls', 'about 3572', TORN, off=-5.44, lane=2, left=True),
-    Mark('Jerusalem burns', 'year 3705', BABYLON),
+    Period('The Kingdom Torn In Two', 16, 'violet', 'about 393 years', TORN, tops='4343343433434332'),
+    Mark('Samaria falls', 'about 3574', TORN, off=-5.44, lane=2, left=True),
+    Mark('Jerusalem burns', 'year 3707', BABYLON),
     Period('Babylon', 7, 'navy', '70 years', BABYLON, tops='2322322'),
     Fold(),
-    Mark('Cyrus', 'year 3775', RETURN, lane=2),
-    Period('The Return, And On To Christ', 19, 'orange', '483 years', CHRIST, tops='3233232'),
-    Mark('Christ', 'year 4258', CHRIST, left=True)],
+    Mark('Cyrus', 'year 3777', RETURN, lane=2),
+    Period('The Return', 7, 'orange', 'length not given', RETURN, tops='3233233', kind='hollow'),
+    Mark('The letter given to Nehemiah', '', CHRIST, lane=2),
+    Period('Nehemiah To Christ', 19, 'orange', '483 years', CHRIST, tops='3233232'),
+    Mark('Christ', 'after 4260', CHRIST, left=True)],
     'The timeline from the judges to Christ',
-    'A column is about twenty-five years. For Saul, David and Solomon, and for Babylon, it is ten. How high the columns are means nothing. Each name leads to its section.'))
+    'A column is about twenty-five years. For Saul, David and Solomon, and for Babylon, it is ten. Hollow squares are a time whose length Scripture does not give. How high the columns are means nothing. Each name leads to its section.'))
 
 # ------------------------------------------------------------------------------------------------------------ I
 H('I', 'The Judges')
@@ -171,7 +174,7 @@ Q(D('solomon', 'iv-the-condemnation', 'Solomon forsook Him, and the truth is, Da
 
 # ------------------------------------------------------------------------------------------------------------ III
 H('III', 'The Kingdom Torn In Two')
-how('violet', 'about 391 years, from the death of Solomon to the end of the kings (1 Kings 11:43; 2 Chronicles 36:11-21).', 'The Kingdom Torn In Two')
+how('violet', 'about 393 years, from the death of Solomon to the end of the kings (1 Kings 11:43; 2 Chronicles 36:11-21).', 'The Kingdom Torn In Two')
 P('While Solomon was still king, the prophet Ahijah met Jeroboam, one of his servants, on the road (1 Kings 11:26-29):')
 Q(S('1 Kings 11:30-32'))
 P('It came about when Solomon\'s son Rehoboam became king. The people asked him for a lighter yoke, and he promised them a heavier one, ' + sq('for it was a turn from Yehvah, in order to establish his word', '1 Kings', 12, 15) + '. Ten tribes made Jeroboam king (1 Kings 11:31; 12:20). '
@@ -228,7 +231,7 @@ table('when', KINGS, [
     king('Pekah', "20 years, from Uzziah's 52nd", 'He killed Pekahiah, and he did the bad.', '2 Kings 15:25-31'),
     king('Hoshea', "9 years, from Ahaz's 12th", 'He killed Pekah, and he did the bad, but not as those before him.', '2 Kings 15:30; 17:1-6')])
 P('In Judah the house of David was on the throne to the end, except for the six years of Athaliah. In Israel nine houses followed one another in some two hundred and fifty years, and seven of them came to the throne by killing the king before them.' + own(
-  'With the thirty-six years that Solomon was king after he began the house, the years of the kings of Judah come to about 429, where Darwin\'s sum has 427. The years are given whole, so a sum of them can be off by a few. The years of Israel do not reach as far. From the '
+  'With the thirty-six years that Solomon was king after he began the house, the years of the kings of Judah come to about 429, the number in Darwin\'s sum. The years are given whole, so a sum of them can be off by a few. The years of Israel do not reach as far. From the '
   'day when Jehu killed the kings of both (' + ref('2 Kings 9:24-27') + ') until Samaria fell, those of Judah come to 165 and those of Israel to about 144. Most of what is missing lies in two places. Jeroboam the son of Jehoash began in the fifteenth year of Amaziah '
   'and reigned forty-one years (' + r('2 Kings', 14, 23) + '), which ends about the twenty-seventh year of Uzziah, and his son Zechariah began in the thirty-eighth (' + r('2 Kings', 15, 8) + '). Pekah\'s twenty years end about the fourth year of Ahaz, and Hoshea '
   'began in the twelfth (' + ref('2 Kings 15:27-33; 16:1; 17:1') + '). Scripture does not say who was king there in the years between.'))
@@ -322,12 +325,12 @@ table('when', ['When', 'What happened', 'Where'], [
     ('Year 5 of that exile', 'The heavens are opened to Ezekiel by the river Chebar.', 'Ezekiel 1:1-3'),
     ('Year 9 of Zedekiah, month 10, day 10', 'Nebuchadnezzar comes against Jerusalem.', '2 Kings 25:1; Ezekiel 24:1-2'),
     ('Year 11, month 4, day 9', 'The city is breached.', 'Jeremiah 52:5-7'),
-    ('Month 5', 'The house and the city are burned. It is the nineteenth year of Nebuchadnezzar, 3705 from creation.', '2 Kings 25:8-10; Jeremiah 52:12-13'),
+    ('Month 5', 'The house and the city are burned. It is the nineteenth year of Nebuchadnezzar, 3707 from creation.', '2 Kings 25:8-10; Jeremiah 52:12-13'),
     ('Month 7', 'Gedaliah, whom he set over those who were left, is killed. They flee to Egypt.', '2 Kings 25:22-26'),
     ('Year 37 of that exile', 'Evil-Merodach, king of Babylon, brings Jehoiachin out of prison.', '2 Kings 25:27-30'),
     ('Not given', 'Belshazzar is killed, and Darius the Mede receives the kingdom.', 'Daniel 5:30-31'),
     ('Year 1 of Darius the Mede', 'Daniel reads of the seventy years in Jeremiah, and he prays for Jerusalem.', 'Daniel 9:1-19'),
-    ('Year 1 of Cyrus', 'He sends Israel back. It is 3775 from creation.', 'Ezra 1:1-4')])
+    ('Year 1 of Cyrus', 'He sends Israel back. It is 3777 from creation.', 'Ezra 1:1-4')])
 SUB('A', 'Seventy Years')
 P('Eighteen years before the city burned God said how long it would be:')
 Q(S('Jeremiah 25:11-12'))
@@ -358,7 +361,7 @@ P('In that night he was killed (Daniel 5:30). Under Darius the Mede Daniel was t
 
 # ------------------------------------------------------------------------------------------------------------ VI
 H('VI', 'The Return')
-how('orange', 'not given. It goes from the first year of Cyrus past the thirty-second year of Artaxerxes (Ezra 1:1; Nehemiah 13:6).', 'The Return')
+how('orange-', 'not given. It goes from the first year of Cyrus to the twentieth year of Artaxerxes, when Nehemiah was sent, and on past the thirty-second (Ezra 1:1; Nehemiah 2:1; 13:6).', 'The Return')
 P('Cyrus had not known God, and God had called him by his name:')
 Q(S('Isaiah 45:4'))
 Q(S('Ezra 1:1-3'))
@@ -372,7 +375,7 @@ table('when', ['When', 'What happened', 'Where'], [
     ('Year 6 of Darius', 'The house is finished on the third day of the last month.', 'Ezra 6:15'),
     ('Years 3 to 12 of Ahasuerus', 'Esther becomes queen, and the Jews are saved from Haman.', 'Esther 1:3; 2:16-17; 3:7; 9:1'),
     ('Year 7 of Artaxerxes', 'Ezra goes up with the law.', 'Ezra 7:6-10'),
-    ('Year 20', 'Nehemiah goes up. The wall of Jerusalem is finished in fifty-two days.', 'Nehemiah 2:1-8; 6:15'),
+    ('Year 20', 'The king gives Nehemiah letters, and he goes up. The wall of Jerusalem is finished in fifty-two days.', 'Nehemiah 2:1-8; 6:15'),
     ('Month 7', 'Ezra reads the law to all the people.', 'Nehemiah 8:1-18'),
     ('Year 32', 'Nehemiah goes back to the king. Later he comes again and sets things right.', 'Nehemiah 13:6-31'),
     ('Not given', 'Malachi prophesies.', 'Malachi 1:1')])
@@ -404,15 +407,20 @@ P('When Malachi spoke, the house stood again, and the priests despised God\'s na
 Q(S('Malachi 3:16'))
 
 # ------------------------------------------------------------------------------------------------------------ VII
-H('VII', 'From The Return To Christ')
-how('orange', '483 years from the return, as Darwin\'s sum counts them (Daniel 9:25).', 'From The Return To Christ')
+H('VII', 'From Nehemiah To Christ')
+how('orange', '483 years, from the letter that Artaxerxes gave to Nehemiah (Nehemiah 2:1-8; Daniel 9:25).', 'From Nehemiah To Christ')
 P('While Daniel was praying about the seventy years, Gabriel came to him and told him of seventy sevens (Daniel 9:20-23):')
 Q(S('Daniel 9:24-26', keep=['“Sevens” (KJV, NAS, YLT “weeks”)']))
 SUB('A', 'Sixty-Nine Sevens')
-P('Seven sevens and sixty-two sevens are 483 years. So anyone who could read Daniel could count the years to the Messiah. The Lord asked the crowds how it was that they did not:')
+P('Seven sevens and sixty-two sevens are 483 years. They begin with the word ' + sq('to restore and to build Jerusalem', 'Daniel', 9, 25) + '. God had said of Cyrus that he would build His city (Isaiah 45:13), and in his days the people came back to it (Ezra 2:1; 3:1). But the word that Cyrus sent out was about '
+  'the house (Ezra 1:1-4). Asked where the 483 years begin, Darwin answered,')
+answer('From the letter given to Nehemiah from Artaxerxes to rebuild Jerusalem (' + r('Nehemiah', 1) + '; ' + r('Daniel', 9, 25) + ').')
+P('When men wrote to Artaxerxes that the Jews were building the city and its walls, he had the work stopped: ' + sq('that this city not be built until a decree is set from me', 'Ezra', 4, 21, ref='Ezra 4:11-21') + '. In his twentieth year Nehemiah heard that the wall was broken down and the gates burned '
+  '(Nehemiah 1:3). He asked the king to send him to the city of his fathers\' graves, ' + sq('that I may build it', 'Nehemiah', 2, 5) + ', and the king gave him the letters he asked for (Nehemiah 2:1-8).')
+P('So anyone who could read Daniel could count the years to the Messiah. The Lord asked the crowds how it was that they did not:')
 Q(S('Luke 12:56', keep=['There were many signs to discern the time']))
-P('Darwin takes the word that begins the 483 years in two ways. In that footnote it is the word given to Nehemiah, in the twentieth year of Artaxerxes, to build the city (Nehemiah 2:1-8). In his sum, which this timeline goes by, it is the word of Cyrus, who sent them to build the '
-  'house (Ezra 1:1-4), and of whom God had said, ' + sq('He will build my city', 'Isaiah', 45, 13) + '. Scripture does not say how many years lie between the two. If the count begins with Nehemiah, Christ came that many years after 4258.')
+P('How many years lie between Cyrus and that letter, Scripture does not say. It names the third year of Cyrus (Daniel 10:1), the sixth of Darius (Ezra 6:15), the twelfth of Ahasuerus (Esther 3:7) and the twentieth of Artaxerxes (Nehemiah 2:1), but not how long each of them was king. Darwin\'s sum goes from the seventy years '
+  'straight on to the 483, and it comes to 4260 years from creation to Christ. So Christ came later than 4260, by as many years as lie between Cyrus and the letter.')
 P('After the sixty-nine sevens the Messiah was cut off. The last seven is still to come, and it is in the last part of this series, ' + part('end-times', 'The Timeline Of The End') + '.')
 SUB('B', 'The Kingdoms After Babylon')
 P('Daniel was also shown the kingdoms that would rule in those years. Scripture names three of them. Babylon is the first, the head of gold (Daniel 2:38). Then Belshazzar\'s kingdom was given to the Medes and the Persians (Daniel 5:28). In the third year of Cyrus '
@@ -443,7 +451,7 @@ P('With John the time of the law and the prophets came to its end: ' + sq('For a
 # ------------------------------------------------------------------------------------------------------------ VIII
 H('VIII', 'What We Are Not Told')
 points('In what year Joshua died, and which of the judges judged at the same time.',
-       'How Boaz, Obed and Jesse fill the 366 years from the Jordan to the birth of David. Matthew says that Salmon begot Boaz by Rahab (Matthew 1:5-6), and in his footnote Darwin says that she "could be" the Rahab of Jericho.',
+       'How Boaz, Obed and Jesse fill the 366 years from the Jordan to the birth of David. Matthew says that Salmon begot Boaz by Rachab (Matthew 1:5-6), and in his footnote Darwin says that this "could be Rachab the harlot," the one who hid the spies in Jericho.',
        'How old Saul was. Word for word, Scripture says that he was ' + sq('a son of a year in his reign', '1 Samuel', 13, 1) + '.',
        'What the forty years of 2 Samuel 15:7 are counted from. In his footnote Darwin asks, "When did the clock start ticking?"',
        'How the kings of Israel fill all of their years, and why Uzziah is said to begin in the twenty-seventh year of Jeroboam (2 Kings 15:1), when the years of his father would make it about the fifteenth.',
@@ -451,7 +459,7 @@ points('In what year Joshua died, and which of the judges judged at the same tim
        'When Joel, Obadiah, Nahum, Habakkuk and Malachi spoke, except for what their words show. Habakkuk is told that the Chaldeans are coming (Habakkuk 1:6), and when Malachi speaks the house stands again (Malachi 3:10).',
        'From which day the seventy years are counted.',
        'How long Darius the Mede was king (Daniel 5:31; 9:1), and whether his years come before those of Cyrus (Daniel 6:28).',
-       'How long the kings of Persia reigned, and so how long it was from Cyrus to Nehemiah.',
+       'How long the kings of Persia reigned, and so how long it was from Cyrus to Nehemiah, and how many years after creation Christ came.',
        'What Daniel\'s fourth kingdom is called.')
 
 # ------------------------------------------------------------------------------------------------------------ IX
@@ -472,6 +480,6 @@ lists(SLUG, {
     'The Kingdom Torn In Two': [cite('believers', 'viii-from-solomon-to-babylon'), cite('twovirginbirths'), cite('deception', 'i-via-satan'), cite('divorce', 'ix-god-s-divorce')],
     'Babylon': [cite('heisholygods', 'iii-daniel-s-testimony'), cite('godislove', 'xii-god-bears-all-things-1-corinthians-13-7')],
     'The Return': [cite('jews', 'i-lost-tribes'), cite('divorce', 'x-divorce-in-faith')],
-    'From The Return To Christ': [cite('believers', 'ix-from-babylon-to-king-herod-luke-1-5'), cite('apocrypha')]})
+    'From Nehemiah To Christ': [cite('believers', 'ix-from-babylon-to-king-herod-luke-1-5'), cite('apocrypha')]})
 
 finish(SLUG, 'From The Judges To Christ', 'The Kings, Babylon And The Return', UPDATED, '.when small{display:block;font-weight:400;font-size:15px;color:var(--mute)}')

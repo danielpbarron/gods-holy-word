@@ -1,13 +1,14 @@
 # Builds docs/claude/timeline/index.html: "From Creation To Eternity", the main page of the timeline articles (Daniel 2026-12-26: "an article
 # laying out the timeline from creation to eternity", "a diagram like the one i showed you for the timeline from creation to the end of the end").
 # The whole diagram, a short section on each of the five parts with the way to its article, and how the years are counted.
-# The years are Darwin's, from the footnotes of his translation (Genesis 1:1; 5; 11; 47:11), or worked out from the sum he gives there.
+# The years are Darwin's, from the footnotes of his translation (Genesis 1:1; 5; 11; 47:11), or worked out from the sum he gives there. The 483 years
+# to Christ begin with the letter given to Nehemiah (his answer of December 29, 2026), after a time whose years Scripture does not give.
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from timeline_article import *
 
 SLUG = MAIN
-UPDATED = 'December 26, 2026'
+UPDATED = 'December 29, 2026'
 P1, P2, P3, P4, P5, SUM = ('#' + x for x in ('i-from-creation-to-babel', 'ii-from-abram-to-joshua', 'iii-from-the-judges-to-christ', 'iv-from-christ-until-now', 'v-the-end',
                                              'vi-how-the-years-are-counted'))
 
@@ -30,11 +31,12 @@ LINE = [
         Period('Judges', 4, 'green', '', P3, tops='3232', lane=1),
         Mark('David', 'year 3234', P3, off=.4, lane=1),
         Period('Kings', 5, 'violet', '', P3, tops='45543'),
-        Mark('Babylon', 'year 3705', P3, lane=1),
+        Mark('Babylon', 'year 3707', P3, lane=1),
         Period('', 1, 'navy', href=P3, tops='2'),
-        Period('The return', 5, 'orange', '', P3, tops='32323')]),
+        Period('The return', 1, 'orange', '', P3, tops='3', kind='hollow'),   # from Cyrus to Nehemiah; its name runs on under the years from Nehemiah to Christ
+        Period('', 5, 'orange', href=P3, tops='23232')]),
     Stretch('Christ until now', P4, [
-        Mark('Christ', 'year 4258', P4),
+        Mark('Christ', 'after 4260', P4),
         Period('', 1, 'blue', href=P4, tops='5'),
         Mark('Revelation is written', '', P4, lane=2),
         Period('Until now', 13, 'blue', '', P4, tops='4343434343434', kind='hollow'),
@@ -50,6 +52,7 @@ LINE = [
         Period('The thousand years', 10, 'yellow', '', P5, tops='2323323232'),
         Period('A little time', 1, 'gray', '', P5, tops='3', kind='hollow', lane=1, right=True),
         Mark('Final battle', '', P5, lane=1),
+        Period('', 1, 'gray', href=P5, tops='2', kind='hollow'),   # the land cleansed (Ezekiel 39:9-16)
         Period('Eternity', 5, 'aqua', '', P5, tops='45454', on=True)])]
 
 # ------------------------------------------------------------------------------------------------------------ the beginning
@@ -75,7 +78,7 @@ YEARS = ['Year', 'What happened', 'Where']
 # ------------------------------------------------------------------------------------------------------------ I
 H('I', 'From Creation To Babel')
 how('aqua green violet navy orange', '2078 years, to the birth of Abram (Genesis 5:3-32; 7:6; 11:10-26; Luke 3:36). The eternity before them has no beginning (Psalm 90:2).')
-Q(S('Genesis 1:1', keep=['Mathematically, this is the year of 4258 BCL']))
+Q(S('Genesis 1:1', keep=['Mathematically, this is the year of 4260 BCL']))
 P('Before this beginning the Son had glory with the Father, and God had already chosen His own in Christ (John 17:5; Ephesians 1:4).')
 P('God made the heavens and the earth and all that is in them in six days (Exodus 20:11). The first man sinned, and through his sin death came to all men (Romans 5:12). But before God sent the man out of the garden, He spoke of the seed of the woman, who would bruise the '
   'serpent on the head (Genesis 3:15). That promise runs through the whole timeline.')
@@ -114,23 +117,24 @@ full('abram-to-joshua')
 
 # ------------------------------------------------------------------------------------------------------------ III
 H('III', 'From The Judges To Christ')
-how('green violet navy orange', 'about 1420 years, from the Jordan to the coming of Christ (1 Kings 6:1; 2 Chronicles 36:20-23; Daniel 9:25).')
+how('green violet navy orange- orange', 'about 1420 years from the Jordan to the coming of Christ, not counting the years between Cyrus and Nehemiah, which Scripture does not give (1 Kings 6:1; 2 Chronicles 36:20-23; Nehemiah 2:1-8; Daniel 9:25).')
 P('When Joshua and those of his time had died, Israel forsook Yehvah and served other gods. He gave them into the hand of their enemies, and He raised up judges who saved them (Judges 2:7-19). Then they asked for a king. God gave them Saul, and after him David, '
   'a man after His heart (Acts 13:21-22). To David He promised,')
 Q(S('2 Samuel 7:16', keep=['After the split in 1 Kings 12']))
 P('David\'s son Solomon built the house of Yehvah, but when he was old he went after other gods, and because of this the kingdom was torn in two (1 Kings 11:4-13). Both kingdoms sinned against Yehvah, and He cast them both out of the land. The king of Assyria took '
-  'Samaria, and the king of Babylon burned Jerusalem and its temple (2 Kings 17:6-20; 25:8-11). After the seventy years He had set for them, He stirred up Cyrus, the king of Persia, to send them back (Ezra 1:1-4). And He told Daniel how long it would be '
-  'until the Messiah came (Daniel 9:24-25).')
+  'Samaria, and the king of Babylon burned Jerusalem and its temple (2 Kings 17:6-20; 25:8-11). After the seventy years He had set for them, He stirred up Cyrus, the king of Persia, to send them back (Ezra 1:1-4). Later King Artaxerxes sent Nehemiah to build the city (Nehemiah 2:1-8), and God had told Daniel how long it would be '
+  'from that word until the Messiah came (Daniel 9:24-25).')
 table('when', YEARS, [
     ('Not given', 'Joshua dies, and after him come the judges.', 'Judges 2:8-19'),
     ('3194', 'Saul is king.', 'Acts 13:21'),
     ('3234', 'David is king.', '2 Samuel 5:4-5'),
     ('3278', 'Solomon begins to build the house of Yehvah.', '1 Kings 6:1'),
     ('About 3314', 'The kingdom is torn in two.', '1 Kings 11:42-12:20'),
-    ('About 3572', 'Assyria takes Samaria.', '2 Kings 17:6; 18:10'),
-    ('3705', 'The end of the kings. Babylon burns Jerusalem.', '2 Chronicles 36:11-21'),
-    ('3775', 'Cyrus sends Israel back to build the house of Yehvah.', 'Ezra 1:1-4'),
-    ('4258', 'The coming of Christ.', 'Daniel 9:25')])
+    ('About 3574', 'Assyria takes Samaria.', '2 Kings 17:6; 18:10'),
+    ('3707', 'The end of the kings. Babylon burns Jerusalem.', '2 Chronicles 36:11-21'),
+    ('3777', 'Cyrus sends Israel back to build the house of Yehvah.', 'Ezra 1:1-4'),
+    ('Not given', 'Artaxerxes gives Nehemiah letters to build Jerusalem, and the 483 years begin.', 'Nehemiah 2:1-8; Daniel 9:25'),
+    ('After 4260', 'The coming of Christ.', 'Daniel 9:25')])
 Q(D('believers', 'viii-from-solomon-to-babylon', 'This period from Solomon to the captivity in Babylon is approximately 400 years, and even though several (60) may be specifically identified as people of faith, overall, most people during this time '
     'forsook the Lord (e.g. 2 Chronicles 36:15-16).'))
 full('judges-to-christ')
@@ -144,7 +148,7 @@ P('When the fullness of the time came, God sent forth His Son, born of a woman (
   'to the nations (Acts 1:8).')
 P('In the last book of Scripture John is on the island called Patmos, and he is shown things which must come to pass (Revelation 1:1, 9-11). What has happened since then, Scripture tells only beforehand.')
 table('when', ['When', 'What happened', 'Where'], [
-    ('4258', 'The coming of Christ.', 'Daniel 9:25; Galatians 4:4'),
+    ('After 4260', 'The coming of Christ.', 'Daniel 9:25; Galatians 4:4'),
     ('About thirty years old', 'He is immersed, and He begins.', 'Luke 3:21-23'),
     ('The Passover', 'He is crucified.', 'John 19:14-18'),
     ('The third day', 'He rises from the dead.', 'Luke 24:1-7'),
@@ -163,7 +167,7 @@ P('The last of Daniel\'s seventy sevens, a time of seven years, has not been ful
   'tribulation for three and a half years (Matthew 24:21; Revelation 13:5). Then He comes with His armies, the beast is thrown into the lake of fire, and Satan is bound (Revelation 19:11-20:3).')
 P('By then the earth is broken so badly that men would not know it. Every island has fled, and the mountains are not found (Isaiah 24:19-20; Revelation 16:18-20). So God makes new heavens and a new earth, and on this earth men still build houses and plant '
   'vineyards, and one who dies at a hundred years old dies young (Isaiah 65:17-25). There Christ reigns a thousand years.')
-P('When they are over, Satan is released for a little time, and the nations he gathers are devoured by fire from heaven (Revelation 20:3-10). The dead are judged before the great white throne, and this time the heavens and the earth are burned up, down to the elements they are '
+P('When they are over, Satan is released for a little time, and the nations he gathers are devoured by fire from heaven (Revelation 20:3-10). For seven years their weapons are burned (Ezekiel 39:9-10). The dead are judged before the great white throne, and this time the heavens and the earth are burned up, down to the elements they are '
   'made of (2 Peter 3:10; Revelation 20:11-15). Then there is a new heaven and a new earth again, and there the death is no more (Revelation 21:1-4). The seed of the woman, of Abraham and of David reigns unto the ages of the ages (Revelation 11:15).')
 table('when', ['How long', 'What happens', 'Where'], [
     ('Half of seven years', 'A covenant is confirmed with many. We may be in this time already.', 'Daniel 9:27'),
@@ -172,6 +176,7 @@ table('when', ['How long', 'What happens', 'Where'], [
     ('Not given', 'The battle, and the cleanup after it.', 'Matthew 25:31-46; Revelation 19:11-20:3'),
     ('1000 years', 'Christ reigns on the earth, which God has made new.', 'Isaiah 65:17-25; Revelation 20:4-6'),
     ('A little time', 'Satan is released, and there is the final battle.', 'Revelation 20:3, 7-10'),
+    ('At least 7 years', 'The weapons are burned, and the land is cleansed.', 'Ezekiel 39:9-16'),
     ('Not given', 'The burning, and the great white throne.', '2 Peter 3:10; Revelation 20:11-15'),
     ('No end', 'A new heaven and a new earth again, and the lake of fire.', 'Revelation 21:1-8; 22:5')])
 Q(D('believers', 'xiv-what-about-the-future', 'This number is so great the Lord calls it "a great multitude which no one could number" (Revelation 7:9-17). From what we have recorded in Scripture, this time is a time unlike any in the history of mankind in which untold '
@@ -186,26 +191,23 @@ table('when wide', ['From', 'To', 'Years', 'Where'], [
     ('The flood', 'Jacob comes into Egypt', '712', 'Genesis 11:10-26; 21:5; 25:26; 47:9; Luke 3:36'),
     ('Jacob comes into Egypt', 'Israel goes out', '430', 'Exodus 12:40-41'),
     ('Israel goes out', 'Solomon begins the house of Yehvah', '480', '1 Kings 6:1'),
-    ('The house is begun', 'The end of the kings', '427', passages.html('1 Kings 6:1; 2 Chronicles 9:30-36:11')),
-    ('The end of the kings', 'The return', '70', '2 Chronicles 36:20-23'),
-    ('The return', 'Christ', '483', 'Daniel 9:25'),
-    ('Creation', 'Christ', '<b>4258</b>', '')])
-P('The 483 is Daniel\'s: ' + sq('seven sevens, and sixty-two sevens', 'Daniel', 9, 25) + ', which is sixty-nine times seven. Darwin has written the sum out in several of his articles. In one of them he says,')
-Q(D('blog4', None, 'When one calculates the 1656 years of genealogies up to the flood (Genesis 5:3-32; 7:11), the 582 years of the Hebrew genealogies from the flood to the time Jacob came into Egypt (Genesis 9:28-29: 11:10-26; 21:5; 25:26; 47:9), '
-    'the 430 years Israel spent in Egypt (Exodus 12:40), the 480 years from the Exodus to Solomon (1 Kings 6:1), the 427 years of the kings (1 Kings 6:1; 2 Chronicles 9:30-36:11), the 70 years of the Babylonian captivity (2 Chronicles 36:20-23; '
-    'Jeremiah 25), and the prophesied 483 years ([62+7] x 7 ["weeks" = 7\'s literally in the Hebrew) of Daniel to the time of Christ (Daniel 9:25), it becomes evident that the heavens and the earth had only been in existence for approximately 4128 lunar '
-    'years by the time Christ came (Scripture years are lunar, e.g. Hebrew word for "month" and "new moon" is the same word, e.g. Genesis 7:11 "month"; Numbers 29:6 "New Moon"). And, if history has any accuracy to it (which it may not, Ecclesiastes 1:11), '
-    'adding an additional 2000 solar years reveals the present creation has only existed for approximately 6100 years. This figure is a far cry from millions of years!'))
-P('The 582 years here are 712 in the table. The Hebrew text of Genesis 11 goes from Arpachshad straight to Shelah. Luke has another father between them, Cainan (Luke 3:35-36), and in the footnotes of his translation Darwin adds the 130 years that the Greek '
-  'translation of Genesis gives him (his footnote on ' + r('Genesis', 11, 12) + ').')
-P('He says "approximately," and there are four places where the count could move:')
+    ('The house is begun', 'The end of the kings', '429', passages.html('1 Kings 6:1; 2 Chronicles 9:30-36:11')),
+    ('The end of the kings', 'Cyrus sends Israel back', '70', '2 Chronicles 36:20-23'),
+    ('The letter given to Nehemiah', 'Christ', '483', 'Nehemiah 2:1-8; Daniel 9:25'),
+    ('', 'Together', '<b>4260</b>', '')])
+P('The 483 is Daniel\'s: ' + sq('seven sevens, and sixty-two sevens', 'Daniel', 9, 25) + ', which is sixty-nine times seven. They begin with the word ' + sq('to restore and to build Jerusalem', 'Daniel', 9, 25) + '. Asked where the 483 years begin, Darwin answered,')
+answer('From the letter given to Nehemiah from Artaxerxes to rebuild Jerusalem (' + r('Nehemiah', 1) + '; ' + r('Daniel', 9, 25) + ').')
+P('That letter was given in the twentieth year of Artaxerxes (Nehemiah 2:1), some time after Cyrus had sent them back. Scripture does not say how many years lie between the two, and the sum has none for them. So Christ came as many years after 4260 as lie between Cyrus and that letter' + (' (' + part('judges-to-christ', 'From The Judges To Christ', 'sixty-nine-sevens') + ' has more on this)' if exists('judges-to-christ') else '') + '.')
+P('Darwin has written the sum out in his articles too. There he goes by the Hebrew text of Genesis 11, which has 130 years less. It goes from Arpachshad straight to Shelah. Luke has another father between them, Cainan (Luke 3:35-36), and in the footnotes of his translation Darwin adds the 130 years that the Greek '
+  'translation of Genesis gives him (his footnote on ' + r('Genesis', 11, 12) + '). In one of those articles he goes on from Christ to our own time:')
+Q(D('blog4', None, 'And, if history has any accuracy to it (which it may not, Ecclesiastes 1:11), adding an additional 2000 solar years reveals the present creation has only existed for approximately 6100 years. This figure is a far cry from millions of years!'))
+P('He says "approximately," and besides the years between Cyrus and Nehemiah there are four places where the count could move:')
 Q('<ul><li>The Greek translation also makes Arpachshad 135 years old when his son was born, where the Hebrew has 35. If the Greek is right in this too, every year after it is a hundred more (the same footnote).</li>'
   '<li>The sum counts the birth of Abram from the year when Terah was 70 (Genesis 11:26). Terah died in Haran at 205 (Genesis 11:32), and Stephen joins Abram\'s coming into the land to the death of his father (Acts 7:4). Abram was 75 when he left Haran '
   '(Genesis 12:4). If Terah had died by then, he was 130 when Abram was born, and every year after it is 60 more.</li>'
   '<li>The sum counts the 430 years from the day Jacob came into Egypt, as Exodus does (Exodus 12:40-41). Paul says that the law came 430 years after the covenant that God had confirmed (Galatians 3:17). Those who begin the 430 years with the promise to Abram have 215 years less here, and every year '
   'after it is 215 less' + (' (' + part('abram-to-joshua', 'From Abram To Joshua') + ' has more on this)' if exists('abram-to-joshua') else '') + '.</li>'
-  '<li>The sum counts Daniel\'s 483 years from the return under Cyrus. They begin "from the going out of the word to restore and to build Jerusalem" (Daniel 9:25), and in his footnote on ' + r('Luke', 12, 56) + ' Darwin takes that word to be the one given to '
-  'Nehemiah, some time after Cyrus. Scripture does not say how many years lie between the two.</li></ul>')
+  '<li>The sum counts the seventy years of Babylon from the end of the kings. If they are counted from the first year of Nebuchadnezzar, when God said that the nations would serve him seventy years (Jeremiah 25:1, 11), every year after them is about eighteen less.</li></ul>')
 
 # ------------------------------------------------------------------------------------------------------------ VII
 H('VII', 'Where Scripture Tells It Again')

@@ -34,6 +34,11 @@ def how(color, text, key=''):
     Q(f'<p class="how">{mark}<b>How long:</b> {text}' + (f' <a href="#{place(key)}">The passages on it</a>.' if key else '') + '</p>')
 
 
+def answer(words):
+    """What Darwin answered to a question asked for this article, word for word. It stands in none of his articles, so there is nothing to link."""
+    Q(f'<blockquote class="df"><p>{words} (Darwin Fish, answering a question for this article)</p></blockquote>')
+
+
 def full(slug):
     """On the main page: the way from a part to its article."""
     title = dict(PARTS)[slug]

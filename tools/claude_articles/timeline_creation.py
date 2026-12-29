@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from timeline_article import *
 
 SLUG = 'creation-to-babel'
-UPDATED = 'December 26, 2026'
+UPDATED = 'December 29, 2026'
 BEFORE, DAYS, ADAM, NOACH, FLOOD, BABEL, ABRAM = ('#' + x for x in (
     'i-before-the-beginning', 'ii-the-six-days-and-the-seventh', 'iii-adam-and-his-woman-and-the-first-sin', 'iv-from-adam-to-noach', 'v-the-flood', 'vi-from-the-flood-to-babel', 'vii-from-babel-to-abram'))
 points = lambda *items: Q('<ul>' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>')
@@ -18,8 +18,8 @@ P('God made the world, and He determined its times. Scripture tells the first tw
 P('This article is the first part of ' + part(MAIN, 'the timeline from creation to eternity') + '. It goes through that time in order: the eternity before it, the six days, the first sin, the ten generations to Noach, the flood, Babel, and the generations to Abram. It ends with '
   '<a href="#x-the-passages-on-each-part">a list of the passages of Scripture on each part</a>.')
 P('The years are counted from creation, and they are Darwin Fish\'s, from the footnotes of his translation.' + own(
-  'Darwin gives most years three ways there: SC, since creation; AF, after the flood; and BCL, lunar years before Christ. By that count God created the heavens and the earth in 4258 BCL. The sum in his articles is '
-  + DI('blog4', None, 'approximately 4128 lunar years by the time Christ came') + '. It is 130 years shorter because it adds up the Hebrew text of Genesis 11, without the 130 years of Cainan (' + r('Luke', 3, 36) + ').')
+  'Darwin gives most years three ways there: SC, since creation; AF, after the flood; and BCL, lunar years before Christ. By that count God created the heavens and the earth in 4260 BCL. The sum in his articles (' + cite('blog4', None, 'When one calculates the 1656 years of genealogies up to the flood') + ', for one) is about 130 years shorter, because it adds up the Hebrew text of Genesis 11, without the 130 years of Cainan (' + r('Luke', 3, 36) + '). '
+  + part(MAIN, 'The main page', 'vi-how-the-years-are-counted') + ' tells how the number is reached, and which years are not in it.')
   + ' As he writes, ' + DI('blog4', None, 'Scripture years are lunar') + '.')
 Q(timeline.strip([
     Period('Eternity', 6, 'aqua', 'no beginning', BEFORE, tops='54', ever=True),
@@ -57,7 +57,7 @@ P('So the end was settled before the first day began. He is the God who is ' + s
 # ------------------------------------------------------------------------------------------------------------ II
 H('II', 'The Six Days And The Seventh')
 how('green', f'seven days ({passages.html("Genesis 1:1-2:3; Exodus 20:11")}).', 'The Six Days And The Seventh')
-Q(S('Genesis 1:1', keep=['Before the beginning, wisdom existed', 'Mathematically, this is the year of 4258 BCL', 'In the beginning, God already existed']))
+Q(S('Genesis 1:1', keep=['Before the beginning, wisdom existed', 'Mathematically, this is the year of 4260 BCL', 'In the beginning, God already existed']))
 P('Here the years begin. From Mount Sinai God said again how long He took:')
 Q(S('Exodus 20:11'))
 table('when', ['Day', 'What God made', 'Where'], [

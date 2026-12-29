@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from timeline_article import *
 
 SLUG = 'abram-to-joshua'
-UPDATED = 'December 26, 2026'
+UPDATED = 'December 29, 2026'
 CALL, SONS, EGYPT, LAW, JOSHUA = ('#' + x for x in ('i-the-call-of-abram', 'ii-isaac-jacob-and-joseph', 'iii-egypt', 'iv-the-law-and-the-wilderness', 'v-joshua'))
 points = lambda *items: Q('<ul>' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>')
 YEARS = ['Year', 'What happened', 'Where']
@@ -19,7 +19,7 @@ P('This article is the second part of ' + part(MAIN, 'the timeline from creation
 P('The years are counted from creation. Some of them are in the footnotes of Darwin Fish\'s translation, and the others follow from the ages that Scripture gives.' + own(
   'Darwin gives the year for the birth of Abram, 2078, and for his death, 2253 (on ' + r('Genesis', 11, 26) + '); for the death of Terah, 2213 (on ' + r('Genesis', 11, 32) + '); for Jacob\'s coming into Egypt, 2368 (on ' + r('Genesis', 47, 9) + '), and his death, '
   '2385 (on ' + r('Genesis', 47, 28) + '); for the death of Joseph, approximately 2439 (on ' + r('Genesis', 50, 22) + '); and for the birth of Moses, 2718 (on ' + r('Exodus', 2, 2) + '). On ' + passages.html('Genesis 25:7, 17; 35:29') + ' he counts by the Hebrew '
-  'text of Genesis 11, without Cainan (' + r('Luke', 3, 36) + '), and so the years there are about 130 less.'))
+  'text of Genesis 11, without Cainan (' + r('Luke', 3, 36) + '), and so the years there are 130 less.'))
 Q(timeline.strip([
     Mark('Abram', 'year 2078', CALL, lane=2),
     Period('Abraham', 7, 'aqua', '100 years', CALL, tops='34'),
@@ -340,7 +340,7 @@ P('God had told Abram that the iniquity of the Amorites was not yet complete (Ge
 Q(S('Deuteronomy 9:5'))
 P('Leviticus 18 tells what the nations there had done, and it says that the land vomited them out (Leviticus 18:24-28). No city but Gibeon made peace with Israel (Joshua 11:19).')
 Q(S('Joshua 11:20', keep=['לְחַזֵּק (lechazzêq)']))
-P('In Jericho Rahab the prostitute had heard what God did at the sea forty years before, and she hid the spies (Joshua 2:4-11). ' + sq('By faith Rahab the prostitute did not perish with those who disobeyed', 'Hebrews', 11, 31) + '.')
+P('In Jericho Rahab the prostitute, whom Darwin\'s translation calls Rachab, had heard what God did at the sea forty years before, and she hid the spies (Joshua 2:4-11). ' + sq('By faith Rachab the prostitute did not perish with those who disobeyed', 'Hebrews', 11, 31) + '.')
 SUB('D', 'Not A Word Fell')
 Q(S('Joshua 21:43-45'))
 Q(D('believers', 'v-the-time-of-joshua', "This is a unique time of history. As should be evident already, it is not the norm for the masses of humanity to follow the Lord. But in Joshua's day, and during the lives of the elders who outlived Joshua, the Israelites believed "
