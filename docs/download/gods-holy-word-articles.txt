@@ -10,7 +10,7 @@ WHO WROTE WHAT (read this first)
 - 227 articles are by DARWIN FISH of A True Church (www.atruechurch.info, www.800howtrue.com),
   mirrored on holygods.org. Each one says "AUTHOR: Darwin Fish" and gives the address of the
   original.
-- 34 articles were written by CLAUDE (a LLM made by Anthropic) in the manner of Darwin Fish's
+- 38 articles were written by CLAUDE (a LLM made by Anthropic) in the manner of Darwin Fish's
   articles. Each one says "AUTHOR: Claude". They are NOT Darwin Fish's work and must not be quoted
   as his.
 
@@ -222,8 +222,12 @@ CONTENTS
 - False Christians: Some Of The High Mountains Were Covered (Claude)
 - False Christians: Chick Tracts (Darwin Fish)
 - False Christians: The False Gospel of Dr. James Dobson (Darwin Fish)
+- False Christians: One Mediator, And Many More (Claude)
+- False Christians: Neither Is The Head Of The Other (Claude)
 - False Christians: Ken Ham (Darwin Fish)
+- False Christians: Choice For Soul (Claude)
 - False Christians: Another Foundation Is Laid (Claude)
+- False Christians: Before Abraham Was, Perhaps I Am (Claude)
 - False Books, Films & Doctrines: The Apocrypha (Darwin Fish)
 - False Books, Films & Doctrines: Babylon Religion (Darwin Fish)
 - False Books, Films & Doctrines: The Book of Enoch, Not! (Darwin Fish)
@@ -35109,6 +35113,151 @@ Dr. Dobson is a deceiver, and has deceived the masses. The above is actually onl
 
 
 ========================================================================
+ARTICLE: One Mediator, And Many More
+SUBTITLE: The Errors Of Jay Dyer
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 28, 2026
+Section: False Christians
+Web page: https://holygods.org/claude/fallenstate/jay-dyer/
+========================================================================
+
+> **And in vain they worship me, teaching teachings, commandments of men.' For leaving the commandment of God, you hold the tradition of men, immersing pitchers and cups, and many other similar things you do." And he was saying to them, "Well do you leave the commandment of God, so that you might keep your tradition.** (Mark 7:7-9)
+
+In April 2026 Jesse Lee Peterson had Jay Dyer <https://jaysanalysis.com/>,[1] a writer and YouTuber who was raised Baptist and became Eastern Orthodox <https://holygods.org/claude/orthodoxy/>, on *The Fallen State* <https://thefallenstate.tv/>[2] (episode 449 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-03-24_1.m4a>). Dyer says the Orthodox Church is the true church because of its fathers, its bishops and its unwritten tradition, that Mary is the Queen of Heaven and the new Ark of the Covenant and is deified, and that the saints in heaven pray for us. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
+
+## I. "They're The Successors To The Apostles"
+
+Dyer says,
+
+> So if you read the church fathers after the apostles of the first, second and third century, whether it's Irenaeus or Cyprian or Ignatius or Clement, they all teach the same thing that we teach and they're the successors to the apostles. (Jay Dyer, The Fallen State, 2:22 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-03-24_1.m4a#t=142>)
+
+and that Paul "established worship services for the church that are not directly written in scripture <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-03-24_1.m4a#t=198>". But a church cannot be proved true by its age or by a line of bishops. Jesus told the leaders of His own day, who had a far older line than any bishop, "in vain they worship me, teaching teachings, commandments of men" (quoted at the top). Paul warned, "Beware lest there will be anyone who carries you off as spoil through the philosophy and empty deceitfulness, according to the tradition of the men" (Colossians 2:8). Even in the apostles' own lifetime, wolves were rising up from among the elders (30). What the apostles taught is written, and the Scripture is "God-breathed" (2 Timothy 3:16). Darwin has gone through the fathers Dyer names. See The Early Church Fathers, section VIII <https://holygods.org/atc/earlychurchfathers/#viii-conclusion>.
+
+Dyer also says, "There were good and bad bishops throughout the first thousand years of Christianity, so many of those Popes are saints in the Orthodox Church. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-03-24_1.m4a#t=419>" and of himself, "I think that the Orthodox Church, since I believe it's the true church, I think that it has the grace and the power that I was looking for in a lot of these other groups to actually change you. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-03-24_1.m4a#t=686>" Grace is not kept in a church with an old name. It is at God's throne: "Let us come near, therefore, with boldness to the throne of the grace, so that we may receive mercy and find grace for help at the right time" (Hebrews 4:16). And the traditions the apostles told men to hold were the ones "which you were taught, whether through word or through our letter" (2 Thessalonians 2:15), not services and prayers that appear in no writing of theirs.
+
+## II. "Queen Of Heaven"
+
+Asked where the Bible says Mary prays for us, Dyer answers,
+
+> So the answer would be, if you look at Hebrews 11 and you look at Revelation 12 and you look at Revelation 5, 6, 7, 8, you can see that the saints are in heaven. (Jay Dyer, The Fallen State, 20:22 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-03-24_1.m4a#t=1222>)
+
+and later, "And that's why in Revelation 12, you see Mary presented as the Queen of Heaven, we believe. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-03-24_1.m4a#t=1414>" But Revelation 12 does not name Mary or call anyone a queen:
+
+> **And a great sign was seen in the heaven: a woman clothed with the Sun, and the Moon under her feet, and upon her head a crown of twelve stars.** (Revelation 12:1)
+
+The Scripture uses the words "queen of the heavens" for one thing only, the goddess that Judah burned incense to, the idolatry that brought Jerusalem down. The people answered Jeremiah,
+
+> **But we will certainly do whatever has gone out of our own mouth, to burn incense to the queen of the heavens and pour out drink offerings to her, as we have done, we and our fathers, our kings and our princes, in the cities of Judah and in the streets of Jerusalem. For then we had plenty of bread, were well-off, and saw no bad.**[3] (Jeremiah 44:17)
+
+Mary herself said, "my spirit rejoices in God my Savior" (Luke 1:47). She needed a Savior. When a woman cried out to Jesus, "Blessed is the womb which bore you," He answered, "Yet indeed, blessed are those who hear the word of God and keep it!" (28).
+
+Dyer says, "So if the book of Revelation presents her in chapter 12 as Queen of Heaven, that's also Jesus saying she's the Queen of Heaven. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-03-24_1.m4a#t=1466>" The woman of Revelation 12 flees into the wilderness for "a thousand two hundred and sixty days" (Revelation 12:6), and the dragon makes war "with the rest of her seed, who keep the commandments of the God and have the testimony of Joshua" (Revelation 12:17). Jesus did not say there what Dyer says. See Roman Catholicism Leads to Hell, section VIII <https://holygods.org/atc/catholicism/#viii-idolatry>, and Another Foundation Is Laid <https://holygods.org/claude/fallenstate/catholic-nun/>.
+
+## III. "They Pray For Us"
+
+Dyer says of Mary and the saints,
+
+> They are in our lives in a mystical, spiritual way, and so they pray for us. (Jay Dyer, The Fallen State, 19:24 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-03-24_1.m4a#t=1164>)
+
+and, "They intercede and they offer the prayers of God, the prayers of the saints to God. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-03-24_1.m4a#t=1231>" For proof he gives Hebrews 11, Revelation 5 through 8, and Amos: "They believed that righteous men could intercede for other righteous men. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-03-24_1.m4a#t=1256>"
+
+Amos did pray, "Lords Yehvih, forgive, please!" (Amos 7:2), and "Yehvah relented concerning this" (Amos 7:3). But Amos was a living man praying to God. No one prayed to Amos. James says the same of the living: "pray for one another" (James 5:16). In Revelation the "golden bowls full of incense" (Revelation 5:8) are the prayers of the saints, and they go up "before the God" (Revelation 8:4). Nothing there tells the living to speak to those who have died. Hebrews 11 says nothing of the dead praying, and Isaiah says, "Abraham does not know us, and Israel does not acknowledge us" (Isaiah 63:16).
+
+The law calls "a seeker to the dead ones" (Deuteronomy 18:11) an abomination. And the one who intercedes in heaven is named:
+
+> **Hence also he is able to save to the uttermost those who come near to the God through him, always living to intercede**[4]** for them.** (Hebrews 7:25)
+
+"there is one God, and one mediator of God and men, a man, Christ Joshua" (1 Timothy 2:5).
+
+## IV. "A New Ark Of The Covenant"
+
+Dyer says,
+
+> And we believe that when Jesus went down into becoming incarnate in the womb of Mary, he chose her as a new Ark of the Covenant fulfilling the Old Testament Ark of the Covenant. (Jay Dyer, The Fallen State, 22:57 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-03-24_1.m4a#t=1377>)
+
+No Scripture says so. Dyer builds it from likenesses he finds himself, three months in the hill country and a cloud overshadowing. When John sees the ark in heaven, it is not a woman: "the ark of the covenant of the Lord was seen in his temple" (Revelation 11:19). And he says,
+
+> Well, Mary has gone on and she's deified. (Jay Dyer, The Fallen State, 32:14 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2026-03-24_1.m4a#t=1934>)
+
+Scripture says nothing of the kind about Mary. She called God her Savior, as quoted above, and Yehvah says, "my glory I will not give to another" (Isaiah 42:8).
+
+## V. Conclusion
+
+Dyer looked for the oldest church and found one that calls Mary "Queen of Heaven," a name the Bible gives only to an idol, that prays to the dead, and that rests on fathers and traditions instead of what is written. "Well do you leave the commandment of God, so that you might keep your tradition" (Mark 7:9).
+
+Footnotes to "One Mediator, And Many More" (Claude):
+[1] The website is named JaysAnalysis.com and presents itself as the site of Jay Dyer. An archived copy of the website is at archive.is <https://archive.is/newest/https://jaysanalysis.com/>.
+[2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
+[3] For the queen of the heavens, see 7:18. They took the reforms of Josiahu as the cause of their ruin.
+[4] ἐντυγχάνειν (entugchanein) - "to intercede" - see Darwin's translation Romans 8:26-27 ("the spirit itself intercedes") and 8:34. See Darwin's footnote for Acts 2:47, where this verse is listed: "Salvation is continual." See also 1 John 2:1.
+
+
+========================================================================
+ARTICLE: Neither Is The Head Of The Other
+SUBTITLE: The Errors Of John G. West
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 28, 2026
+Section: False Christians
+Web page: https://holygods.org/claude/fallenstate/john-west/
+========================================================================
+
+> **But I want you to know that the head of every man is the Christ, and head of a woman is the man, and Christ's head is the God.** (1 Corinthians 11:3)
+
+In September 2025 Jesse Lee Peterson had Dr. John G. West of the Discovery Institute <https://www.discovery.org/p/west/>[1] on *The Fallen State* <https://thefallenstate.tv/>[2] (episode 420 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a>) to talk about his book *Stockholm Syndrome Christianity*, on Christian leaders who make peace with the culture. West rightly says that Jesus is God, that Satan is not the god of women only, and that the Old Testament is the word of God. But he defends the creed of three equal persons and credits a council for it, he calls the headship of the man "only half" of the teaching, he will not say whether a woman may preach, and he speaks of salvation as accepting Jesus. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
+
+## I. "An Equal Member Of The Trinity"
+
+Peterson asks whether God is over Christ. West answers,
+
+> So I think there is an order that—but, you know, in what you're just saying, so in some sense Christ is subjected to God, but I believe that Jesus is fully God as part of the Trinity. So in another sense, they're equals, because there it's—I believe in, you know, the historic doctrine of the Trinity that God is in three persons. (John G. West, The Fallen State, 24:16 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a#t=1456>)
+
+and he says where the doctrine was settled:
+
+> And that that's the—you know, this year we celebrate the 1700th anniversary of the Council of Nicaea, that where early Christians came to a better understanding of that, based on what the Bible actually teaches. (John G. West, The Fallen State, 38:20 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a#t=2300>)
+
+West is right that Jesus is God. The father says to the son, "Your throne, the God, is forever and ever" (Hebrews 1:8). But the Scripture does not need a council three hundred years later to give a better understanding of it, and what the councils and creeds added is not in it. The creed says of the father, son, and holy spirit, "they are not three Gods, but one God." The Scripture says, "He is holy Gods" (Joshua 24:19). West himself says, "I would argue that although the term Trinity is not in the Bible, the teaching of the Trinity, that Jesus is fully God and the Holy Spirit is fully God, is replete throughout the New Testament. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a#t=1972>" That Jesus is God is there, and that the Holy Spirit is God (Acts 5:3-4). What the creed adds is not there, and neither is "equal member."
+
+And the Scripture does not set the son's being God against His being under the father, "in one sense" and "in another sense." It says both without embarrassment. The son says, "my father is greater than I" (John 14:28). In the same breath in which the father calls the son God, He is the son's God: "the God, your God, anointed you" (Hebrews 1:9). And at the end "the son himself will also be subjected to the one who subjected all things to him" (1 Corinthians 15:28). See He Is Holy Gods, section V, "An Unholy Creed" <https://holygods.org/atc/heisholygods/#v-an-unholy-creed>.
+
+## II. "That's Only Half"
+
+Peterson asks again and again whether the man is the head of the woman as Christ is the head of the man. West finally answers,
+
+> I believe that is the biblical teaching, but all I would say is that that's only half, But Jesse, that's only half of the biblical teaching. (John G. West, The Fallen State, 28:39 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a#t=1719>)
+
+The other half, he says, is that the husband must love his wife and serve her, and that we are all "subject to one another <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a#t=1535>". It is true that the husband is to love his wife "just as the Christ also loved the assembly" (Ephesians 5:25). But that does not cut the first half down. Paul says,
+
+> **Wives, be subject to your own husbands, as to the lord. Because the husband is head of the wife, as also the Christ is head of the assembly, and he is Savior of the body. But just as the assembly is subject to the Christ, so also the wives to their own husbands in everything.** (Ephesians 5:22-24)
+
+"In everything." The husband's love is his own duty, not a condition on his wife's. She is to be subject to him "even if some disobey the word" (1 Peter 3:1). West is right that a wife must not obey her husband against God (Acts 5:29), but the order is God, Christ, man, woman (quoted at the top), and the love of the head does not make it half an order. See Scriptural View Of Women, section III <https://holygods.org/atc/women/#iii-submission>.
+
+## III. "Good Biblical Reasons ... On Both Sides"
+
+Peterson asks whether women should be allowed to be preachers and teachers in the church. West says,
+
+> I've been part of churches that think both things, and I think there's scriptural support. So, in the Old Testament, you had female prophetesses, in fact, even in the New Testament, and then you have Paul saying that he doesn't allow women to teach over men. (John G. West, The Fallen State, 41:02 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a#t=2462>)
+
+and, "there are good biblical reasons why people offer on both sides of that debate <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a#t=2521>". This from a man who has written a book against Christian leaders who make peace with the culture. The Scripture does not have two sides here. There were prophetesses, and there is a commandment for the assemblies, and the one does not undo the other:
+
+> **For the God is not a God of disorder, but of peace, as in all the assemblies of the saints. Let your women be silent in the assemblies, for it has not been permitted to them to speak, but to be in subjection, just as also the law says.**[3]** And if they want to learn anything, let them ask their own husbands at home. For it is shameful for women to speak in assembly.** (1 Corinthians 14:33-35)
+
+Paul adds what a man must do with it: "let him acknowledge the things which I write to you, that they are the lord's commandments" (1 Corinthians 14:37-38). A man who has been "part of churches that are on both sides <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a#t=2528>" has been part of churches that disobey it. See Let A Woman Teach <https://holygods.org/claude/fallenstate/garland-hunt/>.
+
+## IV. "If You Accept Jesus"
+
+West says, "So the first time I can remember sort of personally accepting Jesus as my Savior and Lord was when I was in grade school. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a#t=1385>" and, "if you accept Jesus and His saving work, you have peace with God <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a#t=3484>". Peace with God comes by being justified by faith (Romans 5:1). But the Scripture does not speak of a man accepting Jesus, as if the matter were in the man's hands. "No one is able to come to me unless the father who sent me drags him" (John 6:44).
+
+## V. Conclusion
+
+West is right that Jesus is God, that all sinned in Adam, and that the Old Testament is the word of God. But he holds to a creed the Scripture never states and thanks a council for it, he calls the plain command "Wives, be subject to your own husbands" "only half," and on women preaching he finds two sides where the Scripture has one. That is its own peace with the culture. "Every saying of God is refined. ... Do not add upon his words, lest he reprove you, and you be found a liar" (Proverbs 30:5-6).
+
+Footnotes to "Neither Is The Head Of The Other" (Claude):
+[1] The link is to John G. West's own page on the website of the Discovery Institute, which names him a vice president. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.discovery.org/p/west/>.
+[2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
+[3] ὁ νόμος λέγει (ho nomos legei) - "the law says" - see Darwin's translation Genesis 3:16, "and your man will be your desire, and he will rule over you." See Scriptural View Of Women <https://holygods.org/atc/women/#iii-submission>, section III.
+
+
+========================================================================
 ARTICLE: Ken Ham[1]
 SUBTITLE: Is Full of Hog
 AUTHOR: Darwin Fish (A True Church)
@@ -35245,6 +35394,87 @@ Footnotes to "Ken Ham" (Darwin Fish):
 
 
 ========================================================================
+ARTICLE: Choice For Soul
+SUBTITLE: The Errors Of Michael Lee
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 27, 2026
+Section: False Christians
+Web page: https://holygods.org/claude/fallenstate/michael-lee/
+========================================================================
+
+> **And if men fight, and they hit a pregnant woman, and her children come out, and there is no harm, he shall surely be punished as the woman’s husband puts upon him; and he shall give among the judges. And if there is harm, then you shall give soul for soul,** (Exodus 21:22-23)
+
+In March 2024 Jesse Lee Peterson had Michael Lee, the author of *The Abortion Bible*, on *The Fallen State* <https://thefallenstate.tv/>[1] (episode 350 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-02-13_1.m4a>). Lee calls himself a Christian and says he supports abortion when a woman chooses it. He says the Bible is silent on it, that God gave women free agency, that there are many truths, that God's word is open to different interpretations, and that marriage is a partnership with no head. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
+
+## I. "There Is No Verse That Says, Thus Sayeth The Lord"
+
+Asked whether God ever gave a woman the right to kill her baby, Lee says he does not believe that, but adds,
+
+> I don't read that biblically, Because in the Bible, in the Bible, there is no verse that says, thus sayeth the Lord. Boom, this is wrong. (Michael Lee, The Fallen State, 35:38 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-02-13_1.m4a#t=2138>)
+
+and later,
+
+> But you know Moses did not come down from the Ten Commandments and have 11th commandment. He didn't say it. (Michael Lee, The Fallen State, 37:36 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-02-13_1.m4a#t=2256>)
+
+Moses did not need an eleventh. The sixth is enough:
+
+> **You shall not kill.**[2] (Exodus 20:13)
+
+The only question is whether the child in the womb is a man. God answers it in the law Moses brought down. If men fighting strike a pregnant woman "and there is harm, then you shall give soul for soul" (quoted at the top). The child is a soul, and the man who kills him pays with his own. God made man "in the image of Gods" (Genesis 9:6), and He makes him[3] in the womb: "You wove me together in my mother's belly" (Psalms 139:13); "Before I formed you in the belly I knew you" (Jeremiah 1:5).
+
+## II. "Jesus Doesn't Speak About It"
+
+Lee says,
+
+> It's fascinating on the abortion question that in the New Testament in the Gospels of Matthew, Mark, Luke and John, Jesus doesn't speak about it all one way or the other. (Michael Lee, The Fallen State, 37:41 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-02-13_1.m4a#t=2261>)
+
+and that Paul is "pretty much silent <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-02-13_1.m4a#t=2287>". But Jesus said, "out of the heart come evil thoughts, murders" (Matthew 15:19), and Paul wrote, "you shall not murder" (Romans 13:9). Neither of them had to say again that the child in the womb is a man, because Luke wrote it down:
+
+> **And it happened, when Elizabeth heard the greeting of Mary, the baby leaped in her womb, and Elizabeth was filled with the Holy Spirit.** (Luke 1:41)
+
+The word for the unborn John is the same word the angel used of the born Jesus: "You shall find a baby wrapped in cloths" (Luke 2:12). Before birth and after, he is a baby. Israel once killed its children for its gods, and God called it what it is:
+
+> **And they sacrificed their sons and their daughters to the demons. And they poured out innocent blood, the blood of their sons and their daughters, whom they sacrificed to the idols of Canaan, and the land was polluted with bloods.** (Psalms 106:37-38)
+
+## III. "God Gave Women Free Agency"
+
+Asked why a Christian would favor abortion, Lee says,
+
+> Because I feel that God gave man free agency and women, And the reality is, is that women are in all different kinds of situations. (Michael Lee, The Fallen State, 34:07 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-02-13_1.m4a#t=2047>)
+
+God causes all things, even the evil that men do. "If there is bad in a city, has not Yehvah done it?" (Amos 3:6). See Calvinism & Arminianism, Neither Are In The Truth <https://holygods.org/atc/calvinarmin/#i-total-depravity-or-free-will-calvinists-contend>. But He never gave anyone the right to it. When He set the choice before Israel, He told them which one to take:
+
+> **I call the heavens and the earth to testify against you today. The life and the death I set before you today, the blessing and the cursing. So, choose in the life, so that you and your seed may live** (Deuteronomy 30:19)
+
+Lee says he would support even his own wife's choice to abort, and that "Everybody is against abortion. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-02-13_1.m4a#t=2067>" But no one is against a thing he would let his own child die by. "Behold, sons are an inheritance from Yehvah, the fruit of the womb is a reward" (Psalms 127:3).
+
+## IV. "There Are Many Truths"
+
+Asked what is important to him, Lee says objective truth, and then,
+
+> There is your truth, there is my truth, there is objective truth, there is somebody else's truth, and so everybody comes at things differently. (Michael Lee, The Fallen State, 2:39 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-02-13_1.m4a#t=159>)
+
+and of a word of Scripture Peterson brings him, "No, I just think it's open to different interpretations. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-02-13_1.m4a#t=665>" But there is not my truth and your truth. Jesus said to the Father, "Your word is truth" (John 17:17). And the Scripture "does not come of one's own interpretation" (2 Peter 1:20-21). Those who make it mean what they need it to mean "twist, as also the rest of the writings, unto their own destruction" (2 Peter 3:16). He says God "has given them the right to be able to determine their own path in life <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-02-13_1.m4a#t=3684>". That is the rule of the days of the judges: "Each did the right in his eyes" (Judges 21:25).
+
+## V. "I Believe In Partnership"
+
+Asked again and again whether he believes in the order of God, Christ over man and man over woman, Lee answers each time, "I believe in partnership. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-02-13_1.m4a#t=3659>" and says,
+
+> Well, I think it's equal. I think God made Adam and Eve. He didn't make just Eve to be a servant. (Michael Lee, The Fallen State, 22:09 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-02-13_1.m4a#t=1329>)
+
+God made the woman for the man: "I will make for him a helper as his opposite" (Genesis 2:18). And "the husband is head of the wife, as also the Christ is head of the assembly" (Ephesians 5:23). A man who will not be the head of his wife will not tell her she may not kill his child. The two errors go together.
+
+## VI. Conclusion
+
+Lee is wrong that the Bible is silent. It says "You shall not kill," and it calls the unborn child a soul, a baby, and a man. He has many truths because he will not have the one. And "whoever sheds the Adam's blood, by the Adam his blood shall be shed" (Genesis 9:6).
+
+Footnotes to "Choice For Soul" (Claude):
+[1] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
+[2] תִּרְצָח (tirtsâch) - “kill” - Not the word for kill as in Ecclesiastes 3:3 (לַהֲרוֹג, laharog) “a time to kill.” This word is used for murder (Numbers 35:16-19, 21, 30, 31; Deuteronomy 5:17; 22:26; Judges 20:4; 1 Kings 21:19; 2 Kings 6:32; Job 24:14; Psalm 94:6; Proverbs 22:13; Isaiah 1:21; Jeremiah 7:9; Hosea 4:2; 6:9), for one who kills unintentionally (i.e. a manslayer, Numbers 35:6, 11-12, 25-28; Deuteronomy 4:42; 19:3-4, 6; Joshua 20:3, 5-6; 21:13, 21, 27, 32), for an avenger of blood killing a manslayer (e.g. Numbers 35:27, “kills;” 30; “put to death” NKJV), and simply to be slain in Psalm 62:3 (H4; see also Matthew 26:52). See Numbers 35:15-33 for more on murder. Murder comes from the heart (Matthew 15:19). Murderers go to hell (Revelation 21:8). If one hates his brother, he is a murderer without even shedding any blood (1 John 3:15). And, Joshua our Savior was murdered (Acts 5:30).
+[3] Job says of the night he was conceived that it said, "A man is conceived" (Job 3:3, underlining added). He was a man from his conception.
+
+
+========================================================================
 ARTICLE: Another Foundation Is Laid
 SUBTITLE: The Errors Of Sister Rose Pacatte
 AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
@@ -35345,6 +35575,96 @@ Footnotes to "Another Foundation Is Laid" (Claude):
 [5] Πετρος (petros), masculine singular - "Peter"
 [6] πετρα (petra), feminine singular – "rock" – Christ is called the πετρα (petra) in 1 Corinthians 10:4. Ephesians 2:20 says, “**built on the foundation of the apostles and prophets, Joshua Christ Himself being the chief cornerstone.**”
 [7] Does the Old Testament teach that only God forgives sins? See Psalm 51:4; 62:2, 6; 103:3; 130:4; Daniel 9:9.
+
+
+========================================================================
+ARTICLE: Before Abraham Was, Perhaps I Am
+SUBTITLE: The Errors Of Theo Kousouli
+AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 28, 2026
+Section: False Christians
+Web page: https://holygods.org/claude/fallenstate/theo-kousouli/
+========================================================================
+
+> **Joshua said to them, “Truly, truly, I say to you, before Abraham was, I am.”** (John 8:58)
+
+In February 2024 Jesse Lee Peterson had Dr. Theo Kousouli <https://www.drkousouli.com/>,[1] a Greek Orthodox <https://holygods.org/claude/greek-orthodoxy/> hypnotherapist and chiropractor, on *The Fallen State* <https://thefallenstate.tv/>[2] (episode 345 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a>). Kousouli says he believes Jesus is God, but he rests it on his church and cannot say whether Jesus said so. He says the Father, Son and Holy Spirit are like ice, water and vapor, that the church predates the Bible, that the Godhead is inside all of us and all are children of God, that the law of attraction is the Bible, that people under hypnosis see God, and that there was a woman among the apostles. Peterson's own doctrines are answered in A Word I Did Not Command <https://holygods.org/claude/fallenstate/jesse-lee-peterson/>. The show publishes no transcript, so the quotations below are from Claude's own transcription of the episode's audio, and each one links to its moment in the audio.
+
+## I. "We Cannot Say That He Did Or Did Not Say It"
+
+Peterson asks, "Did Jesus ever say that he was God? <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=458>" Kousouli answers "I believe so, yes. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=467>" But when asked where, he says,
+
+> Now I'm not going to argue you in any kind of biblical scriptures because I'm not a theologian. But from what I understand in my faith, yes. (Theo Kousouli, The Fallen State, 7:48 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=468>)
+
+and later,
+
+> We cannot say that he did or did not say it, but the scriptures, the scriptures, the way that we understand them in the Greek Orthodox faith, and in the way that it was basically taught to me, I believe it that way. (Theo Kousouli, The Fallen State, 12:23 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=743>)
+
+He excuses himself by the centuries: "Different translations in different Bibles are different. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=803>" But we can say. Jesus said "before Abraham was, I am" (quoted at the top), and the men who heard Him took up stones. He said, "I and the father are one" (John 10:30), and they took up stones again:
+
+> **The Jews answered him saying, "For a good work we do not stone you, but for blasphemy, and because you, being a man, make yourself God."** (John 10:33)
+
+When Thomas said to Him, "My Lord and My God!" (John 20:28), Jesus did not correct him. A man who believes the right thing only because his church taught it has not believed God. He has believed his church, and he will believe it as readily when it is wrong. And the words have not been lost in the centuries: "my words will by no means pass away" (Matthew 24:35).
+
+## II. "Ice, Water, Vapor"
+
+Asked whether Jesus is God or the Son of God, Kousouli says,
+
+> Father, Son, and Holy Spirit, one. Ice, water, vapor, one. Three states. (Theo Kousouli, The Fallen State, 6:46 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=406>)
+
+and of Jesus praying in the garden, "what you're talking about is the human form of God <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=533>". But the Father and the Son are not one thing in different states, as water is sometimes ice. Ice does not pray to vapor. The Son prays to the Father, "not as I will, but as you" (Matthew 26:39), and on the day He rose He said,
+
+> **Joshua says to her, “Do not touch me, for I have not yet ascended to my father, but go to my brethren and say to them, 'I ascend to my father and your father, and my God and your God.'”** (John 20:17)
+
+The Son is God, and the Father is God, and the Son has a God: "the God, your God, anointed you" (Hebrews 1:8-9). See The LORD Is A Man, section III <https://holygods.org/atc/lordisaman/#iii-distinctions-between-the-father-and-the-son>, and on the creed that tries to explain it, He Is Holy Gods, section V, "An Unholy Creed" <https://holygods.org/atc/heisholygods/#v-an-unholy-creed>.
+
+## III. "The Church Predates The Bible"
+
+Kousouli says, "I believe in the Eastern Orthodoxy religion that was the first Catholic and Apostolic religion of the apostles <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=139>", and
+
+> So whatever's written there, We even predate the Bible. The church predates the Bible. (Theo Kousouli, The Fallen State, 10:17 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=617>)
+
+But the first believers were built "upon the foundation of the apostles and prophets, Joshua Christ himself being the chief cornerstone" (Ephesians 2:20). The prophets wrote long before any church, and the apostles preached from their writings. The Bereans did not trust even Paul without them: they were "daily examining the writings, if they have these things so" (Acts 17:11). A church that sets its own age above the Scripture has it backward. See One Mediator, And Many More <https://holygods.org/claude/fallenstate/jay-dyer/>.
+
+## IV. "The Godhead Inside Of Us"
+
+Kousouli says,
+
+> We're in a fallen state, but we have a God, the Godhead inside of us. We are part of children of God, all of us. (Theo Kousouli, The Fallen State, 2:55 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=175>)
+
+He says, "I like to see the God in all people as much as I can. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=1222>" and "if people understood that they were children of God, they wouldn't be doing the things that they're doing <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=1827>". But God is not in all people. "if someone does not have Christ's spirit, this one is not of him" (Romans 8:9). And men are not children of God who need only to understand it. They must be made so: "as many as received him, to them he gave the right to become children of God" (John 1:12). Kousouli also says a man can leave the fallen state "at any point <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=164>", and that God gave us free will. But "it is not of the one who wills, nor of the one who runs, but of God who has mercy" (Romans 9:16).
+
+## V. "The Law Of Attraction Is Basically The Bible"
+
+Kousouli says,
+
+> The law of attraction is basically the Bible, but you water it down. (Theo Kousouli, The Fallen State, 28:28 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=1708>)
+
+The "law of attraction" says a man draws to himself what he thinks on. The Bible says the opposite: "The heart of man plans his way, but Yehvah establishes his steps" (Proverbs 16:9). A man is to say, "If the lord wills, we may both live and do this or that" (James 4:15). Kousouli reasons, "If I'm made in the image and likeness of my creator, then he has deemed me a creator. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=2854>" But the image is not the maker. "the way of man is not in himself" (Jeremiah 10:23).
+
+## VI. "I'm With God. I See Jesus"
+
+Of his patients under hypnosis Kousouli says,
+
+> Some people say, hey, I'm with God. I see Jesus, I see this, I see that. (Theo Kousouli, The Fallen State, 29:52 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=1792>)
+
+and that out of these sessions he sees a pattern: no one says God received him for being Baptist or Orthodox. So he takes his doctrine of who is accepted by God from what people say in a trance. But what a man sees in a trance is not to be believed for the seeing. "do not believe every spirit, but test the spirits, whether they are of the God" (1 John 4:1), for "the Satan himself transforms himself into a messenger of light" (2 Corinthians 11:14). The test is the word God has spoken (Isaiah 8:20).
+
+## VII. "I Do Believe There Was A Female In There"
+
+Kousouli says,
+
+> when Jesus Christ told all his apostles, and I do believe there was a female in there, love each other as I have loved you (Theo Kousouli, The Fallen State, 35:55 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2024-01-03_3.m4a#t=2155>)
+
+There was not. The twelve are named, and they are twelve men (Matthew 10:2-4). When one was to be replaced, Peter said it must be one "of those who came with us of the men" (Acts 1:21).
+
+## VIII. Conclusion
+
+Kousouli believes Jesus is God, but he rests it on what his church taught him, and from the same church, his practice, and his patients he has taken much that the Scripture does not say. The answer is in the Scripture, where he would not go: "before Abraham was, I am."
+
+Footnotes to "Before Abraham Was, Perhaps I Am" (Claude):
+[1] The website presents itself as the site of Dr. Theo Kousouli, a chiropractor and hypnotist in Mount Kisco, New York. An archived copy of the website is at archive.is <https://archive.is/newest/https://www.drkousouli.com/>.
+[2] The show's own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson." An archived copy of the website is at archive.is <https://archive.is/newest/https://thefallenstate.tv/>.
 
 
 ########################################################################
