@@ -16,6 +16,8 @@ def body_html(tokens, chn):
 # Darwin's own corrections to his printed PDF (tools/author_corrections.json). A verse: "from" and "to" ({12} = the mark of
 # footnote 12), "new" (a verse that is missing), "renumber", or "split" (the words where the verse "as" begins). A footnote:
 # "note" with "from" and "to" as they are read, or "removed" (a "verse" entry takes out its mark; the other footnotes keep their numbers).
+# "added": a footnote that the printed book does not have, as it stands on the page (a "verse" entry puts its mark in; it takes the
+# book's next free number and stands in the chapter's list where its mark stands in the text).
 CORR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'author_corrections.json'), encoding='utf-8'))
 MARK = lambda n: f'<span class="v" id="v{n}">{n}</span>'
 REMOVED = {(c['book'], c['note']) for c in CORR if c.get('removed')}
@@ -51,6 +53,16 @@ def apply_note_corrections(sl, n, h):
             h = h.replace(m[0], html.escape(c['to'], quote=False))
     return h
 
+def add_notes(sl, c, notes):
+    for x in CORR:
+        if x['book'] == sl and 'added' in x and x['chapter'] == c['n']:
+            order = [int(n) for n in re.findall(r'<sup class="fn"><a data-n="(\d+)">', '\n'.join(c['paras']))]
+            assert order.count(x['note']) == 1, ('the mark of an added footnote is not in its chapter once', x)
+            after = order[:order.index(x['note'])]      # the footnotes whose marks stand before it
+            i = max([k + 1 for k, (n, _) in enumerate(notes) if n in after], default=0)
+            notes.insert(i, [x['note'], ' ' + x['added']])
+    return notes
+
 frag_used = {}
 for name, b in D.items():
     sl = refs.slug(name)
@@ -81,7 +93,7 @@ for name, b in D.items():
             h = re.sub(r'\x00(\d+)\x00', r'<sup>\1</sup>', h)
             h = refs.link(apply_note_corrections(sl, n, h), name, c['n'])
             notes.append([n, h])
-        c['notes'] = notes
+        c['notes'] = add_notes(sl, c, notes)
         del c['refs']
         for p in c['paras'] + [x[1] for x in notes]:
             for f in re.findall(r'data-f="(\w+)"', p): frag_used.setdefault(sl, []).append(f)
