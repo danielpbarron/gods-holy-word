@@ -129,7 +129,7 @@ add a line with the person who suggested it, with `class="other"` when that is n
 ## Scripture read aloud, the plan (`voices/`)
 
 An unlisted page for the believers Daniel wants to ask before anything is recorded (Daniel 2026-12-29): what the recording is to be,
-what he has chosen so far, and passages to read for the three things that are still open. Nothing links to it, and it is not in the
+what he has chosen so far, and passages to read for the things that are still open. Nothing links to it, and it is not in the
 sitemap or the search; it has a link preview, because he sends the address by hand. Its words and passages are in the project's
 `speakers/work/examples/` folder: `python3 build_site.py <this folder>` there writes `docs/voices/index.html` again, then
 `tools/cachebust.py` and `tools/link_previews.py --only voices` as always.
