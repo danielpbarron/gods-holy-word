@@ -192,7 +192,7 @@ P('This is the opposite of what God tells those who know Him to do. "And on some
 H('XI', 'Conclusion')
 P('There are many religions and many prophets, and Malcolm Collins has made room for the ones that he admires. Elijah stood before people who wanted to have room for two, and said, "Until when will you falter over the two opinions? If Yehvah is the Gods, go after him. If the Baal, go after him" (1 Kings 18:21). God does not share: "my glory I will not give to another" (Isaiah 42:8).')
 Q(S('1 Timothy 2:5-6'))
-P('There is one mediator, and He gave Himself for all, for the Jew and the Arab and the Mormon, and for the Collinses too. He said to the most religious people in the world, who had Moses and kept what their fathers had handed down, "if you do not believe that I am, you will die in your sins" (John 8:24). And He said,')
+P('There is one mediator, and He gave Himself for all, for the Jew and the Arab and the Mormon, and for the Collinses too. He said to the Jews, who had Moses and kept what their fathers had handed down, "if you do not believe that I am, you will die in your sins" (John 8:24). And He said,')
 Q(S('John 10:7-9', keep=['Joshua speaks in the context', 'The sheep of the past', 'That door is truth']))
 P('The door is open to everyone. See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
