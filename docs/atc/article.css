@@ -1,7 +1,6 @@
 .art .body p.endnote a.n{font-family:var(--ui);font-size:14px;font-weight:600;color:var(--acc2);margin-right:4px;text-decoration:none}
 .art .notes li:target,.art .body p.endnote:target,.art .body sup.fn a:target{background:var(--hi);border-radius:4px}
 .art .body sup.fn a{text-decoration:none}
-.art .body p.endnote,.art .notes li,.art .body sup.fn a{scroll-margin-top:72px}
 .art .notes li>div>:first-child{margin-top:0}.art .notes li>div>:last-child{margin-bottom:0}.art .notes{font-size:16px;text-align:left}.art .body .notes .c,.art .body .notes p,.pop .c{text-align:left}.art .body .notes ol{padding:0;margin:0}.pop p{margin:0 0 8px}.pop p:last-child{margin:0}.pop blockquote{margin:0 0 8px 12px}.art .notes li>div p{margin:0 0 8px}
 .art .notes li>a.n{text-decoration:none}
 .art .body{font-size:18px;line-height:1.6;overflow-wrap:break-word} /* long web addresses wrap on phones */
@@ -44,7 +43,6 @@
 .art .body hr{border:0;border-top:1px solid var(--rule);margin:24px 0}
 .art .body sup{font-size:12px;line-height:0}
 .toc{font-size:15px;line-height:1.9}
-.art .body [id]{scroll-margin-top:72px}
 .list{columns:2 300px;column-gap:32px;padding:0;list-style:none}
 .list li{break-inside:avoid;margin:0 0 6px}
 .list small{color:var(--mute)}

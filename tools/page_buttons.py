@@ -1,11 +1,13 @@
 # The row of icon buttons above a page's title (Daniel 2026-12-23): bookmark, copy link, and, where the page has them, show or
-# hide verse numbers and footnote markers; on a chapter page also the Hebrew or Greek beside the English (docs/orig.js runs it). Every page with a title gets it except the home, welcome, search and 404 pages and
-# the exact copies of Darwin's files (tools/exact.py). docs/pagebar.js runs the last two buttons and carries the row into the
-# title bar when the page is scrolled; docs/mine.js runs the first two. The icons that look like text are drawn by style.css,
-# so the row adds no words to the page. The way back stands in the row too, left of the icons, from the start, and stays in the bar
-# with them: "English / Proverbs 3" on a chapter, "English / Proverbs" on a book, "Articles / <its title>" on an article (Daniel 2026-12-23 and
-# 2026-12-24). Safe to run again. Run by tools/cachebust.py and tools/claude_articles/common.py; tools/pages.py runs before it and
-# writes its pages without the row.
+# hide verse numbers and footnote markers; on a chapter page also the Hebrew or Greek beside the English (docs/orig.js runs
+# it); last, always in the same place, the magnifying glass that opens the search box over the row (Daniel 2026-12-29;
+# docs/find.js, the box itself is form() in tools/searchbox.py). Every page with a title gets the row except the home,
+# welcome, search and 404 pages and the exact copies of Darwin's files (tools/exact.py). docs/pagebar.js runs the verse
+# number and footnote buttons, and takes the row out of view and back as the page is scrolled; docs/mine.js runs the first two.
+# The icons that look like text are drawn by style.css. The way back stands in the row too, left of the icons, from the
+# start: "English / Proverbs 3" on a chapter, "English / Proverbs" on a book, "Articles / <its title>" on an article
+# (Daniel 2026-12-23 and 2026-12-24). Safe to run again. Run by tools/cachebust.py and tools/claude_articles/common.py;
+# tools/pages.py runs before it and writes its pages without the row.
 import glob, os, re
 import exact
 
@@ -29,7 +31,8 @@ MINE = re.compile(r'<script src="((?:\.\./)*)mine\.js')
 # the labels on the pages of another language (tools/spanish.py)
 SPANISH = {'This page': 'Esta página', 'Bookmark this page': 'Marcar esta página', 'Copy link': 'Copiar el enlace', 'Verse numbers': 'Números de versículo',
            'Footnote markers': 'Marcas de las notas', 'Greek': 'Griego', 'Hebrew': 'Hebreo', 'Aramaic': 'Arameo', 'Hebrew and Aramaic': 'Hebreo y arameo',
-           '{} beside the English': '{} junto al español'}
+           '{} beside the English': '{} junto al español', 'Search': 'Buscar', 'Close search': 'Cerrar la búsqueda',
+           'Search, or Joshua 24:19': 'Buscar', 'Search this page, Scripture and the articles': 'Buscar en esta página, o en todo el sitio en inglés'}
 
 
 def button(cls, name, icon='', pref=''):
@@ -58,11 +61,20 @@ def path(html, root):
     return f'<p class="path"><a href="{root}atc/articles/">Articles</a>{here}</p>'
 
 
-def row(verses, notes, crumb='', orig='', say=lambda s: s):
-    return (f'<div class="pagerow toggles">{crumb}<div class="pagebtns" role="group" aria-label="{say("This page")}">'
+def row(root, verses, notes, crumb='', orig='', say=lambda s: s):
+    import searchbox
+    box = searchbox.form(root, 'Search this page, Scripture and the articles', say=say)
+    # ROW finds the row again by its end, two closing divs: nothing inside it may end like that
+    return (f'<div class="pagerow toggles">{crumb}{box}<div class="pagebtns" role="group" aria-label="{say("This page")}">'
             + button('pb-mark', say('Bookmark this page'), MARK) + button('pb-link', say('Copy link'), LINK)
             + (button('pb-v', say('Verse numbers'), '<i></i>', 'v') if verses else '')
-            + (button('pb-fn', say('Footnote markers'), '<i></i>', 'fn') if notes else '') + orig + '</div></div>')
+            + (button('pb-fn', say('Footnote markers'), '<i></i>', 'fn') if notes else '') + orig
+            + button('pb-find', say('Search'), searchbox.FIND) + '</div></div>')
+
+
+def has_row(html):
+    """whether add() gives this page the row"""
+    return bool(ROW.search(html) or MINE.search(html) and TITLE.search(html))
 
 
 def add(html, listing=False):
@@ -76,11 +88,11 @@ def add(html, listing=False):
     def put(t):
         if '<div class="read art">' in t[1] and not listing:   # its byline (p.crumbs) comes after the row
             div = re.match(r'<div[^>]*>\s*', t[1])[0]
-            return div + row(verses, notes, path(html, m[1]), say=say) + t[1][len(div):] + t[2]
+            return div + row(m[1], verses, notes, path(html, m[1]), say=say) + t[1][len(div):] + t[2]
         crumb = CRUMB.search(t[1])
         if crumb:
-            return t[1].replace(crumb[0], '') + row(verses, notes, crumb[0], orig, say) + t[2]
-        return t[1] + row(verses, notes, say=say) + t[2]
+            return t[1].replace(crumb[0], '') + row(m[1], verses, notes, crumb[0], orig, say) + t[2]
+        return t[1] + row(m[1], verses, notes, say=say) + t[2]
     html = TITLE.sub(put, html, count=1)
     if (verses or notes) and SETTINGS not in html:
         html = html.replace('<title>', SETTINGS + '<title>', 1)
@@ -89,9 +101,10 @@ def add(html, listing=False):
     if orig and 'orig.js' not in html:
         m = MINE.search(html)
         html = html[:m.start()] + f'<script src="{m[1]}orig.js"></script>\n' + html[m.start():]
-    if 'pagebar.js' not in html:
-        m = MINE.search(html)
-        html = html[:m.start()] + f'<script src="{m[1]}pagebar.js"></script>\n' + html[m.start():]
+    for js in ('pagebar.js', 'find.js'):
+        if js not in html:
+            m = MINE.search(html)
+            html = html[:m.start()] + f'<script src="{m[1]}{js}"></script>\n' + html[m.start():]
     return html
 
 

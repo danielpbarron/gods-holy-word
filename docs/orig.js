@@ -277,15 +277,16 @@ function about(t) {      // the box for a word, without its place
   });
   return b;
 }
+const BAR = 50;      // the row of icons at the top of the screen (41), and some air
 function place(t, move) {
   const q = t.getBoundingClientRect(), smooth = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
   if (innerWidth >= 720) {
-    const W = box.offsetWidth, H = box.offsetHeight, up = q.bottom + H + 14 > innerHeight && q.top - H - 10 > 110;
+    const W = box.offsetWidth, H = box.offsetHeight, up = q.bottom + H + 14 > innerHeight && q.top - H - 10 > BAR;
     box.style.left = Math.max(8, Math.min(scrollX + q.left + q.width / 2 - W / 2, scrollX + page.clientWidth - W - 8)) + 'px';
     box.style.top = scrollY + (up ? q.top - H - 10 : q.bottom + 10) + 'px';
-    const low = q.bottom + 10 + H + 10 - innerHeight; if (move && !up && low > 0) scrollBy({top: Math.min(low, q.top - 110), behavior: smooth});      // the whole box in view, if the window is tall enough
-  } else if (move) {      // on a phone: the word and the one it belongs to above the box, below the bars
-    const at = [t, ...t.closest('.pr').querySelectorAll('.hit')].map(x => x.getBoundingClientRect()), low = Math.max(...at.map(x => x.bottom)) + 14 - box.getBoundingClientRect().top, high = Math.min(...at.map(x => x.top)) - 108;
+    const low = q.bottom + 10 + H + 10 - innerHeight; if (move && !up && low > 0) scrollBy({top: Math.min(low, q.top - BAR), behavior: smooth});      // the whole box in view, if the window is tall enough
+  } else if (move) {      // on a phone: the word and the one it belongs to above the box, below the row of icons
+    const at = [t, ...t.closest('.pr').querySelectorAll('.hit')].map(x => x.getBoundingClientRect()), low = Math.max(...at.map(x => x.bottom)) + 14 - box.getBoundingClientRect().top, high = Math.min(...at.map(x => x.top)) - BAR;
     const by = low > 0 ? Math.min(low, high) : high < 0 ? high : 0; if (by) scrollBy({top: by, behavior: smooth});
   }
 }

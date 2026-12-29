@@ -1,11 +1,14 @@
 // The words that the page scripts show, in Spanish. The Spanish pages (holygods.org/espanol/, tools/spanish.py) load this
-// file before the others; app.js, mine.js, orig.js and pagebar.js ask it for each English phrase and keep the English
+// file before the others; app.js, find.js, mine.js, orig.js and pagebar.js ask it for each English phrase and keep the English
 // where it has none. {0} and {1} stand for what a script puts into a phrase.
 window.GHW_T = {
   // app.js: footnote popovers
   'Show in notes': 'Ver en las notas',
   // pagebar.js
   'Back to the top': 'Volver arriba',
+  // find.js: the search box
+  '{0} of {1}': '{0} de {1}', 'Previous match': 'Resultado anterior', 'Next match': 'Resultado siguiente', 'Matches on this page': 'Resultados en esta página',
+  'Not on this page. Press Search for the whole site.': 'No está en esta página. Pulsa Buscar para buscar en todo el sitio (en inglés).',
   // mine.js: highlights, notes and bookmarks
   'Yellow': 'Amarillo', 'Pink': 'Rosa', 'Blue': 'Azul', 'Orange': 'Naranja',
   'Highlight {0}': 'Resaltar en {0}',

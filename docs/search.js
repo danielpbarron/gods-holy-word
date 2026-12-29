@@ -1,4 +1,4 @@
-// The search page, search/?q=... (Daniel 2026-12-19): the box in every page's header opens it. Every word typed must appear, whole
+// The search page, search/?q=... (Daniel 2026-12-19): the search box of every page opens it. Every word typed must appear, whole
 // or partial, in any order, in Scripture and in the articles, like Bible Gateway. A reference ("John 3:16") never gets
 // here: refs.js, loaded first, goes to the passage. Words with a book or chapter ("faith in hebrews 11"; GHW.scope in
 // refs.js) are searched in that place only, without the articles (Daniel 2026-12-27).
@@ -340,7 +340,7 @@ function find(q) {
   if (q !== asked()) history.pushState(null, '', '?q=' + encodeURIComponent(q));
   show();
 }
-document.querySelector('header.top form').addEventListener('submit', e => { e.preventDefault(); find(document.getElementById('q').value); });
+document.querySelector('.sf').addEventListener('submit', e => { e.preventDefault(); find(document.getElementById('q').value); });
 app.addEventListener('click', e => {
   const a = e.target.closest('.spell a, .wide a, .tip a'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault(); find(new URLSearchParams(a.search).get('q'));

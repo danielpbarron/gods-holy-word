@@ -433,8 +433,8 @@
     el.style.top = (window.scrollY + (below ? rect.bottom + 10 : rect.top - 10 - h)) + 'px';
   }
   // Phones and tablets show their own copy menu right beside the selected words (above or below them), over the
-  // page, so there the bar keeps away from the words: at the bottom of the screen, or under the header when the
-  // selection ends down there (Daniel 2026-12-22).
+  // page, so there the bar keeps away from the words: at the bottom of the screen, or at the top, under the row of icons
+  // if that is in view, when the selection ends down there (Daniel 2026-12-22).
   let touch = matchMedia('(pointer: coarse)').matches;
   function dock() {
     const s = getSelection(); if (!bar || !s.rangeCount || s.isCollapsed) return;
@@ -442,9 +442,10 @@
     bar.classList.add('dock');
     const vv = window.visualViewport || {offsetTop: 0, offsetLeft: 0, width: innerWidth, height: innerHeight};
     const rects = s.getRangeAt(0).getClientRects(); if (!rects.length) return;
-    const h = bar.offsetHeight, head = document.querySelector('.pagerow.on') || document.querySelector('header.top');
+    const h = bar.offsetHeight, row = document.querySelector('.pagerow.on'), head = document.querySelector('header.top');
     const start = rects[0].top, end = rects[rects.length - 1].bottom;
-    const top = Math.max(vv.offsetTop, head ? head.getBoundingClientRect().bottom : 0) + 8;
+    // (the row's height, not where it is this moment: it may still be sliding in)
+    const top = Math.max(vv.offsetTop, row ? (row.classList.contains('away') ? 0 : row.offsetHeight) : head ? head.getBoundingClientRect().bottom : 0) + 8;
     const bottom = vv.offsetTop + vv.height - h - 14;
     const MENU = 80, HANDLE = 24; // room for the phone's menu above the words, and for the drag handle below them
     const up = end + HANDLE > bottom && start - MENU > top + h;
@@ -1091,7 +1092,7 @@ mark.mine-flash,.mine-bm.mine-flash{animation:mineflash 1.6s ease-out}
 .mine-home q{font:15px/1.5 var(--text);color:var(--mute)}.mine-home li .nt{white-space:pre-wrap;font-style:italic}
 .mine-home li .btn{flex:none;min-height:40px;margin:8px 0 8px 8px;font-size:15px}.mine-home p.msg{margin:12px 0 0;text-align:center}
 .mine-home .dt{font-size:12px;color:var(--mute)}.mine-home li .x{margin:6px 0 0 4px}
-.mine-home .qs{list-style:none;margin:14px 0 0;padding:0}.mine-home .qs li{display:block;padding:18px 0 14px;scroll-margin-top:64px}
+.mine-home .qs{list-style:none;margin:14px 0 0;padding:0}.mine-home .qs li{display:block;padding:18px 0 14px}
 .mine-home .qs h3{margin:0;font:600 18px/1.3 var(--ui)}.mine-home .qs .no{color:var(--mute)}
 .mine-home .qs q{display:block;margin:8px 0 0;padding-left:12px;border-left:3px solid var(--rule);quotes:none;font:17px/1.5 var(--text);color:var(--ink)}
 .mine-home .qs li .nt{margin:10px 0 0;font-style:normal;font-size:17px;overflow-wrap:anywhere}

@@ -33,11 +33,11 @@ import hostmove
 print('pages with host redirect updated:', hostmove.apply_all())
 import home_icon
 print('pages with the icon added:', home_icon.apply_all())
-import searchbox
-print('pages with search box updated:', searchbox.apply_all())
-import search_index
 import minebox
 print('pages with My Notes script added:', minebox.apply_all())
+import searchbox
+print('pages with the header updated:', searchbox.apply_all())
+import search_index
 import play_clips
 print('quotes with a play button:', play_clips.apply_all())
 import orig
