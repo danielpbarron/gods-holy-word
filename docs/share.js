@@ -91,9 +91,10 @@
     })();
   }
 })();
-// iPhone (Daniel 2026-12-20): typing in the header search box on a scrolled-down page nudged the page up about half a
-// line per letter. The box sits in the sticky header, and the phone's browser keeps "scrolling it into view" on each
-// keystroke although it is already in view. Undo such small scrolls that come right after a keystroke.
+// iPhone (Daniel 2026-12-20): typing in the search box on a scrolled-down page nudged the page up about half a line per
+// letter. The box sits in a bar stuck to the top of the screen, and the phone's browser keeps "scrolling it into view" on each
+// keystroke although it is already in view. Undo such small scrolls that come right after a keystroke. When find.js itself
+// takes the page to a place it says so ("moved"; detail: the page is still on its way there).
 (() => {
   const q = document.getElementById('q'); if (!q) return;
   let y = null, until = 0;
@@ -101,8 +102,9 @@
   q.addEventListener('beforeinput', mark);
   q.addEventListener('keydown', mark);
   q.addEventListener('pointerdown', mark); // tapping into the box did the same once
+  q.addEventListener('moved', e => { if (e.detail) y = null; else mark(); });
   q.addEventListener('blur', () => { y = null; });
   addEventListener('scroll', () => {
-    if (y !== null && Date.now() < until && (document.activeElement === q || Date.now() < until) && scrollY !== y && Math.abs(scrollY - y) < 120) scrollTo(scrollX, y);
+    if (y !== null && Date.now() < until && scrollY !== y && Math.abs(scrollY - y) < 120) scrollTo(scrollX, y);
   }, {passive: true});
 })();
