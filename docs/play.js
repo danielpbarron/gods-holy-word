@@ -10,6 +10,7 @@
 // has (Daniel 2026-12-29). A quote whose clip's button is under another heading, or has other clips between it and the quote,
 // gets a button of its own for that same clip, and says "same clip as in section I": until 2026-12-29 it had a link to that
 // section, and Daniel could not tell which button there was meant, and had to scroll all the way back to his place.
+// A quote in a footnote plays in the footnote's pop-up as well as in the list of notes.
 (function () {
   var links = document.querySelectorAll('a[data-clip]'), KEY = 'ghw-noclips', off = false, au;
   try { off = !!sessionStorage.getItem(KEY); } catch (e) {}
@@ -43,7 +44,9 @@
     var at = a.getAttribute('data-at').split(' '), clip = a.getAttribute('data-in') || a.getAttribute('data-clip');
     (parts[clip] = parts[clip] || []).push([a.closest('blockquote') && a.closest('p') || a, +at[0], +at[1]]);
   });
-  function saying(clip, t) { each(parts[clip] || [], function (p) { p[0].classList.toggle('saying', t >= p[1] - .15 && t < p[2] + .15); }); }
+  function saying(clip, t) {
+    each((parts[clip] || []).concat(now && now.clipPart ? [now.clipPart] : []), function (p) { p[0].classList.toggle('saying', t >= p[1] - .15 && t < p[2] + .15); });
+  }
   function time(a) {                      // how long a longer clip is: "0:48"
     var n = +a.getAttribute('data-len');
     return n ? Math.floor(n / 60) + ':' + ('0' + n % 60).slice(-2) : '';
@@ -61,6 +64,7 @@
   function step() {
     cancelAnimationFrame(frame);
     if (!now || au.paused) return;
+    if (!document.documentElement.contains(now)) { au.pause(); rest(); return; }   // its pop-up was closed
     if (au.duration > 0 && isFinite(au.duration)) ring(now, Math.min(1, au.currentTime / au.duration));
     saying(now.clipSrc, au.currentTime);
     frame = requestAnimationFrame(step);
@@ -120,6 +124,22 @@
   }
   var owners = [];                       // the links that have a button
   each(links, function (a) { button(a, a); owners.push(a); });
+
+  // A footnote's pop-up (app.js) shows a copy of the note, so a button in it is a copy too. It is made to work when it is
+  // first pressed: it plays the clip of the link that follows it, and that quote is marked while it is said.
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.clip button'), box, a = null, lead = null, at;
+    if (!b || b.clipLink || off) return;
+    box = b.parentNode;
+    each(box.parentNode.querySelectorAll('a[data-clip],a[data-in]'), function (l) { if (!a && (box.contains(l) || (box.compareDocumentPosition(l) & 4))) a = l; });
+    if (!a) return;
+    b.clipLink = a; b.clipSrc = a.getAttribute('data-clip') || a.getAttribute('data-in');
+    each(links, function (l) { if (l.getAttribute('data-clip') === b.clipSrc) lead = l; });
+    b.clipTime = time(lead || a);
+    at = (a.getAttribute('data-at') || '').split(' ');
+    if (at.length === 2) b.clipPart = [a.closest('blockquote') && a.closest('p') || a, +at[0], +at[1]];
+    press(b);
+  });
 
   var heads = document.querySelectorAll('h2[id].sec');
   function section(el) { var h = null; each(heads, function (x) { if (x.compareDocumentPosition(el) & 4) h = x; }); return h; }
