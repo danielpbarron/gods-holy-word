@@ -134,7 +134,8 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'jonah': 'IM+Fell+DW+Pica+SC&family=IM+Fell+DW+Pica',
         'crucifixion': 'Cormorant+SC:wght@700&family=EB+Garamond:wght@400;700',
         'tomb': 'Philosopher:wght@400;700',
-        'ananias': 'Playfair+Display+SC:wght@900&family=Libre+Caslon+Text:wght@400;700'}
+        'ananias': 'Playfair+Display+SC:wght@900&family=Libre+Caslon+Text:wght@400;700',
+        'whitethrone': 'Bodoni+Moda:opsz,wght@6..96,900&family=Newsreader:opsz,wght@6..72,400;6..72,700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1348,9 +1349,18 @@ def ananias():
     return card('ananias', b, ''.join(d.R(*q) for q in ((136, 180, 928, 928, d.INK), (143, 187, 914, 914, d.PAPER), (150, 194, 900, 900, d.RUST), (154, 198, 892, 892, d.PALE))), d.INK, d.RUST, ('Playfair Display SC', 900, 152, d.INK), ('Libre Caslon Text', 700, 52, d.INK), ('Playfair Display SC', 900, 120, d.INK), y=(148, 1172, 1308, 1444))
 
 
+def whitethrone():
+    import tract_whitethrone as d
+    c, F = d.folk('tq'); b = d.tones() + c + d.R(-60, -760, 1320, 3000, '#ffffff')
+    s = d.light('qL', 600, -560, 1000, '#c3ced8', -60, 1260, -760, 60) + ''.join(d.turn(d.scroll(210, 128, 2, 6, i + 3, 3), x, y, a, 1) for i, (x, y, a) in enumerate(((150, -500, -8), (1050, -500, 8), (380, -590, -4), (820, -590, 4)))) + d.put(d.scroll(290, 176, 2, 7, 40, 3.4), 600, -470, 1)
+    b += d.pane(-760, 26, s + d.crowd(F, ((-210, 1.5, .4, 82), (-120, 2.1, .6, 112), (10, 3, .8, 160), (190, 4.2, 1, 226)), -60, 1260, 5)) + d.lin('qW', ((0, ('#ffffff', 0)), (1, '#ffffff')), 0, -60, 0, 26) + d.R(-60, -60, 1320, 88, 'url(#qW)')
+    b += d.pane(1500, 2240, d.lin('qF', ((0, '#ffffff'), (1, '#f6d9c4')), 0, 1500, 0, 1640) + d.R(-60, 1500, 1320, 150, 'url(#qF)') + d.lake(1636, 2240, -60, 1260, 4, 3, 14))
+    return card('whitethrone', b, d.R(136, 180, 928, 928, '#15191e') + d.R(150, 194, 900, 900, '#ffffff'), '#15191e', '#c4260e', ('Bodoni Moda', 900, 158, '#15191e', 'style="font-variation-settings:\'opsz\' 13"'), ('Newsreader', 700, 56, '#22272d'), ('Bodoni Moda', 900, 124, '#c4260e', 'style="font-variation-settings:\'opsz\' 13"'), y=(148, 1174, 1310, 1446))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent, 'jericho': jericho, 'sunstill': sunstill, 'samson': samson, 'assyria': assyria, 'furnace': furnace, 'bones': bones, 'jonah': jonah, 'crucifixion': crucifixion, 'tomb': tomb, 'ananias': ananias}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent, 'jericho': jericho, 'sunstill': sunstill, 'samson': samson, 'assyria': assyria, 'furnace': furnace, 'bones': bones, 'jonah': jonah, 'crucifixion': crucifixion, 'tomb': tomb, 'ananias': ananias, 'whitethrone': whitethrone}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
