@@ -20,8 +20,8 @@ UPDATED = 'December 29, 2026'
 NAMES.update({k.removesuffix('.html'): v for k, v in ast.literal_eval(re.search(
     r'^LIST_TITLE = (\{.*?\})', open(f'{common.ROOT}/../tools/articles_index.py', encoding='utf-8').read(), re.M).group(1)).items()})
 
-COLOR = {'before': 'blue', 'first-half': 'orange', 'middle': '', 'coming': '', 'last-half': 'red', 'battle': '', 'cleanup': 'gray',
-         'thousand-years': 'yellow', 'final-battle': 'gray', 'throne': '', 'eternity': 'aqua'}
+COLOR = {'before': 'blue ho', 'first-half': 'orange', 'middle': '', 'coming': '', 'last-half': 'red', 'battle': '', 'cleanup': 'gray',
+         'thousand-years': 'yellow', 'final-battle': 'gray ho', 'throne': '', 'eternity': 'aqua'}   # ho: hollow, as in the graphic
 SECTION = {'before': 'ii-before-the-seven-years', 'first-half': 'iii-the-first-three-and-a-half-years', 'middle': 'iv-the-middle-the-man-of-sin-is-revealed',
            'coming': 'v-the-lord-comes-for-his-own', 'last-half': 'vi-the-last-three-and-a-half-years', 'battle': 'vii-the-battle-at-the-end-of-the-seven-years',
            'cleanup': 'viii-the-cleanup', 'thousand-years': 'ix-the-thousand-years', 'final-battle': 'x-the-final-battle',
@@ -537,7 +537,7 @@ STYLE = '''<style>
 .art h1.book,.art p.sub,.art .body .sec,.how{text-wrap:balance}.how a:last-child{white-space:nowrap}
 .how,.sevens,.places,.places+p{-webkit-hyphens:manual;hyphens:manual}.places+p{text-align:left}
 .how{font-family:var(--ui);color:var(--mute);text-align:center;margin-top:-6px}
-.sw{display:inline-block;width:12px;height:12px;margin-right:8px;background:var(--c)}.sw.ln{width:2px;height:16px;background:var(--ink);vertical-align:-3px}
+.sw{display:inline-block;width:12px;height:12px;margin-right:8px;background:var(--c)}.sw.ho{background:none;border:1.5px solid var(--c)}.sw.ln{width:2px;height:16px;background:var(--ink);vertical-align:-3px}
 .sevens{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0;text-align:left}
 .sevens>div{background:var(--paper);border-radius:var(--r);padding:12px 14px;font-size:16px;line-height:1.4}
 .sevens .t{font:600 16px var(--ui);margin:0 0 6px;text-align:center}.sevens ol{margin:0;padding-left:20px}.sevens li{margin:0 0 6px}.sevens a,.places a{white-space:nowrap}
