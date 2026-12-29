@@ -4,6 +4,7 @@
 # and quotes from Darwin's articles.
 # The order is Darwin's (Statement of Faith, VIII. The End; Blog7). What is Claude's own reading is marked so in the text.
 # On December 29, 2026 Darwin answered what was still open (the seals, the cleanup, Daniel's 1,290 and 1,335 days, Ezekiel 38-39, Elijah): answer().
+# He was asked, "Are the extra days in Daniel 12 the time between the battle and the thousand years?" and he answered, "Yes": so section VIII is 75 days.
 # The passages of section XV are in end_times_passages.py, the graphic is timeline.py, Darwin's words come from the mirror (darwin_quote.py).
 import ast, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -67,7 +68,7 @@ Q(timeline.strip([
     timeline.M('Man of sin revealed, the Lord comes for His own', href='#' + SECTION['middle']),
     timeline.P('Last 3½ Years', 7, 'red', '42 months', '#' + SECTION['last-half'], tops='5454545'),
     timeline.M('The battle', href='#' + SECTION['battle']),
-    timeline.P('The Cleanup', 7, 'gray', 'length not given', '#' + SECTION['cleanup'], tops='32', kind='hollow'),
+    timeline.P('The Cleanup', 7, 'gray', '75 days', '#' + SECTION['cleanup'], tops='32'),
     timeline.F(),   # a phone goes on in a second row here
     timeline.M('New heavens and a new earth', href='#new-heavens-and-a-new-earth'),
     timeline.P('The Thousand Years', 9, 'yellow', '1000 years', '#' + SECTION['thousand-years'], tops='32', gap=True),
@@ -339,9 +340,14 @@ P('Zechariah 14 goes through these years from the one coming to the other and on
 
 # ---------------------------------------------------------------------------------------------------------------- VIII
 H('VIII', 'The Cleanup')
-how('cleanup', 'Scripture does not say.')
-P('When the battle is over there is a world to set in order. Several things are done, and Scripture tells them in this order or near it. Whether they fill a time of their own before the thousand years begin, or run on into them, it does not tell. '
-  'Asked whether there is such a time, Darwin answered, "Scripture doesn\'t say."')
+how('cleanup', 'Seventy-five days, counted from the end of the tribulation (Daniel 12:11-12).')
+P('The tribulation lasts 1,260 days (Revelation 11:3; 12:6), and the Lord comes immediately after it (Matthew 24:29-30). But Daniel was given two numbers that go further:')
+Q(S('Daniel 12:11-12'))
+P('Both are counted from the day the abomination is set up, in the middle of the seven years. The first is thirty days more than the 1,260, and the second is forty-five days more than that. Darwin answered about both,')
+answer('These days are the 3 1/2 years of tribulation and following')
+P('And asked whether the extra days are the time between the battle and the thousand years, he answered, "Yes." So seventy-five days pass after the tribulation, and then the thousand years begin, and happy is the one who reaches that day.')
+P('Daniel is not told what is done in those days. Asked whether there is a time of cleanup before the thousand years begin, Darwin answered, "Scripture doesn\'t say." So the name of this section is not from Scripture. '
+  'But when the battle is over there is a world to set in order, and Scripture tells of several things that are done, in this order or near it. Whether all of them are finished within the seventy-five days, or some go on into the thousand years, it does not tell.')
 P('The beast and the false prophet are already in the lake of fire, alive, and the birds eat the armies (Revelation 19:20-21). Satan is shut away:')
 Q(S('Revelation 20:1-3'))
 Q(D('churchofchrist', 'viii-lies-about-the-devil', 'Being bound in a bottomless pit (abyss) with the lid shut and sealed renders Satan totally powerless to do anything upon this earth.'))
@@ -360,11 +366,6 @@ P('Israel is brought home and made clean, and the names of the idols are cut off
 Q(S('Ezekiel 36:24-25'))
 P('Those who were beheaded for the testimony of Joshua and would not worship the beast are raised (Revelation 20:4). The dead in Christ were raised three and a half years before (1 Thessalonians 4:16). John calls the whole of it '
   + sq('the first resurrection', 'Revelation', 20, 5) + '. That it comes in more than one part is Claude\'s own reading of the two passages together.')
-P('And Daniel was given two numbers that reach past the end of the 1,260 days:')
-Q(S('Daniel 12:11-12'))
-P('The first is thirty days more than the 1,260, and the second is forty-five days more than that. Darwin answered about both numbers,')
-answer('These days are the 3 1/2 years of tribulation and following')
-P('So the count goes on for seventy-five days after the tribulation. The text does not say what is done in them, only that the one who reaches the last of them is happy.')
 SUB('A', 'New Heavens And A New Earth')
 P('By this time the earth is not the earth that anyone knew. A third of it has been burned, and all the green grass with it (Revelation 8:7). The sea has become blood and everything in it has died, and the rivers and the springs have become blood too '
   '(Revelation 16:3-4). At the last bowl ' + sq('every island fled, and mountains were not found', 'Revelation', 16, 20) + '. Isaiah says that Yehvah ' + sq('distorts its face', 'Isaiah', 24, 1) + ', and further on,')
@@ -412,8 +413,9 @@ Q(S('Revelation 20:7-10'))
 P('After a thousand years under the best King there could be, with no devil to blame, men without number follow Satan as soon as he comes to them. There is no real fight. Fire comes down and devours them. And the beast and the false prophet are still in the '
   'lake of fire, where they were thrown alive a thousand years before. They have not been burned up, and they never will be. In the words of the Statement of Faith,')
 Q(D('statement', 'viii-the-end', 'After a thousand year reign on the earth, a rebellion will break out against Christ, the then ruling King, but the rebels will not prevail (Revelation 20:7-10).'))
-P('John calls those nations ' + sq('the Gog and the Magog', 'Revelation', 20, 8) + ', and Ezekiel 38 and 39 are a prophecy against ' + sq('Gog, of the land of Magog', 'Ezekiel', 38, 2) + '. Asked when the burying of the dead in Ezekiel 39 takes place, '
-  'Darwin answered that it "appears to be after the thousand years, because of the context of Gog and Magog," and he named Ezekiel 38 and Revelation 20:8. So Ezekiel tells more of this same battle.')
+P('John calls those nations ' + sq('the Gog and the Magog', 'Revelation', 20, 8) + ', and Ezekiel 38 and 39 are a prophecy against ' + sq('Gog, of the land of Magog', 'Ezekiel', 38, 2) + '. Asked whether these two chapters belong at the end of the '
+  'seven years or after the thousand, Darwin answered that they are after the thousand. Of the burying of the dead in Ezekiel 39 he said that it "appears to be after the thousand years, because of the context of Gog and Magog," '
+  'and he named Ezekiel 38 and Revelation 20:8. So Ezekiel tells more of this same battle.')
 P('What he tells fits this time, and not the end of the seven years. Gog comes against a people already ' + sq('gathered from many peoples', 'Ezekiel', 38, 8) + '. They are at rest in open villages, ' + sq('all of them dwelling without walls', 'Ezekiel', 38, 11)
   + ', and that is how Israel lives in the thousand years (Ezekiel 34:28; Zechariah 2:4-5; 14:11). It is God who brings Gog against them, ' + sq('so that the nations may know me', 'Ezekiel', 38, 16) + '. And God rains fire and brimstone on him and on all who are with him (Ezekiel 38:22). '
   'This comparison is Claude\'s own.')
@@ -491,7 +493,7 @@ Q('<ul>' + ''.join(f'<li>{x}</li>' for x in (
     DI('hank', None, 'Who gives understanding? God (Job 38:36)') + '.',
     'What the seven thunders said, which John was told not to write (Revelation 10:4).',
     'Who the two witnesses are (Revelation 11:3).',
-    'How long it is from the battle to the thousand years, and what happens on the 1,290th day and the 1,335th (Daniel 12:11-12).',
+    'What happens on the 1,290th day (Daniel 12:11), and how much of what follows the battle is done before the thousand years begin.',
     'How long Satan is loose at the end (Revelation 20:3), and how long the earth stands after that.')) + '</ul>')
 P('Daniel himself did not understand all that he wrote down, and he was told, ' + sq('the words are shut up and sealed till the time of the end', 'Daniel', 12, 9) + ', and that when the time comes '
   + sq('those who understand shall understand', 'Daniel', 12, 10) + '. Until then, "The secret things are Yehvah our Gods\', and the uncovered things are ours and our sons forever to do all the words of this law" (' + r('Deuteronomy', 29, 29) + ').')
