@@ -24,7 +24,7 @@ P('God "delivered us out of the authority of the darkness" (' + r('Colossians', 
 
 H('II', '"Through Diarrhea Or Through Vomiting Or Coughing Or Yawning"')
 P('Oliveira says,')
-Q(fs('When you cast a demon out, for the most part, that demon is going to come out through your mouth or through your ears or through diarrhea or through vomiting or coughing or yawning.', 'Carlos Oliveira'))
+Q(fs('When you cast a demon out, for the most part, that demon is gonna come out through your mouth or through your ears or through diarrhea or through vomiting or coughing or yawning.', 'Carlos Oliveira', words='When you cast a demon out, for the most part, that demon is going to come out through your mouth or through your ears or through diarrhea or through vomiting or coughing or yawning.'))
 P('and that he has authority over the demons in his son and his wife because ' + fq('he is my son, my bloodline, he\'s under my spiritual authority') + '. None of this is in the Scripture. Jesus "cast out the spirits with a word" (quoted at the top). There is no teaching of exits through the body, of a bloodline authority, or of a ministry of casting demons out of believers. There is a warning about men who used Jesus\' name as a formula:')
 Q(darwin('Acts', 19, 13, 16))
 P('And Jesus said that a spirit cast out of a man who is not filled with Christ comes back with seven worse (' + r('Matthew', 12, 43, 'Matthew 12:43-45') + '). The answer to demons is not deliverance sessions but the new birth.')
