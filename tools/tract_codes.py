@@ -116,7 +116,9 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'jerusalem': 'Suez+One&family=David+Libre:wght@700',
         'daniel7': 'Uncial+Antiqua&family=Alegreya:wght@700',
         'daniel2': 'Cinzel:wght@900&family=Spectral:wght@700',
-        'redsea': 'Yeseva+One&family=Mulish:wght@800'}
+        'redsea': 'Yeseva+One&family=Mulish:wght@800',
+        'writing': 'Marcellus+SC&family=Crimson+Text:wght@700',
+        'carmel': 'Passion+One:wght@900&family=Asap:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1168,6 +1170,7 @@ def card(name, back, paper, ink, eye, title, adr, words, over='', w=(1070, 1010)
     b = back + t(title, y[0], 'JESUS KILLS!', 0, w[0]) + paper + place(220, 264, 760, f'<g fill="{ink}">{body}<path fill-rule="evenodd" d="{rings()}"/></g><path fill="{eye}" d="{cores()}"/>')
     return b + t(adr, y[1], addr(name), 0) + ''.join(t(words, q, s, 0, w[1]) for q, s in ((y[2], 'REPENT BEFORE'), (y[3], "IT'S TOO LATE!"))) + over
 
+
 def redsea():
     import tract_redsea as d
     b = d.R(-60, -760, 1320, 3000, d.NIGHT) + d.pane(-760, 2240, f'<g transform="translate(-180 -1010) scale(1.74)">{d.cover(2000)}</g>')
@@ -1176,9 +1179,23 @@ def redsea():
     return card('redsea', b, d.R(152, 196, 896, 896, d.AQUA) + d.R(170, 214, 860, 860, '#f6fffb'), '#071f36', '#8a2415', ('Yeseva One', 400, 150, d.FOAM), ('Mulish', 800, 52, '#fff'), ('Yeseva One', 400, 112, d.GOLD))
 
 
+def writing():
+    import tract_writing as d
+    b = d.METAL + d.plaster('qp', 600, 620, 1500, -60, -760, 1320, 3000, 4, 420) + d.words(d.MENE + ' ' + d.MENE, 600, -510, 230) + d.words(d.TEKEL + ' ' + d.PERES, 600, -300, 210) + d.glow('qg', 214, -286, 170, '#fff1c0', .7) + d.turn(d.hand('qh'), 212, -300, 12, 1.12)
+    b += d.pane(1500, 2240, d.glow('ql', 600, 1640, 700, '#ffb347', .6) + ''.join(d.put(d.noble(c, d.mixd(c), u, q), x, y, k) for x, y, k, c, u, q in ((40, 2150, 1.7, d.UMB, 1, 0), (1160, 2150, 1.7, d.UMB, 2, 0), (330, 2230, 1.7, d.DARK, 0, 0), (900, 2230, 1.7, d.DARK, 2, 0), (610, 2160, 2, d.WINE, 2, 1))))
+    return card('writing', b + d.R(-60, 20, 1320, 1490, d.UMB).replace('/>', ' opacity=".9"/>'), d.R(156, 200, 888, 888, d.GOLD) + d.R(170, 214, 860, 860, '#fff6dd'), '#2a0d06', '#7a1c10', ('Marcellus SC', 400, 150, '#ffe3a0'), ('Crimson Text', 700, 58, '#fff4d2'), ('Marcellus SC', 400, 118, '#ffc65a'))
+
+
+def carmel():
+    import tract_carmel as d
+    b = d.R(-60, -760, 1320, 3000, d.INK) + d.pane(-760, 10, d.burst(600, -130, 190, 900, d.PAPER, 9, 2, 5, dens=30) + d.burst(600, -130, 150, 560, d.YEL, 5, 5, 4.6) + d.P(d.ORANGE, 'M-60 -70H1260V20H-60Z') + d.put(d.trench(330, 40), 600, -50, 1.4) + d.put(d.stones(230, 124), 600, -40, 1.5) + d.put(d.firefall(-700), 600, -204, 1.5) + d.put(d.prophet(), 190, -16, 2.7) + d.put(d.low(), 1010, -14, 1.9, -1) + d.put(d.low(), 1180, -44, 1.6, -1))
+    b += d.pane(1500, 2240, d.R(-60, 1500, 1320, 760, d.ORANGE) + d.burst(600, 1640, 60, 1000, d.YEL, 9, 51, 6, dens=30) + d.burst(600, 1640, 60, 620, d.PAPER, 5, 52, 5, dens=20) + d.P(d.INK, d.jag([(-60, 1770), (300, 1720), (600, 1700), (900, 1722), (1260, 1770), (1260, 2260), (-60, 2260)], 6, 3)) + d.grain(-60, 1260, 1760, 2240, d.RED, 160, 5, 0, (40, 120), 4) + ''.join(d.put(d.low((d.PAPER, d.YEL, d.BLUE, d.CLAY)[(i + j) % 4], d.INK, d.INK), x + (j % 2) * 90, y, k, 1 if x < 600 else -1) for j, (y, k, st) in enumerate(((1800, 1.3, 170), (1880, 1.6, 200), (1975, 1.95, 240), (2090, 2.3, 280), (2220, 2.7, 330))) for i, x in enumerate(range(-40, 1260, st))))
+    return card('carmel', b + d.R(-60, 6, 1320, 12, d.YEL) + d.R(-60, 1496, 1320, 12, d.YEL) + d.grain(-60, 140, 200, 1100, d.ORANGE, 50, 21, 1.57, (40, 110), 4) + d.grain(1060, 1260, 200, 1100, d.ORANGE, 50, 22, 1.57, (40, 110), 4), d.P(d.ORANGE, d.jag([(150, 194), (1050, 194), (1050, 1094), (150, 1094)], 5, 4)) + d.R(170, 214, 860, 860, '#fdf6e6'), d.INK, '#8e1c08', ('Passion One', 900, 190, d.PAPER), ('Asap', 800, 54, d.PAPER), ('Passion One', 900, 150, d.YEL), y=(150, 1168, 1312, 1452))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'redsea': redsea}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
