@@ -37,7 +37,7 @@ P('He goes on to say that Jesus said He is one with the Father. So He did (' + r
 H('V', '"For The Sake Of The Kingdom"')
 P('Of marriage Gadberry says,')
 Q(fs('As a priest, I have foregone that for the sake of the kingdom. In heaven, you\'re not given or taken in marriage, as scripture says.', 'Stephen Gadberry'))
-P('A man may remain unmarried to serve the Lord, as Paul did. But Paul calls it a gift that not all have, and says, ' + sq('if they do not have self-control, let them marry', '1 Corinthians', 7, 7, 9) + '. Gadberry did not simply choose it. His church requires it of every priest, and that is the thing foretold:')
+P('A man may remain unmarried to serve the Lord, as Paul did. But Paul calls it a gift that not all have, and says, ' + sq('if they do not have self-control, let them marry', '1 Corinthians', 7, 7, 9) + '. Gadberry did not simply choose it. His church required it of him, and that is the thing foretold:')
 Q(S('1 Timothy', 4, 1, 3))
 P('God\'s rule for an overseer is that he be ' + sq('a one-woman man', '1 Timothy', 3, 2) + ', and Peter had a wife (' + r('1 Corinthians', 9, 5) + ').')
 

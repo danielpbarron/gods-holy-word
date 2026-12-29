@@ -139,7 +139,7 @@ Q(oq('[their souls] depart into Hades, and there endure the punishment due to th
 P('So it is in their churches today. The OCA describes memorial services on the third, ninth, and fortieth days after death, at six months, every year, on five "Memorial Saturdays," and at every liturgy, where')
 Q(oq('the priest takes particles of bread, each commemorating one of the faithful departed, and places them on the diskos . . . As the priest removes each particle he mentions the name of a specific departed individual',
      DEAD, 'Prayers for the Departed, ' + OCA, 'the priest takes particles of bread'))
-P('Scripture gives no release from Hades. Abraham told the rich man in torment,')
+P('Scripture gives the dead no release by the prayers or works of the living. Abraham told the rich man in torment,')
 Q(darwin('Luke', 16, 25, 26))
 Q(R('Hebrews', 9, 27))
 P('When David\'s child died, David stopped fasting and praying for him:')
@@ -175,7 +175,7 @@ P('Their bishops also argue against more than one wife: "The prototype of marria
   'See ' + A('polygamy', 'Polygamy', '#v-polygamy-today') + ', V. Polygamy Today.')
 
 H('VIII', 'Blessing Adultery')
-P('While they punish a widow who marries again, the Orthodox bless the divorced who marry again:')
+P('The Orthodox give the divorced who marry again the same service as the widow:')
 Q(oq('While the Church stands opposed to divorce, the Church, in its concern for the salvation of its people, does permit divorced individuals to marry a second and even a third time.',
      DIVQA, 'Divorce and Remarriage, ' + OCA, 'While the Church stands opposed to divorce'))
 P('Their reason: "there are certain circumstances in which it becomes evident that there is no love or commitment in a relationship." They even have a church service for it, the "Order of Second Marriage." '
@@ -183,7 +183,7 @@ P('Their reason: "there are certain circumstances in which it becomes evident th
 Q(darwin('Mark', 10, 11, 12))
 P('The one exception the Lord gives (' + r('Matthew', 19, 9) + ') only says when divorce and remarriage is not adultery. It does not make divorce right, and it has nothing to do with "no love or commitment" '
   '(see ' + A('divorce', 'Divorce &amp; Remarriage', '#iii-the-exception-of-sexual-immorality') + '). God "hates sending away" (' + r('Malachi', 2, 16) + '), and "fornicators and adulterers the God will judge" (' + r('Hebrews', 13, 4) + '). '
-  'The Orthodox call what God allows (a widow\'s marriage) a weakness to be punished, and what God calls adultery a marriage to be blessed. '
+  'The Orthodox put the two under one rule: what God allows (a widow\'s marriage) they call a weakness needing penance, and what God calls adultery they join with the same service. '
   '"Woe to those who call bad good, and good bad" (' + r('Isaiah', 5, 20) + ').')
 
 H('IX', 'Commanding To Abstain From Foods')

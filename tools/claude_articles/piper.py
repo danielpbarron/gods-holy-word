@@ -17,7 +17,7 @@ def own_note(html):
     ALL_NOTES.append(f'<li id="n-{nid}"><a class="n" href="#r-{nid}">{roman(nid)}</a><div><p data-own="1">{html}</p></div></li>')
     return f'<sup class="fn"><a href="#n-{nid}" id="r-{nid}">{roman(nid)}</a></sup>'
 # Byline date = the article's last update (Daniel 2026-12-20). Change it whenever the article's text changes.
-UPDATED = 'December 28, 2026'
+UPDATED = 'December 29, 2026'
 def A(page, name, anchor=''): return f'<a href="../../atc/{page}/{anchor}">{name}</a>'
 
 SUICIDE = 'https://en.gospeltranslations.org/wiki/Funeral_Meditation_for_a_Christian_Who_Committed_Suicide_(1981)'
@@ -40,8 +40,8 @@ P('And of the woman who took her life he said, "Our friend, we believe, gave up 
   'But murder is a sin, and self-murder is murder. God says,')
 Q(darwin('Exodus', 20, 13))
 Q(rendering('', '1 John', 3, 15))
-P('Every suicide recorded in the Scripture is the death of a wicked man: Abimelech, Saul, Ahithophel, Zimri, and Judas '
-  '(see ' + A('suicide', 'Suicide', '#ii-suicides-in-the-bible') + ', which also shows why Samson\'s death in battle is not a suicide of despair). Not one of them is a believer. Of Judas the Lord said,')
+P('The Scripture records six who killed themselves: Abimelech, Saul and his equipment bearer, Ahithophel, Zimri, and Judas '
+  '(see ' + A('suicide', 'Suicide', '#ii-suicides-in-the-bible') + ', which also shows why Samson\'s death in battle is not a suicide of despair). It calls not one of them a believer at his death, and of Abimelech, Saul, Zimri and Judas it says they died for their evil (' + r('Judges', 9, 56) + '; ' + r('1 Chronicles', 10, 13, '1 Chronicles 10:13-14') + '; ' + r('1 Kings', 16, 18, '1 Kings 16:18-19') + '; ' + r('John', 17, 12) + '). Of Judas the Lord said,')
 Q(darwin('Matthew', 26, 24))
 P('Piper comforts those who would follow that road. The Lord warns them: "All who hate me love death" '
   '(' + r('Proverbs', 8, 36) + ').')

@@ -302,7 +302,7 @@ P('Almost all who have lived in this time are dead. The Lord has told where they
 Q(S('Luke 16:22-24', keep=['This is the fate of all the wicked when they die']))
 P('Those who die in the Lord are with Him. To the robber on the cross He said, ' + sq('today with me you shall be in the paradise', 'Luke', 23, 43) + '. Paul was well pleased ' + sq('to be away from home out of the body and to be at home with the lord', '2 Corinthians', 5, 8) +
   '. In the heavenly Jerusalem are the ' + sq('spirits of righteous men made perfect', 'Hebrews', 12, 23, ref='Hebrews 12:22-23') + '.')
-P('Neither the one nor the other is raised yet. For the resurrection and the judgment, see ' + END() + '.')
+P('The hour when all who are in graves hear His voice and come forth is still to come (John 5:28-29), and so is the judgment. For both, see ' + END() + '.')
 SUB('G', 'How Long')
 P('On the last day that they saw Him, His disciples asked Him whether He would restore the kingdom to Israel at that time (Acts 1:6):')
 Q(S('Acts 1:7', keep=[]))
@@ -327,7 +327,7 @@ points('On which day, in which month and in which year of a king Christ was born
 
 # ------------------------------------------------------------------------------------------------------------ VII
 H('VII', 'All The Days')
-P('On the night He was betrayed, the Lord prayed for His disciples, ' + sq('but also about those who believe in me because of their word', 'John', 17, 20) + '. That word is written, and everyone who has believed in Him since then has come to Him through it. Before He was taken up, He told them what is to be done in '
+P('On the night He was betrayed, the Lord prayed for His disciples, ' + sq('but also about those who believe in me because of their word', 'John', 17, 20) + '. That word is written, and those who believe in Him because of it are the ones He prayed for that night. Before He was taken up, He told them what is to be done in '
   'this time and who is with them in it:')
 Q(S('Matthew 28:18-20', keep=['αιωνος (aiônos) - “age”']))
 P('And this is what God says to all men in this time:')
