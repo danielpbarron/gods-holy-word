@@ -65,7 +65,7 @@ H('VI', '"Destined For The Mousetraps"')
 P('In the same tract they explain how God looks at the people who are being culled. Simone Collins says that they set mousetraps in their house, and that she is pleased when the mice go to them. Her husband agrees with her:')
 Q(say('T2', 'We should not be going around disarming mousetraps that God set around.', words='We should not be going around disarming mousetraps that God set around'))
 P('And he goes on,')
-Q(say('T2', 'The vast majority of us are destined for the mousetraps he spent... he set up. And he finds it remarkable when some of us are able to understand the words that he wrote and scattered around our planet, made them available for all of us little mice to him. I mean, that\'s what we are to him.',
+Q(say('T2', 'The vast majority of us are destined for the mousetraps he set up. And he finds it remarkable when some of us are able to understand the words that he wrote and scattered around our planet, made them available for all of us little mice to him. I mean, that\'s what we are to him.',
       words=('The vast majority of us are destined', 'all of us little mice to him')))
 P('Joshua also said what we are to Him, and He used small animals to say it:')
 Q(S('Matthew 10:29-31', keep=[]))
@@ -80,7 +80,7 @@ P('To Malcolm Collins the thing is over, for he says that they have done their p
 
 H('VII', '"His Line Ends With Him"')
 P('If birth is the judgment, then whoever has no children has been condemned. They say it openly. Malcolm Collins says of a man whose girlfriend does not want any,')
-Q(say('gamers', 'And so his life ends with him. His line ends with him. Yeah. He is a genetic dead end', words=('And so his life ends with him', 'He is a genetic dead end')))
+Q(say('gamers', 'And so his life ends with him. His line ends with him. He is a genetic dead end', words=('And so his life ends with him', 'He is a genetic dead end')))
 P('A man and wife who choose not to have children are living in sin, by his account, about as much as two men together: he does not see that as ' + inl('obamacare', 'a particularly higher life of sin than a couple that is childless by choice') + '. And whoever persuades another person not to have a child is a murderer:')
 Q(say('babies', 'If you convince somebody to not have a kid, you have also killed somebody.', words='If you convince somebody to not have a kid, you have also killed somebody'))
 P('Then what was Paul? And what was Joshua Christ? The disciples once said to Him that it might be better not to marry at all, and He did not correct them:')

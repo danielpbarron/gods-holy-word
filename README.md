@@ -157,11 +157,12 @@ chapter. They work like the English pages and are written by the same functions 
 - **Hebrew and Greek**: a Spanish chapter uses the English chapter's file in `docs/data/orig/` for the original, and its own
   file `docs/data/spanish/orig/<book>/<chapter>.json` for which Spanish word belongs to which word of the original (Daniel
   2026-12-25). What is in those files is at the top of `tools/spanish_orig.py`, which checks them against the Spanish text
-  (`tools/cachebust.py` runs it). They are made in the translation's working files (`tools/match/` there: a program matches
-  the Spanish to the original by way of the English matching, Claude read the doubtful words, `m5_site.py` writes the
-  files), so after a change to a Spanish verse the matching is made again there. Until then that verse is shown without
-  partners: `docs/orig.js` compares each verse's words with the number kept in the file. John 18:31-32 is divided as the
-  Greek editions divide it (Darwin's English has the number 32 twice), so the file carries those two verses' Greek itself.
+  (`tools/cachebust.py` runs it). All 66 books have it since 2026-12-29. They are made in the translation's working files
+  (`tools/match/` there: a program matches the Spanish to the original by way of the English matching, Claude read Genesis
+  and John word by word and the kinds of slip found in the other books, `m5_site.py` writes the files), so after a change to
+  a Spanish verse the matching is made again there. Until then that verse is shown without partners: `docs/orig.js` compares
+  each verse's words with the number kept in the file. John 18:31-32 is divided as the Greek editions divide it (Darwin's
+  English has the number 32 twice), and so is Matthew 21:25-26, so the files carry those four verses' Greek themselves.
   A book without a folder in `docs/data/spanish/orig/` has not been matched yet: the button shows its original without
   partners, a word of it still opens its box, and `tools/cachebust.py` lists the book as "not matched yet". The matching is
   Claude's.
