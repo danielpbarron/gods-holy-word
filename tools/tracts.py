@@ -2233,6 +2233,22 @@ event('bones','family=Oswald:wght@600;700&family=Roboto+Condensed:ital,wght@0,40
  'plain':'background:#dcecf3;color:#0a1a29;--b:#0b3650;border:5px solid #f1fafd;box-shadow:0 0 26px #7fb4d0aa','beware':'background:#dcecf3;color:#0a1a29;--b:#0b3650;border:5px solid #f1fafd;box-shadow:0 0 30px #7fb4d0cc','bh':'#0f4260','foot':'background:#050c14;color:#cfe2eb;--b:#fff'},
  size=(28,16.5,13,20.5),h2=(25,7,33),bw=(68,20,190))
 
+# ---- 75. Jonah and Nineveh: an old sea chart in ink and wash. Drawings in tract_jonah.py.
+import tract_jonah as jo
+event('jonah','family=IM+Fell+DW+Pica+SC&family=IM+Fell+DW+Pica:ital@0;1',('400','"IM Fell DW Pica SC",Georgia,serif'),'"IM Fell DW Pica",Georgia,serif',[jo.one(),jo.two(),jo.three(),jo.four()],[jo.cargo(),jo.days()],jo.cover(),{
+ 'page':'#3f2817','head':'#efdfb8','h1':'color:#8f2d18;text-shadow:.02em .025em 0 #efdfb8,.04em .045em 0 #3f281799','say':'background:#f8efd4;color:#3f2817;--b:#8f2d18;border:2px solid #3f2817;outline:2px solid #3f2817;outline-offset:3px',
+ 'l':[('#efdfb8','#33200f','#8f2d18','#7e2417'),('#2f5a54','#f6ecd2','#f0c860','#ffe19a'),('#e6cf98','#33200f','#8f2d18','#7e2417'),('#4a2f1c','#f3e5c2','#eab655','#ffd88a')],
+ 'plain':'background:#f8efd4;color:#33200f;--b:#7e2417;border:3px solid #3f2817;outline:2px solid #3f2817;outline-offset:4px','beware':'background:#f8efd4;color:#33200f;--b:#7e2417;border:4px double #8f2d18;outline:2px solid #3f2817;outline-offset:4px','bh':'#8f2d18','foot':'background:#2b190d;color:#f3e5c2;--b:#eab655'},
+ size=(27.5,16.2,12.8,20),h2=(29,8,38),bw=(56,16.4,164),css='.b p{font-size:1.07em}')
+
+# ---- 76. The crucifixion (Matthew 27; John 19): the curtain of the temple in needlework, split from above until below. The Lord and the cross are not drawn. Drawings in tract_crucifixion.py.
+import tract_crucifixion as xi
+event('crucifixion','family=Cormorant+SC:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,700;1,400',('700','"Cormorant SC",Georgia,serif'),'"EB Garamond",Georgia,serif',[xi.one(),xi.two(),xi.three(),xi.four()],[xi.tear(),xi.colors()],xi.cover(),{
+ 'page':'#1c0a24','head':'#120a26','h1':'color:#ffe7a6;text-shadow:0 .02em 0 #a5162a,0 .045em 0 #1c0a24','say':'background:#f1e6cf;color:#2a1030;--b:#8c1526;border:3px dashed #8c1526;outline:4px solid #f1e6cf',
+ 'l':[('#f1e6cf','#2a1030','#8c1526','#5c1f62'),('#2c2a78','#f6eedd','#f3d483','#ffe7a6'),('#7d1222','#fbeedd','#ffd98a','#ffe7a6'),('#4d1a54','#f8ecdf','#f3d483','#ffe7a6')],
+ 'plain':'background:#f1e6cf;color:#2a1030;--b:#8c1526;border:3px dashed #5c1f62;outline:5px solid #f1e6cf','beware':'background:#f1e6cf;color:#2a1030;--b:#8c1526;border:4px dashed #8c1526;outline:5px solid #f1e6cf','bh':'#8c1526','foot':'background:#120a26;color:#f1e6cf;--b:#f3d483'},
+ size=(26,14.6,11.6,19.5),h2=(28,7.8,37),bw=(62,18,176),end=xi.hem(),css='.b p{font-size:1.06em}')
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
