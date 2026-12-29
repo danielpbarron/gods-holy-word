@@ -23,7 +23,7 @@ P('CBN\'s page on praying for a miracle warns against a prayer:')
 said('Be careful not to start or end a prayer by saying blindly, "If it be Thy will."', MIRACLE, PAT + '"How Do I Pray For a Miracle?"')
 P('Instead, it says, find out in advance what God will do, and then ask Him for the miracle you know He wants. The Lord Joshua, who knew the Father as no one else does, prayed this way on the night He was betrayed:')
 V('Matthew', 26, 39)
-P('He ended His prayer with the very words Robertson says to be careful of, and He taught us to say them (' + r('Matthew', 6, 10) + '). James commands them, because we do not know what tomorrow holds:')
+P('He began His prayer with "if" and ended it with His Father\'s will, the very thing Robertson says to be careful of, and He taught us to pray, ' + sq('Let your will be', 'Matthew', 6, 10) + '. James commands such words, because we do not know what tomorrow holds:')
 V('James', 4, 13, 16)
 P('The brethren who could not persuade Paul to stay away from Jerusalem did not go on asking until they had an answer in advance. They said, ' + sq('Let the will of the Lord be', 'Acts', 21, 14) + '. '
   'And where we do not know what to pray, that is no fault to be cured. It is why the spirit helps us (' + r('Romans', 8, 26) + ').')
@@ -34,7 +34,7 @@ said('We continue to ask God to act, when, in fact, He has given us the authorit
      'We are to command the money to come to us, command the storm to be stilled, command the demon to come out, command the leg to grow, command the cancer to leave.', MIRACLE, PAT + '"How Do I Pray For a Miracle?"')
 P('In another piece on the site he says of man under God,')
 said('there can be control over the natural world. Winds, storms, disease, sickness, death, finances, even demons must obey.', KINGDOM, PAT + '"Pat\'s Perspective: Kingdom Power"')
-P('Christ gave His twelve authority over unclean spirits and diseases (' + r('Matthew', 10, 1) + '). He gave no one authority to call money to himself, and He never told us to stop asking God and give orders instead. '
+P('Christ gave His twelve authority over unclean spirits and diseases (' + r('Matthew', 10, 1) + '). No verse gives anyone authority to call money to himself. And where the Lord speaks of saying to a mountain, ' + sq('Be taken up', 'Mark', 11, 23)[:-1] + ', which Robertson quotes), He does not tell us to stop asking God. His next words are, ' + sq('when you pray, whatever things you ask', 'Mark', 11, 24) + '. '
   'When He Himself commanded the storm, those who saw it did not learn that they could do it too. They were afraid, and asked who He was:')
 V('Mark', 4, 41)
 P('Paul worked miracles. When he had a thorn in the flesh, he did not command it to leave. He asked, three times, and was told no:')
@@ -84,7 +84,7 @@ V('Zechariah', 14, 12)
 P('He does rule through fear. He commands the kings of the earth to serve Him that way, and tells them what will happen if they do not:')
 V('Psalms', 2, 9, 12)
 V('Jeremiah', 10, 7)
-P('And no one has a say in what He does:')
+P('And no one can strike His hand or call Him to account:')
 V('Daniel', 4, 35)
 P('See Darwin Fish\'s ' + A('fearofgod', 'The True Fear of God') + ' and ' + A('deception', 'Yehvah Is The Cause of Deception') + '.')
 
@@ -107,7 +107,7 @@ P('They are sinners, and this is the sin for which Joshua says a man is condemne
 V('John', 3, 18)
 V('2 Thessalonians', 1, 7, 9)
 P('Nor will anyone be able to say that he did not hear. ' + sq('But I say, did they not hear? Yes indeed', 'Romans', 10, 18) + '. God has made Himself known to all in what He made, so that they are without excuse (' + r('Romans', 1, 19) + '-20). '
-  'Robertson adds that God will not condemn people ' + il('if their own consciences excuse them', NEVER) + '. Paul\'s own conscience had nothing against him, and he did not rest on it:')
+  'Robertson adds that God will not condemn people ' + il('if their own consciences excuse them', NEVER) + ', though he grants that every one has sinned against his conscience. Paul\'s own conscience had nothing against him, and he did not rest on it:')
 V('1 Corinthians', 4, 4)
 V('Proverbs', 16, 25)
 P('Of infants he writes that they ' + il('are not guilty of anything', NEVER) + ', and on another page,')
@@ -147,7 +147,7 @@ P('Robertson makes no such distinction. He gives the debtor a rule, and tells hi
 said('If you give to God, He gives back thirty, sixty, and one hundredfold (see Matthew 13:23).', SECRET, PAT + '"The Secret of Financial Prosperity"')
 P('Open that verse and there is no money in it. The seed is the word of God, and the fruit is what it does in the one who understands it. The one place where wealth comes into the parable is as a thorn:')
 V('Matthew', 13, 22, 23)
-P('God does bless the giver (' + r('2 Corinthians', 9, 6) + '-8). But no one puts God in his debt, as if giving worked like the physical world, where, CBN\'s page on tithing says, ' + il('for every action, there is an equal and opposite reaction', GIVING) + '. '
+P('God does bless the giver (' + r('2 Corinthians', 9, 6) + '-8). But no one gives to God first, as if giving worked like the physical world, where, CBN\'s page on tithing says, ' + il('for every action, there is an equal and opposite reaction', GIVING) + '. '
   'Paul asks, ' + sq('who gave to him first and he shall repay him?', 'Romans', 11, 35) + ' He warns Timothy about men who think godliness is a way to gain, and tells him to withdraw from them (' + r('1 Timothy', 6, 5) + ') and what the gain really is:')
 V('1 Timothy', 6, 6, 10)
 P('On tithing see ' + A('fredprice', 'Fred Price Is A False Teacher', '#viii-tithing') + ', VIII. Tithing.')

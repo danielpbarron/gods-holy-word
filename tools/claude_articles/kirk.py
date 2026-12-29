@@ -100,7 +100,7 @@ P('Kirk called himself an evangelical. His pastor was <a href="../rob-mccoy/">Ro
 Q(S('Matthew', 7, 13, 14))
 
 H('II', 'A Gospel Of Man\'s Decision')
-P('Kirk always told his conversion as his own decision. To Russell Brand he said,')
+P('Kirk told his conversion as his own decision. To Russell Brand he said,')
 Q(kq('I gave my life to the Lord in fifth grade, and it\'s the most important decision I\'ve ever made', BRAND, BRANDL, 'I gave my life to the Lord in fifth grade'))
 P('And when Bill Maher asked whether his Christian school had put the faith into him, he answered,')
 Q(kq('I mean, I still had to make the decision for myself', MAHER, MAHERL))
@@ -133,7 +133,7 @@ Q(kq('Some of my greatest friends in the world are Catholic…I go to Catholic M
 P('The Mass worships a wafer as Christ, a false Christ (' + A('catholicism', 'Roman Catholicism Leads to Hell', '#vii-a-false-christ') + ', VII. A False Christ). '
   'The true Christ offered Himself once and sat down:')
 Q(S('Hebrews', 10, 12, 14))
-P('To be "open-minded" toward the worship of an idol is not what Scripture says. It says to come out:')
+P('To be "open-minded" toward joining a church that worships an idol is not what Scripture says. It says to come out:')
 Q(S('2 Corinthians', 6, 14, 17))
 Q(S('1 John', 5, 21))
 
@@ -185,6 +185,8 @@ P('So it was with the men Kirk praised. When Tucker Carlson, who was raised Epis
 Q(kq('That means you\'re a true Christian.', TUCK, TUCKL))
 P('Earlier, when Carlson spoke of his "inherent shittiness," Kirk said, ' + il('That\'s why you\'re a good Christian.', TUCK) + own_note('A true believer rightly knows that he is inherently bad (' + r('Romans', 7, 18) + '; ' + r('Jeremiah', 17, 9) + '), but that knowledge on its own does not prove that someone is a good Christian. Even Judas said, "I sinned" (' + r('Matthew', 27, 4) + ').') + ' '
   'He went on to say that Christianity begins with understanding that you are totally depraved. '
+  'Carlson was right about himself, since ' + fslib.sq('all sinned and fall short of the glory of the God', 'Romans', 3, 23) + ', and God shows mercy to the undeserving, '
+  'as He did to the tax collector who said, ' + fslib.sq('God, be merciful to me, the sinner!', 'Luke', 18, 13, 14) + '. '
   'But the Lord said His true disciples are those who remain in His word:')
 Q(S('John', 8, 31, 32))
 P('And to Jordan Peterson, about his lecture series on the Bible, Kirk said,')
@@ -194,9 +196,11 @@ Q(S('2 Peter', 1, 20, 21))
 H('VII', 'Conclusion')
 P('Kirk said he wanted to be remembered ' + il('for courage for my faith', ICED, 'courage for my faith') + '. Courage is not the test,' + own_note('True believers do have courage: "The wicked flee when no one pursues, but the righteous are confident like a young lion" (' + r('Proverbs', 28, 1) + '). But courage alone is not evidence that someone is saved.') + ' nor fame, nor even dying for what one says:')
 Q(S('1 Corinthians', 13, 3))
-P('Love "rejoices with the truth" (' + r('1 Corinthians', 13, 6) + '). The faith Kirk taught made a man\'s salvation his own decision, called Mary the solution and the Mass something to be open-minded about, '
-  'called the Catholic and Orthodox churches a positive trend, Mormons great people, Adventists prophetic, and a man who said he was too flawed to be associated with Christianity a true Christian, '
-  'and put doctrine below liberty. That is the broad way the Lord warned of, and Christ\'s sheep do not follow it:')
+P('Love "rejoices with the truth" (' + r('1 Corinthians', 13, 6) + '). The faith Kirk taught made a man\'s salvation his own decision, and put doctrine below liberty. '
+  'It called Mary the solution to toxic feminism, was open-minded about becoming Catholic, and called young people\'s going to the Catholic and Orthodox churches a positive trend. '
+  'It called Mormons great people, and the Adventists\' Sabbath prophetic. '
+  'And when Tucker Carlson called himself a flawed person, Kirk told him on that alone, "That means you\'re a true Christian." '
+  'That is the broad way the Lord warned of, and Christ\'s sheep do not follow it:')
 Q(S('John', 10, 5))
 P('He died holding these things. Minutes before he was shot at Utah Valley University, he told the crowd ' + il('Mormons are great people', UVU) + ', and he was still speaking live to that crowd when he was shot. '
   'He had every opportunity to confess and forsake these errors, and there is no reason to believe that he did. The fruit is evident, and Scripture\'s word is that he did not have God (' + r('2 John', 1, 9) + ').' + own_note('And where do such people go? "These will go away into eternal punishment" (' + r('Matthew', 25, 46) + '), into "the eternal fire that was prepared for the Devil and his messengers" (' + r('Matthew', 25, 41) + '). See ' + A('hell', 'Hell', '#iii-the-people') + ', III. The People.') + ' '

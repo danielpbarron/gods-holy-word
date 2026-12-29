@@ -19,12 +19,12 @@ P('In February 2021 Jesse Lee Peterson had <a href="https://www.jorymicah.com/">
 H('I', '"I Don\'t Believe That There Is A Law"')
 P('Micah says,')
 Q(fs('A lot of times they\'re man-made laws and yeah we look at scripture and we cherry-pick and we do this and then all of a sudden we have a new law. So I don\'t believe that there is a law that men are to be an authority over women.', 'Jory Micah'))
-P('But Paul says the women are "to be in subjection, just as also the law says" (quoted at the top). The law he means goes back to the beginning. To the woman God said,')
+P('But Paul says the women are "to be in subjection, just as also the law says" (quoted at the top). The law says it from the beginning. To the woman God said,')
 Q(darwin('Genesis', 3, 16))
 P('Paul gives the same two reasons from Genesis when he writes, "I do not permit a woman to teach, nor to have authority over a man": "For Adam was formed first, then Eve; and Adam was not deceived, but the woman, being deceived, came to be in transgression" (' + r('1 Timothy', 2, 12, '1 Timothy 2:12-14') + '). That is not a verse picked out of its place. It is the order of creation and of the fall. See ' + CURSE + ' and ' + AUTH + '.')
 
 H('II', '"Women Are Preachers Throughout The Whole Bible"')
-P('Micah says, ' + fq('actually women are preachers throughout the whole Bible') + ', and asks, ' + fq('How can you be a prophet if you\'re not a preacher?') + ' She points to Deborah as ' + fq('basically the president of Israel') + '. Deborah was a prophetess and judged Israel (' + r('Judges', 4, 4, 'Judges 4:4-5') + '). But when Barak would not go to battle without her, she told him it was to his shame:')
+P('Micah says, ' + fq('actually women are preachers throughout the whole Bible') + ', and asks, ' + fq('How can you be a prophet if you\'re not a preacher?') + ' She points to Deborah as ' + fq('basically the president of Israel') + '. Deborah was a prophetess and judged Israel (' + r('Judges', 4, 4, 'Judges 4:4-5') + '). But when Barak would not go to battle without her, she told him the glory would not be his:')
 Q(darwin('Judges', 4, 8, 9))
 P('A woman judging Israel is not a pattern for the assemblies. "My people, children are their oppressors, and women rule over them" (' + r('Isaiah', 3, 12) + '). Women prophesied (' + r('Acts', 21, 9) + '), but in the assemblies the word is plain: "Let your women be silent." See ' + FS('garland-hunt', 'Let A Woman Teach') + '.')
 

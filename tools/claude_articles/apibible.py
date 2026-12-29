@@ -44,7 +44,7 @@ P('API.Bible\'s help page lists what must be done before a key is given:')
 Q(cq('Review and accept the <b>Statement of Orthodoxy</b>', NEWAPP, 'API.Bible, How to Create a New App, step 3'))
 Q(cq('Check the box confirming <b>"I verify that I, the undersigned individual, agree and accept"</b>', NEWAPP, 'API.Bible, How to Create a New App, step 3'))
 Q(cq('Click <b>Accept the Terms</b> to digitally sign ... You must accept all required documents before proceeding.', ACCOUNT, 'API.Bible, Creating an API.Bible Account, step 3'))
-P('The "Statement of Orthodoxy" is the Apostles\' Creed. It is not in the Bible, and in spite of its name no one can show that an apostle wrote it. '
+P('The "Statement of Orthodoxy" is the Apostles\' Creed. It is not in the Bible, and in spite of its name the Scripture nowhere says that an apostle wrote it. '
   'Yet it is asked of everyone who wants a key, and the help pages name no exception, not even for a site that wants only the King James Version.' + own_note(
       'The King James Version and other old translations can be had elsewhere without any of this. What the creed stands in front of is this service, and the many translations it hands out, newer ones included. '
       'Nor is the creed asked of a person who only reads a website that uses the service. It is asked of the one who would put the Scriptures before others.'))
@@ -77,7 +77,7 @@ P('But that one faith is not a universal company of churches who disagree with e
 P('<b>"The communion of saints."</b> The creed does not say what this means, and API.Bible does not either. Rome does, and it says so as an explanation of this very creed. '
   'The Catechism begins, ' + il('After confessing \'the holy catholic Church,\' the Apostles\' Creed adds \'the communion of saints\'', CCC_SAINTS) + '. Under that heading it teaches the sacraments, prayer for the dead, and the intercession of dead saints:')
 Q(cq('Our prayer for them is capable not only of helping them, but also of making their intercession for us effective.', CCC_SAINTS, 'Catechism of the Catholic Church, 958'))
-P('Scripture knows of one mediator, not many:')
+P('Scripture says there is one mediator of God and men, and it is not the dead saints:')
 Q(S('1 Timothy', 2, 5))
 P('(See ' + A('catholicism', 'Roman Catholicism Leads to Hell', '#viii-idolatry') + ', VIII. Idolatry, A. Prayer To Saints.) A Protestant may say that he means something else by these words. '
   'Then he and the Catholic have signed the same line while believing different things, and the "orthodoxy" they share is only a form of words.')
