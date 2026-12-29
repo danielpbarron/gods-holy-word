@@ -37,7 +37,7 @@ P('Asked whether a man can overcome his fallen state, Thomas says, ' + fq('It is
 Q(S('John', 6, 44))
 
 H('V', 'Conclusion')
-P('Thomas needs a God who will not call him to change, so he imagines a God who can be anything. But the God of the Bible is not shaped by what men need. "You thought that I was altogether like you. I will rebuke you and set it in order before your eyes."')
+P('Asked why God would call him and not change him, Thomas answers with a God who can be anything. But the God of the Bible is not shaped by what men need. "You thought that I was altogether like you. I will rebuke you and set it in order before your eyes."')
 
 finish('curt-thomas', 'A Man Of One.. Man? Pastor Curt D. Thomas On The Fallen State', 'A Man Of One.. Man?',
        'The False Teaching Of Curt D. Thomas')
