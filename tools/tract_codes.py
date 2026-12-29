@@ -124,7 +124,9 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'bush': 'Almendra:wght@700&family=Lora:wght@700',
         'sinai': 'League+Gothic&family=PT+Serif:wght@700',
         'korah': 'Sigmar+One&family=Hind:wght@700',
-        'serpent': 'Kumar+One&family=Mukta:wght@800'}
+        'serpent': 'Kumar+One&family=Mukta:wght@800',
+        'jericho': 'Bevan&family=Cabin:wght@700',
+        'sunstill': 'Poppins:wght@600;800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1249,9 +1251,25 @@ def serpent():
     return card('serpent', d.pane(-760, 20, T.svg('qa')) + d.pane(20, 1512, M.svg('qb')) + d.pane(1510, 2240, U.svg('qc')), d.R(140, 184, 920, 920, d.RED) + d.R(152, 196, 896, 896, d.GOLD) + d.R(164, 208, 872, 872, d.DARK) + d.R(170, 214, 860, 860, '#fdf6e4'), d.DARK, '#7d1512', ('Kumar One', 400, 130, '#f7cf73'), ('Mukta', 800, 58, d.IVORY), ('Kumar One', 400, 104, d.IVORY), y=(152, 1168, 1306, 1440))
 
 
+def jericho():
+    import tract_jericho as d
+    r = d.random.Random(3); o = d.Iso(600 - 12 * 30 * d.C30, -330, 30); q = d.random.Random(5); u = d.random.Random(8)
+    b = d.R(-60, -760, 1320, 3000, '#7c3f63') + d.pane(-760, 16, d.lin('qs', ((0, '#53396b'), (.5, '#b0597a'), (1, '#fbd79c')), 0, -760, 0, -160) + d.R(-60, -760, 1320, 800, 'url(#qs)') + d.kinds(30, 'qa') + d.ground(-190, 40, 4, -60, 1260, n=60) + d.zig(d.Iso(600 - 8 * 30 * d.C30, -390, 30), 'qa', r, -3, 4, 8, 8) + ''.join(d.put(d.guy(d.IVORY, 'horn'), 70 + i * 176, 2, 2.9) for i in range(7)))
+    b += d.pane(1500, 2240, d.R(-60, 1500, 1320, 760, '#d98a72') + d.ground(1800, 2260, 6, -60, 1260, n=90) + d.kinds(34, 'qb') + d.dust([(q.uniform(-60, 1260), 1800 + q.gauss(0, 60), q.uniform(24, 70)) for _ in range(50)], o=.55) + ''.join(d.tumble('qb', [(x + u.uniform(-20, 20), y + u.uniform(-26, 26)) for x in range(-40, 1280, s)], u) for y, s in ((1600, 210), (1700, 170), (1800, 130), (1900, 96), (1980, 80), (2060, 74), (2140, 70))))
+    b += d.R(-60, 8, 1320, 1496, '#5a2c50') + d.R(-60, 8, 1320, 10, '#fbd079') + d.R(-60, 1494, 1320, 10, '#fbd079')
+    return card('jericho', b, d.R(164, 208, 896, 896, '#2a1420') + d.R(150, 194, 900, 900, '#d99a5c') + d.R(160, 204, 880, 880, d.INK) + d.R(170, 214, 860, 860, '#fff6e4'), '#32161f', '#8f2a20', ('Bevan', 400, 138, '#fbe3b4'), ('Cabin', 700, 58, d.IVORY), ('Bevan', 400, 108, '#fbd079'), y=(148, 1168, 1306, 1440))
+
+
+def sunstill():
+    import tract_sunstill as d
+    b = d.R(-60, -760, 1320, 3000, d.BLUE) + d.pane(-760, 20, ''.join(f'<circle cx="600" cy="-320" r="{q}" fill="{c}"/>' for q, c in ((900, '#1a4da6'), (720, '#2360c4'), (560, d.BLUE), (420, '#4f93e6'), (330, d.PALE))) + d.sun(600, -320, 200, 20)) + d.R(-60, 14, 1320, 1492, d.INK)
+    b += d.pane(1506, 2240, d.R(-60, 1500, 1320, 760, d.NAVY) + ''.join(d.R(x, y, 9, 9, d.WHITE) for x, y in ((80, 1600), (260, 1700), (420, 1590), (900, 1640), (1080, 1580), (1130, 1760), (180, 1840), (980, 1820))) + d.T(d.BLUE, (-60, 2260), (-60, 1840), (600, 2130), (1260, 1840), (1260, 2260)) + d.T('#0c1a3a', (-60, 2260), (-60, 2010), (600, 2240), (1260, 2010), (1260, 2260)) + d.moon(600, 1780, 170))
+    return card('sunstill', b, d.R(150, 194, 900, 900, d.YEL) + d.R(170, 214, 860, 860, '#ffffff'), d.INK, '#c4230f', ('Poppins', 800, 152, d.WHITE), ('Poppins', 600, 54, d.YEL), ('Poppins', 800, 120, d.YEL), y=(152, 1172, 1312, 1448))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent, 'jericho': jericho, 'sunstill': sunstill}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

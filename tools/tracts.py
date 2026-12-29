@@ -2186,6 +2186,21 @@ event('serpent','family=Kumar+One&family=Mukta:wght@400;800',('400','"Kumar One"
  'plain':'background:#5c6f3a;color:#fdf5df;--b:#ffe39a;border:5px solid #231312;outline:5px solid #dd9f35','beware':'background:#9c2420;color:#fdf0d6;--b:#f7cf73;border:5px solid #231312;outline:5px solid #dd9f35','bh':'#f7cf73','foot':'background:#231312;color:#f1e2c0;--b:#e8a33a'},
  size=(21,12,9.5,16),h2=(22,6.2,30),bw=(44,13.5,125),lh=1.05)
 
+# ---- 69. The walls of Jericho (Joshua 6): seen from above at a slant and built brick by brick; it stands at the top of the page and falls further down. Drawings in tract_jericho.py.
+import tract_jericho as jr
+event('jericho','family=Bevan&family=Cabin:ital,wght@0,400;0,700;1,400',('400','"Bevan",Georgia,serif'),'"Cabin",sans-serif',[jr.one(),jr.two(),jr.three(),jr.four()],[jr.band(),jr.rubble()],jr.cover(),{
+ 'page':'#e9c78e','head':'#53396b','h1':'color:#fbe3b4;text-shadow:.02em .02em 0 #b5342a,.04em .04em 0 #b5342a,.06em .06em 0 #3a1f2b,.08em .08em 0 #3a1f2b','say':'background:#fbf0d9;color:#3a1f2b;--b:#b5342a;border:4px solid #3a1f2b;box-shadow:6px 6px 0 #3a1f2b',
+ 'l':[('#f6dfb4','#3a1f2b','#8f2a20','#9c2a20'),('#7c3f63','#fdf0dc','#fbd079','#fbd79c'),('#e4b874','#32161f','#5a1c18','#7d1c14'),('#53396b','#fbeedd','#ffc27a','#fbd79c')],
+ 'plain':'background:#2c7a78;color:#fdf6e6;--b:#ffe0a0;border:4px solid #3a1f2b;box-shadow:7px 7px 0 #3a1f2b','beware':'background:#b5342a;color:#fff3e0;--b:#ffd98a;border:4px solid #3a1f2b;box-shadow:9px 9px 0 #3a1f2b','bh':'#ffd98a','foot':'background:#3a1f2b;color:#f7e6cc;--b:#fbd079'},
+ size=(21.5,12.5,10,16.5),h2=(23,6.4,31),bw=(46,14,130))
+
+# ---- 70. The day the sun stood still (Joshua 10:9-14): nothing but circles, squares, triangles and straight lines. Drawings in tract_sunstill.py.
+import tract_sunstill as ss
+event('sunstill','family=Poppins:ital,wght@0,400;0,600;0,800;1,400',('800','"Poppins",Arial,sans-serif'),'"Poppins",Arial,sans-serif',[ss.one(),ss.two(),ss.three(),ss.four()],[ss.hours('sun'),ss.hours('moon')],ss.cover(),{
+ 'page':'#f6f0e4','head':'#1d55b5','h1':'color:#f6f0e4;letter-spacing:-.03em','say':'background:#ffc60b;color:#141414;--b:#141414','l':[('#f6f0e4','#141414','#e2301c','#c4230f'),('#ffc60b','#141414','#141414','#141414'),('#1d55b5','#ffffff','#ffc60b','#ffd84d'),('#141414','#f6f0e4','#ff7a1a','#ffc60b')],
+ 'plain':'background:#e2301c;color:#fff;--b:#fff;border-radius:0','beware':'background:#141414;color:#f6f0e4;--b:#ffc60b;border-left:16px solid #e2301c','bh':'#ffc60b','foot':'background:#12244f;color:#f6f0e4;--b:#ffc60b'},
+ size=(23,13,10.5,17.5),h2=(22,6.2,30),bw=(46,14,135),lh=.98,css='h2{letter-spacing:-.015em}')
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
