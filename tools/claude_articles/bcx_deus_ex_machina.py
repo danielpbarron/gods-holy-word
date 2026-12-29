@@ -110,7 +110,7 @@ P('What becomes of those who die without Him? The Collinses teach that a man has
 Q(say('muslim', 'this idea of hell is, hell is deletion. The punishment is just you’re gone', SC, words='this idea of hell is, hell is deletion'))
 P('That is what every wicked man hopes for. If it were so, then a man could do whatever he liked to other people for eighty years, and fall asleep, and never answer for it. But Joshua told of a rich man who died and was buried, and who was not gone:')
 Q(S('Luke 16:23-24', keep=[]))
-P('He told us to fear the one who is able to destroy both the soul and the body in hell (Matthew 10:28), and He said that in that place "their worm does not end, and the fire is not extinguished" (Mark 9:48). And the dead will not be raised by our descendants, or by any computer. "I will raise him up in the last day," He says of everyone who believes in Him (John 6:40).')
+P('He told us to fear the one who is able to destroy both the soul and the body in hell (Matthew 10:28), and He said of that place, "their worm does not end, and the fire is not extinguished" (Mark 9:48). And the dead will not be raised by our descendants, or by any computer. "I will raise him up in the last day," He says of everyone who believes in Him (John 6:40).')
 see('their-worm', 'Their Worm Does Not End')
 
 H('XII', '"Does Not Apply To All Homo Sapiens"')
