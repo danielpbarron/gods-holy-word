@@ -2122,6 +2122,22 @@ event('redsea','family=Yeseva+One&family=Mulish:ital,wght@0,400;0,800;1,400',('4
  'plain':'background:#0d4f6e;color:#f1fffb;--b:#ffd27a;border-radius:6px;box-shadow:0 0 0 4px #35aeb4','beware':'background:#a62f1b;color:#fff;--b:#ffd98f;border-radius:6px;box-shadow:0 0 0 5px #ffd27a','bh':'#ffe3a6','foot':'background:#06172b;color:#dff6f0;--b:#ffd27a'},
  size=(22.5,13,10.5,17.5),bw=(50,15.5,150),end=rs.morning())
 
+# ---- 61. The writing on the wall (Daniel 5): lamplight on plaster, the words burnt into it. The hand is only "the fingers of a man's hand". Drawings in tract_writing.py.
+import tract_writing as ww
+event('writing','family=Marcellus+SC&family=Crimson+Text:ital,wght@0,400;0,700;1,400',('400','"Marcellus SC",Georgia,serif'),'"Crimson Text",Georgia,serif',[ww.one(),ww.two(),ww.three(),ww.four()],[ww.frieze(),ww.band()],ww.cover(),{
+ 'page':'#120805','head':'#120805','h1':'color:#ffe3a0;text-shadow:0 .03em 0 #6d420c,0 0 .5em #120805,0 0 .3em #120805','say':'background:#1d0d08;color:#f8e6c2;--b:#ffc65a;border:2px solid #ecb640;outline:4px solid #1d0d08',
+ 'l':[('linear-gradient(#3a1a0e,#2a120a)','#f8e6c2','#ffc65a','#fff4d2'),('linear-gradient(#f0d3a0,#f8e6c4 30%,#edcf9a)','#2a120a','#7a1c10','#7a1c10'),('linear-gradient(#17375e,#0c2140)','#eaf2f8','#ffd98a','#ffe9b8'),('linear-gradient(#2a120a,#120805)','#f8e6c2','#ffc65a','#fff4d2')],
+ 'plain':'background:#17375e;color:#f3f6f8;--b:#ffd98a;border:4px solid #ecb640;outline:3px solid #0c2140','beware':'background:#5c1424;color:#fdeedd;--b:#ffd98a;border:4px solid #ecb640;outline:4px solid #2a0810','bh':'#ffd98a','foot':'background:#0b0403;color:#f0dcb6;--b:#ffc65a'},
+ size=(23,13.5,10.5,17.5),bw=(54,16.5,150))
+
+# ---- 62. Mount Carmel (1 Kings 18): a lino cut in black, orange, yellow and blue. Drawings in tract_carmel.py.
+import tract_carmel as cm
+event('carmel','family=Passion+One:wght@700;900&family=Asap:ital,wght@0,400;0,800;1,400',('900','"Passion One",Impact,sans-serif'),'"Asap",sans-serif',[cm.one(),cm.two(),cm.three(),cm.four()],[cm.ring(),cm.cloud()],cm.cover(),{
+ 'page':'#f5ead2','head':'#15110f','h1':'color:#f5ead2;-webkit-text-stroke:.05em #15110f;paint-order:stroke fill;text-transform:uppercase','say':'background:#ee5a1c;color:#15110f;--b:#15110f;border:5px solid #15110f;outline:4px solid #fbb934',
+ 'l':[('#f5ead2','#15110f','#b8280f','#b8280f'),('#15110f','#f5ead2','#ff7a3c','#fbb934'),('#fbb934','#15110f','#8e1c08','#8e1c08'),('#1f5b7c','#fdf5e2','#ffd06a','#ffd06a')],
+ 'plain':'background:#ee5a1c;color:#15110f;--b:#15110f;border:5px solid #15110f;outline:4px solid #fbb934','beware':'background:#15110f;color:#f5ead2;--b:#fbb934;border:6px solid #ee5a1c;outline:4px solid #15110f','bh':'#ff7a3c','foot':'background:#15110f;color:#f5ead2;--b:#fbb934'},
+ size=(32,16.5,14.5,22),h2=(30,8.2,40),bw=(60,20,180),lh=.86)
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
