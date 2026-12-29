@@ -6,9 +6,10 @@
 // A longer clip, with the talk around a quote (Daniel 2026-12-28), says how long it is: data-len="48" is its seconds. When it
 // has other quotes of the page in it, those have no button: data-in="audio/its-words.mp3" names the clip they are heard in,
 // data-at="12.3 15.2" is where in it (also on the clip's own link). Each quote is marked in the text while it is being said.
-// A quote with no button says "in the clip above" when the reader could miss that: in a block quote, and under another heading
-// than the clip's button (then the note names that section and links to it). The button itself only says the time, not how many
-// quotes the clip has (Daniel 2026-12-29).
+// A block quote with no button says "in the clip above". The button itself only says the time, not how many quotes the clip
+// has (Daniel 2026-12-29). A quote whose clip's button is under another heading, or has other clips between it and the quote,
+// gets a button of its own for that same clip, and says "same clip as in section I": until 2026-12-29 it had a link to that
+// section, and Daniel could not tell which button there was meant, and had to scroll all the way back to his place.
 (function () {
   var links = document.querySelectorAll('a[data-clip]'), KEY = 'ghw-noclips', off = false, au;
   try { off = !!sessionStorage.getItem(KEY); } catch (e) {}
@@ -61,10 +62,10 @@
     cancelAnimationFrame(frame);
     if (!now || au.paused) return;
     if (au.duration > 0 && isFinite(au.duration)) ring(now, Math.min(1, au.currentTime / au.duration));
-    saying(now.clipLink.getAttribute('data-clip'), au.currentTime);
+    saying(now.clipSrc, au.currentTime);
     frame = requestAnimationFrame(step);
   }
-  function rest() { clearTimeout(timer); if (now) { face(now, ''); ring(now, 0); saying(now.clipLink.getAttribute('data-clip'), -9); } now = null; }
+  function rest() { clearTimeout(timer); if (now) { face(now, ''); ring(now, 0); saying(now.clipSrc, -9); } now = null; }
   function giveUp() {
     if (!now) return;
     var link = now.clipLink;
@@ -83,7 +84,7 @@
     if (going && going.then) going.then(null, function (e) { if (now === b && e.name !== 'AbortError') giveUp(); });
   }
   function press(b) {
-    if (b !== now) { au.pause(); rest(); now = b; au.src = b.clipLink.getAttribute('data-clip'); start(); }
+    if (b !== now) { au.pause(); rest(); now = b; au.src = b.clipSrc; start(); }
     else if (au.paused) start();
     else { clearTimeout(timer); au.pause(); }
   }
@@ -92,18 +93,18 @@
   au.addEventListener('ended', rest);
   au.addEventListener('error', giveUp);
 
-  Array.prototype.forEach.call(links, function (a) {
+  function button(a, lead) {             // a: the quote's link; lead: the link that names its clip (a itself, or the quote the clip was cut for)
     var box = document.createElement('span'), b = document.createElement('button'), before = a.previousSibling;
-    box.className = 'clip'; b.type = 'button'; b.clipLink = a;
+    box.className = 'clip'; b.type = 'button'; b.clipLink = a; b.clipSrc = lead.getAttribute('data-clip');
     b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle class="disc" cx="12" cy="12" r="11"/><path class="sign"/><circle class="ring" cx="12" cy="12" r="11" pathLength="100"/></svg>';
-    b.clipTime = time(a);
+    b.clipTime = time(lead);
     if (b.clipTime) b.appendChild(document.createTextNode(b.clipTime));
     face(b, ''); ring(b, 0);
     b.addEventListener('click', function () { press(b); });
     box.appendChild(b);
     // a block quote's link is its source, at the end: the button goes to the start, before the words (Daniel 2026-12-27)
     var para = a.closest('blockquote') && a.closest('p,blockquote');
-    if (para && para.querySelectorAll('a[data-clip]').length === 1) { box.className = b.clipTime ? 'clip first long' : 'clip first'; para.insertBefore(box, para.firstChild); }
+    if (para && para.querySelectorAll(a === lead ? 'a[data-clip]' : 'a[data-clip],a[data-in]').length === 1) { box.className = b.clipTime ? 'clip first long' : 'clip first'; para.insertBefore(box, para.firstChild); }
     else {
       // before the quotation mark, and never parted from it at the end of a line
       if (before && before.nodeType === 3 && /["\u201c]$/.test(before.data)) box.appendChild(before.splitText(before.data.length - 1));
@@ -112,33 +113,38 @@
       if (!/\s/.test(a.textContent)) box.appendChild(a);   // a one-word link ("listen") stays on the button's line
     }
     // a link that is only the clip itself plays it here too; a link to the source still goes there
-    if (a.getAttribute('href') === a.getAttribute('data-clip')) a.addEventListener('click', function (e) {
+    if (a.getAttribute('href') === b.clipSrc) a.addEventListener('click', function (e) {
       if (off || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       e.preventDefault(); press(b);
     });
-  });
+  }
+  var owners = [];                       // the links that have a button
+  each(links, function (a) { button(a, a); owners.push(a); });
 
   var heads = document.querySelectorAll('h2[id].sec');
   function section(el) { var h = null; each(heads, function (x) { if (x.compareDocumentPosition(el) & 4) h = x; }); return h; }
   each(document.querySelectorAll('[data-in]'), function (a) {
-    var block = a.closest('blockquote'), lead = null, note = document.createElement('span'), after = a.nextSibling, h, to, num;
-    each(links, function (l) { if (l.getAttribute('data-clip') === a.getAttribute('data-in')) lead = l; });
+    var block = a.closest('blockquote'), lead = null, note = document.createElement('span'), after = a.nextSibling, at = a.parentNode, clip = a.getAttribute('data-in'), near = null, between = 0, h, num;
+    each(links, function (l) { if (l.getAttribute('data-clip') === clip) lead = l; });
     if (!lead) return;
-    h = section(lead);
-    if (h === section(a)) {
+    // the nearest button above the quote that plays its clip, and how many other buttons lie between the two
+    each(owners, function (o) {
+      if ((o.compareDocumentPosition(a) & 4) && (o.getAttribute('data-clip') || o.getAttribute('data-in')) === clip && (!near || (near.compareDocumentPosition(o) & 4))) near = o;
+    });
+    each(owners, function (o) { if (near && (near.compareDocumentPosition(o) & 4) && (o.compareDocumentPosition(a) & 4)) between++; });
+    if (near && !between && section(near) === section(a)) {
       if (!block) return;
       note.appendChild(document.createTextNode('in the clip above'));
     } else {
-      note.appendChild(document.createTextNode('in the clip '));
-      to = document.createElement('a'); num = h && /^\s*([IVXL]+)\./.exec(h.textContent);
-      to.href = h ? '#' + h.id : '#'; to.textContent = num ? 'in section ' + num[1] : 'at the top';
-      note.appendChild(to);
+      h = section(lead); num = h && /^\s*([IVXL]+)\./.exec(h.textContent);
+      note.appendChild(document.createTextNode('same clip as ' + (h === section(a) ? 'above' : num ? 'in section ' + num[1] : 'at the top')));
+      button(a, lead); owners.push(a);
     }
     note.className = 'clipnote';
-    if (block) { note.insertBefore(document.createTextNode(', '), note.firstChild); a.parentNode.insertBefore(note, after); return; }
+    if (block) { note.insertBefore(document.createTextNode(', '), note.firstChild); at.insertBefore(note, after); return; }
     // in a sentence: after the closing quotation mark
     note.insertBefore(document.createTextNode(' ('), note.firstChild); note.appendChild(document.createTextNode(')'));
     if (after && after.nodeType === 3) { num = /^[^\s"\u201d]*["\u201d]/.exec(after.data); if (num) after = after.splitText(num[0].length); }
-    a.parentNode.insertBefore(note, after);
+    at.insertBefore(note, after);
   });
 })();

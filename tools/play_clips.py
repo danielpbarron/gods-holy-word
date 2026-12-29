@@ -8,6 +8,7 @@
 # seconds, and "at", where the quote is in it (from and to, in seconds). Other quotes of the page heard in the same clip have no
 # button of their own ("the other quotes shouldn't get a play button because their clip is covered by another"): "in" names that
 # clip in place of "clip". They become data-len, data-at and data-in on the links; docs/play.js uses them.
+# docs/play.js still gives such a quote a button for that same clip when the clip's own button is not right above it (Daniel 2026-12-29).
 # Run by tools/cachebust.py, so a rebuilt article gets its buttons back. Safe to run again.
 import glob, html, json, os, re
 
