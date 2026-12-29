@@ -2265,6 +2265,14 @@ event('ananias','family=Playfair+Display+SC:wght@700;900&family=Libre+Caslon+Tex
  'plain':'background:#eef0dc;color:#1d2f28;--b:#8a3420;border:2px solid #1d3b32;outline:2px solid #1d3b32;outline-offset:4px','beware':'background:#f6f4e2;color:#1d2f28;--b:#8a3420;border:5px double #8a3420;outline:2px solid #1d3b32;outline-offset:4px','bh':'#8a3420','foot':'background:#142a23;color:#eaf0dd;--b:#f3cfae'},
  size=(23.5,13.4,10.4,17.4),h2=(24,6.6,31),bw=(54,15.4,150),css='.b p{font-size:.95em}.say{font-size:clamp(12px,3.6vw,23px)}')
 
+# ---- 79. The great white throne (Revelation 20:11-15): only light, greys, and the lake of the fire as the one color. Drawings in tract_whitethrone.py.
+import tract_whitethrone as wt
+event('whitethrone','family=Bodoni+Moda:opsz,wght@6..96,700;6..96,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;1,6..72,400',('900','"Bodoni Moda",Georgia,serif'),'"Newsreader",Georgia,serif',[wt.one(),wt.two(),wt.three(),wt.four()],[wt.great(),wt.cast()],wt.cover(),{
+ 'page':'#eef2f5','head':'#c9d3dc','h1':'color:#15191e;text-shadow:0 .03em .14em #fff','say':'background:#fff;color:#22272d;--b:#000;box-shadow:0 2px 22px rgba(86,97,109,.4)',
+ 'l':[('#ffffff','#262b31','#000000','#000000'),('#e6ebf0','#22272d','#000000','#000000'),('#ffffff','#262b31','#000000','#000000'),('#8f1a08','#fff1e4','#ffc97a','#ffd98f')],
+ 'plain':'background:#fff;color:#22272d;--b:#000;box-shadow:0 2px 22px rgba(60,20,10,.4)','beware':'background:#fff;color:#22272d;--b:#a81f0a;box-shadow:0 2px 22px rgba(60,20,10,.4)','bh':'#c4260e','foot':'background:#2c0502;color:#ffe9d9;--b:#ffb066'},
+ size=(24,13.8,10.8,17.8),h2=(25,6.9,32),bw=(54,15.4,152),css='h1{font-variation-settings:"opsz" 11}h2{font-variation-settings:"opsz" 11}#beware h2{font-variation-settings:"opsz" 14}body{font-size:20px}@media(min-width:860px){body{font-size:22px}}')
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
