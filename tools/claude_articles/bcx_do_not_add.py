@@ -193,4 +193,4 @@ P('The Pharisees "bind heavy burdens and hard to bear and put them upon men\'s s
 P('God\'s commandments, John says, "are not burdensome" (1 John 5:3). We have broken them all the same, and that is what we need to be forgiven for. On the last day nobody will be asked whether he moved civilization forward. Joshua says, "the word which I spoke, that judges him on the last day" (John 12:48). To people who are worn out with trying to be good enough, by God\'s rules or by somebody else\'s, Joshua Christ says,')
 Q(S('Matthew 11:28-30', keep=[]))
 P('See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
-done('do-not-add', 'Do Not Add Upon The Word: Based Camp Falsely Says That The Bible Needs New Sins', 'Do Not Add Upon The Word', 'Based Camp Falsely Says That The Bible Needs New Sins')
+done('do-not-add', 'Do Not Add Upon The Word: Based Camp Falsely Says The Bible Needs New Sins', 'Do Not Add Upon The Word', 'Based Camp Falsely Says The Bible Needs New Sins')

@@ -137,4 +137,4 @@ P('That was not said of our sins. It was said of our "righteousnesses." No one h
 Q(S('Acts 16:31', keep=[]))
 P('That same night he washed their wounds, and gave them food, and rejoiced (Acts 16:33-34). There are his good works, and see when he did them.')
 P('See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
-done('by-grace', 'By Grace You Have Been Saved: Based Camp Falsely Says That We Are Saved By Works', 'By Grace You Have Been Saved', 'Based Camp Falsely Says That We Are Saved By Works')
+done('by-grace', 'By Grace You Have Been Saved: Based Camp Falsely Says We Are Saved By Works', 'By Grace You Have Been Saved', 'Based Camp Falsely Says We Are Saved By Works')

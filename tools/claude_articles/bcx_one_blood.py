@@ -198,4 +198,4 @@ Q(S('Acts 17:30-31'))
 P('See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
 done('one-blood', 'From One Blood Every Nation (Based Camp)', 'From One Blood Every Nation',
-     'Based Camp Falsely Says That There Were Men Before Adam')
+     'Based Camp Falsely Says There Were Men Before Adam')

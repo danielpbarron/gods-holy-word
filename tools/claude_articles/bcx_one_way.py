@@ -196,4 +196,4 @@ P('There is one mediator, and He gave Himself for all, for the Jew and the Arab 
 Q(S('John 10:7-9', keep=['Joshua speaks in the context', 'The sheep of the past', 'That door is truth']))
 P('The door is open to everyone. See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
-done('one-way', 'No One Comes To The Father Except Through Me (Based Camp)', 'No One Comes To The Father Except Through Me', 'Based Camp Falsely Says That Other Religions Are True Too')
+done('one-way', 'No One Comes To The Father Except Through Me (Based Camp)', 'No One Comes To The Father Except Through Me', 'Based Camp Falsely Says Other Religions Are True Too')

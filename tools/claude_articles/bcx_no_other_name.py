@@ -140,4 +140,4 @@ P('There were never two ways, one for the Jew and another for the rest of us. Ch
 Q(S('Zechariah 12:10', keep=['“They shall look to me whom they pierced”']))
 P('If you are a Jew, this is your Messiah, and He came to you first. "For the promise is to you and to your children and to all who are afar off, as many as the Lord our God might call" (Acts 2:39). See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
-done('no-other-name', 'The Salvation Is Not In Any Other (Based Camp)', 'The Salvation Is Not In Any Other', 'Based Camp Falsely Says That Jews Do Not Need Christ')
+done('no-other-name', 'The Salvation Is Not In Any Other (Based Camp)', 'The Salvation Is Not In Any Other', 'Based Camp Falsely Says Jews Do Not Need Christ')
