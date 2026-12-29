@@ -271,8 +271,25 @@ ${m.ask ? `<br><a href="/admin/groups?answers=${esc(name.slice(2))}">See the ans
 
 // For a day the Spanish pages were at /spanish/<the book's English name>/ (holygods.org/spanish/john/3/). Daniel had them
 // moved to Spanish addresses, /espanol/juan/3/, with the old ones still leading there (2026-12-26): links to them were
-// already posted. A browser keeps the #verse of the link through the redirect. Only John's folder had another name.
-const SPANISH_BOOKS = { john: 'juan' };
+// already posted. A browser keeps the #verse of the link through the redirect. The books whose folder has another name in
+// Spanish (SLUG in tools/spanish.py; the others are the same in both), so that /spanish/exodus/3/ leads to
+// /espanol/exodo/3/ too.
+const SPANISH_BOOKS = {
+  __proto__: null,
+  exodus: 'exodo', leviticus: 'levitico', numbers: 'numeros', deuteronomy: 'deuteronomio', joshua: 'josue',
+  judges: 'jueces', ruth: 'rut', '1-kings': '1-reyes', '2-kings': '2-reyes', '1-chronicles': '1-cronicas',
+  '2-chronicles': '2-cronicas', ezra: 'esdras', nehemiah: 'nehemias', esther: 'ester', psalms: 'salmos',
+  proverbs: 'proverbios', ecclesiastes: 'eclesiastes', 'song-of-songs': 'cantares', isaiah: 'isaias',
+  jeremiah: 'jeremias', lamentations: 'lamentaciones', ezekiel: 'ezequiel', hosea: 'oseas', obadiah: 'abdias',
+  jonah: 'jonas', micah: 'miqueas', habakkuk: 'habacuc', zephaniah: 'sofonias', haggai: 'hageo',
+  zechariah: 'zacarias', malachi: 'malaquias', matthew: 'mateo', mark: 'marcos', luke: 'lucas', john: 'juan',
+  acts: 'hechos', romans: 'romanos', '1-corinthians': '1-corintios', '2-corinthians': '2-corintios',
+  galatians: 'galatas', ephesians: 'efesios', philippians: 'filipenses', colossians: 'colosenses',
+  '1-thessalonians': '1-tesalonicenses', '2-thessalonians': '2-tesalonicenses', '1-timothy': '1-timoteo',
+  '2-timothy': '2-timoteo', titus: 'tito', philemon: 'filemon', hebrews: 'hebreos', james: 'santiago',
+  '1-peter': '1-pedro', '2-peter': '2-pedro', '1-john': '1-juan', '2-john': '2-juan', '3-john': '3-juan',
+  jude: 'judas', revelation: 'apocalipsis',
+};
 function spanishAddress(path) {
   const m = path.match(/^\/(?:spanish|espanol)(?:\/([^/]*)(\/.*)?)?$/);
   return '/espanol/' + (m && m[1] ? (SPANISH_BOOKS[m[1]] || m[1]) + (m[2] || (m[1].includes('.') ? '' : '/')) : '');
