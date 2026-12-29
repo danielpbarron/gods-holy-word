@@ -65,7 +65,7 @@ Q(S('Matthew 3:9-10'))
 P('When they told Joshua that God was their father, He answered, "If God were your father, you would love me, for I came and am from God" (John 8:42). He said that they would see Abraham and Isaac and Jacob in the kingdom of God, "and yourselves cast outside" (Luke 13:28). Paul says who is a Jew before God:')
 Q(S('Romans 2:28-29', keep=['Deuteronomy 10:16']))
 P('See ' + AS('jews', 'ii-the-jews', 'Who Are The Jews?'))
-P('Paul knew what it was to be a Jew without Christ. No one could have followed the old covenant with more zeal than he did. If Malcolm Collins is right, then Paul was right with God on the day that he set out for Damascus. Paul did not think so:')
+P('Paul knew what it was to be a Jew without Christ. He was "more abundantly zealous" for the traditions of his fathers than many his own age (Galatians 1:14). If Malcolm Collins is right, then Paul was right with God on the day that he set out for Damascus. Paul did not think so:')
 Q(S('Philippians 3:5-9', keep=['ζῆλον']))
 P('He counted it as dung. He calls the man that he had been "a blasphemer and a persecutor" (1 Timothy 1:13). And he told Peter, another Jew, that if righteousness could be had through the law, "then Christ died for nothing" (Galatians 2:21).')
 
