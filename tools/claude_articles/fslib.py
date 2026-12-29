@@ -117,7 +117,7 @@ def linkify(html):
             if not skip: sl = None
     return ''.join(out)
 
-def updated():
+def updated(name):
     """Date the article's text last changed, for the byline (Daniel 2026-12-22: these articles need a date; like
     Piper's, it is the last update). Taken from the last commit of the article's own script, in Daniel's time zone;
     today when the script has changes not yet committed."""
@@ -126,10 +126,14 @@ def updated():
     run = lambda *a: subprocess.run(['git', '-C', d, *a], capture_output=True, text=True).stdout.strip()
     ts = '' if run('status', '--porcelain', '--', f) else run('log', '-1', '--format=%ct', '--', f)
     t = datetime.datetime.fromtimestamp(int(ts), tz) if ts else datetime.datetime.now(tz)
+    # not earlier than the date the page already has: a verse's wording can change without the script changing
+    try: had = re.search(r'<span class="bp">([A-Z][a-z]+ \d+, \d{4})</span>', open(os.path.join(d, '../../docs/claude/fallenstate', name, 'index.html'), encoding='utf-8').read())
+    except OSError: had = None
+    if had: t = max(t.replace(tzinfo=None), datetime.datetime.strptime(had.group(1), '%B %d, %Y'))
     return f'{t:%B} {t.day}, {t.year}'
 
 def finish(name, title, short, sub):
-    common.write('fallenstate/' + name, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · " + updated(),
+    common.write('fallenstate/' + name, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · " + updated(name),
                  short, f'''Written by Claude for God's Holy Word, December 2026. Scripture from Darwin Fish's translation where it exists, otherwise Claude's rendering; a footnote is kept only where it bears on the point. Quotations of the episode are from Claude\'s own transcription of <a href="{EP[0]}">its audio</a> (the show publishes no transcript), each linked to its moment in the audio.''', sub=sub)
     p = f'{common.ROOT}/claude/fallenstate/{name}/index.html'
     s = linkify(open(p, encoding='utf-8').read()).replace('"../../', '"../../../').replace('"@@C/', '"../../').replace('"@@FS/', '"../')
@@ -245,4 +249,4 @@ SHOW_URL = 'https://thefallenstate.tv/'
 SHOW_LINK = f'<a href="{SHOW_URL}"><i>The Fallen State</i></a>'
 def show_note():
     """Footnote for the link to the show's own website (Daniel 2026-12-18)."""
-    return site(SHOW_URL, 'The show\'s own podcast feed gives this address as its website, and the front page calls itself "The Fallen State TV weekly web series hosted by Jesse Lee Peterson."')
+    return site(SHOW_URL, 'The show\'s own podcast feed gives this address as its website, and its front page lists the latest guests to join Jesse Lee Peterson on the show.')

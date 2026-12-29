@@ -43,7 +43,7 @@ P('But Daniel said when He would come and be cut off, and that it would be befor
 Q(rendering('', 'Daniel', 9, 25, ref='Daniel 9:25-26'))
 P('The sanctuary was destroyed in AD 70.' + fn('This date is not recorded in Scripture. The temple was destroyed at some point, for it is not there today, but we cannot know with certainty when it happened.') + ' The Messiah came before it, as Daniel said, born in Bethlehem, "whose goings forth are from of old, from the days of eternity" (' + r('Micah', 5, 2) + '). See ' + FS('tovia-singer', 'Pierced For His Own Transgressions') + '.')
 
-H('V', '"God Is Not Seeking Perfection"')
+H('V', '"I Don\'t Think That God Is Seeking Perfection"')
 P('Erica says,')
 Q(fs('And I don\'t think that God is seeking perfection. God is seeking us to always improve in that way.', 'Erica Gerson'))
 P('and that our task is ' + fq('to be like God and partner with God') + ' in repairing the world. Mark says the same: ' + fq('But until the Messiah comes, we have a big job to do, which is to struggle to make the world a better place.') + ' But in their own Bible God said to Abraham, ' + sq('Walk before me and be perfect', 'Genesis', 17, 1) + '. He does seek it, and no man\'s improving reaches it: ' + sq('all our righteousnesses are like a rag of periods', 'Isaiah', 64, 6) + '. The world is not waiting on men to repair it so that the Messiah can come. The Messiah came to bear what men could not repair:')

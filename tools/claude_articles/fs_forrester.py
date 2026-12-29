@@ -45,7 +45,7 @@ P('It is true that God shows no partiality between nations (' + r('Acts', 10, 34
 Q(S('John', 1, 12, 13))
 P('To men who claimed God as their father Jesus said, ' + sq('You are of the devil father', 'John', 8, 44) + '. There are two families: ' + sq('By this the children of the God and the children of the devil are manifest: everyone who does not practice righteousness is not of the God', '1 John', 3, 10) + '.')
 
-H('V', '"Jesus Never Talked About Those Issues"')
+H('V', '"Jesus Never Talked About Any Of Those Issues"')
 P('Forrester says,')
 Q(fs('Jesus never talked about any of those issues, and he talked about taking care of the least of these.', 'Christina Forrester', words='Jesus never talked about any of those issues that he talked about taking care of the least of these.'))
 P('and of abortion, ' + fq('Jesus and Paul never brought it up.') + ' But Jesus is God, and every word of the Scripture is His. He said,')
