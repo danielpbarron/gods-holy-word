@@ -118,7 +118,7 @@ P('In July 2025, two months before he died, Kirk said on his show,')
 Q(kq('But let me first say, I think we as Protestants and Evangelicals under-venerate Mary. She was very important. She was a vessel for our Lord and Savior.', MARY, MARYL, 'But let me first say'))
 Q(kq('I think that we, as Evangelicals and Protestants, we\'ve over-corrected. We don\'t talk about Mary enough, we don\'t venerate her enough. Mary was clearly important to early Christians. There\'s something there. In fact, I believe one of the ways that we fix toxic feminism in America is Mary is the solution.', MARY, MARYL, 'overcorrected'))
 P('In the same answer he said that ' + il('Catholicism goes way too far', MARY) + ', that Mary was ' + il('sinful like all the rest of us', MARY) + ', and that he could not enter a faith that holds anyone but Christ to be without sin. Yet he went on,')
-Q(kq('This is not a major issue for me between me getting along with Catholics, me loving Catholics, me thinking that Catholics are doing a great job for the planet and for the world', MARY, MARYL, 'This is not a major issue'))
+Q(kq('This is not a major issue for me between me getting along with Catholics, me loving Catholics, me thinking that Catholics are doing a great job for the planet or for the world', MARY, MARYL, 'This is not a major issue'))
 P('and a moment later, ' + il('we\'re very ecumenical. I just want to say again, Catholics are just fabulous in so many different ways.', MARY) + ' '
   'So his quarrel with Rome over Mary was a matter of degree, and not one that kept him from calling Rome\'s people fabulous. '
   'Scripture never tells anyone to venerate Mary. When a woman blessed the womb that bore the Lord, He turned the praise away from His mother:')
