@@ -46,7 +46,7 @@ P('"Why are you seeking the living among the dead?" (' + r('Luke', 24, 5, 'Luke 
   'He ascended into heaven and will come from there (' + r('Acts', 1, 11) + '). Jerusalem is holy, for Jerusalem is God (see ' + A('jerusalemisgod', 'Jerusalem is God') + '). But the Lord said the true worshippers would worship the Father in spirit and truth, not by going to a place, "neither on this mountain nor in Jerusalem":')
 Q(darwin('John', 4, 21, 24))
 P('A wonder does not prove that a thing is of God. God Himself tests His people by signs that come to pass, to see whether they will follow another god:')
-Q(darwin_text('Deuteronomy', 13, 1, '“If a prophet<sup', ' [4H5]', 'Deuteronomy 13:1-3'))
+Q(darwin('Deuteronomy', 13, 1, 3))
 P('And to those who will not love the truth He sends a working of deception, with "signs and wonders of a lie":')
 Q(R('2 Thessalonians', 2, 9, '2 Thessalonians 2:9-11'))
 P('Whether the flame is lit by a man\'s hand inside the chamber or is a lying wonder that God sends, it does not come as a sign of His truth, for it is given to confirm a church that '
