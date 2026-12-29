@@ -82,6 +82,8 @@ const SHAPE = {
   bones: 'header{height:420px;min-height:0;padding:12px 0 0}h1{font-size:84px;line-height:1.05;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:8px;padding:3px 12px 4px}.say p+p{font-size:13px}.scene{--k:300px;bottom:-14px}',
   jonah: 'header{height:420px;min-height:0;padding:12px 0 0}h1{font-size:88px;line-height:1.05;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:8px;padding:3px 12px 4px}.say p+p{font-size:13px}.scene{--k:300px;bottom:-14px}',
   crucifixion: 'header{height:420px;min-height:0;padding:12px 0 0}h1{font-size:88px;line-height:1.05;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:8px;padding:3px 12px 4px}.say p+p{font-size:13px}.scene{--k:300px;bottom:-14px}',
+  tomb: 'header{height:420px;min-height:0;padding:12px 0 0}h1{font-size:84px;line-height:1.05;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:17px;margin-top:8px;padding:3px 12px 4px}.say p+p{font-size:13px}.scene{--k:300px;bottom:-14px}',
+  ananias: 'header{height:420px;min-height:0;padding:12px 0 0}h1{font-size:76px;line-height:1.05;white-space:nowrap}h1 span{display:inline-block;padding:0 .08em}.say{font-size:16px;margin-top:8px;padding:3px 12px 4px}.say p+p{font-size:12px}.scene{--k:300px;bottom:-14px}',
 };
 // The card of the list page, /tracts/: five of the designs as phone screens (Daniel 2026-12-26; he keeps adding designs, so it
 // doesn't try to show them all). They were chosen by hand to look as different from one another as possible side by side.

@@ -132,7 +132,9 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'furnace': 'Oxanium:wght@800&family=Exo+2:wght@400;700',
         'bones': 'Oswald:wght@700&family=Roboto+Condensed:wght@400;700',
         'jonah': 'IM+Fell+DW+Pica+SC&family=IM+Fell+DW+Pica',
-        'crucifixion': 'Cormorant+SC:wght@700&family=EB+Garamond:wght@400;700'}
+        'crucifixion': 'Cormorant+SC:wght@700&family=EB+Garamond:wght@400;700',
+        'tomb': 'Philosopher:wght@400;700',
+        'ananias': 'Playfair+Display+SC:wght@900&family=Libre+Caslon+Text:wght@400;700'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1327,9 +1329,28 @@ def crucifixion():
     return card('crucifixion', b, d.R(140, 184, 920, 920, 'url(#xG)') + d.R(152, 196, 896, 896, d.SCARLET) + d.R(163, 207, 874, 874, '#faf3e3'), '#2a1030', '#8c1526', ('Cormorant SC', 700, 172, '#ffe7a6'), ('EB Garamond', 700, 62, '#f1e6cf'), ('Cormorant SC', 700, 136, '#ffe7a6'), y=(150, 1170, 1312, 1450))
 
 
+def tomb():
+    import tract_tomb as d
+    b = d.sky(-60, 1260, -760, 200, 900, d.DAWN[:1] + d.DAWN, 3, 190, 46) + d.pane(-760, 14, d.rockface(-60, 1260, lambda x: -330 - 250 * d.math.exp(-((x - 560) / 420) ** 2) + 30 * d.math.sin(x / 150), 30, 4, (820, -330)) + d.door(380, -40, 130, 400) + d.mass('M-70 -52C300 -70 800 -40 1270 -58V40H-70Z', '#e0bf9e', d.EARTH, (-60, 1260, -60, 30), 160, 90, 20, -3, 9, .55) + d.put(d.stone(182, 3), 800, -212, 1) + d.light(800, -492, 1.4))
+    b += d.R(-60, 12, 1320, 1500, '#4b4f8f') + d.chalk(-60, 1260, 20, 1500, d.fade(('#6b68a8', '#565a9a', '#4b4f8f', '#43447f'), 12, 1500, .2), 620, 170, 40, -10, 6, .4)
+    k, K = d.used('qtk', d.keeper()); q, Q = d.used('qtq', d.keeper('#8f4a78', '#b97a9c')); s, S_ = d.used('qts', d.shield())
+    b += d.pane(1504, 2240, d.mass('M-70 1500H1270V2250H-70Z', '#a9b98c', d.SAGE, (-60, 1260, 1500, 2240), 620, 90, 24, -6, 11, .5) + d.mass('M-70 1640C300 1610 800 1660 1270 1626V1960C800 1990 300 1940 -70 1970Z', '#e0bf9e', d.EARTH, (-60, 1260, 1610, 1990), 360, 120, 26, -3, 12, .55) + k + q + s + d.L('M120 1690L620 1780M700 1930L1130 1820', '#7a5a62', 10) + K(330, 1800, 2.3) + Q(860, 1910, 2.3, -1) + S_(660, 1700, 1.7, 1, 74) + d.grass(-60, 1260, 1560, 1650, 220, 13, h=44) + d.grass(-60, 1260, 2010, 2200, 620, 14, h=54) + d.blooms(-40, 1240, 1540, 1620, 24, 15, 2.6) + d.blooms(-40, 1240, 2000, 2130, 44, 16, 3))
+    return card('tomb', b, d.R(138, 182, 924, 924, '#f3b8a8', x_='rx="26"') + d.R(152, 196, 896, 896, '#fffaf0', x_='rx="16"'), '#2f2c5c', '#8a3a6a', ('Philosopher', 700, 168, '#fff3cf'), ('Philosopher', 700, 62, '#ffffff'), ('Philosopher', 700, 132, '#fff3cf'), y=(150, 1172, 1312, 1448))
+
+
+def ananias():
+    import tract_ananias as d
+    b = d.pats() + d.paper(-60, 1260, -760, 2240) + ''.join(d.braid(y, 70, -60, 1260, '#9db39a', '#dcb79c', 180, 7, 1.4) for y in range(-700, 2240, 140))
+    s = d.R(60, -712, 1080, 740, d.PALE) + d.R(60, -712, 1080, 500, 'url(#aT)', x_='opacity=".75"') + d.E('M40 -214H1160V60H40Z', 'S', '#e4ead2', 3) + d.ln(''.join(f'M{600+(x-600)*.6:.0f} -212L{x} 30' for x in range(-400, 1700, 150)), 1.6, d.INK, .6) + d.put(d.hem(330, 58, 'A', '#dfe7cf', d.RUST, 3), 270, -150, 1.75) + d.put(d.hem(330, 58, 'R', '#f3dcc6', d.INK, 4), 930, -150, 1.75) + d.put(d.hem(330, 62, 'S', d.PALE, d.RUST, 5), 600, -166, 1.75) + d.put(d.pile(330, 100, 5, 27), 640, -30, 1) + d.put(d.turn(d.purse(1.9), 0, 0, -72), 440, -50, 1)
+    b += d.pane(-760, 14, d.clip('qac', 'M60 -712H1140V40H60Z', s)) + d.R(60, -712, 1080, 752, 'none', 34, d.INK) + d.R(60, -712, 1080, 752, 'none', 2, d.PALE, 'stroke-dasharray="16 7"') + d.R(48, -724, 1104, 776, 'none', 2, d.PALE, 'stroke-dasharray="11 6"') + d.R(72, -700, 1056, 728, 'none', 2, d.PALE, 'stroke-dasharray="11 6"')
+    b += d.R(-60, 18, 1320, 1486, d.PAPER) + d.R(-60, 18, 1320, 10, d.INK) + d.R(-60, 1494, 1320, 10, d.INK)
+    b += d.pane(1504, 2240, ''.join(d.put(d.star(r, d.INK, d.RUST, 24, 1.6), x, y, 1) for x, y, r in ((600, 1820, 300), (60, 1820, 220), (1140, 1820, 220))) + d.C(600, 1820, 118, d.PALE, 3, d.INK) + d.put(d.coin(110, 0), 600, 1820, 1) + d.put(d.coin(74, 1), 60, 1820, 1) + d.put(d.coin(74, 2), 1140, 1820, 1) + ''.join(d.put(d.coin(64, k, k == 1), x, y, 1) for x, y, k in ((300, 1600, 1), (900, 1600, 2), (300, 2050, 2), (900, 2050, 1))))
+    return card('ananias', b, ''.join(d.R(*q) for q in ((136, 180, 928, 928, d.INK), (143, 187, 914, 914, d.PAPER), (150, 194, 900, 900, d.RUST), (154, 198, 892, 892, d.PALE))), d.INK, d.RUST, ('Playfair Display SC', 900, 152, d.INK), ('Libre Caslon Text', 700, 52, d.INK), ('Playfair Display SC', 900, 120, d.INK), y=(148, 1172, 1308, 1444))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent, 'jericho': jericho, 'sunstill': sunstill, 'samson': samson, 'assyria': assyria, 'furnace': furnace, 'bones': bones, 'jonah': jonah, 'crucifixion': crucifixion}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent, 'jericho': jericho, 'sunstill': sunstill, 'samson': samson, 'assyria': assyria, 'furnace': furnace, 'bones': bones, 'jonah': jonah, 'crucifixion': crucifixion, 'tomb': tomb, 'ananias': ananias}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

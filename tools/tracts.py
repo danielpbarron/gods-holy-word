@@ -2249,6 +2249,22 @@ event('crucifixion','family=Cormorant+SC:wght@600;700&family=EB+Garamond:ital,wg
  'plain':'background:#f1e6cf;color:#2a1030;--b:#8c1526;border:3px dashed #5c1f62;outline:5px solid #f1e6cf','beware':'background:#f1e6cf;color:#2a1030;--b:#8c1526;border:4px dashed #8c1526;outline:5px solid #f1e6cf','bh':'#8c1526','foot':'background:#120a26;color:#f1e6cf;--b:#f3d483'},
  size=(26,14.6,11.6,19.5),h2=(28,7.8,37),bw=(62,18,176),end=xi.hem(),css='.b p{font-size:1.06em}')
 
+# ---- 77. The empty tomb (Matthew 28; John 20): soft chalks at dawn. The Lord and the messenger are not drawn. Drawings in tract_tomb.py.
+import tract_tomb as et
+event('tomb','family=Philosopher:ital,wght@0,400;0,700;1,400',('700','"Philosopher",Georgia,serif'),'"Philosopher",Georgia,serif',[et.one(),et.two(),et.three(),et.four()],[et.spices(),et.garden()],et.cover(),{
+ 'page':'#47477f','head':'#4b4f8f','h1':'color:#fff3cf;text-shadow:0 0 .12em #4b4f8f,.02em .03em 0 #7a4f86','say':'background:#fff6e2;color:#3a2a4a;--b:#8a3a6a;border-radius:14px;box-shadow:0 0 0 5px #f3b8a888',
+ 'l':[('#fbe3cf','#3a2a4a','#8a3a6a','#7a2f5c'),('#47477f','#fbf1ea','#fdd9a4','#ffe9c0'),('#e6dcf0','#33284a','#5a3f93','#7a2f5c'),('#fdf3d2','#3a2a4a','#96521e','#7a2f5c')],
+ 'plain':'background:#fff6e2;color:#3a2a4a;--b:#8a3a6a;border-radius:18px;box-shadow:0 0 0 6px #dca3b888','beware':'background:#fff6e2;color:#3a2a4a;--b:#8a3a6a;border-radius:18px;box-shadow:0 0 0 7px #f3b8a8','bh':'#8a3a6a','foot':'background:#33335f;color:#fbf1ea;--b:#fdd9a4'},
+ size=(25,14.4,11.3,18.6),h2=(25,7.1,33),bw=(58,17,164))
+
+# ---- 78. Ananias and Sapphira (Acts 5): engraved like an old bank note; no words or marks of money added. Drawings in tract_ananias.py.
+import tract_ananias as an
+event('ananias','family=Playfair+Display+SC:wght@700;900&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400',('900','"Playfair Display SC",Georgia,serif'),'"Libre Caslon Text",Georgia,serif',[an.one(),an.two(),an.three(),an.four()],[an.coins(),an.lathe()],an.cover(),{
+ 'page':'#1d3b32','head':'#dfe7cf','h1':'color:#1d3b32;text-shadow:.018em .018em 0 #eef0dc,.034em .034em 0 #8a3420','say':'background:#1d3b32;color:#eef0dc;--b:#f3cfae;border:2px solid #eef0dc;outline:3px solid #1d3b32',
+ 'l':[('#eef0dc','#1d2f28','#1d5a45','#8a3420'),('#1d3b32','#eaf0dd','#c9e0b4','#f3cfae'),('#f3dcc6','#33201a','#8a3420','#7a2a18'),('#cddfdc','#1a2f2b','#1d5a45','#8a3420')],
+ 'plain':'background:#eef0dc;color:#1d2f28;--b:#8a3420;border:2px solid #1d3b32;outline:2px solid #1d3b32;outline-offset:4px','beware':'background:#f6f4e2;color:#1d2f28;--b:#8a3420;border:5px double #8a3420;outline:2px solid #1d3b32;outline-offset:4px','bh':'#8a3420','foot':'background:#142a23;color:#eaf0dd;--b:#f3cfae'},
+ size=(23.5,13.4,10.4,17.4),h2=(24,6.6,31),bw=(54,15.4,150),css='.b p{font-size:.95em}.say{font-size:clamp(12px,3.6vw,23px)}')
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
