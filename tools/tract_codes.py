@@ -122,7 +122,9 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'plagues': 'Metamorphous&family=Gelasio:wght@700',
         'passover': 'Chonburi&family=Nunito+Sans:wght@800',
         'bush': 'Almendra:wght@700&family=Lora:wght@700',
-        'sinai': 'League+Gothic&family=PT+Serif:wght@700'}
+        'sinai': 'League+Gothic&family=PT+Serif:wght@700',
+        'korah': 'Sigmar+One&family=Hind:wght@700',
+        'serpent': 'Kumar+One&family=Mukta:wght@800'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1230,9 +1232,26 @@ def sinai():
     return card('sinai', b, d.R(146, 190, 908, 908, d.WHITE) + d.R(152, 196, 896, 896, d.BLACK) + d.R(160, 204, 880, 880, d.AMBER) + d.R(170, 214, 860, 860, '#fbf7ee'), d.BLACK, '#8f4a04', ('League Gothic', 400, 214, d.WHITE), ('PT Serif', 700, 54, d.WHITE), ('League Gothic', 400, 168, '#ffb347'), y=(168, 1168, 1322, 1476), w=(880, 900))
 
 
+def korah():
+    import tract_korah as d
+    b = d.R(-60, -760, 1320, 3000, '#4c2220') + d.pane(-760, 14, d.lin('qs', ((0, '#5b2418'), (.5, '#c4532a'), (1, '#f7cf86')), 0, -760, 0, -420) + d.R(-60, -760, 1320, 400, 'url(#qs)') + d.hills(-400, '#b0592f', 60, 170, 4, -60, 1260, 20, 5, d.INK) + d.bed(0, -330, -190, 1, -60, 1260) + d.bed(1, -190, 40, 2, -60, 1260) + d.crack(-340, 40, 700, 520, 5, 600, '#5c1410') + d.P(d.SAND, 'M-60 -350H240L276 -338L252 -316H-60ZM1260 -350H956L926 -338L946 -316H1260Z') + d.L('M-60 -350H240L276 -338L252 -316H-60M1260 -350H956L926 -338L946 -316H1260', d.INK, 6) + d.turn(d.tent('#8a2f1f'), 392, -214, 26, 1.7) + d.turn(d.tent('#3f6f86', '#f3dfb4'), 806, -230, -30, 1.6) + d.turn(d.man(0, (150, 140)), 606, -196, -12, 1.7) + d.turn(d.man(3, (120, 165)), 500, -30, 30, 1.5) + d.turn(d.man(1, (160, 130)), 716, -40, -36, 1.5) + d.stones(330, 880, -300, 10, 22, 7) + d.put(d.runner(0), 90, -350, 1.5, -1) + d.put(d.runner(2), 1100, -350, 1.5))
+    b += d.pane(1500, 2240, d.bed(5, 1490, 1700, 3, -60, 1260) + d.bed(6, 1690, 1900, 4, -60, 1260) + d.bed(7, 1890, 2260, 5, -60, 1260) + d.crack(1480, 2260, 520, 760, 6, 600, '#a8281a') + d.rad('qr', 600, 2120, 640, ((0, ('#ff7a2e', .9)), (.35, ('#c4321c', .6)), (1, ('#3a0c0c', 0)))) + d.R(-60, 1500, 1320, 760, 'url(#qr)') + ''.join(d.turn(d.dark(d.man(i, (150, 150))), x, y, a, k) for i, x, y, a, k in ((1, 500, 1690, 24, 1.3), (0, 700, 1760, -40, 1.15), (3, 560, 1880, 160, 1), (2, 690, 1960, 30, .85), (4, 610, 2040, -24, .7), (1, 540, 2080, 150, .55))))
+    b += d.pane(8, 1504, d.bed(3, 0, 560, 7, -60, 1260) + d.bed(4, 550, 1130, 8, -60, 1260) + d.bed(5, 1120, 1520, 9, -60, 1260)) + d.L('M-60 8H1260M-60 1504H1260', d.INK, 8)
+    return card('korah', b, d.R(144, 188, 912, 912, d.INK) + d.R(156, 200, 888, 888, '#dfa253') + d.R(170, 214, 860, 860, '#fff8ea'), d.INK, '#8f1d12', ('Sigmar One', 400, 132, d.CREAM, 'stroke="#2a120c" stroke-width="22" paint-order="stroke" stroke-linejoin="round"'), ('Hind', 700, 58, d.CREAM), ('Sigmar One', 400, 104, '#ffd98a', 'stroke="#2a120c" stroke-width="18" paint-order="stroke" stroke-linejoin="round"'), y=(140, 1168, 1306, 1440))
+
+
+def serpent():
+    import tract_serpent as d
+    T = d.Loom(-60, 1260, -760, 20, 13, 'r'); c, _ = T.at(600, 0); T.rhomb(c, 31, 50, 'kwbbbbggggwwwwrrrr'); T.rhomb(c, 31, 28, 'ky'); d.pole(T, c, 7, 58, 8, 3, 12)
+    for i, q in ((-42, 'b'), (-28, 'o'), (28, 'v'), (42, 'g')): d.person_(T, c + i, 56, q, True)
+    M = d.Loom(-60, 1260, 20, 1510, 12, 'k'); [M.rhomb(i, j, 6, q) for i in (6, 104) for j, q in zip(range(20, 88, 13), ('wrrg', 'wbbg', 'wvvg', 'woog', 'wrrg', 'wbbg'))]; M.band(0, ['wwwgggwwwooo']); M.band(123, ['wwwgggwwwooo'])
+    U = d.Loom(-60, 1260, 1510, 2240, 13, 'g'); c, _ = U.at(600, 0); U.band(0, d.TOOTH, 6); [d.snake(U, c + i, j, 4, q, 'w', f, 14, 5) for i, j, q, f in ((-32, 26, 'r', False), (30, 41, 'b', True), (-32, 56, 'v', False))]
+    return card('serpent', d.pane(-760, 20, T.svg('qa')) + d.pane(20, 1512, M.svg('qb')) + d.pane(1510, 2240, U.svg('qc')), d.R(140, 184, 920, 920, d.RED) + d.R(152, 196, 896, 896, d.GOLD) + d.R(164, 208, 872, 872, d.DARK) + d.R(170, 214, 860, 860, '#fdf6e4'), d.DARK, '#7d1512', ('Kumar One', 400, 130, '#f7cf73'), ('Mukta', 800, 58, d.IVORY), ('Kumar One', 400, 104, d.IVORY), y=(152, 1168, 1306, 1440))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});

@@ -2170,6 +2170,22 @@ event('sinai','family=League+Gothic&family=PT+Serif:ital,wght@0,400;0,700;1,400'
  'plain':'background:#f0941f;color:#120d08;--b:#120d08;border:3px solid #0b0a0a;outline:2px solid #f0941f','beware':'background:#0b0a0a;color:#efe9dc;--b:#ffb347;border:3px solid #f0941f;outline:2px solid #f4efe4;outline-offset:5px','bh':'#ffb347','foot':'background:#0b0a0a;color:#d9d2c4;--b:#ffb347'},
  size=(36,20,16,26),h2=(37,9.8,48),bw=(90,27,250),lh=.88,css='h2{letter-spacing:.02em}')
 
+# ---- 67. Korah's rebellion (Numbers 16): the earth cut open, deeper with every picture; the page's own colors go down with it. Drawings in tract_korah.py.
+import tract_korah as kr
+event('korah','family=Sigmar+One&family=Hind:wght@400;700',('400','"Sigmar One",Impact,sans-serif'),'"Hind",sans-serif',[kr.one(),kr.two(),kr.three(),kr.four()],[kr.pans(),kr.plates()],kr.cover(),{
+ 'page':'#180a0d','head':'#5b2418','h1':'color:#fdf0d6;-webkit-text-stroke:.16em #2a120c;paint-order:stroke fill;text-transform:uppercase','say':'background:#fdf0d6;color:#2a120c;--b:#a8281a;border:5px solid #2a120c',
+ 'l':[('#dfa253','#2a120c','#6d1610','#7d1a10'),('#91422a','#fdf0d6','#ffd98a','#ffd98a'),('#4c2220','#fbe9cf','#ffb35a','#ffc77a'),('#180a0d','#f3dfc6','#ff8a4a','#ffb35a')],
+ 'plain':'background:#fdf0d6;color:#2a120c;--b:#a8281a;border:5px solid #2a120c;outline:4px solid #dfa253','beware':'background:#a8281a;color:#fff3dc;--b:#ffd98a;border:5px solid #2a120c;outline:4px solid #dfa253','bh':'#ffd98a','foot':'background:#0e0507;color:#f3dfc6;--b:#ffb35a'},
+ size=(20,11.5,9,15),h2=(22,6,30),bw=(42,13,120),end=kr.closed())
+
+# ---- 68. The bronze serpent (Numbers 21:5-9; John 3:14-15): a tent rug, every picture woven on a grid; the pole is a plain pole. Drawings in tract_serpent.py.
+import tract_serpent as sp
+event('serpent','family=Kumar+One&family=Mukta:wght@400;800',('400','"Kumar One",Georgia,serif'),'"Mukta",sans-serif',[sp.one(),sp.two(),sp.three(),sp.four()],[sp.border(),sp.coils()],sp.cover(),{
+ 'page':'#9c2420','head':'#9c2420','h1':'color:#f7cf73;-webkit-text-stroke:.16em #231312;paint-order:stroke fill','say':'background:#f1e2c0;color:#231312;--b:#9c2420;border:5px solid #231312;outline:5px solid #dd9f35',
+ 'l':[('#f1e2c0','#231312','#9c2420','#9c2420'),('#1f4a66','#f7ecd2','#f7cf73','#f7cf73'),('#dd9f35','#231312','#231312','#7d1512'),('#231312','#f1e2c0','#e8a33a','#f7cf73')],
+ 'plain':'background:#5c6f3a;color:#fdf5df;--b:#ffe39a;border:5px solid #231312;outline:5px solid #dd9f35','beware':'background:#9c2420;color:#fdf0d6;--b:#f7cf73;border:5px solid #231312;outline:5px solid #dd9f35','bh':'#f7cf73','foot':'background:#231312;color:#f1e2c0;--b:#e8a33a'},
+ size=(21,12,9.5,16),h2=(22,6.2,30),bw=(44,13.5,125),lh=1.05)
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
