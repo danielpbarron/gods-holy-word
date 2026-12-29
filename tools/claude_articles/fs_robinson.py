@@ -35,7 +35,7 @@ P('Robinson says,')
 Q(fs('In our baptism, in our members, becoming members of his church, we become his adopted children.', 'Calvin Robinson'))
 P('But the Scripture says, "For you are all sons of God through the faith in Christ Joshua" (' + r('Galatians', 3, 26) + '), and those who receive Him are "born not of blood, nor of the will of the flesh, nor of the will of man, but of God" (' + r('John', 1, 13) + '). Water and church membership do not make a man a child of God. Yet one who is saved should desire to be baptized, as "an inquiry of a good conscience unto God" (' + r('1 Peter', 3, 21) + '; ' + r('Acts', 8, 36) + '), and to be with fellow believers, as those who gladly received the word at Pentecost "were immersed" and "were continuing in the doctrine of the apostles and in the fellowship" (' + r('Acts', 2, 41) + '-42; ' + r('Hebrews', 10, 25) + '). See <a href="../../atc/whatmustido/#i-true-faith">What Must I Do To Be Saved?, section I, "True Faith"</a>.')
 
-H('V', '"It Did Happen With Mother Mary"')
+H('V', '"She Said Yes To God"')
 P('Peterson says the woman must stop listening to the devil. Robinson answers that it has been done:')
 Q(fs('You know, Jesus\' mother, Mary, did not listen to the devil. And she, in her fiat, she said yes to God and submitted to God and broke that shame.', 'Calvin Robinson'))
 P('This is the old teaching of Mary as a second Eve, whose "yes" undid the first woman\'s sin. Mary did say, ' + sq('May it be done to me according to your word', 'Luke', 1, 38) + '. But she broke nothing. She called God ' + sq('my Savior', 'Luke', 1, 46, 48, ref='Luke 1:47') + ', as one who needed saving. The one who undid the fall is named:')

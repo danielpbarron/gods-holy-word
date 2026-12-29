@@ -27,7 +27,7 @@ P('Jesse Lee Peterson hosts ' + SHOW_LINK + '.' + show_note() + ' His guests cha
   'This article answers those and the lesser ones that go with them. The guests are answered in the articles on their own episodes. '
   'The show publishes no transcripts, so the quotations below are from Claude\'s own transcription of each episode\'s audio, and each one links to its moment in the audio.')
 
-H('I', '"Because You Listened To That Woman"')
+H('I', '"Because You Listen To That Woman"')
 P('In 41 of the episodes Peterson says that a man suffers every time he listens to a woman, and he says that God said it. In ' + ep('430') + ':')
 Q(fs('He said that every time you listen to the woman, you suffer.', JLP))
 P('and in ' + ep('434') + ', ' + fq('Well, God said, because you listen to that woman, you suffer.') + ' What God said to Adam is this:')
@@ -113,7 +113,7 @@ P('In ' + ep('365') + ' a guest asks him, ' + fq('So like adultery, would that b
 Q(darwin('Matthew', 15, 19, 20))
 P('These come out of the heart, as Peterson says sin does. But they are sins, and those who do them "will not inherit God\'s kingdom" (' + r('1 Corinthians', 6, 9) + ').')
 
-H('VIII', '"The Word From God, But Not The Word Of God"')
+H('VIII', '"The Word From God, But It\'s Not The Word Of God"')
 P('Peterson sets the Bible beneath what he calls the word in the heart. In ' + ep('436') + ' he says of the Bible,')
 Q(fs('It\'s the word from God, but it\'s not the word of God.', JLP))
 P('In ' + ep('375') + ', ' + fq('You can\'t base Christianity on the Bible either.') + ' In ' + ep('463') + ', when a bishop quotes Paul against him, he asks, ' + fq('If Christ said that, who do you believe? Christ or Paul?') + ' But Christ called the written Scripture "the word of God" (' + r('Mark', 7, 13) + ') and said "the writing is not able to be destroyed" (' + r('John', 10, 35) + '). "Every writing is God-breathed" (' + r('2 Timothy', 3, 16) + '). And Paul\'s letters are not set against Christ: "the things which I write to you," he says, "are the lord\'s commandments" (' + r('1 Corinthians', 14, 37) + ').')
