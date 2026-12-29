@@ -18,10 +18,10 @@ def frag(url, words): return url + '#:~:text=' + urllib.parse.quote(words, safe=
 # long it is and where the quote is in it. A quote heard in another quote's clip has no link of its own: third, where it is in that clip.
 CLIPS = [  # (opening words of the quote, clip file in docs/claude/charlie-kirk/audio/, from and to when it is another quote's clip)
     ('Grace would be Jesus', 'so-we-believe-jesus-gives-us-grace-context'), ('I mean, I still had to make the decision', 'youre-in-a-christian-school-theres-no-context'),
-    ('But let me first say', 'but-let-me-first-say-i-think-context'), ('I think that we, as Evangelicals', 'but-let-me-first-say-i-think-context', '9.5 29.7'),
+    ('But let me first say', 'but-let-me-first-say-i-think-context'), ('I think that we, as Evangelicals', 'but-let-me-first-say-i-think-context', '9.5 30.0'),
     ('This is not a major issue', 'this-is-not-a-major-issue-for-context'), ('Catholicism goes way too far', 'however-i-would-say-catholicism-goes-way-context'), ('sinful like all the rest', 'i-find-biblical-evidence-to-show-that-context'), ("we're very ecumenical", 'this-is-not-a-major-issue-for-context', '25.8 30.7'),
     ('So I get asked all the time', 'its-men-young-men-are-going-back-context'), ('find yourself back to church', 'if-any-young-man-is-listening-to-context'),
-    ('do what the church tells you', 'if-any-young-man-is-listening-to-context', '10.2 12.2'), ("That means you're a true Christian", 'i-know-youve-been-reading-the-bible-context'),
+    ('do what the church tells you', 'if-any-young-man-is-listening-to-context', '10.3 12.1'), ("That means you're a true Christian", 'i-know-youve-been-reading-the-bible-context'),
     ("That's why you're a good Christian", 'how-has-god-been-at-work-in-context'), ('And I think young people want', 'and-so-we-see-modernity-constantly-changing-context'),
     ("Like, if you're a Catholic father", 'no-you-have-a-moral-obligation-to-context'), ('for courage for my faith', 'how-would-you-want-to-be-remembered-context-2'),
     ('you presented it in a way', 'i-love-your-biblical-series-your-exodus-context'),
