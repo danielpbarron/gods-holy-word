@@ -32,7 +32,7 @@ def english(book, slug):
     for c in book['chapters']:
         v = 0
         for p in c['paras']:
-            if p['t'] == 'h' and (v or slug != 'psalms' or c['n'] == 119 or re.fullmatch(r'Book [A-Z][a-z]+', p['h'])):
+            if p['t'] == 'h' and (v or slug != 'psalms' or c['n'] == 119 or re.fullmatch(r'(?:Book|Libro) \w+', p['h'])):
                 continue      # a heading, not a verse
             for h in (p['l'] if p['t'] == 'poem' else [p['h']]):
                 h = re.sub(r'<sup class="fn[^"]*">.*?</sup>', '\x00', h)      # also the lettered markers of a translation (class "fn tn")

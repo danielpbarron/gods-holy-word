@@ -68,6 +68,7 @@ class Lang:
     back, title, text = 'back to', 'title', 'text'
     footnotes, all_chapters, chapters = 'Footnotes', 'All chapters', 'Chapters'
     footnote_word = FOOTNOTE_WORD
+    book_heading = r'Book [A-Z][a-z]+'      # a heading that is not a chapter's own words: "Book One" in the Psalms
     numbers = False             # whether each marker also carries Darwin's own number (data-k): docs/orig.js puts a verse's markers in his order by it
 
     def near(self, short, here): return addresses.near(short, here)
@@ -108,9 +109,9 @@ def para(p):
     return ' '.join(p['l']) if p['t'] == 'poem' else p['h']
 
 
-def opening(ch):
+def opening(ch, L=EN):
     """The start of a chapter's text, past headings like "Book One" in the Psalms."""
-    ps = [p for p in ch['paras'] if not (p['t'] == 'h' and re.fullmatch(r'Book [A-Z][a-z]+', p['h']))]
+    ps = [p for p in ch['paras'] if not (p['t'] == 'h' and re.fullmatch(L.book_heading, p['h']))]
     return plain(' '.join(para(p) for p in ps[:3]))
 
 
@@ -259,7 +260,7 @@ def chapter(b, d, ch, prev, next_, L=EN):
     main = (f'<div class="read"><p class="crumbs"><a href="{root}{L.books[0]}">{L.books[1]}</a> / <a href="../">{esc(b["n"])}</a> {n}</p>'
             f'{L.label(b, d, n)}{head}<article class="chapter" data-page="{L.key}{s}-{n}">{body}</article>{nav}{love}{notes}</div>')
     rel = ''.join(f'<link rel="{r}" href="{to(x)}">\n' for r, x in (('prev', prev), ('next', next_)) if x)
-    return page(f'{L.folder}{L.slug(s)}/{n}', f'{b["n"]} {n}', L.about_chapter(b, cut(opening(ch), 190)), main, ('app.js', 'share.js', 'mine.js'), rel, L)
+    return page(f'{L.folder}{L.slug(s)}/{n}', f'{b["n"]} {n}', L.about_chapter(b, cut(opening(ch, L), 190)), main, ('app.js', 'share.js', 'mine.js'), rel, L)
 
 
 def book(b, d, L=EN):
@@ -269,7 +270,7 @@ def book(b, d, L=EN):
     rows = ''
     # Chapter list (Daniel 2026-12-19): number, the chapter's first words, verse count
     for ch in d['chapters']:
-        w = opening(ch).split(' ')
+        w = opening(ch, L).split(' ')
         words = re.sub(r'[,;:.]$', '', ' '.join(w[:16])) + '…' if len(w) > 16 else ' '.join(w)
         last = max([int(v) for p in ch['paras'] for v in VERSE.findall(para(p))], default=0)
         rows += f'<a href="{ch["n"]}/"><span>{ch["n"]}</span><em>{esc(words)}</em><small>{L.verses(last) if last else ""}</small></a>'

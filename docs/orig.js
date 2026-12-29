@@ -84,7 +84,7 @@ function build(d, mine) {
   for (const p of from.children) {
     if (p.matches('.chnum')) continue;
     if (p.matches('.h')) {
-      if (row && !titled || !V[0] || /^Book /.test(p.textContent)) { pairs.append(whole(p)); continue; }      // a heading, not a verse
+      if (row && !titled || !V[0] || /^(Book|Libro) /.test(p.textContent)) { pairs.append(whole(p)); continue; }      // a heading, not a verse
       titled = true; start(0, true); const h = el('p', 'h'); p.childNodes.forEach(x => copy(x, h)); row.firstChild.append(h); continue;
     }
     titled = false;
