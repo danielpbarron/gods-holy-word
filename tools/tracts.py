@@ -2212,7 +2212,7 @@ event('samson','family=Caesar+Dressing&family=Cardo:ital,wght@0,400;0,700;1,400'
 # ---- 72. 185,000 dead in one night (2 Kings 19): carved in stone like the wall panels of Assyria's kings; the messenger is only light. Drawings in tract_assyria.py.
 import tract_assyria as ay
 event('assyria','family=Forum&family=Sorts+Mill+Goudy:ital@0;1',('400','"Forum",Georgia,serif'),'"Sorts Mill Goudy",Georgia,serif',[ay.one(),ay.two(),ay.three(),ay.four()],[ay.arrows(),ay.helms()],ay.cover(),{
- 'page':'#cdbfa9','head':'#76809a','h1':'color:#8a94ad;text-shadow:-.018em -.022em 0 #dbe3f4,.022em .028em 0 #2b3142,.04em .05em .05em #2b314299','say':'background:#76809a;color:#fff;--b:#fff;border:0;box-shadow:inset 3px 4px 0 #3f475c,inset -2px -2px 0 #b9c4dc',
+ 'page':'#cdbfa9','head':'#76809a','h1':'color:#cdd7ea;text-shadow:-.018em -.022em 0 #dbe3f4,.022em .028em 0 #2b3142,.04em .05em .05em #2b314299','say':'background:#76809a;color:#fff;--b:#fff;border:0;box-shadow:inset 3px 4px 0 #3f475c,inset -2px -2px 0 #b9c4dc',
  'l':[('#d8ccb8','#33291d','#6d4a2a','#6e2f18'),('#39415a','#edf0f7','#c6d2ea','#ffffff'),('#cdbfa9','#33291d','#5f3f22','#6e2f18'),('#e6c6a8','#38241a','#7a3a22','#7a2a14')],
  'plain':'background:#76809a;color:#fff;--b:#fff;box-shadow:inset 4px 5px 0 #3f475c,inset -3px -3px 0 #b9c4dc','beware':'background:#2d3346;color:#eef1f8;--b:#fff;box-shadow:inset 4px 5px 0 #171b28,inset -3px -3px 0 #76809a','bh':'#dbe3f4','foot':'background:#2b3142;color:#e3e8f3;--b:#fff'},
  size=(24.5,14,11,18),h2=(27,7.4,36),bw=(58,17,165),end=ay.home(),css='h2{letter-spacing:.02em}.b p{font-size:1.06em}')
