@@ -10,7 +10,7 @@ from common import *
 import common, fslib
 
 SLUG = 'rob-mccoy'
-UPDATED = 'December 28, 2026'
+UPDATED = 'December 29, 2026'
 
 EP = {  # Buzzsprout episode id: (title, date)
     '17718764': ('Endeavoring For Unity', 'August 22, 2025'),
@@ -114,7 +114,7 @@ Q(mq('Let me ask you this, how many of you profess Christ as your savior, raise 
 P('He gave no answer from Scripture. He went on to Confederate generals who were "believers" and fought for slavery, and asked, ' + il('Do they lose their salvation?', '16886168', 2434) + ' But Scripture answers his question:')
 Q(S('1 John', 3, 15))
 Q(S('1 Corinthians', 6, 9, 11))
-P('A murderer can be washed, as Paul says, "such were some of you." But a man who has done such a thing and does not repent is not a Christian, whatever hand he raises, and a pastor who comforts him otherwise is saying "Peace, peace," when there is no peace (' + r('Jeremiah', 6, 14) + ').')
+P('A murderer can be forgiven. Paul himself persecuted the way ' + fslib.sq('unto death', 'Acts', 22, 4) + ' and ' + fslib.sq('received mercy', '1 Timothy', 1, 13) + ', and of the sinners he lists he says, ' + fslib.sq('these things some of you were', '1 Corinthians', 6, 11).replace('you were"', 'you <i>were</i>"')[:-1] + ', italics added). But a man who has done such a thing and does not repent is not a Christian, whatever hand he raises, and a pastor who comforts him otherwise is saying "Peace, peace," when there is no peace (' + r('Jeremiah', 6, 14) + ').')
 
 H('III', 'Christ-Rejecting Jews')
 P('McCoy has preached sermon after sermon against "replacement theology," the teaching that the church has replaced Israel. Darwin Fish teaches that God\'s promises to the twelve tribes, the land included, stand forever '
@@ -148,7 +148,7 @@ H('IV', '"Tertiary" Doctrine')
 P('In November 2024 McCoy explained which doctrines matter:')
 Q(mq('And in this day and age, if we\'re going to divide and pick fly poop out of pepper over non-essentials. You know, there\'s essentials in the Christian faith, '
      'but non-essentials, which I call tertiary theological positions, like women in ministry, it\'s a tertiary issue. I would say eschatology is a tertiary issue.', '16041352', 619))
-P('God does not call His commands about women "tertiary." Paul wrote them as "the lord\'s commandments," and said that whoever ignores them is to be ignored:')
+P('God does not call His commands about women "tertiary." Paul wrote them as "the lord\'s commandments," and of the man who will not know it he said, ' + fslib.sq('let him be ignorant', '1 Corinthians', 14, 38) + ':')
 Q(S('1 Corinthians', 14, 34, 37))
 Q(S('1 Timothy', 2, 12, 13))
 P('(See ' + A('women', 'Scriptural View Of Women', '#ii-authority') + ', II. Authority.) What Scripture teaches about the last things is not tertiary either; denying the resurrection to come overthrows faith (' + r('2 Timothy', 2, 17, ) + '-18). '

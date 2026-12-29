@@ -59,7 +59,7 @@ P('Salvation is a gift, and it is not from works (' + r('Ephesians', 2, 8) + '-9
 V('Luke', 14, 26, 27)
 V('Luke', 14, 33)
 P('Swindoll says the man has not given up all, and he is saved. Joshua says that man ' + sq('is not able to be my disciple', 'Luke', 14, 33) + '. '
-  'They cannot both be right. Giving up all does not buy the gift. It is what faith in Him is, for no one believes He is the lord and keeps his own life back from Him.')
+  'They cannot both be right. Giving up all does not buy the gift. But the one Christ bought is not his own (' + r('1 Corinthians', 6, 19) + '-20), and whoever does not hate "his own soul" ' + sq('is not able to be my disciple', 'Luke', 14, 26) + '.')
 P('Nor is repentance only to have "changed his mind toward Christ." Paul told king Agrippa what he preached everywhere he went:')
 V('Acts', 26, 20)
 P('And the grace of God does not wait for a later "process of growth" to begin its teaching. It comes instructing:')
@@ -128,7 +128,7 @@ P('It offers Paul and Barnabas as men who formed ' + il("their own 'denomination
   'Denominations teach different things about God and how He saves, and take different names. That is what Paul would not have:')
 V('1 Corinthians', 1, 10)
 V('1 Corinthians', 3, 3, 4)
-P('The man asked which church is right and was told to expect the differences and value them. See Darwin Fish\'s ' + A('unity', 'The Unity of the Saints') + '.')
+P('The man asked which church is right. He was told first to expect the differences and value them, and only at the end that many denominations teach against the Bible and that he should use the Bible as his standard. No church was named. See Darwin Fish\'s ' + A('unity', 'The Unity of the Saints') + '.')
 
 H('IX', 'Conclusion')
 P('Chuck Swindoll\'s god is too kind to be cruel, does not really hate, and is in a predicament over the people he is about to lose. Swindoll\'s gospel is a transaction with a man who has not given up all. '
@@ -137,5 +137,5 @@ V('2 Timothy', 4, 3, 4)
 V('Jeremiah', 23, 16, 17)
 P('See ' + A('savednot', 'You Think You\'re Saved, But You\'re Not!') + ' and ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 
-publish('swindoll', 'The False Teaching Of Chuck Swindoll', 'December 28, 2026',
+publish('swindoll', 'The False Teaching Of Chuck Swindoll', 'December 29, 2026',
         "Each quotation of Chuck Swindoll and his ministry was copied from Insight for Living's website in December 2026 and links to its page.")

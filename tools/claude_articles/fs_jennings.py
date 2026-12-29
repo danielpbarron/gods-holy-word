@@ -23,7 +23,7 @@ P('and later,')
 Q(fs('Like I said, the flesh and blood that was the Jew, that was not God. What was in Jesus, that was God.', 'Gino Jennings'))
 P('But Scripture never says the flesh was one thing and God another. Paul told the elders of Ephesus to shepherd')
 Q(darwin('Acts', 20, 28))
-P('God\'s own blood. And after He rose, Jesus showed His disciples that He was no spirit at all: "Handle me and see, for a spirit does not have flesh and bones, just as you see I have" (quoted at the top). He told Thomas, "Bring your finger here and see my hands, and bring your hand and throw into my side" (' + r('John', 20, 27) + '), and Thomas, touching that flesh, answered,')
+P('God\'s own blood. And after He rose, Jesus showed His disciples that He was no spirit at all: "Handle me and see, for a spirit does not have flesh and bones, just as you see I have" (quoted at the top). He told Thomas, "Bring your finger here and see my hands, and bring your hand and throw into my side" (' + r('John', 20, 27) + '), and Thomas, shown that flesh, answered,')
 Q(darwin('John', 20, 28))
 P('Jesus did not tell him, "the flesh is not God, only the spirit in it." "In him dwells all the fullness of the Godhead bodily" (' + r('Colossians', 2, 9) + '), and He is a Man still: "one mediator of God and men, a man, Christ Joshua" (' + r('1 Timothy', 2, 5) + '). God Himself is a Man: "Yehvah is a man of war" (' + r('Exodus', 15, 3) + '). See ' + BLOOD + ', and ' + FULL + '.')
 
@@ -45,7 +45,7 @@ Q(S('Acts', 10, 44, 48))
 P('They received the Spirit by hearing and believing, and were immersed afterward. So Paul asks the Galatians, ' + sq('did you receive the spirit out of works of law, or out of hearing of faith?', 'Galatians', 3, 2) + '. And ' + sq('having believed, you were sealed with the holy spirit of the promise', 'Ephesians', 1, 13) + '. Jennings teaches elsewhere that one who is baptized "using the words Father, Son &amp; Holy Ghost" is damned, and that one who never spoke in tongues never received the Spirit (quoted in Darwin\'s article, sections III and IV). But the words he forbids are Christ\'s own (' + r('Matthew', 28, 19) + ').')
 
 H('V', 'Conclusion')
-P('Jennings stands against much that Peterson stands against. But he will not say that the Jesus who was born, bled and rose is God, and he adds his own requirements to the good news. Thomas said it with his hand in Jesus\' side: "My Lord and My God!"')
+P('Jennings stands against much that Peterson stands against. But he will not say that the Jesus who was born, bled and rose is God, and he adds his own requirements to the good news. Thomas said it to the One who showed him His hands and His side: "My Lord and My God!"')
 
 finish('gino-jennings', 'The Flesh Was Not The Word: Pastor Gino Jennings On The Fallen State', 'The Flesh Was Not The Word',
        'The False Teaching Of Gino Jennings')

@@ -8,7 +8,7 @@ from common import *
 import common, fslib
 
 SLUG = 'charlie-kirk'  # was e71afd7588 (now a forwarding stub)
-UPDATED = 'December 28, 2026'
+UPDATED = 'December 29, 2026'
 
 def frag(url, words): return url + '#:~:text=' + urllib.parse.quote(words, safe='')
 # Daniel 2026-12-20: quotes from recorded audio link to a short clip of the words themselves, cut from the episode
@@ -167,7 +167,7 @@ P('In his last book, <i>Stop, in the Name of God</i>, Kirk wrote of the Seventh-
 Q(kq('Their weekly withdrawal from the world\'s pace is not escapism — it is resistance', BOOK, BOOKL, 'Their weekly withdrawal'))
 P('and then, "' + f'<a href="{frag(BOOK, "It is prophetic")}">It is prophetic.</a>' + '" The Adventists preach a false gospel, that the law is still binding on Christians, and they deny hell and follow false prophecy '
   '(see ' + A('adventists', 'Seventh-day Adventists', '#i-false-gospel-galatians-1-8-9') + '). Keeping a Saturday Sabbath is not itself wrong; a man may keep it or not (see ' + A('sabbath', 'The Sabbath') + '). '
-  'But to call a false church "prophetic" is to bless what God has cursed (' + r('Galatians', 1, 8) + '). '
+  'But to hold up a false church as the example, and call what it does "prophetic," is to bless what God has cursed (' + r('Galatians', 1, 8) + '). '
   'In the same book he wrote that the Christian God is his "ultimate authority," but ' + il('not everyone who reads this book shares this belief and I deeply respect that.', BOOK, 'not everyone who reads this book') + ' '
   'Scripture does not respect unbelief. It says, "he who does not believe God has made him a liar" (' + r('1 John', 5, 10) + ').')
 

@@ -26,7 +26,7 @@ P('Paul gives the same two reasons from Genesis when he writes, "I do not permit
 H('II', '"Women Are Preachers Throughout The Whole Bible"')
 P('Micah says, ' + fq('actually women are preachers throughout the whole Bible') + ', and asks, ' + fq('How can you be a prophet if you\'re not a preacher?') + ' She points to Deborah as ' + fq('basically the president of Israel') + '. Deborah was a prophetess and judged Israel (' + r('Judges', 4, 4, 'Judges 4:4-5') + '). But when Barak would not go to battle without her, she told him it was to his shame:')
 Q(darwin('Judges', 4, 8, 9))
-P('A woman leading was a mark against the men of that day, not a pattern for the assemblies. "My people, children are their oppressors, and women rule over them" (' + r('Isaiah', 3, 12) + '). Women prophesied (' + r('Acts', 21, 9) + '), but in the assemblies the word is plain: "Let your women be silent." See ' + FS('garland-hunt', 'Let A Woman Teach') + '.')
+P('A woman judging Israel is not a pattern for the assemblies. "My people, children are their oppressors, and women rule over them" (' + r('Isaiah', 3, 12) + '). Women prophesied (' + r('Acts', 21, 9) + '), but in the assemblies the word is plain: "Let your women be silent." See ' + FS('garland-hunt', 'Let A Woman Teach') + '.')
 
 H('III', '"Patriarchy Is Part Of The Fallen State"')
 P('Micah says,')

@@ -41,7 +41,7 @@ P('And Jesus commends the assembly in Ephesus, ' + sq('you hate the works of the
 H('IV', '"Of Course They\'re God\'s Children"')
 P('Asked about those who enter the country unlawfully, Forrester says,')
 Q(fs('Of course they\'re God\'s children. The refugee in the caravan coming over from Central America is the same before God as I am, or you are, anyone in America who\'s documented.', 'Christina Forrester', 'Of course they\'re God\'s children.'))
-P('It is true that God shows no partiality between nations (' + r('Acts', 10, 34, 'Acts 10:34-35') + '). But no one is a child of God by being a human being. Children of God are made:')
+P('It is true that God shows no partiality between nations (' + r('Acts', 10, 34, 'Acts 10:34-35') + '). All men are ' + sq('the offspring of the God', 'Acts', 17, 29) + '. But the right "to become children of God" is given to those who receive Him:')
 Q(S('John', 1, 12, 13))
 P('To men who claimed God as their father Jesus said, ' + sq('You are of the devil father', 'John', 8, 44) + '. There are two families: ' + sq('By this the children of the God and the children of the devil are manifest: everyone who does not practice righteousness is not of the God', '1 John', 3, 10) + '.')
 
