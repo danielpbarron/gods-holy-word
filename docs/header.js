@@ -1,28 +1,13 @@
-// Site header (Daniel 2026-12-22): the magnifying glass opens the search box across the bar, the menu button opens a
-// short list of pages. The markup is written into every page by tools/searchbox.py; the state is the classes
-// "searching" and "menu-open" on header.top. On the search page the box is open from the start, with what was searched.
+// The search box in the site header, on pages that have no other place for it (the welcome page): the magnifying glass opens
+// it across the header (class "searching"). Everywhere else the box is in the row of icons above the title (find.js).
+// The markup is written by tools/searchbox.py.
 (() => {
-  const head = document.querySelector('header.top'); if (!head) return;
-  const $ = s => head.querySelector(s), q = $('#q'), find = $('.hfind'), menu = $('.hmenu');
-  function setMenu(open) { head.classList.toggle('menu-open', open); menu.setAttribute('aria-expanded', String(open)); }
-  function setSearch(open) {
-    setMenu(false);
+  const head = document.querySelector('header.top'), q = head.querySelector('#q'), find = head.querySelector('.hfind');
+  function set(open) {
     head.classList.toggle('searching', open);
     if (open) { q.focus({preventScroll: true}); q.select(); } else find.focus({preventScroll: true});
   }
-  if (document.documentElement.classList.contains('search-page')) {
-    head.classList.add('searching'); q.value = new URLSearchParams(location.search).get('q') || '';
-  }
-  find.addEventListener('click', () => setSearch(true));
-  $('.hclose').addEventListener('click', () => setSearch(false));
-  menu.addEventListener('click', () => setMenu(!head.classList.contains('menu-open')));
-  $('.hlist').addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
-  document.addEventListener('pointerdown', e => { if (!e.target.closest('.hlist, .hmenu')) setMenu(false); });
-  head.addEventListener('keydown', e => {
-    if (e.key !== 'Escape') return;
-    if (head.classList.contains('menu-open')) { setMenu(false); menu.focus(); }
-    else if (head.classList.contains('searching')) { e.preventDefault(); setSearch(false); }
-  });
-  // tabbing past the last link closes the list
-  head.addEventListener('focusout', e => { if (e.relatedTarget && !e.relatedTarget.closest('.hlist, .hmenu')) setMenu(false); });
+  find.addEventListener('click', () => set(true));
+  head.querySelector('.hclose').addEventListener('click', () => set(false));
+  head.addEventListener('keydown', e => { if (e.key === 'Escape' && head.classList.contains('searching')) { e.preventDefault(); set(false); } });
 })();

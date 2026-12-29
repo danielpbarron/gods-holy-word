@@ -3,7 +3,7 @@
    Fonts: --verse the verses of Scripture, only there (Daniel 2026-12-23: not Scripture quoted in articles, not footnotes);
    --text articles, footnotes and all other reading text; --title every title, the site name, chapter numbers; --ui everything small.
    Colors: --acc (softer blue, Daniel 2026-12-25) links and verse numbers; --acc2 (maroon) footnote markers and saved things; --hi (yellow)
-   highlighting only; --paper buttons and panels; --warn (tan) note boxes; --mute quieter text. */
+   highlighting only (--found, --now: what the search box finds on the page); --paper buttons and panels; --warn (tan) note boxes; --mute quieter text. */
 :root{--verse:'Source Serif 4',Georgia,serif;--text:'Source Sans 3',system-ui,sans-serif;--title:'Josefin Sans',system-ui,sans-serif;--ui:'Source Sans 3',system-ui,sans-serif;
 --r:8px;--shade:0 10px 30px -10px rgba(0,0,0,.4)}
 /* Day colors, then night colors (Daniel 2026-12-25: pale blue by day, purple by night). The reader's device picks which. */
@@ -11,33 +11,43 @@
 --bg:light-dark(#e7eef7,#1a1128);--paper:light-dark(#f8fbfe,#281c3b);--ink:light-dark(#000000,#eee8f7);
 --mute:light-dark(#414d5d,#b5a8c9);--acc:light-dark(#2b4a92,#a4bbff);--acc2:light-dark(#630000,#ff8f8f);
 --rule:light-dark(#b8c8dc,#44345d);--chip:light-dark(#d2dfee,#35274c);--warn:light-dark(#f3e6d3,#3a2a3c);--hi:light-dark(#fff27a,#484018);--tan:light-dark(#c79b67,#4a3850);
---pink:light-dark(#f7b9cb,#742f58);--blue:light-dark(#acd6f7,#2e4d80);--orange:light-dark(#ffc98a,#70462f);--linked:light-dark(#f6dd8a,#5c4c14)}
+--pink:light-dark(#f7b9cb,#742f58);--blue:light-dark(#acd6f7,#2e4d80);--orange:light-dark(#ffc98a,#70462f);--linked:light-dark(#f6dd8a,#5c4c14);--found:light-dark(#ffe44d,#6b5a10);--now:light-dark(#ff9a2e,#ffb039)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
+html{scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 var(--text);overflow-x:clip}
 a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 button,input,select{font:inherit;color:inherit}
-/* Site header (Daniel 2026-12-22): one slim plain bar on every page and screen: name left, search and menu buttons right */
-header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+/* Site header (Daniel 2026-12-22): one slim plain bar on every page and screen: name left, the icons of Books, Articles and About
+   right (2026-12-29). It goes out of view with the page and is there again at the top of it; what comes back anywhere on the
+   way up is the row of icons below it, .pagerow (Daniel 2026-12-29) */
+header.top{position:relative;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
 .bar{position:relative;max-width:1100px;height:56px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:4px}
+.bar nav{flex:none;display:flex;gap:4px;margin-right:-10px}
 .brand{margin-right:auto;padding-top:5px;font-family:var(--title);font-weight:600;font-size:24px;line-height:1;color:var(--ink);white-space:nowrap}
 .brand:hover{text-decoration:none}
-.hbtn{flex:none;width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;border-radius:var(--r);background:none;cursor:pointer}
-.hbtn:hover,.menu-open .hmenu{background:var(--chip)}
-.hmenu,.hclose{margin-right:-10px}
-.hlist{position:absolute;z-index:2;top:calc(100% + 5px);right:16px;min-width:190px;padding:6px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);box-shadow:var(--shade);visibility:hidden}
-.menu-open .hlist{visibility:visible}
-.hlist a{display:block;padding:9px 14px;border-radius:6px;font:600 17px/1.4 var(--ui);color:var(--ink)}
-.hlist a:hover{background:var(--chip);text-decoration:none}
-.bar form{position:absolute;inset:0;padding:0 16px;display:flex;align-items:center;gap:6px;background:var(--bg);visibility:hidden}
-.searching .bar form{visibility:visible}
-.bar input,.find input{flex:1;height:40px;padding:0 12px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);font-size:16px}
+.hbtn{flex:none;width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;border-radius:var(--r);background:none;color:var(--ink);cursor:pointer}
+@media(hover:hover){.hbtn:hover{background:var(--chip)}}
+@media(max-width:480px){.bar,.bar nav{gap:0}}
+@media(max-width:345px){.brand{font-size:21px}}
+.bar:has(.hfind) .brand{font-size:clamp(19px,5.6vw,24px)}@media(max-width:345px){.bar:has(.hfind) .hbtn{width:38px}}
+/* The search box (tools/searchbox.py). A magnifying glass opens it (.searching) over the row of icons, or, on the welcome page, over
+   the header; on the search page it has a bar of its own under the header (.sbar). .qn: how many places the page has (find.js) */
+.sf{position:absolute;inset:0;display:flex;align-items:center;gap:6px;background:var(--bg);visibility:hidden}
+.searching .sf{visibility:visible}
+.bar .sf{padding:0 16px}
+.qbox{flex:1;display:flex;align-items:center;height:40px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper)}
+.qbox:focus-within{outline:2px solid var(--acc2);outline-offset:1px}
+.qbox input{flex:1;height:100%;padding:0 12px;border:0;outline:0;background:none;font-size:16px;-webkit-appearance:none;appearance:none}
+.sf:has(.hclose) input::-webkit-search-cancel-button{display:none}
+.qn{flex:none;padding-right:12px;font:15px/1 var(--ui);color:var(--mute);font-variant-numeric:tabular-nums}.qn:empty{display:none}
+.hclose{margin-right:-10px}
+.find input{flex:1;height:40px;padding:0 12px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);font-size:16px}
 .find input{height:44px}
-@media print{header.top{position:static}.hbtn{display:none}}
+@media print{.hbtn{display:none}}
 /* Buttons: one look everywhere; the second rule is the small size */
-.btn,.bar [type=submit],.pn a{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink);font:600 16px/1.3 var(--ui);cursor:pointer}
-.btn:hover,.bar [type=submit]:hover,.pn a:hover{border-color:var(--acc);text-decoration:none}
+.btn,.sf [type=submit],.pn a{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink);font:600 16px/1.3 var(--ui);cursor:pointer}
+.btn:hover,.sf [type=submit]:hover,.pn a:hover{border-color:var(--acc);text-decoration:none}
 /* Note box: Claude's-rendering label, notes, "did you mean", the correction line at the end of articles and chapters */
 .note-box,.claude-label,.dym,.correction{margin:16px 0;padding:12px 16px;border-radius:var(--r);background:var(--warn);color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.18);font:15px/1.55 var(--ui)}
 .claude-label,.correction{text-align:center;text-wrap:balance}
@@ -136,12 +146,31 @@ footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;c
 
 .chapter>p:first-of-type{text-indent:0}
 
-/* Icon buttons above the title (Daniel 2026-12-23; tools/page_buttons.py, pagebar.js). The row stops under the site header,
-   right where it is, and stays there as the title bar: .on = stopped (line under it), .named = the title shows in it.
-   .underbar is the bar's background from edge to edge. */
-.pagerow{position:sticky;top:57px;z-index:4;display:flex;align-items:center;height:40px;margin:8px 0 0;background:var(--bg)}
-.underbar{position:fixed;top:57px;left:0;right:0;z-index:3;height:41px;background:var(--bg);border-bottom:1px solid var(--rule);visibility:hidden}
-.pagerow.on+.underbar{visibility:visible}
+/* Icon buttons above the title (Daniel 2026-12-23; tools/page_buttons.py, pagebar.js). Scrolling down takes the row out of view with
+   the page; scrolling up brings it back, stuck to the top of the screen, and at the top of the page it stands under the site
+   header again (Daniel 2026-12-29). .away = out of view, .on = stuck (with a line under it), .named = the title shows in it.
+   ::before is the bar's background from edge to edge. */
+.pagerow{position:sticky;top:0;z-index:4;display:flex;align-items:center;height:40px;margin:8px 0 0;background:var(--bg);transition:top .2s}
+.pagerow.away{top:-44px}
+.pagerow::before{content:"";position:absolute;z-index:-1;top:0;bottom:-1px;left:calc(50% - 50vw);width:100vw;background:var(--bg);border-bottom:1px solid var(--rule);visibility:hidden}
+.pagerow.on::before{visibility:visible}
+@media(prefers-reduced-motion:reduce){.pagerow{transition:none}}
+/* the search box over the row */
+.pagerow.searching>:not(.sf){visibility:hidden}
+.pagerow .qbox{height:34px;outline-offset:0}.pagerow .sf [type=submit]{min-height:34px;padding:0 12px}
+.pagerow .hclose{width:38px;height:40px;margin-right:-7px}
+.qtip{position:absolute;top:calc(100% + 7px);left:0;margin:0;padding:6px 12px;border-radius:var(--r);background:var(--ink);color:var(--paper);font:600 15px/1.35 var(--ui);box-shadow:var(--shade)}
+.sbar{width:min(760px,100% - 32px);height:50px;margin:0 auto}
+.sbar .sf{position:static;flex:1;visibility:visible}.sbar .qbox{height:38px}.sbar .sf [type=submit]{min-height:38px}
+/* what the box finds on the page (find.js): every place, the one the reader is at, and the two buttons on it */
+::highlight(ghw-found){background-color:var(--found)}
+::highlight(ghw-found-now){background-color:var(--now);color:#000}
+.finder{position:absolute;z-index:3;display:flex;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);box-shadow:0 3px 12px rgba(0,0,0,.35);-webkit-user-select:none;user-select:none}
+.finder button{width:42px;height:32px;display:grid;place-items:center;padding:0;border:0;background:none;color:var(--ink);cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.finder button+button{border-left:1px solid var(--rule)}
+.finder button:active{background:var(--chip)}@media(hover:hover){.finder button:hover{background:var(--chip)}}
+.finder-box{position:absolute;z-index:2;border-radius:3px;box-shadow:0 0 0 2px var(--now);pointer-events:none}
+@media print{.finder,.finder-box{display:none}}
 .read.books{display:contents} /* the row can stay in view down the whole list, not only beside the title */
 .where{flex:1;align-self:stretch;padding:3px 0 0;border:0;background:none;color:var(--ink);text-align:left;font:600 18px/37px var(--title);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;visibility:hidden}
 .named .where{visibility:visible}
@@ -151,7 +180,9 @@ footer.site{border-top:1px solid var(--rule);margin-top:60px;padding:24px 16px;c
 .path span{flex:none}.path a{flex:none;font-weight:600}
 .path .here{min-width:0;padding:0;border:0;background:none;color:var(--ink);font:inherit;text-align:left;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
 .pagerow~.crumbs{margin-top:4px} /* an article's byline, under the row */
-.pagerow .crumbs{flex:1;margin:0;padding-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+/* where a narrow phone has no room for all of it, "English /" is left out: the lines are stacked upward and only the last is seen */
+.pagerow .crumbs{flex:1;display:flex;flex-wrap:wrap-reverse;align-content:flex-end;gap:0 .24em;height:25px;overflow:hidden;margin:0;padding-top:1px;white-space:nowrap;color:var(--ink)}
+.pagerow .crumbs span{display:flex;gap:.24em}.pagerow .crumbs span a{overflow:hidden;text-overflow:ellipsis}
 .pagebtns{flex:none;position:relative;display:flex;margin:0 -10px 0 auto;padding-left:8px}
 .pb{flex:none;position:relative;width:44px;height:40px;display:grid;place-items:center;padding:0;border:0;border-radius:var(--r);background:none;color:var(--ink);cursor:pointer}
 @media(hover:hover){.pb:hover{background:var(--chip)}}
@@ -191,7 +222,6 @@ h1.book:not(.img){font-family:var(--title);font-weight:300;text-align:center;fon
 .read.search .sum{text-align:center;color:var(--mute);font-family:var(--ui)}
 .read.search .spell{text-align:center;font-family:var(--ui);font-size:17px}
 .read.search .spell b{font-style:italic}
-.read.search h2.t{scroll-margin-top:72px}
 .hits{list-style:none;margin:0 0 14px;padding:0}
 .hits li{padding:10px 0;border-bottom:1px solid var(--rule)}
 .hits a.vref,.hits a.at{display:block;font-family:var(--ui);font-weight:600}
@@ -235,11 +265,14 @@ h1.book:not(.img){font-family:var(--title);font-weight:300;text-align:center;fon
 .fnback a,.art .notes .fnback a{color:var(--acc);text-decoration:none;cursor:pointer}
 .fnback a:hover{text-decoration:underline}
 .fnback a.cur{font-weight:700}
-@media(max-width:480px){.pb{width:38px}.pagebtns{margin-right:-7px}}
-@media(max-width:400px){.pb{width:34px}}
+@media(max-width:480px){.pb{width:36px}.pagebtns{margin-right:-6px}}
+@media(max-width:400px){.pb{width:33px}}
+@media(max-width:340px){.pb{width:31px}}
 @media(max-width:365px){.where{font-size:16px}.pagerow :is(.crumbs,.path){font-size:13.5px}}
-html:has(.pagerow){scroll-padding-top:112px}
-@media print{.pagerow,.underbar{display:none}}
+/* what a link goes to comes to rest clear of the row. Not while the reader types in the search box: iPhones then move the page
+   at each letter, to bring the box itself out of that space */
+html:has(.pagerow){scroll-padding-top:56px}html:has(#q:focus){scroll-padding-top:0}
+@media print{.pagerow{display:none}}
 /* The original beside the English: the א or α button in the icon row (orig.js). .wait-orig: the reader has it turned on and
    it isn't there yet; the chapter is shown after two seconds anyway */
 .wait-orig .chapter{visibility:hidden;animation:show-chapter 0s 2s forwards}@keyframes show-chapter{to{visibility:visible}}

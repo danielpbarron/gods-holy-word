@@ -167,7 +167,8 @@ def once(notes):
     return same, shown
 
 
-# The path above the title: "English / Genesis 1" on a chapter, "English / Genesis" on a book; it ends with the page one is on. The site name in
+# The path above the title: "English / Genesis 1" on a chapter, "English / Genesis" on a book; it ends with the page one is on
+# (the span: what stays when a narrow phone has no room for all of it, style.css). The site name in
 # the header is the way to the home page (Daniel 2026-12-24).
 def chapter(b, d, ch, prev, next_, L=EN):
     s, n = b['s'], ch['n']
@@ -257,7 +258,7 @@ def chapter(b, d, ch, prev, next_, L=EN):
     # "We love correction", as at the end of the articles (Daniel 2026-12-23); My Notes leaves it out of the page's text
     root = '../../' + '../' * L.folder.count('/')
     love = L.correction(root, L.near('proverbs-12-1', here), b).strip()
-    main = (f'<div class="read"><p class="crumbs"><a href="{root}{L.books[0]}">{L.books[1]}</a> / <a href="../">{esc(b["n"])}</a> {n}</p>'
+    main = (f'<div class="read"><p class="crumbs"><a href="{root}{L.books[0]}">{L.books[1]}</a> / <span><a href="../">{esc(b["n"])}</a> {n}</span></p>'
             f'{L.label(b, d, n)}{head}<article class="chapter" data-page="{L.key}{s}-{n}">{body}</article>{nav}{love}{notes}</div>')
     rel = ''.join(f'<link rel="{r}" href="{to(x)}">\n' for r, x in (('prev', prev), ('next', next_)) if x)
     return page(f'{L.folder}{L.slug(s)}/{n}', f'{b["n"]} {n}', L.about_chapter(b, cut(opening(ch, L), 190)), main, ('app.js', 'share.js', 'mine.js'), rel, L)
@@ -275,7 +276,7 @@ def book(b, d, L=EN):
         last = max([int(v) for p in ch['paras'] for v in VERSE.findall(para(p))], default=0)
         rows += f'<a href="{ch["n"]}/"><span>{ch["n"]}</span><em>{esc(words)}</em><small>{L.verses(last) if last else ""}</small></a>'
     root = '../' + '../' * L.folder.count('/')
-    main = (f'<div class="read bookpg" data-page="{L.key}{s}"><p class="crumbs"><a href="{root}{L.books[0]}">{L.books[1]}</a> / {esc(b["n"])}</p>'
+    main = (f'<div class="read bookpg" data-page="{L.key}{s}"><p class="crumbs"><a href="{root}{L.books[0]}">{L.books[1]}</a> / <span>{esc(b["n"])}</span></p>'
             f'<h1 class="book">{esc(b["n"])}</h1>{sub}{L.label(b, d)}'
             f'<nav class="chs chrows" aria-label="{L.chapters}">{rows}</nav><div class="intro">{links(L.how(b, d), (s,), L)}</div></div>')
     return page(f'{L.folder}{L.slug(s)}', b['n'], L.about_book(b), main, ('share.js', 'mine.js'), L=L)

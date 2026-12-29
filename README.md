@@ -53,9 +53,11 @@ to selected words, and `mine.js` is My Notes. A reader's notes, highlights and b
 the website and opened by a link (`holygods.org/notes/<id>`, kept by `worker/index.js`, which also
 draws the link's preview card, a Bible with the group's name on a sticky note: `worker/card.js`, `tools/note_card.py`; Daniel can remove any at `/admin/groups`). A group can be one of questions, with an answer box under each and a "Send answers" button; only we can make one, and the answers are kept by the Worker and shown only at `/admin/groups` or with our key (`answers` in `worker/index.js`). How they are stored is at the top of `mine.js`. Passages mentioned in a note are links (`mentions` in `refs.js`).
 
-The header is the same on every page: the site name, a search button and a menu button. `tools/searchbox.py` writes it
-into each page (change the markup or the menu's links there), `docs/header.js` opens the search box and the menu, and
-the styles are in `style.css`. After changing any page, style or script, run `python3 tools/cachebust.py`: it rewrites the
+The header is the same on every page: the site name and three icons, a book (Books), a newspaper (Articles) and an i in a
+circle (About). `tools/searchbox.py` writes it into each page (change the markup or the links there), and the styles are in
+`style.css`. The search button is in the row of icons under the header (see "Buttons above the title"). The home page and the
+search page have a search box of their own instead, and on the welcome page, which has neither, the button is in the header
+(`docs/header.js` runs that one). After changing any page, style or script, run `python3 tools/cachebust.py`: it rewrites the
 shared parts of every page and refreshes the `?v=` stamps, so browsers load the new files.
 
 The fonts, colors, corners, buttons and note boxes are set once, at the top of `style.css`, and used by the reader, the
@@ -182,9 +184,24 @@ page. The PDF stays as it is. The words are the tract's own, misprints included,
 ## Buttons above the title
 
 `tools/page_buttons.py` (run by `tools/cachebust.py`) writes a row of icons above the title of every page except the home, welcome,
-search and 404 pages and the exact copies of Darwin's files: bookmark, copy link, and, where the page has them, show or hide verse
-numbers and footnote markers. When the page is scrolled the row stops under the site header and becomes the title bar
-(`docs/pagebar.js` and `.pagerow` in `docs/style.css`). `docs/mine.js` runs the first two icons. Chapter pages have a fifth one:
+search and 404 pages and the exact copies of Darwin's files: bookmark, copy link, where the page has them, show or hide verse
+numbers and footnote markers, on a chapter the Hebrew or Greek beside the English, and last the search button. `docs/mine.js`
+runs the first two.
+
+As the page is scrolled down, the site header and this row go out of view with it. When it is scrolled up, from anywhere, the row
+comes back, stuck to the top of the screen, and at the top of the page the header is above it again (Daniel 2026-12-29;
+`docs/pagebar.js` and `.pagerow` in `docs/style.css`). A page opened partway down, at a verse, has the row in view until the
+reader scrolls down. The search page has only the search box in its row.
+
+## Searching the page itself
+
+The search button opens the box over the row (`docs/find.js`). While one types, every match on the page is marked, the page goes to
+the nearest one, and two small buttons on the matched word go to the one before it and the next. Closing the box takes the marks
+away. The Search button and Enter look through the whole site, as below. What counts as a match is at the top of the script.
+The marks are drawn by the browser (`::highlight` in `docs/style.css`), so nothing in the page changes.
+
+While the box is being typed in, `scroll-padding-top` must be 0 (`html:has(#q:focus)` in `docs/style.css`): with that space
+above, iPhones move the page a little at every letter.
 
 ## Hebrew and Greek beside the English
 
@@ -237,7 +254,7 @@ page with an example of each kind, to look at and then delete.
 
 ## Search (`search/`)
 
-All searching happens in the reader's browser (`docs/search.js`). It loads the text of all verses and articles
+This is the search of the whole site; it all happens in the reader's browser (`docs/search.js`). It loads the text of all verses and articles
 (`data/search-verses.json` and `data/search-articles.json`, rebuilt by `tools/cachebust.py`) and lists those that have every
 word typed. An article whose title, or name on the Articles list, is what was typed comes first among the articles. A word
 found in no verse is taken for a misspelling only when the articles don't use it either, and

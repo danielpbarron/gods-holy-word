@@ -244,10 +244,10 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes='', head
     page = byline_parts.mark(page)
     import hostmove
     page = hostmove.add(page)
-    import searchbox
-    page = searchbox.add(page)
     import minebox
     page = minebox.add(page)
+    import searchbox
+    page = searchbox.add(page)
     import page_buttons
     page = page_buttons.add(page)
     import trackbacks
