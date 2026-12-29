@@ -2154,6 +2154,22 @@ event('passover','family=Chonburi&family=Nunito+Sans:ital,wght@0,400;0,800;1,400
  'plain':'background:#1d2f6f;color:#f3f7ff;--b:#fff;border:3px solid #f3f7ff;outline:4px dotted #a9c0e6;outline-offset:5px','beware':'background:#c8102e;color:#fff;--b:#fff;border:4px solid #f3f7ff;outline:4px solid #101b47','bh':'#fff','foot':'background:#0a1130;color:#f3f7ff;--b:#a9c0e6'},
  size=(21,12.5,10,16),h2=(23,6.4,31),bw=(46,14,130))
 
+# ---- 65. The burning bush (Exodus 3:1-6): windows of colored glass in lead; in the fire there is only light. Drawings in tract_bush.py.
+import tract_bush as bu
+event('bush','family=Almendra:wght@700&family=Lora:ital,wght@0,400;0,700;1,400',('700','"Almendra",Georgia,serif'),'"Lora",Georgia,serif',[bu.one(),bu.two(),bu.three(),bu.four()],[bu.flames(),bu.border()],bu.cover(),{
+ 'page':'#130d0c','head':'#130d0c','h1':'color:#ffe27a;-webkit-text-stroke:.17em #130d0c;paint-order:stroke fill','say':'background:#fdf3dc;color:#1c1210;--b:#a5161b;border:6px solid #130d0c;outline:5px solid #f5a21c;outline-offset:0;box-shadow:0 0 0 10px #130d0c',
+ 'l':[('#fdf3dc','#1c1210','#a5161b','#a5161b'),('#16296a','#f6f0e2','#ffd84d','#ffe58a'),('#fff0bf','#1c1210','#8a3208','#a5161b'),('#4a0f24','#fbeee2','#ffc83d','#ffe08a')],
+ 'plain':'background:#128046;color:#fff;--b:#ffe680;border:6px solid #130d0c;outline:5px solid #f5a21c;box-shadow:0 0 0 10px #130d0c','beware':'background:#8f1218;color:#fff3dc;--b:#ffd84d;border:7px solid #130d0c;outline:6px solid #f5a21c;box-shadow:0 0 0 12px #130d0c','bh':'#ffd84d','foot':'background:#130d0c;color:#f3e6cc;--b:#ffc83d'},
+ size=(26,14.5,11.5,19),h2=(26,7.2,34),bw=(60,18,160))
+
+# ---- 66. Mount Sinai (Exodus 19-20): white and amber scratched out of black. Drawings in tract_sinai.py.
+import tract_sinai as sn
+event('sinai','family=League+Gothic&family=PT+Serif:ital,wght@0,400;0,700;1,400',('400','"League Gothic",Impact,sans-serif'),'"PT Serif",Georgia,serif',[sn.one(),sn.two(),sn.three(),sn.four()],[sn.sound(),sn.teeth()],sn.cover(),{
+ 'page':'#0b0a0a','head':'#0b0a0a','h1':'color:#f4efe4;letter-spacing:.012em;-webkit-text-stroke:.12em #0b0a0a;paint-order:stroke fill','say':'background:#0b0a0a;color:#f4efe4;--b:#ffb347;border:2px solid #f4efe4;outline:2px solid #f0941f;outline-offset:4px;box-shadow:0 0 0 9px #0b0a0a',
+ 'l':[('#0b0a0a','#efe9dc','#ffb347','#ffd27a'),('#f4efe4','#171412','#171412','#a85a06'),('#171412','#efe9dc','#f4efe4','#ffb347'),('#ece4d3','#171412','#8f4a04','#8f4a04')],
+ 'plain':'background:#f0941f;color:#120d08;--b:#120d08;border:3px solid #0b0a0a;outline:2px solid #f0941f','beware':'background:#0b0a0a;color:#efe9dc;--b:#ffb347;border:3px solid #f0941f;outline:2px solid #f4efe4;outline-offset:5px','bh':'#ffb347','foot':'background:#0b0a0a;color:#d9d2c4;--b:#ffb347'},
+ size=(36,20,16,26),h2=(37,9.8,48),bw=(90,27,250),lh=.88,css='h2{letter-spacing:.02em}')
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
