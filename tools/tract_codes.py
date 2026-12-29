@@ -126,7 +126,9 @@ FONT = {'poster': 'Anton&family=Archivo:wght@500;800', 'mountain': 'Grenze:wght@
         'korah': 'Sigmar+One&family=Hind:wght@700',
         'serpent': 'Kumar+One&family=Mukta:wght@800',
         'jericho': 'Bevan&family=Cabin:wght@700',
-        'sunstill': 'Poppins:wght@600;800'}
+        'sunstill': 'Poppins:wght@600;800',
+        'samson': 'Caesar+Dressing&family=Cardo:wght@700',
+        'assyria': 'Forum&family=Sorts+Mill+Goudy'}
 on = lambda r, c: dark(r, c, lambda r, c: False)
 cells = lambda: [(r, c) for r in range(N) for c in range(N) if on(r, c)]
 def place(x, y, size, inner):  # the code's modules are 10 units; size is without the margin
@@ -1267,9 +1269,25 @@ def sunstill():
     return card('sunstill', b, d.R(150, 194, 900, 900, d.YEL) + d.R(170, 214, 860, 860, '#ffffff'), d.INK, '#c4230f', ('Poppins', 800, 152, d.WHITE), ('Poppins', 600, 54, d.YEL), ('Poppins', 800, 120, d.YEL), y=(152, 1172, 1312, 1448))
 
 
+def samson():
+    import tract_samson as d
+    b = d.slip(-60, 1260, -760, 2240, 3, n=120) + d.cast('qm') + d.pane(-760, 16, d.tongues(-712, 44, -60, 1260, 40) + d.turn(d.pillar(620, 96, 3, True), 262, 0, -5, 1) + d.turn(d.pillar(620, 96, 7, True), 938, 0, 5, 1) + d.put(d.samson(), 600, 0, 1.86) + ''.join(d.block(*q) for q in ((540, -640, 84, 40, 24), (690, -610, 70, 36, -36), (420, -610, 60, 32, 50), (800, -640, 60, 32, -18))) + d.falling('qm', ((90, -430, 1.7), (1120, -400, 1.7)), 5) + d.R(-60, -4, 1320, 10, d.INK))
+    b += d.R(-60, 6, 1320, 1504, d.INK) + d.pane(1510, 2240, d.key(1528, 66, -60, 1260) + ''.join(d.turn(d.pillar(420, 66, i, True), x, 2110, a, 1.1) for i, (x, a) in enumerate(((160, -40), (420, 52), (700, -28), (940, 46), (1180, -56)))) + ''.join(d.block(*q) for q in ((300, 1700, 90, 44, 30), (560, 1680, 80, 40, -20), (860, 1720, 96, 46, 50), (1100, 1690, 70, 40, -40), (110, 1840, 80, 40, 10), (640, 1860, 90, 44, 70), (1000, 1900, 80, 40, 20), (350, 1960, 100, 46, -30))) + d.falling('qm', ((220, 1840, 1.7), (520, 1960, 1.7), (800, 1880, 1.7), (1080, 2010, 1.7), (400, 2090, 1.6), (700, 2100, 1.6)), 9))
+    return card('samson', b, d.R(146, 190, 908, 908, d.CLAY) + d.R(158, 202, 884, 884, d.INK) + d.R(170, 214, 860, 860, '#fbeed6'), d.INK, d.WINE, ('Caesar Dressing', 400, 172, '#f0995a'), ('Cardo', 700, 60, d.CREAM), ('Caesar Dressing', 400, 134, d.CREAM), y=(152, 1168, 1312, 1452))
+
+
+def assyria():
+    import tract_assyria as d
+    p = d.NIGHT; a, T = d.used('qat', d.tent(p)); e, F = d.used('qaf', d.fallen(p)); g, G_ = d.used('qag', d.fallen(d.DAWN))
+    b = d.stone(p, -60, 1260, -760, 1510, 3) + a + e + g + d.pane(-760, 14, ''.join(d.star(p, x, y, q) for x, y, q in ((120, -640, 26), (330, -560, 20), (880, -600, 24), (1100, -520, 28), (1000, -690, 18), (240, -430, 18))) + ''.join(T(x, -170, 1.7) for x in (60, 420, 780, 1140)) + ''.join(T(x, -90, 1.9) for x in (240, 600, 960)) + d.light('qal', 600, -760, 0, 110, 520, .7) + d.glow('qav', 600, -200, 460, '#fff6dc', .45) + ''.join(F(x, -14, 1.9, 1 if i % 2 else -1) for i, x in enumerate((110, 490, 880, 1240))))
+    b += d.pane(1504, 2240, d.stone(d.DAWN, -60, 1260, 1500, 2260, 6) + d.rays(600, 1700, 1200, 40, '#fff3dc', .4, d.math.pi, d.math.tau, .5) + d.put(d.relief('M-90 0A90 90 0 0 1 90 0Z', d.DAWN, 'M-72 0A72 72 0 0 1 72 0M-46 0A46 46 0 0 1 46 0'), 600, 1702, 1.3) + d.relief('M-70 1700H1270V2270H-70Z', d.DAWN) + ''.join(G_(x, y, k, 1 if (x // 10) % 2 else -1) for y, k, xs in ((1770, 1.1, (40, 270, 500, 730, 960, 1190)), (1850, 1.4, (140, 430, 720, 1010)), (1950, 1.75, (40, 400, 760, 1120)), (2070, 2.1, (200, 640, 1080))) for x in xs))
+    t = 'stroke="#2b3142" stroke-width="5" paint-order="stroke"'
+    return card('assyria', b, d.R(150, 194, 900, 900, '#a4b0cb') + d.R(158, 202, 900, 900, '#363d50') + d.R(170, 214, 860, 860, '#faf5ea'), '#262c3c', '#6e2f18', ('Forum', 400, 172, '#e6ecf8', t), ('Sorts Mill Goudy', 400, 62, '#ffffff'), ('Forum', 400, 136, '#e6ecf8', t), y=(152, 1172, 1314, 1452))
+
+
 DRAW = {'poster': poster, 'mountain': mountain, 'scroll': scroll, 'cards': cards, 'list': list_, 'newspaper': newspaper,
         'stone': stone, 'road': road, 'neon': neon, 'letter': letter, 'chat': chat, 'comic': comic, 'blocks': blocks, 'portal': portal,
-        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent, 'jericho': jericho, 'sunstill': sunstill}
+        'dinosaurs': dinosaurs, 'horses': horses, 'spy': spy, 'stage': stage, 'revelation': revelation, 'ark': ark, 'temple': temple, 'wilderness': wilderness, 'sodom': sodom, 'eden': eden, 'babel': babel, 'goliath': goliath, 'spirits': spirits, 'ezekiel10': ezekiel10, 'code': code, 'soap': soap, 'masks': masks, 'noir': noir, 'clock': clock, 'bats': bats, 'stripes': stripes, 'lanes': lanes, 'ducts': ducts, 'desert': desert, 'slime': slime, 'circus': circus, 'shark': shark, 'sword': sword, 'submarine': submarine, 'swing': swing, 'garland': garland, 'camp': camp, 'coin': coin, 'radio': radio, 'ward': ward, 'arcade': arcade, 'diner': diner, 'levels': levels, 'camper': camper, 'midnight': midnight, 'toon': toon, 'jerusalem': jerusalem, 'daniel7': daniel7, 'daniel2': daniel2, 'redsea': redsea, 'writing': writing, 'carmel': carmel, 'plagues': plagues, 'passover': passover, 'bush': bush, 'sinai': sinai, 'korah': korah, 'serpent': serpent, 'jericho': jericho, 'sunstill': sunstill, 'samson': samson, 'assyria': assyria}
 SHOOT = """
 const {chromium}=require('playwright');(async()=>{const j=JSON.parse(require('fs').readFileSync(0,'utf8')),b=await chromium.launch();
 await Promise.all(j.map(async([o,h])=>{const p=await b.newPage({viewport:{width:1190,height:2800},deviceScaleFactor:1.2});await p.setContent(h,{waitUntil:'networkidle'});
