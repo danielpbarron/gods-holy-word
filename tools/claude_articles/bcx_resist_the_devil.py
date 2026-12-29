@@ -157,7 +157,7 @@ P('Some men in Ephesus had a ceremony as well. They were exorcists, and they had
 Q(S('Acts 19:13-16', keep=[]))
 P('There was somebody there. He could speak, he knew who Joshua was, and he was stronger than seven men. It is a terrible thing to teach a child that such spirits are a game. Christ did not play at it. He "went through doing good and healing all who were oppressed by the Devil" (Acts 10:38), and when the demons went out of a man among the tombs, two thousand pigs ran into the sea (Mark 5:13).')
 P('And there is a second error in it. Malcolm Collins likes the game because the child learns that his sin is not his own:')
-Q(say('exorcism', 'they now contextualize the sin as not coming from, so, themselves, it’s coming externally. It’s not a natural part of who they are.',
+Q(say('exorcism', 'they now contextualize the sin as not coming from themselves, it’s coming externally. It’s not a natural part of who they are.',
       words=('they now contextualize the sin as not', 'not a natural part of who they')))
 P('Joshua says that it is coming from inside:')
 Q(S('Mark 7:21-23', keep=[]))

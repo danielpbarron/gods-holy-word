@@ -111,7 +111,7 @@ P('By this account Christ warned men of a flame that He knew was not there. The 
 
 H('VIII', '"More Like A Trash Dump"')
 P('The word that Joshua most often uses for hell is <i>Gehenna</i>. It is the Greek for "valley of Hinnom," as Darwin Fish notes at Matthew 5:22 and Joshua 15:8. That valley lies beside Jerusalem, and in it the people of Judah burned their sons and daughters to Molech (2 Kings 23:10; Jeremiah 7:31). Malcolm Collins says that Joshua was talking about nothing more than this place, which he says was ' + inl('T9', 'more like a trash dump') + ' in those days:')
-Q(say('T9', 'He is saying the worms that eat them don’t die because they are wellfed and the fire does not go out because it literally did not go out. It was a constant fire. But notably does not say they do not die.',
+Q(say('T9', 'He is saying the worms that eat them don’t die because they are well fed and the fire does not go out because it literally did not go out. It was a constant fire. But notably does not say they do not die.',
       words=('the fire does not go out because', 'notably does not say they do not die')))
 P('The Scripture says nothing of a garbage fire in that valley. But the name does come from there. Does that mean that Joshua was speaking of the valley? Look at what He says about hell.')
 P('Men cannot put anyone in it. It is God who, "after he kills, has the authority to cast into the hell" (Luke 12:5). Any man could throw a corpse on a dump.')
