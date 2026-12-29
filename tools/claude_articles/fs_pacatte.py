@@ -48,7 +48,7 @@ Q(fs('Well, every Christian, every Christian believes in the Apostles\' Creed an
 P('and, ' + fq('So it\'s the creed that makes us all Christians.') + ' But no creed makes a Christian. The creeds were written by men centuries after the apostles, and the Scripture never names them. A man is saved by believing on Christ (' + r('Acts', 16, 31) + '), and those who believe are ' + sq('born not of blood, nor of the will of the flesh, nor of the will of man, but of God', 'John', 1, 13) + '. She adds, ' + fq('Christians believe in the Trinity, God the Father, the Son, and the Holy Spirit. That\'s what makes us Christians.') + ' The father, the son and the holy spirit are God. But the creed\'s own formula is not found in the Scripture. See <a href="../../atc/heisholygods/">He Is Holy Gods, section V, "An Unholy Creed"</a>.')
 
 H('V', '"The Grace Of The Sacraments"')
-P('Asked whether she has perfect peace, Pacatte says she has ' + fq('the grace of the sacraments of the Holy Eucharist and and reconciliation and and and being confirmed in the spirit') + ', and then, ' + fq('It\'s not God\'s job to give me peace.') + ' But grace does not come through rites worked by a priest:')
+P('Asked whether she has perfect peace, Pacatte says she has ' + fq('the grace of the sacraments of the Holy Eucharist and and reconciliation and and and being confirmed in the spirit') + ', and then, ' + fq('It\'s not God\'s job to give me peace.') + ' It is her own job to seek it, she goes on, and God grants it by working with her and with others. But grace does not come through rites worked by a priest:')
 Q(S('Ephesians', 2, 8, 9))
 P('And peace is exactly what Christ gives His own: ' + sq('Peace I leave to you. my peace I give to you', 'John', 14, 27) + '.')
 

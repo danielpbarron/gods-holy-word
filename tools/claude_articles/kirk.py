@@ -14,28 +14,34 @@ def frag(url, words): return url + '#:~:text=' + urllib.parse.quote(words, safe=
 # Daniel 2026-12-20: quotes from recorded audio link to a short clip of the words themselves, cut from the episode
 # (Claude's own Whisper transcripts: /mnt/project-files/charlie-kirk/transcripts/). Podcast files carry
 # different inserted ads per download, so a timestamp in the original would not land reliably.
-CLIPS = [  # (opening words of the quote, clip file in docs/claude/charlie-kirk/audio/)
-    ('Grace would be Jesus', 'grace-would-be-jesus-serving-that-prison'), ('I mean, I still had to make the decision', 'decision'),
-    ('But let me first say', 'but-let-me-first-say-i-think'), ('I think that we, as Evangelicals', 'i-think-that-we-as-evangelicals-and'),
-    ('This is not a major issue', 'this-is-not-a-major-issue-for'), ('Catholicism goes way too far', 'catholicism-goes-way-too-far'), ('sinful like all the rest', 'sinful-like-all-the-rest-of-us'), ("we're very ecumenical", 'were-very-ecumenical-i-just-want-to'),
-    ('So I get asked all the time', 'ancient-churches'), ('find yourself back to church', 'find-yourself-back-to-church-that-will'),
-    ('do what the church tells you', 'do-what-the-church-tells-you-to'), ("That means you're a true Christian", 'that-means-youre-a-true-christian'),
-    ("That's why you're a good Christian", 'thats-why-youre-a-good-christian'), ('And I think young people want', 'and-i-think-young-people-want-to'),
-    ("Like, if you're a Catholic father", 'catholic-father'), ('for courage for my faith', 'for-courage-for-my-faith'),
-    ('you presented it in a way', 'you-presented-it-in-a-way-that'),
+# A clip has the talk around a quote where the words alone don't show what he meant (Daniel 2026-12-28); play_clips.json says how
+# long it is and where the quote is in it. A quote heard in another quote's clip has no link of its own: third, where it is in that clip.
+CLIPS = [  # (opening words of the quote, clip file in docs/claude/charlie-kirk/audio/, from and to when it is another quote's clip)
+    ('Grace would be Jesus', 'so-you-get-a-prison-sentence-you-context'), ('I mean, I still had to make the decision', 'decision'),
+    ('But let me first say', 'but-let-me-first-say-i-think-context'), ('I think that we, as Evangelicals', 'but-let-me-first-say-i-think-context', '9.5 29.7'),
+    ('This is not a major issue', 'this-is-not-a-major-issue-for-context'), ('Catholicism goes way too far', 'however-i-would-say-catholicism-goes-way-context'), ('sinful like all the rest', 'i-find-biblical-evidence-to-show-that-context'), ("we're very ecumenical", 'this-is-not-a-major-issue-for-context', '25.8 30.7'),
+    ('So I get asked all the time', 'ancient-churches'), ('find yourself back to church', 'if-any-young-man-is-listening-to-context'),
+    ('do what the church tells you', 'if-any-young-man-is-listening-to-context', '10.2 12.2'), ("That means you're a true Christian", 'i-havent-had-much-of-a-spiritual-context'),
+    ("That's why you're a good Christian", 'im-so-focused-on-my-inherent-shittiness-context'), ('And I think young people want', 'and-i-think-young-people-want-to'),
+    ("Like, if you're a Catholic father", 'catholic-father'), ('for courage for my faith', 'how-would-you-want-to-be-remembered-context'),
+    ('you presented it in a way', 'and-you-did-a-great-job-with-context'),
 ]
 def clip(text):
-    for start, f in CLIPS:
-        if text.replace("\\'", "'").startswith(start): return f'audio/{f}.mp3'
+    for start, f, *at in CLIPS:
+        if text.replace("\\'", "'").startswith(start): return f'audio/{f}.mp3', *at
     return None
+def heard(c, words): return f'<span data-in="{c[0]}" data-at="{c[1]}">{words}</span>'
 def kq(text, url, label, words=None):
     """A block quotation of Kirk, linked to a clip of him saying it, or else to the place it is found on its source page."""
     c = clip(text)
-    if c: return f'<blockquote class="tp"><p>{text} ({label} · <a href="{c}">listen</a>)</p></blockquote>'
+    if c and c[1:]: return f'<blockquote class="tp"><p>{text} ({heard(c, label)})</p></blockquote>'
+    if c: return f'<blockquote class="tp"><p>{text} ({label} · <a href="{c[0]}">listen</a>)</p></blockquote>'
     return f'<blockquote class="tp"><p>{text} (<a href="{frag(url, words or text[:60])}">{label}</a>)</p></blockquote>'
 def il(text, url, words=None):
     """An inline quotation of Kirk, linked to a clip of him saying it, or else to its source."""
-    return f'"<a href="{clip(text) or frag(url, words or text)}">{text}</a>"'
+    c = clip(text)
+    if c and c[1:]: return f'"{heard(c, text)}"'
+    return f'"<a href="{c[0] if c else frag(url, words or text)}">{text}</a>"'
 def A(page, name, anchor=''): return f'<a href="../../atc/{page}/{anchor}">{name}</a>'
 def S(book, ch, v1, v2=None):
     if book in fslib.DARWIN: return darwin(book, ch, v1, v2)

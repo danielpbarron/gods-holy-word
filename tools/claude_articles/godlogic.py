@@ -6,7 +6,9 @@
 # (podcast files carry changing ads, so a time in the original does not land reliably).
 # godlogic_clips.json: clip name -> source page, show, date, time and the words on the clip; quotes are checked against it.
 # "cuts": the quotes taken from it, each with its own clip of only those words (Daniel 2026-12-28: "tighten the clip to just
-# have the quoted audio"); a few words alone play the sentence they are in.
+# have the quoted audio"); a few words alone play the sentence they are in. Where the words alone don't show what he meant, the
+# clip has the talk around them ("...-context", Daniel the same evening), and other quotes heard in it are "covered": they link to
+# the recording only, and play_clips.json says which clip has them.
 import os, re, sys, json, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
@@ -34,10 +36,12 @@ def label(c):
 def gq(text, c, also=None):
     """A block quotation of GodLogic, linked to its source and to our clip of him saying it."""
     checked(text, c)
+    if norm(text) in CLIPS[c].get('covered', []): return f'<blockquote class="tp"><p>{text} (<a href="{CLIPS[c]["url"]}">{label(c)}</a>)</p></blockquote>'
     return f'<blockquote class="tp"><p>{text} (<a href="{CLIPS[c]["url"]}">{label(c)}</a> · <a href="audio/{piece(text, c)}.mp3">listen</a>)</p></blockquote>'
 def il(text, c):
     """An inline quotation of GodLogic, linked to our clip of him saying it."""
     checked(text, c)
+    if norm(text) in CLIPS[c].get('covered', []): return f'"<a href="{CLIPS[c]["url"]}">{text}</a>"'
     return f'"<a href="audio/{piece(text, c)}.mp3">{text}</a>"'
 def A(page, name, anchor=''): return f'<a href="../../atc/{page}/{anchor}">{name}</a>'
 def S(book, ch, v1, v2=None):
@@ -197,7 +201,7 @@ P('And when Ezekiel saw Him on His throne, He looked like a man:')
 Q(S('Ezekiel', 1, 26, 28))
 P('Is this "some type of strange creature"? What GodLogic says to shame the Muslim, he says to shame Moses and Ezekiel. Then he gives the Muslim the one thing he should never have given him:')
 Q(gq('the Muslims are right in that God entering into creation, taking on flesh, is beneath his majesty. They\'re right. They\'re right. That absolutely goes against the holiness and perfection of God.', 'beneath-majesty'))
-P('They are not right. God does nothing against His holiness. He is ' + sq('righteous in all his ways, and kind in all his works', 'Psalm', 145, 17) + '. The Son ' + sq('humbled himself', 'Philippians', 2, 8) + ', and His lowliness is part of His glory, not a stain on it (' + r('Matthew', 11, 29) + '). '
+P('He says this to praise the love of God, who left His throne, he goes on, and came down among sinful men to die for them. That is love indeed (' + r('Romans', 5, 8) + '). But the Muslims are not right. God does nothing against His holiness. He is ' + sq('righteous in all his ways, and kind in all his works', 'Psalm', 145, 17) + '. The Son ' + sq('humbled himself', 'Philippians', 2, 8) + ', and His lowliness is part of His glory, not a stain on it (' + r('Matthew', 11, 29) + '). '
   'That ' + sq('God was manifested in flesh', '1 Timothy', 3, 16) + ' is the mystery of godliness. And it was not strange for God to be seen as a man, since man was made in His image from the beginning. '
   'The Muslim denies the Son because he thinks flesh is unworthy of God, and GodLogic told him he is right to think so.')
 P('He tells his own hearers the same: ' + il('There\'s nothing in creation that is like your God', 'nothing-like-god') + '. Yet Paul calls man ' + sq('image and glory of God', '1 Corinthians', 11, 7) + '. '

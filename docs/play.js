@@ -3,6 +3,11 @@
 // play button before the quoted words, and only when the browser says that it can play the clips. So with scripts off, or in a
 // browser that can't, a reader sees just the link. If a clip doesn't start after all, the buttons go away and the link is
 // followed, as if there had been no button. Written in old-style JavaScript, so that old browsers get as far as asking.
+// A longer clip, with the talk around a quote (Daniel 2026-12-28), says how long it is: data-len="48" is its seconds. When it
+// has other quotes of the page in it, those have no button: data-in="audio/its-words.mp3" names the clip they are heard in,
+// data-at="12.3 15.2" is where in it (also on the clip's own link), and the button says how many quotes it has. Each quote
+// is marked in the text while it is being said. A quote with no button says "in the clip above" when the reader could miss that:
+// in a block quote, and under another heading than the clip's button (then the note names that section and links to it).
 (function () {
   var links = document.querySelectorAll('a[data-clip]'), KEY = 'ghw-noclips', off = false, au;
   try { off = !!sessionStorage.getItem(KEY); } catch (e) {}
@@ -20,28 +25,45 @@
     '.clip svg{display:block;width:100%;height:100%;overflow:visible}' +
     '.clip .disc{fill:var(--chip);stroke:var(--acc);stroke-width:1.6}.clip .sign{fill:currentColor}' +
     '.clip .ring{fill:none;stroke:var(--acc2);stroke-width:3.4;stroke-dasharray:100;stroke-dashoffset:100;transform:rotate(-90deg);transform-origin:50% 50%}' +
-    '@media (hover:hover){.clip button:hover .disc{fill:var(--acc)}.clip button:hover{color:var(--paper)}}' +
+    '.clip.long button{width:auto;height:auto;white-space:nowrap;color:var(--acc);font:600 .78em/1.35 "Source Sans 3",sans-serif;letter-spacing:0;font-style:normal;vertical-align:.02em;margin-right:.5em}' +
+    '.clip.long svg{display:inline-block;width:1.73em;height:1.73em;margin-right:.35em;vertical-align:-.52em}' +
+    '.clipnote{font-style:normal;color:var(--mute);font-size:.86em}' +
+    '.saying{background:var(--chip);box-shadow:0 0 0 .18em var(--chip);border-radius:.1em}' +
+    '@media (hover:hover){.clip.long button:hover{color:var(--acc)}.clip.long button:hover .sign{fill:var(--paper)}.clip button:hover .disc{fill:var(--acc)}.clip button:hover{color:var(--paper)}}' +
     '.clip .wait .sign{animation:clipwait 1s ease-in-out infinite alternate}@keyframes clipwait{to{opacity:.25}}' +
     '@media print{.clip button{display:none}}';
   document.head.appendChild(css);
 
   var PLAY = 'M9.3 7.2v9.6l7.8-4.8z', PAUSE = 'M8.4 7.6h2.7v8.8H8.4zM12.9 7.6h2.7v8.8h-2.7z';
+  var parts = {};   // clip -> [link of a quote in it, from, to]
+  function each(list, f) { Array.prototype.forEach.call(list, f); }
+  each(document.querySelectorAll('[data-at]'), function (a) {
+    var at = a.getAttribute('data-at').split(' '), clip = a.getAttribute('data-in') || a.getAttribute('data-clip');
+    (parts[clip] = parts[clip] || []).push([a.closest('blockquote') && a.closest('p') || a, +at[0], +at[1]]);
+  });
+  function saying(clip, t) { each(parts[clip] || [], function (p) { p[0].classList.toggle('saying', t >= p[1] - .15 && t < p[2] + .15); }); }
+  function about(a) {                     // what a longer clip is: "0:48, 3 quotes"
+    var n = +a.getAttribute('data-len'), q = (parts[a.getAttribute('data-clip')] || []).length;
+    return n ? Math.floor(n / 60) + ':' + ('0' + n % 60).slice(-2) + (q > 1 ? ', ' + q + ' quotes' : '') : '';
+  }
   var now = null, timer = 0, frame = 0;   // the button whose clip is loaded, the wait for its start, the ring's next step
 
   function face(b, state) {               // '', 'wait' or 'play'
     b.className = state;
     b.querySelector('.sign').setAttribute('d', state === 'play' ? PAUSE : PLAY);
-    b.setAttribute('aria-label', state ? 'Pause this clip' : 'Play this clip');
-    b.title = state ? 'Pause' : 'Play here';
+    var more = b.clipAbout ? ' (' + b.clipAbout + ', with what was said around ' + (/quotes/.test(b.clipAbout) ? 'them)' : 'it)') : '';
+    b.setAttribute('aria-label', (state ? 'Pause this clip' : 'Play this clip') + more);
+    b.title = state ? 'Pause' : 'Play here' + more;
   }
   function ring(b, part) { var c = b.querySelector('.ring'); c.style.display = part ? '' : 'none'; c.style.strokeDashoffset = 100 - 100 * part; }
   function step() {
     cancelAnimationFrame(frame);
     if (!now || au.paused) return;
     if (au.duration > 0 && isFinite(au.duration)) ring(now, Math.min(1, au.currentTime / au.duration));
+    saying(now.clipLink.getAttribute('data-clip'), au.currentTime);
     frame = requestAnimationFrame(step);
   }
-  function rest() { clearTimeout(timer); if (now) { face(now, ''); ring(now, 0); } now = null; }
+  function rest() { clearTimeout(timer); if (now) { face(now, ''); ring(now, 0); saying(now.clipLink.getAttribute('data-clip'), -9); } now = null; }
   function giveUp() {
     if (!now) return;
     var link = now.clipLink;
@@ -73,16 +95,19 @@
     var box = document.createElement('span'), b = document.createElement('button'), before = a.previousSibling;
     box.className = 'clip'; b.type = 'button'; b.clipLink = a;
     b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle class="disc" cx="12" cy="12" r="11"/><path class="sign"/><circle class="ring" cx="12" cy="12" r="11" pathLength="100"/></svg>';
+    b.clipAbout = about(a);
+    if (b.clipAbout) { b.appendChild(document.createTextNode(b.clipAbout)); }
     face(b, ''); ring(b, 0);
     b.addEventListener('click', function () { press(b); });
     box.appendChild(b);
     // a block quote's link is its source, at the end: the button goes to the start, before the words (Daniel 2026-12-27)
     var para = a.closest('blockquote') && a.closest('p,blockquote');
-    if (para && para.querySelectorAll('a[data-clip]').length === 1) { box.className = 'clip first'; para.insertBefore(box, para.firstChild); }
+    if (para && para.querySelectorAll('a[data-clip]').length === 1) { box.className = b.clipAbout ? 'clip first long' : 'clip first'; para.insertBefore(box, para.firstChild); }
     else {
       // before the quotation mark, and never parted from it at the end of a line
       if (before && before.nodeType === 3 && /["\u201c]$/.test(before.data)) box.appendChild(before.splitText(before.data.length - 1));
       a.parentNode.insertBefore(box, a);
+      if (b.clipAbout) box.className = 'clip long';
       if (!/\s/.test(a.textContent)) box.appendChild(a);   // a one-word link ("listen") stays on the button's line
     }
     // a link that is only the clip itself plays it here too; a link to the source still goes there
@@ -90,5 +115,29 @@
       if (off || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       e.preventDefault(); press(b);
     });
+  });
+
+  var heads = document.querySelectorAll('h2[id].sec');
+  function section(el) { var h = null; each(heads, function (x) { if (x.compareDocumentPosition(el) & 4) h = x; }); return h; }
+  each(document.querySelectorAll('[data-in]'), function (a) {
+    var block = a.closest('blockquote'), lead = null, note = document.createElement('span'), after = a.nextSibling, h, to, num;
+    each(links, function (l) { if (l.getAttribute('data-clip') === a.getAttribute('data-in')) lead = l; });
+    if (!lead) return;
+    h = section(lead);
+    if (h === section(a)) {
+      if (!block) return;
+      note.appendChild(document.createTextNode('in the clip above'));
+    } else {
+      note.appendChild(document.createTextNode('in the clip '));
+      to = document.createElement('a'); num = h && /^\s*([IVXL]+)\./.exec(h.textContent);
+      to.href = h ? '#' + h.id : '#'; to.textContent = num ? 'in section ' + num[1] : 'at the top';
+      note.appendChild(to);
+    }
+    note.className = 'clipnote';
+    if (block) { note.insertBefore(document.createTextNode(', '), note.firstChild); a.parentNode.insertBefore(note, after); return; }
+    // in a sentence: after the closing quotation mark
+    note.insertBefore(document.createTextNode(' ('), note.firstChild); note.appendChild(document.createTextNode(')'));
+    if (after && after.nodeType === 3) { num = /^[^\s"\u201d]*["\u201d]/.exec(after.data); if (num) after = after.splitText(num[0].length); }
+    a.parentNode.insertBefore(note, after);
   });
 })();
