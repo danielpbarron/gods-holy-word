@@ -134,7 +134,8 @@ CHECKED = ['../claude/api-bible/',   # 2026-12-27
            *(FS + x + '/' for x in ('calvin-robinson', 'curt-thomas', 'garland-hunt', 'gerald-johnson', 'gerson', 'gino-jennings', 'hebrew-israelite', 'jesse-lee-peterson',
                                         'kirt-schneider', 'miguel-martinez', 'ray-comfort', 'tovia-singer',
                                         'amanda-grace', 'daniel-brandenburg', 'krissy-miles', 'stephen-gadberry',
-                                        'exorcist', 'jory-micah', 'steve-wohlberg', 'arik-greenberg', 'catholic-nun', 'christian-democrats', 'damon-garcia', 'dinesh-dsouza')),
+                                        'exorcist', 'jory-micah', 'steve-wohlberg', 'arik-greenberg', 'catholic-nun', 'christian-democrats', 'damon-garcia', 'dinesh-dsouza',
+                                        'jay-dyer', 'john-west', 'michael-lee', 'theo-kousouli')),
            '../claude/charlie-kirk/']   # 2026-12-28
 # Daniel 2026-12-22: people who lead an assembly, or identify as a minister, go under False Teachers; everyone else
 # under False Christians.
