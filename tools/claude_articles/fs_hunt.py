@@ -21,11 +21,11 @@ P('He points to Jeremiah, called from the womb. But Jeremiah was a man, and God\
 Q(S('1 Timothy', 2, 13, 14))
 P('The overseer must be ' + sq('a one-woman man', '1 Timothy', 3, 2) + ', and so must the elder (' + r('Titus', 1, 6) + '). A "calling" or an "anointing" that sends a woman to do what God forbids is not from God. See Darwin Fish, ' + WOMEN + ', section III.C, "Submission In The Church."')
 
-H('II', '"It Was The Hebrew Tradition"')
-P('Paul wrote,')
+H('II', '"It Was Hebrew Tradition"')
+P('<span id="ii-it-was-the-hebrew-tradition"></span>Paul wrote,')
 Q(S('1 Corinthians', 14, 34, 35))
-P('Hunt says of this, ' + fq('No, it was the Hebrew tradition that there was separation.') + ' and,')
-Q(fs('And he did keep the order of the church, but that did not subjugate her to not have the ability to speak on behalf of the Lord.', 'Garland Hunt'))
+P('Hunt says of this, ' + fq('No, it was Hebrew tradition that there was separation.', 'No, it was the Hebrew tradition that there was separation.') + ' and,')
+Q(fs('And that he did keep the order of the church, but that did not subjugate her to not have the ability to speak on behalf of the Lord.', 'Garland Hunt', 'And he did keep the order of the church, but that did not subjugate her to not have the ability to speak on behalf of the Lord.'))
 P('Paul does not give a tradition as his reason. He gives the law, ' + sq('just as also the law says', '1 Corinthians', 14, 34) + ', and in the letter to Timothy he gives the creation and the fall. He does not say the women are to sit apart. He says they are to be silent, and that it is ' + sq('shameful for women to speak in assembly', '1 Corinthians', 14, 35) + '. And he says whose word it is:')
 Q(S('1 Corinthians', 14, 37))
 

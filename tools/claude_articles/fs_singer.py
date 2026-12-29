@@ -28,7 +28,7 @@ P('The Hebrew Bible Singer claims to follow says the very thing he calls cruel: 
 
 H('II', 'The Son And The Mediator')
 P('Singer, speaking of Jesus, says He was')
-Q(fs('no more or no less the Son of God than you or me.', 'Tovia Singer'))
+Q(fs('no more or no less a son of God than you or me.', 'Tovia Singer', 'no more or no less the Son of God than you or me.'))
 P('But the son of whom the prophets speak is no mere man. "His name will be called Wonderful, Counselor, Mighty God, Father of Eternity, Prince of Peace" (' + r('Isaiah', 9, 6) + '), and the nations are told,')
 Q(rendering('', 'Psalms', 2, 12))
 P('No one is told to take refuge in you or me. Singer also says, ' + fq('you don\'t need a mediator between you and God.') + ' But Moses was the mediator of Israel:')
