@@ -64,7 +64,7 @@ Q(S('James', 3, 1))
 H('I', 'Predestined But Not Predetermined')
 P('In August 2025 McCoy told his church where he stands on God\'s choosing:')
 Q(mq('In this room right now as we\'re sitting here, there are folks who consider themselves five-point Calvinists. I don\'t happen to be one of those. I don\'t believe in limited atonement, '
-     'and some of you don\'t know what that is, and it doesn\'t matter. I\'m just telling you that there are folks. We\'ve had this discussion, and I\'m not an Arminius either, which, you know, '
+     'and some of you don\'t know what that is, and it doesn\'t matter. I\'m just telling you that there are folks. We\'ve had this discussion, and I\'m not an Arminiust either, which, you know, '
      'takes away the sovereignty of God, and it\'s all involved. I consider myself a biblicist. I believe that for God so loved the world that He gave His only begotten Son. '
      'I believe that we\'re predestined, but not predetermined.', '17718764', 1535))
 P('And of the teaching that God chooses whom He will save:')
