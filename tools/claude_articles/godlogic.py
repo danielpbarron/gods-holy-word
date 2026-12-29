@@ -16,7 +16,7 @@ import common, fslib
 from fslib import sq
 
 SLUG = 'godlogic'
-UPDATED = 'December 28, 2026'
+UPDATED = 'December 29, 2026'
 CLIPS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'godlogic_clips.json'), encoding='utf-8'))
 USED = set()
 
@@ -90,7 +90,7 @@ P('After He had ascended, Paul still wrote that ' + sq('Christ\'s head is the Go
 SUB('D', 'Tradition (14 times)')
 P('Asked how to tell who is a Christian and who is not, he answered,')
 Q(gq('It\'ll be early tradition and early in the scriptures. So a tandem of both can give us a measuring stick of who is and who isn\'t.', 'measuring-stick'))
-P('The Lord\'s measure is His word alone: ' + sq('If you remain in my word, truly you are my disciples', 'John', 8, 31) + '. Of men who set their tradition beside it He says, ' + sq('leaving the commandment of God, you hold the tradition of men', 'Mark', 7, 8) + '. '
+P('The Lord\'s measure is His word: ' + sq('If you remain in my word, truly you are my disciples', 'John', 8, 31) + '. Of men who set their tradition beside it He says, ' + sq('leaving the commandment of God, you hold the tradition of men', 'Mark', 7, 8) + '. '
   'See ' + A('earlychurchfathers', '"Early Church Fathers" were Catholic') + '.')
 SUB('E', 'Bible Facts (11 times)')
 P('He says Israel ' + il('was only supposed to be in the wilderness for 40 days', 'forty-days') + '. The forty days were the days of spying out the land, and Israel wandered forty years, ' + sq('a day for a year', 'Numbers', 14, 34) + '. '
@@ -129,7 +129,7 @@ Q(S('Romans', 9, 11, 18))
 P('The very next words are GodLogic\'s objection, and God\'s answer to it, ' + '<a href="#top-quote">quoted at the top</a>: "Why does he still find fault? For who has resisted his plan?" "O man, who are you who answers back to the God?" Paul goes on:')
 Q(S('Romans', 9, 21, 23))
 Q(S('Proverbs', 16, 4))
-P('GodLogic says that would not be just. Paul heard the same charge and wrote, ' + sq('There is not unrighteousness with the God, is there? May it not be!', 'Romans', 9, 14) + ' God is not measured by our justice. ' + sq('For all his ways are justice', 'Deuteronomy', 32, 4) + '.')
+P('GodLogic says that would not be just. Paul raises the same charge himself and answers it: ' + sq('There is not unrighteousness with the God, is there? May it not be!', 'Romans', 9, 14) + ' God is not measured by our justice. ' + sq('For all his ways are justice', 'Deuteronomy', 32, 4) + '.')
 P('A questioner at the same debate brought up Pharaoh, and predestination, and asked GodLogic how he himself dealt with "the same thing that you kind of put on him." He answered,')
 Q(gq('When God says that he hardened Pharaoh\'s heart, this isn\'t God forcing Pharaoh to choose evil, but this is God taking his hand off of Pharaoh and giving him over to his desires.', 'pharaoh'))
 P('That is not what God says. Before Moses had spoken one word to Pharaoh, Yehvah said,')
@@ -138,9 +138,9 @@ P('He says "I will harden his heart," and not that He would let go of it. Paul s
 Q(gq('He didn\'t force you to believe, He doesn\'t choose for you to believe', 'doesnt-choose'))
 P('But the Lord says, ' + sq('no one is able to come to me unless it has been given him from my father', 'John', 6, 65) + '. Paul says it was ' + sq('granted', 'Philippians', 1, 29) + ' to us to believe. And Luke writes of the nations at Antioch,')
 Q(S('Acts', 13, 48))
-P('GodLogic knows better than this when he is not arguing with a Muslim. In a video posted in December 2026 he tells a woman who thinks he should not debate Muslims,')
+P('GodLogic says otherwise when he is not arguing with a Muslim. In a video posted in December 2026 he tells a woman who thinks he should not debate Muslims,')
 Q(gq('it\'s the Holy Spirit that convinces the heart, and it\'s the grace of God that someone comes into the faith. It\'s not by your own doing.', 'not-your-own-doing'))
-P('That is true, and it is the very thing he called satanic in Allah: ' + il('your choice isn\'t really yours, it\'s his', 'not-yours-its-his') + '. The Muslim has the wrong god, but GodLogic did not show it by this. He showed only that he does not like what God says of Himself. '
+P('That is true, and it is the very thing he called satanic in Allah: ' + il('your choice isn\'t really yours, it\'s his', 'not-yours-its-his') + '. The Muslim has the wrong god, but GodLogic did not show it by this. He showed only that his argument is against what God says of Himself. '
   'See ' + A('calvinarmin', 'Calvinism &amp; Arminianism, Neither Are In The Truth', '#ii-unconditional-election-or-conditional-election-john-calvi') + ', II. Unconditional Election, and ' + A('howcanagodoflovesendpeopletohell', 'How Can A God Of Love Send People To Hell?') + '.')
 
 H('IV', '"The Greatest Of All Deceivers"')
@@ -159,7 +159,7 @@ Q(S('Mark', 4, 11, 12))
 P('He left them without clarification, and He did it so that they would not understand. God does not lie. He sends the lie to those who do not love the truth, and He is righteous in it. See ' + A('deception', 'Yehvah Is The Cause of Deception') + '.')
 P('GodLogic says of Muhammad himself,')
 Q(gq('I think that he was deceived. I think an evil, he had an, in an encounter with an evil spirit that deceived him.', 'evil-spirit'))
-P('That may well be. But who sent the spirits that deceived Ahab? ' + sq('Yehvah has given a spirit of deception into the mouth of all these your prophets', '1 Kings', 22, 23) + '. Islam is not God\'s word, but it is God\'s work, as all things are (' + r('Romans', 11, 36) + '), '
+P('That may well be. But who sent the spirit that deceived Ahab? ' + sq('Yehvah has given a spirit of deception into the mouth of all these your prophets', '1 Kings', 22, 23) + '. Islam is not God\'s word, but it is God\'s work, as all things are (' + r('Romans', 11, 36) + '), '
   'and those who do not receive the love of the truth believe the lie because He has sent it. A man who teaches Muslims that a god who deceives must be the devil has taught them that the God of Ezekiel is the devil.')
 Q(S('Isaiah', 5, 20))
 
@@ -204,7 +204,7 @@ Q(gq('the Muslims are right in that God entering into creation, taking on flesh,
 P('He says this to praise the love of God, who left His throne, he goes on, and came down among sinful men to die for them. That is love indeed (' + r('Romans', 5, 8) + '). But the Muslims are not right. God does nothing against His holiness. He is ' + sq('righteous in all his ways, and kind in all his works', 'Psalm', 145, 17) + '. The Son ' + sq('humbled himself', 'Philippians', 2, 8) + ', and His lowliness is part of His glory, not a stain on it (' + r('Matthew', 11, 29) + '). '
   'That ' + sq('God was manifested in flesh', '1 Timothy', 3, 16) + ' is the mystery of godliness. And it was not strange for God to be seen as a man, since man was made in His image from the beginning. '
   'The Muslim denies the Son because he thinks flesh is unworthy of God, and GodLogic told him he is right to think so.')
-P('He tells his own hearers the same: ' + il('There\'s nothing in creation that is like your God', 'nothing-like-god') + '. Yet Paul calls man ' + sq('image and glory of God', '1 Corinthians', 11, 7) + '. '
+P('He tells his own hearers the same: ' + il('There\'s nothing in creation that is like your God', 'nothing-like-god') + '. Scripture does say, ' + sq('there is none like me', 'Isaiah', 46, 9) + '. Yet it also says man was made ' + sq('according to our likeness', 'Genesis', 1, 26) + ', and Paul calls man ' + sq('image and glory of God', '1 Corinthians', 11, 7) + '. '
   'And in the debate on which religion is satanic, when he was asked why he believes, he gave as a reason ' + il('the continuity of the prophets, what they teach about God coming in human form', 'god-in-human-form') + '. So the prophets taught that God comes in human form, and it is a joke when Muhammad says that Allah looks like a man. '
   'See ' + A('lordisaman', 'The Lord Is A Man of War', '#v-does-god-have-a-body') + ', V. Does God Have A Body?')
 
@@ -265,7 +265,7 @@ P('GodLogic has seen this. In December 2024 he was arguing with someone who hold
 Q(gq('the flesh did not come down from heaven, right? Okay. So the I who came down from heaven is not in flesh yet. Yet he says he\'s gonna do, not his own will, but the will of him who sent him.', 'own-will-before-flesh'))
 P('He is wrong that the Son was not yet a Man (section I above), but the rest is right, and it takes away his human will and his divine will together. The One who came down out of heaven already had His own will, and already came to do Another\'s. '
   'So "not my will" needs no second will and no second mind. There is one Son, who says "I," and there is His Father, who is greater than He is. ' + sq('I do not seek my will, but the will of the father who sent me', 'John', 5, 30) + '.')
-P('The teaching of two wills in Christ does not come from the apostles. It was decreed by a council at Constantinople in 681, and GodLogic himself speaks of how such things were settled in "the councils."')
+P('The teaching of two wills in Christ is nowhere in the apostles\' writings. It was decreed by a council at Constantinople in 681, and GodLogic himself speaks of how such things were settled in "the councils."')
 Q(S('Colossians', 2, 8))
 
 H('X', 'The Father Worships No One')
@@ -284,7 +284,7 @@ H('XI', '"Not Our Job"')
 P('GodLogic has spent years persuading people, yet he says,')
 Q(gq('it is not our job to convince anyone. When we start to think that it is our job to convince the person we\'re talking to or to convince anybody, that\'s when we have stepped out of our bounds and out of our calling', 'not-our-job'))
 Q(gq('it\'s not your job to convince that guy. You plant the seed. That is your only job.', 'only-job'))
-P('It is true that no one plants or waters to any profit unless God gives the growth (' + r('1 Corinthians', 3, 6) + '-7). But the man who wrote that also wrote, ' + sq('Knowing, then, the fear of the lord, we persuade men', '2 Corinthians', 5, 11) + '. It was his work wherever he went, and he did it for months on end:')
+P('It is true that no one plants or waters to any profit unless God gives the growth (' + r('1 Corinthians', 3, 6) + '-7). But the man who wrote that also wrote, ' + sq('Knowing, then, the fear of the lord, we persuade men', '2 Corinthians', 5, 11) + '. It was his custom (' + r('Acts', 17, 2) + '), and he did it for months on end:')
 Q(S('Acts', 19, 8))
 Q(S('Acts', 28, 23, 24))
 P('Timothy was told that by his teaching he would ' + sq('save both yourself and those who hear you', '1 Timothy', 4, 16) + '. God does the convincing, and He does it by men who set out to convince. About a minute before he said "that is your only job," GodLogic had told the same church that in Acts the hearers ' + il('heard and were persuaded', 'were-persuaded') + '. Someone was persuading them.')
@@ -294,7 +294,7 @@ Q(gq('What I\'ve noticed with Muslims, you have to break down the wall of Islam 
 P('A Christian should not tell a Muslim that he respects his religion, and it is right to pull down false reasonings (' + r('2 Corinthians', 10, 4) + '-5) and to ' + sq('reprove those who speak against it', 'Titus', 1, 9) + '. But it is not true that the gospel must wait until a debater has cleared the way for it. It clears its own way. '
   'It is ' + sq('power of God unto salvation to everyone who believes', 'Romans', 1, 16) + ', and Paul preached it to people who thought it was nonsense:')
 Q(S('1 Corinthians', 1, 20, 25))
-P('At Athens he told idolaters who had never heard of Moses that God ' + sq('commands all men everywhere to repent', 'Acts', 17, 30) + '. He came to Corinth not with ' + sq('persuasive words of human wisdom', '1 Corinthians', 2, 4) + ', so that their faith ' + sq('would not be in wisdom of men, but in power of God', '1 Corinthians', 2, 5) + '. '
+P('At Athens he told idolaters that God ' + sq('commands all men everywhere to repent', 'Acts', 17, 30) + '. He came to Corinth not with ' + sq('persuasive words of human wisdom', '1 Corinthians', 2, 4) + ', so that their faith ' + sq('would not be in wisdom of men, but in power of God', '1 Corinthians', 2, 5) + '. '
   'A man argued out of Islam by GodLogic\'s logic, who has learned that a God who chooses is satanic and a God who sends calamity cannot be trusted, has not been brought to the gospel. He has been given one more wall between him and Yehvah.')
 
 H('XII', 'Conclusion')

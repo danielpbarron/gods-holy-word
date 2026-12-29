@@ -35,20 +35,20 @@ P('"Spread out" (' + H_('רָקַע') + ', raqa`, Psalm 136:6) is the word for b
   'The produce of the earth is not beaten flat. The word tells us He laid the land out wide.')
 P('The earth has "four corners" (Isaiah 11:12; Revelation 7:1), but so does the land of Israel (Ezekiel 7:2), and the land of Israel is not a square. '
   'And a flat disk has no corners any more than a ball does.')
-P('The "fixtures" or "pillars" of the earth (1 Samuel 2:8) are in Hannah\'s song of the Lord raising the poor, and the heavens have "pillars" too (Job 26:11). '
+P('The "fixtures" or "pillars" of the earth (1 Samuel 2:8) are in Hannah\'s prayer, where she speaks of the Lord raising the poor, and the heavens have "pillars" too (Job 26:11). '
   '"It will not be moved" uses the same word as "he will never be moved," said of the righteous man (Psalm 112:6), and the righteous man is not motionless.')
 P('The tree "seen to the end of all the earth" (Daniel 4:11) was in a dream, and it was a picture of a king\'s dominion (Daniel 4:22). '
   'The kingdoms of the world were shown to the Lord "in a moment of time" (Luke 4:5), and as Darwin\'s note says, "This was obviously a supernatural event." '
-  'And "every eye will see him, and those who pierced him" (Revelation 1:7), men long dead who will see Him because they are raised, not because of a line of sight.')
+  'And "every eye will see him, and those who pierced him" (Revelation 1:7). The verse does not say how every eye will see Him, and it does not say it is by a line of sight.')
 P('The extended surface of the heavens (Genesis 1:6-8) is where the flying creatures fly (Genesis 1:20). The sun "rises" and "goes down" (Ecclesiastes 1:5), '
-  'but so it does in every man\'s speech today, whatever he believes about the earth.')
+  'but men speak the same way today, whatever they believe about the earth.')
 
 H('IV', 'The Scripture Agrees With A Spheroid, But Does Not Set Out To Teach It')
 P('Some verses fit the round earth well, and <a href="../spheroid-earth/">He Hangs The Earth Upon Nothing</a> goes through them. But we should not say they prove it, because they were not given to prove it.')
 P('He "hangs the earth upon nothing" (Job 26:7). That is just how the earth is. But a disk could hang upon nothing too, so the verse tells us what holds the earth up, not its shape.')
 P('"He has drawn a circle upon the face of the waters, unto the boundary of light with darkness" (Job 26:10). On a round earth the line between day and night is a circle. '
   'But Job may be speaking of the horizon, and he does not say.')
-P('In Luke 17 the same coming is "that day" for some and "this night" for others (Luke 17:31, 34). That is how it is on a round earth, where it is always day somewhere and night somewhere else. '
+P('In Luke 17 the Lord says "that day" of the one on the housetop and the one in the field, and "this night" of the two upon one bed (Luke 17:31, 34). That is how it is on a round earth, where it is always day somewhere and night somewhere else. '
   'But the Lord was teaching that one will be taken and the other left. He was not teaching the shape of the earth.')
 P('"It is changed like clay under the seal" (Job 38:14). Some take this for the earth turning. But it speaks of the land taking shape in the light of dawn, '
   'and it should not be used to prove that the earth is a ball.')
