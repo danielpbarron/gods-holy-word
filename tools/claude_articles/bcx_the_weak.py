@@ -65,7 +65,7 @@ H('VI', '"Destined For The Mousetraps"')
 P('In the same tract they explain how God looks at the people who are being culled. Simone Collins says that they set mousetraps in their house, and that she is pleased when the mice go to them. Her husband agrees with her:')
 Q(say('T2', 'We should not be going around disarming mousetraps that God set around.', words='We should not be going around disarming mousetraps that God set around'))
 P('And he goes on,')
-Q(say('T2', 'The vast majority of us are destined for the mousetraps he spent... he set up. And he finds it remarkable when some of us are able to understand the words that he wrote and scattered around our planet, made them available for all of us little mice to him. I mean, that\'s what we are to him.',
+Q(say('T2', 'The vast majority of us are destined for the mousetraps he set up. And he finds it remarkable when some of us are able to understand the words that he wrote and scattered around our planet, made them available for all of us little mice to him. I mean, that\'s what we are to him.',
       words=('The vast majority of us are destined', 'all of us little mice to him')))
 P('Joshua also said what we are to Him, and He used small animals to say it:')
 Q(S('Matthew 10:29-31', keep=[]))
