@@ -2239,7 +2239,7 @@ Genesis 30:36 And he put three days' journey between himself and Jacob, and Jaco
 Genesis 30:37 And Jacob took for himself a fresh poplar,[28] almond, and chestnut tree[29] rod and peeled white strips in them exposing the white that is in the rods.
 Genesis 30:38 And he set the rods which he had peeled in the gutters, in the watering troughs in front of the flock where the flock came to drink, that they might be in heat[30] when they come to drink.
 
-Genesis 30:39 So the flocks were in heat before the rods and bore striped, speckled, and patched.
+Genesis 30:39 So the flocks were in heat before the rods and the flocks bore striped, speckled, and patched.
 Genesis 30:40 And Jacob separated the lambs and set the faces of the flock toward the striped and all the dark in the flock of White. And he set for himself flocks by themselves and did not put them with the flock of White.
 
 Genesis 30:41 And it came to pass, whenever the stronger flocks came into heat,[31] Jacob would place the rods before the eyes of the flock in the gutters, to be in heat[32] among the rods.
@@ -3218,7 +3218,7 @@ Genesis 43:9 I myself will be surety for him. From my hand you may require him. 
 Genesis 43:10 For if we had not lingered, surely by now we would have returned this second time.”[9]
 
 Genesis 43:11 So Israel their father said to them, “If it is so, then do this: Take from the produce[10] of the land in your vessels and carry down a gift[11] to the man - a little balm, and a little honey, spices, and myrrh, pistachio nuts, and almonds.[12]
-Genesis 43:12 And take in your hands double the silver, and return the silver that was returned in the mouth of your bags. Perhaps it was a mistake.[13]
+Genesis 43:12 And take in your hands double the silver, and return in your hands the silver that was returned in the mouth of your bags. Perhaps it was a mistake.[13]
 Genesis 43:13 So take your brother and arise and return to the man.
 Genesis 43:14 And may God Almighty[14] grant you mercy before the man and send you, your other brother, and Benjamin. And I, if I am bereaved, I am bereaved.”[15]
 
@@ -8794,7 +8794,7 @@ Numbers 9:12 They shall not have any remaining from it until morning. And a bone
 
 Numbers 9:13 'And that man who is clean and in a way he is not and ceases to do the passover, so that soul shall be cut off from her[4] peoples. Because he did not bring near the offering of Yehvah in its appointed time. That man shall bear his sin.'
 
-Numbers 9:14 'And when a stranger sojourns with you and does the passover to Yehvah according to the statute of the passover and its judgment, so shall be one statute for you and for the stranger and for the native of the land.'”
+Numbers 9:14 'And when a stranger sojourns with you and does the passover to Yehvah according to the statute of the passover and its judgment, so shall he do. One statute shall be for you and for the stranger and for the native of the land.'”
 
 Numbers 9:15 And in the day of the raising of the dwelling, the cloud covered the dwelling to the tent of the testimony, and in the evening there was upon the dwelling as an appearance of fire until morning.
 Numbers 9:16 So, it was always. The cloud covered it and the appearance of fire at night.
@@ -9359,7 +9359,7 @@ Numbers 18:19 All the heave offerings of the holy things which the sons of Israe
 
 Numbers 18:20 And Yehvah said to Aaron, “In their land you shall have no inheritance, and a portion shall not be for you in their midst. I am your portion and your inheritance in the midst of the sons of Israel.
 Numbers 18:21 And for the sons of Levi, behold, I give every tithe in Israel for an inheritance an exchange for their service which they serve the service of the tent of meeting.
-Numbers 18:22 And the sons of Israel shall not come near the tent of meeting to bear sin to die.
+Numbers 18:22 And the sons of Israel shall not come near anymore to the tent of meeting to bear sin to die.
 Numbers 18:23 And the Levi, he shall serve the service of the tent of meeting, and they shall bear their iniquity, a statute forever for your generations. And in the midst of the sons of Israel they shall surely have no inheritance.
 Numbers 18:24 For the tithes of the sons of Israel which they raise up to Yehvah, a heave offering, I give to the Levites for their inheritance. Therefore, I have said to them, 'In the midst of the sons of Israel you shall surely have no inheritance.'”
 
@@ -11665,7 +11665,7 @@ Deuteronomy 22:6 “If a bird's nest happens to be before you in the way in any 
 Deuteronomy 22:7 Sending you shall send the mother away, and the sons you may take for yourself; that it may be good for you and you may prolong days.”
 
 Deuteronomy 22:8 “When you build a new house, so you shall make a parapet[3] to your roof. And you will not put blood in your house from the one who falls from it.[4]
-Deuteronomy 22:9 You shall not sow your vineyard with two kinds, lest the seed fullness and the product of the vineyard be holy.[5]
+Deuteronomy 22:9 You shall not sow your vineyard with two kinds, lest the fullness of the seed which you sow and the product of the vineyard be holy.[5]
 Deuteronomy 22:10 You shall not plow with an ox and with a donkey together.
 Deuteronomy 22:11 You shall not wear mixed wool and linen together.[6]
 Deuteronomy 22:12 You shall make tassels[7] for yourself upon four wings[8] of your covering which you cover in it.”
@@ -13424,7 +13424,7 @@ Joshua 18:9 And the men went and passed through in the land and wrote her accord
 Joshua 18:10 And Joshua cast a lot for them in Shiloh before Yehvah. And Joshua divided there the land to sons of Israel according to their divisions.
 Joshua 18:11 And a lot went up, tribe of sons of Benjamin to their families, and a border of their lot went out between sons of Judah and sons of Joseph.
 Joshua 18:12 And the border was to them to north side from the Jordan, and the border went up to side of Jericho from north, and went up in the mountain westward, and its outgoings was wilderness of House of Iniquity.[1]
-Joshua 18:13 And the border passed over from there to Luz, to south of Luz (which is House of God). And the border went down Crown of Addar upon the mountain which is south to lower House of Horon.
+Joshua 18:13 And the border passed over from there to Luz, to side of Luz southward (which is House of God). And the border went down Crown of Addar upon the mountain which is south to lower House of Horon.
 Joshua 18:14 And the border was drawn and around to west side south from the mountain which is upon face of House of Horon southward. And its outgoings were to town of Baal (which is town of Forests), a city of sons of Judah. This was the west side.
 
 Joshua 18:15 And to south side from end of town of Forests, so the border went out southward and went out to spring of waters of Nephtoah.
@@ -14557,7 +14557,7 @@ Judges 9:45 And Abimelech fought against that city all that day. And he captured
 Judges 9:46 And all lords of Shechem's tower heard, and they went into a stronghold[27] of Covenant god's House.
 Judges 9:47 And it was told to Abimelech that all lords of Shechem's tower were gathered together.
 Judges 9:48 And Abimelech went up to mount Zalmon,[28] he and all the people who were with him. And Abimelech took the axes[29] in his hand and cut a tree branch and lifted her and put upon his shoulder. And he said to the people who were with him, “What you see me doing, quickly do like me.”
-Judges 9:49 And all the people also cut each one a branch. And they went after Abimelech and set them against the stronghold. And they set on fire the stronghold above them, and so men of Shechem's tower died, about a thousand men and women.
+Judges 9:49 And all the people also cut each one a branch. And they went after Abimelech and set them against the stronghold. And they set on fire the stronghold above them, and so all the men of Shechem's tower also died, about a thousand men and women.
 
 Judges 9:50 And Abimelech went to Thebez[30] and encamped against Thebez and captured her.
 Judges 9:51 And there was a strong tower in the midst of the city, and all the men and the women and all the lords of the city fled there and shut themselves in. And they went up upon the top of the tower.
@@ -15030,17 +15030,17 @@ Judges 19:2 And his concubine played the prostitute[1] against him and went from
 Judges 19:3 And her man arose and went after her to speak unto her heart[2] to bring her back, and his young man was with him and a couple donkeys. And she brought him into her father's house, and the father of the young woman saw him and was happy to meet him.
 
 Judges 19:4 And his father-in-law, the young woman's father, was strong[3] with him, so he stayed with him three days. And they ate and drank and lodged there.
-Judges 19:5 And it was on the fourth,[4] so they rose early in the morning and he arose to go. And the father of the young woman said to his son-in-law, “Please sustain your heart with a bit of bread, and afterwards you may go.”
+Judges 19:5 And it was on the fourth day, so they rose early in the morning and he arose to go. And the father of the young woman said to his son-in-law, “Please sustain your heart with a bit of bread, and afterwards you may go.”
 Judges 19:6 So, they sat, and the two of them ate and drank together. And the father of the young woman said to the man, “Please be willing and lodge and let your heart be good.”
 Judges 19:7 And the man arose to go, and his father-in-law pressed him; so he turned and lodged there.
 
-Judges 19:8 And he rose early in the morning on the fifth day to go, and the father of the young woman said, “Please sustain your heart.” So, they tarried until the extent[5] of the day, and the two of them ate.
+Judges 19:8 And he rose early in the morning on the fifth day to go, and the father of the young woman said, “Please sustain your heart.” So, they tarried until the extent[4] of the day, and the two of them ate.
 Judges 19:9 And the man arose to go, he and his concubine and his young man, and his father-in-law, the young woman's father, said to him, “Look, please, relax. The day is to evening. Lodge, please. Look, the day is declining. Lodge here, and let your heart be good. And you may rise early tomorrow to your way and go to your tent.”
 Judges 19:10 And the man was not willing to lodge. So, he arose and went and came unto opposite of Jebus (she is Jerusalem). And with him were a couple of saddled donkeys and his concubine with him.
 
-Judges 19:11 They were near Jebus, and the day had gone down much. And the young man said to his lords,[6] “Please go and let us turn aside to this Jebusite city and lodge in it.”
-Judges 19:12 And his lords said to him, “We shall not turn aside to a foreign city that is not from sons of Israel here. So, we shall pass on to Hill.[7]
-Judges 19:13 And he said to his young man, “Go, and let us draw near in one of the places and lodge in the Hill or in the Height.[8]
+Judges 19:11 They were near Jebus, and the day had gone down much. And the young man said to his lords,[5] “Please go and let us turn aside to this Jebusite city and lodge in it.”
+Judges 19:12 And his lords said to him, “We shall not turn aside to a foreign city that is not from sons of Israel here. So, we shall pass on to Hill.[6]
+Judges 19:13 And he said to his young man, “Go, and let us draw near in one of the places and lodge in the Hill or in the Height.[7]
 Judges 19:14 And they passed on and went, and the Sun came in on them near the Hill which belongs to Benjamin.
 
 Judges 19:15 And they turned aside there to come in to lodge in the Hill, and they came in and sat in the open square of the city. And there was not a man who would take them in to the house to lodge.
@@ -15052,12 +15052,12 @@ Judges 19:19 And also there is straw and also fodder for our donkeys, and also I
 Judges 19:20 And the old man said, “Peace to you. Only, all your need is upon me. Only, you shall not lodge in the open square.”
 Judges 19:21 And he brought him into his house, and he gave fodder to the donkeys. And they washed their feet and ate and drank.
 
-Judges 19:22 And they were doing good with their hearts. And behold, the men of the city, sons of Belial[9] men, surrounded the house pounding on the door. And they spoke to the old man, owner of the house, saying, “Bring out the man who came to your house, and we will know him!”
-Judges 19:23 And the man, the owner of the house, came out to them and said to them, “No my brethren! Please do not do bad, after this man has come into my house. Do not do this folly![10]
+Judges 19:22 And they were doing good with their hearts. And behold, the men of the city, sons of Belial[8] men, surrounded the house pounding on the door. And they spoke to the old man, owner of the house, saying, “Bring out the man who came to your house, and we will know him!”
+Judges 19:23 And the man, the owner of the house, came out to them and said to them, “No my brethren! Please do not do bad, after this man has come into my house. Do not do this folly![9]
 Judges 19:24 Look, my virgin daughter and his concubine, please let me bring them out and humble them and do to them what is good in your eyes. And to this man, do not do this thing of folly!”
 
-Judges 19:25 And the men were unwilling to listen to him. And the man grabbed and brought out his concubine out to them. And they knew her and abused her all the night until the morning. And they sent her away in the going up[11] of the dawn.
-Judges 19:26 And the woman came at the turning of the morning, and she fell at the door of the man's house where her lords[12] was, there until the light.
+Judges 19:25 And the men were unwilling to listen to him. And the man grabbed and brought out his concubine out to them. And they knew her and abused her all the night until the morning. And they sent her away in the going up[10] of the dawn.
+Judges 19:26 And the woman came at the turning of the morning, and she fell at the door of the man's house where her lords[11] was, there until the light.
 
 Judges 19:27 And her lords, he arose in the morning and opened the doors of the house and went out to go on his way. And behold, the woman, his concubine, was fallen at the door of the house, and her hands were upon the threshold.
 Judges 19:28 And he said to her, “Get up, and let's go.” And there was no answer. And he took her upon the donkey, and the man arose and went to his place.
@@ -15069,15 +15069,14 @@ Footnotes to Judges 19 (Darwin Fish):
 [1] (Judges 19:2) תִּזְנֶה (tizneh) "played the prostitute" – interesting context here. She leaves him and goes to her father's house. No record of any adultery committed, other than saying she acted like a harlot.
 [2] (Judges 19:3) לְדַבֵּר עַל־לִבָּהּ (ledabbêr `al) “to speak unto her heart” YLT; “to speak to her heart” Green, [EXB]; “to appeal to her heart” EHV; “to speak kindly to her” NKJV; “to speak tenderly to her” NAS; “to speak friendly unto her” KJV.
 [3] (Judges 19:4) יֶּחֱזַק (yechezaq) "was strong"; NKJV, etc. "detained"; ESV, etc. "made him stay"
-[4] (Judges 19:5) “day” is implied by the context.
-[5] (Judges 19:8) נְטוֹת הַיּוֹם (netot) "the extent of the day" = "afternoon" NKJV, KJV, NAS – verb translated "extent" basic idea is to stretch, e.g. Exodus 8:6 ("stretched").
-[6] (Judges 19:11) אֲדֹנָיו ('adonâyv) "his lords" – plural form
-[7] (Judges 19:12) גִּבְעָה (giv`âh) "Hill"; NKJV, etc. Gibeah – see footnote for Joshua 15:57.
-[8] (Judges 19:13) רָמָה (râmâh) “Height”; NKJV, etc. “Ramah” - see footnote for Joshua 18:25.
-[9] (Judges 19:22) בְּנֵי־בְלִיַּעַל (benêy-veliyya`al) “sons of Belial” KJV; "perverted men" NKJV; "worthless fellows" NAS – see footnote for Deuteronomy 13:13.
-[10] (Judges 19:23) נְבָלָה (nevâlâh) "folly" KJV, NAS, YLT; "outrage" - See footnote for Genesis 34:7.
-[11] (Judges 19:25) בַּעֲלוֹת (ba`alot) “in the going up” - written; כַּעֲלוֹת (ka`alot) "as the going up" - read
-[12] (Judges 19:26) אֲדוֹנֶיהָ ('adoneyhâ) "her lords" – plural noun
+[4] (Judges 19:8) נְטוֹת הַיּוֹם (netot) "the extent of the day" = "afternoon" NKJV, KJV, NAS – verb translated "extent" basic idea is to stretch, e.g. Exodus 8:6 ("stretched").
+[5] (Judges 19:11) אֲדֹנָיו ('adonâyv) "his lords" – plural form
+[6] (Judges 19:12) גִּבְעָה (giv`âh) "Hill"; NKJV, etc. Gibeah – see footnote for Joshua 15:57.
+[7] (Judges 19:13) רָמָה (râmâh) “Height”; NKJV, etc. “Ramah” - see footnote for Joshua 18:25.
+[8] (Judges 19:22) בְּנֵי־בְלִיַּעַל (benêy-veliyya`al) “sons of Belial” KJV; "perverted men" NKJV; "worthless fellows" NAS – see footnote for Deuteronomy 13:13.
+[9] (Judges 19:23) נְבָלָה (nevâlâh) "folly" KJV, NAS, YLT; "outrage" - See footnote for Genesis 34:7.
+[10] (Judges 19:25) בַּעֲלוֹת (ba`alot) “in the going up” - written; כַּעֲלוֹת (ka`alot) "as the going up" - read
+[11] (Judges 19:26) אֲדוֹנֶיהָ ('adoneyhâ) "her lords" – plural noun
 
 === Judges 20 (Darwin Fish) ===
 Web page: https://holygods.org/judges/20/
@@ -16182,7 +16181,7 @@ Web page: https://holygods.org/1-samuel/16/
 
 1 Samuel 16:14 And Yehvah's spirit turned aside from with Saul, and a bad spirit from Yehvah terrified[11] him.
 1 Samuel 16:15 And Saul's servants said to him, “Look now, a bad spirit of Gods[12] is terrifying you.
-1 Samuel 16:16 Please tell your servants before you to seek a man knowing how to play on the lyre.[13] And it shall be, when the bad spirit of Gods is upon you, he shall play with his hand, and you will be well.”
+1 Samuel 16:16 Please, our Lords,[13] tell your servants before you to seek a man knowing how to play on the lyre.[14] And it shall be, when the bad spirit of Gods is upon you, he shall play with his hand, and you will be well.”
 1 Samuel 16:17 And Saul said to his servants, “Please look for me a man good at playing and bring to me.”
 
 1 Samuel 16:18 And one from the young men answered and said, “Look, I see a son to Jesse the Bethlehemite who knows how to play, and a mighty man of valor, and a man of war, and prudent in speech, and a man of appearance, and Yehvah is with him.”
@@ -16206,7 +16205,8 @@ Footnotes to 1 Samuel 16 (Darwin Fish):
 [10] (1 Samuel 16:12) טוֹב רֹאִי (tov ro'iy) “good looking” NABRE; “good-looking” NKJV; “good appearance” YLT
 [11] (1 Samuel 16:14) בִעֲתַתּוּ (vi`atatu) “terrified him” YLT; “troubled him” NKJV, KJV; “terrorized him” NAS – same piel verb found also in 1 Samuel 16:15 (terrifying YLT); 2 Samuel 22:5 (terrify YLT); 1 Chronicles 21:30 (terrified TT); Esther 7:6 (terrified); Job 3:5; 7:14; 9:34 (terrify NKJV); 13:11, 21 (terrify YLT); 15:24 (terrify NAS); 18:11 (terrified YLT); 33:7 (terrify NKJV); Psalm 18:4(H5, terrified NAS); Isaiah 21:4 (terrified YLT); Daniel 8:17 (frightened NAS).
 [12] (1 Samuel 16:15) רוּחַ־אֱלֹהִים רָעָה (ruach-'elohiym râ`âh) “bad spirit of Gods” (Romans 11:36 “of Him . . . are all things”) - this phrase is also found in 1 Samuel 16:16; 18:10; and without the “bad” but in reference to the same spirit in 1 Samuel 16:23; see also רוּחַ יְהוָה רָעָה (ruach yehvâh râ`âh) “bad spirit of Yehvah” in 1 Samuel 19:9. 1 Samuel 16:14 says the bad spirit was “*from* Yehvah” מֵאֵת יְהוָה (mê'êt yehvâh). Elsewhere, “spirit of Gods” רוּחַ אֱלֹהִים (ruach 'elohiym) is in reference to God's spirit in Genesis 41:38; Exodus 31:3; 35:31; Numbers 24:2; 1 Samuel 10:10 (upon Saul); 11:6 (upon Saul); 19:20 (upon Saul's messengers), 23 (upon Saul, humiliating him [“naked” vs 24]); 2 Chronicles 15:1 (upon Azariah).
-[13] (1 Samuel 16:16) See footnote for 1 Samuel 10:5.
+[13] (1 Samuel 16:16) אֲדֹנֵינוּ ('adonêynu) “our lords” (plural) – this exact form, “our lords,” when used for men is always in a singular context. Found also in 1 Samuel 25:14, 17; 1 Kings 1:11, 43, 47. For its use for God, see Psalm 8:1, 9; 135:5; 147:5; Nehemiah 8:10; 10:29 (H30). See also footnotes for Genesis 15:2; 24:9.
+[14] (1 Samuel 16:16) See footnote for 1 Samuel 10:5.
 
 === 1 Samuel 17 (Darwin Fish) ===
 Web page: https://holygods.org/1-samuel/17/
@@ -17217,7 +17217,7 @@ Footnotes to 2 Samuel 4 (Darwin Fish):
 === 2 Samuel 5 (Darwin Fish) ===
 Web page: https://holygods.org/2-samuel/5/
 
-2 Samuel 5:1 And all of Israel's tribes came to David at Hebron, and they spoke saying, “We are your bone and your flesh.
+2 Samuel 5:1 And all of Israel's tribes came to David at Hebron, and they spoke saying, “Behold us, we are your bone and your flesh.
 2 Samuel 5:2 Also, yesterday, also three days ago,[1] in Saul being king over us, you were going out[2] and the one bringing in Israel, and Yehvah said to you, 'You shall Shepherd my people Israel, and you shall be for a ruler over Israel.'”
 2 Samuel 5:3 And all the elders of Israel came to the king at Hebron, and the king, David, cut for them a covenant in Hebron before Yehvah. And they anointed David for king over Israel.
 
@@ -17533,7 +17533,7 @@ Web page: https://holygods.org/2-samuel/12/
 2 Samuel 12:3 And the poor didn't have any, except one small ewe lamb which he had bought and nourished her. And she grew up with him and with his sons together. From his food she ate, and from his cup she drank. And in his bosom she lay, and was to him as a daughter.”
 
 2 Samuel 12:4 “And a traveler came in to the rich man, and he spared to take from his flock and from his herd to prepare for the wanderer who came to him. And he took the poor man's ewe lamb, and prepared her for the man who came to him.”[1]
-2 Samuel 12:5 And David's anger burned against the man and said to Nathan, “Yehvah lives. For the man who did this is a son of death.
+2 Samuel 12:5 And David's anger burned against the man very much and said to Nathan, “Yehvah lives. For the man who did this is a son of death.
 2 Samuel 12:6 And he shall restore the ewe lamb fourfold, because he did this thing and because he had no pity.”
 
 2 Samuel 12:7 And Nathan said to David, “You are the man. Thus Yehvah, Gods of Israel said, 'I anointed you for king over Israel, and I delivered you from Saul's hand.
@@ -17945,7 +17945,7 @@ Web page: https://holygods.org/2-samuel/19/
 2 Samuel 19:20 [1] For your servant knows that I sinned. And behold, I have come today first to all Joseph's house to come down to meet my lord the king.”
 
 2 Samuel 19:21 [1] And Abishai, son of Zeruiah, answered and said, “Shall not Shimei be put to death for this? For he cursed Yehvah's anointed.”
-2 Samuel 19:22 [1] And David said, “What is it to me and to you, sons of Zeruiah, that you should be for me today for an adversary?[4] Shall a man be put to death today? For do I not know that I am king today over Israel?”
+2 Samuel 19:22 [1] And David said, “What is it to me and to you, sons of Zeruiah, that you should be for me today for an adversary?[4] Shall a man be put to death in Israel today? For do I not know that I am king today over Israel?”
 2 Samuel 19:23 [1] And the king said to Shimei, “You shall not die.” And the king swore to him.
 
 2 Samuel 19:24 [1] And Mephibosheth, Saul's son, went down to meet the king. And he had not done his feet, and had not done his mustache, and had not washed his garments, from the day the king went until the day in which he came in peace.
@@ -18696,7 +18696,7 @@ Web page: https://holygods.org/1-kings/6/
 1 Kings 6:27 And he put the cherubs in the midst of the inner house, and they spread out the wings of the cherubs. And the one wing touched on the wall, and the wing of the second cherub touched on the second wall. And their wings to the midst of the house touched wing to wing.
 1 Kings 6:28 And he overlaid the cherubs with gold.
 
-1 Kings 6:29 And he carved all the walls of the house with engravings, carvings of cherubs, and palm trees, and blossoming flowers within and without.
+1 Kings 6:29 And he carved all the walls of the house roundabout engravings, carvings of cherubs, and palm trees, and blossoming flowers within and without.
 1 Kings 6:30 And he overlaid the floor of the house with gold within and without.
 1 Kings 6:31 And the opening of the inner sanctuary he made doors of olive wood, lintel, doorposts, a fifth.[12]
 1 Kings 6:32 So, two doors of olive wood and he carved upon them carvings of cherubs, and palm trees, and blossoming flowers. And he overlaid with gold, and beat out[13] upon the cherubs, and upon the palm trees, the gold.
@@ -19678,7 +19678,7 @@ Web page: https://holygods.org/1-kings/20/
 
 1 Kings 20:28 And a man of the Gods drew near and spoke to Israel's king and said, “Thus Yehvah said, 'Because Aram said,[6] “Yehvah is Gods of mountains, and he is not Gods of valleys,” so I will give all this great crowd into your hand; and you will know that I am Yehvah.'”
 1 Kings 20:29 And they camped opposite each other for seven days. And it was, on the seventh day, the battle came together, and Israel's sons struck Aram, a hundred thousand on foot in one day.
-1 Kings 20:30 And the remainder fled to Aphek to the city, and the wall fell on twenty seven thousand of the men who were left. And Ben Hadad fled and went in to a room in a room.[7]
+1 Kings 20:30 And the remainder fled to Aphek to the city, and the wall fell on twenty seven thousand of the men who were left. And Ben Hadad fled and went in to the city, a room in a room.[7]
 
 1 Kings 20:31 And his servants said to him, “Look please, we have heard that the house of Israel's kings, that they are kings of kindness. Let us put sackcloth on our waists and ropes on our heads, and let us go out to Israel's king. Perhaps, he will let your soul live.”
 1 Kings 20:32 And they put sackcloth on their waists and ropes on their heads and went to Israel's king. And they said, “Your servant, Ben Hadad, said, “Please let my soul live.” And he said, “Is he still alive? He is my brother.”
@@ -20988,7 +20988,7 @@ Web page: https://holygods.org/2-kings/21/
 2 Kings 21:15 Because, they have done the bad in my eyes, and they have been provoking me to anger from the day that I brought out their fathers from Egypt and unto this day.'”
 
 2 Kings 21:16 And also, Manasseh shed very much innocent blood, until where he filled Jerusalem from mouth to mouth, apart from his sin where he caused Judah to sin to do the bad in Yehvah's eyes.
-2 Kings 21:17 And the rest of the matters of Manasseh and all that he did and his sin where he sinned, are they not written upon the books of the days to Judah's kings?
+2 Kings 21:17 And the rest of the matters of Manasseh and all that he did and his sin where he sinned, are they not written upon the book of the matters of the days to Judah's kings?
 2 Kings 21:18 And Manasseh lay with his fathers, and was buried in the garden of his house, Uzza's garden. And Amon his son reigned in his place.
 
 2 Kings 21:19 Amon was a son of twenty two years when he reigned, and he reigned for two years in Jerusalem. And the name of his mother was Meshullemeth,[2] daughter of Haruz[3] from Jotbah.[4]
@@ -28764,7 +28764,7 @@ John 12:6 And this he said not because he cared about the poor, but because he w
 John 12:7 Then Joshua said, “Leave her. For the day of my burial she has kept this.
 John 12:8 For the poor you always have with you, but me you do not always have.”
 
-John 12:9 Then, a crowd, many of the Jews, that were there, came also, not because of Joshua only, but in order to see Lazarus also, whom he raised from the dead.
+John 12:9 Then, a crowd, many of the Jews, knowing that he was there, came also, not because of Joshua only, but in order to see Lazarus also, whom he raised from the dead.
 John 12:10 But the chief priests plotted to also kill Lazarus,
 John 12:11 for because of him many of the Jews were going away and believing in Joshua.
 
@@ -29877,7 +29877,7 @@ Acts 5:11 And great fear came upon the whole assembly[8] and upon all who heard 
 Acts 5:12 And through the hands of the apostles many signs and wonders were done among the people. And they all were with one accord in the porch of Solomon.[9]
 Acts 5:13 And none of the rest dared to join them, but the people highly esteemed them.
 Acts 5:14 And believers were increasingly added to the Lord, multitudes of both men and women,
-Acts 5:15 so that they carried out to the streets the sick and put them on beds and couches; that even Peter's shadow might overshadow some of them.
+Acts 5:15 so that they carried out to the streets the sick and put them on beds and couches; that, Peter coming, even the shadow might overshadow some of them.
 Acts 5:16 And the multitude also of the surrounding cities came together into[10] Jerusalem carrying sick and those troubled by unclean spirits, and they were all being healed.[11]
 
 Acts 5:17 And the chief priest rising up and all those with him, which were the sect[12] of the Sadducees, were filled with jealousy,
@@ -30247,7 +30247,7 @@ Acts 9:39 And Peter arising, went together with them, whom arriving they led int
 Acts 9:40 And the Peter sending them all out, placing the knee, prayed. And turning to the body, he said, “Tabitha, arise.” And her eyes opened, and seeing the Peter, she sat up.
 Acts 9:41 And giving her a hand, he raised her up. And calling the saints and the widows, he presented her alive.
 Acts 9:42 And it became known throughout all of the Joppa, and many believed upon the Lord.
-Acts 9:43 And he remained many days in Joppa with a certain Simon, a tanner.
+Acts 9:43 And it was, he remained many days in Joppa with a certain Simon, a tanner.
 
 Footnotes to Acts 9 (Darwin Fish):
 [1] (Acts 9:1) ἀπειλῆς (apeilês) - “threat” - singular – NKJV, NAS “threats”; KJV “threatenings”
