@@ -2201,6 +2201,22 @@ event('sunstill','family=Poppins:ital,wght@0,400;0,600;0,800;1,400',('800','"Pop
  'plain':'background:#e2301c;color:#fff;--b:#fff;border-radius:0','beware':'background:#141414;color:#f6f0e4;--b:#ffc60b;border-left:16px solid #e2301c','bh':'#ffc60b','foot':'background:#12244f;color:#f6f0e4;--b:#ffc60b'},
  size=(23,13,10.5,17.5),h2=(22,6.2,30),bw=(46,14,135),lh=.98,css='h2{letter-spacing:-.015em}')
 
+# ---- 71. Samson and Dagon's house (Judges 16:21-30): black figures on red clay, as on old jars; Dagon is not drawn. Drawings in tract_samson.py.
+import tract_samson as sm
+event('samson','family=Caesar+Dressing&family=Cardo:ital,wght@0,400;0,700;1,400',('400','"Caesar Dressing",Georgia,serif'),'"Cardo",Georgia,serif',[sm.one(),sm.two(),sm.three(),sm.four()],[sm.ring(),sm.locks()],sm.cover(),{
+ 'page':'#190e0a','head':'#d8742f','h1':'color:#190e0a','say':'background:#190e0a;color:#f4e2c4;--b:#f0995a;border:3px solid #d8742f;outline:4px solid #190e0a',
+ 'l':[('#d8742f','#190e0a','#190e0a','#5c0f0a'),('#190e0a','#f4e2c4','#ef8f4c','#ffb37c'),('#f4e2c4','#2a130a','#7e1c14','#7e1c14'),('#7e1c14','#fbecd2','#ffb37c','#ffcf9e')],
+ 'plain':'background:#190e0a;color:#f4e2c4;--b:#ffb37c;border:4px solid #d8742f;outline:4px solid #190e0a','beware':'background:#190e0a;color:#f4e2c4;--b:#ffb37c;border:4px double #d8742f;outline:5px solid #190e0a','bh':'#ef8f4c','foot':'background:#100805;color:#f4e2c4;--b:#ef8f4c'},
+ size=(27.5,15.5,12.5,20),h2=(28,7.8,36),bw=(62,19,175))
+
+# ---- 72. 185,000 dead in one night (2 Kings 19): carved in stone like the wall panels of Assyria's kings; the messenger is only light. Drawings in tract_assyria.py.
+import tract_assyria as ay
+event('assyria','family=Forum&family=Sorts+Mill+Goudy:ital@0;1',('400','"Forum",Georgia,serif'),'"Sorts Mill Goudy",Georgia,serif',[ay.one(),ay.two(),ay.three(),ay.four()],[ay.arrows(),ay.helms()],ay.cover(),{
+ 'page':'#cdbfa9','head':'#76809a','h1':'color:#8a94ad;text-shadow:-.018em -.022em 0 #dbe3f4,.022em .028em 0 #2b3142,.04em .05em .05em #2b314299','say':'background:#76809a;color:#fff;--b:#fff;border:0;box-shadow:inset 3px 4px 0 #3f475c,inset -2px -2px 0 #b9c4dc',
+ 'l':[('#d8ccb8','#33291d','#6d4a2a','#6e2f18'),('#39415a','#edf0f7','#c6d2ea','#ffffff'),('#cdbfa9','#33291d','#5f3f22','#6e2f18'),('#e6c6a8','#38241a','#7a3a22','#7a2a14')],
+ 'plain':'background:#76809a;color:#fff;--b:#fff;box-shadow:inset 4px 5px 0 #3f475c,inset -3px -3px 0 #b9c4dc','beware':'background:#2d3346;color:#eef1f8;--b:#fff;box-shadow:inset 4px 5px 0 #171b28,inset -3px -3px 0 #76809a','bh':'#dbe3f4','foot':'background:#2b3142;color:#e3e8f3;--b:#fff'},
+ size=(24.5,14,11,18),h2=(27,7.4,36),bw=(58,17,165),end=ay.home(),css='h2{letter-spacing:.02em}.b p{font-size:1.06em}')
+
 def apply_all():
     b=problems()
     if b: print('tract links that lead nowhere:',b)
