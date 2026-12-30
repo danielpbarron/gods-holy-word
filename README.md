@@ -128,13 +128,12 @@ add a line with the person who suggested it, with `class="other"` when that is n
 
 ## Scripture read aloud, the plan (`voices/`)
 
-An unlisted page for the believers Daniel wants to ask before anything is recorded (Daniel 2026-12-29): what the recording is to be,
-what he has chosen so far, and passages to read for the things that are still open. It ends with a box that fills in with the
-letters the reader tapped, to copy and send to him (Daniel 2026-12-29). The letters and whatever the reader writes there stay in the
-browser (`ghw-voices` in its storage); the page sends nothing. Nothing links to the page, and it is not in the
-sitemap or the search; it has a link preview, because he sends the address by hand. Its words and passages are in the project's
-`speakers/work/examples/` folder: `python3 build_site.py <this folder>` there writes `docs/voices/index.html` again, then
-`tools/cachebust.py` and `tools/link_previews.py --only voices` as always.
+An unlisted page for the believers Daniel sends it to, before anything is recorded (Daniel 2026-12-29): what the recording is to
+be, and whose voice is heard where, as he settled it on December 29 and 30, 2026, with a passage or more for each. Until then it
+had choices A, B and C and a box to copy them from; they were taken off when nothing was open any more. Nothing links to the page,
+and it is not in the sitemap or the search; it has a link preview, because he sends the address by hand. Its words and passages are
+in the project's `speakers/work/examples/` folder: `python3 build_site.py <this folder>` there writes `docs/voices/index.html` again
+(and stops if a verse isn't our text), then `tools/cachebust.py` and `tools/link_previews.py --only voices` as always.
 
 ## Spanish (`espanol/`)
 
