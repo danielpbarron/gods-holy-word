@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-29 from https://holygods.org
+Generated 2026-12-30 from https://holygods.org
 File 2 of 6: Joshua to 2 Kings, Darwin Fish's translation
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -1001,8 +1001,7 @@ Footnotes to Joshua 15 (Darwin Fish):
 [65] (Joshua 15:34) עֵין גַּנִּים (`êyn ganniym) “Eye of Gannim” - NKJV, etc. “En Gannim” - found only here for this location. Name also of a city in Issachar, Joshua 19:21; 21:29 (Levite city).
 [66] (Joshua 15:34) תַּפּוּחַ (tappuach) “Apple” - see footnote for Joshua 12:17.
 [67] (Joshua 15:34) עֵינָם (`êynâm) “Their Eye” (e.g. same word in Isaiah 13:18 “their eye”) - “Enam” NKJV, etc. - only here.
-[68] (Joshua 15:35) שׂוֹכֹה (sokhoh) “Sochoh” - NKJV “Socoh” elsewhere “Sochoh” - found also in Joshua 15:48; 1 Samuel 17:1; 1 Kings 4:10; 1 Chronicles 4:18; 2 Chronicles 11:7; 28:18 (שׂוֹכוֹ [sokho]). In the mountain country, Joshua 15:48; 1 Chronicles
-    4:18 (שׂוֹכוֹ [sokho]).
+[68] (Joshua 15:35) שׂוֹכֹה (sokhoh) “Sochoh” - NKJV “Socoh” elsewhere “Sochoh” - found also in Joshua 15:48; 1 Samuel 17:1; 1 Kings 4:10; 1 Chronicles 4:18; 2 Chronicles 11:7; 28:18 (שׂוֹכוֹ [sokho]). In the mountain country, Joshua 15:48; 1 Chronicles 4:18 (שׂוֹכוֹ [sokho]).
 [69] (Joshua 15:36) שַׁעֲרַיִם (sha`araiym) “Two Gates” (dual form of the word “gate”) - NKJV “Sharaim” (elsewhere “Shaaraim”) - found also in 1 Samuel 17:52; and in the south in 1 Chronicles 4:31.
 [70] (Joshua 15:36) עֲדִיתַיִם (`adiytayim) “Adithaim” NKJV, etc. - only here.
 [71] (Joshua 15:36) גְּדֵרָה (gidêrâh) “Wall” (e.g. plural, Jeremiah 49:3 “walls”) - NKJV, etc. “Gederah” - found also in 1 Chronicles 4:23.
@@ -1045,7 +1044,7 @@ Footnotes to Joshua 15 (Darwin Fish):
 [108] (Joshua 15:54) צִיעֹר (tsiy`or) “Zior” NKJV, etc. - only here.
 [109] (Joshua 15:55) מָעוֹן (mâ`on) “Dwelling” (e.g. same word in 1 Samuel 2:29, 32 “dwelling” NAS) - NKJV, etc. “Maon” - found also in 1 Samuel 23:24-25; 25:2 – BDB “8 miles S. of Hebron” - also a son of Shammai in 1 Chronicles 2:45.
 [110] (Joshua 15:55) יוּטָּה (yuttâh) “Juttah” NKJV, etc. - found also in Joshua 21:16.
-[111] (Joshua 15:56) יִזְרְעֶאל (yizre`e'l) “God Sows” (אֵל[êl] is “God” e.g. Genesis 12:8 & יִּזְרַע [yizra`] is “he sowed” or “he sows” e.g. Genesis 26:12) - NKJV, etc. “Jezreel” - this location found also in Joshua 17:16; 1 Samuel 25:43 (where one of David's wives was at); also location in Issachar in Joshua 19:18; Judges 6:33; 1 Samuel 29:1, 11; 2 Samuel 2:9; 4:4; 1 Kings 4:12; 18:45-46; 21:1, 23; 2 Kings 8:29; 9:10, 15-17, 30, 36-37; 10:1, 6-7, 11; 1 Chronicles 4:3; 2 Chronicles 22:6; Hosea 1:4-5, 11; 2:22; also a man of Judah, 1 Chronicles 4:3; and name of Hosea's son, Hosea 1:4. Take note of Hosea 2:22 (“Jezreel”/”God Sows”) w/Hosea 2:23 “I will sow . . . .”
+[111] (Joshua 15:56) יִזְרְעֶאל (yizre`e'l) “God Sows” (אֵל [êl] is “God” e.g. Genesis 12:8 & יִּזְרַע [yizra`] is “he sowed” or “he sows” e.g. Genesis 26:12) - NKJV, etc. “Jezreel” - this location found also in Joshua 17:16; 1 Samuel 25:43 (where one of David's wives was at); also location in Issachar in Joshua 19:18; Judges 6:33; 1 Samuel 29:1, 11; 2 Samuel 2:9; 4:4; 1 Kings 4:12; 18:45-46; 21:1, 23; 2 Kings 8:29; 9:10, 15-17, 30, 36-37; 10:1, 6-7, 11; 1 Chronicles 4:3; 2 Chronicles 22:6; Hosea 1:4-5, 11; 2:22; also a man of Judah, 1 Chronicles 4:3; and name of Hosea's son, Hosea 1:4. Take note of Hosea 2:22 (“Jezreel”/”God Sows”) w/Hosea 2:23 “I will sow . . . .”
 [112] (Joshua 15:56) יָקְדְעָם (yâqde`âm) “Jokdeam” NKJV, etc. - only here.
 [113] (Joshua 15:57) קַּיִן (qayin) “Cain” KJV - “Kain” NKJV, NAS – same as Cain, son of Adam in Genesis 4:1 – this location only here.
 [114] (Joshua 15:57) גִּבְעָה (giv`âh) “Hill” (e.g. Exodus 17:9-10; Joshua 5:3; 24:33 [NKJV “hill”; NAS “Gibeah”] etc.) - NKJV, etc. “Gibeah” - only here for this location; also in Benjamin, e.g. Judges 19:12-16; 20:4-5, 9-10, 13-15, 19-21, 25, 29-31, 34, 36-37, 43; 1 Samuel 10:26; 11:4; 13:2,15-16; 14:2, 5, 16; 15:34; 22:6; 23:19; 26:1; 2 Samuel 21:6; 23:29; 1 Chronicles 11:31; 2 Chronicles 13:2; Isaiah 10:29; Hosea 5:8; 9:9; 10:9.
@@ -1263,8 +1262,7 @@ Footnotes to Joshua 19 (Darwin Fish):
 [16] (Joshua 19:13) גִּתָּה חֵפֶר (gittâh chêpher) “Winepress of Hepher” - NKJV, etc. “Gath Hepher” - see footnote for Numbers 26:32.
 [17] (Joshua 19:13) עִתָּה קָצִין (`ittâh qâtsiyn) “to Time of a Commander” - NKJV “toward Eth Kazin”; NAS “to Eth-kazin”; KJV “to Ittahkazin” - עִתָּה (`ittâh) = “time” (עֵת [`êt] e.g. Joshua 11:6, 10, 21) + locative (“to”) ה. קָצִין (qâtsiyn) = “commander” (e.g. Joshua 11:6, 11 NKJV) or “ruler” (e.g. Proverbs 25:15 NKJV).
 [18] (Joshua 19:13) רִמּוֹן (rimmon) “Pomegranate” - NKJV, etc. “Rimmon” - see footnote for Joshua 15:32.
-[19] (Joshua 19:13) הַמְּתֹאָר (hammeto'âr) “which was drawn” - NKJV “which borders”; NAS “which stretches”; KJV “methoar”
-    (“Remmonmethoar”); YLT “Methoar” - same word as in Joshua 15:9 (תָאַר [tâ'ar] KJV “was drawn”) but Pual (passive) participle w/definite article.
+[19] (Joshua 19:13) הַמְּתֹאָר (hammeto'âr) “which was drawn” - NKJV “which borders”; NAS “which stretches”; KJV “methoar” (“Remmonmethoar”); YLT “Methoar” - same word as in Joshua 15:9 (תָאַר [tâ'ar] KJV “was drawn”) but Pual (passive) participle w/definite article.
 [20] (Joshua 19:13) נֵּעָה (nê`âh) “Neah” NKJV, etc. - only here.
 [21] (Joshua 19:14) חַנָּתֹן (channâton) “Hannathon” NKJV, etc. - only here.
 [22] (Joshua 19:14) יִפְתַּח־אֵל (yiphttach-'êl) “God Opens” - NKJV, YLT “Jiphthah El”; KJV “Jiphthahel”; NAS “Iphtahel” - אֵל ('êl) = “God” & יִפְתַּח (yiphttach) = “opens” e.g. same exact word as in Exodus 21:33 “opens.”
@@ -1655,7 +1653,7 @@ Footnotes to Judges 1 (Darwin Fish):
 [11] (Judges 1:16) City of the Palm Trees = Jericho. See Deuteronomy 34:3.
 [12] (Judges 1:16) This was forbidden (Exodus 23:23-24; Deuteronomy 7:1-5, 22-26; 20:16-18).
 [13] (Judges 1:17) צְפַת (tsphat) “Zephath” - only here
-[14] (Judges 1:17) חָרְמָה (chârmâh) - “Hormah” means “devoted to destruction” or “destruction.” It is used with the related verb in this verse, יַחֲרִימוּ[yacharimu], "utterly destroyed." See also footnotes for Numbers 14:45. There is also the place of war in Numbers 21:2-3 called "Hormah."
+[14] (Judges 1:17) חָרְמָה (chârmâh) - “Hormah” means “devoted to destruction” or “destruction.” It is used with the related verb in this verse, יַחֲרִימוּ [yacharimu], "utterly destroyed." See also footnotes for Numbers 14:45. There is also the place of war in Numbers 21:2-3 called "Hormah."
 [15] (Judges 1:18) אַשְׁקְלוֹן ('ashqelon) “Ashkelon” - found also in Judges 14:19; 1 Samuel 6:17; 2 Samuel 1:20; Jeremiah 25:20; 47:5, 7; Amos 1:8; Zephaniah 2:4, 7; Zechariah 9:5.
 [16] (Judges 1:20) Anak, also called “Anok” in Joshua 21:11, sons are noted to be from the Nephilim (Numbers 13:33) and these Anakim (sons of Anak) were considered Rephaim (Deuteronomy 2:10-11).
 [17] (Judges 1:21) This was obviously written before 2 Samuel 5:6-9/1 Chronicles 11:4-7.
@@ -1779,8 +1777,7 @@ Footnotes to Judges 3 (Darwin Fish):
 [12] (Judges 3:15) בֶּן־הַיְמִינִי (ben-hayemiyniy) “the Benjamite” - “Benjamin” בִּנְיָמִין (binyâmiyn) means “son of right-hand.”
 [13] (Judges 3:15) אִישׁ אִטֵּר יַד־יְמִינוֹ ('iysh 'itêr yad-yemiyno) more literally, “a man his right-hand bound” = “a left-handed man”
 [14] (Judges 3:16) שְׁנֵי פֵיוֹת (shenêy phêyot) “two mouths” = double-edged
-[15] (Judges 3:16) גֹּמֶד (gomed) “a short cubit” - BDB “fr. elbow to knuckles of clenched (contracted) hand” - NKJV, etc. “cubit,” yet the
-    word for “cubit” is אַמָּה ('ammâh) e.g. Genesis 6:16. גֹּמֶד (gomed) “a short cubit” is only found here.
+[15] (Judges 3:16) גֹּמֶד (gomed) “a short cubit” - BDB “fr. elbow to knuckles of clenched (contracted) hand” - NKJV, etc. “cubit,” yet the word for “cubit” is אַמָּה ('ammâh) e.g. Genesis 6:16. גֹּמֶד (gomed) “a short cubit” is only found here.
 [16] (Judges 3:19) הָס (hâs) “Hush” YLT, CEB - “Keep silence” NKJV, KJV, NAS
 [17] (Judges 3:20) עֲלִיַּת (`aliyyat) “upper room” ASV, ERV, EXB, LEB, NET, NIV, OJB, WEB - “upper chamber” YLT; “roof chamber” NAS, BDB; “parlour” KJV – found also in Judges 3:23-25; 2 Samuel 18:33(H19:1); 1 Kings 17:19, 23; 2 Kings 1:2; 4:10-11; 23:12; 1 Chronicles 1:51; 28:11; 2 Chronicles 3:9; 9:4; Nehemiah 3:31-32; Psalm 104:3, 13; Jeremiah 22:13-14.
 [18] (Judges 3:20) כִּסֵּא (kissê') “throne” YLT, CSB, CEB, DRA, ERV, EHV, GNV, GW, HCSB, NOG, TLV, WYC - “seat” NKJV, KJV, NAS – same word for “throne” e.g. in Genesis 41:40; Exodus 11:5; 12:29; Deuteronomy 17:18; 1 Samuel 2:8; etc.. Also, used for “seat” e.g. in 1 Samuel 1:9; 4:13, 18; . There is also מוֹשָׁב (moshâv) for “seat” e.g. 1 Samuel 20:18, 25(2x) & שֶׁבֶת (shevet) e.g. 1 Kings 10:19; 2 Chronicles 9:18.
@@ -4036,7 +4033,7 @@ Footnotes to 1 Samuel 17 (Darwin Fish):
 [33] (1 Samuel 17:40) כְלִי (keliy) “container”; NKJV, etc. “bag”; “habiliments” (“characteristic apparatus” Webster) YLT – this is a very general term, not specific.
 [34] (1 Samuel 17:40) וּבַיַּלְקוּט (uvayyalqut) “and in the pouch”; CSB “in the pouch”; NKJV “in a pouch”; YLT “even in the scrip” (scrip = “archaic**: **a small bag or wallet” Webster); KJV “even in a scrip” - only found here.
 [35] (1 Samuel 17:47) “**Thus says the LORD, "Let not a wise man boast of his wisdom, and let not the mighty man boast of his might, let not a rich man boast of his riches; but let him who boasts boast of this, that he understands and knows Me, that I am the LORD who exercises lovingkindness, justice, and righteousness on earth; for I delight in these things**" (Jeremiah 9:23-24 NAS). See also Psalm 147:10-11; Zechariah 4:6
-[36] (1 Samuel 17:50) מִן־הַפְּלִשְׁתִּי... יֶּחֱזַק (yehezaq dâvid min-hapelishtiy) “stronger than . . the Philistine” YLT; “prevailed over the Philistine” NKJV, KJV, NAS – syntax dictates “stronger than.” It more literally reads, “strong . . . from the Philistine” which is how “stronger than the Philistine” would be worded.
+[36] (1 Samuel 17:50) מִן־הַפְּלִשְׁתִּי ... יֶּחֱזַק (yehezaq dâvid min-hapelishtiy) “stronger than . . the Philistine” YLT; “prevailed over the Philistine” NKJV, KJV, NAS – syntax dictates “stronger than.” It more literally reads, “strong . . . from the Philistine” which is how “stronger than the Philistine” would be worded.
 [37] (1 Samuel 17:52) שַׁעֲרַיִם (sha`arayim) “Two Gates” (dual form of the word “gate”) - see footnote for Joshua 15:36.
 
 === 1 Samuel 18 (Darwin Fish) ===
@@ -4811,8 +4808,7 @@ Web page: https://holygods.org/2-samuel/2/
 
 Footnotes to 2 Samuel 2 (Darwin Fish):
 [1] (2 Samuel 2:5) אֲדֹנֵיכֶם ('adonêykhem) “your lords” - both “your” and “lords” are plural.
-[2] (2 Samuel 2:8) אִישׁ בֹּשֶׁת ('iysh boshet) “Man of Shame”; NKJV “ Ishbosheth”; NAS “Ish-bosheth” - אִישׁ ('iysh) is “man” (2 Samuel
-    1:2) and בֹּשֶׁת (boshet) is “shame” (e.g. 1 Samuel 20:30[2x]).
+[2] (2 Samuel 2:8) אִישׁ בֹּשֶׁת ('iysh boshet) “Man of Shame”; NKJV “ Ishbosheth”; NAS “Ish-bosheth” - אִישׁ ('iysh) is “man” (2 Samuel 1:2) and בֹּשֶׁת (boshet) is “shame” (e.g. 1 Samuel 20:30[2x]).
 [3] (2 Samuel 2:8) מַחֲנָיִם (machanâyim) “Two Camps”; NKJV “Mahanaim” - see footnote for Genesis 32:2.
 [4] (2 Samuel 2:13) In other words, “they sat down, one on one side of the pool and the other on the other side of the pool.” (NKJV)
 [5] (2 Samuel 2:16) חֶלְקַת (chelqat) “Plot” (= a plot or portion of ground, e.g. Genesis 33:19); LXX μερὶς (= part or portion e.g. 1 Samuel 30:24); NKJV, Green “Field”; YLT “Helkath” (transliteration).
@@ -5787,9 +5783,7 @@ Footnotes to 2 Samuel 21 (Darwin Fish):
 [3] (2 Samuel 21:4) Both “you” in this sentence are plural.
 [4] (2 Samuel 21:8) Rizpah was Saul's concubine (2 Samuel 3:7)..
 [5] (2 Samuel 21:8) אַרְמֹנִי ('armoniy) “Armoni” - only here.
-[6] (2 Samuel 21:8) Qal יָלְדָה (yâleâh) “bore” Green, CJB, DRA, ESV, OJB, RSV, TLV, WEB; “born” NAS, MEV, NET, NLV; “borne” CSB, DARBY, GNT, ISV, LEB, NIV; “brought up” KJV, NKJV, BRG – same exact word where Rizpah “bore” (NKJV) to Saul in this same verse. In a different form, the Piel form, this verb is used for a “midwife,” i.e. help give birth, e.g. Genesis 35:17; Exodus 1:15-21. See also footnote for Genesis 50:23. Bringing up children is worded differently, e.g. in Isaiah 1:2 “nourished and brought up” (NKJV) גִּדַּלְתִּי וְרוֹמַמְתִּי (giddaltiy veromamtiy); 51:18 “brought up” (NKJV)
-    גִּדֵּלָה (giddêlâh); Job 31:18 “reared” (NKJV) גְּדֵלַנִי (gedêlaniy); 2 Kings 10:1, 5 “reared” אֹמְנִים ('omniym), same root
-    verb for the participle “a nurse” in Ruth 4:16 אֹמֶנֶת ('omenet). See also footnote for 1 Samuel 18:19 for Adriel.
+[6] (2 Samuel 21:8) Qal יָלְדָה (yâleâh) “bore” Green, CJB, DRA, ESV, OJB, RSV, TLV, WEB; “born” NAS, MEV, NET, NLV; “borne” CSB, DARBY, GNT, ISV, LEB, NIV; “brought up” KJV, NKJV, BRG – same exact word where Rizpah “bore” (NKJV) to Saul in this same verse. In a different form, the Piel form, this verb is used for a “midwife,” i.e. help give birth, e.g. Genesis 35:17; Exodus 1:15-21. See also footnote for Genesis 50:23. Bringing up children is worded differently, e.g. in Isaiah 1:2 “nourished and brought up” (NKJV) גִּדַּלְתִּי וְרוֹמַמְתִּי (giddaltiy veromamtiy); 51:18 “brought up” (NKJV) גִּדֵּלָה (giddêlâh); Job 31:18 “reared” (NKJV) גְּדֵלַנִי (gedêlaniy); 2 Kings 10:1, 5 “reared” אֹמְנִים ('omniym), same root verb for the participle “a nurse” in Ruth 4:16 אֹמֶנֶת ('omenet). See also footnote for 1 Samuel 18:19 for Adriel.
 [7] (2 Samuel 21:9) Written תְּחִלַּת (techillat) “beginning”; read בִּתְחִלַּת (bitechillat) “at beginning”
 [8] (2 Samuel 21:16) Written יִשְׁבּוֹ בְּנֹב (yishbo benob) “Ishbo-Benob”; read יִשְׁבִּי בְּנֹב (yishbiy benob) “Ishbi benob”
 [9] (2 Samuel 21:16) רָפָה (râphâh) “giant” NKJV, etc.; LXX “Ραφα” (Rapha) – found also in 2 Samuel 21:18, 20, 22. See also footnote for “Rephaim” in Genesis 14:5.
