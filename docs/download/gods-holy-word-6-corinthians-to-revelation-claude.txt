@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-29 from https://holygods.org
+Generated 2026-12-30 from https://holygods.org
 File 6 of 6: 1 Corinthians to Revelation, Claude's renderings
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -881,7 +881,7 @@ Web page: https://holygods.org/1-corinthians/13/
 1 Corinthians 13:3 And if I give out in food[4] all my possessions, and if I deliver my body so that I will be burned,[5] but do not have love, I am profited nothing.
 
 1 Corinthians 13:4 The love is long-suffering, is kind.[6] The love does not envy. The love does not brag,[7] is not puffed up,
-1 Corinthians 13:5 does not behave improperly, does not seek its own things, is not provoked,[8] does not account the bad,[9]
+1 Corinthians 13:5 does not behave improperly, does not seek its own things, is not provoked,[8] does not consider the bad,[9]
 1 Corinthians 13:6 does not rejoice over the unrighteousness, but rejoices with the truth,
 1 Corinthians 13:7 bears all things, believes all things, hopes all things, endures all things.
 
@@ -901,7 +901,7 @@ Footnotes to 1 Corinthians 13 (Claude's rendering, not Darwin Fish's):
 [6] (1 Corinthians 13:4) χρηστεύεται (chrêsteuetai) - "is kind" - only found here in the NT. Related to χρηστός (chrêstos) "kind" - see TT footnote for Romans 2:4.
 [7] (1 Corinthians 13:4) περπερεύεται (perpereuetai) - "brag" - NKJV "does not parade itself"; NAS "does not brag" - only found here in the NT.
 [8] (1 Corinthians 13:5) παροξύνεται (paroxunetai) - "is provoked" - KJV "easily provoked"; NAS "provoked" - found also only in Acts 17:16 ("was being provoked"). Related is παροξυσμός (paroxusmos) in Acts 15:39 ("a provocation") and Hebrews 10:24 ("provocation").
-[9] (1 Corinthians 13:5) οὐ λογίζεται τὸ κακόν (ou logizetai to kakon) - "does not account the bad" - Darwin has, "a little more literally," "does not consider the bad" in God Is Love <https://holygods.org/atc/godislove/#ix-god-thinks-no-evil-1-corinthians-13-5>, section IX - KJV "thinketh no evil"; NKJV "thinks no evil"; NAS "does not take into account a wrong suffered" - λογίζομαι (logizomai) is "accounted" in Romans 4:3-11 (see TT Romans 4:3, "it was accounted to him for righteousness").
+[9] (1 Corinthians 13:5) οὐ λογίζεται τὸ κακόν (ou logizetai to kakon) - "does not consider the bad" - so Darwin, "a little more literally," in God Is Love <https://holygods.org/atc/godislove/#ix-god-thinks-no-evil-1-corinthians-13-5>, section IX - KJV "thinketh no evil"; NKJV "thinks no evil"; NAS "does not take into account a wrong suffered" - λογίζομαι (logizomai) is "accounted" in Romans 4:3-11 (see TT Romans 4:3, "it was accounted to him for righteousness").
 [10] (1 Corinthians 13:8) ἐκπίπτει (ekpiptei) - "fails" - more literally "falls off" - CT πίπτει (piptei) "falls." Same verb in Acts 12:7 ("fell"); 27:17, 26, 29, 32; Romans 9:6 ("has failed").
 [11] (1 Corinthians 13:9) δὲ (de) - "And" - or "But" - TR and CT γὰρ (gar) "For."
 [12] (1 Corinthians 13:10) τὸ τέλειον (to teleion) - "the perfect thing" - KJV "that which is perfect" - neuter - see footnote for 1 Corinthians 2:6. CT leaves out τότε (tote) "then."

@@ -200,7 +200,7 @@ NOTES = {
     '1-kings': [
         hebrew('The Greek title is “3 Kings.” At {19:18}, for example, the Hebrew has “I left,” and the Septuagint has “I will leave.”'),
         written('Many', 'At {22:48} he has “ten” ships, which is written, and others have “made,” which is read.'),
-        gods('Solomon says “my lords Yehvah” ({2:26}) and “my Lords Yehvih” ({8:53}).'),
+        gods('Solomon says “my Lords Yehvah” ({2:26}) and “my Lords Yehvih” ({8:53}).'),
         words('He has “at peace” where others have “loyal” or “perfect” ({8:61}). At {21:10} he keeps “blessed,” though “the context '
               'dictates it being used in a bad sense,” and others have “blasphemed.” Footnotes explain measures too: a bath “is '
               'approximately 6-10 gallons” ({7:26}).'),

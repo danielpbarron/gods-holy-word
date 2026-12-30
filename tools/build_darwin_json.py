@@ -24,7 +24,7 @@ REMOVED = {(c['book'], c['note']) for c in CORR if c.get('removed')}
 
 def apply_corrections(sl, chapters):
     for c in CORR:
-        if c['book'] != sl or 'note' in c: continue
+        if c['book'] != sl or isinstance(c.get('note'), int): continue      # a number is a footnote; words are a remark on the entry
         ch = next(x for x in chapters if x['n'] == c['chapter'])
         v = c['verse']; s = '\n'.join(ch['paras'])
         if 'new' in c:
