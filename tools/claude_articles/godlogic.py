@@ -16,7 +16,7 @@ import common, fslib
 from fslib import sq
 
 SLUG = 'godlogic'
-UPDATED = 'December 29, 2026'
+UPDATED = 'December 30, 2026'
 CLIPS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'godlogic_clips.json'), encoding='utf-8'))
 USED = set()
 
@@ -67,7 +67,7 @@ P('The Quran is false and Allah is a false god (see ' + A('quran', 'The Quran') 
   'Every one of these things is true of Yehvah. GodLogic thinks he is answering Muhammad, but he is answering back to God.')
 
 H('I', 'What He Gets Wrong Most Often')
-P('For this article Claude transcribed 84 debates, interviews and other long recordings of GodLogic and 299 of his TikTok videos, dated July 2023 to December 2026, and counted 224 statements that go against Scripture, about two thirds of them plainly and the rest arguably. '
+P('For this article Claude transcribed 84 debates, interviews and other long recordings of GodLogic and 299 of his TikTok videos, dated July 2023 to December 2026, and counted 225 statements that go against Scripture, about two thirds of them plainly and the rest arguably. '
   'Most are errors that Protestants and Catholics have in common, and other articles here answer them. These are the ones he repeats most.')
 SUB('A', 'The Creed (46 times)')
 P(il('One divine essence, one divine nature that consists of three distinct persons, inseparable', 'one-essence') + ' is how he defines God. To a church in November 2026 he said the Bible')
@@ -296,6 +296,8 @@ P('A Christian should not tell a Muslim that he respects his religion, and it is
 Q(S('1 Corinthians', 1, 20, 25))
 P('At Athens he told idolaters that God ' + sq('commands all men everywhere to repent', 'Acts', 17, 30) + '. He came to Corinth not with ' + sq('persuasive words of human wisdom', '1 Corinthians', 2, 4) + ', so that their faith ' + sq('would not be in wisdom of men, but in power of God', '1 Corinthians', 2, 5) + '. '
   'A man argued out of Islam by GodLogic\'s logic, who has learned that a God who chooses is satanic and a God who sends calamity cannot be trusted, has not been brought to the gospel. He has been given one more wall between him and Yehvah.')
+P('He says he would tell a Muslim, ' + il('you probably are a good person having this conversation. You\'re a cool dude, cool girl. But you\'re not in line with Islam. Islam is a hate religion and it\'s evil and it\'s violent.', 'good-person') + ' '
+  'So the religion is evil, but the person is probably good. Joshua said, ' + sq('There is no one good except one, God', 'Mark', 10, 18) + '. And of Jews and Greeks alike it is written, ' + sq('There is none righteous, not even one', 'Romans', 3, 9, 10) + '.')
 
 H('XII', 'Conclusion')
 P('GodLogic is well named. He has a picture of what God must be like, and he tests Allah by it. God must leave the choice to us. God must never deceive. God must do no evil. God must not look like a man. Allah fails the test. But Yehvah fails the same test, for He hardens whom He wills, He puts a spirit of deception in the mouth of prophets, He creates bad, and He is a man of war. '
