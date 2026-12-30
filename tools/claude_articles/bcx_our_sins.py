@@ -38,7 +38,7 @@ H('III', '"The God Of Blood Magic And Animal Sacrifice"')
 P('They go further. The sacrifices themselves, they say, were for a false god who got into the Bible:')
 Q(say('T8', 'And yes, I am very confident in my stance that the God of blood magic and animal sacrifice and gold and gemstones and all of that.', words=('And yes, I am very confident', 'and gold and gemstones')))
 P('He goes on that this god ' + inl('T8', 'is not the real God or a benevolent entity') + '. This is blasphemy. Leviticus opens with, "Yehvah spoke to him from the tent of meeting saying" (Leviticus 1:1), and it is Yehvah who says of the blood, "I have given it to you upon the altar to atone upon your souls" (Leviticus 17:11). '
-  'Nor did Moses bring it in. "Yehvah looked to Abel and his offering" (Genesis 4:4), and He smelled the soothing aroma of Noah\'s (Genesis 8:21).')
+  'Nor did Moses bring it in. "Yehvah looked to Abel and his offering" (Genesis 4:4), and He smelled the soothing aroma of Noach\'s (Genesis 8:21).')
 P('For proof they say that the ritual ' + inl('T8', 'Does not work', words=('This ritual. Does not work',)) + ', because the men who refused to go into Canaan were not cleared by it, and died in the wilderness. But God never gave an offering for what those men did. He says so in the next chapter. For the one who sins unintentionally there is a sin offering, "and it shall be forgiven to him" (Numbers 15:28).')
 Q(S('Numbers 15:30-31'))
 P('It is true that the blood of animals could not finish the matter. The Scripture says why, and it is not that the sacrifices belonged to Baal:')

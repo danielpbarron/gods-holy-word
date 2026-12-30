@@ -5,7 +5,7 @@ from bcx import *
 SC = 'Simone Collins'
 
 Q(S('Hebrews 11:17-19', keep=['ἐν παραβολῇ']))
-P('God told Abraham to offer up his son, and Abraham took the knife to do it. The Scripture says that he did it by faith. Malcolm Collins, who teaches with his wife Simone on the podcast <i>Based Camp</i>, compares it with the news stories of parents who killed their children, and he says of the disgust that everyone feels at them,')
+P('God told Abraham to offer up his son, and Abraham took the knife to do it. The Scripture says that he did it by faith. Malcolm Collins, who teaches with his wife Simone on the podcast <i>Based Camp</i>, compares it with the news stories of parents who killed their children, and he says of the disgust that he is sure his hearers feel at them,')
 Q(say('T24', 'I\'m gonna argue that you should feel this for Abraham.', words='gonna argue that you should feel this for Abraham'))
 P('This article answers what they teach about Abraham and Isaac. ' + HOW)
 
@@ -73,7 +73,7 @@ P('They did not have faith at all. Faith is not the strength of a feeling. "The 
 Q(S('Deuteronomy 12:31', keep=[]))
 P('He hates it. When Judah did it, He said that they burned their sons and their daughters in the fire, "which I did not command, nor did it come up upon my heart" (Jeremiah 7:31). A man who hears a voice today that tells him to kill his child does not need to wonder who it is. God has told us how to test it:')
 Q(S('Isaiah 8:20', keep=[]))
-P('Even a prophet whose sign comes to pass is not to be heard, if he leads us away from what God commanded. "Yehvah your Gods is testing you to know if you love Yehvah your Gods in all your heart" (Deuteronomy 13:3). And Paul says that not even an angel out of heaven may bring us another word (Galatians 1:8). This is what protects a child, a word that is written down and does not change. Malcolm Collins would take it away and give us something else in its place, each person\'s own moral sense. But every one of those parents had a moral sense, and it told them that they were doing right.')
+P('Even a prophet whose sign comes to pass is not to be heard, if he leads us away from what God commanded. "Yehvah your Gods is testing you to know if you love Yehvah your Gods in all your heart" (Deuteronomy 13:3). And Paul says that not even an angel out of heaven may bring us another word (Galatians 1:8). This is what protects a child, a word that is written down and does not change. Malcolm Collins would take it away and give us something else in its place, each person\'s own moral sense. But those parents had a moral sense too, and it did not stop them.')
 P('And there is no command in this chapter for anyone else. God spoke to one man about his own son, and when the knife was in his hand God said to him, "Do not stretch out your hand against the lad." Whoever learns to kill a child from this chapter did not read to the end of it.')
 P('Did God have the right to ask for Isaac? Malcolm Collins thinks that if He did, then child sacrifice is not wrong, and God just ' + inl('T24', 'hasn\'t asked us to yet', words='t asked us to yet') + '. But God does not take what belongs to another. He gave Isaac to Abraham when Abraham and Sarah could not have a child, and every child is His. "I kill and I make alive" (Deuteronomy 32:39). Job lost ten children in one day, and he said, "Yehvah gave, and Yehvah has taken. Blessed be the name of Yehvah" (Job 1:21). What is wrong for us to take is His to ask for. See ' + A('lordkills', 'The Lord Kills') + '.')
 
