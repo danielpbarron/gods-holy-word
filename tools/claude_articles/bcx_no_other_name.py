@@ -79,7 +79,7 @@ P('"There is no distinction." No one goes to heaven for being good, Jew or Greek
 P('What does love for the Jews look like, then? Paul was one of them, and this is how he loved them:')
 Q(S('Romans 9:1-3'))
 Q(S('Romans 10:1-4', keep=['Christ brought the new covenant']))
-P('He said that they had zeal for God. He did not say that zeal was enough. He prayed for them to be saved, because they were not, and he told them so. Five times they beat him for it (2 Corinthians 11:24). To know that a man is perishing, and to tell him that he is right with God because he is a friend, is not love.')
+P('He said that they had zeal for God. He did not say that zeal was enough. He prayed for them to be saved, because they were not, and he told them so. Five times he received from the Jews "forty less one" (2 Corinthians 11:24). To know that a man is perishing, and to tell him that he is right with God because he is a friend, is not love.')
 
 H('VII', '"Jews Very Obviously Have God\'s Favor"')
 P('His other reason is that the Jews are doing well:')

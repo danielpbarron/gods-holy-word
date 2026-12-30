@@ -43,7 +43,7 @@ Q(S('Romans', 5, 19))
 P('One man, not a man and his mother. When a woman cried out that Mary was blessed for bearing Him, Jesus said, ' + sq('Yet indeed, blessed are those who hear the word of God and keep it!', 'Luke', 11, 27, 28, ref='Luke 11:28') + '. See ' + FS('jay-dyer', 'One Mediator, And Many More') + '.')
 
 H('VI', 'Conclusion')
-P('Robinson says rightly that Jesus is God, but he defends it with what the Scripture does not say. Jesus is God, and He has a God. He is not "one substance" with His Father in a God who may not be called Gods, what He is to His Father is for the Scripture to say and not for a man to suppose, and He is not God because a church has said so for two thousand years. "Let the God be true and every man a liar" (' + r('Romans', 3, 4) + ').')
+P('Robinson says rightly that Jesus is God, but he defends it with what the Scripture does not say. Jesus is God, and He has a God. He is not "one substance" with His Father in a God who may not be called Gods, what He is to His Father is for the Scripture to say and not for a man to suppose, and He is not God because a church has said so. "Let the God be true and every man a liar" (' + r('Romans', 3, 4) + ').')
 
 finish('calvin-robinson', 'Thus Says The Church: Father Calvin Robinson On The Fallen State', 'Thus Says The Church',
        'The False Teaching Of Calvin Robinson')

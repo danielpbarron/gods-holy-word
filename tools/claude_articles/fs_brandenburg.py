@@ -42,7 +42,7 @@ P('God\'s rule for an overseer is that he be "a one-woman man" (' + r('1 Timothy
 H('V', '"The Fathers Of The Church"')
 P('Asked where he got it that Jesus is God, Brandenburg says,')
 Q(fs('Well, uh, 2000 years of Christianity, uh, consistently and constantly attesting to the fact that Jesus is God based upon the witness of scripture.', 'Daniel Brandenburg'))
-P('He appeals to ' + fq('the constant witness of the fathers of the church') + ', says ' + fq('all Christians believe in the Trinity') + ', and tells Peterson his view is ' + fq('not coherent with Christian tradition for the last 2,000 years') + ' and ' + fq('contrary to scripture and tradition') + '. Jesus is God, but not because two thousand years of men have said so. The same fathers and the same tradition gave him Mary as the new Eve and a priesthood forbidden to marry. Jesus said of tradition,')
+P('He appeals to ' + fq('the constant witness of the fathers of the church') + ', says ' + fq('all Christians believe in the Trinity') + ', and tells Peterson his view is ' + fq('not coherent with Christian tradition for the last 2,000 years') + ' and ' + fq('contrary to scripture and tradition') + '. Jesus is God, but not because men have said so. The same fathers and the same tradition gave him Mary as the new Eve and a priesthood forbidden to marry. Jesus said of tradition,')
 Q(S('Mark', 7, 8, 9))
 P('The rule is ' + sq('not to think beyond what is written', '1 Corinthians', 4, 6) + '. See ' + A('earlychurchfathers', '"Early Church Fathers" were Catholic') + ' and ' + FS('calvin-robinson', 'Thus Says The Church') + '.')
 

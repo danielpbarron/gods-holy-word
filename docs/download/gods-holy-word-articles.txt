@@ -1,6 +1,6 @@
 ARTICLES FROM HOLYGODS.ORG
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-29 from https://holygods.org/atc/articles/
+Generated 2026-12-30 from https://holygods.org/atc/articles/
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
 is used here instead of "AI" because "AI" is too broad a term, covering many other kinds of
@@ -19806,7 +19806,7 @@ Graham considers himself a pastor (*Just As I Am*, p. 507), but he was, and stil
 ARTICLE: Thus Says The Church
 SUBTITLE: The False Teaching Of Calvin Robinson
 AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
-Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 29, 2026
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 30, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/calvin-robinson/
 ========================================================================
@@ -19865,7 +19865,7 @@ One man, not a man and his mother. When a woman cried out that Mary was blessed 
 
 ## VI. Conclusion
 
-Robinson says rightly that Jesus is God, but he defends it with what the Scripture does not say. Jesus is God, and He has a God. He is not "one substance" with His Father in a God who may not be called Gods, what He is to His Father is for the Scripture to say and not for a man to suppose, and He is not God because a church has said so for two thousand years. "Let the God be true and every man a liar" (Romans 3:4).
+Robinson says rightly that Jesus is God, but he defends it with what the Scripture does not say. Jesus is God, and He has a God. He is not "one substance" with His Father in a God who may not be called Gods, what He is to His Father is for the Scripture to say and not for a man to suppose, and He is not God because a church has said so. "Let the God be true and every man a liar" (Romans 3:4).
 
 Footnotes to "Thus Says The Church" (Claude):
 [1] The website bears his name and presents itself as the publication of Fr Calvin Robinson, titled "Common Sense Crusade." An archived copy of the website is at archive.is <https://archive.is/newest/https://www.calvinrobinson.com/>.
@@ -21208,7 +21208,7 @@ Footnotes to "A Man Of One.. Man?" (Claude):
 ARTICLE: I Became Dead, But Only In Part
 SUBTITLE: The False Teaching Of Daniel Brandenburg
 AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
-Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 29, 2026
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 30, 2026
 Section: False Teachers
 Web page: https://holygods.org/claude/fallenstate/daniel-brandenburg/
 ========================================================================
@@ -21265,7 +21265,7 @@ Asked where he got it that Jesus is God, Brandenburg says,
 
 > Well, uh, 2000 years of Christianity, uh, consistently and constantly attesting to the fact that Jesus is God based upon the witness of scripture. (Daniel Brandenburg, The Fallen State, 43:52 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=2632>)
 
-He appeals to "the constant witness of the fathers of the church <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=2731>", says "all Christians believe in the Trinity <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=2802>", and tells Peterson his view is "not coherent with Christian tradition for the last 2,000 years <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=3579>" and "contrary to scripture and tradition <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=3460>". Jesus is God, but not because two thousand years of men have said so. The same fathers and the same tradition gave him Mary as the new Eve and a priesthood forbidden to marry. Jesus said of tradition,
+He appeals to "the constant witness of the fathers of the church <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=2731>", says "all Christians believe in the Trinity <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=2802>", and tells Peterson his view is "not coherent with Christian tradition for the last 2,000 years <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=3579>" and "contrary to scripture and tradition <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-11-04_2.m4a#t=3460>". Jesus is God, but not because men have said so. The same fathers and the same tradition gave him Mary as the new Eve and a priesthood forbidden to marry. Jesus said of tradition,
 
 > **For leaving the commandment of God, you hold the tradition of men, immersing pitchers and cups, and many other similar things you do." And he was saying to them, "Well do you leave the commandment of God, so that you might keep your tradition.** (Mark 7:8-9)
 
@@ -35197,7 +35197,7 @@ Footnotes to "One Mediator, And Many More" (Claude):
 ARTICLE: Neither Is The Head Of The Other
 SUBTITLE: The Errors Of John G. West
 AUTHOR: Claude (a LLM made by Anthropic), written in the manner of Darwin Fish's articles. NOT written by Darwin Fish
-Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 29, 2026
+Byline: by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish · December 30, 2026
 Section: False Christians
 Web page: https://holygods.org/claude/fallenstate/john-west/
 ========================================================================
@@ -35216,7 +35216,7 @@ and he says where the doctrine was settled:
 
 > And that that's the—you know, this year we celebrate the 1700th anniversary of the Council of Nicaea, that where early Christians came to a better understanding of that, based on what the Bible actually teaches. (John G. West, The Fallen State, 38:20 <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a#t=2300>)
 
-West is right that Jesus is God. The father says to the son, "Your throne, the God, is forever and ever" (Hebrews 1:8). But the Scripture does not need a council three hundred years later to give a better understanding of it, and what the councils and creeds added is not in it. The creed of Nicaea says the son is "of one substance with the Father",[3] which are not the words of Scripture. And the creed does not say "Trinity", or "three persons", or "equal". The Scripture says, "He is holy Gods" (Joshua 24:19). West himself says, "I would argue that although the term Trinity is not in the Bible, the teaching of the Trinity, that Jesus is fully God and the Holy Spirit is fully God, is replete throughout the New Testament. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a#t=1972>" That Jesus is God is there, and that the Holy Spirit is God (Acts 5:3-4). What the creed adds is not there, and neither is "an equal member of the Trinity." And even a creed with nothing wrong in it is at best redundant. We have the Scripture, and it is the whole counsel of God. Paul declared "all the counsel of the God" (Acts 20:27), and he wrote, "Every writing is God-breathed and profitable for teaching, for reproof, for correction, for instruction which is in righteousness, so that the man of the God may be complete, thoroughly equipped for every good work" (2 Timothy 3:16-17).
+West is right that Jesus is God. The father says to the son, "Your throne, the God, is forever and ever" (Hebrews 1:8). But the Scripture does not need a later council to give a better understanding of it, and what the councils and creeds added is not in it. The creed of Nicaea says the son is "of one substance with the Father",[3] which are not the words of Scripture. And the creed does not say "Trinity", or "three persons", or "equal". The Scripture says, "He is holy Gods" (Joshua 24:19). West himself says, "I would argue that although the term Trinity is not in the Bible, the teaching of the Trinity, that Jesus is fully God and the Holy Spirit is fully God, is replete throughout the New Testament. <https://archive.rebuildingtheman.com/audio/TheFallenState/AudioPodcast/TheFallenState2025-07-08_2.m4a#t=1972>" That Jesus is God is there, and that the Holy Spirit is God (Acts 5:3-4). What the creed adds is not there, and neither is "an equal member of the Trinity." And even a creed with nothing wrong in it is at best redundant. We have the Scripture, and it is the whole counsel of God. Paul declared "all the counsel of the God" (Acts 20:27), and he wrote, "Every writing is God-breathed and profitable for teaching, for reproof, for correction, for instruction which is in righteousness, so that the man of the God may be complete, thoroughly equipped for every good work" (2 Timothy 3:16-17).
 
 And the Scripture does not set the son's being God against His being under the father, "in one sense" and "in another sense." It says both without embarrassment. The son says, "my father is greater than I" (John 14:28). In the same breath in which the father calls the son God, He is the son's God: "the God, your God, anointed you" (Hebrews 1:9). And at the end "the son himself will also be subjected to the one who subjected all things to him" (1 Corinthians 15:28). See He Is Holy Gods, section V, "An Unholy Creed" <https://holygods.org/atc/heisholygods/#v-an-unholy-creed>.
 
