@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-29 from https://holygods.org
+Generated 2026-12-30 from https://holygods.org
 File 4 of 6: Isaiah to Malachi, Claude's renderings
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -3007,7 +3007,7 @@ Footnotes to Isaiah 37 (Claude's rendering, not Darwin Fish's):
 [2] (Isaiah 37:16) 2 Kings 19:15 (Darwin) has “Yehvah, Gods of Israel inhabiting the cherubs”; Isaiah adds “of hosts.”
 [3] (Isaiah 37:20) 2 Kings 19:19 (Darwin) has “that you, Yehvah, are Gods, you only.”
 [4] (Isaiah 37:23) 2 Kings 19:22 (Darwin), “So, you have lifted your eyes high against Israel's holy one.”
-[5] (Isaiah 37:24) 2 Kings 19:23 (Darwin), “By the hand of your messengers you have reproached my lords.” Isaiah has “your servants.”
+[5] (Isaiah 37:24) 2 Kings 19:23 (Darwin), “By the hand of your messengers you have reproached my Lords.” Isaiah has “your servants.”
 [6] (Isaiah 37:27) וּשְׁדֵמָה (ushedêmâh) “and a field.” 2 Kings 19:26 has וּשְׁדֵפָה (ushedêphâh) “and blighted,” as Darwin, “and blighted before it's risen.”
 [7] (Isaiah 37:30) Written ואכול; read וְאִכְלוּ (ve'ikhlu). The written text has “and eat,” an infinitive, the read text “and eat,” plural.
 [8] (Isaiah 37:32) 2 Kings 19:31 (Darwin), “Zeal of Yehvah will do this.” Isaiah has “of hosts,” as do the read text of 2 Kings and many Hebrew manuscripts there.
