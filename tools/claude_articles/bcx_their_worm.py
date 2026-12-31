@@ -25,7 +25,7 @@ Q(say('T9', 'The same thing happens to you that happens to animals. You have the
       words=('The same thing happens to you', 'know this to deny this as a sin')))
 P('He begins to read at Ecclesiastes 3:18. Here is the passage, with the verse that comes before it:')
 Q(S('Ecclesiastes 3:17-21', keep=['So Darwin words this verse in God In The Feminine', 'So Darwin words this verse in Douay-Rheims']))
-P('Solomon says that a man dies as a beast dies, that both of them have breath, and that both go back to the dust. That is so. But right before he says it, he says that "the Gods will judge the righteous and the wicked." He does not say that the beasts will be. And he says that the spirit of man "ascends up." Malcolm Collins tells his listeners the opposite, and says that Solomon is the one who says it:')
+P('Solomon says a man dies as a beast dies, both of them have breath, and both go back to the dust. That is so. But right before he says it, he says that "the Gods will judge the righteous and the wicked." He does not say that the beasts will be. And he says that the spirit of man "ascends up." Malcolm Collins tells his listeners the opposite, and says that Solomon is the one who says it:')
 Q(say('T9', 'we’re told in Ecclesiastes very explicitly that if anyone tells you that an animal soul goes down and a human soul goes up, they are lying to you.',
       words=('told in Ecclesiastes very explicitly', 'they are lying to you')))
 P('Solomon ends the book this way:')
