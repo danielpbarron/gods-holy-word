@@ -91,8 +91,19 @@ P('Abraham would obey, <i>so that</i> Yehvah might bring upon him what He had sp
 Q(S('Hebrews 6:13-14', keep=[]))
 P('He did it "to show more abundantly to the heirs of the promise the unchangeableness of his counsel" (Hebrews 6:17). That oath comes from Genesis 22. God wanted us to look at this day on the mountain and to be encouraged by it (Hebrews 6:18).')
 
-H('VII', '"They Follow The Rules No Matter How Absurd"')
-P('Now test the reason that they give for the law. God is supposed to have seen that the Jews would obey any rule at all, however terrible, and so He gave them very many good ones. Is that the Israel that you find in the Bible? Moses was still on the mountain receiving the law when God said to him,')
+H('VII', 'God Will See For Himself The Lamb')
+P('What is the chapter about, then? Isaac asked the question that opens it up:')
+Q(S('Genesis 22:7-8', keep=['יִרְאֶה']))
+P('God provided a ram, and Abraham "offered him up for a burnt offering instead of his son" (Genesis 22:13). One died in the place of another. He called the place, "Yehvah will provide," and people went on saying, "In the mountain of Yehvah it will be provided" (Genesis 22:14). It was in the land of Moriah. On mount Moriah Solomon built the house of Yehvah (2 Chronicles 3:1), where the lambs were offered. And at Jerusalem another Father gave His Son, and did not spare Him:')
+Q(S('Romans 8:32', keep=[]))
+P('Paul is using the words of Genesis 22. Abraham received his son back "in a parable" (Hebrews 11:19), and the parable is about Christ. That is why God says there that all the nations will be blessed in Abraham\'s seed, "who is Christ" (Galatians 3:16). Paul says that the writing "preached the good news beforehand to Abraham" (Galatians 3:8).')
+P('Malcolm Collins says that the story is prophetic also. But he has it prophesy that Christians would be mistaken. They would think God wanted Abraham to offer Isaac, and in the same way they would think God gave His Son as a sacrifice for sin, and he says they are wrong both times:')
+Q(say('T24', 'And the reveal that, no, God is not a deity that is at all or in any way ever satiated from child sacrifices or human sacrifices.',
+      words=('And the the reveal that, no, God', 'from child sacrifices or human sacrifices')))
+P('This is where his reading of the chapter leads. If Abraham was wrong to give his son, then the Father was wrong to give His. But "Yehvah was pleased to crush him" and to make "his soul a guilt offering" (Isaiah 53:10), and "without shedding of blood there is no forgiveness" (Hebrews 9:22). Whoever is ashamed of the altar on Moriah will be ashamed of the cross. We have answered what they teach about it in <a href="../our-sins/">Without Shedding Of Blood There Is No Forgiveness</a>.')
+
+H('VIII', '"They Follow The Rules No Matter How Absurd"')
+P('Now test the reason that they give for the law of Moses. God is supposed to have seen that the Jews would obey any rule at all, however terrible, and so He gave them very many good ones. Is that the Israel that you find in the Bible? Moses was still on the mountain receiving the law when God said to him,')
 Q(S('Exodus 32:7-8', keep=[]))
 P('Stephen told the council of the Jews that their fathers were "stiff-necked," they were "always resisting the holy spirit," and they "received the law as ordinances of messengers, and you kept not" (Acts 7:51-53). God said by Jeremiah that they "walked in the counsels and in the stubbornness of their bad heart" (Jeremiah 7:24). In all of these the fault is that they did not obey, and not that they obeyed too much. Even Simone Collins sees it. ' + inl('T24', 'They keep breaking the rules', words='They keep breaking the rules, and then God is like') + ', she says. Her husband answers her,')
 Q(say('T24', 'Yes. But I think the Jews were given these rules because the Jews are a separate people with a separate way of living, and that\'s okay.', words=('But I think the Jews were given these', 'with a separate way of living')))
@@ -106,7 +117,7 @@ P('Malcolm Collins asks why there would be a new covenant ' + inl('T24', 'unless
 Q(S('Hebrews 8:8-10', keep=['αὐτοῖς']))
 P('God found fault "with them," because they did not continue in it. And look at what is new in the new covenant. God does not hand the rules back to us so that we can decide about them. He says that He will write His laws upon our hearts. It is a covenant that makes more men like Abraham.')
 
-H('VIII', '"He Never Talks Directly To Abraham Again"')
+H('IX', '"He Never Talks Directly To Abraham Again"')
 P('Malcolm Collins finds one more sign that God was displeased. He says God did not speak to Abraham Himself from then on, but through an intermediary:')
 Q(say('T24', 'After this, God\'s like, I\'m done with you. Like, he never talks directly to Abraham again. He always uses an intermediary, which I take is pretty important in a story where God was pretty close to a guy.',
       words=('done with you. Like, he he never', 'God was pretty close to a guy')))
@@ -116,7 +127,7 @@ P('It is true that Genesis does not write down any later word of God to Abraham.
 Q(S('Isaiah 41:8', keep=[]))
 P('His friend, and "forever" (2 Chronicles 20:7). Joshua tells us who His friends are: "You are my friends, if you do what I command you" (John 15:14).')
 
-H('IX', '"This Was The Beginning Of Your Fortune"')
+H('X', '"This Was The Beginning Of Your Fortune"')
 P('Before he comes to the mountain, Malcolm Collins speaks against the man who climbed it. ' + inl('T24', 'First of all, Abraham was not a good guy.') + ' Twice Abraham said that Sarah was his sister, and twice a king took her. Malcolm Collins says that this was a trick for getting rich:')
 Q(say('T24', 'He had a habit of pulling this trick where he would have his wife marry other men, then extorts things from them.', words='He had a habit of pulling this trick where he would have his wife'))
 P('Then, as though he were speaking to Abraham, he says, ' + inl('T24', 'This was the beginning of your fortune. You made your fortune doing this.', words='You made your fortune doing this') + ' The Scripture does not say that Abraham extorted anything from anyone, or that this is where his riches came from. He left Haran with "all of their possessions which they had gathered and the soul which they made in Haran" (Genesis 12:5), before he ever saw Egypt. He tells us why he said what he said:')
@@ -126,17 +137,6 @@ P('And what did God say about it? He came to Abimelech in a dream, and He did no
 Q(S('Genesis 20:7', keep=[]))
 P('The psalm says of Abraham, Isaac and Jacob that God "reproved kings for their sakes, \'Do not touch my anointed ones, and do no bad to my prophets\'" (Psalm 105:14-15). If anybody touches one of them with his tongue, he should be afraid.')
 P('Abraham was a sinner, as all men are. Paul calls him ungodly, and he says that he was justified by believing the one "who justifies the ungodly" (Romans 4:5). No one is good but God (Mark 10:18). But this gives no help to Malcolm Collins. The question is not whether Abraham was righteous in himself. It is whether he was right to believe God, and "it was accounted to him for righteousness" (Romans 4:3).')
-
-H('X', 'God Will See For Himself The Lamb')
-P('What is the chapter about, then? Isaac asked the question that opens it up:')
-Q(S('Genesis 22:7-8', keep=['יִרְאֶה']))
-P('God provided a ram, and Abraham "offered him up for a burnt offering instead of his son" (Genesis 22:13). One died in the place of another. He called the place, "Yehvah will provide," and people went on saying, "In the mountain of Yehvah it will be provided" (Genesis 22:14). It was in the land of Moriah. On mount Moriah Solomon built the house of Yehvah (2 Chronicles 3:1), where the lambs were offered. And at Jerusalem another Father gave His Son, and did not spare Him:')
-Q(S('Romans 8:32', keep=[]))
-P('Paul is using the words of Genesis 22. Abraham received his son back "in a parable" (Hebrews 11:19), and the parable is about Christ. That is why God says there that all the nations will be blessed in Abraham\'s seed, "who is Christ" (Galatians 3:16). Paul says that the writing "preached the good news beforehand to Abraham" (Galatians 3:8).')
-P('Malcolm Collins says that the story is prophetic also. But he has it prophesy that Christians would be mistaken. They would think God wanted Abraham to offer Isaac, and in the same way they would think God gave His Son as a sacrifice for sin, and he says they are wrong both times:')
-Q(say('T24', 'And the reveal that, no, God is not a deity that is at all or in any way ever satiated from child sacrifices or human sacrifices.',
-      words=('And the the reveal that, no, God', 'from child sacrifices or human sacrifices')))
-P('Here is where it all leads. If Abraham was wrong to give his son, then the Father was wrong to give His. But "Yehvah was pleased to crush him" and to make "his soul a guilt offering" (Isaiah 53:10), and "without shedding of blood there is no forgiveness" (Hebrews 9:22). Whoever is ashamed of the altar on Moriah will be ashamed of the cross. We have answered what they teach about it in <a href="../our-sins/">Without Shedding Of Blood There Is No Forgiveness</a>.')
 
 H('XI', '"I Have Ownership Of My Own Morality"')
 P('Under all of this there is something simple. They do not want to be told. This is what Malcolm Collins says that the Jews are missing:')
