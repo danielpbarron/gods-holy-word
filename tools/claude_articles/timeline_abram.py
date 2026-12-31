@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from timeline_article import *
 
 SLUG = 'abram-to-joshua'
-UPDATED = 'December 29, 2026'
+UPDATED = 'December 31, 2026'
 CALL, SONS, EGYPT, LAW, JOSHUA = ('#' + x for x in ('i-the-call-of-abram', 'ii-isaac-jacob-and-joseph', 'iii-egypt', 'iv-the-law-and-the-wilderness', 'v-joshua'))
 points = lambda *items: Q('<ul>' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>')
 YEARS = ['Year', 'What happened', 'Where']
@@ -192,20 +192,20 @@ Q(S('Psalm 105:24-25'))
 P('The king told the midwives to kill the sons, but they feared the Gods and let them live (Exodus 1:15-17). Then he commanded all his people to cast every son into the river (Exodus 1:22).')
 P('In Egypt Israel served other gods (Joshua 24:14; Ezekiel 20:7-8). Darwin counts those in Scripture who followed the Lord in the time from Abram to Moses:')
 Q(D('believers', 'iii-from-abram-to-moses', 'This gives us a grand total of only eight righteous men and seven godly women that are identified. This does not mean there were not others (Genesis 18:19), but as far as any documentation of godly people, Scripture records only a '
-    'few for a period of about 400 years (Galatians 3:17).'))
+    'few.'))
 SUB('D', 'The Four Hundred And Thirty Years')
-P('Paul says that the law came 430 years after the covenant that God had confirmed (Galatians 3:17, quoted at the top). In his footnote on Exodus 12:40 Darwin says that these are the same 430 years. He does not say there how the two go together, and '
-  'what follows here is Claude\'s own reading, not his.')
+P('Paul says that the law came 430 years after the covenant that God had confirmed (Galatians 3:17, quoted at the top). In his footnote on Exodus 12:40 Darwin says that these are the same 430 years, and in his articles he counts '
+  + DI('blog4', None, 'the 430 years Israel spent in Egypt') + '. Asked for this article whether they begin with Abraham or with Jacob in Egypt, he answered, "Jacob." The rest of this section is Claude\'s own reading, not his.')
 P('God gave Abram the promise when he was 75. By the years on this page the law came 645 years after that. But God gave the covenant to more than one:')
 Q(S('Psalm 105:8-10'))
 P('The last time that Genesis tells of God speaking to Jacob is the night on his way into Egypt (Genesis 46:2-4). From that year until the law are the 430 years.')
-P('Others begin the 430 years with the promise to Abram. Then 215 of them had passed when Jacob came into Egypt, Israel was there for the other 215, and every later year in this timeline would be 215 less. The old Greek translation of Exodus 12:40 has '
+P('Others begin the 430 years with the promise to Abram. Then 215 of them had passed when Jacob came into Egypt, and Israel was there for the other 215. The old Greek translation of Exodus 12:40 has '
   'both lands, "the land of Egypt and the land of Chanaan" (in Brenton\'s English). But the Hebrew says only Egypt, and God told Abram that his seed would serve and be afflicted for 400 years in a land not theirs (Genesis 15:13; Acts 7:6).')
 P('There is one thing that is hard to fit into 430 years. God said that they would return in the fourth generation (Genesis 15:16), and Darwin\'s footnote on Exodus 6:20 names the four: Levi, Kehath, Amram and Moses. Kehath was born before Jacob came into '
   'Egypt (Genesis 46:11). He lived 133 years, Amram lived 137 (Exodus 6:18, 20), and Moses was 80 (Exodus 7:7). Together that is 350 years. Also, the mother of Moses was Jochebed, a daughter of Levi, born to him in Egypt (Numbers 26:59). Levi died '
-  'about 94 years after he came there,' + own(
+  'about 94 years into the 430,' + own(
       'Jacob had served seven years when he took Leah, and Levi was her third son (' + passages.html('Genesis 29:20-34') + '). So Jacob was about 87 when Levi was born, and Levi was about 43 when Jacob came into Egypt at 130. Levi lived 137 years (' + r('Exodus', 6, 16) + ').') +
-  ' and Moses was born 350 years after it.')
+  ' and Moses was born 350 years into them.')
 P('Scripture does not say how these go together. It does say 430 years, and that is the count on this page.')
 SUB('E', 'The Burning Bush')
 P('The parents of Moses hid him three months by faith (Hebrews 11:23). Then he was set in the reeds in an ark, and the daughter of Pharaoh took him for her son (Exodus 2:3-10). At forty he fled to Midian (Acts 7:23-29). When another forty years were '
@@ -356,8 +356,8 @@ P('They did serve Him, all the days of Joshua and of the elders who outlived him
 # ------------------------------------------------------------------------------------------------------------ VI
 H('VI', 'What We Are Not Told')
 points('In what year God first appeared to Abram.',
-       'How the death of Terah goes with the years of Abram. Genesis says that Terah was 70 when he begot Abram, Nahor and Haran, and that he died in Haran at 205 (Genesis 11:26, 32). Darwin counts the birth of Abram at 70, and then Terah lived for 60 years '
-       'after Abram had left Haran. But Stephen joins Abram\'s coming into the land to the death of his father (Acts 7:4). If Terah was 130 when Abram was born, every year after it is 60 more.',
+       'How the death of Terah goes with the years of Abram. Genesis says that Terah was 70 when he begot Abram, Nahor and Haran, and that he died in Haran at 205 (Genesis 11:26, 32). So he lived for 60 years after Abram had left Haran at 75 (Genesis 12:4). '
+       'But Stephen says that God moved Abram to the land ' + sq('after the death of his father', 'Acts', 7, 4) + '. Some say because of this that Terah was 130 when Abram was born. Asked about it for this article, Darwin answered, "70."',
        'How old Isaac was when he was offered.',
        'Which Pharaohs these were. Genesis and Exodus do not name them.',
        'In what year the sons of Israel became slaves.',

@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-30 from https://holygods.org
+Generated 2026-12-31 from https://holygods.org
 File 5 of 6: Matthew to Romans, Darwin Fish's translation
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -8919,7 +8919,7 @@ Web page: https://holygods.org/acts/7/
 Acts 7:1 And the chief priest said, “Are these things so?”
 Acts 7:2 And he said, “Men, brethren, and fathers, listen. The God of the glory appeared to our father Abraham being in Mesopotamia[1] before he dwelt in Haran.[2]
 Acts 7:3 And he said to him, 'Go out from your land and your relatives and come to the land which I will show you.'
-Acts 7:4 Then, coming out of the land of the Chaldeans,[3] he dwelt in Haran. And then, with the death his father, he moved him to this land in which you now dwell.
+Acts 7:4 Then, coming out of the land of the Chaldeans,[3] he dwelt in Haran. And then, after the death of his father, he moved him to this land in which you now dwell.
 Acts 7:5 And he did not give him an inheritance in it, not even a judgment of foot.[4] And he promised to give it to him for a possession, and to his seed[5] after him, when he had no child.[6]
 Acts 7:6 And God spoke thus, that his seed[7] will be a stranger in a foreign land and they will enslave it and harm[8] 400 years.”
 
