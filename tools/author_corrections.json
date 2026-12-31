@@ -1416,5 +1416,18 @@
   {"book": "1-kings", "note": 354, "chapter": 1, "added": "<span class=\"he\" lang=\"he\" dir=\"rtl\">אֲדֹנֵינוּ</span> ('adonêynu) “our lords” - plural noun with plural pronominal suffix (our) with the singular verb “know.”", "date": "2026-12-30"},
   {"book": "1-kings", "note": 355, "chapter": 1, "added": "<span class=\"he\" lang=\"he\" dir=\"rtl\">אֲדֹנֵיכֶם</span> ('adonêykhem) “your lords'” - plural noun with plural pronominal suffix (your) in a singular context (David).", "date": "2026-12-30"},
   {"book": "2-kings", "note": 276, "chapter": 5, "added": "<span class=\"he\" lang=\"he\" dir=\"rtl\">אֲדֹנָיו</span> ('adonâyv) “his lords” - plural noun with singular pronominal suffix (his) in a singular context (Elisha).", "date": "2026-12-30"},
-  {"book": "acts", "chapter": 7, "verse": 4, "from": "with the death his father", "to": "after the death of his father", "date": "2026-12-31"}
+  {"book": "acts", "chapter": 7, "verse": 4, "from": "with the death his father", "to": "after the death of his father", "date": "2026-12-31"},
+  {"book": "judges", "chapter": 1, "verse": 6, "from": "pursued after him.", "to": "pursued after him and seized him.", "date": "2026-12-31"},
+  {"book": "1-samuel", "chapter": 12, "verse": 5, "from": "And he said,", "to": "And he said to them,", "date": "2026-12-31"},
+  {"book": "1-samuel", "chapter": 25, "verse": 40, "from": "David has sent us to take you", "to": "David has sent us to you to take you", "date": "2026-12-31"},
+  {"book": "1-samuel", "chapter": 30, "verse": 15, "from": "And David said,", "to": "And David said to him,", "date": "2026-12-31"},
+  {"book": "2-samuel", "chapter": 10, "verse": 3, "from": "because he sent comforters", "to": "because he sent to you comforters", "date": "2026-12-31"},
+  {"book": "2-samuel", "chapter": 13, "verse": 6, "from": "make a couple cakes", "to": "make before my eyes a couple cakes", "date": "2026-12-31"},
+  {"book": "2-samuel", "chapter": 19, "verse": 13, "from": "army leader before all the days", "to": "army leader before me all the days", "date": "2026-12-31"},
+  {"book": "2-samuel", "chapter": 22, "verse": 36, "from": "a shield of salvation", "to": "a shield of your salvation", "date": "2026-12-31"},
+  {"book": "2-samuel", "chapter": 22, "verse": 41, "from": "And you gave my enemies", "to": "And you gave to me my enemies", "date": "2026-12-31"},
+  {"book": "exodus", "chapter": 37, "verse": 25, "from": "and a cubit its height", "to": "and two cubits its height", "date": "2026-12-31"},
+  {"book": "1-samuel", "chapter": 12, "verse": 6, "from": "brought up our fathers", "to": "brought up your fathers", "date": "2026-12-31"},
+  {"book": "2-samuel", "chapter": 4, "verse": 11, "from": "killed Man of Shame in his house", "to": "killed a righteous man in his house", "date": "2026-12-31"},
+  {"book": "1-samuel", "chapter": 23, "verse": 1, "from": "the y are plundering", "to": "they are plundering", "date": "2026-12-31"}
 ]

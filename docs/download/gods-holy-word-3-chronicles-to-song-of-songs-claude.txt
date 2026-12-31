@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-29 from https://holygods.org
+Generated 2026-12-31 from https://holygods.org
 File 3 of 6: 1 Chronicles to Song of Songs, Claude's renderings
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -1812,7 +1812,7 @@ Web page: https://holygods.org/1-chronicles/19/
 
 1 Chronicles 19:1 And it was, after this, so Serpent king of the sons of Ammon died, and his son reigned in his place.[1]
 1 Chronicles 19:2 And David said, “I will deal kindly with Hanun son of Serpent, because his father dealt kindly with me.” And David sent messengers to comfort him concerning his father. And David's servants came into the land of the sons of Ammon, to Hanun, to comfort him.
-1 Chronicles 19:3 And the rulers of the sons of Ammon said to Hanun, “Does David honor your father in your eyes, because he sent comforters to you? Is it not for the sake of searching out and overturning and spying out the land that his servants have come to you?”
+1 Chronicles 19:3 And the rulers of the sons of Ammon said to Hanun, “Does David honor your father in your eyes, because he sent to you comforters? Is it not for the sake of searching out and overturning and spying out the land that his servants have come to you?”
 1 Chronicles 19:4 And Hanun took David's servants and shaved them, and cut off their garments in the middle unto their buttocks, and sent them away.
 1 Chronicles 19:5 And they went and told David about the men. And he sent to meet them, for the men were very humiliated. And the king said, “Stay in Jericho until your beard grows, then return.”
 
@@ -9159,7 +9159,7 @@ Psalms 18:33 [1] making my feet as deer,
     and he will cause me to stand upon my high places,
 Psalms 18:34 [1] teaching my hands for the battle,
     and my arms bent a bow of bronze.
-Psalms 18:35 [1] And you have given me the shield of your salvation,
+Psalms 18:35 [1] And you have given to me a shield of your salvation,
     and your right hand has supported me,
     and your humility has made me great.
 Psalms 18:36 [1] You enlarged my step under me,
