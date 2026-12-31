@@ -91,8 +91,8 @@ P('And it looks ahead to a greater rest: ' + sq('So then, there remains a sabbat
 # ------------------------------------------------------------------------------------------------------------ III
 H('III', 'Adam And His Woman, And The First Sin')
 how('', 'Scripture does not say how long they were in the garden. The sin, and the death of Abel after it, came before Adam was 130 years old (Genesis 4:25; 5:3).', 'Adam And His Woman, And The First Sin')
-P('On the sixth day ' + sq('Yehvah Gods formed the man, dust from the ground', 'Genesis', 2, 7) + '. He put him in a garden in Eden, brought the animals to him to be named, and built a woman from one of his ribs (Genesis 2:8, 19-22). There were no '
-  'people before them. Darwin says of the "one blood" in Acts 17:26, quoted at the top,')
+P('On the sixth day ' + sq('Yehvah Gods formed the man, dust from the ground', 'Genesis', 2, 7) + '. He put him in a garden in Eden, brought the animals to him to be named, and built a woman from one of his ribs (Genesis 2:8, 19-22). Every nation of '
+  'men comes from them. Darwin says of the "one blood" in Acts 17:26, quoted at the top,')
 Q(D('mcgee', 'iv-additions', 'This "one blood" is Adam, being the first man (1 Corinthians 15:45, 47).'))
 P('They could eat from every tree of the garden but one (Genesis 2:16-17). The tree of life was there too (Genesis 2:9).')
 Q(D('westminster', 'vi-false-covenant', 'Adam could have had eternal life simply by eating some fruit. All they would have had to do is eat from the tree of life (Genesis 2:9). But after the fall, the Lord prevented this.'))
