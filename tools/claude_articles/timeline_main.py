@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from timeline_article import *
 
 SLUG = MAIN
-UPDATED = 'December 29, 2026'
+UPDATED = 'December 31, 2026'
 P1, P2, P3, P4, P5, SUM = ('#' + x for x in ('i-from-creation-to-babel', 'ii-from-abram-to-joshua', 'iii-from-the-judges-to-christ', 'iv-from-christ-until-now', 'v-the-end',
                                              'vi-how-the-years-are-counted'))
 
@@ -202,13 +202,12 @@ P('That letter was given in the twentieth year of Artaxerxes (Nehemiah 2:1), som
 P('Darwin has written the sum out in his articles too. There he goes by the Hebrew text of Genesis 11, which has 130 years less. It goes from Arpachshad straight to Shelah. Luke has another father between them, Cainan (Luke 3:35-36), and in the footnotes of his translation Darwin adds the 130 years that the Greek '
   'translation of Genesis gives him (his footnote on ' + r('Genesis', 11, 12) + '). In one of those articles he goes on from Christ to our own time:')
 Q(D('blog4', None, 'And, if history has any accuracy to it (which it may not, Ecclesiastes 1:11), adding an additional 2000 solar years reveals the present creation has only existed for approximately 6100 years. This figure is a far cry from millions of years!'))
-P('He says "approximately," and besides the years between Cyrus and Nehemiah there are four places where the count could move:')
+P('He says "approximately," and besides the years between Cyrus and Nehemiah there are two places where the count could move:')
 Q('<ul><li>The Greek translation also makes Arpachshad 135 years old when his son was born, where the Hebrew has 35. If the Greek is right in this too, every year after it is a hundred more (the same footnote).</li>'
-  '<li>The sum counts the birth of Abram from the year when Terah was 70 (Genesis 11:26). Terah died in Haran at 205 (Genesis 11:32), and Stephen joins Abram\'s coming into the land to the death of his father (Acts 7:4). Abram was 75 when he left Haran '
-  '(Genesis 12:4). If Terah had died by then, he was 130 when Abram was born, and every year after it is 60 more.</li>'
-  '<li>The sum counts the 430 years from the day Jacob came into Egypt, as Exodus does (Exodus 12:40-41). Paul says that the law came 430 years after the covenant that God had confirmed (Galatians 3:17). Those who begin the 430 years with the promise to Abram have 215 years less here, and every year '
-  'after it is 215 less' + (' (' + part('abram-to-joshua', 'From Abram To Joshua') + ' has more on this)' if exists('abram-to-joshua') else '') + '.</li>'
   '<li>The sum counts the seventy years of Babylon from the end of the kings. If they are counted from the first year of Nebuchadnezzar, when God said that the nations would serve him seventy years (Jeremiah 25:1, 11), every year after them is about eighteen less.</li></ul>')
+P('At two other places some count differently. Some begin the 430 years with the promise to Abram, because Paul says that the law came 430 years after the covenant that God had confirmed (Galatians 3:17). And some say that Terah was 130 when Abram was born, because Abram left Haran at 75 (Genesis 12:4), '
+  'Terah died there at 205 (Genesis 11:32), and Stephen says that God moved Abram to the land ' + sq('after the death of his father', 'Acts', 7, 4) + '. Asked about the two for this article, Darwin answered, "Jacob" and "70." So in the sum the 430 years begin when Jacob comes into Egypt, as Exodus counts them (Exodus 12:40-41), and Terah was 70 '
+  'when Abram was born, as Genesis says (Genesis 11:26).' + (' There is more on both in ' + part('abram-to-joshua', 'From Abram To Joshua') + '.' if exists('abram-to-joshua') else ''))
 
 # ------------------------------------------------------------------------------------------------------------ VII
 H('VII', 'Where Scripture Tells It Again')

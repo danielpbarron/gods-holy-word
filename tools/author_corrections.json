@@ -1415,5 +1415,6 @@
   {"book": "genesis", "note": 1377, "chapter": 42, "added": "<span class=\"he\" lang=\"he\" dir=\"rtl\">אֲדֹנֵי</span> ('adonêy) “lords” - plural noun with the singular “man” and the singular verb “said.”", "date": "2026-12-30"},
   {"book": "1-kings", "note": 354, "chapter": 1, "added": "<span class=\"he\" lang=\"he\" dir=\"rtl\">אֲדֹנֵינוּ</span> ('adonêynu) “our lords” - plural noun with plural pronominal suffix (our) with the singular verb “know.”", "date": "2026-12-30"},
   {"book": "1-kings", "note": 355, "chapter": 1, "added": "<span class=\"he\" lang=\"he\" dir=\"rtl\">אֲדֹנֵיכֶם</span> ('adonêykhem) “your lords'” - plural noun with plural pronominal suffix (your) in a singular context (David).", "date": "2026-12-30"},
-  {"book": "2-kings", "note": 276, "chapter": 5, "added": "<span class=\"he\" lang=\"he\" dir=\"rtl\">אֲדֹנָיו</span> ('adonâyv) “his lords” - plural noun with singular pronominal suffix (his) in a singular context (Elisha).", "date": "2026-12-30"}
+  {"book": "2-kings", "note": 276, "chapter": 5, "added": "<span class=\"he\" lang=\"he\" dir=\"rtl\">אֲדֹנָיו</span> ('adonâyv) “his lords” - plural noun with singular pronominal suffix (his) in a singular context (Elisha).", "date": "2026-12-30"},
+  {"book": "acts", "chapter": 7, "verse": 4, "from": "with the death his father", "to": "after the death of his father", "date": "2026-12-31"}
 ]
