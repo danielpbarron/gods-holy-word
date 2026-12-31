@@ -15,7 +15,7 @@ Q(say('T10', 'I say all this believing still that Jews have a divine mandate tha
 P('Did they do wrong, then, to refuse the Messiah whom God sent to them? He says that they did not:')
 Q(say('T10', 'And here I will note that the majority of Jewish people not accepting the Messiah, I do not think was a mistake that God made or something I actually think they are not supposed to.',
       words=('the majority of Jewish people not accepting', 'I actually think they are not supposed to')))
-P('So no one should preach Christ to them: ' + inl('T10', 'I don’t think that they should be targeted for conversions', words='think that they should be targeted for conversions') + '. This is one part of what the Collinses teach about other religions, which is answered in <a href="../one-way/">No One Comes To The Father Except Through Me</a>. The Jews need an article of their own, because God did make a covenant with them, and He did choose them, and many people who would never say this about any other religion do say it about theirs.')
+P('So no one should preach Christ to them: ' + inl('T10', 'I don’t think that they should be targeted for conversions', words='think that they should be targeted for conversions') + '. This is one part of what the Collinses teach about other religions, which is answered in <a href="../one-way/">No One Comes To The Father Except Through Me</a>. The Jews need an article of their own, because God did make a covenant with them, and He did choose them, and many people who would not say this about any other religion do say it about theirs.')
 
 H('II', 'To The Lost Sheep Of The House Of Israel')
 P('Whom did Christ come to? He told a woman of Canaan,')
@@ -57,7 +57,7 @@ Q(S('John 5:45-47', keep=['Yes indeed, every time']))
 P('And how will he keep it? The covenant has sacrifices in it. "For it is the blood that atones in the soul," Moses wrote (Leviticus 17:11), and it could be offered in one place only (Deuteronomy 12:13-14). There has been no altar there for a very long time. Malcolm Collins sees this, and he passes over it:')
 Q(say('T10', 'The destruction of the temple makes it harder. Judaism has to reform. It’s the way it relates to God after that. But I think that all of that’s actually okay.',
       words=('The destruction of the temple makes it harder', 'actually okay')))
-P('It does not make it harder. It makes it impossible. God took away the only place where the sins of Israel could be covered, and He had already sent the one sacrifice that takes them away. "By his stripe we are healed," Isaiah told Israel (Isaiah 53:5). See <a href="../our-sins/">Without Shedding Of Blood There Is No Forgiveness</a>.')
+P('It does not make it harder. It takes the offerings away. God took away the place where He had told Israel to bring them, and He had already sent the one sacrifice that takes sins away. "By his stripe we are healed," Isaiah told Israel (Isaiah 53:5). See <a href="../our-sins/">Without Shedding Of Blood There Is No Forgiveness</a>.')
 
 H('V', 'We Have Father Abraham')
 P('The Jews of that day thought much as Malcolm Collins does. They were the children of Abraham, and they had a covenant. John the Immerser met them at the river with this:')
@@ -99,7 +99,7 @@ Q(S('Joshua 24:2', keep=["Terah's grandson, Laban"]))
 P('"They served other gods." Abraham did not find God. God found Abraham. And when his children were slaves in Egypt and God came to bring them out, what was their religion? "Each of you, throw away the detestable things of his eyes, and do not defile yourselves with the idols of Egypt," He told them, "But they rebelled against me" (Ezekiel 20:7-8). They had just seen the sea divided when they made a calf and said that it had brought them out (Exodus 32:4). Moses told them plainly why they had been chosen, and why they had not:')
 Q(S('Deuteronomy 7:7-8'))
 Q(S('Deuteronomy 9:6'))
-P('God chose them because He loved them and had sworn to their fathers. If you ask why He loved them, there is no reason in them to be found, and He meant it to be so, "that the purpose of the God according to election might remain, not from works, but from the one who calls" (Romans 9:11). It was not random, and it was not a reward. It is called grace, and it is the only way that anyone was ever chosen.')
+P('God chose them because He loved them and had sworn to their fathers. If you ask why He loved them, there is no reason in them to be found, and He meant it to be so, "that the purpose of the God according to election might remain, not from works, but from the one who calls" (Romans 9:11). It was not random, and it was not a reward. It is called grace. "So then, also in the now time has a remnant been according to election of grace" (Romans 11:5).')
 P('This is also why no one can say that a Jew is safe because his fathers were chosen. The same God who chose Jacob did not choose Esau, and Esau was a son of Abraham and Isaac too (Romans 9:6-13).')
 
 H('IX', '"They Are Not Supposed To"')
@@ -136,7 +136,7 @@ Q(S('Galatians 3:24-26', keep=['παιδαγωγὸς']))
 P('The law was a tutor to bring the Jews to Christ (see ' + AS('lawofgod', 'i-what-purpose-then-does-the-law-serve', 'The Law Of God') + '). So Malcolm Collins has it wrong twice. He despises the law that God gave them, and then he tells them to stay under it, when it was given to lead them to the one who can save them. He says that his own covenant is better: ' + inl('T10', 'I do think it’s superior, but that doesn’t mean that Jews aren’t right with God', words=('I think this system is superior', 'right with God')) + '. If a man believed that he had something better from God, and he liked the Jews as he says that he does, he would want them to have it.')
 
 H('XII', 'Conclusion')
-P('There were never two ways, one for the Jew and another for the rest of us. Christ "made both one, and broke down the middle wall of the partition," so that He might "reconcile both in one body to the God through the cross" (Ephesians 2:14, 16). "Because through him we both have the access in one spirit to the father" (Ephesians 2:18). Zechariah wrote of the day when Israel will see it:')
+P('There are not two ways, one for the Jew and another for the rest of us. Christ "made both one, and broke down the middle wall of the partition," so that He might "reconcile both in one body to the God through the cross" (Ephesians 2:14, 16). "Because through him we both have the access in one spirit to the father" (Ephesians 2:18). Zechariah wrote of the day when Israel will see it:')
 Q(S('Zechariah 12:10', keep=['“They shall look to me whom they pierced”']))
 P('If you are a Jew, this is your Messiah, and He came to you first. "For the promise is to you and to your children and to all who are afar off, as many as the Lord our God might call" (Acts 2:39). See ' + A('whatmustido', 'What Must I Do To Be Saved?'))
 

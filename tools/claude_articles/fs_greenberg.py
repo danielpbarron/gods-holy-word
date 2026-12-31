@@ -40,7 +40,7 @@ P(sq('He who does not honor the son does not honor the father who sent him', 'Jo
 H('V', '"Naturally Sons And Daughters Of God"')
 P('Greenberg says,')
 Q(fs('So I believe that we are naturally sons and daughters of God.', 'Arik Greenberg'))
-P('and he appeals to Romans 8. But Romans 8 says who the sons are: ' + sq('For as many as are led by God\'s spirit, these are sons of God', 'Romans', 8, 14, 16) + '. They received ' + sq('a spirit of adoption', 'Romans', 8, 14, 16) + ', which is not what a man has by being born. ' + sq('For you are all sons of God through the faith in Christ Joshua', 'Galatians', 3, 26) + '. And John, with whom Greenberg does not agree, only wrote down what Jesus said: ' + sq('You are of the devil father', 'John', 8, 44) + '. Greenberg even says of Hitler that ' + fq('he therefore had to have good within him') + '. But ' + sq('There is none who does kindness. There is not even one', 'Romans', 3, 10, 12) + '.')
+P('and he appeals to Romans 8. But Romans 8 says who the sons are: ' + sq('For as many as are led by God\'s spirit, these are sons of God', 'Romans', 8, 14) + '. They received ' + sq('a spirit of adoption', 'Romans', 8, 15) + ', which is not what a man has by being born. ' + sq('For you are all sons of God through the faith in Christ Joshua', 'Galatians', 3, 26) + '. And John, with whom Greenberg does not agree, only wrote down what Jesus said: ' + sq('You are of the devil father', 'John', 8, 44) + '. Greenberg even says of Hitler that ' + fq('he therefore had to have good within him') + '. But ' + sq('There is none who does kindness. There is not even one', 'Romans', 3, 10, 12) + '.')
 
 H('VI', '"By Being A Good Person"')
 P('Asked how a man returns to the Father, Greenberg says,')

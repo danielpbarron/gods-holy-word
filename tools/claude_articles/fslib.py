@@ -176,7 +176,8 @@ def sq(phrase, book, ch, v1, v2=None, ref=None):
     """An inline quotation of Scripture, checked against the text: "phrase" (ref)."""
     # A sentence-ending period inside a closing quote mark may be left out, since the period follows the citation.
     txt = plain(book, ch, v1, v2); txt2 = re.sub(r'[.,;:](?=[\u2019\u201d\'"])', '', txt)
-    if phrase.replace('...', '').strip() and not all(p.strip() in txt or p.strip() in txt2 for p in phrase.split('...')):
+    parts = re.split(r'\.\.\.|\. \. \.', phrase)      # our cut inside one verse: ". . ." (Daniel 2026-12-31), or "..."
+    if ''.join(parts).strip() and not all(p.strip() in txt or p.strip() in txt2 for p in parts):
         raise ValueError(f'not in {book} {ch}:{v1}: {phrase} | ' + plain(book, ch, v1, v2))
     return f'"{phrase}" ({r(book, ch, v1, ref or (f"{book} {ch}:{v1}" + (f"-{v2}" if v2 and v2 != v1 else "")))})'
 
