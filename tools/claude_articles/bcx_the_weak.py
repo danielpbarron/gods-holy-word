@@ -69,7 +69,7 @@ Q(say('T2', 'The vast majority of us are destined for the mousetraps he set up. 
       words=('The vast majority of us are destined', 'all of us little mice to him')))
 P('Joshua also said what we are to Him, and He used small animals to say it:')
 Q(S('Matthew 10:29-31', keep=[]))
-P('It is true that many are on the way to destruction. "Wide is the gate and broad is the way that leads to the destruction, and many are the ones entering through it" (Matthew 7:13). It is true that God determined it. But He is not surprised when somebody understands Him. No one understands because he is a remarkable mouse. "To you it has been given to know the mysteries of the kingdom of the heavens" (Matthew 13:11). "For who makes you differ? And what do you have which you did not receive?" (1 Corinthians 4:7).')
+P('It is true that many are on the way to destruction. "Wide is the gate and broad is the way that leads to the destruction, and many are the ones entering through it" (Matthew 7:13). It is true that God determined it. But no one understands because he is a remarkable mouse. "To you it has been given to know the mysteries of the kingdom of the heavens" (Matthew 13:11). "For who makes you differ? And what do you have which you did not receive?" (1 Corinthians 4:7).')
 P('And He does not look on the perishing as a housekeeper looks on vermin. He went out after them:')
 Q(S('Luke 15:4-7', keep=[]))
 P('Malcolm Collins says of the people who are dying out,')

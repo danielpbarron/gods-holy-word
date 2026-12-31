@@ -35,7 +35,7 @@ P('The man who eats, eats to the Lord, "for he gives thanks to the God." Paul do
 AVOID = own('The show\'s transcript has "no in act Avoid of industry." In the recording he says, "no, an act devoid of industry."')
 Q(say('abortion', 'Can you do an act, which is primarily for your own pleasure for the glory of God. And the answer here is just no, an act devoid of industry cannot be for the glory of God.' + AVOID,
       words=('Can you do an act, which is', 'cannot be for the glory of God')))
-P('Paul says, "Whether, then, you <i>eat or drink</i>" (italics added).')
+P('Paul says, "Whether, then, you <i>eat or drink</i>" (1 Corinthians 10:31, italics added).')
 P('And what is the sin in the other verse? It is to do what one believes that God forbids. "But, the one who doubts, if he eats, has been condemned, because it\'s not from faith" (Romans 14:23). The meat was clean, and the man sinned anyway, because he thought that it was unclean and he ate it. "Happy is the one who does not judge himself in what he approves" (Romans 14:22). Malcolm Collins says that wine is a sin, and he drinks it. Of all the people at the table he is the one whom this verse condemns.')
 P('He is also wrong about whom sin is against. He says of the sins in the Bible,')
 Q(say('cross', 'They are sins against yourself. They are things that make your own life worse, and they are God just giving you advice.', words=('They are sins against yourself', 'they are God just giving you advice')))
