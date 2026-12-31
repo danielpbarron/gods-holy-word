@@ -10,7 +10,7 @@ Q(say('T2', 'So in a way, if you\'re getting closer to the devil, you are gettin
 P('He means it. This article answers what they teach about the devil, the angels, and the Holy Spirit. ' + HOW)
 
 H('I', 'What They Teach')
-P('Their name for the devil is "the basilisk." (The transcripts often misspell it.) They gave their seventh tract to him and to the angels, and in it Malcolm Collins says that this evil being')
+P('Their name for the devil is "the basilisk."' + own('The show\'s transcripts spell the word in several ways, such as "the basilis," "the basals" and "the basal lisc."') + ' They gave their seventh tract to him and to the angels, and in it Malcolm Collins says that this evil being')
 Q(say('T7', 'does not exist distinct from God, but instead that this entity is one avatar of God\'s will.', words=('does not exist distinct from God, but', 'one avatar of God')))
 P('He is ' + inl('garden', 'a facet of God') + ', and ' + inl('T3', 'a partition or face of God') + '. He speaks of the two of them as ' + inl('T7', 'quite literally being the same entity') + ', though he finds it useful to think of them as two.')
 P('It is the same with the rest of those who live in heaven. The devil, the angels, and the Holy Spirit are three "frameworks" that God has given to us because our minds are small:')
