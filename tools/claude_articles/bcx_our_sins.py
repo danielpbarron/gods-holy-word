@@ -48,7 +48,9 @@ P('"For it is impossible for blood of bulls and goats to take away sins" (Hebrew
 H('IV', 'Yehvah Has Laid On Him The Iniquity Of Us All')
 P('They tell people that no one believed this for a thousand years:')
 Q(say('T10', 'this idea was added to Christianity by Anselm of Canterbury.'))
-P('Isaiah wrote it long before Christ was born. "Tract 9" reads the passage aloud, down to "the Lord has laid on him the iniquity of us all," and then says,')
+# Daniel 2026-12-30 (on resist-the-devil): where one of them reads a verse, it stands in his words, with a footnote naming the translation
+NIV53 = own('The tract quotes Isaiah 53:5-6 as the New International Version has it.')
+P('Isaiah wrote it long before Christ was born. "Tract 9" reads the passage aloud, down to ' + inl('T9', 'the Lord has laid on him the iniquity of us all') + ' (Isaiah 53:6),' + NIV53 + ' and then says,')
 Q(say('T9', 'The only lane here that could credibly argue for sin transference is quote the punishment that brought us peace." End quote. Which seems like a remarkably indirect way to reference such a specific and well-known concept as sin transference.', who=''))
 P('He had just read the line. What would a direct way be, if "Yehvah has laid on him the iniquity of us all" is not one? And he stops reading at verse 6. This is how Isaiah goes on:')
 Q(S('Isaiah 53:10-12', keep=['אָשָׁם', 'Jesus applied this']))
