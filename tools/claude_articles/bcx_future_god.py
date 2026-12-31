@@ -131,7 +131,7 @@ Q(S('Jeremiah 16:20'))
 P('Israel did the same as this: "They sacrificed to the demons, not God. Gods, they did not know them. New ones from near they came" (Deuteronomy 32:17). This God is newer than any of those, since he has not come at all.')
 P('And whose glory is it? Winwood Reade, whose book they have added to their Bible, wrote of the man to come,')
 Q(say('T6', 'Man will then be perfect. He will be a creator. He will therefore be what the vulgar worship as a god.', who='Winwood Reade, read by Malcolm Collins'))
-P('This was promised to man once before. The serpent said to the woman, "you will be like Gods" (Genesis 3:5). God says, "And my glory I will not give to another" (Isaiah 42:8), and, "Cursed is the man who trusts in man" (Jeremiah 17:5).')
+P('This was promised before. The serpent said to the woman, "you will be like Gods" (Genesis 3:5). God says, "And my glory I will not give to another" (Isaiah 42:8), and, "Cursed is the man who trusts in man" (Jeremiah 17:5).')
 
 H('IX', 'Conclusion')
 P('Malcolm Collins once said of the two of them, ' + inl('disgust', 'we call ourselves atheists, but we believe in God') + '. The first half is true. The God who made the heavens and the earth is not the God they believe in, and a God who comes from man is no God. Paul described such men: "Professing to be wise, they became foolish" (Romans 1:22).')

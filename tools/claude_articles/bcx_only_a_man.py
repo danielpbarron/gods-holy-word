@@ -86,7 +86,7 @@ P('The cartoon tells the children that only John says such things, because he wr
 Q(say('cartoon', 'If Jesus was literally God, that seems like a pretty important thing to mention, yet it’s just not in most of the stories.', who=''))
 P('It is in all of them.')
 P('<b>Matthew</b> says that His name is "The God is with us" (Matthew 1:23). He records Joshua saying, "The Lord your God you shall worship and him only shall you serve" (Matthew 4:10), and then he records men worshiping Joshua, over and over: the wise men (Matthew 2:11), the disciples in the boat, who said, "Truly, you are the son of God!" (Matthew 14:33), and the eleven after He rose (Matthew 28:17). '
-  'He never told one of them to stop.')
+  'In none of these places does He tell them to stop.')
 P('<b>Mark</b> begins, "The beginning of the good news of Joshua Christ, son of God" (Mark 1:1). Then he quotes Isaiah, "prepare the way of the Lord" (Mark 1:3). In Isaiah it is "the way of Yehvah" and "a highway for our Gods" (Isaiah 40:3), and the One who came on that way was Joshua. '
   'In the next chapter He forgives a man\'s sins, and the scribes ask, "Who is able to forgive sins except God alone?" (Mark 2:7). They were right about that.')
 P('<b>Luke</b> tells of the man whom Joshua set free from the demons and sent home:')
@@ -106,7 +106,7 @@ P('They have some true things to say here. Joshua prayed to His Father. He said,
 P('But they go wrong in what they put in its place. From "greater than I" they conclude,')
 Q(web(T31[0], 'clearly, it says that Jesus is lesser than God in some way at least. And so he said, so that means he was a man.', MC + T31[1], words=('clearly, it says that Jesus is lesser than God', 'so that means he was a man')))
 P('A son is less than his father, and he is still what his father is. The Father Himself calls the Son God: "But to the son, \'Your throne, the God, is forever and ever\'" (Hebrews 1:8). He was "existing in God\'s form," and "considered it not a robbery to be equal to God" (Philippians 2:6).')
-P('They also say that if He is God there are many gods, which the Old Testament forbids. It forbids other gods. It never says that God is only one person. "He is holy Gods" (Joshua 24:19), and He said, "Let <i>us</i> make man in our image" (Genesis 1:26, italics added). See ' + A('heisholygods', 'He Is Holy Gods') + ' and ' + AS('lordisaman', 'iii-distinctions-between-the-father-and-the-son', 'The Lord Is A Man') + '.')
+P('They also say that if He is God there are many gods, which the Old Testament forbids. It forbids other gods. It does not say that God is only one person. "He is holy Gods" (Joshua 24:19), and He said, "Let <i>us</i> make man in our image" (Genesis 1:26, italics added). See ' + A('heisholygods', 'He Is Holy Gods') + ' and ' + AS('lordisaman', 'iii-distinctions-between-the-father-and-the-son', 'The Lord Is A Man') + '.')
 
 H('VIII', '"At The Same Scale As Jesus"')
 P('Once He is only a man, He can be put on a list with other men. In "Tract 1" Malcolm Collins says of the Protestant reformers,')

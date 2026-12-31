@@ -24,13 +24,13 @@ H('II', '"It\'s Never Sent To God"')
 P('Their main argument is from the scapegoat of Leviticus 16. The Hebrew word there is <i>azazel</i>, which they take for the name of a demon:')
 Q(say('T8', 'the only place we find it happening is when the sin transference is being sent to Azazel. It\'s never sent to God. There is no sin transference ritual for God.',
       words=('the only place', 'transference ritual for God.')))
-P('It is all through Leviticus, and it is always for God. The first offering in the book, a burnt offering to Yehvah, begins this way:')
+P('It is all through Leviticus, and there it is for Yehvah. The first offering in the book, a burnt offering to Yehvah, begins this way:')
 Q(S('Leviticus 1:4', keep=['This indicates placing the sins']))
 P('"Tract 9" adds that ' + inl('T9', 'lambs are never used for sin transference in the Bible') + ', and so John could not have meant it when he called Joshua the lamb of God. But God told them what to do with a lamb:')
 Q(S('Leviticus 4:32-33'))
 P('"And the priest shall atone for him for his sin which he sinned. And it will be forgiven him" (Leviticus 4:35). A lamb, a sinner\'s hand on its head, its blood on the altar of Yehvah, and the sinner forgiven.')
-P('As for the scapegoat, it was never an offering to a demon. The two goats were one sin offering, "two bucks of the goats for a sin offering" (Leviticus 16:5), and Aaron stood them both "before Yehvah" (Leviticus 16:7). It was Yehvah who commanded it, "to atone for the sons of Israel from all their sins once a year" (Leviticus 16:34). '
-  'And in the very next chapter He forbids them to give anything to such demons: "And they shall not again sacrifice their sacrifices to the goats which they played the harlot after them" (Leviticus 17:7). The one goat died, and the other carried the sins away, where no one would see them again:')
+P('As for the scapegoat, it was not an offering to a demon. The two goats were one sin offering, "two bucks of the goats for a sin offering" (Leviticus 16:5), and Aaron stood them both "before Yehvah" (Leviticus 16:7). It was Yehvah who commanded it, "to atone for the sons of Israel from all their sins once a year" (Leviticus 16:34). '
+  'And in the very next chapter He forbids them to give anything to such demons: "And they shall not again sacrifice their sacrifices to the goats which they played the harlot after them" (Leviticus 17:7). The one goat died, and the other carried the sins away:')
 Q(S('Leviticus 16:21-22', keep=['מִּדְבָּר (midbârâh)']))
 P('"As far as the east is from the west, so far has he removed our transgressions from us" (Psalm 103:12).')
 
@@ -39,7 +39,7 @@ P('They go further. The sacrifices themselves, they say, were for a false god wh
 Q(say('T8', 'And yes, I am very confident in my stance that the God of blood magic and animal sacrifice and gold and gemstones and all of that.', words=('And yes, I am very confident', 'and gold and gemstones')))
 P('He goes on that this god ' + inl('T8', 'is not the real God or a benevolent entity') + '. This is blasphemy. Leviticus opens with, "Yehvah spoke to him from the tent of meeting saying" (Leviticus 1:1), and it is Yehvah who says of the blood, "I have given it to you upon the altar to atone upon your souls" (Leviticus 17:11). '
   'Nor did Moses bring it in. "Yehvah looked to Abel and his offering" (Genesis 4:4), and He smelled the soothing aroma of Noach\'s (Genesis 8:21).')
-P('For proof they say that the ritual ' + inl('T8', 'Does not work', words=('This ritual. Does not work',)) + ', because the men who refused to go into Canaan were not cleared by it, and died in the wilderness. But God never gave an offering for what those men did. He says so in the next chapter. For the one who sins unintentionally there is a sin offering, "and it shall be forgiven to him" (Numbers 15:28).')
+P('For proof they say that the ritual ' + inl('T8', 'Does not work', words=('This ritual. Does not work',)) + ', because the men who refused to go into Canaan were not cleared by it, and died in the wilderness. But there was no offering for what those men did. God says so in the next chapter. For the one who sins unintentionally there is a sin offering, "and it shall be forgiven to him" (Numbers 15:28).')
 Q(S('Numbers 15:30-31'))
 P('It is true that the blood of animals could not finish the matter. The Scripture says why, and it is not that the sacrifices belonged to Baal:')
 Q(S('Hebrews 10:1', keep=['εἰκόνα (eikona)']))
@@ -54,7 +54,7 @@ P('Isaiah wrote it long before Christ was born. "Tract 9" reads the passage alou
 Q(say('T9', 'The only lane here that could credibly argue for sin transference is quote the punishment that brought us peace." End quote. Which seems like a remarkably indirect way to reference such a specific and well-known concept as sin transference.', who=''))
 P('He had just read the line. What would a direct way be, if "Yehvah has laid on him the iniquity of us all" is not one? And he stops reading at verse 6. This is how Isaiah goes on:')
 Q(S('Isaiah 53:10-12', keep=['אָשָׁם', 'Jesus applied this']))
-P('"He bore the sin of many." The Hebrew word for "bore" here is the same one as in Leviticus 16:22, "the buck shall <i>carry</i> upon it all their iniquities" (italics added). Isaiah says of Christ exactly what Moses says of the goat. And if anyone asks whether Isaiah means Christ, a eunuch asked that question once, and Philip, "beginning from this writing, preached good news to him, the Joshua" (Acts 8:35).')
+P('"He bore the sin of many." The Hebrew word for "bore" here is the same one as in Leviticus 16:22, "the buck shall <i>carry</i> upon it all their iniquities" (italics added). Isaiah says of Christ exactly what Moses says of the goat. And if anyone asks whether Isaiah means Christ, a eunuch asked that question, and Philip, "beginning from this writing, preached good news to him, the Joshua" (Acts 8:35).')
 P('The apostles say it again. Peter says that He "himself bore up our sins in his body upon the tree" (1 Peter 2:24). Hebrews says that He was "offered once to bear sins of many" (Hebrews 9:28). And Paul,')
 Q(S('2 Corinthians 5:21'))
 P('Of that verse "Tract 9" says that ' + inl('T9', 'This could simply mean that the message was needed so that we might become righteous before God') + '. There is no message in the verse. There is One who did not know sin, whom God made sin for us. Darwin writes about this in ' + AS('justification', 'i-false-justification', 'False Justification') + '.')
