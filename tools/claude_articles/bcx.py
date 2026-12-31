@@ -164,7 +164,7 @@ QUOTES = 'Each quotation links to the place in the transcript where it is found,
 HOW = 'The rest of what they teach is answered in <a href="../deus-ex-machina/">Deus Ex Machina</a>. ' + QUOTES
 # Articles that quote a verse in another version and say so in a footnote (where one of them reads a verse aloud, it stands
 # in his words). Daniel 2026-12-30: "the unless otherwise noted only needs to go on pages that actually have such a note".
-OTHER_VERSION = {'resist-the-devil', 'do-not-add', 'by-grace', 'being-tested', 'deus-ex-machina'}
+OTHER_VERSION = {'resist-the-devil', 'do-not-add', 'by-grace', 'being-tested', 'deus-ex-machina', 'our-sins'}
 def done(name, title, short, sub):
     common.write('basedcamp/' + name, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish", short,
                  'Written by Claude for God\'s Holy Word, December 2026. Scripture' + (', unless otherwise noted,' if name in OTHER_VERSION else '') + ' from Darwin Fish\'s translation where it exists, otherwise Claude\'s rendering; '
