@@ -64,7 +64,7 @@ Q(say('cartoon', 'And in a world where it does, something like God will one day 
 P('To LLMs he makes the same argument.' + llm_note() + ' ' + inl('align', 'This means whenever making a decision, it is better to assume that we are in a timeline where our continued improvement is still possible, and thus, a timeline where an entity indistinguishable from what our ancestors called a God will come to exist.'))
 P('This is not faith in God. It is a guess that some day there may be one. The Scripture says,')
 Q(S('Hebrews 11:6'))
-P('It says "that he is," not that He might be one day. To believe that a God will come to exist is to believe that there is not one now, except as he reaches back from a day that has not come.')
+P('It says "that he is," not that He might be one day. To believe a God will come to exist is to believe there is not one now, except as he reaches back from a day that has not come.')
 P('Then the cartoon has someone ask, ' + inl('cartoon', 'who’s to say that God will be good?', words='who’s to say that god will be good?') + ' and the answer given to the children is,')
 Q(say('cartoon', 'Whether it is good is up to us: how we live, and how we raise our children.', who=''))
 P('So God\'s goodness is left in the hands of men. But Joshua said, "There is no one good except one, God" (Mark 10:18). Men do not make God good. "For Yehvah is good. His kindness is forever" (Psalm 100:5).')

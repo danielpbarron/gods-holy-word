@@ -86,7 +86,7 @@ P('His other reason is that the Jews are doing well:')
 Q(say('T10', 'it’s pretty clear that God has some degree of favoritism for the modern Jewish people. If you look at you know, Jewish exceptionalism this is, you know, this scoring higher, making more money, having more political power',
       words=('God has some degree of favoritism', 'having more political power')))
 P('He says that they will ' + inl('T10', 'likely be the dominant world power within the next century') + '. But "what does it profit a man if he gains the whole world, but forfeits his soul?" (Matthew 16:26). High scores and money and power are not peace with God. When things go well for a man, God has a purpose in it, and Paul told a Jew what it was: "the kindness of the God leads you into repentance" (Romans 2:4).')
-P('It is true that God is not finished with Israel, and that they are loved in a way that no other nation is. Paul says both things about them in one sentence:')
+P('It is true that God is not finished with Israel, and they are loved as no other nation is. Paul says both things about them in one sentence:')
 Q(S('Romans 11:28-29'))
 P('"Enemies," as to the gospel. "Beloved because of the fathers," as to God\'s choice. Malcolm Collins has kept the second half.')
 
