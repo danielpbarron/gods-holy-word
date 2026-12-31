@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-30 from https://holygods.org
+Generated 2026-12-31 from https://holygods.org
 File 1 of 6: Genesis to Deuteronomy, Darwin Fish's translation
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -6129,7 +6129,7 @@ Exodus 37:22 And their bulbs and their branches from it, all of it was of one ha
 Exodus 37:23 And he made its seven lamps and its snuffers and its fire-pans of pure gold.[9]
 Exodus 37:24 With a talent of pure gold he made it, and all its utensils.
 
-Exodus 37:25 And he made the incense altar[10] of acacia wood, a cubit its length, and a cubit its width, square, and a cubit its height. Its horns were from it.[11]
+Exodus 37:25 And he made the incense altar[10] of acacia wood, a cubit its length, and a cubit its width, square, and two cubits its height. Its horns were from it.[11]
 Exodus 37:26 And he overlaid it with pure gold, its top, and its walls[12] round about, and its horns. And he made for it a border of gold round about.
 Exodus 37:27 And two rings of gold he made for it, under its border upon its two sides, upon its two sides for the housings for the poles to carry it with them.
 Exodus 37:28 And he made the poles of acacia wood, and overlaid them with gold.

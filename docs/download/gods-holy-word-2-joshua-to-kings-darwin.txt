@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-30 from https://holygods.org
+Generated 2026-12-31 from https://holygods.org
 File 2 of 6: Joshua to 2 Kings, Darwin Fish's translation
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -1599,7 +1599,7 @@ Judges 1:3 And Judah said to Simeon his brother, “Go up with me in my lot,[2] 
 Judges 1:4 And Judah went up, and Yehvah gave the Canaanite and the Perizzite into their hand. And they struck them in Bezek, 10,000 men.
 
 Judges 1:5 And they found My Lord Bezek[3] in Bezek, and they fought against him and struck the Canaanite and the Perizzite.
-Judges 1:6 And My Lord Bezek fled, and they pursued after him. And they cut off thumbs[4] of his hands and his feet.
+Judges 1:6 And My Lord Bezek fled, and they pursued after him and seized him. And they cut off thumbs[4] of his hands and his feet.
 Judges 1:7 And My Lord Bezek said, “Seventy kings, thumbs of their hands and their feet cut off were gatherers under my table. Just as I have done, so Gods, he repaid to me.” And they brought him to Jerusalem, and he died there.
 
 Judges 1:8 And sons of Judah fought against Jerusalem and captured her, and struck her by a sword's mouth. And they set the city on fire.
@@ -3610,9 +3610,9 @@ Web page: https://holygods.org/1-samuel/12/
 1 Samuel 12:2 And now, behold, the king is walking before you, and I am old and grey-haired.[1] And look, my sons are with you. And I, I have walked before you from my youth unto this day.
 1 Samuel 12:3 Here I am. Testify against me in front of Yehvah and in front of his anointed. Whose ox have I taken, or whose donkey have I taken? And I have extorted[2] who? And I have crushed[3] who? And from whose hand have I taken a ransom[4] and hidden my eyes against him? So, I will return to you.”[5]
 1 Samuel 12:4 And they said, “You have not extorted us nor crushed us nor taken anything from a hand of a man.”
-1 Samuel 12:5 And he said, “Yehvah is witness against you, and his anointed is witness this day. For you have not found anything in my hand.” And they said,[6] “Witness.”
+1 Samuel 12:5 And he said to them, “Yehvah is witness against you, and his anointed is witness this day. For you have not found anything in my hand.” And they said,[6] “Witness.”
 
-1 Samuel 12:6 And Samuel said to the people, “Yehvah, who made[7] Moses and Aaron, and who brought up our fathers from the land of Egypt,
+1 Samuel 12:6 And Samuel said to the people, “Yehvah, who made[7] Moses and Aaron, and who brought up your fathers from the land of Egypt,
 1 Samuel 12:7 and now, stand, and let me judge you before Yehvah with all the righteousnesses of Yehvah that he did with you and your fathers.
 1 Samuel 12:8 When Jacob came in to Egypt and your fathers cried out to Yehvah, so Yehvah sent Moses and Aaron, and they brought your fathers out from Egypt and caused them to dwell in this place.
 1 Samuel 12:9 And they forgot Yehvah their Gods, and he sold them into Sisera's hand, leader of Hazor's army, and into Philistines' hand, and into king of Moab's hand; and they fought against them.
@@ -4291,7 +4291,7 @@ Footnotes to 1 Samuel 22 (Darwin Fish):
 === 1 Samuel 23 (Darwin Fish) ===
 Web page: https://holygods.org/1-samuel/23/
 
-1 Samuel 23:1 And they declared to David, saying, “Behold, Philistines are fighting against Keilah, and the y are plundering the threshing floors.”
+1 Samuel 23:1 And they declared to David, saying, “Behold, Philistines are fighting against Keilah, and they are plundering the threshing floors.”
 1 Samuel 23:2 And David asked in Yehvah, saying, “Should I go and strike against these Philistines?” And Yehvah said to David, “Go and strike against the Philistines, and you shall save Keilah.”
 1 Samuel 23:3 And David's men said to him, “Behold, we are afraid here in Judah, and how much more when we go to Keilah to Philistines' battlelines!”
 1 Samuel 23:4 And David once again asked in Yehvah, and Yehvah answered him and said, “Arise, go down to Keilah, for I will give Philistines in your hand.”
@@ -4431,7 +4431,7 @@ Web page: https://holygods.org/1-samuel/25/
 1 Samuel 25:38 And it was, after ten days, so Yehvah struck Fool, and he died.
 
 1 Samuel 25:39 And David heard that Fool died, and he said, “Blessed be Yehvah who has contended the case of my reproach from Fool's hand and withheld his servant from bad. And Yehvah has returned Fool's bad on his head.” And David sent and spoke with Abigail to take her for himself for a woman.
-1 Samuel 25:40 And David's servants went to Abigail at the Carmel and spoke to her, saying, “David has sent us to take you for himself for a woman.”
+1 Samuel 25:40 And David's servants went to Abigail at the Carmel and spoke to her, saying, “David has sent us to you to take you for himself for a woman.”
 1 Samuel 25:41 And she arose and bowed her nostrils to earth and said, “Behold, your maidservant for a maid to wash my lord's servants' feet.”
 1 Samuel 25:42 And Abigail hurried and arose and rode upon the donkey, and five of her young men walked at her feet. And she went after David's servants, and she was to him for a woman.
 
@@ -4643,7 +4643,7 @@ Web page: https://holygods.org/1-samuel/30/
 1 Samuel 30:12 And they gave to him a piece of a cake of figs and two bunches of raisins, and he ate and his spirit returned[3] to him; for he had not eaten bread nor drank water for three days and three nights.
 1 Samuel 30:13 And David said to him, “To whom do you belong? And where are you from?” And he said, “I am an Egyptian boy, servant to an Amalekite man. And my lord left me, because I became sick three days ago.
 1 Samuel 30:14 We had raided south of the Cherethite,[4] and over where is Judah's, and over south of Caleb, and Ziklag we burned in the fire.”
-1 Samuel 30:15 And David said, “Will you bring me down to this troop?” And he said, “Swear to me in Gods you won't kill me and won't deliver me into my lord's hand, and I will bring you down to this troop.”
+1 Samuel 30:15 And David said to him, “Will you bring me down to this troop?” And he said, “Swear to me in Gods you won't kill me and won't deliver me into my lord's hand, and I will bring you down to this troop.”
 
 1 Samuel 30:16 And he brought him down. And behold, spread out upon the face of all the land, eating and drinking and feasting in all the great spoil that they took from Philistines' land and Judah's land.
 1 Samuel 30:17 And David struck them from the twilight and unto the evening to their next day. And not a man escaped from them, except four hundred young men who were riding upon the camels; and they fled.
@@ -4913,7 +4913,7 @@ Web page: https://holygods.org/2-samuel/4/
 2 Samuel 4:8 And they brought Man of Shame's head to David at Hebron, and said to the king, “Behold, head of Man of Shame, son of Saul, your enemy who sought your soul, so, Yehvah has given to my lord, the king, vengeance this day from Saul and from his seed.”
 2 Samuel 4:9 And David answered Rechab and Baanah his brother, sons of Pomegranate the Beerothite, and said to them, “Yehvah lives, who has redeemed my soul from every distress,
 2 Samuel 4:10 when one told me saying, 'Behold, Saul died.' And it was as good news in his eyes. So, I grabbed him and killed him in Ziklag, what I gave him for news.
-2 Samuel 4:11 How much more, when wicked men have killed Man of Shame in his house upon his bed. And now, will I not seek his blood from your hands and burn[7] you from the earth.”
+2 Samuel 4:11 How much more, when wicked men have killed a righteous man in his house upon his bed. And now, will I not seek his blood from your hands and burn[7] you from the earth.”
 2 Samuel 4:12 And David commanded the young men and they killed them, and they cut off their hands and their feet and hung them by the pool in Hebron. And Man of Shame's head they took and buried in Abner's grave in Hebron.
 
 Footnotes to 2 Samuel 4 (Darwin Fish):
@@ -5155,7 +5155,7 @@ Web page: https://holygods.org/2-samuel/10/
 
 2 Samuel 10:1 And it was, after this, so a king died of sons of Ammon, and Hanun[1] his son reigned in his place.
 2 Samuel 10:2 And David said, “I will deal kindly with Hanun, son of Serpent, just as his father dealt kindly with me.” And David sent to comfort him through the hand of his servants concerning his father. And David's servants came into sons of Ammon's land.
-2 Samuel 10:3 And the rulers of sons of Ammon to Hanun, their lords,[2] said, “Does David honor your father in your eyes, because he sent comforters? Is it not for the sake of searching out the city and to spy and to overturn her, David sent his servants to you?”
+2 Samuel 10:3 And the rulers of sons of Ammon to Hanun, their lords,[2] said, “Does David honor your father in your eyes, because he sent to you comforters? Is it not for the sake of searching out the city and to spy and to overturn her, David sent his servants to you?”
 2 Samuel 10:4 And Hanun took David's servants and shaved half their beard and cut off their garments at the halfway unto their buttocks and sent them away.
 2 Samuel 10:5 And they told David, and he sent to meet them, for the men were very humiliated. And the king said, “Stay in Jericho until your beard grows back, then return.”
 
@@ -5300,7 +5300,7 @@ Web page: https://holygods.org/2-samuel/13/
 2 Samuel 13:4 And he said to him, “Why are you like this, weak, the son of the king, morning after morning. Why don't you tell me?” And Amnon said to him, “I love Tamar, my brother Absalom's sister.”
 2 Samuel 13:5 And Jehonadab[5] said to him, “Lie down upon your bed and make yourself sick, and your father will come in to see you. And you shall say to him, 'Please let Tamar my sister come in and give me bread to eat and make the food before my eyes, so that I may see and eat from her hand.'”
 
-2 Samuel 13:6 And Amnon lay down and made himself sick. And the king came to see him, and Amnon said to the king, “Please let Tamar my sister come in and make a couple cakes, and let me eat from her hand.”
+2 Samuel 13:6 And Amnon lay down and made himself sick. And the king came to see him, and Amnon said to the king, “Please let Tamar my sister come in and make before my eyes a couple cakes, and let me eat from her hand.”
 2 Samuel 13:7 And David sent to Tamar to the house, saying, “Please go to your brother Amnon's house and make for him the food.”
 
 2 Samuel 13:8 And Tamar went to her brother Amnon's house, and he was lying down. And she took the dough and she knead and made cakes before his eyes and cooked the cakes.
@@ -5643,7 +5643,7 @@ Web page: https://holygods.org/2-samuel/19/
 
 2 Samuel 19:11 [1] And David the king sent to Zadok and to Abiathar the priests, saying, “Speak to Judah's elders, saying, 'Why are you behind to bring back the king to his house, and all of Israel's word has come to the king to his house?
 2 Samuel 19:12 [1] You are my brethren. You are my bone and my flesh. So, why are you behind to bring back the king?'
-2 Samuel 19:13 [1] And to Amasa you shall say, 'Are you not my bone and my flesh. Thus Gods do to me, and thus may he add, if you shall not be army leader before all the days instead of Joab.'”
+2 Samuel 19:13 [1] And to Amasa you shall say, 'Are you not my bone and my flesh. Thus Gods do to me, and thus may he add, if you shall not be army leader before me all the days instead of Joab.'”
 2 Samuel 19:14 [1] And he swayed every man's heart of Judah as one man, and they sent for the king, “You, return and all your servants.”
 
 2 Samuel 19:15 [1] And the king returned and came unto the Jordan, and Judah came to the Gilgal to go to meet the king to bring the king over the Jordan.
@@ -5836,12 +5836,12 @@ Web page: https://holygods.org/2-samuel/22/
 2 Samuel 22:33 The God is my strong fortress, and he will make his way[13] blameless,
 2 Samuel 22:34 making his feet[14] as deer, and he will cause me to stand on my high places.
 2 Samuel 22:35 Teaching my hands for the battle, and my arms bent a bow of bronze.
-2 Samuel 22:36 And you have given to me a shield of salvation, and your humility[15] has made me great.
+2 Samuel 22:36 And you have given to me a shield of your salvation, and your humility[15] has made me great.
 2 Samuel 22:37 You enlarged my step under me and my ankles[16] did not slip.
 2 Samuel 22:38 I pursue[17] my enemies and exterminate them, and I did not return until they were all finished.
 2 Samuel 22:39 And I finished them and struck them through, and they did not arise; and they fell under my feet.
 2 Samuel 22:40 And you girded me with strength for the battle. You subdued under me those who rose against me.
-2 Samuel 22:41 And you gave my enemies, the neck of those who hated me, and I destroyed them.
+2 Samuel 22:41 And you gave to me my enemies, the neck of those who hated me, and I destroyed them.
 2 Samuel 22:42 They looked, and there was no savior, to Yehvah, and he did not answer them.
 2 Samuel 22:43 And I beat them as earth's dust, as dirt of streets, I crushed them and stamped them out.
 2 Samuel 22:44 And you delivered me from the strivings of my people. You kept me at nations' head. A people I did not know served me.
