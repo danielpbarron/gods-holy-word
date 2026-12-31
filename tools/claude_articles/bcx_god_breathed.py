@@ -72,7 +72,7 @@ P('He says that it is ' + webi(T67[0], 'clearly meant to be, like, a parable') +
   'God did do it. He says so Himself: "you incited me against him to swallow him up for nothing" (Job 2:3). Job knew who had done it, and said, "Yehvah gave, and Yehvah has taken. Blessed be the name of Yehvah" (Job 1:21). As for the man who will say what a decent God may do, God asks him,')
 Q(S('Job 40:8'))
 SUB('C', 'Jacob and Esau')
-P('Simone Collins says of how Esau sold his birthright, ' + inl('conquest', 'it’s so stupid') + '. It was foolish of Esau, and that is what God says about it: "lest there be any fornicator or profane person, as Esau, who for one meal sold his birthright" (Hebrews 12:16). He sold the best thing he had for something that looked better at the moment. It is a story for people who are trading away the word of God.')
+P('Simone Collins says of how Esau sold his birthright, ' + inl('conquest', 'it’s so stupid') + '. It was foolish of Esau, and that is what God says about it: "lest there be any fornicator or profane person, as Esau, who for one meal sold his birthright" (Hebrews 12:16). "So Esau despised the birthright" (Genesis 25:34). It is a story for people who are trading away the word of God.')
 
 H('VI', '"An Early Christian Leader"')
 P('The letters of the apostles, and what Acts tells of them, count for no more with Malcolm Collins than what any scholar has written:')

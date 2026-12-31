@@ -145,7 +145,7 @@ Q(say('T24', 'You guys lack the moral clarity to step back and be like, okay. I 
 P('And this is what he puts in the place of obedience:')
 Q(say('T24', 'God gave us these rules to increase human flourishing, and we need to determine ourselves what maximizes human flourishing, not just blindly follow a set of rules.',
       words=('god gave us these rules to increase', 'not just blindly follow a set of')))
-P('"You are not your own," says Paul, "for you were bought with a price" (1 Corinthians 6:19-20). It was the serpent who said, "you will be like Gods knowing good and bad" (Genesis 3:5). The Scripture says of the worst days of Israel, "Each did the right in his eyes" (Judges 21:25). And it says to us,')
+P('"You are not your own," says Paul, "for you were bought with a price" (1 Corinthians 6:19-20). It was the serpent who said, "you will be like Gods knowing good and bad" (Genesis 3:5). The Scripture says of the days when there was no king in Israel, "Each did the right in his eyes" (Judges 21:25). And it says to us,')
 Q(S('Proverbs 3:5-7', keep=[]))
 P('See what comes of it. He says that God wanted the Jews to do as they were told, and that Christians are higher because they judge for themselves. But the Son of God did not live that way. "I do not seek my will, but the will of the father who sent me" (John 5:30). He pleaded with His Father to take the cup away, and then He said this:')
 Q(S('Matthew 26:39', keep=[]))
