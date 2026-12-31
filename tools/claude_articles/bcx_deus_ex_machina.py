@@ -243,7 +243,7 @@ P('Saul fell on his own sword, and it is written that he "died in his unfaithful
 P('That leaves Samson, and they are fond of him. But Samson did not kill himself because he was tired of living. He was a judge of Israel at war with the Philistines, and he prayed to God for strength to bring the house down on their lords. God gave it to him, and he died in the battle (Judges 16:28-30). A soldier who does that is not a suicide.')
 P('"You shall not kill" (Exodus 20:13) does not have an exception for yourself. "You are not your own. For you were bought with a price" (1 Corinthians 6:19-20). Job had lost everything he had, and he wished that he had never been born, and his wife told him to be done with it and die. "As one of the foolish women speaks, you speak," he said (Job 2:10). And there was a jailer in Philippi who really did have the sword in his hand:')
 Q(S('Acts 16:27-28', keep=[]))
-P('If you have been thinking of it yourself, then this was written for you. "Do yourself no harm." The jailer did not know it, but he was a few minutes away from the best hour of his life. He asked them, "Lords, what must I do to be saved?" and they told him (Acts 16:30-31). See ' + A('suicide', 'Suicide') + '.')
+P('If you have been thinking of it yourself, then this was written for you. "Do yourself no harm." The jailer asked them, "Lords, what must I do to be saved?" and they told him (Acts 16:30-31), and that night he "rejoiced, having believed in the God with the whole household" (Acts 16:34). See ' + A('suicide', 'Suicide') + '.')
 
 H('XXVII', '"Is There Anything More Perverse?"')
 P('They are not in favor of love, either, or at least not of the kind that the songs are about. One of their episodes is called "Love Is Not A Real Emotion." In another Malcolm Collins asks,')
@@ -269,7 +269,7 @@ P('"The God was pleased through the foolishness of the preaching to save those w
 P('And who are "the fallen"? We were. "For all sinned and fall short of the glory of the God" (Romans 3:23). "For the son of the man came to seek and to save that which was lost" (Luke 19:10), and He sends us after them: "Going into all the world, preach the good news to every creature" (Mark 16:15).')
 
 H('XXX', '"Our Most Active Holiday"')
-P('A religion needs feasts, and so they have thought of some. The greatest of them is Future Day. Simone Collins says that it is')
+P('A religion needs feasts, and so they have thought of some. One of them is Future Day. Simone Collins says that it is')
 Q(say('evola', 'our most active holiday, which is sort of a rough running month, kind of based on different conditions called Future Day', SC, words=('leaning into our most active holiday', 'based on different conditions called Future Day')))
 P('Their children learn on it to think about the far future, and about the descendants who are their god. The trouble with this day is not the presents. It is the god that the day is for, and who it was that appointed it. We spoke of Jeroboam above. When he had his calves, he saw that he would need a feast to go with them:')
 Q(S('1 Kings 12:33', keep=[]))
