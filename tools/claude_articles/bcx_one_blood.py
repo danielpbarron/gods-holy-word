@@ -188,7 +188,7 @@ P('There is nothing more to find out about how he reads Genesis. The episode is 
 P('Joshua said to men who thought that they honored Moses,')
 Q(S('John 5:46-47'))
 P('If Malcolm Collins will not believe what Moses wrote about the first day and the first man, he will not believe Christ either, and he does not (see ' + '<a href="../only-a-man/">The Son Of The Living God</a>' + '). None of us was there at the beginning. We have God\'s word for what happened, or we have the word of men. "By faith we understand the ages to have been prepared by God\'s word, so that the things which are seen have not come to be out of things which appear" (Hebrews 11:3). Evolution says just the opposite, that all things which are seen did come out of other things which appear. "But, let the God be true and every man a liar" (Romans 3:4).')
-P('This is no small matter that Christians may differ on. "The unbelieving" are on the list of those whose part is in the lake of fire (Revelation 21:8). See ' + A('kenham', 'Ken Ham is Full of Hog') + '.')
+P('This is no small matter that Christians may differ on. The "unbelieving" are on the list of those whose part is in the lake of fire (Revelation 21:8). See ' + A('kenham', 'Ken Ham is Full of Hog') + '.')
 
 H('XV', 'Conclusion')
 P('There are not two kinds of men on the earth, the civilized who matter and the others who do not. There is one kind. All of us are from one man, who was made from the dust in one day, and who disobeyed, and we all die because of him. That is bad news, and it is the same for the professor and the savage. Paul puts the good news beside it:')

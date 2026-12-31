@@ -29,6 +29,8 @@ import updated_date
 print('pages with updated date changed:', updated_date.apply_all())
 import sections
 print("pages with section headings marked:", sections.apply_all())
+import scripture_bold
+print('pages with quoted Scripture made bold:', scripture_bold.apply_all())
 import hostmove
 print('pages with host redirect updated:', hostmove.apply_all())
 import home_icon
