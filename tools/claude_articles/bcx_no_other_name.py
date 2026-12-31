@@ -75,7 +75,7 @@ Q(say('voters', 'one of my best friends is Jewish and I know Jewish people and J
       words=('one of my best friends is Jewish', 'a good God sends good people to hell')))
 P('Many people reason like this about someone they love. But it asks the wrong question. The Jew is not lost for being a Jew, and the Baptist is not saved for being a Baptist. Joshua says, "There is no one good except one, God" (Mark 10:18), and Paul says that the law of Moses was given to Israel to teach them this first of all:')
 Q(S('Romans 3:19-23'))
-P('"There is no distinction." No one goes to heaven for being good, Jew or Greek, because no one is good enough. If good people could be saved without Christ, there would have been no reason for Him to die.')
+P('"There is no distinction." No one goes to heaven for being good, Jew or Greek, because no one is good except God. If anyone could be saved by being good, without Christ, there would have been no reason for Him to die.')
 P('What does love for the Jews look like, then? Paul was one of them, and this is how he loved them:')
 Q(S('Romans 9:1-3'))
 Q(S('Romans 10:1-4', keep=['Christ brought the new covenant']))
