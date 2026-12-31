@@ -9,10 +9,12 @@
 .art .body .l{text-align:left}
 /* Both edges of the articles' text and quotes are straight, with long words split by hyphens so the gaps between words stay
    small (Daniel 2026-12-27). Hyphens are drawn by the browser: copied text and highlight links never have them.
-   Not the list of articles, the tract, centered text, headings, footnotes, tables or written-out web addresses (.addr, atc.js). */
+   Not the lists on the Articles page, the tract, centered text, headings, footnotes, tables or written-out web addresses (.addr, atc.js). */
 .art .body:not(.tract,:has(.list)),.art .body:not(.tract) .l:not(h1,h2,h3,h4,h5,.sec,.big,.notes *,table *){text-align:justify;-webkit-hyphens:auto;hyphens:auto;-webkit-hyphenate-limit-before:3;-webkit-hyphenate-limit-after:3;-webkit-hyphenate-limit-lines:2;hyphenate-limit-chars:6 3 3}
 .art .body :is(h1,h2,h3,h4,h5,.sec,.c,.big,.mid,.bigblock,.toc,.notes,.notes *,.qnotes,.endnote,.correction,.trackbacks,table,address,form,.addr){-webkit-hyphens:manual;hyphens:manual}
 .art .body :is(h1,h2,h3,h4,h5,.big,.bigblock,.toc,.endnote,table,address,form):not(.c,.c *,.sec){text-align:left}
+/* The Articles page: its introduction, the row of sections and the footnote too, but not the lists of articles (Daniel 2026-12-30) */
+.read.art .body:has(>.list)>p:not(.c),.art .body:has(>.list)>.notes li>div{text-align:justify;-webkit-hyphens:auto;hyphens:auto;-webkit-hyphenate-limit-before:3;-webkit-hyphenate-limit-after:3;-webkit-hyphenate-limit-lines:2;hyphenate-limit-chars:6 3 3}
 .art .body .addr.long{word-break:break-all} /* a long web address fills its line instead of leaving wide gaps in the one before */
 .art .body .big{display:block;font-size:24px;line-height:1.3;font-weight:600;margin:24px 0 8px}
 .art .body .big .he,.art .body .he.big{font-family:'SBL Hebrew web','SBL Hebrew','Noto Serif Hebrew',serif;font-weight:400}
