@@ -79,8 +79,11 @@ P('Someone may bring up the word itself. <i>Satan</i> is Hebrew for "adversary,"
 P('Malcolm Collins does not believe that any of this happened to Job. God Himself names Job as a real man, beside Noach and Daniel (Ezekiel 14:14), and James says, "<b>You heard of the endurance of Job</b>" (James 5:11). That is answered in <a href="../god-breathed/">Every Writing Is God-Breathed</a>.')
 
 H('V', '"There Is No Reason To Believe Any Of That"')
-P('Christians say that the devil was an angel who sinned and was cast out. If that is so, then he is not God. Malcolm Collins answers,')
-Q(say('evola', 'There is no reason to believe any of that if you don’t believe Revelations was canonical, and I do not believe Revelations was canonical.', words=('There is no reason to believe any', 'do not believe Revelations was canonical')))
+# Daniel 2026-12-30, on "Christians say that the devil was an angel who sinned and was cast out.": "are we talking about true christians? because we use the word messenger.
+# not that angel is wrong to say.." The objection is Malcolm Collins's own, said right before his answer, so it now stands in his words (both listening programs agree on them).
+P('Malcolm Collins states an objection to his teaching himself, and answers it:')
+Q(say('evola', 'if you’re like, well, he was an angel who rebelled against God and waged some sort of like civil war in heaven, which means that he couldn’t have been a partition of God. There is no reason to believe any of that if you don’t believe Revelations was canonical, and I do not believe Revelations was canonical.',
+      words=('if you’re like, well, he was an angel who rebelled', 'do not believe Revelations was canonical')))
 P('A teaching that needs a book of the Bible to be taken out of the way is not a teaching from the Bible. (On his reasons for rejecting the Revelation, see <a href="../god-breathed/">Every Writing Is God-Breathed</a>.) But suppose that we did not have it. Peter writes,')
 Q(S('2 Peter 2:4', keep=[]))
 P('Jude writes of "<b>messengers who did not keep their own rule, but left their own dwelling</b>" (Jude 6). Joshua says of the devil that "<b>he has not stood in the truth</b>" (John 8:44). He says, "<b>I was watching Satan fall as lightning out of the heaven</b>" (Luke 10:18). And He says that the eternal fire "<b>was prepared for the Devil and his messengers</b>" (Matthew 25:41). None of these is from the Revelation.')
