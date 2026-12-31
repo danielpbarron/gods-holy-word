@@ -45,7 +45,7 @@ H('VI', '"Side By Side"')
 P('Asked whether the man is over the woman, Gadberry says, ' + fq('No, I think the Lord put them side by side.', words='No, I think the Lord put him side by side.') + ' Asked whether the Scripture says so, he admits, ' + fq('I don\'t know if he says either way.') + ' It does say: ' + sq('head of a woman is the man', '1 Corinthians', 11, 3) + ', and ' + sq('the husband is head of the wife, as also the Christ is head of the assembly', 'Ephesians', 5, 23) + '. A priest of nearly ten years does not know it. His authority, as he said, is what he was taught in the church.')
 
 H('VII', 'Conclusion')
-P('Gadberry is a likable man who has given his life to a church. But that church has put a pope where Christ is head, priests where God is father, water where the new birth is, and its own testimony where the Scripture is. "And do not call anyone on the earth your father; for one is your father, who is in the heavens."')
+P('Gadberry is a likable man who has given his life to a church. But that church has put a pope where Christ is head, priests where God is father, water where the new birth is, and its own testimony where the Scripture is. "And do not call anyone upon the earth your father, for one is your father who is in the heavens."')
 
 finish('stephen-gadberry', 'Call The Priest Your Father: Father Stephen Gadberry On The Fallen State', 'Call The Priest Your Father',
        'The False Teaching Of Stephen Gadberry')

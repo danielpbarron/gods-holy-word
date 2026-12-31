@@ -162,9 +162,12 @@ def llm_note():
 
 QUOTES = 'Each quotation links to the place in the transcript where it is found, and the button beside it plays the words as they were spoken.'
 HOW = 'The rest of what they teach is answered in <a href="../deus-ex-machina/">Deus Ex Machina</a>. ' + QUOTES
+# Articles that quote a verse in another version and say so in a footnote (where one of them reads a verse aloud, it stands
+# in his words). Daniel 2026-12-30: "the unless otherwise noted only needs to go on pages that actually have such a note".
+OTHER_VERSION = {'resist-the-devil'}
 def done(name, title, short, sub):
     common.write('basedcamp/' + name, title, "by Claude, in the manner of Darwin Fish's articles · not written or reviewed by Darwin Fish", short,
-                 'Written by Claude for God\'s Holy Word, December 2026. Scripture from Darwin Fish\'s translation where it exists, otherwise Claude\'s rendering; '
+                 'Written by Claude for God\'s Holy Word, December 2026. Scripture' + (', unless otherwise noted,' if name in OTHER_VERSION else '') + ' from Darwin Fish\'s translation where it exists, otherwise Claude\'s rendering; '
                  'a footnote is kept only where it bears on the point. Quotations of <i>Based Camp</i> from its own transcripts, and of Techno-Puritanism from '
                  '<a href="https://technopuritan.com/">technopuritan.com</a>.', sub=sub)
     p = f'{common.ROOT}/claude/basedcamp/{name}/index.html'

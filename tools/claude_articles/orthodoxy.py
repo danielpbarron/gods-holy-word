@@ -126,7 +126,7 @@ Q(oq('It is also the Orthodox tradition that the mysteries of baptism and chrism
      CHRISM, 'Chrismation, ' + OCA, 'It is also the Orthodox tradition'))
 P('And before communion each one prays, "<i>I believe also that this is truly Thine own most pure Body, and that this is truly Thine own most precious Blood</i>" (italics in original), and asks to partake "<i>for the remission of sins and unto life everlasting</i>" '
   '(<a href="' + frag(COMM, 'I believe also that this is truly') + '">Communion, ' + OCA + '</a>, italics in original). '
-  'But the Lord said the bread and the cup are "in remembrance of Me," and the one who eats must first examine himself:')
+  'But the Lord said the bread and the cup are "in remembrance of me," and the one who eats must first examine himself:')
 Q(R('1 Corinthians', 11, 24, '1 Corinthians 11:24-29'))
 P('A baby at the breast does not remember the Lord\'s death or examine himself, as the one who eats is told to do. The Orthodox put into infants\' mouths what they say is the very body of God and teach them from birth that it takes away their sins. '
   'But "the flesh profits nothing" (' + r('John', 6, 63) + '), and "where there is forgiveness of these, there is no longer an offering for sin" (' + r('Hebrews', 10, 18) + '). '
