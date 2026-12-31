@@ -97,6 +97,7 @@ EPS = {   # key: (transcript address, how the episode is named)
  'stark': ('early-christian-growth-was-it-actually', '“Early Christian Growth”'),
  'predictive': ('are-we-just-advanced-predictive-models', '“Are We Just Advanced Predictive Models?”'),
  'selfact': ('how-self-actualization-destroyed', '“How Self-Actualization Destroyed Western Civilization”'),
+ 'xray': ('ai-gives-men-x-ray-glasses-how-will', '“AI Gives Men X-Ray Glasses”'),
 }
 def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', t)).strip()
 def _frag(words):

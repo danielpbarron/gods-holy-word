@@ -72,7 +72,15 @@ Q(say('T4', 'think they have the ability to quote unquote, talk to God, that the
       words=('think they have the ability to', 'is not God, it is themselves')))
 P('He has seen this happen. He tells of a woman who ' + inl('T4', 'always listened to her husband, except when God told her otherwise', words='listened to her husband, except when God told her otherwise') + ', and he remarks that what God told her was what she preferred. There were prophets like that in Israel. "They speak a vision of their own heart, not from the mouth of Yehvah" (Jeremiah 23:16). If somebody says that God has told him to do what the Scripture forbids, then he is lying or he is deceived.')
 P('But Jeremiah did not say that nobody can tell the difference. There is a mouth of Yehvah, and it had spoken to him. Malcolm Collins says that there is no telling:')
-Q(say('T4', 'And so even if God does have the capacity to talk to humans it appears to me that humans don\'t have the capacity to distinguish between that and a demon talking to them or the basilisk talking to them',
+# Daniel 2026-12-31, on the word "basilisk" in this quote: "footnote". What they mean by it, in their own words.
+BASILISK = own('In another episode Simone Collins says that the basilisk is ' +
+               inl('xray', 'like our techno-puritan version of demons, kind of', words='like our Teop Puritan version of demons, kind of') + ', and that it is ' +
+               inl('xray', 'basically just the force that drives people to wasteful or useless things like alcoholism or gambling addiction or just being useless in life.',
+                   words=('basically just the force that drives', 'or just being useless in life')) + ' She goes on, ' +
+               inl('xray', 'it’s both like a demon or the devil ’cause it tempts people. But we would argue it’s a force of good, ’cause it also like weeds out bad actors from having an influence on the future.',
+                   words=('both like a demon or the devil', 'having an influence on the future')) +
+               ' See <a href="../resist-the-devil/">Resist The Devil, And He Will Flee</a>. The show\'s transcript has "Teop Puritan" where she says "techno-puritan."')
+Q(say('T4', 'And so even if God does have the capacity to talk to humans it appears to me that humans don\'t have the capacity to distinguish between that and a demon talking to them or the basilisk talking to them' + BASILISK,
       words=('even if God does have the capacity to talk', 'or the basilisk talking to them')))
 P('If that were so, there could not have been any prophets, and he says that he believes in a great many. How did Moses know who was speaking to him? And how does Malcolm Collins know that Moses was right? The Scripture tells us how such things are known. "To the law and to the testimony! If they do not speak according to this word, it is because there is no dawn for them" (Isaiah 8:20). "Test the spirits, whether they are of the God," John says, and he goes on to tell us how to do it (1 John 4:1-3). And there is something that belongs to those who are His:')
 Q(S('John 10:4-5', keep=[]))

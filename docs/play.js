@@ -45,7 +45,7 @@
     (parts[clip] = parts[clip] || []).push([a.closest('blockquote') && a.closest('p') || a, +at[0], +at[1]]);
   });
   function saying(clip, t) {
-    each((parts[clip] || []).concat(now && now.clipPart ? [now.clipPart] : []), function (p) { p[0].classList.toggle('saying', t >= p[1] - .15 && t < p[2] + .15); });
+    each((parts[clip] || []).concat(now && now.clipParts || []), function (p) { p[0].classList.toggle('saying', t >= p[1] - .15 && t < p[2] + .15); });
   }
   function time(a) {                      // how long a longer clip is: "0:48"
     var n = +a.getAttribute('data-len');
@@ -136,8 +136,11 @@
     b.clipLink = a; b.clipSrc = a.getAttribute('data-clip') || a.getAttribute('data-in');
     each(links, function (l) { if (l.getAttribute('data-clip') === b.clipSrc) lead = l; });
     b.clipTime = time(lead || a);
-    at = (a.getAttribute('data-at') || '').split(' ');
-    if (at.length === 2) b.clipPart = [a.closest('blockquote') && a.closest('p') || a, +at[0], +at[1]];
+    b.clipParts = [];                    // every quote of the copied note that is heard in this clip lights up there
+    each(box.parentNode.querySelectorAll('[data-at]'), function (l) {
+      at = l.getAttribute('data-at').split(' ');
+      if ((l.getAttribute('data-in') || l.getAttribute('data-clip')) === b.clipSrc && at.length === 2) b.clipParts.push([l.closest('blockquote') && l.closest('p') || l, +at[0], +at[1]]);
+    });
     press(b);
   });
 
