@@ -122,7 +122,7 @@ P('The word that Joshua most often uses for hell is <i>Gehenna</i>. It is the Gr
 Q(say('T9', 'He is saying the worms that eat them don’t die because they are well fed and the fire does not go out because it literally did not go out. It was a constant fire. But notably does not say they do not die.',
       words=('the fire does not go out because', 'notably does not say they do not die')))
 P('The Scripture says nothing of a garbage fire in that valley. But the name does come from there. Does that mean that Joshua was speaking of the valley? Look at what He says about hell.')
-P('Men cannot put anyone in it. It is God who, "after he kills, has the authority to cast into the hell" (Luke 12:5). Any man could throw a corpse on a dump.')
+P('Those who kill the body "after these things do not have any more to do" (Luke 12:4). It is God who, "after he kills, has the authority to cast into the hell" (Luke 12:5). Any man could throw a corpse on a dump.')
 P('It is a sentence passed on the guilty: "How may you escape from the condemnation of hell?" (Matthew 23:33).')
 P('It was made for the Devil. The fire into which the cursed will go is "the eternal fire that was prepared for the Devil and his messengers" (Matthew 25:41). That is not a fire that men lit outside Jerusalem.')
 P('Those who are in it weep. The wicked will be cast "into the furnace of fire. There will be the weeping and the gnashing of teeth" (Matthew 13:42). The article says of this furnace, ' + inl('T9', 'Those don’t burn forever. They are consumed by fire and then are no more.', words='They are consumed by fire and then are no more') + ' It leaves out the weeping. Weeds do not weep when they are burned, and neither do the corpses on a dump.')

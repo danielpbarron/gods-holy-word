@@ -173,7 +173,7 @@ Q(say('exorcism', 'they now contextualize the sin as not coming from themselves,
       words=('they now contextualize the sin as not', 'not a natural part of who they')))
 P('Joshua says that it is coming from inside:')
 Q(S('Mark 7:21-23', keep=[]))
-P('The devil tempts, and our own hearts answer him. "<b>But each is tempted, being drawn away by his own desire and enticed</b>" (James 1:14). A child who has been told that he is good, and that only a spell from outside makes him do bad, has been told that he does not need to repent. He needs a new heart, and nobody can slap it into him.')
+P('The devil tempts, and our own hearts answer him. "<b>But each is tempted, being drawn away by his own desire and enticed</b>" (James 1:14). A child who has been told that he is good, and that only a spell from outside makes him do bad, has been told that he does not need to repent. He needs a new heart, and it is God who gives it: "<b>And I will give you a new heart, and a new spirit I will put within you</b>" (Ezekiel 36:26).')
 
 H('XII', 'Conclusion')
 P('In the religion of the Collinses there is nobody to be saved from. The devil is God, he means well, and it is a sin to stand in his way. The Son of God did not come to make peace with him:')
