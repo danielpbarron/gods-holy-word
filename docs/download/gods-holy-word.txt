@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-31 from https://holygods.org
+Generated 2027-01-01 from https://holygods.org
 This file holds all 66 books: Darwin Fish's 18, and Claude's renderings of the other 48.
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -62430,7 +62430,7 @@ Web page: https://holygods.org/mark/6/
 
 Mark 6:1 And he went out from there and came into his homeland, and his disciples followed him.
 Mark 6:2 And being the Sabbath, he began to teach in the synagogue. And many hearing were astonished saying, "Where does he get these things? And what is the wisdom which is given to him and[1] such powers done by his hands?
-Mark 6:3 Is this not the carpenter, the son of Mary, and brother of Jacob and Joses and Judah and Simon? And are not his sisters here with us?" And they were being offended by him.
+Mark 6:3 Is this not the carpenter, the son of Mary, and brother of James and Joses and Judah and Simon? And are not his sisters here with us?" And they were being offended by him.
 
 Mark 6:4 And Joshua was saying to them, "A prophet is not without honor except in his homeland and among relatives[2] and in his house."
 Mark 6:5 And he was not able to do any miracle there, except he healed a few ill he laid hands on.[3]

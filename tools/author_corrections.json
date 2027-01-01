@@ -1429,5 +1429,6 @@
   {"book": "exodus", "chapter": 37, "verse": 25, "from": "and a cubit its height", "to": "and two cubits its height", "date": "2026-12-31"},
   {"book": "1-samuel", "chapter": 12, "verse": 6, "from": "brought up our fathers", "to": "brought up your fathers", "date": "2026-12-31"},
   {"book": "2-samuel", "chapter": 4, "verse": 11, "from": "killed Man of Shame in his house", "to": "killed a righteous man in his house", "date": "2026-12-31"},
-  {"book": "1-samuel", "chapter": 23, "verse": 1, "from": "the y are plundering", "to": "they are plundering", "date": "2026-12-31"}
+  {"book": "1-samuel", "chapter": 23, "verse": 1, "from": "the y are plundering", "to": "they are plundering", "date": "2026-12-31"},
+  {"book": "mark", "chapter": 6, "verse": 3, "from": "brother of Jacob and Joses", "to": "brother of James and Joses", "date": "2026-12-31"}
 ]
