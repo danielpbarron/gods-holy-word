@@ -23,6 +23,8 @@ import trackbacks
 print('pages with trackbacks updated:', trackbacks.apply_all())
 import byline_link
 print('bylines linked to the original article:', byline_link.apply_all())
+import checked_note
+print('articles with the note "checked and edited by Daniel and Darwin":', checked_note.apply_all())
 import byline_parts
 print('bylines split into parts:', byline_parts.apply_all())
 import updated_date

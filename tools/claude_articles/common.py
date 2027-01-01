@@ -240,6 +240,8 @@ def write(slug, tab, crumbs, title_html, footer, sub=None, before_notes='', head
     page = page.replace('href="atc/', 'href="' + '../' * (slug.count('/') + 2) + 'atc/')
     import addresses
     page = addresses.fix(page)   # from here on "../../#john-3-16" is "../../john/3/#16"
+    import checked_note
+    page = checked_note.mark(page, slug)   # "checked and edited by Daniel and Darwin", once they have
     import byline_parts
     page = byline_parts.mark(page)
     import hostmove
