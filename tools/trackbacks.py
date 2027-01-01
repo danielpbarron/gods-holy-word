@@ -12,7 +12,7 @@ from urllib.parse import quote
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs'))
 SITE = 'https://holygods.org'
 # Pages that aren't articles: lists, contact info, galleries (same as tools/correction.py)
-SKIP = {'atc/articles', 'atc/contactus', 'atc/atc_photos', 'atc/audiofiles', 'atc/video', 'atc/member'}
+SKIP = {'atc/articles', 'atc/contactus', 'atc/atc_photos', 'atc/audiofiles', 'atc/video', 'atc/member', 'claude/changes'}
 HEAD_RE = re.compile(r'<!--tb-->.*?<!--/tb-->\n?', re.S)
 SEC_RE = re.compile(r'<section class="trackbacks".*?</section>\n?', re.S)
 

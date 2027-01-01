@@ -52,13 +52,20 @@ def original(html, say=lambda s: s):
     return f'<button type="button" class="pb pb-o{" gk" if lang == "Greek" else ""}" aria-pressed="false" aria-label="{name}" title="{name}"></button>'
 
 
+UP = re.compile(r'<h1 class="book" data-up="([^"|]*)\|([^"|]*)(?:\|([^"]*))?"')
+
+
 def path(html, root):
-    """An article's "Articles / Title", for the row. The title is a button: it goes back to the top (docs/pagebar.js)."""
+    """An article's "Articles / Title", for the row. The title is a button: it goes back to the top (docs/pagebar.js).
+    An article that isn't reached from the Articles list says so in its h1, data-up="address|name of the page above|name of this one":
+    "What has changed / January 2, 2027" (tools/claude_articles/changeslib.py). The last part may be left out."""
     h1 = re.search(r'<h1 class="book[^>]*>(.*?)</h1>', html, re.S)[1]
+    up = UP.search(html)
     alt = re.search(r'<img[^>]*\balt="([^"]*)"', h1)
     title = ' '.join(re.sub(r'<[^>]+>', '', re.sub(r'<sup\b.*?</sup>', '', re.sub(r'<br\s*/?>', ' ', h1), flags=re.S)).split()) or (alt[1] if alt else '')
+    if up and up[3]: title = up[3]
     here = f'<span>/</span><button type="button" class="here" title="Back to the top">{title}</button>' if title else ''
-    return f'<p class="path"><a href="{root}atc/articles/">Articles</a>{here}</p>'
+    return f'<p class="path"><a href="{up[1] if up else root + "atc/articles/"}">{up[2] if up else "Articles"}</a>{here}</p>'
 
 
 def row(root, verses, notes, crumb='', orig='', say=lambda s: s):

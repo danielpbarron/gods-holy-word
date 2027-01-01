@@ -1,0 +1,16 @@
+/* How the RSS file (rss.xml, written by tools/feed.py) looks when someone opens it in a browser. Feed readers don't use this.
+   The colors and fonts are the site's own (style.css). Only the lines written for this page (<h:...>) and the title are shown. */
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Josefin+Sans:wght@600&display=swap");
+@namespace h url("http://www.w3.org/1999/xhtml");
+rss{color-scheme:light dark;display:block;min-height:100vh;box-sizing:border-box;padding:28px 16px 60px;background:light-dark(#e7eef7,#1a1128);
+color:light-dark(#000,#eee8f7);font:19px/1.6 'Source Sans 3',system-ui,sans-serif;-webkit-text-size-adjust:100%}
+channel,item,h|p{display:block;max-width:760px;margin:0 auto}
+channel>*,item>*{display:none}
+channel>item,channel>h|p,item>h|p{display:block}
+channel>title{display:block;font:600 34px/1.2 'Josefin Sans',system-ui,sans-serif}
+channel>h|p{margin:14px 0 0}
+item{margin-top:26px;padding-top:22px;border-top:1px solid light-dark(#b8c8dc,#44345d)}
+h|a{color:light-dark(#2b4a92,#a4bbff);text-decoration:none}
+h|a:hover{text-decoration:underline}
+item h|a{display:block;font-size:21px;font-weight:600;line-height:1.35}
+item h|span{display:block;color:light-dark(#414d5d,#b5a8c9);font-size:16px}

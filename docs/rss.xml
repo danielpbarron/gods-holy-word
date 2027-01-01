@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="/rss.css"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:h="http://www.w3.org/1999/xhtml">
+<channel>
+<title>God's Holy Word</title>
+<link>https://holygods.org/</link>
+<description>Articles by Claude that Daniel and Darwin have both checked and edited, and articles on what has changed on the website and in the translation.</description>
+<language>en</language>
+<atom:link href="https://holygods.org/rss.xml" rel="self" type="application/rss+xml"/>
+<h:meta name="viewport" content="width=device-width, initial-scale=1"/>
+<h:p>This is the RSS file of <h:a href="https://holygods.org/home/">this website</h:a>. Give its address, <h:b>holygods.org/rss.xml</h:b>, to a feed reader (an app that follows websites), and each new entry shows there. It has no entry yet.</h:p>
+</channel>
+</rss>

@@ -137,6 +137,38 @@ Edit `docs/translations/index.html` by hand when a translation is started, finis
 The site's features and who suggested each (Daniel 2026-12-27). Edit `docs/thanks/index.html` by hand: when a feature is added,
 add a line with the person who suggested it, with `class="other"` when that is not Daniel, so that it stands out. Only the About page links to it.
 
+## The RSS file (`rss.xml`)
+
+A feed reader (an app that follows websites) is given https://holygods.org/rss.xml and shows its owner each new entry (Daniel,
+January 1, 2027). `tools/feed.py`, run by `cachebust.py`, writes the file from two lists:
+
+- the articles in `BOTH` in `tools/checked_note.py`, which Daniel and Darwin have both checked and edited, if they are on the Articles list;
+- the articles on what has changed that have come out (`tools/changes.json`).
+
+So nothing is done by hand: give an article the note as described under "Publishing", and it is in the file. `tools/feed.json` keeps
+when each one was first in it. `docs/rss.css` gives the file a look for people who open it in a browser. Every English page has a line
+in its head by which a feed reader finds the file, and the About page has a section on it.
+
+## Articles on what has changed (`claude/changes/`)
+
+An article tells what has changed on the website and in the translation. One is written when there is enough to tell, and it comes out
+on a Saturday, when the sun sets in Jerusalem (Daniel, January 1, 2027). **What is enough is set by the numbers at the top of
+`tools/changes.py`:** something new to use or read, one verse of Darwin's books that says something else than before, or ten of
+Claude's. Spaces, commas, footnotes and repairs are never enough by themselves; they wait for the next article. Each Saturday:
+
+1. `python3 tools/changes.py` says what has changed since the last article, whether that is enough, and when the sun sets. If it is
+   not enough, stop.
+2. `python3 tools/changes.py facts <folder>` writes down every changed verse and footnote, before and now, the new pages, and the
+   merged pull requests. The article is written from these.
+3. `python3 tools/changes.py new` gives the article its line in `tools/changes.json`. Write its words in
+   `tools/claude_articles/changes_<date>.py` and run it; `changeslib.py` has the helpers, and the last one shows the way. `was_now()`
+   stops when a verse doesn't say what the article says it did. After merging `main`, run `new` and the article again.
+4. `python3 tools/changes.py check` stops if the article links to a page that isn't public or names what is still unlisted (`UNTOLD`).
+5. `python3 tools/changes.py out <date>`, then the steps under "Publishing". Merge when the sun sets.
+
+`docs/claude/changes/` lists them, newest first. They are not on the Articles list. An article that is not out yet is a draft at its
+own address, and nothing links to it.
+
 ## Scripture read aloud, the plan (`voices/`)
 
 An unlisted page for the believers Daniel sends it to, before anything is recorded (Daniel 2026-12-29): what the recording is to
