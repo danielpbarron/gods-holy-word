@@ -104,7 +104,9 @@ the list by themselves.
 **Articles that Daniel and Darwin have checked and edited.** Once both of them have gone through a whole article of Claude's, its
 byline says "produced by Claude · checked and edited by Daniel and Darwin" (Darwin's words, January 1, 2027) in place of "by Claude,
 ... not written or reviewed by Darwin Fish". Add the article's address to `BOTH` in `tools/checked_note.py`, then do the steps above.
-Daniel's check of the quotes alone doesn't count, and no article has the note until they say they are done with it.
+Daniel's check of the quotes alone doesn't count, and no article has the note until they say they are done with it. `cachebust.py`
+then keeps the article's words in `tools/checked_articles/`, and when they are changed later it says so; the next article on what has
+changed tells it.
 
 **Bold, italics and underlining in a quote.** Claude's articles keep what the source has, and say so in the parentheses after the
 quote, in Darwin's words: "bold in original", "italics in original" (Daniel, December 28, 2026). `tools/claude_articles/source_marks.py`
@@ -140,13 +142,15 @@ add a line with the person who suggested it, with `class="other"` when that is n
 ## The RSS file (`rss.xml`)
 
 A feed reader (an app that follows websites) is given https://holygods.org/rss.xml and shows its owner each new entry (Daniel,
-January 1, 2027). `tools/feed.py`, run by `cachebust.py`, writes the file from two lists:
+January 1, 2027). `tools/feed.py`, run by `cachebust.py`, writes the file from three lists:
 
+- Darwin's articles that are new on the Articles list (`tools/listed.json`). Everything mirrored from his sites counts as approved by
+  him (Daniel, the same day). The ones that were here before that day are not in the file, or a reader would be shown all of them as new;
 - the articles in `BOTH` in `tools/checked_note.py`, which Daniel and Darwin have both checked and edited, if they are on the Articles list;
 - the articles on what has changed that have come out (`tools/changes.json`).
 
-So nothing is done by hand: give an article the note as described under "Publishing", and it is in the file. `tools/feed.json` keeps
-when each one was first in it. `docs/rss.css` gives the file a look for people who open it in a browser. Every English page has a line
+So nothing is done by hand: mirror an article of Darwin's, or give one of Claude's the note as described under "Publishing", and it is
+in the file. `tools/feed.json` keeps when each one with the note was first in it. `docs/rss.css` gives the file a look for people who open it in a browser. Every English page has a line
 in its head by which a feed reader finds the file, and the About page has a section on it.
 
 ## Articles on what has changed (`claude/changes/`)
@@ -154,15 +158,20 @@ in its head by which a feed reader finds the file, and the About page has a sect
 An article tells what has changed on the website and in the translation. One is written when there is enough to tell, and it comes out
 on a Saturday, when the sun sets in Jerusalem (Daniel, January 1, 2027). **What is enough is set by the numbers at the top of
 `tools/changes.py`:** something new to use or read, one verse of Darwin's books that says something else than before, or ten of
-Claude's. Spaces, commas, footnotes and repairs are never enough by themselves; they wait for the next article. Each Saturday:
+Claude's. Spaces, commas, footnotes and repairs are never enough by themselves; they wait for the next article.
+
+They also tell what has changed in articles, but only in those that Darwin has approved (Daniel, the same day): his own, and those of
+Claude's with the note "checked and edited by Daniel and Darwin", from the time they got it. Ten changed paragraphs in them are enough
+for an article too. Don't tell the changes in Claude's other articles. Each Saturday:
 
 1. `python3 tools/changes.py` says what has changed since the last article, whether that is enough, and when the sun sets. If it is
    not enough, stop.
-2. `python3 tools/changes.py facts <folder>` writes down every changed verse and footnote, before and now, the new pages, and the
-   merged pull requests. The article is written from these.
+2. `python3 tools/changes.py facts <folder>` writes down every changed verse, footnote and paragraph, before and now, the new pages,
+   and the merged pull requests. The article is written from these.
 3. `python3 tools/changes.py new` gives the article its line in `tools/changes.json`. Write its words in
    `tools/claude_articles/changes_<date>.py` and run it; `changeslib.py` has the helpers, and the last one shows the way. `was_now()`
-   stops when a verse doesn't say what the article says it did. After merging `main`, run `new` and the article again.
+   stops when a verse doesn't say what the article says it did, `article_now()` the same for an article, and `all_told()` when a
+   changed article is left out. After merging `main`, run `new` and the article again.
 4. `python3 tools/changes.py check` stops if the article links to a page that isn't public or names what is still unlisted (`UNTOLD`).
 5. `python3 tools/changes.py out <date>`, then the steps under "Publishing". Merge when the sun sets.
 

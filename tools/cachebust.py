@@ -58,12 +58,13 @@ import page_buttons
 print('pages with the button row updated:', page_buttons.apply_all())
 print('search data (verses, articles):', search_index.build())
 print('closest-in-meaning search:', search_index.behind())
+import newest
+print('articles new to the Articles list:', newest.apply())
 import changes
+print('checked and edited articles that say something else since (the next article on what has changed tells it):', ', '.join(changes.keep()) or 'none')
 print('articles on what has changed that have come out:', changes.build())
 import feed
 print('entries in the RSS file:', feed.build(), '· pages that name it:', feed.link_all())
-import newest
-print('articles new to the Articles list:', newest.apply())
 import ai_files
 print('files for AI written:', ai_files.build())
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs')
