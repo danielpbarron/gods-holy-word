@@ -4,8 +4,12 @@
 # saturday, at the time when the sun sets in Jerusalem"). Each one is also in the RSS file (tools/feed.py). How a Saturday goes is in
 # README.md, "Articles on what has changed".
 #
+# They also tell what has changed in articles, but only "articles that have been approved by darwin already": his own, and those of
+# Claude's with the note "checked and edited by Daniel and Darwin" (tools/checked_note.py), from the time they got it (Daniel, the same day).
+#
 #   python3 tools/changes.py               what has changed since the last one, whether that is enough, and when the sun sets on Saturday
-#   python3 tools/changes.py facts <dir>   all of it for whoever writes: every verse and footnote before and now, new pages, pull requests
+#   python3 tools/changes.py facts <dir>   all of it for whoever writes: every verse, footnote and place in an article before and now, new
+#                                          pages, pull requests
 #   python3 tools/changes.py new           begins the one for the coming Saturday: a line in tools/changes.json. Run it again after
 #                                          merging main and it takes in what has come since
 #   python3 tools/changes.py out <date>    it comes out, dated at that day's sunset: in the RSS file, on the list page and in the sitemap.
@@ -18,10 +22,12 @@
 NEW_THINGS = 1        # something new that a reader can use or read: a feature, an article, a language
 DARWIN_VERSES = 1     # verses of Darwin's books that say something else than before
 CLAUDE_VERSES = 10    # the same in Claude's books
+ARTICLE_PLACES = 10   # paragraphs that say something else in Darwin's own articles, and in those that he and Daniel have checked and edited
 # Smaller things (spaces, commas, footnotes, repairs) are never enough by themselves. They wait for the next article.
 WEEKDAY = 5           # the day an article comes out, at sunset in Jerusalem: 0 is Monday, 5 Saturday, 6 Sunday
 
-import collections, datetime as dt, glob, html, json, os, re, subprocess, sys, urllib.parse
+import collections, datetime as dt, difflib, glob, html, json, os, re, subprocess, sys, urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -31,6 +37,7 @@ import sunset
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 D = os.path.join(ROOT, 'docs')
 LOG = os.path.join(HERE, 'changes.json')
+CHECKED = os.path.join(HERE, 'checked_articles')   # the words of each article with the note, as they were when it got it or when last told here
 SITE = 'https://holygods.org/'
 UTC = dt.timezone.utc
 TITLE = 'What Has Changed'
@@ -116,6 +123,17 @@ def notes(d):
     return {ch['n']: [' '.join(html.unescape(TAG.sub('', t)).split()) for _, t in ch.get('notes', [])] for ch in d['chapters']}
 
 
+def paired(gone, came):
+    """[(before, now)] of two lists of texts: each new one with the old one most like it, and None where there is none"""
+    gone, got = list(gone), []
+    for n in came:
+        best = max(gone, key=lambda g: difflib.SequenceMatcher(None, g[:600], n[:600]).quick_ratio(), default=None)
+        if best and difflib.SequenceMatcher(None, best[:600], n[:600]).ratio() > .5: gone.remove(best)
+        else: best = None
+        got.append((best, n))
+    return got + [(g, None) for g in gone]
+
+
 def translation(a, b):
     """{book: {name, darwin, verses: [(chapter, verse, before, now)] (other words), small: the same (only spaces or commas),
     notes: [(chapter, before, now)], with None where a footnote is new or gone}}"""
@@ -130,16 +148,66 @@ def translation(a, b):
         x, y, fn = notes(old), notes(new), []
         for c in sorted(set(x) | set(y)):
             p, q = collections.Counter(x.get(c, [])), collections.Counter(y.get(c, []))
-            gone, came = [n for n in x.get(c, []) if (p - q)[n]], [n for n in y.get(c, []) if (q - p)[n]]
-            import difflib
-            for n in came:      # the footnote it was before: the one most like it
-                best = max(gone, key=lambda g: difflib.SequenceMatcher(None, g[:600], n[:600]).quick_ratio(), default=None)
-                if best and difflib.SequenceMatcher(None, best[:600], n[:600]).ratio() > .5: gone.remove(best)
-                else: best = None
-                fn.append((c, best, n))
-            fn += [(c, n, None) for n in gone]
+            fn += [(c, *pair) for pair in paired([n for n in x.get(c, []) if (p - q)[n]], [n for n in y.get(c, []) if (q - p)[n]])]
         if diff or fn: res[bk['s']] = {'name': bk['n'], 'darwin': bool(bk['d']), 'verses': said, 'small': [v for v in diff if v not in said], 'notes': fn}
     return res
+
+
+# An article's words: without its byline, the note on correction, trackbacks, play buttons, and the marks of its footnotes
+CUT = re.compile(r'<aside class="correction".*?</aside>|<section class="trackbacks".*?</section>|<(script|style|svg|button)\b.*?</\1>'
+                 r'|<sup class="fn">.*?</sup>|<a class="n".*?</a>', re.S)
+BLOCK = re.compile(r'</?(?:p|li|h\d|div|blockquote|section|ol|ul|table|tr|td)\b[^>]*>')
+
+
+def words_of(page_):
+    """The paragraphs of an article, its headings and footnotes too."""
+    s = CUT.sub('', page_[page_.index('<h1'):page_.index('</main>')])
+    return [t for t in (' '.join(html.unescape(TAG.sub('', b)).split()) for b in BLOCK.split(s)) if t]
+
+
+def copy_of(slug): return f'{CHECKED}/{slug.replace("/", "_")}.txt'
+
+
+def noted(sha):
+    """The articles of Claude's that had the note in this commit: what follows holygods.org/claude/ in their addresses."""
+    return re.findall(r"['\"]([^'\"]+)['\"]", re.search(r'^BOTH = \[(.*?)\]', show(sha, 'tools/checked_note.py') or 'BOTH = []', re.S | re.M)[1])
+
+
+def articles(a, b):
+    """{address: {name, darwin, places: [(before, now)] (paragraphs that say something else), small: the same (only spaces or commas)}} of
+    the articles that Darwin wrote or has approved, if they are on the Articles list: his own between the two commits, and Claude's since
+    they got the note or were last told."""
+    import newest
+    on = newest.listed(show(b, 'docs/atc/articles/index.html')); both = set(noted(b))
+
+    def one(art):
+        path, name, claude = art
+        if claude and path.removeprefix('claude/') not in both: return
+        old = show(b, os.path.relpath(copy_of(path.removeprefix('claude/')), ROOT)) if claude else show(a, f'docs/{path}/index.html')
+        new = show(b, f'docs/{path}/index.html')
+        if not old or not new: return       # a new one is among the new pages
+        x, y = old.splitlines() if claude else words_of(old), words_of(new)
+        if x == y: return
+        p, q = collections.Counter(x), collections.Counter(y)
+        diff = paired([t for t in x if (p - q)[t]], [t for t in y if (q - p)[t]])
+        said = [d for d in diff if letters(d[0]) != letters(d[1])]
+        return path, {'name': name, 'darwin': not claude, 'places': said, 'small': [d for d in diff if d not in said]}
+    with ThreadPoolExecutor(8) as ex: return dict(r for r in ex.map(one, on) if r)
+
+
+def keep():
+    """Keeps the words of each article that has just got the note, and drops those of one that no longer has it. Returns the names of
+    the articles that say something else than when they got it or were last told. Run by tools/cachebust.py."""
+    import checked_note
+    os.makedirs(CHECKED, exist_ok=True)
+    want = {copy_of(s): s for s in checked_note.BOTH}; changed = []
+    for f in glob.glob(f'{CHECKED}/*.txt'):
+        if f not in want: os.remove(f)
+    for f, slug in want.items():
+        now = '\n'.join(words_of(open(f'{D}/claude/{slug}/index.html', encoding='utf-8').read())) + '\n'
+        if not os.path.exists(f): open(f, 'w', encoding='utf-8').write(now)
+        elif letters(open(f, encoding='utf-8').read()) != letters(now): changed.append(slug)
+    return changed
 
 
 def addresses_of(sha): return set(re.findall(r'<loc>(.*?)</loc>', show(sha, 'docs/sitemap.xml') or ''))
@@ -176,12 +244,13 @@ def count(tr):
     return n('verses', True), n('verses', False), n('small'), n('notes')
 
 
-def enough(pages, features, darwin, claude):
+def enough(pages, features, darwin, claude, places):
     """Why there is enough for an article; empty when there is not."""
     why = []
     if NEW_THINGS and len(pages) + len(features) >= NEW_THINGS: why.append('something new to use or read')
     if DARWIN_VERSES and darwin >= DARWIN_VERSES: why.append("what Darwin's books say")
     if CLAUDE_VERSES and claude >= CLAUDE_VERSES: why.append("what Claude's books say")
+    if ARTICLE_PLACES and places >= ARTICLE_PLACES: why.append('what the articles say')
     return why
 
 
@@ -195,12 +264,15 @@ def when(now=None):
 def report():
     a, b = since(), main_now(); have(a)
     pages, features = new_things(a, b); tr = translation(a, b); darwin, claude, small, fn = count(tr)
+    arts = {p: x for p, x in articles(a, b).items() if x['places']}; places = sum(len(x['places']) for x in arts.values())
     print(f'From {a[:8]} ({git("show", "-s", "--format=%cd", "--date=format:%B %-d, %Y", a).strip()}) to {b[:8]}:')
     print(f'  new pages: {len(pages)}' + ''.join(f'\n    {u}' for u in pages[:60]))
     print(f'  new features on the Thank you page: {len(features)}' + ''.join(f'\n    {f}' for f in features))
     print(f"  verses with other words: {darwin} in Darwin's books, {claude} in Claude's")
     print(f'  verses with only a space or comma changed: {small}; footnotes changed, new or gone: {fn}')
-    why = enough(pages, features, darwin, claude)
+    print(f"  Darwin's own articles, and those with the note, that say something else: {len(arts)} ({places} paragraphs)"
+          + ''.join(f'\n    {x["name"]}{"" if x["darwin"] else " (by Claude)"}: {len(x["places"])}' for x in arts.values()))
+    why = enough(pages, features, darwin, claude, places)
     print('ENOUGH for an article: ' + ', '.join(why) + '.' if why else 'NOT ENOUGH for an article. It waits.')
     print(when()[1])
     return bool(why)
@@ -227,6 +299,8 @@ def facts(folder):
         put(f'{who}-verses.txt', [f'{x["name"]} {c}:{v}\n  before: {p}\n  now:    {q}' for x in books for c, v, p, q in x['verses']])
         put(f'{who}-small.txt', [f'{x["name"]} {c}:{v}\n  before: {p}\n  now:    {q}' for x in books for c, v, p, q in x['small']])
         put(f'{who}-footnotes.txt', [f'{x["name"]} {c}\n  before: {p}\n  now:    {q}' for x in books for c, p, q in x['notes']])
+    put('articles.txt', [f'=== {x["name"]}{"" if x["darwin"] else " (by Claude)"}, {SITE}{p}/\n' + '\n'.join(f'  before: {v}\n  now:    {w}' for v, w in x['places'] + x['small'])
+                         for p, x in articles(a, b).items()])
     put('new.txt', pages + features)
     put('pulls.txt', [f'=== #{p["number"]} {p["title"]} ({p["merged_at"]})\n' + re.sub(r'<!--.*?-->|_Requested by.*?_\n|🤖 Generated.*', '', p['body'] or '', flags=re.S).strip()
                       for p in pulls(dt.datetime.fromisoformat(git('show', '-s', '--format=%cI', a).strip()).astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ'))])
@@ -247,6 +321,8 @@ def come_out(date):
     if not os.path.isfile(f'{D}/{page(date)}'): sys.exit(f'docs/{page(date)} is not written yet')
     if not e['summary']: sys.exit('its summary in tools/changes.json is empty (the article\'s script gives it)')
     e['out'] = f'{sunset.sunset(dt.date.fromisoformat(date)):%Y-%m-%dT%H:%M:%SZ}'
+    for path, x in articles(e['from'], e['to']).items():        # what it told of the articles with the note is not told again
+        if not x['darwin']: open(copy_of(path.removeprefix('claude/')), 'w', encoding='utf-8').write('\n'.join(words_of(show(e['to'], f'docs/{path}/index.html'))) + '\n')
     save(d); print(f'{date} comes out at {e["out"]}. Now the steps under "Publishing" in README.md; merge at that time.')
 
 

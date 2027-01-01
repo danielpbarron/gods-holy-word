@@ -10,13 +10,14 @@ from fslib import linkify
 
 E = {}              # the article's line in tools/changes.json
 TR = {}             # every book that changed: changes.translation()
+ARTS = {}           # every article of Darwin's, and every one with the note, that changed: changes.articles()
 BEFORE, NOW = {}, {}
 
 
 def begin(date):
     """date: the Saturday it comes out, which must have its line in tools/changes.json (python3 tools/changes.py new)."""
     E.update(next(a for a in changes.log()['articles'] if a['date'] == date)); changes.have(E['from']); changes.have(E['to'])
-    TR.update(changes.translation(E['from'], E['to']))
+    TR.update(changes.translation(E['from'], E['to'])); ARTS.update(changes.articles(E['from'], E['to']))
 
 
 def L(page, text):
@@ -51,6 +52,29 @@ def was_now(*rows):
             if words not in text: sys.exit(f'{ref} does not say "{words}" in {sha[:8]}: {text}')
         out.append(f'<li>{r(name, int(c), int(v), ref)}: "<b>{now}</b>"; before, "{before}".{" " + more[0] if more else ""}</li>')
     Q('<ul>' + ''.join(out) + '</ul>')
+
+
+def _places(address):
+    if address not in ARTS: sys.exit(f'{address} has not changed, or it is neither Darwin\'s own nor checked and edited by him and Daniel')
+    return ARTS[address]['places'] + ARTS[address]['small']
+
+
+def article_now(address, before, now):
+    """'"now"; before, "before"' for an article, by its address ("atc/believers"). It stops if the article didn't and doesn't say so."""
+    if not any(before in (x or '') and now in (y or '') for x, y in _places(address)): sys.exit(f'{address}: "{before}" has not become "{now}"')
+    return f'"{now}"; before, "{before}"'
+
+
+def article_gone(address, words):
+    """Words that were in an article and no longer are."""
+    if not any(words in (x or '') and words not in (y or '') for x, y in _places(address)): sys.exit(f'{address}: "{words}" has not been taken out')
+    return f'"{words}"'
+
+
+def all_told(*addresses):
+    """Stops when an article changed that the text says nothing of."""
+    left = [f'{x["name"]} ({p})' for p, x in ARTS.items() if x['places'] and p not in addresses]
+    if left: sys.exit('the text says nothing of the changes in ' + ', '.join(left))
 
 
 def every_verse(darwin):

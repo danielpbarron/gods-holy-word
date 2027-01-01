@@ -43,7 +43,7 @@ P('Darwin has also begun to go over verses of these books himself. A verse that 
 
 H('III', 'New On This Website')
 Q('<ul>' + ''.join(f'<li><b>{a}.</b> {b}</li>' for a, b in [
-  ('RSS', f"This website has {L('about/#rss', 'an RSS file')} now, for those who use a feed reader. These articles are in it, and each article of Claude's will be too, once Daniel and Darwin have both checked and edited it."),
+  ('RSS', f"This website has {L('about/#rss', 'an RSS file')} now, for those who use a feed reader. These articles are in it. Each new article of Darwin's will be in it too, and so will each article of Claude's, once Daniel and Darwin have both checked and edited it."),
   ('Room to read', 'The bars at the top leave the screen as you read on, and the row of icons comes back when you scroll up. In the header, the open book goes to the books, the newspaper to the articles, and the i in a circle to the page about this site.'),
   ('Search inside the page', 'The magnifying glass above a title marks the places on that page that have your words, in the footnotes too. The Search button beside it looks through the whole website.'),
   ('Search in one book or chapter', f'''Type the place with the words, such as "{L('search/?q=faith+in+hebrews', 'faith in Hebrews')}" or "{L('search/?q=faith+in+hebrews+11', 'faith in Hebrews 11')}".'''),
@@ -57,9 +57,17 @@ Q('<ul>' + ''.join(f'<li><b>{a}.</b> {b}</li>' for a, b in [
 ]) + '</ul>')
 
 H('IV', 'Articles')
-P(f"Three articles are new: {L('claude/swindoll/', 'The False Teaching Of Chuck Swindoll')}, {L('claude/tbn/', 'The False Teaching Of TBN')}, and {L('claude/cbn/', 'The False Teaching Of CBN')}.")
-P(f"On December 27 Claude's articles were taken off the {L('atc/articles/', 'Articles page')}, until Daniel had checked every quotation in them against its source. By the end of the next day all 38 were back. Since then, sentences in them that said more than Scripture says, or more than their source says, have been corrected, and Scripture that is quoted inside a sentence now stands in bold.")
-P(f"Three of Darwin's own articles have his latest changes: {L('atc/believers/', 'Believers Of The Past')}, {L('atc/heisholygods/', 'He Is Holy Gods')}, and {L('atc/movieexodus/', 'Exodus: Gods and Kings (The Movie)')}.")
+P(f"Three articles by Claude are new: {L('claude/swindoll/', 'The False Teaching Of Chuck Swindoll')}, {L('claude/tbn/', 'The False Teaching Of TBN')}, and {L('claude/cbn/', 'The False Teaching Of CBN')}.")
+P(f"On December 27 Claude's articles were taken off the {L('atc/articles/', 'Articles page')}, until Daniel had checked every quotation in them against its source. By the end of the next day all 38 were back.")
+article_now('atc/heisholygods', 'For a singular context, see Judges 3:25', 'For a singular context, see Genesis 40:1; Judges 3:25')
+article_now('atc/heisholygods', 'Jerusalem Is God. The Seven Spirits Are God.', 'The Seven Spirits Are God. Jerusalem Is God.')
+P('Darwin changed three of his own articles:')
+Q('<ul>' + ''.join(f'<li>{x}</li>' for x in (
+  f"{L('atc/believers/', 'Believers Of The Past')}: {article_now('atc/believers', 'Scripture records only a few for a period of about 400 years (Galatians 3:17)', 'Scripture records only a few')}.",
+  f"{L('atc/heisholygods/', 'He Is Holy Gods')}: Genesis 40:1 is added to the verses in which the Hebrew says \"their lords\" of one man, and \"The Seven Spirits Are God\" now comes before \"Jerusalem Is God.\"",
+  f"{L('atc/movieexodus/', 'Exodus: Gods and Kings (The Movie)')}: he took out the comparison that began, {article_gone('atc/movieexodus', 'Moses comes to Pharaoh by himself and warns him the firstborn are going to be killed.')}",
+)) + '</ul>')
+all_told('atc/believers', 'atc/heisholygods', 'atc/movieexodus')
 
 H('V', "Every Changed Verse In Darwin's Books")
 P('These are the verses that have other words than before.')
