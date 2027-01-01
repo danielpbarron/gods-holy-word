@@ -101,6 +101,11 @@ quote against its source. To put one back: add its address to `CHECKED` in `tool
 `python3 tools/articles_index.py refresh`, then the steps above. The home page, the search, the sitemap and the files for AI follow
 the list by themselves.
 
+**Articles that Daniel and Darwin have checked and edited.** Once both of them have gone through a whole article of Claude's, its
+byline says "produced by Claude · checked and edited by Daniel and Darwin" (Darwin's words, January 1, 2027) in place of "by Claude,
+... not written or reviewed by Darwin Fish". Add the article's address to `BOTH` in `tools/checked_note.py`, then do the steps above.
+Daniel's check of the quotes alone doesn't count, and no article has the note until they say they are done with it.
+
 **Bold, italics and underlining in a quote.** Claude's articles keep what the source has, and say so in the parentheses after the
 quote, in Darwin's words: "bold in original", "italics in original" (Daniel, December 28, 2026). `tools/claude_articles/source_marks.py`
 adds it when an article is written. When the emphasis is ours, write it by hand: "(Luke 8:12, italics added)".
