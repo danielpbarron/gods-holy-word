@@ -64,7 +64,7 @@ P('Does He care for any individual? In another episode it is put as bluntly as i
 Q(S('Isaiah 49:14-16', keep=[]))
 P('There is one more thing that he will not have. In a list of what goes wrong with a religion he comes to people who say ' + inl('echo', 'God is love and all of that mystic nonsense', words='God is love and all of that mystic nonsense') + '. This is where the nonsense comes from:')
 Q(S('1 John 4:8-10', keep=[]))
-P('He has met people who quote three words of that to mean that God approves of whatever they do, and he is right to have no patience with them. John leaves them no room. The love that he is talking about sent a son to die for sins. If God approved of whatever we do, He would not have needed to. (See Darwin Fish\'s article ' + A('godislove', 'God Is Love') + '.) But look at what John says of the man who throws out the love together with those people: he "did not know the God."')
+P('Malcolm Collins has met people who quote three words of that to mean that God approves of whatever they do, and he is right to have no patience with them. John leaves them no room. The love that he is talking about sent a son to die for sins. If God approved of whatever we do, He would not have needed to. (See Darwin Fish\'s article ' + A('godislove', 'God Is Love') + '.) But look at what John says of the man who throws out the love together with those people: he "did not know the God."')
 
 H('V', '"The Ability To Quote Unquote, Talk To God"')
 P('"Tract 4" says that what it has taught about images matters most to those who')
@@ -84,7 +84,7 @@ Q(say('T4', 'And so even if God does have the capacity to talk to humans it appe
       words=('even if God does have the capacity to talk', 'or the basilisk talking to them')))
 P('If that were so, there could not have been any prophets, and he says that he believes in a great many. How did Moses know who was speaking to him? And how does Malcolm Collins know that Moses was right? The Scripture tells us how such things are known. "To the law and to the testimony! If they do not speak according to this word, it is because there is no dawn for them" (Isaiah 8:20). "Test the spirits, whether they are of the God," John says, and he goes on to tell us how to do it (1 John 4:1-3). And there is something that belongs to those who are His:')
 Q(S('John 10:4-5', keep=[]))
-P('His other reason is that God is too great for it. He reads this to us from Winwood Reade, whose book the Collinses have added to their Bible:')
+P('Malcolm Collins\'s other reason is that God is too great for it. He reads this to us from Winwood Reade, whose book the Collinses have added to their Bible:')
 # Daniel 2026-12-30 (on do-not-add): a remark on a quote's wording "should be a footnote on the quote it is about"
 DEIGN = own('The show\'s transcript of the recording has "does not de to have." In the written tract it is "does not deign to have."')
 Q(say('T4', 'God is so great that he cannot be defined by us. God is so great that he does not deign to have personal relations with us as human atoms that are called men.' + DEIGN, 'Winwood Reade, read by Malcolm Collins',

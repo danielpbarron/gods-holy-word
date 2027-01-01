@@ -40,7 +40,7 @@ Q(say('T2', 'We hardly think God is a good answer to this question. The position
 P('That is the first verse of the Bible denied: "In the beginning Gods, he created the heavens and the earth" (Genesis 1:1). And John writes,')
 Q(S('John 1:1-3', keep=['Is there anything that was not made?']))
 P('"All things were made through him" leaves nothing out. Mankind was made through Him, so He did not come from mankind. "And he is before all things, and the all holds together in him" (Colossians 1:17).')
-P('What he calls ' + inl('T2', 'the most unlikely of all possibilities') + ' is what every man already knows from looking at the world:')
+P('What Malcolm Collins calls ' + inl('T2', 'the most unlikely of all possibilities') + ' is what every man already knows from looking at the world:')
 Q(S('Romans 1:20'))
 P('And there is a word in Scripture for gods who did not make the world:')
 Q(S('Jeremiah 10:10-11'))
@@ -74,7 +74,7 @@ P('They say the first chapter of Genesis supports them. God said, "Let us make m
 Q(say('T9', 'Well, if our interpretation of God is correct in that he is what man eventually evolves into millions of years from now, then this text basically lays that out while also pointing out that we are fundamentally not different from animals in our current state.'))
 P('This is the text:')
 Q(S('Genesis 1:26-27', keep=['“our image” - ', 'God, who is One God (Deuteronomy 6:4)']))
-P('His argument is that the Hebrew word for "created" in verse 27 need not be past. He says that if the writer had meant that man was already made, there were ' + inl('T9', 'three easy ways they could have done that', words='three three easy ways they could have done that') + '. Moses used all three.')
+P('Malcolm Collins\'s argument is that the Hebrew word for "created" in verse 27 need not be past. He says that if the writer had meant that man was already made, there were ' + inl('T9', 'three easy ways they could have done that', words='three three easy ways they could have done that') + '. Moses used all three.')
 # Daniel 2026-12-26: he says "wayyiqtol" (the show's transcript leaves the word out, the written tract has it), and the note on the Hebrew word
 SEEN = own('<a href="../../../genesis/1/#~hl=og:%s">See this word in the Hebrew of Genesis 1:27</a>.' % urllib.parse.quote('וַיִּבְרָ֨א'))
 P('<b>1.</b> ' + inl('T9', 'They could have used the narrative past form called wayyiqtol or something which is commonly used in Hebrew to describe sequential past events.', words=('They could have used the narrative', 'Hebrew to describe sequential past events.')) +
@@ -82,20 +82,20 @@ P('<b>1.</b> ' + inl('T9', 'They could have used the narrative past form called 
 P('<b>2.</b> ' + inl('T9', 'They could have used the perfect tense with a specific temporal marker like on that day or then that would have locked it in the past.') + ' They did:')
 Q(S('Genesis 5:1-2'))
 P('<b>3.</b> ' + inl('T9', 'Or they could have used adverbs or phrases that specifically indicate completion like finished or completed.') +
-  ' They did. The sixth day closes with, "And Gods, he saw all that he had made and behold, it was very good" (Genesis 1:31), and the next words are, "So the heavens and the earth and all their host were finished" (Genesis 2:1). He points to the verse after that one himself, as an example of ' +
+  ' They did. The sixth day closes with, "And Gods, he saw all that he had made and behold, it was very good" (Genesis 1:31), and the next words are, "So the heavens and the earth and all their host were finished" (Genesis 2:1). Malcolm Collins points to the verse after that one himself, as an example of ' +
   inl('T9', 'definitive past tense construction', words='definitive Past tense construction') + '. But the work it says God finished is the work of the six days, and the making of man is part of it.')
 P('Yet he concludes,')
 Q(say('T9', 'In other words, this line literally reads, "We are in the process of being crafted into God\'s image.'))
 P('It does not. After the flood God gave the reason why a murderer must die: "because in the image of Gods he made the Adam" (Genesis 9:6). He made him so. '
   'Paul says of a man living now, "being an image and glory of God" (1 Corinthians 11:7). He does not say that he will be.')
 P('In one thing he is right. The word for "image" is used for a physical image, and many who call themselves Christians will not have it so. He used to think as they do, that it could not mean ' + inl('T9', 'a big naked guy', words='a big naked guy doesn\'t exist floating in space') + '. But the Scripture says, "Yehvah is a man of war" (Exodus 15:3). God is a Man, and He made Adam in His likeness (see Darwin Fish\'s article ' + AS('lordisaman', 'i-god-appears-as-a-man', 'The Lord Is A Man') + '). He was a Man before He made any man, which is how He could make one in His image.')
-P('He also asks who the "us" and "our" are, and he is right that this should not be brushed off. His answer is that God is ' + inl('T9', 'likely a hive mind made up of interconnected brains of whatever humans evolve into in the next few million years') +
+P('Malcolm Collins also asks who the "us" and "our" are, and he is right that this should not be brushed off. His answer is that God is ' + inl('T9', 'likely a hive mind made up of interconnected brains of whatever humans evolve into in the next few million years') +
   '. But the ones who said "Let us make man" were there before man was made. Scripture says who they are: "he is holy Gods" (Joshua 24:19; see ' + A('heisholygods', 'He Is Holy Gods') + ').')
 
 H('VII', '"God\'s Current State Of Development"')
 P('This teaching is their answer to why there is suffering. "Tract 9" says,')
 Q(say('T9', 'God\'s current state of development is bound by causality. If future humanity becomes God or forms part of what we call God, then obviously God cannot prevent all past suffering without negating its own existence.', words='God\'s current state of Development is bound by causality. If future humanity becomes God or forms part of what we call God, then obviously God cannot prevent all past suffering without negating its own existence.'))
-P('He said in 2026 that ' + inl('split', 'He cannot just erase evil') + ' because it would make a paradox in time, and that this ' + inl('split', 'solves it for me') + '.')
+P('Malcolm Collins said in 2026 that ' + inl('split', 'He cannot just erase evil') + ' because it would make a paradox in time, and that this ' + inl('split', 'solves it for me') + '.')
 P('That is a God who would stop it if he could. The God of the Bible is not tied. "He has done whatever he pleased" (Psalm 115:3). And He does not say that evil came because He could not help it. He says that He does it:')
 Q(S('Isaiah 45:7', keep=['So Darwin words this verse']))
 P('"Is it not from the mouth of the Most High that the bad and the good go out?" (Lamentations 3:38). He subjected the creation to futility, and He did it "upon hope, that the creation itself will also be set free" (Romans 8:20-21). And for those who are His He will end it, without "negating" Himself: '

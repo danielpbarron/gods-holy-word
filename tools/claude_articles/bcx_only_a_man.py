@@ -17,7 +17,7 @@ Q(say('T10', 'the Messiah, as he\'s written in the Old Testament, is very clearl
 P('And in "Tract 27,"')
 Q(web(T27[0], 'I will never buy that Jesus is God.', MC + T27[1]))
 P('He adds there that this is "not a part of techno puritanism necessarily." But it is what they teach, over and over, in at least twenty-seven episodes and on the website.')
-P('He is a man. "There is one God, and one mediator of God and men, a man, Christ Joshua" (1 Timothy 2:5). But He was a Man before there were any men on the earth, for "the second man is the lord out of heaven" (1 Corinthians 15:47), and He is God. Of whether this matters, He said,')
+P('Joshua is a man. "There is one God, and one mediator of God and men, a man, Christ Joshua" (1 Timothy 2:5). But He was a Man before there were any men on the earth, for "the second man is the lord out of heaven" (1 Corinthians 15:47), and He is God. Of whether this matters, He said,')
 Q(S('John 8:24', keep=['εγω ειμι (egô eimi)']))
 
 H('II', '"He Is Not Literally God\'s Son"')
