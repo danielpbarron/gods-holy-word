@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 Claude's renderings in the style of Darwin Fish's translation
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-30 from https://holygods.org
+Generated 2027-01-01 from https://holygods.org
 File 6 of 6: 1 Corinthians to Revelation, Claude's renderings
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -12,7 +12,8 @@ WHO WROTE WHAT (read this first)
 - CLAUDE (a LLM made by Anthropic) wrote the renderings of every book in this file, with their
   footnotes, following the conventions of Darwin Fish's translation as closely as possible. THEY ARE
   NOT DARWIN FISH'S TRANSLATION. He has not reviewed or approved them, and they must never be quoted
-  or cited as his work.
+  or cited as his work. The exception is 1 Timothy 2:5, which is Darwin Fish's own translation; a
+  footnote there says so.
 - DARWIN FISH translated Genesis through 2 Kings and Matthew through Romans, in files 1, 2 and 5
   below: "God's Holy Word, A Translation with Footnotes" (Copyright (c) 2026 by Darwin Fish).
 - Every book below starts with a "TRANSLATOR:" line, and every chapter heading and footnote list
@@ -3518,7 +3519,7 @@ Footnotes to 2 Thessalonians 3 (Claude's rendering, not Darwin Fish's):
 
 ########################################################################
 BOOK: 1 Timothy
-TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him
+TRANSLATOR: Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. NOT Darwin Fish's translation; not reviewed or approved by him. EXCEPT 1 Timothy 2:5, translated by Darwin Fish
 Web page: https://holygods.org/1-timothy/
 ########################################################################
 
@@ -3529,7 +3530,7 @@ Footnotes to the title of 1 Timothy (Claude's rendering, not Darwin Fish's):
 
 Introduction to Claude's rendering of 1 Timothy:
 
-**This is not Darwin Fish's translation.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 1 Timothy. This is Claude's rendering of 1 Timothy, written to follow the conventions of his translation as closely as possible. It has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
+**This is not Darwin Fish's translation, except 2:5, which is his.** Darwin's *God's Holy Word* covers Genesis through 2 Kings and Matthew through Romans, and does not include 1 Timothy. This is Claude's rendering of 1 Timothy, written to follow the conventions of his translation as closely as possible. Apart from that verse, it has not been reviewed or approved by Darwin Fish, and it should never be quoted as his work.
 
 How this rendering was made
 
@@ -3590,42 +3591,43 @@ Footnotes to 1 Timothy 1 (Claude's rendering, not Darwin Fish's):
 [21] (1 Timothy 1:19) ἀπωσάμενοι (apôsamenoi) - "having pushed away" - KJV "having put away"; YLT "having thrust away" - see TT Romans 11:1 ("the God did not push away his people, did he?") and Acts 7:27; 13:46. ἐναυάγησαν (enauagêsan) "suffered shipwreck" - found also only in 2 Corinthians 11:25.
 [22] (1 Timothy 1:20) Ὑμέναιος (humenaios) - "Hymenaeus" - found also only in 2 Timothy 2:17. Ἀλέξανδρος (alexandros) "Alexander" - see 2 Timothy 4:14 and TT Acts 19:33. παρέδωκα τῷ Σατανᾷ (paredôka tô satana) "I delivered to the Satan" - see 1 Corinthians 5:5. παιδευθῶσιν (paideuthôsin) "they might be disciplined" - see TT Acts 7:22 ("And Moses was disciplined in all the wisdom of Egyptians") and Luke 23:16 ("after punishing").
 
-=== 1 Timothy 2 (Claude's rendering, not Darwin Fish's) ===
+=== 1 Timothy 2 (Claude's rendering, not Darwin Fish's, except verse 5, by Darwin Fish) ===
 Web page: https://holygods.org/1-timothy/2/
 
 1 Timothy 2:1 I exhort then, first of all, that petitions, prayers, intercessions, thanksgivings be made on behalf of all men,[1]
 1 Timothy 2:2 on behalf of kings and all those who are in high position, so that we may lead a tranquil and quiet life in all godliness and dignity.[2]
 1 Timothy 2:3 For this is good and acceptable before our Savior God,[3]
 1 Timothy 2:4 who wants all men to be saved and to come into knowledge of truth.[4]
-1 Timothy 2:5 For there is one God, and one mediator of God and men, a man, Christ Joshua,[5]
-1 Timothy 2:6 who gave himself a ransom on behalf of all, the testimony in its own times,[6]
-1 Timothy 2:7 unto which I was appointed a preacher and an apostle (I speak truth in Christ, I am not lying), a teacher of nations in faith and truth.[7]
+1 Timothy 2:5 For there is one God, and one mediator of God and men, a man, Christ Joshua,[5][6]
+1 Timothy 2:6 who gave himself a ransom on behalf of all, the testimony in its own times,[7]
+1 Timothy 2:7 unto which I was appointed a preacher and an apostle (I speak truth in Christ, I am not lying), a teacher of nations in faith and truth.[8]
 
-1 Timothy 2:8 I want then the men to pray in every place, lifting up holy hands, without anger and dispute.[8]
-1 Timothy 2:9 Likewise also the women, in orderly apparel with modesty and good judgment, to adorn themselves, not in braids, or gold, or pearls, or expensive clothing,[9]
-1 Timothy 2:10 but what is proper for women professing godliness, through good works.[10]
-1 Timothy 2:11 Let a woman learn in quietness in all submission.[11]
-1 Timothy 2:12 But I do not permit a woman to teach, nor to have authority over a man, but to be in quietness.[12]
-1 Timothy 2:13 For Adam was formed first, then Eve;[13]
-1 Timothy 2:14 and Adam was not deceived, but the woman, being deceived, came to be in transgression.[14]
-1 Timothy 2:15 But she will be saved through the childbearing, if they remain in faith and love and sanctification with good judgment.[15]
+1 Timothy 2:8 I want then the men to pray in every place, lifting up holy hands, without anger and dispute.[9]
+1 Timothy 2:9 Likewise also the women, in orderly apparel with modesty and good judgment, to adorn themselves, not in braids, or gold, or pearls, or expensive clothing,[10]
+1 Timothy 2:10 but what is proper for women professing godliness, through good works.[11]
+1 Timothy 2:11 Let a woman learn in quietness in all submission.[12]
+1 Timothy 2:12 But I do not permit a woman to teach, nor to have authority over a man, but to be in quietness.[13]
+1 Timothy 2:13 For Adam was formed first, then Eve;[14]
+1 Timothy 2:14 and Adam was not deceived, but the woman, being deceived, came to be in transgression.[15]
+1 Timothy 2:15 But she will be saved through the childbearing, if they remain in faith and love and sanctification with good judgment.[16]
 
-Footnotes to 1 Timothy 2 (Claude's rendering, not Darwin Fish's):
+Footnotes to 1 Timothy 2 (Claude's rendering, not Darwin Fish's, except verse 5, by Darwin Fish):
 [1] (1 Timothy 2:1) δεήσεις (deêseis) - "petitions" - KJV "supplications" - see TT Luke 5:33 ("make prayers") and Philippians 4:6 ("the prayer and the petition"). ἐντεύξεις (enteuxeis) "intercessions" - found also only in 1 Timothy 4:5; see TT Romans 8:27, 34 and 11:2, where the verb is used. εὐχαριστίας (eucharistias) "thanksgivings" - see 1 Thessalonians 3:9.
 [2] (1 Timothy 2:2) ὑπεροχῇ (huperochê) - "high position" - KJV, NAS, YLT "authority" - found also only in 1 Corinthians 2:1 ("excellence"). ἤρεμον (êremon) "tranquil" - only found here in the NT. ἡσύχιον (hêsuchion) "quiet" - found also only in 1 Peter 3:4. βίον (bion) "life" - see TT Luke 8:14 ("pleasures of the life"). εὐσεβείᾳ (eusebeia) "godliness" - see TT Acts 3:12 ("by our own power or godliness") and 1 Timothy 3:16. σεμνότητι (semnotêti) "dignity" - see 1 Timothy 3:4 and Titus 2:7. See Jeremiah 29:7 ("And seek the peace of the city ... and pray to Yehvah for it").
 [3] (1 Timothy 2:3) γὰρ (gar) - "For" - KJV "For this is good" - not found in the CT, as HF footnotes, nor in the NAS. ἀπόδεκτον (apodekton) "acceptable" - found also only in 1 Timothy 5:4. τοῦ σωτῆρος ἡμῶν θεοῦ (tou sôtêros hêmôn theou) "our Savior God" - see 1 Timothy 1:1 and TT Luke 1:47 ("my spirit rejoices in God my Savior").
 [4] (1 Timothy 2:4) πάντας ἀνθρώπους θέλει σωθῆναι (pantas anthrôpous thelei sôthênai) "who wants all men to be saved" - NKJV "who desires all men to be saved"; KJV "Who will have all men to be saved" - see 1 Timothy 4:10; Ezekiel 18:23, 32 and 2 Peter 3:9; and TT footnote for Romans 5:2, where Darwin cites this passage ("1 Timothy 2:3-6") and adds, "but not all access this grace (Matthew 7:13 'few')." ἐπίγνωσιν (epignôsin) "knowledge" - see TT Romans 1:28 ("to have the God in knowledge") and 3:20 ("knowledge of sin").
 [5] (1 Timothy 2:5) Εἷς γὰρ θεός (heis gar theos) - "For there is one God" - see TT Romans 3:30; Mark 12:29 and Deuteronomy 6:4. μεσίτης (mesitês) "mediator" - see Galatians 3:19-20 and Hebrews 8:6; 9:15; 12:24. ἄνθρωπος (anthrôpos) "a man" - see TT Romans 5:15 ("the gift in grace by the one man, Joshua Christ") and John 8:40. He is a man now, as he mediates: TT Luke 24:39 ("a spirit does not have flesh and bones, just as you see I have"); Hebrews 13:8 ("Joshua Christ is the same yesterday and today and to the ages"). See The Lord Is A Man of War <https://holygods.org/atc/lordisaman/#v-does-god-have-a-body>, sections II and V.
-[6] (1 Timothy 2:6) ἀντίλυτρον (antilutron) - "ransom" - only found here in the NT; see TT Matthew 20:28 ("and to give his soul a ransom for many"), where λύτρον (lutron) is used. καιροῖς ἰδίοις (kairois idiois) "in its own times" - see 1 Timothy 6:15 and Titus 1:3, and Galatians 4:4.
-[7] (1 Timothy 2:7) ἐτέθην (etethên) - "I was appointed" - KJV "I am ordained" - see 1 Timothy 1:12 and 2 Timothy 1:11. κῆρυξ (kêrux) "preacher" - found also only in 2 Timothy 1:11 and 2 Peter 2:5. ἀλήθειαν λέγω ἐν χριστῷ, οὐ ψεύδομαι (alêtheian legô en christô, ou pseudomai) "I speak truth in Christ, I am not lying" - the same words as TT Romans 9:1 ("I speak truth in Christ. I am not lying"). CT leaves out ἐν χριστῷ (en christô) "in Christ," as HF footnotes - NAS "I am telling the truth, I am not lying." διδάσκαλος ἐθνῶν (didaskalos ethnôn) "a teacher of nations" - so YLT; KJV, NAS "a teacher of the Gentiles" - see TT Romans 11:13 ("I am indeed an apostle of nations").
-[8] (1 Timothy 2:8) ἐν παντὶ τόπῳ (en panti topô) - "in every place" - KJV "every where" - see 1 Corinthians 1:2 and Malachi 1:11. ἐπαίροντας … χεῖρας (epairontas … cheiras) "lifting up hands" - see TT Luke 24:50 ("and lifting up his hands, he blessed them") and Psalm 134:2; 141:2. ὁσίους (hosious) "holy" - see TT Acts 2:27 ("nor will you give your holy one to see corruption"). διαλογισμοῦ (dialogismou) "dispute" - see TT footnote for Romans 14:1 and Philippians 2:14.
-[9] (1 Timothy 2:9) καὶ τὰς γυναῖκας (kai tas gunaikas) - "also the women" - CT brackets καὶ (kai) "also" and leaves out τὰς (tas) "the," as HF footnotes. καταστολῇ κοσμίῳ (katastolê kosmiô) "orderly apparel" - both words found only here in the NT, except κόσμιος (kosmios) in 1 Timothy 3:2. αἰδοῦς (aidous) "modesty" - found also only in Hebrews 12:28 ("reverence"), where the CT has another word. σωφροσύνης (sôphrosunês) "good judgment" - see TT Acts 26:25 ("I utter words of truth and good judgment") and 1 Timothy 2:15. πλέγμασιν (plegmasin) "braids" - only found here in the NT; see 1 Peter 3:3. ἢ χρυσῷ (ê chrusô) "or gold" - HF footnotes that part of the Majority Text has ἀργυρίῳ καὶ χρυσίῳ (arguriô kai chrusiô) "silver and gold," and CT has καὶ χρυσίῳ (kai chrusiô) "and gold." μαργαρίταις (margaritais) "pearls" - see TT Matthew 7:6 ("nor cast your pearls before the pigs"). ἱματισμῷ (himatismô) "clothing" - see TT Acts 20:33 ("I desired no one's silver or gold or clothing"). πολυτελεῖ (polutelei) "expensive" - see TT Mark 14:3 ("fragrant oil of expensive pure nard") and 1 Peter 3:4.
-[10] (1 Timothy 2:10) πρέπει (prepei) - "is proper" - see TT Matthew 3:15 ("for thus it is proper for us to fulfill all righteousness") and Ephesians 5:3. ἐπαγγελλομέναις (epangellomenais) "professing" - see 1 Timothy 6:21. θεοσέβειαν (theosebeian) "godliness" - literally "God-reverence" - only found here in the NT; see TT John 9:31 for the adjective. δι' ἔργων ἀγαθῶν (di' ergôn agathôn) "through good works" - see 1 Timothy 5:10 and 1 Peter 3:1-5.
-[11] (1 Timothy 2:11) ἡσυχίᾳ (hêsuchia) - "quietness" - so YLT; NKJV, KJV "silence"; NAS "quietly" - see 2 Thessalonians 3:12. ὑποταγῇ (hupotagê) "submission" - see 1 Timothy 3:4; 1 Corinthians 14:34 and Ephesians 5:22-24.
-[12] (1 Timothy 2:12) Γυναικὶ δὲ διδάσκειν (gunaiki de didaskein) - "But a woman to teach" - CT has the order Διδάσκειν δὲ γυναικὶ (didaskein de gunaiki), as HF footnotes. ἐπιτρέπω (epitrepô) "I permit" - see TT Matthew 8:21 ("Lord, permit me to first go") and Mark 10:4, and 1 Corinthians 14:34. αὐθεντεῖν (authentein) "to have authority" - KJV "to usurp authority over the man"; NAS "or exercise authority over a man" - only found here in the NT. See Scriptural View Of Women <https://holygods.org/atc/women/#iii-submission>, section III.
-[13] (1 Timothy 2:13) ἐπλάσθη (eplasthê) - "was formed" - see TT Romans 9:20 ("The thing formed will not say to the one who forms") and TT Genesis 2:7 ("And Yehvah Gods formed the man"), 2:18-22. Εὔα (eua) "Eve" - see TT Genesis 3:20 ("And the man called the name of his woman Eve") and TT footnote there; and 2 Corinthians 11:3. See 1 Corinthians 11:8-9.
-[14] (1 Timothy 2:14) ἠπατήθη (êpatêthê) - "was deceived" - see TT Genesis 3:13 ("The serpent deceived me and I ate") and the TT footnote there, where Darwin writes: "The woman was deceived. Adam was not (1 Timothy 2:14). Yet, even though the woman was deceived, this gives her no excuse. Being deceived does not remove responsibility." ἀπατηθεῖσα (apatêtheisa) "being deceived" - CT ἐξαπατηθεῖσα (exapatêtheisa), a stronger form, as HF footnotes - NAS "being quite deceived." παραβάσει (parabasei) "transgression" - see TT Romans 4:15 and 5:14 ("the likeness of the transgression of Adam").
-[15] (1 Timothy 2:15) διὰ τῆς τεκνογονίας (dia tês teknogonias) - "through the childbearing" - KJV "in childbearing"; NAS "through the bearing of children" - only found here in the NT; see TT Genesis 3:15-16 ("In pain you shall bear children") and 1 Timothy 5:14. μείνωσιν (meinôsin) "they remain" - see TT Acts 14:22 ("exhorting to remain in the faith"). σωφροσύνης (sôphrosunês) "good judgment" - see 1 Timothy 2:9.
+[6] (1 Timothy 2:5) This verse is Darwin Fish's translation. The rest of 1 Timothy is Claude's rendering.
+[7] (1 Timothy 2:6) ἀντίλυτρον (antilutron) - "ransom" - only found here in the NT; see TT Matthew 20:28 ("and to give his soul a ransom for many"), where λύτρον (lutron) is used. καιροῖς ἰδίοις (kairois idiois) "in its own times" - see 1 Timothy 6:15 and Titus 1:3, and Galatians 4:4.
+[8] (1 Timothy 2:7) ἐτέθην (etethên) - "I was appointed" - KJV "I am ordained" - see 1 Timothy 1:12 and 2 Timothy 1:11. κῆρυξ (kêrux) "preacher" - found also only in 2 Timothy 1:11 and 2 Peter 2:5. ἀλήθειαν λέγω ἐν χριστῷ, οὐ ψεύδομαι (alêtheian legô en christô, ou pseudomai) "I speak truth in Christ, I am not lying" - the same words as TT Romans 9:1 ("I speak truth in Christ. I am not lying"). CT leaves out ἐν χριστῷ (en christô) "in Christ," as HF footnotes - NAS "I am telling the truth, I am not lying." διδάσκαλος ἐθνῶν (didaskalos ethnôn) "a teacher of nations" - so YLT; KJV, NAS "a teacher of the Gentiles" - see TT Romans 11:13 ("I am indeed an apostle of nations").
+[9] (1 Timothy 2:8) ἐν παντὶ τόπῳ (en panti topô) - "in every place" - KJV "every where" - see 1 Corinthians 1:2 and Malachi 1:11. ἐπαίροντας … χεῖρας (epairontas … cheiras) "lifting up hands" - see TT Luke 24:50 ("and lifting up his hands, he blessed them") and Psalm 134:2; 141:2. ὁσίους (hosious) "holy" - see TT Acts 2:27 ("nor will you give your holy one to see corruption"). διαλογισμοῦ (dialogismou) "dispute" - see TT footnote for Romans 14:1 and Philippians 2:14.
+[10] (1 Timothy 2:9) καὶ τὰς γυναῖκας (kai tas gunaikas) - "also the women" - CT brackets καὶ (kai) "also" and leaves out τὰς (tas) "the," as HF footnotes. καταστολῇ κοσμίῳ (katastolê kosmiô) "orderly apparel" - both words found only here in the NT, except κόσμιος (kosmios) in 1 Timothy 3:2. αἰδοῦς (aidous) "modesty" - found also only in Hebrews 12:28 ("reverence"), where the CT has another word. σωφροσύνης (sôphrosunês) "good judgment" - see TT Acts 26:25 ("I utter words of truth and good judgment") and 1 Timothy 2:15. πλέγμασιν (plegmasin) "braids" - only found here in the NT; see 1 Peter 3:3. ἢ χρυσῷ (ê chrusô) "or gold" - HF footnotes that part of the Majority Text has ἀργυρίῳ καὶ χρυσίῳ (arguriô kai chrusiô) "silver and gold," and CT has καὶ χρυσίῳ (kai chrusiô) "and gold." μαργαρίταις (margaritais) "pearls" - see TT Matthew 7:6 ("nor cast your pearls before the pigs"). ἱματισμῷ (himatismô) "clothing" - see TT Acts 20:33 ("I desired no one's silver or gold or clothing"). πολυτελεῖ (polutelei) "expensive" - see TT Mark 14:3 ("fragrant oil of expensive pure nard") and 1 Peter 3:4.
+[11] (1 Timothy 2:10) πρέπει (prepei) - "is proper" - see TT Matthew 3:15 ("for thus it is proper for us to fulfill all righteousness") and Ephesians 5:3. ἐπαγγελλομέναις (epangellomenais) "professing" - see 1 Timothy 6:21. θεοσέβειαν (theosebeian) "godliness" - literally "God-reverence" - only found here in the NT; see TT John 9:31 for the adjective. δι' ἔργων ἀγαθῶν (di' ergôn agathôn) "through good works" - see 1 Timothy 5:10 and 1 Peter 3:1-5.
+[12] (1 Timothy 2:11) ἡσυχίᾳ (hêsuchia) - "quietness" - so YLT; NKJV, KJV "silence"; NAS "quietly" - see 2 Thessalonians 3:12. ὑποταγῇ (hupotagê) "submission" - see 1 Timothy 3:4; 1 Corinthians 14:34 and Ephesians 5:22-24.
+[13] (1 Timothy 2:12) Γυναικὶ δὲ διδάσκειν (gunaiki de didaskein) - "But a woman to teach" - CT has the order Διδάσκειν δὲ γυναικὶ (didaskein de gunaiki), as HF footnotes. ἐπιτρέπω (epitrepô) "I permit" - see TT Matthew 8:21 ("Lord, permit me to first go") and Mark 10:4, and 1 Corinthians 14:34. αὐθεντεῖν (authentein) "to have authority" - KJV "to usurp authority over the man"; NAS "or exercise authority over a man" - only found here in the NT. See Scriptural View Of Women <https://holygods.org/atc/women/#iii-submission>, section III.
+[14] (1 Timothy 2:13) ἐπλάσθη (eplasthê) - "was formed" - see TT Romans 9:20 ("The thing formed will not say to the one who forms") and TT Genesis 2:7 ("And Yehvah Gods formed the man"), 2:18-22. Εὔα (eua) "Eve" - see TT Genesis 3:20 ("And the man called the name of his woman Eve") and TT footnote there; and 2 Corinthians 11:3. See 1 Corinthians 11:8-9.
+[15] (1 Timothy 2:14) ἠπατήθη (êpatêthê) - "was deceived" - see TT Genesis 3:13 ("The serpent deceived me and I ate") and the TT footnote there, where Darwin writes: "The woman was deceived. Adam was not (1 Timothy 2:14). Yet, even though the woman was deceived, this gives her no excuse. Being deceived does not remove responsibility." ἀπατηθεῖσα (apatêtheisa) "being deceived" - CT ἐξαπατηθεῖσα (exapatêtheisa), a stronger form, as HF footnotes - NAS "being quite deceived." παραβάσει (parabasei) "transgression" - see TT Romans 4:15 and 5:14 ("the likeness of the transgression of Adam").
+[16] (1 Timothy 2:15) διὰ τῆς τεκνογονίας (dia tês teknogonias) - "through the childbearing" - KJV "in childbearing"; NAS "through the bearing of children" - only found here in the NT; see TT Genesis 3:15-16 ("In pain you shall bear children") and 1 Timothy 5:14. μείνωσιν (meinôsin) "they remain" - see TT Acts 14:22 ("exhorting to remain in the faith"). σωφροσύνης (sôphrosunês) "good judgment" - see 1 Timothy 2:9.
 
 === 1 Timothy 3 (Claude's rendering, not Darwin Fish's) ===
 Web page: https://holygods.org/1-timothy/3/

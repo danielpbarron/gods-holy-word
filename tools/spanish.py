@@ -145,7 +145,7 @@ class Spanish(pages.Lang):
     def label(self, b, d, n=None):
         if b['d']: return LABEL % tongue(b)
         his = [v if n is None else f'el versículo {v.split(":")[1]}' for v in d.get('his', []) if n is None or v.split(':')[0] == str(n)]
-        return CLAUDES % (tongue(b), f', aunque {" y ".join(his)} sí {"lo" if len(his) == 1 else "los"} tradujo él al inglés' if his else '')
+        return CLAUDES % (tongue(b), f', aunque {pages.listed(his, "y")} sí {"lo" if len(his) == 1 else "los"} tradujo él al inglés' if his else '')
     def notes_title(self, b, n): return f'Notas de {esc(b["n"])} {n} ' + ('(de Darwin Fish, traducidas)' if b['d'] else '(de Claude)')
     def lettered_title(self, b, n): return 'Notas de la traducción al español (de Claude)'
 

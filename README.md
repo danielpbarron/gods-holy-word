@@ -108,6 +108,12 @@ adds it when an article is written. When the emphasis is ours, write it by hand:
 **A quote's clip has only the words quoted.** Where one recording was used for several quotes, `cuts` in
 `tools/claude_articles/godlogic_clips.json` names the clip of each.
 
+## Darwin's own verses in Claude's books
+
+Darwin goes over verses of Claude's books and edits or approves them, and each one counts as his translation (January 1, 2027).
+Its number stands in a solid blue box, the blue that marks his books. Put his wording in `docs/data/<book>.json` if he changed it,
+run `python3 tools/his_verse.py "1 Timothy 2:5"`, then the steps under "Publishing".
+
 ## The tract designs (`tract/`)
 
 `docs/tract/<name>/` are the designs of the tract, written by `tools/tracts.py` (run by `cachebust.py`) from the words of
