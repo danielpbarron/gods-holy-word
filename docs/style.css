@@ -118,7 +118,9 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
 /* an address like john/3/#16 brings its verse to the middle of the screen */
 .chapter span.v{scroll-margin-block:40vh}
 span.v{font-size:13px;font-weight:600;color:var(--acc);vertical-align:super;line-height:0;margin:0 2px 0 3px;font-family:var(--ui)}
-span.v.on{background:var(--hi);border-radius:3px;padding:0 2px}
+/* a verse of Darwin's own in one of Claude's books: its number in a box of the blue that stands for his books (Darwin 2027-01-01) */
+span.v.his{padding:1px 4px;border-radius:3px;background:var(--acc);color:var(--bg);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+span.v.on{background:var(--hi);border-radius:3px;padding:0 2px}span.v.his.on{padding:1px 4px;background:var(--hi);color:var(--acc);outline:1px solid var(--acc)}
 /* isolate: the browser takes the marker's letters for part of the word before it, and would split nostril-s or hel-l */
 sup.fn{unicode-bidi:isolate;line-height:0;font-size:12px;font-family:var(--ui)}
 sup.fn a{color:var(--acc2);cursor:pointer;padding:0 1px}

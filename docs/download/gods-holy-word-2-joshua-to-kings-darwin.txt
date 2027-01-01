@@ -1,7 +1,7 @@
 GOD'S HOLY WORD
 A Translation with Footnotes, by Darwin Fish
 Plain-text edition for loading into a LLM or other software
-Generated 2026-12-31 from https://holygods.org
+Generated 2027-01-01 from https://holygods.org
 File 2 of 6: Joshua to 2 Kings, Darwin Fish's translation
 
 Note: LLM (pronounced "lem") is short for "large language model," the kind of program Claude is. It
@@ -14,7 +14,7 @@ WHO WROTE WHAT (read this first)
   October 28, 2026 editions.
 - The books that Darwin Fish has not translated are in the files marked "Claude" below. Those are
   Claude's renderings. They are NOT his translation, and must never be quoted or cited as his. The
-  exceptions are Psalms 102:14 and Jeremiah 42:20, which are Darwin Fish's own translation; a
+  exceptions are Psalms 102:14 and 1 Timothy 2:5, which are Darwin Fish's own translation; a
   footnote there says so.
 - Every book below starts with a "TRANSLATOR:" line, and every chapter heading and footnote list
   names its translator again, so the author is never in doubt.

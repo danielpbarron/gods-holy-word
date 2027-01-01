@@ -12,6 +12,7 @@ import functools, html, json, os, re, sys, textwrap
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import addresses, heb_shift, how_translated, pages
+from his_verse import listed
 
 D, SITE = pages.D, pages.SITE
 FILES = SITE + 'download/'
@@ -112,7 +113,7 @@ def who_short(b):
 
 
 def his(books):
-    """The verses that Darwin Fish has translated himself in Claude's books ("his" in docs/data), as "Jeremiah 42:20"."""
+    """The verses that Darwin Fish has translated himself in Claude's books ("his" in docs/data), as "1 Timothy 2:5"."""
     return [f'{b["n"]} {v}' for b in books if not b['d']
             for v in json.load(open(f'{D}/data/{b["s"]}.json', encoding='utf-8')).get('his', [])]
 
@@ -120,7 +121,7 @@ def his(books):
 def apart(books, start=' '):
     """A sentence on those verses, or nothing."""
     vs = his(books)
-    return f"{start}The exception{' is' if len(vs) == 1 else 's are'} {' and '.join(vs)}, which {'is' if len(vs) == 1 else 'are'} Darwin Fish's own translation; a footnote there says so." if vs else ''
+    return f"{start}The exception{' is' if len(vs) == 1 else 's are'} {listed(vs)}, which {'is' if len(vs) == 1 else 'are'} Darwin Fish's own translation; a footnote there says so." if vs else ''
 
 
 @functools.cache
@@ -130,12 +131,12 @@ def book(slug):
     d = heb_shift.shared(json.load(open(f'{D}/data/{slug}.json', encoding='utf-8')), b['d'])
     who = ("Darwin Fish (God's Holy Word, A Translation with Footnotes)" if b['d'] else
            "Claude (a LLM made by Anthropic), written in the style of Darwin Fish's translation. "
-           "NOT Darwin Fish's translation; not reviewed or approved by him" + (f'. EXCEPT {" and ".join(his([b]))}, translated by Darwin Fish' if his([b]) else ''))
+           "NOT Darwin Fish's translation; not reviewed or approved by him" + (f'. EXCEPT {listed(his([b]))}, translated by Darwin Fish' if his([b]) else ''))
     short = who_short(b)
     out = [f'{RULE}\nBOOK: {b["n"]}\nTRANSLATOR: {who}\nWeb page: {SITE}{slug}/\n{RULE}']
     def whose(n):   # a chapter's heading also names the verses in it that are Darwin Fish's own
         vs = [v.split(':')[1] for v in d.get('his', []) if v.split(':')[0] == str(n)]
-        return short + (f', except verse {" and ".join(vs)}, by Darwin Fish' if vs else '')
+        return short + (f', except verse {listed(vs)}, by Darwin Fish' if vs else '')
     chapters = [chapter(b, d, ch, whose(ch['n'])) for ch in d['chapters']]
     out.append(chapters[0][0])
     if not b['d']: out.append(f"Introduction to Claude's rendering of {b['n']}:\n\n{text(how_translated.note(b, d))}")

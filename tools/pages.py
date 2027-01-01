@@ -19,6 +19,7 @@ import glob, html, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import addresses, correction, heb_shift, hostmove, how_translated, searchbox
+from his_verse import listed
 
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs'))
 SITE = 'https://holygods.org/'
@@ -44,10 +45,14 @@ esc = lambda s: html.escape(str(s), quote=False)
 
 def label(b, d, n=None):
     """The label on Claude's books. "his" in a book's data lists the verses that Darwin Fish has translated in it himself
-    (the first was Jeremiah 42:20, 2026-12-25); each also has a footnote that says so. n: only those of this chapter"""
+    or gone over and approved (tools/his_verse.py adds one or takes it off). Each also has a footnote
+    that says so, and its number is in a box (span.v.his, Darwin 2027-01-01). n: only those of this chapter"""
     if b['d']: return ''
     his = [v if n is None else f'verse {v.split(":")[1]}' for v in d.get('his', []) if n is None or v.split(':')[0] == str(n)]
-    return LABEL % (f', except {" and ".join(his)}, which {"is" if len(his) == 1 else "are"} his' if his else '')
+    if not his: return LABEL % ''
+    one = len(his) == 1
+    box = '' if n is None else f'; {"its number is" if one else "their numbers are"} in a box'
+    return LABEL % f', except {listed(his)}, which {"is" if one else "are"} his{box}'
 VERSE = re.compile(r'<span class="v" id="v(\d+)">')
 MARKER = re.compile(r'<a data-n="(\d+)">[^<]*</a>')
 # a note of the translator into another language, told from Darwin's by its letter: <sup class="fn tn"><a data-t="a">a</a></sup>
@@ -197,6 +202,7 @@ def chapter(b, d, ch, prev, next_, L=EN):
 
     at = {}     # note -> [(verse its marker is in, the marker's id)]
     ids = set()
+    his = {int(x.split(':')[1]) for x in d.get('his', []) if x.split(':')[0] == str(n)} if L is EN else ()     # Darwin's own verses in a book of Claude's; his English only
     def text(h):
         def token(m):
             nonlocal verse
@@ -209,7 +215,7 @@ def chapter(b, d, ch, prev, next_, L=EN):
                 # a few verse numbers stand twice in Darwin's printed text (Matthew 21:26); the first is the one links go to
                 i = '' if verse in ids else f' id="{verse}"'
                 ids.add(verse)
-                return f'<span class="v"{i}>'
+                return f'<span class="v{" his" if verse in his else ""}"{i}>'
             i, a = marker(int(m.group(2)))
             at.setdefault(same.get(int(m.group(2)), int(m.group(2))), []).append((verse, i))
             return a
