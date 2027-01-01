@@ -58,6 +58,10 @@ import page_buttons
 print('pages with the button row updated:', page_buttons.apply_all())
 print('search data (verses, articles):', search_index.build())
 print('closest-in-meaning search:', search_index.behind())
+import changes
+print('articles on what has changed that have come out:', changes.build())
+import feed
+print('entries in the RSS file:', feed.build(), '· pages that name it:', feed.link_all())
 import newest
 print('articles new to the Articles list:', newest.apply())
 import ai_files

@@ -23,7 +23,7 @@
 # that look the same come out as the same bytes, which git stores once.
 import glob, hashlib, html, json, os, re, subprocess, sys, urllib.parse
 from bs4 import BeautifulSoup
-import addresses, exact, home_icon
+import addresses, changes, exact, feed, home_icon
 from articles_index import CLAUDE_HELD
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -64,7 +64,8 @@ def read(page):
 
 
 def pages():
-    """The public pages: the welcome page, the Articles list, everything it links to on this site, and EXTRA. Redirects,
+    """The public pages: the welcome page, the Articles list, everything it links to on this site, EXTRA, and the articles on what
+    has changed that have come out (tools/changes.py). Redirects,
     the 404 page, Darwin's exact copies and anything unlisted stay out. tools/sitemap.py lists these pages for search engines.
     The unlinked Spanish pages are not here (see unlinked()), so they are not in the sitemap."""
     found = ['index.html', ARTICLES]
@@ -76,7 +77,7 @@ def pages():
         if os.path.isdir(os.path.join(D, p)): p = os.path.join(p, 'index.html')
         found.append(p)
     out = []
-    for p in dict.fromkeys(found + EXTRA):
+    for p in dict.fromkeys(found + EXTRA + changes.public()):
         f = os.path.join(D, p)
         if not p.endswith('.html') or p == '404.html' or exact.is_exact(f): continue
         if not os.path.isfile(f):
@@ -94,7 +95,7 @@ def unlinked():
         found = [os.path.relpath(f, D) for f in glob.glob(f'{D}/{top}/**/index.html', recursive=True)]
         out += [p for p in sorted(found, key=num) if not REFRESH.search(read(p)[:3000])]
     held = [os.path.normpath(os.path.join('atc', u, 'index.html')) for arts in CLAUDE_HELD.values() for u, _ in arts]
-    return out + [p for p in held if p not in pages()]
+    return out + changes.drafts() + [p for p in held if p not in pages()]
 
 
 def previewed():
@@ -131,7 +132,7 @@ def file_hash(path):
 
 
 def page_hash(page):
-    s = re.sub(r'\?v=[0-9a-f]+', '', home_icon.without(strip(read(page))))
+    s = re.sub(r'\?v=[0-9a-f]+', '', feed.without(home_icon.without(strip(read(page)))))
     h = hashlib.md5(s.encode())
     script = script_for(page)
     h.update(file_hash(script).encode())   # the drawing's own style

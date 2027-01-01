@@ -8,7 +8,7 @@ import glob, os, re
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs'))
 EMAIL = 'feedback@atruechurch.info'
 # Pages that aren't articles: lists, contact info, galleries
-SKIP = {'atc/articles', 'atc/contactus', 'atc/atc_photos', 'atc/audiofiles', 'atc/video', 'atc/member'}
+SKIP = {'atc/articles', 'atc/contactus', 'atc/atc_photos', 'atc/audiofiles', 'atc/video', 'atc/member', 'claude/changes'}
 NOTE_RE = re.compile(r'<aside class="correction">.*?</aside>\n?', re.S)
 
 
