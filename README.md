@@ -98,9 +98,14 @@ shares their addresses by hand, and still are not in the sitemap. The same goes 
 
 **Exact copies of other people's pages (`docs/mirror/`).** Pages about Darwin Fish or A True Church by other writers, mostly
 against him, which Daniel asked to have mirrored (January 1, 2027). Each is the page as it was found, one self-contained file,
-at `/mirror/<the page's host>/<its path>/`, put there by `python3 tools/outside_copy.py <saved page> <its address>`. They are
-not Darwin's and not approved by him, so they stay off the Articles list, the search, the downloads, the RSS file and the
-sitemap and get no link preview; `tools/exact.py` makes the site-wide tools leave them alone.
+at `/mirror/<the page's host>/<its path>/`, put there by `python3 tools/outside_copy.py <saved page> <its address>`; a PDF or
+other file is copied byte for byte. They are not Darwin's and not approved by him, so they stay off the Articles list, the
+search, the downloads, the RSS file and the sitemap and get no link preview; `tools/exact.py` makes the site-wide tools leave
+them alone, and `docs/_headers` keeps them out of search engines. A site that is gone (atruecult.com, and atruecult.info
+before it) or that refuses our machine (RationalWiki, Bruce Gerencser, Christian Forums) is copied from the Wayback Machine or
+through the browser on Daniel's Mac; the copy's first line, a comment, names the Wayback Machine's copy it was made from.
+Links from one copy to a page that is also copied go to our copy. The tool's first lines say what else is changed, which is
+little: boxes stuck over the text are taken out, and the sound players on one page get their addresses back.
 
 **Claude's articles and the Articles list.** On December 27, 2026 Daniel took all of them off the list until he has checked every
 quote against its source. To put one back: add its address to `CHECKED` in `tools/articles_index.py`, run
