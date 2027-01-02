@@ -104,8 +104,11 @@ search, the downloads, the RSS file and the sitemap and get no link preview; `to
 them alone, and `docs/_headers` keeps them out of search engines. A site that is gone (atruecult.com, and atruecult.info
 before it) or that refuses our machine (RationalWiki, Bruce Gerencser, Christian Forums) is copied from the Wayback Machine or
 through the browser on Daniel's Mac; the copy's first line, a comment, names the Wayback Machine's copy it was made from.
+CARM's article shows its whole text only to a reader who has passed the site's "verify" step. That step is a person's, so
+Daniel passed it and saved the page in his browser, and the copy is built from the page he saved (its comment says so).
 Links from one copy to a page that is also copied go to our copy. The tool's first lines say what else is changed, which is
-little: boxes stuck over the text are taken out, and the sound players on one page get their addresses back.
+little: boxes stuck over the text are taken out, the sound players on one page get their addresses back, and a token that a
+site handed the browser a page was saved in is blanked.
 
 **Claude's articles and the Articles list.** On December 27, 2026 Daniel took all of them off the list until he has checked every
 quote against its source. To put one back: add its address to `CHECKED` in `tools/articles_index.py`, run
