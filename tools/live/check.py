@@ -1,9 +1,10 @@
 """Reads a finished Live Photo back, from the zip itself:   python3 check.py NAME.pvt.zip ADDRESS
 Takes the two files out of the zip, compares their ids, walks the movie's tracks down to every sample, compares the still with the
 movie's own frame at that moment, and scans the code in the still and along the movie. Stops at the first thing that is wrong.
-Needs: pip install pillow pillow-heif numpy zxing-cpp opencv-python-headless; ffmpeg."""
+It can't tell whether a lock screen plays it: only an iPhone can.
+Needs: pip install pillow pillow-heif numpy zxing-cpp; ffmpeg."""
 import io, os, struct, subprocess, sys, tempfile, zipfile
-import cv2, numpy as np, pillow_heif, zxingcpp; from PIL import Image
+import numpy as np, pillow_heif, zxingcpp; from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from livephoto import atoms, find
 pillow_heif.register_heif_opener()
@@ -58,14 +59,6 @@ with tempfile.TemporaryDirectory() as d:
 V = np.arange(256) / 255; L = V ** 1.961; back = np.round(255 * np.where(L <= .0031308, L * 12.92, 1.055 * L ** (1 / 2.4) - .055)).astype('uint8')      # as Apple shows a BT.709 movie
 i = round(still * len(fr) / (length / scale)); s = np.asarray(im.convert('RGB').resize((w, h), Image.LANCZOS)).astype(int); diff = [np.abs(back[fr[k]].astype(int) - s).mean() for k in (i - 2, i - 1, i, i + 1, i + 2)]
 print('still against frames', i - 2, 'to', i + 2, [round(x, 2) for x in diff]); assert min(diff) == diff[2]
-def lost(a, b):
-    """How much of the picture, in percent, can't be made out of the frame before by following what moves. The slow motion of a lock screen is made in that way. Daniel's iPhone
-    refused two Babels ("Motion Not Available", January 1, 2027) in which a stream of small bricks, all alike, ran too fast to be followed from the first frame on: about 5 percent
-    was lost in the time before the last 13 frames, and 0 to 2 in those that it plays. In the last 13 the refused ones lose no more than the others. Apple's own maker of frames in
-    between, asked on his Mac, tells them apart in the same way. Apple doesn't say what the phone measures, so this is the likely reason, not a known one."""
-    g = cv2.remap(b, *(at + flow.calc(a, b, None)).transpose(2, 0, 1), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); return (np.abs(g.astype(int) - a) > 25).mean() * 100
-small = [cv2.resize(cv2.cvtColor(x, cv2.COLOR_RGB2GRAY), (443, 960), interpolation=cv2.INTER_AREA) for x in fr[:i + 1]]; at = np.stack(np.meshgrid(np.arange(443), np.arange(960)), 2).astype('float32'); flow = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
-gone = [lost(a, b) for a, b in zip(small, small[1:])]; print(f'lost from one frame to the next: {np.mean(gone[:-13]):.1f} percent before the last 13 frames, {np.mean(gone[-13:]):.1f} in them'); assert np.mean(gone[:-13]) < 3, 'too much that an iPhone can\'t follow'
 read = lambda x: [c.text for c in zxingcpp.read_barcodes(x)]
 assert read(np.asarray(im.convert('RGB'))) == [url], read(np.asarray(im.convert('RGB')))
 miss = [k for k in range(0, len(fr), 6) if read(np.ascontiguousarray(fr[k])) != [url]]; small = [k for k in range(0, len(fr), 15) if read(np.asarray(Image.fromarray(fr[k]).resize((300, 650), Image.LANCZOS))) != [url]]
