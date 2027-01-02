@@ -58,7 +58,7 @@ with tempfile.TemporaryDirectory() as d:
     print('ffmpeg says:', r.stderr.decode().strip() or 'nothing wrong'); fr = np.frombuffer(r.stdout, 'uint8').reshape(-1, h, w, 3); assert len(fr) == len(v['at'])
 V = np.arange(256) / 255; L = V ** 1.961; back = np.round(255 * np.where(L <= .0031308, L * 12.92, 1.055 * L ** (1 / 2.4) - .055)).astype('uint8')      # as Apple shows a BT.709 movie
 i = round(still * len(fr) / (length / scale)); s = np.asarray(im.convert('RGB').resize((w, h), Image.LANCZOS)).astype(int); diff = [np.abs(back[fr[k]].astype(int) - s).mean() for k in (i - 2, i - 1, i, i + 1, i + 2)]
-print('still against frames', i - 2, 'to', i + 2, [round(x, 2) for x in diff]); assert min(diff) == diff[2]
+print('still against frames', i - 2, 'to', i + 2, [round(x, 2) for x in diff]); assert diff[2] <= min(diff) + .2      # where hardly anything moves right after the still, a frame beside it can be as near
 read = lambda x: [c.text for c in zxingcpp.read_barcodes(x)]
 assert read(np.asarray(im.convert('RGB'))) == [url], read(np.asarray(im.convert('RGB')))
 miss = [k for k in range(0, len(fr), 6) if read(np.ascontiguousarray(fr[k])) != [url]]; small = [k for k in range(0, len(fr), 15) if read(np.asarray(Image.fromarray(fr[k]).resize((300, 650), Image.LANCZOS))) != [url]]
