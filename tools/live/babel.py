@@ -3,13 +3,14 @@ and a tower and its top will be in the heavens" (Genesis 11:4). Then their langu
 the code, no more bricks come, and the men turn from one another and go: "So Yehvah scattered them from there upon the face of the whole earth and they ceased building the
 city" (11:7-8). The title, the code, the address and the words never move.
 
-Two before this one, IMG_1108 and IMG_1109, had a stream of small bricks at both sides, and Daniel's iPhone would not play them as the lock screen: see lost() in check.py. So
-here nothing moves farther in a frame than a third of the way to the next thing that looks like it, and the first second is calm."""
+The fine grid of the published picture is left out, in the still as well. Daniel's iPhone refused three versions that had it as a lock screen ("Motion Not Available": IMG_1108,
+IMG_1109, IMG_1107). Then, on January 1, 2027, he tried four that each changed one thing, and it played them all: this movement without the grid, and the grid with only the bricks
+or only the tower moving. So the two together are what it refuses; why isn't known."""
 import math, random, re
 import tract_codes as tc, tract_babel as d
 from tract_creatures import put
 from common import D, FPS, T0, TOP, defs, go, halo, left, one_shape, shown, use, wave
-NAME, FILE = 'babel', 'IMG_1107'          # Genesis 11:7
+NAME, FILE = 'babel', 'IMG_1104'          # Genesis 11:4
 Q = random.Random(11); AT, BASE, K = 600, -92, 1.36      # where the tower stands, and how large
 TOWER, GY, GA = d.tower()
 
@@ -103,6 +104,7 @@ def still_parts():
     tc.load(tc.address(NAME)); b = one_shape(tc.babel()); g = lambda i: f'<g id="{i}"></g>'; W = d.LINE
     def swap(old, new=''):
         nonlocal b; assert b.count(old) == 1, (b.count(old), old[:70]); b = b.replace(old, new)
+    swap(f'<rect {tc.ALL} fill="url(#gr)"/>')      # the grid
     poles, hoist = d.poles(-30, 0, -104, 56, W), d.hoist(W, d.BLUE); wide, high = d.dimension(192, 1008, -8), d.upright(-92, -92 + GY * 1.36, 1090)
     swap(put(TOWER, 600, -92, 1.36), g('tower')); swap(put(poles, 600 - GA * .62, -92 + (GY + 70 + GA * .2) * 1.36, 1.36)); swap(put(hoist, 600 + GA * .7, -92 + (GY + 70 + GA * .19) * 1.36, 1.36), g('tools')); swap(wide + high, g('measures'))
     swap(''.join(put(d.man(W, 1, (26, -52)), x, -46, .6, k) for x, k in CREW), g('crew') + g('mid')); swap(d.scatter(4, 34, 40, 1160, 1540, 1760, '#fff', (.4, .95), .9, 120)); swap(''.join(put(d.man(d.TAR, 1, (34, -66), (-20, -46)), x, 1902, 1.9, k) for x, k in ((130, -1), (480, 1), (760, -1), (1080, 1))), g('folk'))
