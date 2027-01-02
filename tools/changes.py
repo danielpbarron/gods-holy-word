@@ -83,6 +83,11 @@ def span(a):
     return f'{day(a["first"], False)} to ' + (f'{y.day}, {y.year}' if x.month == y.month else day(a['date']))
 
 
+def name(a):
+    """Its name where it stands among other articles: in the RSS file and on the home page."""
+    return f'{TITLE}: {span(a)}'
+
+
 # ---- what has changed between two commits
 
 def git(*a, ok=True):
