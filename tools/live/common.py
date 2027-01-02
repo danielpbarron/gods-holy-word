@@ -31,3 +31,19 @@ def burst(x, y, r, n, turn=0, dip=.74, inner=None):
     The points lie on the n rays of tract_jerusalem.rays() over a full turn."""
     k = math.tau / n; star = lambda r: 'M' + 'L'.join(f'{x+q*math.cos(a+turn):.1f} {y+q*math.sin(a+turn):.1f}' for i in range(n) for a, q in ((k * (i + .2), r * dip), (k * (i + .45), r), (k * (i + .7), r * dip))) + 'Z'
     return star(r) + (star(r * inner) if inner else '')
+
+
+# ---- for the designs that tract_codes.card() lays out
+def card_with(draw, back):
+    """The design's own title, code, address and words over another background."""
+    import tract_codes as tc; real = tc.card; tc.card = lambda name, old, *a, **k: real(name, back, *a, **k)
+    try: return one_shape(draw())
+    finally: tc.card = real
+def use(gid, x=0, y=0, a=0, k=1, g=1, o=1):
+    """A part that stands once in the picture's defs, moved, turned and scaled."""
+    return f'<use href="#{gid}" transform="translate({x:.2f} {y:.2f})' + (f' rotate({a:.2f})' if a else '') + (f' scale({k*g:.3f} {k:.3f})' if k != 1 or g != 1 else '') + '"' + (f' opacity="{o:.3f}"' if o < 1 else '') + '/>'
+defs = lambda **q: '<defs>' + ''.join(f'<g id="{k}">{v}</g>' for k, v in q.items()) + '</defs>'
+left = lambda t, a, b, p=1.25: (1 - go(t, a, b)) ** p      # how much of a way is still to go: 1 at the a-th frame, 0 from the b-th; quick at first
+def halo(svg, color, w=16):
+    """An edge in the background's color around all that is read, so that what passes behind it doesn't run into the letters."""
+    return re.sub(r'<text (?![^>]*stroke=)', f'<text stroke="{color}" stroke-width="{w}" paint-order="stroke" stroke-linejoin="round" ', svg)

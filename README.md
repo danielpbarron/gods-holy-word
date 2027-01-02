@@ -143,9 +143,11 @@ addresses must never change. `tools/tract_previews.js` holds how each design is 
 **Live versions for iPhone.** Some codes also come as a Live Photo, `docs/tract/<name>/IMG_....pvt.zip`: the picture moves around the
 code for three seconds, and the code never moves. Daniel asked for them on January 1, 2027, with the still picture kept beside them.
 `python3 tools/live/make.py <name>` makes one, `tools/live/check.py` checks it, and `tools/live/apple.swift` asks Apple's own software
-on a Mac. A design needs a file there that says what moves. A lock screen plays only the last 13 frames before the still, so everything
-big happens in those: the clips have 30 frames a second, and `go()` in `tools/live/common.py` counts in the 13. A design that is drawn
-again gets a new file name (the name is a passage), so that it can't be mixed up with the old one on a phone. Then, by hand in `docs/tracts/index.html`: the link "Save the live version"
+on a Mac. A design needs a file there that says what moves; `tools/live/common.py` has what those files share. A lock screen plays only
+the last 13 frames before the still, so everything big happens in those: the clips have 30 frames a second, and `go()` and `left()` count
+in the 13. What moves passes behind the title and the code, over the whole picture, and is gone at the still, which is the published code
+as it was. A design that is drawn again gets a new file name (the name is a passage), so that it can't be mixed up with the old one on a
+phone. Then, by hand in `docs/tracts/index.html`: the link "Save the live version"
 with its line under the design, and its name in the section "Live versions for iPhone".
 
 ## Translations in progress (`translations/`)
