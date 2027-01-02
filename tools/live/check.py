@@ -58,6 +58,12 @@ with tempfile.TemporaryDirectory() as d:
 V = np.arange(256) / 255; L = V ** 1.961; back = np.round(255 * np.where(L <= .0031308, L * 12.92, 1.055 * L ** (1 / 2.4) - .055)).astype('uint8')      # as Apple shows a BT.709 movie
 i = round(still * len(fr) / (length / scale)); s = np.asarray(im.convert('RGB').resize((w, h), Image.LANCZOS)).astype(int); diff = [np.abs(back[fr[k]].astype(int) - s).mean() for k in (i - 2, i - 1, i, i + 1, i + 2)]
 print('still against frames', i - 2, 'to', i + 2, [round(x, 2) for x in diff]); assert min(diff) == diff[2]
+def most(k, n=13):
+    """A lock screen plays only the last 13 frames before the still, k, and makes its slow motion out of them. The most that the picture changes there from one frame to the
+    next: the mean difference of its brightness, out of 255. Apple gives no limit. On January 1, 2027, Daniel's iPhone played nine of the ten new ones, whose most was 11 to 23,
+    and refused the tenth, the first Babel, whose most was 32. Nothing else set it apart from them, so this is the likely reason, not a known one."""
+    g = [(back[x[:h // 4 * 4, :w // 4 * 4]] @ np.array([.2126, .7152, .0722])).reshape(h // 4, 4, w // 4, 4).mean((1, 3)) for x in fr[k - n:k + 1]]; return max(np.abs(a - c).mean() for a, c in zip(g, g[1:]))
+step = most(i); print(f'the most that changes from one frame to the next on a lock screen: {step:.1f} of 255'); assert step < 24, 'more movement at once than any that an iPhone is known to play as a lock screen'
 read = lambda x: [c.text for c in zxingcpp.read_barcodes(x)]
 assert read(np.asarray(im.convert('RGB'))) == [url], read(np.asarray(im.convert('RGB')))
 miss = [k for k in range(0, len(fr), 6) if read(np.ascontiguousarray(fr[k])) != [url]]; small = [k for k in range(0, len(fr), 15) if read(np.asarray(Image.fromarray(fr[k]).resize((300, 650), Image.LANCZOS))) != [url]]
