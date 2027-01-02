@@ -43,7 +43,7 @@ UTC = dt.timezone.utc
 TITLE = 'What Has Changed'
 # What Daniel keeps unlisted or has not told readers about yet: an article names none of it. Take a word out when its page goes public.
 UNTOLD = ['Spanish', 'espanol', 'Based Camp', 'Techno-Puritan', 'timeline', 'Creation To Eternity', 'flat earth', 'spheroid', 'shape of the earth',
-          'voices', 'read aloud', 'translations in progress', 'French', 'Mandarin', 'Hindi', 'Arabic', 'Creole', 'Pidgin', 'Toki Pona', 'Ithkuil']
+          'voices', 'read aloud', 'exact cop', 'RationalWiki', 'CARM', 'atruecult', 'translations in progress', 'French', 'Mandarin', 'Hindi', 'Arabic', 'Creole', 'Pidgin', 'Toki Pona', 'Ithkuil']
 
 
 # ---- the log: every article, the commits it covers, and when it came out
