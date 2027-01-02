@@ -8,7 +8,8 @@ EXACT = {'catholicparable1.htm', 'catholicparable2.htm', 'elohim3.htm', 'falsewi
 
 # docs/mirror/ holds exact copies of other people's pages about Darwin Fish or A True Church, mostly written against him
 # (Daniel 2027-01-01). They are not Darwin's and not approved by him: off the Articles list, the search, the downloads, the RSS
-# file and the sitemap, with no link preview. tools/outside_copy.py puts one there.
+# file and the sitemap, with no link preview. tools/outside_copy.py puts one there. Other pages he asks to have mirrored the
+# same way are there too (2027-01-02: the gospel page of www.dontperish2.com).
 OUTSIDE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'docs', 'mirror')
 
 def is_exact(path):

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Put an exact copy of someone else's page or file on the site, under docs/mirror/ (see OUTSIDE in tools/exact.py).
 
-    python3 tools/outside_copy.py <saved page.html, or any file> <its own address> [--wayback <address>] [--note <words>] [--sound <page.html>]
+    python3 tools/outside_copy.py <saved page.html, or any file> <its own address> [--wayback <address>] [--note <words>] [--sound <page.html> [--players]]
     python3 tools/outside_copy.py --links        only the last step, over every copy
 
 A page is one self-contained file made with SingleFile (single-file-cli), pictures and fonts inside, scripts taken out.
@@ -22,7 +22,12 @@ What is changed in a page, and nothing else:
   X-CSRF-Token and csrfToken). It belongs to the visit the page was saved in, and does nothing in a copy without scripts.
 - --sound: SingleFile keeps no sound, and leaves each player on the page without its address. The addresses are read from
   the page's own HTML (the file given) and put back in the same order, as https, so the players play from where they always
-  played. The line in the page that says what it may load is widened for those hosts.
+  played: on the <audio> itself, or on the <source> inside it, wherever the page had it. The line in the page that says what
+  it may load is widened for those hosts.
+- --players (with --sound): on some sites a player is not the browser's own but a bar that the site's scripts draw and drive
+  (a page made with Articulation: www.dontperish2.com). A copy keeps none of a site's scripts, so the bar would look right and
+  do nothing. The few lines of tools/outside_players.js, ours, go at the end of the page, in a <script> whose first words say
+  that the copy added them; they make each bar play, pause, show the time, jump, mute and set the volume, as the site's did.
 - Last step, every time: in every copy, a link to a page or file that is also copied here goes to our copy, so that the copies
   of a site that is gone still lead to each other.
 Pages under docs/mirror/ are left out of search engines by docs/_headers."""
@@ -63,18 +68,47 @@ def place(address, page):
     return rel
 
 
+SRC = r'\ssrc\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+))'
+
+
 def sound(t, own):
     """Give each <audio> its address back (see --sound above)."""
-    srcs = [m[1] or m[2] or m[3] for m in re.finditer(r'<audio\b[^>]*?\ssrc\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+))', open(own, encoding='utf-8', errors='replace').read())]
-    tags = re.findall(r'<audio\b[^>]*>', t)
-    if len(srcs) != len(tags) or any('src=' in x for x in tags): raise SystemExit('sound: %d addresses for %d players' % (len(srcs), len(tags)))
-    srcs = [re.sub(r'^http:', 'https:', s.replace('&amp;', '&')) for s in srcs]
-    it = iter(srcs)
-    t = re.sub(r'<audio\b([^>]*)>', lambda m: '<audio%s src="%s">' % (m[1], next(it).replace('&', '&amp;').replace('"', '%22')), t)
-    hosts = ' '.join(sorted({'https://' + urllib.parse.urlsplit(s).netloc for s in srcs}))
+    o = open(own, encoding='utf-8', errors='replace').read()
+    want = []                                   # for each player, in the page's order: where its address stood, and the address
+    for m in re.finditer(r'<audio\b([^>]*)>', o):
+        a, where = re.search(SRC, m[1]), 'audio'
+        if not a:                               # not on the player itself: on the first <source> inside it
+            end = o.find('</audio', m.end())
+            a, where = re.search(r'<source\b[^>]*?' + SRC, o[m.end():end if end > 0 else len(o)]), 'source'
+        if not a: raise SystemExit('sound: a player of the page has no address')
+        s = (a[1] or a[2] or a[3]).replace('&amp;', '&')
+        want.append((where, re.sub(r'^(http:)?//', 'https://', s)))
+    tags = list(re.finditer(r'<audio\b[^>]*>', t))
+    if len(want) != len(tags) or any('src=' in x[0] for x in tags): raise SystemExit('sound: %d addresses for %d players' % (len(want), len(tags)))
+    out, pos = [], 0
+    for tag, (where, s) in zip(tags, want):
+        s = s.replace('&', '&amp;').replace('"', '%22')
+        if where == 'audio':
+            out.append(t[pos:tag.end() - 1] + ' src="%s">' % s); pos = tag.end()
+        else:
+            end = t.find('</audio', tag.end())
+            m = re.search(r'<source\b([^>]*)>', t[tag.end():end if end > 0 else len(t)])
+            if not m or 'src=' in m[0]: raise SystemExit('sound: a player of the copy has no empty <source> for its address')
+            out.append(t[pos:tag.end() + m.start()] + '<source%s src="%s">' % (m[1], s)); pos = tag.end() + m.end()
+    t = ''.join(out) + t[pos:]
+    hosts = ' '.join(sorted({'https://' + urllib.parse.urlsplit(s).netloc for _, s in want}))
     t, n = re.subn(r"(media-src 'self' data:)", r'\1 ' + hosts, t, count=1)
     if n != 1: raise SystemExit('sound: the page has no media-src line to widen')
     return t
+
+
+def players(t):
+    """Our lines that drive the players a site's scripts drew (see --players above), at the end of the page."""
+    js = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'outside_players.js'), encoding='utf-8').read().strip()
+    if '</script' in js.lower() or '<!--' in js: raise SystemExit('players: outside_players.js cannot stand inside a <script>')
+    if 'x-ref=audio' not in t and 'x-ref="audio"' not in t: raise SystemExit('players: the page has no player of the kind outside_players.js drives')
+    if not re.search(r"script-src [^;]*'unsafe-inline'", t): raise SystemExit("players: the page's own line on what it may load does not let a <script> in it run")
+    return t.rstrip('\n') + '\n<script>\n' + js + '\n</script>\n'
 
 
 def key(address):
@@ -117,7 +151,7 @@ def links():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('saved', nargs='?'); ap.add_argument('address', nargs='?')
-    ap.add_argument('--wayback'); ap.add_argument('--note'); ap.add_argument('--sound'); ap.add_argument('--links', action='store_true')
+    ap.add_argument('--wayback'); ap.add_argument('--note'); ap.add_argument('--sound'); ap.add_argument('--players', action='store_true'); ap.add_argument('--links', action='store_true')
     a = ap.parse_args()
     if a.saved:
         page = b'<html' in open(a.saved, 'rb').read(2000).lower()
@@ -127,6 +161,7 @@ def main():
             for ident in STUCK: t = cut_div(t, ident)
             t = tokens(t)
             if a.sound: t = sound(t, a.sound)
+            if a.players: t = players(t)
             words = '\n'.join(w for w in ('Copied from the Wayback Machine: %s' % a.wayback if a.wayback else '', a.note or '') if w)
             if words: t = t.replace('<html', '<!-- %s -->\n<html' % words.replace('--', '%2D%2D'), 1)
             open(out, 'w', encoding='utf-8').write(t)
