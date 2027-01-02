@@ -60,7 +60,7 @@ def checked():
 
 
 def changed():
-    return [(a['out'], f'{changes.TITLE}: {changes.span(a)}', f'claude/changes/{a["date"]}/', a['summary']) for a in changes.out()]
+    return [(a['out'], changes.name(a), f'claude/changes/{a["date"]}/', a['summary']) for a in changes.out()]
 
 
 def item(t, name, path, words):

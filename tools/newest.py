@@ -2,6 +2,8 @@
 # most recently edited. Unlisted articles never show. tools/listed.json keeps when each article was first listed; a link
 # that is new to the list is given the time of this run, so listing an article is all it takes. Where several were listed
 # together, the second time in an entry (when the article's page was first made) puts them in order. Run by tools/cachebust.py.
+# The articles on what has changed (tools/changes.py) are not on the Articles list, but they stand here too, by the day each one
+# came out (Daniel 2027-01-02).
 import datetime, html, json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -19,6 +21,12 @@ def listed(page):
     for href, name, claude in (m.groups() for u in re.findall(r'<ul class="list">(.*?)</ul>', page, re.S) for m in LINK.finditer(u)):
         out.append((os.path.normpath(os.path.join('atc/articles', href)), html.unescape(name), bool(claude)))
     return out
+
+
+def changed():
+    """{article folder: (the same three as above, when it came out)} of the articles on what has changed."""
+    import changes
+    return {f'claude/changes/{a["date"]}': ((f'claude/changes/{a["date"]}', changes.name(a), True), a['out']) for a in changes.out()}
 
 
 def block(arts, when):
@@ -43,7 +51,8 @@ def apply():
         json.dump(when, open(STATE, 'w', encoding='utf-8'), indent=0, sort_keys=True)
     f = f'{D}/home/index.html'
     s = open(f, encoding='utf-8').read()
-    t, k = PART.subn(lambda m: block(arts, when), s)
+    more = changed()
+    t, k = PART.subn(lambda m: block(arts + [a for a, _ in more.values()], when | {p: t for p, (_, t) in more.items()}), s)
     assert k == 1, 'docs/home/index.html: the <!--newest--> part is missing'
     if t != s:
         open(f, 'w', encoding='utf-8').write(t)

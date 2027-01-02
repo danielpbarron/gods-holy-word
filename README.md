@@ -205,8 +205,9 @@ for an article too. Don't tell the changes in Claude's other articles. Each Satu
 4. `python3 tools/changes.py check` stops if the article links to a page that isn't public or names what is still unlisted (`UNTOLD`).
 5. `python3 tools/changes.py out <date>`, then the steps under "Publishing". Merge when the sun sets.
 
-`docs/claude/changes/` lists them, newest first. They are not on the Articles list. An article that is not out yet is a draft at its
-own address, and nothing links to it.
+`docs/claude/changes/` lists them, newest first, and the newest articles on the home page have them too, by the day each one came out
+(Daniel, January 2, 2027; `tools/newest.py`, which `cachebust.py` runs). They are not on the Articles list. An article that is not out
+yet is a draft at its own address, and nothing links to it.
 
 ## Scripture read aloud, the plan (`voices/`)
 
