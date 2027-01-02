@@ -1,3 +1,7 @@
 # Text files are UTF-8. Without this a browser reads their Hebrew, Greek and curly quotes as the wrong letters.
 /*.txt
   Content-Type: text/plain; charset=utf-8
+
+# Exact copies of other people's pages (tools/outside_copy.py) are not for search engines: the writers' own pages should be found, not ours.
+/mirror/*
+  X-Robots-Tag: noindex
