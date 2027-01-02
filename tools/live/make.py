@@ -1,8 +1,8 @@
 """Makes QR code pictures of the tracts into Live Photos for an iPhone:
     python3 tools/live/make.py sodom spirits        draws those, and writes docs/tract/<name>/IMG_....pvt.zip
     ... --work FOLDER                               keeps the frames there (else /tmp/live-photo); with --join as well, uses the ones already there
-Each design has a file beside this one (sodom.py and jerusalem.py give Chrome the parts that move, spirits.py paints its own frames); livephoto.py joins
-the still and the movie. Under a minute each. Then run check.py, and apple.swift on a Mac: Apple's own software has the last word. The list of designs on
+Each design has a file beside this one, which gives Chrome the parts that move (only spirits.py paints its own frames); livephoto.py joins the still and the
+movie. Under a minute each. Then run check.py, and apple.swift on a Mac: Apple's own software has the last word. The list of designs on
 docs/tracts/ needs its link by hand. The zip holds NAME.pvt, a folder that an iPhone and a Mac open as one Live Photo; its name is a passage, IMG_1924 for
 Genesis 19:24. On the iPhone: save the zip to Files, tap it, tap the picture it leaves, tap its name at the top, Save to Photos.
 Needs: pip install pillow pillow-heif numpy segno; the node Playwright; ffmpeg with libx265; Google Fonts."""
