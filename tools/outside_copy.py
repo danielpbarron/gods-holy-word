@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Put an exact copy of someone else's page or file on the site, under docs/mirror/ (see OUTSIDE in tools/exact.py).
 
-    python3 tools/outside_copy.py <saved page.html, or any file> <its own address> [--wayback <address> [--note <words>]] [--sound <page.html>]
+    python3 tools/outside_copy.py <saved page.html, or any file> <its own address> [--wayback <address>] [--note <words>] [--sound <page.html>]
     python3 tools/outside_copy.py --links        only the last step, over every copy
 
 A page is one self-contained file made with SingleFile (single-file-cli), pictures and fonts inside, scripts taken out.
@@ -15,6 +15,11 @@ What is changed in a page, and nothing else:
 - --wayback: the page came from the Wayback Machine (the site is gone, or refuses us). The address of the Wayback Machine's
   copy goes into a comment at the top, which a reader doesn't see; --note adds words to it (a picture taken from another
   address, because the archive has none at the address the page names).
+- --note without --wayback: the words alone are that comment. It says where a page came from when that is neither the live
+  site as our machine was given it nor the Wayback Machine (a page that a person saved in a browser, because the site shows
+  the whole of it only to a reader who has passed its "verify" step, which is a person's to take and never the machine's).
+- A token that a site hands each visitor's browser for its own forms and searches is blanked (XenForo's data-csrf, CARM's
+  X-CSRF-Token and csrfToken). It belongs to the visit the page was saved in, and does nothing in a copy without scripts.
 - --sound: SingleFile keeps no sound, and leaves each player on the page without its address. The addresses are read from
   the page's own HTML (the file given) and put back in the same order, as https, so the players play from where they always
   played. The line in the page that says what it may load is widened for those hosts.
@@ -27,6 +32,11 @@ D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'd
 M = os.path.join(D, 'mirror')
 STUCK = ('eu-cookie-law', 'actionbar')
 PAGE = ('.htm', '.html')
+TOKENS = (      # what a site handed one visitor's browser for that visit (see the first lines): the value goes, the rest stays
+    (r'(\sdata-csrf=)(?:"[^"]*"|\'[^\']*\'|[^\s>]+)', r'\1""'),
+    (r'(X-CSRF-Token(?:\'|&#39;|&quot;)\s*:\s*(?:\'|&#39;|&quot;))[\w.+/=-]+', r'\1'),
+    (r'((?:&quot;|")csrfToken(?:&quot;|")\s*:\s*(?:&quot;|"))[\w.+/=-]+', r'\1'),
+)
 
 
 def cut_div(t, ident):
@@ -36,6 +46,11 @@ def cut_div(t, ident):
     for x in re.finditer(r'<(/?)div\b[^>]*>', t[m.start():]):
         depth += -1 if x[1] else 1
         if depth == 0: return t[:m.start()] + t[m.start() + x.end():]
+    return t
+
+
+def tokens(t):
+    for pat, to in TOKENS: t = re.sub(pat, to, t)
     return t
 
 
@@ -110,10 +125,10 @@ def main():
         if page:
             t = open(a.saved, encoding='utf-8').read()
             for ident in STUCK: t = cut_div(t, ident)
+            t = tokens(t)
             if a.sound: t = sound(t, a.sound)
-            if a.wayback:
-                words = 'Copied from the Wayback Machine: %s' % a.wayback + ('\n' + a.note if a.note else '')
-                t = t.replace('<html', '<!-- %s -->\n<html' % words.replace('--', '%2D%2D'), 1)
+            words = '\n'.join(w for w in ('Copied from the Wayback Machine: %s' % a.wayback if a.wayback else '', a.note or '') if w)
+            if words: t = t.replace('<html', '<!-- %s -->\n<html' % words.replace('--', '%2D%2D'), 1)
             open(out, 'w', encoding='utf-8').write(t)
         else:
             shutil.copyfile(a.saved, out)
