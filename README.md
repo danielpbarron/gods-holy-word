@@ -107,8 +107,17 @@ through the browser on Daniel's Mac; the copy's first line, a comment, names the
 CARM's article shows its whole text only to a reader who has passed the site's "verify" step. That step is a person's, so
 Daniel passed it and saved the page in his browser, and the copy is built from the page he saved (its comment says so).
 Links from one copy to a page that is also copied go to our copy. The tool's first lines say what else is changed, which is
-little: boxes stuck over the text are taken out, the sound players on one page get their addresses back, and a token that a
+little: boxes stuck over the text are taken out, the sound players on a page get their addresses back, and a token that a
 site handed the browser a page was saved in is blanked.
+
+The folder also holds pages that are not about Darwin, which Daniel asked to have mirrored the same way (January 2, 2027:
+the gospel page of www.dontperish2.com, signed "Brother Tupos and Sister Aman"). Its seven players are not the browser's own
+but bars that the site's scripts draw and drive, and a copy keeps none of a site's scripts. So `--sound --players` puts the
+recordings' addresses back and adds the few lines of `tools/outside_players.js`, ours, at the page's end (the first words
+in them say so): each bar plays, pauses, shows the time, jumps, mutes and sets the volume as on the site. The recordings play
+from the site's own address, since three of the seven are over the 25 MiB a file here may have. A page of that kind (made
+with Tailwind 4) has to be saved with every style rule kept, or its headline comes out another size: the steps and the
+checks (`sfsave2.sh`, `cmp.js`, `playtest.js`) are in the project folder, `article-copies/mirror-sources/`.
 
 **Claude's articles and the Articles list.** On December 27, 2026 Daniel took all of them off the list until he has checked every
 quote against its source. To put one back: add its address to `CHECKED` in `tools/articles_index.py`, run
