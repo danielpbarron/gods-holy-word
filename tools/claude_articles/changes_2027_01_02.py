@@ -1,4 +1,5 @@
 # The first article on what has changed: December 26, 2026, to January 2, 2027 (see changeslib.py and tools/changes.py)
+import glob
 from changeslib import *
 import changeslib as C
 begin('2027-01-02')
@@ -49,7 +50,7 @@ Q('<ul>' + ''.join(f'<li><b>{a}.</b> {b}</li>' for a, b in [
   ('Search in one book or chapter', f'''Type the place with the words, such as "{L('search/?q=faith+in+hebrews', 'faith in Hebrews')}" or "{L('search/?q=faith+in+hebrews+11', 'faith in Hebrews 11')}".'''),
   ('My Notes', f"On the {L('home/', 'home page')}, your highlights, notes, and bookmarks can be kept in named groups. A group can be turned on or off, and it can be shared by a link or as a file. What you delete can be put back for 30 days. A passage that you name in a note becomes a link."),
   ('Hebrew and Greek', 'When you tap a word with the Hebrew or the Greek beside the English, its partner lights up. In thousands of verses a word lit up the wrong one, and those have been corrected.'),
-  ('The tract', f"It can be had in {len(next(os.walk(common.ROOT + '/tract'))[1])} designs, each with a code to keep on your phone. {L('tracts/', 'See them all')}."),
+  ('The tract', f"It can be had in {len(next(os.walk(common.ROOT + '/tract'))[1])} designs, each with a code to keep on your phone. For {len(glob.glob(common.ROOT + '/tract/*/IMG_*.pvt.zip'))} of them there is also {L('tracts/#live', 'a live version for iPhone')}, in which the picture around the code moves. {L('tracts/', 'See them all')}."),
   ('Pictures with links', 'When you send someone a link to a chapter, its picture is a Bible open to that chapter. The picture of an article is the front page of a newspaper.'),
   ('Recordings', "Where an article quotes a recording, the play button now stands before the quote, and the clip begins early enough to hear what it was about."),
   ('The look', "The text of the chapters and the articles has straight edges on both sides, and the website has a new icon, with God's bow in rings."),
@@ -73,4 +74,4 @@ H('V', "Every Changed Verse In Darwin's Books")
 P('These are the verses that have other words than before.')
 every_verse(True)
 
-finish('What Has Changed', f"Darwin corrected {count('verses', True)} verses of his books, {count('verses', False)} verses of Claude's books have other words than before, and the website has an RSS file, search inside the page, and groups in My Notes.")
+finish('What Has Changed', f"Darwin corrected {count('verses', True)} verses of his books and changed three of his articles, {count('verses', False)} verses of Claude's books have other words than before, and the website has an RSS file, search inside the page, and groups in My Notes.")
