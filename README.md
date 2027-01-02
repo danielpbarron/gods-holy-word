@@ -96,6 +96,12 @@ redirects, the search page, the 404 page and the exact copies of Darwin's files 
 not in the sitemap. One exception: the Spanish pages and the tract designs (`UNLINKED` in `tools/link_previews.py`) get a preview, because Daniel
 shares their addresses by hand, and still are not in the sitemap. The same goes for Claude's articles that are off the list for now.
 
+**Exact copies of other people's pages (`docs/mirror/`).** Pages about Darwin Fish or A True Church by other writers, mostly
+against him, which Daniel asked to have mirrored (January 1, 2027). Each is the page as it was found, one self-contained file,
+at `/mirror/<the page's host>/<its path>/`, put there by `python3 tools/outside_copy.py <saved page> <its address>`. They are
+not Darwin's and not approved by him, so they stay off the Articles list, the search, the downloads, the RSS file and the
+sitemap and get no link preview; `tools/exact.py` makes the site-wide tools leave them alone.
+
 **Claude's articles and the Articles list.** On December 27, 2026 Daniel took all of them off the list until he has checked every
 quote against its source. To put one back: add its address to `CHECKED` in `tools/articles_index.py`, run
 `python3 tools/articles_index.py refresh`, then the steps above. The home page, the search, the sitemap and the files for AI follow
