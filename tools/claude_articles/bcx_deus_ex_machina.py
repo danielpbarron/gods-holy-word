@@ -269,9 +269,10 @@ P('"The God was pleased through the foolishness of the preaching to save those w
 P('And who are "the fallen"? We were. "For all sinned and fall short of the glory of the God" (Romans 3:23). "For the son of the man came to seek and to save that which was lost" (Luke 19:10), and He sends us after them: "Going into all the world, preach the good news to every creature" (Mark 16:15).')
 
 H('XXX', '"Our Most Active Holiday"')
-P('A religion needs feasts, and so they have thought of some. One of them is Future Day. Simone Collins says that it is')
+# Daniel 2027-01-02, on "A religion needs feasts, and so they have thought of some.": "i don't know that this is necessarily true". Our own claim, and a motive they did not give there.
+P('They have holidays of their own, and one of them is Future Day. Simone Collins says that it is')
 Q(say('evola', 'our most active holiday, which is sort of a rough running month, kind of based on different conditions called Future Day', SC, words=('leaning into our most active holiday', 'based on different conditions called Future Day')))
-P('Their children learn on it to think about the far future, and about the descendants who are their god. The trouble with this day is not the presents. It is the god that the day is for, and who it was that appointed it. We spoke of Jeroboam above. When he had his calves, he saw that he would need a feast to go with them:')
+P('Their children learn on it to think about the far future, and about the descendants who are their god. The trouble with this day is not the presents. It is the god that the day is for, and who it was that appointed it. We spoke of Jeroboam above. After he had made his calves, he made a feast as well:')
 Q(S('1 Kings 12:33', keep=[]))
 P('"In the month which he devised on his own." It may be that the people enjoyed it very much.')
 P('They keep the Sabbath too, and their website says that it is ' + webi('faq/', 'still binding on Christians') + '. It has rules for the day, and the rules are their own. There is to be ' + webi('faq/', 'no shopping for daily essentials or alcohol, though buying something fun or something for a project is fine', words=('no shopping for daily essentials or alcohol', 'something for a project is fine')) + '. Whoever misses a Sabbath must make it up, ' + webi('faq/', 'within three days for each one lost') + '. That is not in Moses. And this is what Paul says to us:')
