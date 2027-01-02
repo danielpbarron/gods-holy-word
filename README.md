@@ -135,6 +135,12 @@ run `python3 tools/his_verse.py "1 Timothy 2:5"`, then the steps under "Publishi
 `tools/tract_pictures.py` the pictures (after a change of a design's look). People have the codes saved on their phones, so the
 addresses must never change. `tools/tract_previews.js` holds how each design is laid out in its link preview; a new design needs a line there. `tools/tract_blocks.py` draws the pixel pictures of the block world.
 
+**Live versions for iPhone.** Some codes also come as a Live Photo, `docs/tract/<name>/IMG_....pvt.zip`: the picture moves around the
+code for three seconds, and the code never moves. Daniel asked for them on January 1, 2027, with the still picture kept beside them.
+`python3 tools/live/make.py <name>` makes one, `tools/live/check.py` checks it, and `tools/live/apple.swift` asks Apple's own software
+on a Mac. A design needs a file there that says what moves. Then, by hand in `docs/tracts/index.html`: the link "Save the live version"
+with its line under the design, and its name in the section "Live versions for iPhone".
+
 ## Translations in progress (`translations/`)
 
 An unlisted page for Daniel with every translation into another language: what is done, links, and what is still to be decided.
