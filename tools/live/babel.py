@@ -1,12 +1,14 @@
 """The QR code picture of holygods.org/tract/babel/ in motion. Bricks go up through the whole picture, and the tower rises storey upon storey: "Come, let us build for
 ourselves a city and a tower and its top will be in the heavens" (Genesis 11:4). Then their language is confused: the letters of many languages break out over the picture,
-behind the title and the code, the bricks that were on the way up fall down again, and the men turn from one another and go: "So Yehvah scattered them from there upon the face
-of the whole earth and they ceased building the city" (11:7-8). The title, the code, the address and the words never move."""
+behind the title and the code, no more bricks come, and the men turn from one another and go: "So Yehvah scattered them from there upon the face of the whole earth and they
+ceased building the city" (11:7-8). The title, the code, the address and the words never move.
+
+The first one, IMG_1108, had 150 letters, larger and faster, and bricks that fell down again. Daniel's iPhone would not play it as the lock screen: see most() in check.py."""
 import math, random, re
 import tract_codes as tc, tract_babel as d
 from tract_creatures import put
 from common import D, FPS, T0, TOP, defs, go, halo, left, one_shape, shown, use, wave
-NAME, FILE = 'babel', 'IMG_1108'          # Genesis 11:8
+NAME, FILE = 'babel', 'IMG_1109'          # Genesis 11:9
 Q = random.Random(11); CEASE = 7.2; AT, BASE, K = 600, -92, 1.36      # the frame in which they cease building; where the tower stands, and how large
 TOWER, GY, GA = d.tower()
 
@@ -38,18 +40,15 @@ def crew(t):
     return o
 
 
-# ---- bricks on their way up to the tower, and down again
+# ---- bricks on their way up to the tower
 EDGE = lambda: Q.choice((Q.uniform(4, 118), Q.uniform(1084, 1194)))
-STREAM = [(EDGE() if i % 5 else Q.uniform(150, 1050), -48 + i * .2 + Q.uniform(-.2, .2), AT + Q.uniform(-190, 190), Q.uniform(-330, -130), Q.uniform(-14, 14), Q.uniform(-50, 50)) for i in range(275)]; SPEED = 165
+STREAM = [(EDGE() if i % 5 else Q.uniform(150, 1050), -48 + i * .2 + Q.uniform(-.2, .2), AT + Q.uniform(-190, 190), Q.uniform(-330, -130), Q.uniform(-14, 14)) for i in range(232)]; SPEED = 165
 def bricks(t):
     z = shown(t); o = ''
-    for x, s, X, end, a, turn in STREAM:
-        u = min(z, CEASE) - s; f = max(0, z - CEASE - .1 * (turn % 3))
-        if u <= 0: continue
-        y = 1900 - SPEED * u
-        if y < end: continue
-        k = min(1, max(0, (330 - y) / 480)); x += (X - x) * k * k * (3 - 2 * k); y += -SPEED * .8 * f + 118 * f * f; x += turn * .7 * f
-        if y < 1960 and t < T0: o += use('Brick', x, y, a + 9 * math.sin(z * .7 + s * 9) * (f == 0) + turn * f, 1 - .35 * k)
+    for x, s, X, end, a in STREAM:
+        u = z - s; y = 1900 - SPEED * u
+        if u <= 0 or y < end: continue
+        k = min(1, max(0, (330 - y) / 480)); x += (X - x) * k * k * (3 - 2 * k); o += use('Brick', x, y, a + 9 * math.sin(z * .7 + s * 9), 1 - .35 * k)
     return o
 
 
@@ -58,15 +57,15 @@ ORIGIN = (600, -250)
 def published():
     """Every letter of the published picture: its outline, place, turn and size."""
     return [(p, float(x), float(y), float(a), float(s)) for x, y, a, s, p in re.findall(r'translate\((\S+) (\S+)\) rotate\((\S+)\) scale\((\S+)\)" d="([^"]+)"', d.scatter(4, 34, 40, 1160, 1540, 1760, '#fff', (.4, .95), .9, 120))]
-LETTERS = published(); COLORS = ('#fff', '#a9cbf7', d.SAND, '#fff', '#ffb765')
+LETTERS = published(); COLORS = ('#fff', '#86aee6', '#86aee6', d.SAND)
 def flung():
     """More of them, which fly out of the picture on every side: some from the tower, some out from behind the code."""
     o = []
-    for i in range(150):
-        if i % 2: x, y, a = 600 + Q.uniform(-60, 60), Q.uniform(230, 1180), Q.uniform(-.75, .75) + (0 if i % 4 == 1 else math.pi); x += 330 * math.cos(a)
+    for i in range(60):
+        if i % 5 < 2: x, y, a = 600 + Q.uniform(-60, 60), Q.uniform(230, 1180), Q.uniform(-.75, .75) + (0 if i % 5 else math.pi); x += 330 * math.cos(a)
         else: x, y, a = ORIGIN[0] + Q.uniform(-120, 120), ORIGIN[1] + Q.uniform(-160, 120), Q.uniform(0, math.tau)
-        c, s = math.cos(a), math.sin(a); far = min(((1330 if c > 0 else -130) - x) / c if abs(c) > .01 else 9e9, ((2040 if s > 0 else -810) - y) / s if abs(s) > .01 else 9e9); b = CEASE - .9 + Q.uniform(0, 3.4)
-        o.append((Q.randrange(len(d.LETTERS)), x, y, c * far, s * far, b, min(12.8, b + Q.uniform(3, 4.4)), Q.uniform(-50, 50), Q.uniform(-200, 200), Q.uniform(.9, 2), Q.choice(COLORS)))
+        c, s = math.cos(a), math.sin(a); far = min(((1330 if c > 0 else -130) - x) / c if abs(c) > .01 else 9e9, ((2040 if s > 0 else -810) - y) / s if abs(s) > .01 else 9e9); b = CEASE - 1.9 + Q.uniform(0, 3.6)
+        o.append((Q.randrange(len(d.LETTERS)), x, y, c * far, s * far, b, min(12.8, b + Q.uniform(4.2, 5.6)), Q.uniform(-50, 50), Q.uniform(-200, 200), Q.uniform(.8, 1.5), Q.choice(COLORS)))
     return o
 FLUNG = flung()
 def letters(t):

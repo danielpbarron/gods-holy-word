@@ -143,15 +143,17 @@ run `python3 tools/his_verse.py "1 Timothy 2:5"`, then the steps under "Publishi
 `tools/tract_pictures.py` the pictures (after a change of a design's look). People have the codes saved on their phones, so the
 addresses must never change. `tools/tract_previews.js` holds how each design is laid out in its link preview; a new design needs a line there. `tools/tract_blocks.py` draws the pixel pictures of the block world.
 
-**Live versions for iPhone.** Some codes also come as a Live Photo, `docs/tract/<name>/IMG_....pvt.zip`: the picture moves around the
-code for three seconds, and the code never moves. Daniel asked for them on January 1, 2027, with the still picture kept beside them.
-`python3 tools/live/make.py <name>` makes one, `tools/live/check.py` checks it, and `tools/live/apple.swift` asks Apple's own software
-on a Mac. A design needs a file there that says what moves; `tools/live/common.py` has what those files share. A lock screen plays only
-the last 13 frames before the still, so everything big happens in those: the clips have 30 frames a second, and `go()` and `left()` count
-in the 13. What moves passes behind the title and the code, over the whole picture, and is gone at the still, which is the published code
-as it was. A design that is drawn again gets a new file name (the name is a passage), so that it can't be mixed up with the old one on a
-phone. Then, by hand in `docs/tracts/index.html`: the link "Save the live version"
-with its line under the design, and its name in the section "Live versions for iPhone".
+**Live versions for iPhone.** Some codes also come as a Live Photo, `docs/tract/<name>/IMG_....pvt.zip`: the picture moves around the code
+for three seconds, and the code never moves. Daniel asked for them on January 1, 2027, with the still picture kept beside them.
+`python3 tools/live/make.py <name>` makes one, `tools/live/check.py` checks it, and `tools/live/apple.swift` asks Apple's own software on
+a Mac. A design needs a file there that says what moves; `tools/live/common.py` has what those files share. A lock screen plays only the
+last 13 frames before the still, so everything big happens in those: the clips have 30 frames a second, and `go()` and `left()` count in
+the 13. But not too much at once: of the ten made on January 1, 2027, Daniel's iPhone would not play the one whose picture changed by far
+the most from one frame to the next, the first Babel. That is the likely reason (Apple gives none), so `check.py` measures it and stops at
+more than the phone is known to take. What moves passes behind the title and the code, over the whole picture, and is gone at the still,
+which is the published code as it was. A design that is drawn again gets a new file name (the name is a passage), so that it can't be
+mixed up with the old one on a phone. Then, by hand in `docs/tracts/index.html`: the link "Save the live version" with its line under the
+design, and its name in the section "Live versions for iPhone".
 
 ## Translations in progress (`translations/`)
 
