@@ -148,12 +148,14 @@ for three seconds, and the code never moves. Daniel asked for them on January 1,
 `python3 tools/live/make.py <name>` makes one, `tools/live/check.py` checks it, and `tools/live/apple.swift` asks Apple's own software on
 a Mac. A design needs a file there that says what moves; `tools/live/common.py` has what those files share. A lock screen plays only the
 last 13 frames before the still, so everything big happens in those: the clips have 30 frames a second, and `go()` and `left()` count in
-the 13. But not too much at once: of the ten made on January 1, 2027, Daniel's iPhone would not play the one whose picture changed by far
-the most from one frame to the next, the first Babel. That is the likely reason (Apple gives none), so `check.py` measures it and stops at
-more than the phone is known to take. What moves passes behind the title and the code, over the whole picture, and is gone at the still,
-which is the published code as it was. A design that is drawn again gets a new file name (the name is a passage), so that it can't be
-mixed up with the old one on a phone. Then, by hand in `docs/tracts/index.html`: the link "Save the live version" with its line under the
-design, and its name in the section "Live versions for iPhone".
+the 13. The phone makes the slow motion itself, by following each thing from one frame to the next, and it seems to look at more than the
+13: on January 1, 2027, Daniel's iPhone refused two Babels ("Motion Not Available") in which a stream of small bricks, all alike, ran too
+fast to be followed from the first frame on. That is the likely reason (Apple gives none). So keep the first second calm, and let nothing
+that has its like in the picture go nearly as far in a frame as the next one stands; `check.py` measures it. What moves passes behind the
+title and the code, over the whole picture, and is gone at the still, which is the published code as it was. A design that is drawn again
+gets a new file name (the name is a passage), so that it can't be mixed up with the old one on a phone. Then, by hand in
+`docs/tracts/index.html`: the link "Save the live version" with its line under the design, and its name in the section "Live versions for
+iPhone".
 
 ## Translations in progress (`translations/`)
 
